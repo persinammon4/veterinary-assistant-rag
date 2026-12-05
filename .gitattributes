@@ -1,0 +1,4 @@
+data/document_embeddings_data/veterinary_fixed_chunking.npy filter=lfs diff=lfs merge=lfs -text
+data/veterinary_adaptive_chunking.db filter=lfs diff=lfs merge=lfs -text
+data/veterinary_fixed_chunking.db filter=lfs diff=lfs merge=lfs -text
+data/veterinary_fixed_chunking_backup.db filter=lfs diff=lfs merge=lfs -text
