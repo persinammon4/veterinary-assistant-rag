@@ -1,11 +1,11 @@
+import os
 import sqlite3
-import re
+from functools import lru_cache
+
 import torch
 import numpy as np
 from transformers import AutoTokenizer, AutoModel
 import faiss
-from sentence_transformers import CrossEncoder
-from rank_bm25 import BM25Okapi
 from tqdm import tqdm
 
 
@@ -13,18 +13,35 @@ DATABASE_URL = "data/veterinary_pmc.db"
 QUERY_MODEL = "ncbi/MedCPT-Query-Encoder"
 ARTICLE_MODEL = "ncbi/MedCPT-Article-Encoder"
 
-query_tokenizer = AutoTokenizer.from_pretrained(QUERY_MODEL)
-query_model = AutoModel.from_pretrained(QUERY_MODEL)
-
-article_tokenizer = AutoTokenizer.from_pretrained(ARTICLE_MODEL)
-article_model = AutoModel.from_pretrained(ARTICLE_MODEL)
-
-reranker = CrossEncoder(
-    "BAAI/bge-reranker-base"
-)
-
 BATCH_SIZE = 8
 MAX_LENGTH = 512
+
+
+def get_device():
+    """
+    CUDA if available, else CPU. Set VET_RAG_DEVICE (cpu, mps, cuda) to
+    override. Apple's MPS is opt-in: on 16 GB Macs it ran out of memory
+    embedding 512-token chunks after the reranker had run.
+    """
+    if os.environ.get("VET_RAG_DEVICE"):
+        return torch.device(os.environ["VET_RAG_DEVICE"])
+    if torch.cuda.is_available():
+        return torch.device("cuda")
+    return torch.device("cpu")
+
+
+@lru_cache(maxsize=None)
+def load_encoder(model_name):
+    """
+    Load a Hugging Face tokenizer/model pair once per process.
+
+    Models used to be loaded at import time, which made every
+    `import` of this module pay for MedCPT + the reranker.
+    """
+    tokenizer = AutoTokenizer.from_pretrained(model_name)
+    model = AutoModel.from_pretrained(model_name).to(get_device())
+    model.eval()
+    return tokenizer, model
 
 
 def encode(
@@ -97,6 +114,13 @@ def encode(
             embeddings.cpu().numpy().astype(np.float32)
         )
 
+        del inputs, outputs, embeddings
+
+    # MPS keeps a buffer per padded batch shape; release them so long
+    # embedding runs do not exhaust unified memory.
+    if device.type == "mps":
+        torch.mps.empty_cache()
+
     return np.concatenate(
         all_embeddings,
         axis=0
@@ -105,13 +129,9 @@ def encode(
 
 def generate_embeddings():
     # Configure model
-    article_model.eval()
+    article_tokenizer, article_model = load_encoder(ARTICLE_MODEL)
 
-    device = torch.device(
-        "cuda" if torch.cuda.is_available() else "cpu"
-    )
-
-    article_model.to(device)
+    device = next(article_model.parameters()).device
 
     # Determine number of documents
     conn = sqlite3.connect(DATABASE_URL)

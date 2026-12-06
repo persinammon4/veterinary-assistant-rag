@@ -1,21 +1,45 @@
+"""
+Retrieval algorithms: BM25, dense (MedCPT + FAISS), hybrid (RRF), and
+cross-encoder reranking.
 
+The search logic lives in `Retriever`, which works over any list of chunk
+dictionaries plus a FAISS index whose vectors are in the same order as a
+list of chunk IDs. That lets the chunking experiments
+(`evaluation/chunk_experiment.py`) reuse exactly the same ranking code on
+re-chunked corpora.
+
+The module-level functions `bm25_search`, `dense_search`, `hybrid_search`
+and `rerank_search` keep their old signatures and run against the default
+production index. Models and indexes load lazily, on first use, and only
+once per process.
+"""
+
+import json
+import os
 import sqlite3
-import torch
-import numpy as np
-import faiss
+from functools import lru_cache
 
-from transformers import AutoTokenizer, AutoModel
-from sentence_transformers import CrossEncoder
+# torch must be imported before faiss: on macOS both ship their own OpenMP
+# runtime, and loading faiss's first makes torch segfault on CPU.
+import torch  # noqa: F401
+import faiss
+import numpy as np
 from rank_bm25 import BM25Okapi
 
-from .generate_embeddings import encode
+from .generate_embeddings import encode, load_encoder, get_device
 
 
 DATABASE_URL = "data/veterinary_pmc.db"
 
-FAISS_INDEX_PATH = "data/indexes/veterinary_hnsw.index" # unimplemented
+# Override with the VET_RAG_INDEX / VET_RAG_CHUNK_IDS environment variables
+# to try a different index without editing code.
+FAISS_INDEX_PATH = os.environ.get(
+    "VET_RAG_INDEX", "data/indexes/veterinary_hnsw.index"
+)
 
-CHUNK_IDS_PATH = "data/indexes/chunk_ids.npy"
+CHUNK_IDS_PATH = os.environ.get(
+    "VET_RAG_CHUNK_IDS", "data/indexes/chunk_ids.npy"
+)
 
 QUERY_MODEL = "ncbi/MedCPT-Query-Encoder"
 
@@ -23,59 +47,37 @@ ARTICLE_MODEL = "ncbi/MedCPT-Article-Encoder"
 
 RERANKER_MODEL = "BAAI/bge-reranker-base"
 
-DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
+SEARCH_METHODS = ("bm25", "dense", "hybrid", "rerank")
 
 
-query_tokenizer = AutoTokenizer.from_pretrained(
-    QUERY_MODEL
-)
+@lru_cache(maxsize=None)
+def get_reranker(model_name=RERANKER_MODEL):
 
-query_model = AutoModel.from_pretrained(
-    QUERY_MODEL
-).to(DEVICE)
+    from sentence_transformers import CrossEncoder
 
-query_model.eval()
-
-
-article_tokenizer = AutoTokenizer.from_pretrained(
-    ARTICLE_MODEL
-)
-
-article_model = AutoModel.from_pretrained(
-    ARTICLE_MODEL
-).to(DEVICE)
-
-article_model.eval()
-
-
-reranker = CrossEncoder(
-    RERANKER_MODEL,
-    device=DEVICE
-)
-
-
-index = faiss.read_index(
-    FAISS_INDEX_PATH
-)
-
-# These IDs must be in exactly the same order
-# as the vectors in the FAISS index.
-
-faiss_chunk_ids = np.load(
-    CHUNK_IDS_PATH
-)
-
-if len(faiss_chunk_ids) != index.ntotal:
-    raise ValueError(
-        "FAISS index and chunk_ids.npy have different "
-        "numbers of entries. Rebuild both together."
-    )
-
+    return CrossEncoder(model_name, device=str(get_device()))
 
 
 def tokenize(text):
 
     return text.lower().split()
+
+
+def parse_tags(value):
+    """Species/breed/condition tags are stored as JSON lists."""
+
+    if not value:
+        return []
+
+    if isinstance(value, list):
+        return value
+
+    try:
+        parsed = json.loads(value)
+    except (TypeError, ValueError):
+        return []
+
+    return parsed if isinstance(parsed, list) else []
 
 
 def load_documents(db_path=DATABASE_URL):
@@ -105,6 +107,7 @@ def load_documents(db_path=DATABASE_URL):
                 a.journal,
                 a.publication_date,
                 a.article_type,
+                a.doi,
                 a.source_url
 
             FROM chunks c
@@ -116,257 +119,310 @@ def load_documents(db_path=DATABASE_URL):
             ORDER BY c.chunk_id
         """)
 
-        rows = cursor.fetchall()
-
-        documents = [
-            row["chunk_text"] or ""
-            for row in rows
-        ]
-
-        chunk_ids = [
-            row["chunk_id"]
-            for row in rows
-        ]
-
-        chunk_metadata = {
-            row["chunk_id"]: dict(row)
-            for row in rows
-        }
-
-        return chunk_ids, documents, chunk_metadata
+        return [dict(row) for row in cursor.fetchall()]
 
     finally:
 
         conn.close()
 
 
-# Load database chunks once.
+class Retriever:
+    """
+    Search over one chunked corpus.
 
-chunk_ids, documents, chunk_metadata = load_documents()
+    Args:
+        chunks: list of dicts, each with at least `chunk_id` and
+            `chunk_text` (plus any metadata to pass through to results).
+        index: FAISS index over the chunk embeddings (inner product on
+            L2-normalized vectors).
+        index_chunk_ids: chunk IDs in the same order as the index vectors.
+    """
+
+    def __init__(self, chunks, index, index_chunk_ids):
+
+        if len(index_chunk_ids) != index.ntotal:
+            raise ValueError(
+                "FAISS index and chunk ID list have different "
+                "numbers of entries. Rebuild both together."
+            )
+
+        self.chunk_ids = [chunk["chunk_id"] for chunk in chunks]
+
+        self.chunk_metadata = {
+            chunk["chunk_id"]: chunk
+            for chunk in chunks
+        }
+
+        self.index = index
+
+        self.index_chunk_ids = np.asarray(index_chunk_ids)
+
+        self.bm25 = BM25Okapi([
+            tokenize(chunk["chunk_text"] or "")
+            for chunk in chunks
+        ])
+
+    # --------------------------------------------------------
+    # Individual retrievers
+    # --------------------------------------------------------
+
+    def bm25_search(self, query, top_k=10):
+
+        scores = self.bm25.get_scores(tokenize(query))
+
+        indices = np.argsort(scores)[::-1][:top_k]
+
+        results = []
+
+        for i in indices:
+
+            score = float(scores[i])
+
+            if score <= 0:
+                continue
+
+            results.append({
+                **self.chunk_metadata[self.chunk_ids[i]],
+                "score": score
+            })
+
+        return results
+
+    def embed_query(self, query):
+
+        tokenizer, model = load_encoder(QUERY_MODEL)
+
+        query_embedding = np.asarray(
+            encode([query], tokenizer, model, max_length=64),
+            dtype="float32"
+        )
+
+        if query_embedding.ndim == 1:
+            query_embedding = query_embedding.reshape(1, -1)
+
+        if query_embedding.shape[1] != self.index.d:
+            raise ValueError(
+                f"Embedding dimension {query_embedding.shape[1]} "
+                f"does not match FAISS dimension {self.index.d}."
+            )
+
+        return query_embedding
+
+    def dense_search(self, query, top_k=10, query_embedding=None):
+
+        if query_embedding is None:
+            query_embedding = self.embed_query(query)
+
+        search_k = min(top_k, self.index.ntotal)
+
+        scores, indices = self.index.search(query_embedding, search_k)
+
+        results = []
+
+        for score, position in zip(scores[0], indices[0]):
+
+            if position == -1:
+                continue
+
+            metadata = self.chunk_metadata.get(
+                self.index_chunk_ids[position].item()
+            )
+
+            if metadata is None:
+                continue
+
+            results.append({
+                **metadata,
+                "score": float(score)
+            })
+
+        return results
+
+    def hybrid_search(
+        self,
+        query,
+        top_k=10,
+        candidate_k=50,
+        rrf_k=60,
+        query_embedding=None
+    ):
+
+        bm25_results = self.bm25_search(query, top_k=candidate_k)
+
+        dense_results = self.dense_search(
+            query,
+            top_k=candidate_k,
+            query_embedding=query_embedding
+        )
+
+        # Reciprocal rank fusion: sum 1 / (rrf_k + rank) per method.
+
+        fused_scores = {}
+
+        for ranking in (bm25_results, dense_results):
+
+            for rank, result in enumerate(ranking, start=1):
+
+                chunk_id = result["chunk_id"]
+
+                fused_scores[chunk_id] = (
+                    fused_scores.get(chunk_id, 0.0)
+                    + 1.0 / (rrf_k + rank)
+                )
+
+        fused_results = sorted(
+            [
+                {
+                    **self.chunk_metadata[chunk_id],
+                    "rrf_score": score
+                }
+                for chunk_id, score in fused_scores.items()
+                if chunk_id in self.chunk_metadata
+            ],
+            key=lambda x: x["rrf_score"],
+            reverse=True
+        )
+
+        return fused_results[:top_k]
+
+    def rerank_search(
+        self,
+        query,
+        top_k=10,
+        candidate_k=50,
+        query_embedding=None
+    ):
+
+        candidates = self.hybrid_search(
+            query,
+            top_k=candidate_k,
+            candidate_k=candidate_k,
+            query_embedding=query_embedding
+        )
+
+        if not candidates:
+            return []
+
+        pairs = [
+            (
+                query,
+                (
+                    f"Title: {candidate.get('title') or ''}\n"
+                    f"Section: {candidate.get('section') or ''}\n"
+                    f"Species: {candidate.get('species') or ''}\n"
+                    f"{candidate['chunk_text']}"
+                )
+            )
+            for candidate in candidates
+        ]
+
+        scores = get_reranker().predict(
+            pairs,
+            batch_size=8,
+            show_progress_bar=False
+        )
+
+        results = [
+            {**candidate, "reranker_score": float(score)}
+            for candidate, score in zip(candidates, scores)
+        ]
+
+        results.sort(key=lambda x: x["reranker_score"], reverse=True)
+
+        return results[:top_k]
+
+    # --------------------------------------------------------
+    # Single entry point
+    # --------------------------------------------------------
+
+    def search(
+        self,
+        query,
+        method="rerank",
+        top_k=10,
+        candidate_k=50,
+        species=None,
+        query_embedding=None
+    ):
+        """
+        Run one retrieval method. With `species`, keep only chunks whose
+        species tags include it (over-fetching so top_k can still fill).
+        """
+
+        fetch_k = top_k if not species else max(top_k * 5, candidate_k)
+
+        if method == "bm25":
+            results = self.bm25_search(query, top_k=fetch_k)
+        elif method == "dense":
+            results = self.dense_search(
+                query, top_k=fetch_k, query_embedding=query_embedding
+            )
+        elif method == "hybrid":
+            results = self.hybrid_search(
+                query,
+                top_k=fetch_k,
+                candidate_k=max(candidate_k, fetch_k),
+                query_embedding=query_embedding
+            )
+        elif method == "rerank":
+            results = self.rerank_search(
+                query,
+                top_k=fetch_k,
+                candidate_k=max(candidate_k, fetch_k),
+                query_embedding=query_embedding
+            )
+        else:
+            raise ValueError(
+                f"Unknown method {method!r}; expected one of {SEARCH_METHODS}"
+            )
+
+        if species:
+            results = [
+                result for result in results
+                if species in parse_tags(result.get("species"))
+            ]
+
+        return results[:top_k]
 
 
-# Map chunk IDs to metadata.
+@lru_cache(maxsize=None)
+def get_default_retriever(
+    db_path=DATABASE_URL,
+    index_path=FAISS_INDEX_PATH,
+    chunk_ids_path=CHUNK_IDS_PATH
+):
+    """Load the production corpus and FAISS index once per process."""
 
-chunk_id_to_position = {
-    chunk_id: position
-    for position, chunk_id in enumerate(chunk_ids)
-}
+    return Retriever(
+        chunks=load_documents(db_path),
+        index=faiss.read_index(index_path),
+        index_chunk_ids=np.load(chunk_ids_path)
+    )
 
 
 # ============================================================
-# BUILD BM25 INDEX
+# Backward-compatible module-level API
 # ============================================================
-
-def build_bm25(documents):
-
-    tokenized_documents = [
-        tokenize(document)
-        for document in documents
-    ]
-
-    return BM25Okapi(tokenized_documents)
-
-
-bm25 = build_bm25(documents)
-
 
 def bm25_search(query, top_k=10):
 
-    scores = bm25.get_scores(
-        tokenize(query)
-    )
-
-    indices = np.argsort(scores)[::-1][:top_k]
-
-    results = []
-
-    for i in indices:
-
-        score = float(scores[i])
-
-        if score <= 0:
-            continue
-
-        chunk_id = chunk_ids[i]
-
-        results.append({
-            **chunk_metadata[chunk_id],
-            "score": score
-        })
-
-    return results
+    return get_default_retriever().bm25_search(query, top_k=top_k)
 
 
 def dense_search(query, top_k=10):
 
-    query_embedding = encode(
-        [query],
-        query_tokenizer,
-        query_model,
-        max_length=64
+    return get_default_retriever().dense_search(query, top_k=top_k)
+
+
+def hybrid_search(query, top_k=10, candidate_k=50, rrf_k=60):
+
+    return get_default_retriever().hybrid_search(
+        query, top_k=top_k, candidate_k=candidate_k, rrf_k=rrf_k
     )
 
-    query_embedding = np.asarray(
-        query_embedding,
-        dtype="float32"
+
+def rerank_search(query, top_k=10, candidate_k=50):
+
+    return get_default_retriever().rerank_search(
+        query, top_k=top_k, candidate_k=candidate_k
     )
-
-    if query_embedding.ndim == 1:
-        query_embedding = query_embedding.reshape(1, -1)
-
-    if query_embedding.shape[1] != index.d:
-        raise ValueError(
-            f"Embedding dimension {query_embedding.shape[1]} "
-            f"does not match FAISS dimension {index.d}."
-        )
-
-    search_k = min(top_k, index.ntotal)
-
-    scores, indices = index.search(
-        query_embedding,
-        search_k
-    )
-
-    results = []
-
-    for score, position in zip(
-        scores[0],
-        indices[0]
-    ):
-
-        if position == -1:
-            continue
-
-        chunk_id = int(
-            faiss_chunk_ids[position]
-        )
-
-        metadata = chunk_metadata.get(chunk_id)
-
-        if metadata is None:
-            continue
-
-        results.append({
-            **metadata,
-            "score": float(score)
-        })
-
-    return results
-
-
-def hybrid_search(
-    query,
-    top_k=10,
-    candidate_k=50,
-    rrf_k=60
-):
-
-    bm25_results = bm25_search(
-        query,
-        top_k=candidate_k
-    )
-
-    dense_results = dense_search(
-        query,
-        top_k=candidate_k
-    )
-
-    # Store fused scores by chunk ID.
-
-    fused_scores = {}
-
-    # Calculate reciprocal-rank contributions
-    # separately for each retrieval method.
-
-    for ranking in (bm25_results, dense_results):
-
-        for rank, result in enumerate(
-            ranking,
-            start=1
-        ):
-
-            chunk_id = result["chunk_id"]
-
-            contribution = 1.0 / (
-                rrf_k + rank
-            )
-
-            fused_scores[chunk_id] = (
-                fused_scores.get(chunk_id, 0.0)
-                + contribution
-            )
-
-    # Sort by combined RRF score.
-
-    fused_results = sorted(
-        [
-            {
-                **chunk_metadata[chunk_id],
-                "rrf_score": score
-            }
-            for chunk_id, score in fused_scores.items()
-            if chunk_id in chunk_metadata
-        ],
-        key=lambda x: x["rrf_score"],
-        reverse=True
-    )
-
-    return fused_results[:top_k]
-
-
-def rerank_search(
-    query,
-    top_k=10,
-    candidate_k=50
-):
-
-    candidates = hybrid_search(
-        query,
-        top_k=candidate_k,
-        candidate_k=candidate_k
-    )
-
-    if not candidates:
-        return []
-
-    # Construct query-passage pairs.
-
-    pairs = [
-        (
-            query,
-            (
-                f"Title: {candidate.get('title') or ''}\n"
-                f"Section: {candidate.get('section') or ''}\n"
-                f"Species: {candidate.get('species') or ''}\n"
-                f"{candidate['chunk_text']}"
-            )
-        )
-        for candidate in candidates
-    ]
-
-    # Score query-passage relevance.
-
-    scores = reranker.predict(
-        pairs,
-        batch_size=8,
-        show_progress_bar=False
-    )
-
-    results = []
-
-    for candidate, score in zip(
-        candidates,
-        scores
-    ):
-
-        results.append({
-            **candidate,
-            "reranker_score": float(score)
-        })
-
-    results.sort(
-        key=lambda x: x["reranker_score"],
-        reverse=True
-    )
-
-    return results[:top_k]

@@ -5,6 +5,10 @@ import json
 
 MODEL_NAME = "qwen2.5:7b"
 
+# Context window in tokens; must fit the system prompt, case, evidence and
+# the JSON answer.
+NUM_CTX = 16384
+
 
 def generate_differentials(
     clinical_query,
@@ -26,6 +30,7 @@ def generate_differentials(
         evidence_context.append(
             f"""
             Evidence ID: {i}
+            Chunk ID: {item.get('chunk_id', 'Unknown')}
             PMCID: {item.get('pmcid', 'Unknown')}
             Article: {item.get('title', 'Unknown')}
             Section: {item.get('section', 'Unknown')}
@@ -95,7 +100,7 @@ def generate_differentials(
                     {{
                         "document_id": 0,
                         "chunk_id": 0,
-                        "doi": doi_id,
+                        "pmcid": "PMC0000000",
                         "claim": "What the passage supports"
                     }}
                 ],
@@ -129,13 +134,27 @@ def generate_differentials(
         ],
         format="json",
         options={
-            "temperature": 0.1
-        }
+            "temperature": 0.1,
+            # Ollama's default context is 2048 tokens and it silently drops
+            # the start of longer prompts. Eight 512-word passages are
+            # ~5.5k tokens, so the case text and the top-ranked evidence
+            # were being cut off.
+            "num_ctx": NUM_CTX
+        },
         keep_alive="30m"
     )
 
-    result = json.loads(
-        response["message"]["content"]
-    )
+    content = response["message"]["content"]
+
+    try:
+        result = json.loads(content)
+    except json.JSONDecodeError:
+        result = {
+            "abstain": True,
+            "abstention_reason": "The model returned invalid JSON.",
+            "differentials": [],
+            "overall_limitations": "Unparseable model output.",
+            "raw_output": content
+        }
 
     return result
