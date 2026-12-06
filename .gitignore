@@ -1,0 +1,7 @@
+# Embedding caches from evaluation/chunk_experiment.py (regenerable)
+data/experiments/
+__pycache__/
+
+# SQLite temporary files
+*.db-shm
+*.db-wal

@@ -207,3 +207,7 @@ widgetsnbextension==4.0.16
 wrapt==2.5.0
 xgboost==3.4.1
 xxhash==4.1.0
+faiss-cpu==1.13.0
+rank-bm25==0.2.2
+ollama>=0.6
+datasketch==2.0.0

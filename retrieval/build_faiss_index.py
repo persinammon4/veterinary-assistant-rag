@@ -2,10 +2,8 @@ import os
 import sqlite3
 import faiss
 import numpy as np
-import torch
 
-from transformers import AutoTokenizer, AutoModel
-from .generate_embeddings import encode
+from .generate_embeddings import encode, load_encoder, MAX_LENGTH
 
 DB_PATH = "data/veterinary_pmc.db"
 INDEX_DIR = "data/indexes"
@@ -18,11 +16,7 @@ BATCH_SIZE = 32
 
 os.makedirs(INDEX_DIR, exist_ok=True)
 
-device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-
-tokenizer = AutoTokenizer.from_pretrained(ARTICLE_MODEL_NAME)
-model = AutoModel.from_pretrained(ARTICLE_MODEL_NAME).to(device)
-model.eval()
+tokenizer, model = load_encoder(ARTICLE_MODEL_NAME)
 
 conn = sqlite3.connect(DB_PATH)
 cursor = conn.cursor()
@@ -51,6 +45,9 @@ while True:
         texts,
         tokenizer,
         model,
+        # encode() defaults to 64 tokens (a query length); without this
+        # only the first ~50 words of each chunk were embedded.
+        max_length=MAX_LENGTH,
         batch_size=BATCH_SIZE
     )
 
