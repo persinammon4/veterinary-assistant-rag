@@ -28,6 +28,7 @@ from retrieval.retrieval_algorithms import (
 )
 from retrieval.generate_embeddings import generate_embeddings
 import pandas as pd
+from generation.rag_llm_prompt import generate_differentials
 
 # self-invented similarity metric
 def compare_ranking_similarity_threshold(ranking_1, ranking_2, threshold):
@@ -79,6 +80,10 @@ def run():
             matrix.loc[row, col] = compare_ranking_similarity_threshold(rankings[row], rankings[col], 3)
 
     print(matrix)
+    print(generate_differentials(TEST_QUERY, rankings["BM25 Search"]))
+    print(generate_differentials(TEST_QUERY, rankings["Dense Search"]))
+    print(generate_differentials(TEST_QUERY, rankings["Hybrid Search"]))
+    print(generate_differentials(TEST_QUERY, rankings["Rerank of Hybrid Search"]))
 
 
 
