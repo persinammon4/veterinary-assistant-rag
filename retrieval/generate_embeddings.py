@@ -160,7 +160,7 @@ def generate_embeddings():
 
             while True:
 
-                rows = cursor.fetchmany(BATCH_SIZE)
+                rows = cursor.fetchmany(BATCH_SIZE) # batching takes advantage of GPU parallelism
 
                 if not rows:
                     break
