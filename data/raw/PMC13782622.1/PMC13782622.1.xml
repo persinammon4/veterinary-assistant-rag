@@ -1,0 +1,859 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="tbed4032198" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Transbound Emerg Dis</journal-id><journal-id journal-id-type="iso-abbrev">Transbound Emerg Dis</journal-id><journal-id journal-id-type="pmc-domain-id">4732</journal-id><journal-id journal-id-type="pmc-domain">tbed</journal-id><journal-id journal-id-type="nlm-id">101319538</journal-id><journal-id journal-id-type="publisher-id">TBED</journal-id><journal-title-group><journal-title>Transboundary and Emerging Diseases</journal-title></journal-title-group><issn pub-type="ppub">1865-1674</issn><issn pub-type="epub">1865-1682</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13782622</article-id><article-id pub-id-type="pmcid-ver">PMC13782622.1</article-id><article-id pub-id-type="pmcaid">13782622</article-id><article-id pub-id-type="pmcaiid">13782622</article-id><article-id pub-id-type="pmid">43053483</article-id><article-id pub-id-type="doi">10.1155/tbed/4032198</article-id><article-id pub-id-type="publisher-id">TBED4032198</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>A Live‐Attenuated ΔNcROM6 Strain Induces Protective Immunity Against <italic toggle="yes">Neospora caninum</italic> Infection in Mice and Sheep</article-title></title-group><contrib-group><contrib id="cr-0001" contrib-type="author"><name name-style="western"><surname>Chen</surname><given-names initials="S">Sining</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0009-1507-8453</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0002" contrib-type="author"><name name-style="western"><surname>Yu</surname><given-names initials="Q">Qile</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0000-5614-102X</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0003" contrib-type="author"><name name-style="western"><surname>Du</surname><given-names initials="B">Boya</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0004" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="J">Jixia</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0005" contrib-type="author"><name name-style="western"><surname>Zheng</surname><given-names initials="M">Ming</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0006" contrib-type="author"><name name-style="western"><surname>Liu</surname><given-names initials="F">Feixue</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0007" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="X">Xu</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0008" contrib-type="author"><name name-style="western"><surname>Liu</surname><given-names initials="Z">Zhenzhen</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0009" contrib-type="author"><name name-style="western"><surname>Zheng</surname><given-names initials="Y">Yuan</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0010" contrib-type="author"><name name-style="western"><surname>Gong</surname><given-names initials="P">Pengtao</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9028-4083</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0011" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="N">Nan</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0679-6188</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0012" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="X">Xichen</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0013" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="X">Xin</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0001-1600-6007</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0014" contrib-type="author" corresp="yes"><name name-style="western"><surname>Wang</surname><given-names initials="X">Xiaocen</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>wangxiaocen2016@163.com</email></address></contrib><contrib id="cr-0015" contrib-type="author" corresp="yes"><name name-style="western"><surname>Li</surname><given-names initials="J">Jianhua</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-3319-5206</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>jianhuali7207@163.com</email></address></contrib></contrib-group><contrib-group><contrib id="cr-0016" contrib-type="editor"><name name-style="western"><surname>Wu</surname><given-names initials="Z">Zongfu</given-names></name><address><email>wuzongfu@njau.edu.cn</email></address></contrib></contrib-group><aff id="aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">State Key Laboratory for Diagnosis and Treatment of Severe Zoonotic Infectious Diseases</named-content>
+<named-content content-type="organisation-division">Key Laboratory for Zoonosis Research of the Ministry of Education</named-content>
+<institution>Institute of Zoonosis, and College of Veterinary Medicine</institution>
+<institution>Jilin University</institution>
+<city>Changchun</city>
+<country country="CN">China</country>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://jlu.edu.cn" ext-link-type="uri">jlu.edu.cn</ext-link>
+</aff><pub-date pub-type="epub"><day>18</day><month>11</month><year>2026</year></pub-date><pub-date pub-type="collection"><year>2026</year></pub-date><volume>2026</volume><issue-id pub-id-type="pmc-issue-id">503610</issue-id><elocation-id>4032198</elocation-id><history><date date-type="rev-recd"><day>07</day><month>10</month><year>2026</year></date><date date-type="received"><day>07</day><month>9</month><year>2026</year></date><date date-type="accepted"><day>26</day><month>10</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>18</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>20</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-29 20:05:06.267"><day>29</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">Copyright © 2026 Sining Chen et al. Transboundary and Emerging Diseases published by John Wiley &amp; Sons Ltd.</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="TBED-2026-4032198.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:TBED-2026-4032198.pdf"/><abstract><p>
+<italic toggle="yes">Neospora caninum</italic> (<italic toggle="yes">N. caninum</italic>) is a protozoan parasite associated with bovine and sheep abortion and canine neurological disorders. However, effective treatments and vaccines for controlling neosporosis remain limited. Rhomboid (ROM) serine proteases mediate apicomplexan invasion, but their function in <italic toggle="yes">N. caninum</italic> remains unclear. Here, CRISPR‐Cas9 was used to construct the NcROM6 gene knockout strain (ΔNcROM6), whose phenotypic traits and potential as a live‐attenuated vaccine were evaluated in mouse and sheep models. NcROM6 deficiency markedly impaired in vitro invasion, egress, and intracellular proliferation. All mice infected with 2.5 × 10<sup>7</sup> ΔNcROM6 tachyzoites survived, with tissue parasite burdens reduced by 68.30%–100% and attenuated tissue lesions. Neither residual virulence nor vertical transmission was detected postimmunization with 5 × 10<sup>6</sup> ΔNcROM6 tachyzoites, supporting vaccine biosafety. ∆NcROM6 elicited high titers of specific IgG2c, activated CD4<sup>+</sup> T cells, and induced a mixed Th1/Th2 immune response, encompassing both humoral and cellular immunity. Immunized mice exhibited 100% survival against both acute and chronic <italic toggle="yes">N. caninum</italic> infection, and an 86.12% reduction in brain cyst burden against chronic infection. In sheep, immunization with ∆NcROM6 elicited persistent and significantly elevated levels of cytokines against <italic toggle="yes">N. caninum</italic>, resulting in significantly reduced parasite burdens across multiple tissues, and substantially ameliorated tissue lesions. Collectively, ΔNcROM6 provides reliable and effective protection against <italic toggle="yes">N. caninum</italic> infection in both mouse and sheep models, indicating it as a promising live‐attenuated vaccine candidate for controlling neosporosis in livestock.</p></abstract><kwd-group><title>Keywords</title><kwd id="kwd-0001">immunization</kwd><kwd id="kwd-0002">live-attenuated vaccine</kwd><kwd id="kwd-0003">NcROM6</kwd><kwd id="kwd-0004"><italic toggle="yes">Neospora caninum</italic></kwd><kwd id="kwd-0005">sheep</kwd><kwd id="kwd-0006">Th1/Th2 cytokines</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Jilin Provincial Scientific and Technological Development Program</institution></institution-wrap>
+</funding-source><award-id>20240303078NC</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>National Natural Science Foundation of China</institution><institution-id institution-id-type="doi">10.13039/501100001809</institution-id></institution-wrap>
+</funding-source><award-id>32503071</award-id></award-group></funding-group><counts><fig-count count="7"/><table-count count="0"/><ref-count count="62"/><page-count count="16"/><word-count count="8578"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:19.11.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="tbed4032198-cit-2001">
+<string-name name-style="western">
+<surname>Chen</surname>, <given-names>Sining</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yu</surname>, <given-names>Qile</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Du</surname>, <given-names>Boya</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>Jixia</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zheng</surname>, <given-names>Ming</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>Feixue</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>Xu</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>Zhenzhen</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zheng</surname>, <given-names>Yuan</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gong</surname>, <given-names>Pengtao</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>Nan</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>Xichen</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>Xin</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>Xiaocen</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>Jianhua</given-names>
+</string-name>, 
+<article-title>A Live‐Attenuated ΔNcROM6 Strain Induces Protective Immunity Against <italic toggle="yes">Neospora caninum</italic> Infection in Mice and Sheep</article-title>, 
+<source>Transboundary and Emerging Diseases</source>, <volume>2026</volume>, <elocation-id>4032198</elocation-id>, 16 pages, <year>2026</year>. 
+<pub-id pub-id-type="doi">10.1155/tbed/4032198</pub-id>
+<pub-id pub-id-type="pmcid">PMC13782622</pub-id><pub-id pub-id-type="pmid">43053483</pub-id></mixed-citation>
+</p><fn-group id="tbed4032198-ntgp-0001"><fn id="tbed4032198-note-0001"><p>
+<bold>Academic Editor:</bold> Zongfu Wu</p></fn></fn-group></notes></front><body><sec id="sec-0001"><title>1. Introduction</title><p>
+<italic toggle="yes">Neospora caninum</italic> (<italic toggle="yes">N. caninum</italic>) is an intracellular protozoan parasite that has been implicated in the causation of abortion, stillbirth, and fetal mummification in both cattle and sheep [<xref rid="bib-0001" ref-type="bibr">1</xref>–<xref rid="bib-0003" ref-type="bibr">3</xref>]. Canids serve as the definitive hosts, while a wide range of livestock species act as intermediate hosts [<xref rid="bib-0004" ref-type="bibr">4</xref>]. Although the pathogenesis of neosporosis has been relatively well characterized in bovine, its impact on sheep production has long been underestimated. Seroprevalence data indicate that <italic toggle="yes">N. caninum</italic> infection in sheep exhibits marked geographical variation, with flock‐level seroprevalence rates ranging from 5% to 20% globally and exceeding 30% in grazing areas [<xref rid="bib-0005" ref-type="bibr">5</xref>]. In China, the overall seroprevalence in sheep from Gansu and Tibet is 8.4%, with some farms reporting infection rates as high as 11.3% [<xref rid="bib-0006" ref-type="bibr">6</xref>, <xref rid="bib-0007" ref-type="bibr">7</xref>]. Currently, no effective curative treatment exists for neosporosis. Sulfonamides and clindamycin provide only transient relief of acute symptoms but fail to eliminate latent bradyzoites, often leading to relapse after treatment cessation [<xref rid="bib-0008" ref-type="bibr">8</xref>–<xref rid="bib-0011" ref-type="bibr">11</xref>]. Consequently, there is an urgent need to develop more effective and safer strategies for the prevention of <italic toggle="yes">N. caninum</italic> infection.</p><p>Vaccination is recognized as one of the primary strategies for the prevention and control of parasitosis [<xref rid="bib-0012" ref-type="bibr">12</xref>]. In recent years, substantial progress has been made in the development of various vaccine platforms against <italic toggle="yes">N. caninum</italic>, including inactivated tachyzoites, recombinant proteins, DNA vaccines, cocktail vaccines, nanoparticle‐based vaccines, and live‐attenuated vaccines [<xref rid="bib-0013" ref-type="bibr">13</xref>–<xref rid="bib-0019" ref-type="bibr">19</xref>]. However, the development of vaccines against parasitosis has been severely hampered by the complex life cycles of the pathogens, antigenic diversity, and sophisticated immune evasion mechanisms [<xref rid="bib-0020" ref-type="bibr">20</xref>, <xref rid="bib-0021" ref-type="bibr">21</xref>]. Among the candidate vaccines, live‐attenuated vaccines have been regarded as the most promising owing to their superior ability to mimic natural infection and induce robust protective immunity [<xref rid="bib-0022" ref-type="bibr">22</xref>, <xref rid="bib-0023" ref-type="bibr">23</xref>]. The development of live‐attenuated vaccines against <italic toggle="yes">N. caninum</italic> has been greatly facilitated by CRISPR‐Cas9 technology [<xref rid="bib-0024" ref-type="bibr">24</xref>]. Candidate vaccines targeting genes including dense granular protein 2 (GRA2), GRA7, rhoptry protein 40 (ROP40), c‐Myc regulatory protein (MYR1), and pumilio and FBF (PUF) have been shown to confer excellent protective efficacy in mouse acute infection models [<xref rid="bib-0025" ref-type="bibr">25</xref>–<xref rid="bib-0028" ref-type="bibr">28</xref>]. However, their protective effects against chronic infection and in large animal models have not been sufficiently evaluated. Therefore, the development of safe and effective live‐attenuated vaccines remains a key research priority.</p><p>Rhomboid (ROM) proteases are highly conserved intramembrane serine proteases that cleave substrates within the lipid bilayer. They play critical roles in signal transduction, mitochondrial maintenance, and bacterial protein transport [<xref rid="bib-0029" ref-type="bibr">29</xref>]. In apicomplexan parasites including <italic toggle="yes">Plasmodium falciparum</italic> (<italic toggle="yes">P. falciparum</italic>) and <italic toggle="yes">Toxoplasma gondii</italic> (<italic toggle="yes">T. gondii</italic>), the ROM family has been implicated in multiple processes, including the cleavage of adhesion, vesicle secretion, and modification of the parasitophorous vacuoles (PVs) [<xref rid="bib-0030" ref-type="bibr">30</xref>–<xref rid="bib-0032" ref-type="bibr">32</xref>]. Furthermore, accumulating evidence indicates that <italic toggle="yes">T. gondii</italic> ROM proteins represent promising protective antigens [<xref rid="bib-0033" ref-type="bibr">33</xref>]. Immunization with DNA vaccines encoding ROM1, ROM4, and ROM5, either individually or in combination, has been shown to elicit robust immune responses, prolong host survival, and reduce the cerebral cyst burden in the mouse model [<xref rid="bib-0034" ref-type="bibr">34</xref>–<xref rid="bib-0036" ref-type="bibr">36</xref>]. Although ROMs have been extensively studied in <italic toggle="yes">T. gondii</italic>, studies on ROMs in <italic toggle="yes">N. caninum</italic> remain scarce. Sequence alignment revealed that NcROM6 was highly homologous to TgROM4, a protein that plays a critical role in the parasite invasion of host cells, suggesting that the biological function and vaccine potential of NcROM6 require further exploration.</p><p>In this study, we generated the NcROM6 knockout strain (∆NcROM6) and the complemented strain (i∆NcROM6) to investigate the role of NcROM6 in the invasion, proliferation, egress, and virulence of <italic toggle="yes">N. caninum</italic> using CRISPR‐Cas9 technology. We further evaluated the safety of ∆NcROM6 as a live‐attenuated vaccine and assessed its protective efficacy in mouse and sheep models of <italic toggle="yes">N. caninum</italic> infection.</p></sec><sec id="sec-0002"><title>2. Materials and Methods</title><sec id="sec-0003"><title>2.1. Mice, Sheep, and Parasites</title><p>Female C57BL/6 mice aged 6–8 weeks were purchased from Liaoning Changsheng Biotechnology Co., Ltd. and housed at the Laboratory Animal Center of Jilin University. All experimental procedures were approved by the Animal Welfare and Ethics Committee of Jilin University (IACUC Approval Number SY202407010). All mice were acclimated to the experimental environment for 1 week before the start of all experiments. After acclimation, all mice were randomly assigned to the respective experimental groups. During the experimental period, the mice were monitored twice daily at 12 h intervals for clinical signs and the overall welfare status. According to predefined humane endpoint criteria, mice exhibiting severe clinical signs, including an inability to eat or drink, were immediately humanely euthanized. At the end of the experimental period, all surviving mice were also humanely euthanized. For euthanasia, mice were first anesthetized with sodium pentobarbital (30 mg/kg, intraperitoneally [i.p.]), and euthanasia was performed by cervical dislocation under deep anesthesia. Tissue samples were subsequently collected.</p><p>Healthy female sheep (aged 3–4 months and weighing 18–20 kg) were purchased from a sheep farm in Changchun, China. Prior to the experiment, all sheep were confirmed negative for brucellosis using a test strip and negative for <italic toggle="yes">N. caninum</italic> infection by an enzyme‐linked immunosorbent assay (ELISA). All experimental procedures were approved by the Animal Welfare and Ethics Committee of Jilin University (IACUC Approval Number DY202607048). The sheep were maintained on a standard diet and allowed a 2‐week acclimatization period before experimentation. After acclimation, all sheep were randomly assigned to the respective experimental groups. During the experimental period, sheep were regularly monitored for general health status and clinical abnormalities. In accordance with the approved animal welfare protocol, sheep that became unable to eat or drink were considered to have reached the humane endpoint and were immediately humanely euthanized. At the end of the experimental period, all surviving sheep were sedated with xylazine (0.4 mg/kg, intramuscularly [i.m.]) and then humanely euthanized by intravenous administration of an overdose of sodium pentobarbital (100 mg/kg) via the jugular vein. Samples were subsequently collected for analysis.</p><p>The wild‐type <italic toggle="yes">N. caninum</italic> strain (Nc‐1) (preserved in our laboratory), the ΔNcROM6 strain (constructed in this study), and the complemented strain (iΔNcROM6) strain (constructed in this study) used in this study were propagated in human foreskin fibroblasts (HFFs) (preserved in our laboratory) and cultured in Dulbecco’s Modified Eagle Medium (DMEM) or RPMI‐1640 medium (Biological Industries, C3010−0500) supplemented with 10% fetal bovine serum (FBS) (Biological Industries, 04–001–1ACS). <italic toggle="yes">N. caninum</italic> tachyzoites were purified using a method adapted from Chang et al. [<xref rid="bib-0037" ref-type="bibr">37</xref>]. Tachyzoites were harvested upon reaching ~80% parasite egress from host cells. The suspension was centrifuged at 1000 × g for 10 min, and the supernatant was discarded. The pellet was resuspended in 1 mL of phosphate‐buffered saline (PBS) (Biological Industries, C3580−0500). The resuspension was gently overlaid onto a preformed 40% Percoll (Solarbio, P8370) gradient (v/v) and centrifuged at 1500 × <italic toggle="yes">g</italic> for 30 min. After removal of the supernatant, the pellet was washed with 5 mL of PBS and centrifuged at 1000 × <italic toggle="yes">g</italic> for 5 min. Purified tachyzoites were then enumerated and used in subsequent assays.</p></sec><sec id="sec-0004"><title>2.2. Generation of ROM6 Knockout and Complemented Strains</title><p>To construct the NcROM6 knockout strain and the corresponding complementation strain, we first designed gRNA sequences targeting NcROM6 and NcUPRT using the online tool (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://grna.ctegd.uga.edu/" ext-link-type="uri">http://grna.ctegd.uga.edu/</ext-link>) and selected sequences with high composite scores. The CRISPR plasmids pSAG1:Cas9‐U6:sgROM6 and pSAG1:Cas9‐U6:sgUPRT, which correspond to the two target genes, were constructed with the Q5 Site‐Directed Mutagenesis Kit (New England Biolabs, E0552S). For the knockout construct, SnapGene software was used to design primers (all primers are listed in Supporting Information <xref rid="sec-0034" ref-type="sec">1</xref>: Table <xref rid="sec-0034" ref-type="sec">S1</xref>). The 40‐bp sequences flanking the Cas9 cleavage site of NcROM6 were used as short homology arms, and the DHFR fragment was amplified from the pNc‐DHFR plasmid. For the complementation construct, primers were designed in the same way, with the 40‐bp sequences flanking the Cas9 cleavage site of NcUPRT as short homology arms, and the ROM6‐HA fragment was amplified from the pUC19‐ROM6‐HA plasmid. In the electroporation step, the amplified homologous recombination fragment (DHFR) and the CRISPR plasmid pSAG1:Cas9‐U6:sgROM6 were coelectroporated into the Nc‐1 strain. Stable‐resistant monoclonal lines were selected by treating with 1 μM pyrimethamine (Sigma, PHR3231). For the complementation experiment, the amplified ROM6‐HA fragment and the CRISPR plasmid pSAG1:Cas9‐U6:sgUPRT were coelectroporated into the ∆NcROM6 strain, and stable clones were selected with 10 μM FUDR (MCE, HY‐B0097). For both the knockout and complementation strains, we verified the correct integration of the respective cassettes by the polymerase chain reaction (PCR). In addition, we confirmed the expression of the ROM6 protein in both strains through Western blotting analysis.</p></sec><sec id="sec-0005"><title>2.3. Western Blotting</title><p>Purified parasites were lysed using RIPA Lysis Buffer (Beyotime, P0013B) with PMSF (Beyotime, ST506). The lysates were separated by 10% SDS–PAGE and then transferred onto PVDF membranes. Subsequently, the membranes were blocked with 5% nonfat milk for 2 h at room temperature and incubated with primary antibodies for at least 12 h at 4°C. The primary antibodies used in this study included rabbit anti‐NcROM6 polyclonal antibody (preserved in our laboratory, 1:100), mouse anti‐Ncactin polyclonal antibody (preserved in our laboratory, 1:100), and rabbit anti‐HA antibody (MCE, HY‐P80948B, 1:500). After three washes with TBS containing 0.05% Tween‐20 (TBST) (Servicebio, 225,650), the membranes were incubated with horseradish peroxidase (HRP)‐conjugated goat anti‐mouse IgG or HRP‐conjugated goat antirabbit IgG (Proteintech, SA00001−2; 1:5,000). Following three additional washes with TBST, signals were visualized using a chemiluminescence‐based Western blot detection system (Clinx Science Instruments, Shanghai, China).</p></sec><sec id="sec-0006"><title>2.4. Immunofluorescence Assay</title><p>HFF cells were cultured on coverslips in 12‐well plates. Each well was inoculated with 3 × 10<sup>5</sup> tachyzoites and incubated at 37°C with 5% CO<sub>2</sub> for 24 h. The cells were then fixed with 4% paraformaldehyde for 15 min at room temperature and permeabilized with 0.25% Triton X‐100 for 10 min. Subsequently, the samples were blocked with 3% bovine serum albumin (BSA) for 1 h at room temperature and incubated with primary antibodies overnight at 4°C. The primary antibodies used in this study included rabbit anti‐NcROM6 polyclonal antibody (preserved in our laboratory, 1:100) and mouse anti‐NcSAG1 polyclonal antibody (preserved in our laboratory, 1:100). After three washes with PBST, the cells were incubated with Alexa Fluor 488‐conjugated antirabbit secondary antibody and Alexa Fluor 594‐conjugated antimouse secondary antibody (Proteintech, SA00013−2; 1:200) for 1 h at room temperature. Nuclei were counterstained with DAPI, and images were acquired using a laser scanning confocal FV3000 microscope (Olympus, Tokyo, Japan).</p></sec><sec id="sec-0007"><title>2.5. Phenotypic Analysis</title><p>For plaque assays, 100 tachyzoites of Nc‐1, ∆NcROM6, and i∆NcROM6 strains were seeded onto HFF monolayers in 6‐well plates and incubated for 7 days. After 7 days, the medium was discarded and rinsed three times with PBS. The cells were fixed with methanol for 20 min, then stained with 0.1% crystal violet for 10 min, and finally rinsed with deionized water at room temperature. The culture plates were scanned, the number of plaques was counted, and plaque area was calculated using ImageJ software.</p><p>For proliferation efficiency assays, 3 × 10<sup>5</sup> tachyzoites of each strain were seeded onto HFF monolayers in 12‐well plates. After incubation for 30 min to 1 h, the cells were washed three times with PBS to eliminate noninvaded tachyzoites. At 24 h postinfection, cells were stained with Giemsa stain (Zhuhai Baso Biotechnology Co., Ltd., BA4034) according to the manufacturer’s instructions, and the number of tachyzoites within at least 100 PVs was recorded under a microscope.</p><p>For invasion efficiency assays, 5 × 10<sup>5</sup> tachyzoites of each strain were seeded onto HFF monolayers in 12‐well plates. After 30 min of incubation, the medium was removed, and the monolayers were washed three times with PBS to eliminate noninvaded tachyzoites. Following an additional 24 h of incubation, the cell monolayers were subjected to Giemsa staining. The invasion efficiency was determined by calculating the ratio of PVs to host cells per microscopic field based on counts of at least 100 PVs and their corresponding host cells per slide.</p><p>For egress assays, 3 × 10<sup>5</sup> tachyzoites of each strain were seeded onto HFF monolayers in 12‐well plates. After 1 h of incubation, the medium was removed, and the monolayers were washed three times with PBS to eliminate noninvaded tachyzoites. At 24 h postinfection, cells were treated with 8 µM calcium ionophore A23187 (Abcam, ab120287) for 3 min to induce tachyzoite egress, followed by Giemsa staining. The percentage of egressed PVs was determined by examining at least 100 PVs per slide under a microscope.</p></sec><sec id="sec-0008"><title>2.6. Virulence Assays in Mice</title><p>C57BL/6 mice (<italic toggle="yes">n</italic> = 10 per group) were i.p. inoculated with 2.5 × 10<sup>7</sup> tachyzoites of the Nc‐1, ΔNcROM6, or iΔNcROM6 strain, respectively, while PBS‐treated mice served as the negative control. Following infection, mice were monitored twice daily at 12 h intervals for clinical signs, including hunching, piloerection, sunken eyes, ptosis, worm‐seeking behavior, latency of movement, ataxia, impaired touch reflexes, deficient evacuation, and lying on the belly. Clinical scores ranged from 0 to 10, corresponding to the absence of clinical signs and the presence of all listed signs, respectively. During the 30‐day observation period, clinical scores and the survival status were recorded. Mice reaching the predefined humane endpoint were humanely euthanized in accordance with the animal welfare procedures described above. At the end of the observation period, all surviving mice were euthanized, as described above [<xref rid="bib-0028" ref-type="bibr">28</xref>].</p><p>To evaluate the parasite burden and histopathological changes, C57BL/6 mice (<italic toggle="yes">n</italic> = 7 per group) were injected i.p. with tachyzoites as mentioned above. Mice were euthanized at 5 days postinfection (dpi) [<xref rid="bib-0038" ref-type="bibr">38</xref>]. The heart, liver, spleen, lung, kidney, and brain tissues were collected from mice to extract genomic DNA using a tissue &amp; cell genome extraction kit (Tiangen, DP304−03). Parasite burden was determined by quantitative real‐time PCR (qPCR) with <italic toggle="yes">Nc5</italic> gene‐specific primers [<xref rid="bib-0038" ref-type="bibr">38</xref>]. Meanwhile, these tissues were fixed in 10% formalin, then processed for paraffin sectioning, and stained with hematoxylin and eosin (H&amp;E) as previously described [<xref rid="bib-0039" ref-type="bibr">39</xref>].</p></sec><sec id="sec-0009"><title>2.7. Immunological Condition Screening</title><p>To determine the optimal immunization regimen, C57BL/6 mice were infected i.p. with 5 × 10<sup>6</sup>, 1 × 10<sup>7</sup>, 1.5 × 10<sup>7</sup>, 2 × 10<sup>7</sup>, or 2.5 × 10<sup>7</sup> tachyzoites of the Nc‐1 strain or the ΔNcROM6 strain (<italic toggle="yes">n</italic> = 5 per group). Blood samples were collected from the orbital sinus on 0, 10, 20, 30, 40, and 50 dpi to measure serum IgG levels.</p></sec><sec id="sec-0010"><title>2.8. Safety Assessment</title><p>To investigate whether the ΔNcROM6 vaccine strain can establish persistent colonization in mice, C57BL/6 mice were divided into two groups (<italic toggle="yes">n</italic> = 6 per group) and i.p. injected with 5 × 10<sup>6</sup> tachyzoites of either the Nc‐1 strain or the ΔNcROM6 strain. All mice were monitored daily for 40 days for clinical signs and tissue parasite burdens.</p><p>To evaluate the vertical transmission risk of the ΔNcROM6 strain, parasite burdens in the brains of neonatal pups were examined. Six‐week‐old female C57BL/6 mice (<italic toggle="yes">n</italic> = 10 per group) were inoculated with 5 × 10<sup>6</sup> tachyzoites of Nc‐1 or ΔNcROM6. At 20 days postimmunization, females were mated with males at a ratio of 2:1, and pregnancy was confirmed by the detection of vaginal plugs. Six pregnant females per group were randomly selected and housed individually, with daily health monitoring until delivery. Following parturition, the brain parasite burden was assessed in all neonatal pups.</p></sec><sec id="sec-0011"><title>2.9. Detection of <italic toggle="yes">N. caninum</italic>‐Specific IgG Antibodies After Vaccination of C57BL/6 Mice</title><p>Nc‐1 tachyzoites were subjected to ultrasonic fragmentation to obtain the soluble antigens (TSA). A 96‐well ELISA plate was coated with 10 µg/mL TSA overnight at 4°C, followed by washing three times with PBS containing 0.05% Tween‐20 (PBST). Subsequently, the plate was blocked with 3% BSA, followed by a single wash step after discarding the blocking solution. The collected serum samples were diluted at a ratio of 1:1 and incubated at 37°C for 1 h. After washing six times with PBST, HRP‐conjugated goat antimouse IgG, IgG1, and IgG2c secondary antibodies (Proteintech, SA00012−4) were incubated at 37°C for 1 h. Finally, color development and reaction termination were used by 100 μL TMB chromogenic solution and 2 M H<sub>2</sub>SO<sub>4</sub> stop solution (Solarbio, C1058), respectively. The optical density (OD) value was measured at a wavelength of 450 nm.</p></sec><sec id="sec-0012"><title>2.10. Immunization Protocol</title><p>On day 0 of immunization, C57BL/6 mice (<italic toggle="yes">n</italic> = 10 per group) were injected i.p. with 5 × 10<sup>6</sup> ΔNcROM6 tachyzoites (the immunized group) and 100 μL of PBS (the nonimmunized group), respectively. On 40 days postimmunization, mice were i.p. challenged with different doses of Nc‐1 tachyzoites: 2.5 × 10<sup>7</sup> tachyzoites to evaluate protection against acute infection and 5 × 10<sup>6</sup> tachyzoites to evaluate protection against chronic infection. Following infection, mice were monitored twice daily (once every 12 h) for clinical signs, including changes in activity, behavior, and general health status. Mice that became unable to eat or drink were immediately humanely euthanized, while surviving animals were euthanized at the designated sampling time points by cervical dislocation under deep anesthesia induced with pentobarbital sodium. After challenge, acute infection was monitored for 30 days and chronic infection for 60 days, during which clinical symptoms, mortality, and survival were recorded [<xref rid="bib-0028" ref-type="bibr">28</xref>]. In both the acute and chronic infection models, mice were euthanized at 7 days (for acute infection) and 60 days (for chronic infection) postchallenge, respectively. In the acute infection model, serum samples were collected to determine cytokine levels, <italic toggle="yes">N. caninum</italic>‐specific total IgG, and the IgG1 and IgG2c antibody isotypes by ELISA (<italic toggle="yes">n</italic> = 8 per group). Tissue samples (heart, liver, spleen, lung, kidney, and brain) were collected, and genomic DNA was extracted using a Tissue and Cell Genomic DNA Extraction Kit. The parasite burden in these tissues was quantified by qPCR targeting the <italic toggle="yes">Nc5</italic> gene using gene‐specific primers (<italic toggle="yes">n</italic> = 7 per group). In the chronic infection model, serum cytokine levels were measured by ELISA (<italic toggle="yes">n</italic> = 8 per group), whereas <italic toggle="yes">N. caninum</italic>‐specific total IgG and the IgG1 and IgG2c antibody isotypes were determined by ELISA using serum samples from five mice per group (<italic toggle="yes">n</italic> = 5 per group). The number of brain cysts was determined in surviving mice from the chronic infection model (<italic toggle="yes">n</italic> = 6 per group) [<xref rid="bib-0040" ref-type="bibr">40</xref>].</p></sec><sec id="sec-0013"><title>2.11. Serum Cytokine Detection</title><p>ELISA kits (Thermo Fisher Scientific, 88–7314−88) were used to detect the expression levels of serum cytokines interferon‐γ (IFN‐γ), interleukin‐12p70 (IL‐12p70), interleukin‐4 (IL‐4), and interleukin‐10 (IL‐10). All procedures were performed according to the manufacturer’s protocols.</p></sec><sec id="sec-0014"><title>2.12. Detection of Cytokine Production in Splenocytes</title><p>Spleens were collected from mice 40 days after immunization to evaluate cytokine production, with age‐matched naïve mice serving as controls (<italic toggle="yes">n</italic> = 5 per group). The spleens were mechanically dissociated through a 70 μm cell strainer, and erythrocytes were lysed using an RBC lysis buffer (Solarbio, F8180) for 5–10 min. Isolated splenocytes were resuspended in RPMI 1640 containing 10% FBS, seeded in 24‐well plates, and stimulated with 10 μg/mL TSA of the <italic toggle="yes">N. caninum</italic> strain. Supernatants were collected at 72 h for IL‐4 and IL‐10 measurement and at 96 h for IL‐12p70 and IFN‐γ detection [<xref rid="bib-0041" ref-type="bibr">41</xref>].</p></sec><sec id="sec-0015"><title>2.13. Analysis of Splenic Lymphocytes by Flow Cytometry</title><p>Splenocytes were prepared as above (<italic toggle="yes">n</italic> = 5 per group), washed twice with PBS, and resuspended in PBS to a density of 1 × 10<sup>7</sup> cells/mL. A 100 μL aliquot of the cell suspension was transferred to a flow cytometry tube and stained with Fixable Viability Dye eFluor 780 (Thermo Fisher Scientific, 65–0865−14, 1:1000) at 4°C for 30 min in the dark to exclude dead cells. After washing with PBS, cells were incubated with the anti‐CD16/32 antibody (Beyotime, AC1321, 1:200) at 4°C for 10 min to block Fc receptors. The cells were then stained with a cocktail of fluorochrome‐conjugated antibodies consisting of PE‐CD3, FITC‐CD4, and PE/Cyanine7‐CD8 (Elabscience, E‐AB‐F1013D), gently vortexed, and incubated at 4°C for 30 min in the dark. After washing with PBS, the cells were resuspended in 200 μL flow cytometry buffer, and the proportions of CD4<sup>+</sup> and CD8<sup>+</sup> T cells in the CD3<sup>+</sup> T cell population were analyzed by flow cytometry (LongCyte, Beijing, China).</p></sec><sec id="sec-0016"><title>2.14. Assessment of Protective Immunity in Sheep</title><p>Healthy sheep were randomly assigned into three groups (<italic toggle="yes">n</italic> = 3 per group): an immunized group, a nonimmunized group, and a blank control group. Sheep in the immunized group were injected intravenously (i.v.) with 1 × 10<sup>8</sup> ΔNcROM6 tachyzoites diluted in 1 mL of PBS, while the nonimmunized group received an equivalent volume of sterile PBS. The blank group received no treatment throughout the entire experiment. On day 40 postimmunization, both the immunized and nonimmunized groups were injected i.v. with 1 × 10<sup>9</sup> Nc‐1 tachyzoites. Clinical signs in sheep were monitored continuously for 40 days after Nc‐1 infection, including water intake, feed intake, body temperature, and mental status. Serum samples were collected from all animals on days 0, 10, 20, 30, and 40 postchallenge to detect IFN‐γ, IL‐12, IL‐4, and IL‐10 levels by ELISA Kits (mlbio, ml603182). On day 40 post‐Nc‐1 infection, all surviving sheep were sedated with xylazine (0.4 mg/kg, i.m.) and then humanely euthanized by intravenous administration of an overdose of pentobarbital sodium (100 mg/kg) through the jugular vein. Tissue samples from the heart, liver, spleen, lung, kidney, and brain were subsequently collected for qPCR quantification of the parasite burden and histopathological examination by H&amp;E staining.</p></sec><sec id="sec-0017"><title>2.15. Statistical Analysis</title><p>For all experiments, the individual animal was considered as the experimental unit. Data were analyzed by GraphPad Prism version 8 (GraphPad, USA). The results were expressed as the mean ± SD. An unpaired <italic toggle="yes">t</italic>‐test was applied for comparisons between two groups. One‐way or two‐way analysis of variance (ANOVA) was used to analyze differences among groups, as appropriate. Survival curves were generated using the Kaplan–Meier method and compared using the Mantel–Cox log‐rank test. A <italic toggle="yes">p</italic>‐value &lt; 0.05 was considered statistically significant.  <sup>∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.05,  <sup>∗∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.01,  <sup>∗∗∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.001, and  <sup>∗∗∗∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.0001 were considered statistically significant.</p></sec></sec><sec id="sec-0018"><title>3. Results</title><sec id="sec-0019"><title>3.1. NcROM6 Regulated Growth, Invasion, Replication, and Egression of <italic toggle="yes">N. caninum</italic>.</title><p>Bioinformatics analysis revealed that the ROM6 gene of <italic toggle="yes">N. caninum</italic> (ToxoDB ID: NCLIV_037760) is 1941 bp in length and encodes a 647‐amino‐acid transmembrane protein with seven transmembrane domains (Supporting Information <xref rid="sec-0034" ref-type="sec">2</xref>: Figure <xref rid="sec-0034" ref-type="sec">S1</xref>a). Total protein was extracted from <italic toggle="yes">N. caninum</italic> tachyzoites and then analyzed by Western blotting using a polyclonal anti‐NcROM6 antibody to detect NcROM6 (Supporting Information <xref rid="sec-0034" ref-type="sec">2</xref>: Figure <xref rid="sec-0034" ref-type="sec">S1</xref>b). IFA results showed that this protein localized to the plasma membrane and the interior of the parasite in both intracellular and extracellular stages (Supporting Information <xref rid="sec-0034" ref-type="sec">2</xref>: Figure <xref rid="sec-0034" ref-type="sec">S1</xref>c).</p><p>The ∆NcROM6 and i∆NcROM6 strains were generated using the CRISPR‐Cas9 system (Figure <xref rid="fig-0001" ref-type="fig">1</xref>a,b; Supporting Information <xref rid="sec-0034" ref-type="sec">2</xref>: Figure <xref rid="sec-0034" ref-type="sec">S1</xref>d,e). Western blotting and IFA confirmed the absence of NcROM6 expression in ∆NcROM6 tachyzoites, whereas the expression was restored in the i∆NcROM6 strain (Figure <xref rid="fig-0001" ref-type="fig">1</xref>c,d). Subsequently, the phenotypic changes of the ∆NcROM6 strain were evaluated by replication, invasion, egress, and plaque assays. The results showed that, compared with the Nc‐1 strain, the ΔNcROM6 strain exhibited significantly decreased replication (63.20%, <italic toggle="yes">p</italic>  &lt; 0.0001), invasion (71.95%, <italic toggle="yes">p</italic>  &lt; 0.0001), egress (71.17%, <italic toggle="yes">p</italic>  &lt; 0.0001), and plaque area (78.38%, <italic toggle="yes">p</italic>  &lt; 0.0001). In contrast, the iΔNcROM6 strain showed restored wild‐type phenotypes in all assays, with no significant differences from the Nc‐1 strain (Figure <xref rid="fig-0001" ref-type="fig">1e–h</xref>). Overall, these results indicate that NcROM6 played a crucial role in regulating the invasion, replication, egress, and growth of <italic toggle="yes">N. caninum</italic>.</p><fig position="float" fig-type="Figure" id="fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Construction and phenotypic analysis of ∆NcROM6 and i∆NcROM6 Strains. (a) Strategy for the construction of the nc‐pSAG1‐Cas9:U6‐SgROM6 plasmid expressing Cas9 and a sgRNA in <italic toggle="yes">N. caninum</italic>. Cas9 was expressed from the SAG1 promoter, and the sgRNA was expressed from the NcU6 promoter. (b) Schematic illustration of genetic complementation for ∆NcROM6 parasites. Schematic diagram showing the replacement of the NcUPRT coding region with the Nctublin promoter‐driven NcROM6 cassette. (c) NcROM6 expression was detected by Western blotting with anti‐NcROM6 antibodies in Nc‐1, ∆NcROM6, and iΔNcROM6. <italic toggle="yes">N. caninum</italic> actin was used as the control. (d) The localization and expression of NcROM6 (green) in both Nc‐1, ∆NcROM6, and i∆NcROM6 strains were determined by IFA analysis. The nuclear DNA was stained with DAPI (blue). Scale bar, 5 μm. (e–h) Replication, invasion, egress rates, and growth of ∆NcROM6 strain. Data are expressed as the mean ± SD from three independent experiments ( <sup>∗∗∗∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.0001, ns represents no significant differences).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="TBED-2026-4032198-g004.webp"/></fig></sec><sec id="sec-0020"><title>3.2. NcROM6 is Essential for the Virulence of <italic toggle="yes">N. caninum</italic> in Mice</title><p>To investigate whether NcROM6 contributes to the virulence of <italic toggle="yes">N. caninum</italic>, mice were infected with tachyzoites of the ΔNcROM6, iΔNcROM6, or Nc‐1 strain, and clinical signs were continuously monitored for 30 days after infection. Mice infected with either the Nc‐1 or iΔNcROM6 strain developed severe clinical signs, whereas none of the mice infected with ΔNcROM6 showed apparent clinical abnormalities (Supporting Information <xref rid="sec-0034" ref-type="sec">2</xref>: Figure <xref rid="sec-0034" ref-type="sec">S1</xref>f). Mice infected with the Nc‐1 or iΔNcROM6 strain exhibited 100% mortality, whereas those infected with the ΔNcROM6 strain exhibited 100% survival (Figure <xref rid="fig-0002" ref-type="fig">2</xref>a). Compared with the Nc‐1 strain, mice infected with the ∆NcROM6 strain exhibited significantly reduced parasite burdens in the hearts (91.31%, <italic toggle="yes">p</italic>  &lt; 0.0001), livers (79.97%, <italic toggle="yes">p</italic>  &lt; 0.0001), spleens (89.53%, <italic toggle="yes">p</italic>  &lt; 0.0001), lungs (100%, <italic toggle="yes">p</italic>  &lt; 0.0001), kidneys (68.30%, <italic toggle="yes">p</italic>  &lt; 0.0001), and brains (84.44%, <italic toggle="yes">p</italic>  &lt; 0.0001), while mice infected with the iΔNcROM6 strain exhibited increased parasite burdens that returned to the levels observed in the Nc‐1 strain (Figure <xref rid="fig-0002" ref-type="fig">2b–g</xref>).</p><fig position="float" fig-type="Figure" id="fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>NcROM6 deficiency impaired the virulence of <italic toggle="yes">N. caninum</italic>. (a) Mice (<italic toggle="yes">n</italic> = 10) were infected with a lethal dose (2.5 × 10<sup>7</sup>) of tachyzoites of ∆NcROM6, Nc‐1 and iΔNcROM6 strains, respectively. The survival rates of mice were recorded for 30 days. (b–g) At 5 dpi, the heart, liver, spleen, lung, kidney, and brain were collected, and the parasite burdens in these tissues were determined by qPCR (<italic toggle="yes">n</italic> = 7). (h) Microscopic examination of histopathological changes in mouse tissues. The red star indicated significant pathological changes. Data are expressed as the mean ± SD from three independent experiments ( <sup>∗∗∗∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.0001, ns represents no significant differences).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="TBED-2026-4032198-g005.webp"/></fig><p>Histopathological examination revealed severe tissue damage in mice infected with the Nc‐1 and iΔNcROM6 strains, with comparable injury severity between the two groups (Figure <xref rid="fig-0002" ref-type="fig">2</xref>h). Specifically, the hearts of mice infected with the Nc‐1 and iΔNcROM6 strains showed extensive collagen proliferation; the livers exhibited marked steatosis and abundant inflammatory cell infiltration; the spleens displayed disorganized architecture with diffuse cellular proliferation; the lungs presented interstitial fibrosis and alveolar wall thickening; the kidneys showed severe glomerular fibrosis and hyaline degeneration; and the brains exhibited widespread neuronal necrosis and liquefaction. In contrast, all these pathological changes were alleviated in the ΔNcROM6‐infected mice compared with those in the Nc‐1‐ and iΔNcROM6‐infected mice. Collectively, these results demonstrate that NcROM6 serves as a critical virulence factor and that infection with the ∆NcROM6 strain caused no obvious clinical manifestations and conferred 100% survival in mice.</p></sec><sec id="sec-0021"><title>3.3. Immunizing With ΔNcROM6 Strain Induced Strong Immune Response in Mice</title><p>To determine the optimal immunization dose and timing, C57BL/6 mice were i.p. inoculated with graded doses (5 × 10<sup>6</sup>, 1 × 10<sup>7</sup>, 1.5 × 10<sup>7</sup>, 2 × 10<sup>7</sup>, or 2.5 × 10<sup>7</sup> tachyzoites) of the Nc‐1 or ∆NcROM6 strain, and serum samples were collected at 0, 10, 20, 30, 40, and 50 dpi. Serum IgG levels increased progressively in all infected mice up to 40 dpi (Figure <xref rid="fig-0003" ref-type="fig">3</xref>a). However, decreased IgG levels were observed in the higher dose groups at 50 dpi (e.g., 2 × 10<sup>7</sup> ΔNcROM6, 2.5 × 10<sup>7</sup> ΔNcROM6, and 1.5 × 10<sup>7</sup> Nc‐1 tachyzoites) (Figure <xref rid="fig-0003" ref-type="fig">3</xref>a). Importantly, mice infected with different doses of ∆NcROM6 (5 × 10<sup>6</sup>–2.5 × 10<sup>7</sup>) exhibited high levels of <italic toggle="yes">N. caninum</italic>‐specific IgG at 40 dpi, comparable to those observed in the Nc‐1 group (Figure <xref rid="fig-0003" ref-type="fig">3</xref>b). Therefore, a dose of 5 × 10<sup>6</sup> ΔNcROM6 and an immunization period of 40 days were determined to be the optimal immunization regimen for subsequent experiments.</p><fig-group position="float" id="fig-0003" content-type="Figure" orientation="portrait"><label>Figure 3</label><caption><p>Secretion of antibodies and cytokines in ΔNcROM6 strain‐immunized mice. (a, b) Mice were injected with different doses of 5 × 10<sup>6</sup>, 1 × 10<sup>7</sup>, 1.5 × 10<sup>7</sup>, 2 × 10<sup>7</sup>, and 2.5 × 10<sup>7</sup> Nc‐1 or ΔNcROM6 tachyzoites. Blood was collected from the orbital sinus on days 10, 20, 30, 40, and 50 postinfection, and total IgG levels in serum were determined by ELISA (<italic toggle="yes">n</italic> = 5). (c, d) Cytokine and IgG levels in serum from immunized and nonimmunized mice at 40 days postimmunization were measured by ELISA (<italic toggle="yes">n</italic> = 5). (e, f, h, i) Percentage of CD3<sup>+</sup>CD8<sup>+</sup>T cells and CD3<sup>+</sup>CD4<sup>+</sup>T cells detected with FCM (<italic toggle="yes">n</italic> = 5). (g) Splenocytes cultured in vitro were stimulated with 10 μg/mL Nc‐1 soluble antigen. Levels of IFN‐γ, IL‐12p70, IL‐4, and IL‐10 in splenocyte culture supernatants were measured by ELISA (<italic toggle="yes">n</italic> = 5). Serum samples were derived from unvaccinated mice as the negative control. Data are expressed as the mean ± SD from three independent experiments ( <sup>∗∗∗∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.0001, ns represents no significant differences).</p></caption><fig position="anchor" fig-type="Figure" id="figpt-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="TBED-2026-4032198-g007.webp"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0002" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="TBED-2026-4032198-g006.webp"/></fig></fig-group><p>Mice were immunized with 5 × 10<sup>6</sup> ΔNcROM6 tachyzoites and monitored for 40 days. No clinical signs or tissue parasites were detected in the immunized group, whereas obvious parasite colonization was observed in the tissues of Nc‐1‐infected mice (Supporting Information <xref rid="sec-0034" ref-type="sec">2</xref>: Figure <xref rid="sec-0034" ref-type="sec">S2</xref>a–f), indicating the absence of persistent colonization. Similarly, no parasites were detected in pups from the ΔNcROM6‐immunized group, whereas Nc‐1 infection resulted in stillbirth or cerebral infection in pups (Supporting Information <xref rid="sec-0034" ref-type="sec">2</xref>: Figure <xref rid="sec-0034" ref-type="sec">S2</xref>g). These data support the safety of the ΔNcROM6 strain.</p><p>Subsequently, serum antibody and cytokine levels were measured in C57BL/6 mice at 40 days postimmunization. Compared with the nonimmunized group, the immunized group exhibited significantly increased levels of total IgG (80.42%, <italic toggle="yes">p</italic>  &lt; 0.0001), as well as IgG1 (86.25%, <italic toggle="yes">p</italic>  &lt; 0.0001) and IgG2c (104.06%, <italic toggle="yes">p</italic>  &lt; 0.0001) subclasses (Figure <xref rid="fig-0003" ref-type="fig">3</xref>c). Furthermore, increased production of IL‐12p70 (88.12%, <italic toggle="yes">p</italic>  &lt; 0.0001), IFN‐γ (83.71%, <italic toggle="yes">p</italic>  &lt; 0.0001), and IL‐10 (58.75%, <italic toggle="yes">p</italic>  &lt; 0.0001) was observed, whereas IL‐4 levels were not significantly altered in the immunized group (Figure <xref rid="fig-0003" ref-type="fig">3</xref>d). To evaluate immune memory, splenocytes were collected, and cytokine production was detected by ELISA. Immunization with the ΔNcROM6 strain significantly upregulated IFN‐γ (64.12%, <italic toggle="yes">p</italic>  &lt; 0.0001), IL‐12p70 (90.66%, <italic toggle="yes">p</italic>  &lt; 0.0001), and IL‐10 (77.43%, <italic toggle="yes">p</italic>  &lt; 0.0001) compared with the nonimmunized group (Figure <xref rid="fig-0003" ref-type="fig">3</xref>g). Flow cytometry analysis revealed a significant increase in the percentage of CD4<sup>+</sup> T cells (Figure <xref rid="fig-0003" ref-type="fig">3</xref>e,f,h) and the CD4<sup>+</sup>/CD8<sup>+</sup> T‐cell ratio (Figure <xref rid="fig-0003" ref-type="fig">3</xref>i) in mice immunized with the ΔNcROM6 strain. These results indicate that the ΔNcROM6 strain activated both cellular and humoral immune responses in mice.</p></sec><sec id="sec-0022"><title>3.4. Immunizing With ΔNcROM6 Strain Effectively Protects Mice Against <italic toggle="yes">N. caninum</italic> Acute and Chronic Infection</title><p>To evaluate the protective efficacy of the ΔNcROM6 strain against acute neosporosis, C57BL/6 mice were immunized with 5 × 10<sup>6</sup> ΔNcROM6 tachyzoites and challenged with 2.5 × 10<sup>7</sup> Nc‐1 tachyzoites on day 40 postimmunization. Immunization conferred 100% survival in the immunized group, whereas all non‐immunized mice died within 13 days postchallenge (Figure <xref rid="fig-0004" ref-type="fig">4</xref>a). The levels of <italic toggle="yes">N. caninum</italic>‐specific total IgG (42.87%, <italic toggle="yes">p</italic>  &lt; 0.0001) as well as IgG1 (48.30%, <italic toggle="yes">p</italic>  &lt; 0.0001) and IgG2c (56.18%, <italic toggle="yes">p</italic>  &lt; 0.0001) subclasses, were significantly elevated in the immunized group (Figure <xref rid="fig-0004" ref-type="fig">4</xref>b). qPCR analysis revealed that parasite burdens in the heart (97.80%, <italic toggle="yes">p</italic>  &lt; 0.0001), liver (92.09%, <italic toggle="yes">p</italic>  &lt; 0.0001), spleen (97.57%, <italic toggle="yes">p</italic>  &lt; 0.0001), lung (97.75%, <italic toggle="yes">p</italic>  &lt; 0.0001), kidney (91.52%, <italic toggle="yes">p</italic>  &lt; 0.0001), and brain (88.07%, <italic toggle="yes">p</italic>  &lt; 0.0001) were significantly reduced following immunization (Figure <xref rid="fig-0004" ref-type="fig">4d–i</xref>). Histopathological examination showed attenuated tissue damage in immunized mice (Figure <xref rid="fig-0004" ref-type="fig">4</xref>j). Additionally, immunized mice showed significantly reduced levels of IFN‐γ (74.22%, <italic toggle="yes">p</italic>  &lt; 0.0001), IL‐12p70 (66.08%, <italic toggle="yes">p</italic>  &lt; 0.0001), and IL‐10 (57.94%, <italic toggle="yes">p</italic>  &lt; 0.0001) compared with nonimmunized mice, while IL‐4 levels remained unchanged (Figure <xref rid="fig-0004" ref-type="fig">4</xref>c). Collectively, these results demonstrate that immunization with the ΔNcROM6 strain conferred protection against acute <italic toggle="yes">N. caninum</italic> infection.</p><fig position="float" fig-type="Figure" id="fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>Protection of the ΔNcROM6 strain in mice against Nc‐1 tachyzoite acute infection. (a) 5 × 10<sup>6</sup> ΔNcROM6 parasites were i.p. injected into C57BL/6 mice for 40 days as a vaccine dose. Then, the mice were challenged with 2.5 × 10<sup>7</sup> Nc‐1 tachyzoites. Unvaccinated mice were treated similarly. The survival rate was recorded for 30 days (<italic toggle="yes">n</italic> = 10). (b) On day 7 postinfection with the Nc‐1 strain, <italic toggle="yes">N. can</italic>inum‐specific total IgG and subclasses of IgG1 and IgG2c in sera were tested by ELISA (<italic toggle="yes">n</italic> = 8). (c) On day 7 postinfection with the Nc‐1 strain, IFN‐γ, IL‐12p70, IL‐4, and IL‐10 in serum were tested by ELISA (<italic toggle="yes">n</italic> = 8). (d–i) The parasite burden in tissues was tested by qPCR (<italic toggle="yes">n</italic> = 7). (j) Microscopic examination of histopathological changes in mouse tissues. The red star indicates significant pathological changes. Data are expressed as the mean ± SD from three independent experiments ( <sup>∗∗∗∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.0001, ns represents no significant differences).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="TBED-2026-4032198-g001.webp"/></fig><p>To evaluate the protective efficacy against chronic infection, C57BL/6 mice were immunized with 5 × 10<sup>6</sup> ΔNcROM6 tachyzoites and infected with 5 × 10<sup>6</sup> Nc‐1 tachyzoites on day 40 postimmunization. The survival rate of immunized mice was 100% over the 60‐day observation period, whereas 20% of nonimmunized mice died during the same period (Figure <xref rid="fig-0005" ref-type="fig">5</xref>a). The immunized group exhibited significantly elevated levels of <italic toggle="yes">N. caninum</italic>‐specific total IgG (72.68%, <italic toggle="yes">p</italic>  &lt; 0.0001) as well as IgG1 (79.55%, <italic toggle="yes">p</italic>  &lt; 0.0001) and IgG2c (76.27%, <italic toggle="yes">p</italic>  &lt; 0.0001) (Figure <xref rid="fig-0005" ref-type="fig">5</xref>b). Meanwhile, immunized mice showed significantly lower production of IFN‐γ (81.10%, <italic toggle="yes">p</italic>  &lt; 0.0001), IL‐12p70 (69.61%, <italic toggle="yes">p</italic>  &lt; 0.0001), and IL‐4 (34.77%, <italic toggle="yes">p</italic> = 0.0049) compared with the nonimmunized group, whereas IL‐10 levels remained unchanged (Figure <xref rid="fig-0005" ref-type="fig">5c–f</xref>). Furthermore, quantification of brain cyst burden in the surviving mice revealed a substantial reduction (86.12%, <italic toggle="yes">p</italic>  &lt; 0.0001) in cyst counts in the immunized group compared with the nonimmunized group (Figure <xref rid="fig-0005" ref-type="fig">5</xref>g). These results suggest that immunization with the ΔNcROM6 strain conferred protection against chronic <italic toggle="yes">N. caninum</italic> infection.</p><fig position="float" fig-type="Figure" id="fig-0005" orientation="portrait"><label>Figure 5</label><caption><p>Protection of the ∆NcROM6 strain in mice against Nc‐1 tachyzoite chronic infection. (a) Mice were i.p. injected with 5 × 10<sup>6</sup> ∆NcROM6 tachyzoites for 40 days as a vaccine dose. Then, the mice were challenged with 5 × 10<sup>6</sup> Nc‐1 tachyzoites. Unvaccinated mice were treated similarly. The survival rate was recorded for 60 days (<italic toggle="yes">n</italic> = 10). (b) On day 60 postchallenge with the Nc‐1 strain, <italic toggle="yes">N. caninum</italic>‐specific total IgG and subclasses of IgG1 and IgG2c in serum were tested by ELISA (<italic toggle="yes">n</italic> = 5). (c–f) On day 60 postinfection with the Nc‐1 strain, IFN‐γ, IL‐12p70, IL‐4, and IL‐10 in serum were tested by ELISA (<italic toggle="yes">n</italic> = 8). (g) Quantification of brain cyst numbers in mice (<italic toggle="yes">n</italic> = 6). Data are expressed as the mean ± SD from three independent experiments ( <sup>∗∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.01,  <sup>∗∗∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.001,  <sup>∗∗∗∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.0001, ns represents no significant differences).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="TBED-2026-4032198-g002.webp"/></fig></sec><sec id="sec-0023"><title>3.5. Immunizing With ΔNcROM6 Strain Protects Sheep Against <italic toggle="yes">N. caninum</italic> Infection</title><p>To further evaluate the protective efficacy of ΔNcROM6 in sheep, serum levels of <italic toggle="yes">N. caninum</italic>‐specific total IgG were measured at 40 days after intravenous immunization with 1 × 10<sup>8</sup> ΔNcROM6 tachyzoites. The immunized group exhibited significantly increased total IgG levels compared with the nonimmunized group (77.16%, <italic toggle="yes">p</italic>  &lt; 0.0001) (Figure <xref rid="fig-0006" ref-type="fig">6</xref>a). Additionally, significant elevations were observed in the serum levels of IFN‐γ (65.42%, <italic toggle="yes">p</italic>  &lt; 0.001), IL‐12 (79.06%, <italic toggle="yes">p</italic>  &lt; 0.0001), and IL‐10 (78.69%, <italic toggle="yes">p</italic>  &lt; 0.0001) in the immunized group relative to the nonimmunized group, whereas IL‐4 levels showed no significant change (Figure <xref rid="fig-0006" ref-type="fig">6</xref>b). Altogether, these results indicate that immunization with the ΔNcROM6 strain induced both humoral and cellular immune responses in sheep.</p><fig position="float" fig-type="Figure" id="fig-0006" orientation="portrait"><label>Figure 6</label><caption><p>Protection of the ΔNcROM6 strain in sheep against Nc‐1 tachyzoite infection. (a, b) Sheep were intraperitoneally injected with 1 × 10<sup>8</sup> ΔNcROM6 tachyzoites as a vaccine dose, and <italic toggle="yes">N. caninum</italic>‐specific total IgG and cytokine levels in their serum were detected by ELISA at 40 days postimmunization. (c) Immunized sheep were challenged with 1 × 10<sup>9</sup> Nc‐1 tachyzoites, while unvaccinated sheep received a similar treatment. The body temperature was recorded for 40 days (<italic toggle="yes">n</italic> = 3). (d) On day 40 postchallenge with the Nc‐1 strain, the parasite burden in tissues was tested by qPCR (<italic toggle="yes">n</italic> = 3). (e–h) IFN‐γ, IL‐12p70, IL‐4, and IL‐10 in serum were tested by ELISA (<italic toggle="yes">n</italic> = 3). (i) Microscopic examination of histopathological changes in sheep tissues. The red star indicated significant pathological changes. Data are expressed as the mean ± SD from three independent experiments ( <sup>∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.05,  <sup>∗∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.01,  <sup>∗∗∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.001,  <sup>∗∗∗∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.0001, ns represents no significant differences).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="TBED-2026-4032198-g003.webp"/></fig><p>Subsequently, the sheep were challenged i.v. with 1 × 10<sup>9</sup> Nc‐1 tachyzoites, and rectal temperatures were recorded throughout the experiment. Compared with the nonimmunized group, immunized sheep exhibited transient elevations in body temperature on days 2 and 10 postchallenge, but no significant overall difference was observed between the two groups (Figure <xref rid="fig-0006" ref-type="fig">6</xref>c). qPCR analysis showed that parasite burdens were markedly reduced across all tissues in the immunized group compared with the nonimmunized group. No detectable amplification signals were observed in the heart and kidney samples from the immunized group, whereas only very weak amplification signals, below the lower limit of quantification of the qPCR assay, were detected in the spleen and brain samples (Figure <xref rid="fig-0006" ref-type="fig">6</xref>d). Cytokine analysis revealed that serum IFN‐γ (37.89%, <italic toggle="yes">p</italic> = 0.0431), IL‐12 (26.28%, <italic toggle="yes">p</italic> = 0.0329), IL‐4 (33.50%, <italic toggle="yes">p</italic> = 0.0191), and IL‐10 (28.44%, <italic toggle="yes">p</italic>  &lt; 0.001) levels were significantly elevated in the immunized group compared with the nonimmunized group (Figure <xref rid="fig-0006" ref-type="fig">6e–h</xref>).</p><p>Histopathological examination revealed that immunization with ΔNcROM6 markedly attenuated tissue damage in multiple organs, including the heart, liver, spleen, lung, kidney, and brain, of immunized sheep (Figure <xref rid="fig-0006" ref-type="fig">6</xref>i). In the blank control group, no obvious tissue lesions were observed. In contrast, nonimmunized sheep displayed severe histopathological changes, such as inflammatory cell infiltration and myocardial fiber swelling in the heart; inflammatory infiltration with degeneration and necrosis in the liver; splenic necrosis; pulmonary inflammatory infiltration and interstitial hyperplasia; renal tubular atrophy and interstitial fibrosis in the kidneys; and extensive neuronal degeneration in the brain. Notably, all these pathological alterations were significantly ameliorated in the immunized group. Taken together, these findings indicate that ∆NcROM6 elicited immune responses in sheep and provided evidence of protection against <italic toggle="yes">N. caninum</italic> challenge, as reflected by reduced tissue parasite burdens and ameliorated histopathological lesions.</p></sec></sec><sec id="sec-0024"><title>4. Discussion</title><p>Epidemiological and experimental investigations over the past decades have confirmed that vaccination holds promise for controlling <italic toggle="yes">N. caninum</italic> infection, and live‐attenuated vaccines are the most promising candidates [<xref rid="bib-0041" ref-type="bibr">41</xref>]. To date, Neoguard (MSD Animal Health, Millsboro, DE, USA) is the sole commercial vaccine licensed for this disease. This inactivated tachyzoite vaccine was later removed from the market due to insufficient protection and unstable quality [<xref rid="bib-0042" ref-type="bibr">42</xref>]. In addition to inactivated vaccines, considerable efforts have been devoted to developing recombinant subunit vaccines. Studies by Hemphill and colleagues have evaluated a range of candidate antigens, including NcSAG1, NcSRS2, NcROP2, and NcMAG1, as well as combinations of microneme and rhoptry antigens [<xref rid="bib-0043" ref-type="bibr">43</xref>–<xref rid="bib-0045" ref-type="bibr">45</xref>]. Although some of these formulations elicited protective responses in experimental mouse models, their efficacy varied with the antigen and immunization strategy. Live‐attenuated vaccines represent another important approach. Naturally attenuated <italic toggle="yes">N. caninum</italic> isolates, including Nc‐Nowra and Nc‐Spain 1 H, have been reported to reduce bovine abortion and vertical transmission when administered before mating [<xref rid="bib-0046" ref-type="bibr">46</xref>, <xref rid="bib-0047" ref-type="bibr">47</xref>]. In addition, Ortega–Mora and colleagues investigated genetically modified <italic toggle="yes">N. caninum</italic> strains expressing the bradyzoite‐specific antigen NcSAG4, demonstrating protection against congenital infection in mice [<xref rid="bib-0048" ref-type="bibr">48</xref>]. More recently, genetically modified strains such as ∆NcGRA17, ∆NcMYR1, and ∆NcGRA7 have also been evaluated in mouse models [<xref rid="bib-0024" ref-type="bibr">24</xref>, <xref rid="bib-0028" ref-type="bibr">28</xref>, <xref rid="bib-0049" ref-type="bibr">49</xref>]. Despite these advances, the protective efficacy of genetically modified live‐vaccine candidates in natural intermediate hosts, particularly sheep, remains insufficiently characterized. Against this background, the present study identified the ROM protease encoded by the <italic toggle="yes">N. caninum</italic> gene NCLIV_037760 as NcROM6, which localizes to the parasite plasma membrane and cytoplasm. We further generated the ∆NcROM6 strain and systematically evaluated its immunoprophylactic potential as a live‐attenuated vaccine candidate in both mouse and sheep models.</p><p>ROM proteases have been validated as master regulators of host cell invasion and intracellular survival in apicomplexan parasites [<xref rid="bib-0050" ref-type="bibr">50</xref>]. For instance, TgROM4 has been shown to facilitate host cell invasion by processing surface adhesins in <italic toggle="yes">T. gondii</italic> [<xref rid="bib-0051" ref-type="bibr">51</xref>]. Nevertheless, the function of NcROM6 remains poorly understood. Bioinformatic analysis revealed that NcROM6 shared significant sequence homology with <italic toggle="yes">T. gondii</italic> and <italic toggle="yes">P. falciparum</italic> ROM proteins, all of which contained a conserved catalytic domain and multiple transmembrane regions [<xref rid="bib-0016" ref-type="bibr">16</xref>]. Notably, a putative LGT superfamily domain was identified in the noncatalytic region. IFA further revealed that NcROM6 localizes to both the parasite plasma membrane and the cytoplasm. Given the reduced host‐cell invasion observed following NcROM6 deletion, the established role of apicomplexan ROM proteases in adhesin processing provides a possible context for interpreting this phenotype. However, whether NcROM6 directly participates in adhesin processing or how its deficiency affects intracellular proliferation and egress remains to be investigated.</p><p>CRISPR‐Cas9 is a powerful and widely used genome editing technology that has been extensively applied in the study of <italic toggle="yes">N. caninum</italic> genes [<xref rid="bib-0024" ref-type="bibr">24</xref>]. Virulence genes, including NcGRA7, NcMYR1, and NcROP5, have been characterized [<xref rid="bib-0024" ref-type="bibr">24</xref>, <xref rid="bib-0026" ref-type="bibr">26</xref>, <xref rid="bib-0049" ref-type="bibr">49</xref>]. In this study, the ∆NcROM6 strain was found to display significantly decreased invasion and egress efficiencies <italic toggle="yes">in vitro</italic>, along with reduced intracellular proliferation and growth. In vivo, mice infected with the ∆NcROM6 strain achieved 100% survival, with the parasite burden in various tissues reduced by 68.30% to 100%, and no parasites were detected in the lungs. In contrast, ∆NcGRA7 only slightly reduced the brain parasite burden, but no statistically significant difference was observed [<xref rid="bib-0049" ref-type="bibr">49</xref>]. Furthermore, although ∆NcMYR1 significantly decreased the parasite burden in multiple tissues, residual parasites remained detectable in all examined tissues [<xref rid="bib-0024" ref-type="bibr">24</xref>]. Based on these results, NcROM6 was identified as a key virulence factor of <italic toggle="yes">N. caninum</italic>, and the ∆NcROM6 strain showed considerable potential as a live‐attenuated vaccine candidate. Mice were immunized with 5 × 10<sup>6</sup> ΔNcROM6 tachyzoites per mouse, and we confirmed that this dose was safe, with no residual parasites in vivo or vertical transmission to pups. All immunized mice survived the challenge, and the brain cyst burden was reduced by 86.12% following the challenge with the Nc‐1 strain. Acute protection was provided by the ∆NcMYR1 strain with 80% survival postchallenge with the Nc‐1 strain, but chronic protection was not evaluated, and a residual risk was associated with its high dose [<xref rid="bib-0024" ref-type="bibr">24</xref>]. In contrast, better protection was achieved by ∆NcROM6 at a lower dose. Overall, these results clearly indicated that the ∆NcROM6 strain combined favorable safety with robust protective efficacy against both acute and chronic neosporosis.</p><p>Following <italic toggle="yes">N. caninum</italic> infection, antigen presentation triggers both humoral and cellular immunity, with a dominant Th1 response, while mild Th2 and regulatory signals limit inflammatory tissue damage [<xref rid="bib-0052" ref-type="bibr">52</xref>–<xref rid="bib-0054" ref-type="bibr">54</xref>]. Immunization with the ∆NcROM6 strain induced an increased IgG2 c/IgG1 ratio in mice, indicating a Th1‐biased mixed Th1/Th2 immune response, which is similar to that elicited by the <italic toggle="yes">N. caninum</italic> 14‐3‐3 recombinant protein vaccine [<xref rid="bib-0038" ref-type="bibr">38</xref>, <xref rid="bib-0055" ref-type="bibr">55</xref>]. Following immunization, serum levels of IFN‐γ, IL‐12, and IL‐10 were all elevated, with the IL‐12/IFN‐γ axis contributing to antiparasitic immunity, while IL‐10 may play a role in immunoregulation. These findings are consistent with the effects induced by the NcSRS2 protein vaccine and the <italic toggle="yes">T. gondii</italic> exosome vaccine [<xref rid="bib-0056" ref-type="bibr">56</xref>–<xref rid="bib-0059" ref-type="bibr">59</xref>]. Flow cytometric analysis showed that ∆NcROM6 immunization increased the frequency of splenic CD4<sup>+</sup> T cells and the CD4<sup>+</sup>/CD8<sup>+</sup> T‐cell ratio, indicating a shift in the T‐cell subset composition following immunization. These findings suggest that CD4<sup>+</sup> T‐cell‐associated adaptive immune responses may contribute to the protective effects elicited by ∆NcROM6 immunization. Collectively, ΔNcROM6 elicited a Th1‐skewed humoral and cellular immune response, accompanied by changes in immunoregulatory cytokine levels, which may contribute to protection against <italic toggle="yes">N. caninum</italic> infection.</p><p>Few vaccine candidates have been developed against <italic toggle="yes">N. caninum</italic> in the sheep model. Current research on sheep vaccines against <italic toggle="yes">N. caninum</italic> focuses on inactivated and recombinant protein vaccines. Inactivated whole‐parasite vaccines have been evaluated in sheep models, inducing specific IgG antibody responses and moderately elevated IFN‐γ levels; nevertheless, their immunological profile remains predominantly humoral, with limited cellular immunity [<xref rid="bib-0060" ref-type="bibr">60</xref>, <xref rid="bib-0061" ref-type="bibr">61</xref>]. The recombinant protein vaccine rNcCyP‐rNcPro has been shown to markedly activate humoral immunity and Th1‐type cellular immune responses, as well as upregulate the production of IgG antibodies and IFN‐γ in challenged sheep. However, this vaccine exhibits prominent interindividual variability in immune responses and unstable protective efficacy [<xref rid="bib-0062" ref-type="bibr">62</xref>]. In contrast to the above strategies, this study is the first to apply CRISPR‐Cas9‐mediated ∆NcROM6 as a live‐attenuated vaccine candidate for the evaluation of sheep neosporosis. Our results showed that the ∆NcROM6 vaccine increased <italic toggle="yes">N. caninum</italic>‐specific IgG titers by 77.16%, and cytokine levels remained relatively stable at 400–600 pg/mL. Moreover, tissue parasite burdens were markedly reduced, with parasite DNA barely detectable in the heart and kidney. Currently, vaccine‐related studies on the clearance or suppression of tissue parasite burdens in sheep neosporosis are relatively scarce. Our findings therefore supplement the relevant experimental data and provide a reference for the subsequent optimization, development, and efficacy evaluation of vaccines against sheep neosporosis. Collectively, these findings demonstrate that ∆NcROM6 is highly immunogenic in sheep. A limitation of the present study is the lack of evaluation of its protective efficacy against abortion and vertical transmission in pregnant sheep. Larger‐scale studies, including vaccination trials in pregnant animals, will be necessary to determine whether ∆NcROM6 can reduce reproductive losses associated with neosporosis.</p></sec><sec id="sec-0025"><title>5. Conclusion</title><p>In summary, ΔNcROM6 induced robust humoral and cellular immune responses in both mouse and sheep models. In the murine model, it provided 100% protection against acute and chronic neosporosis, with an 86.12% reduction in the brain cyst burden, and no latent infection or vertical transmission was detected, confirming its favorable safety profile. In the sheep model, ΔNcROM6 also elicited sustained, high‐level immune responses, leading to significantly reduced parasite burdens across multiple tissues. These findings establish ΔNcROM6 as a promising live‐attenuated vaccine candidate against neosporosis.</p></sec><sec id="sec-0026"><title>Author Contributions</title><p>
+<bold>Sining Chen</bold> and <bold>Qile Yu:</bold> data curation, methodology, visualization, writing – original draft. <bold>Boya Du</bold> and <bold>Jixia Wang:</bold> methodology. <bold>Ming Zheng:</bold> visualization. <bold>Feixue Liu:</bold> validation. <bold>Xu Zhang</bold>, <bold>Zhenzhen Liu</bold>, and <bold>Yuan Zheng:</bold> data analysis. <bold>Pengtao Gong</bold>, <bold>Nan Zhang</bold>, <bold>Xichen Zhang</bold>, and <bold>Xin Li:</bold> writing – review and editing, resources. <bold>Xiaocen Wang</bold> and <bold>Jianhua Li:</bold> funding acquisition, resources, supervision, writing – review and editing.</p></sec><sec id="sec-0028"><title>Funding</title><p>This work was supported by the Jilin Provincial Scientific and Technological Development Program (Grant 20240303078NC) and the National Natural Science Foundation of China (Grant 32503071).</p></sec><sec id="sec-0029"><title>Disclosure</title><p>All the authors read and approved the final manuscript.</p></sec><sec id="sec-0030"><title>Ethics Statement</title><p>All animal experiments were conducted in strict accordance with the Regulations for the Administration of Affairs Concerning Experimental Animals approved through the State Council of the People’s Republic of China (1988.11.1) and approved by the Animal Welfare and Research Ethics Committee of Jilin University (IACUC Permit Numbers: SY202407010 and DY202607048).</p></sec><sec sec-type="COI-statement" id="sec-0031"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec id="sec-0034"><title>Supporting Information</title><p>Additional supporting information can be found online in the Supporting Information section.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="link-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting Information 1</bold> Table S1. Primer sequences and applications for the construction and PCR identification of the ∆NcROM6 and i∆NcROM6 strains, as well as qPCR analysis.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="TBED-2026-4032198-s001.docx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="link-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting Information 2</bold> Figure S1. Characterization of NcROM6 localization, PCR identification of the ∆NcROM6 and i∆NcROM6 strains, and clinical scores in mice infected with different strains. Figure S2. Safety assessment of ∆NcROM6 immunization in mice, including parasite burdens in major tissues and brain parasite burdens in neonatal offspring.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="TBED-2026-4032198-s002.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="sec-0027"><title>Acknowledgments</title><p>The authors thank their colleagues in the laboratory for valuable discussions. The authors thank Yuanyuan Zhang, a technician from the Instrument Development Center of Jilin University, for the help with the Olympus FluoView FV3000 confocal microscope.</p></ack><sec sec-type="data-availability" id="sec-0033"><title>Data Availability Statement</title><p>All the data generated or analyzed during this study are included in this article.</p></sec><ref-list><ref id="bib-0001"><label>1</label><mixed-citation publication-type="journal" id="cit-0001">
+<string-name name-style="western">
+<surname>Nayeri</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Moosazadeh</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sarvi</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Daryani</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Rosenthal</surname>
+<given-names>B. M.</given-names>
+</string-name>, <article-title>
+<italic toggle="yes">Neospora caninum</italic> Infection in Aborting Bovines and Lost Fetuses: A Systematic Review and Meta-Analysis</article-title>, <source>PLoS ONE</source>. (<year>2022</year>) <volume>17</volume>, no. 5, <pub-id pub-id-type="doi">10.1371/journal.pone.0268903</pub-id>, <elocation-id>e0268903</elocation-id>.<pub-id pub-id-type="pmcid">PMC9126370</pub-id><pub-id pub-id-type="pmid">35604902</pub-id></mixed-citation></ref><ref id="bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cit-0002">
+<string-name name-style="western">
+<surname>Selim</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Alshammari</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Gattan</surname>
+<given-names>H. S.</given-names>
+</string-name>, et al.<article-title>
+<italic toggle="yes">Neospora caninum</italic> Infection in Dairy Cattle in Egypt: A Serosurvey and Associated Risk Factors</article-title>, <source>Scientific Reports</source>. (<year>2023</year>) <volume>13</volume>, no. 1, <pub-id pub-id-type="doi">10.1038/s41598-023-42538-8</pub-id>, <elocation-id>15489</elocation-id>.<pub-id pub-id-type="pmcid">PMC10509273</pub-id><pub-id pub-id-type="pmid">37726382</pub-id></mixed-citation></ref><ref id="bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cit-0003">
+<string-name name-style="western">
+<surname>González-Warleta</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Castro-Hermida</surname>
+<given-names>J. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Regidor-Cerrillo</surname>
+<given-names>J.</given-names>
+</string-name>, et al.<article-title>
+<italic toggle="yes">Neospora caninum</italic> Infection as a Cause of Reproductive Failure in a Sheep Flock</article-title>, <source>Veterinary Research</source>. (<year>2014</year>) <volume>45</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s13567-014-0088-5</pub-id>, <elocation-id>88</elocation-id>.<pub-id pub-id-type="pmcid">PMC4153895</pub-id><pub-id pub-id-type="pmid">25158756</pub-id></mixed-citation></ref><ref id="bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cit-0004">
+<string-name name-style="western">
+<surname>Mendoza-Morales</surname>
+<given-names>L. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lagorio</surname>
+<given-names>V.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Corigliano</surname>
+<given-names>M. G.</given-names>
+</string-name>, et al.<article-title>Neosporosis in Sheep: A Systematic Review and Meta-Analysis of Global Seroprevalence and Related Risk Factors</article-title>, <source>Acta Tropica</source>. (<year>2022</year>) <volume>233</volume>, <pub-id pub-id-type="doi">10.1016/j.actatropica.2022.106569</pub-id>, <elocation-id>106569</elocation-id>.<pub-id pub-id-type="pmid">35752203</pub-id></mixed-citation></ref><ref id="bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cit-0005">
+<string-name name-style="western">
+<surname>Dubey</surname>
+<given-names>J. P.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Schares</surname>
+<given-names>G.</given-names>
+</string-name>, <article-title>Neosporosis in Animals—The Last 5 Years</article-title>, <source>Veterinary Parasitology</source>. (<year>2011</year>) <volume>180</volume>, no. 1-2, <fpage>90</fpage>–<lpage>108</lpage>, <pub-id pub-id-type="doi">10.1016/j.vetpar.2011.05.031</pub-id>.<pub-id pub-id-type="pmid">21704458</pub-id></mixed-citation></ref><ref id="bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cit-0006">
+<string-name name-style="western">
+<surname>Benavides</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>González-Warleta</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Arteche-Villasol</surname>
+<given-names>N.</given-names>
+</string-name>, et al.<article-title>Ovine Neosporosis: The Current Global Situation</article-title>, <source>Animals</source>. (<year>2022</year>) <volume>12</volume>, no. 16, <pub-id pub-id-type="doi">10.3390/ani12162074</pub-id>, <elocation-id>2074</elocation-id>.<pub-id pub-id-type="pmcid">PMC9405361</pub-id><pub-id pub-id-type="pmid">36009665</pub-id></mixed-citation></ref><ref id="bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cit-0007">
+<string-name name-style="western">
+<surname>Nie</surname>
+<given-names>L. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cong</surname>
+<given-names>W.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zou</surname>
+<given-names>Y.</given-names>
+</string-name>, et al.<article-title>First Report of Seroprevalence and Risk Factors of, <italic toggle="yes">Neospora caninum</italic>, Infection in Tibetan Sheep in China</article-title>, <source>BioMed Research International</source>. (<year>2018</year>) <volume>2018</volume>, <pub-id pub-id-type="doi">10.1155/2018/2098908</pub-id>, <elocation-id>2098908</elocation-id>.<pub-id pub-id-type="pmcid">PMC5996427</pub-id><pub-id pub-id-type="pmid">30003091</pub-id></mixed-citation></ref><ref id="bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cit-0008">
+<string-name name-style="western">
+<surname>Lindsay</surname>
+<given-names>D. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Butler</surname>
+<given-names>J. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rippey</surname>
+<given-names>N. S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Blagburn</surname>
+<given-names>B. L.</given-names>
+</string-name>, <article-title>Demonstration of Synergistic Effects of Sulfonamides and Dihydrofolate Reductase/Thymidylate Synthase Inhibitors Against <italic toggle="yes">Neospora caninum</italic> Tachyzoites in Cultured Cells, and Characterization of Mutants Resistant to Pyrimethamine</article-title>, <source>American Journal of Veterinary Research</source>. (<year>1996</year>) <volume>57</volume>, no. 1, <fpage>68</fpage>–<lpage>72</lpage>, <pub-id pub-id-type="doi">10.2460/ajvr.1996.57.01.68</pub-id>.<pub-id pub-id-type="pmid">8720241</pub-id></mixed-citation></ref><ref id="bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cit-0009">
+<string-name name-style="western">
+<surname>Dubey</surname>
+<given-names>J. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Metzger</surname>
+<given-names>F. L.</given-names>Jr.</string-name>, and <string-name name-style="western">
+<surname>Hattel</surname>
+<given-names>A. L.</given-names>
+</string-name>, et al.<article-title>Canine Cutaneous Neosporosis: Clinical Improvement With Clindamycin</article-title>, <source>Veterinary Dermatology</source>. (<year>1995</year>) <volume>6</volume>, no. 1, <fpage>37</fpage>–<lpage>43</lpage>, <pub-id pub-id-type="doi">10.1111/j.1365-3164.1995.tb00039.x</pub-id>.<pub-id pub-id-type="pmid">34644953</pub-id></mixed-citation></ref><ref id="bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cit-0010">
+<string-name name-style="western">
+<surname>Kennedy</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>White</surname>
+<given-names>J. D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Child</surname>
+<given-names>G.</given-names>
+</string-name>, <article-title>Neosporosis in 21 Adult Dogs, 2010–2023</article-title>, <source>Journal of Veterinary Internal Medicine</source>. (<year>2024</year>) <volume>38</volume>, no. 6, <fpage>3079</fpage>–<lpage>3086</lpage>, <pub-id pub-id-type="doi">10.1111/jvim.17219</pub-id>.<pub-id pub-id-type="pmcid">PMC11586566</pub-id><pub-id pub-id-type="pmid">39441649</pub-id></mixed-citation></ref><ref id="bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cit-0011">
+<string-name name-style="western">
+<surname>Silva</surname>
+<given-names>R.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Machado</surname>
+<given-names>G.</given-names>
+</string-name>, <article-title>Canine Neosporosis: Perspectives on Pathogenesis and Management</article-title>, <source>Veterinary Medicine: Research and Reports</source>. (<year>2016</year>) <volume>7</volume>, <fpage>59</fpage>–<lpage>70</lpage>, <pub-id pub-id-type="doi">10.2147/VMRR.S76969</pub-id>.<pub-id pub-id-type="pmcid">PMC6055790</pub-id><pub-id pub-id-type="pmid">30050838</pub-id></mixed-citation></ref><ref id="bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cit-0012">
+<string-name name-style="western">
+<surname>Reichel</surname>
+<given-names>M. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>McAllister</surname>
+<given-names>M. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Pomroy</surname>
+<given-names>W. E.</given-names>
+</string-name>, et al.<article-title>Control Options for <italic toggle="yes">Neospora caninum</italic>—Is There Anything New or Are We Going Backwards?</article-title>, <source>Parasitology</source>. (<year>2014</year>) <volume>141</volume>, no. 11, <fpage>1455</fpage>–<lpage>1470</lpage>, <pub-id pub-id-type="doi">10.1017/S0031182014000158</pub-id>.<pub-id pub-id-type="pmid">24667014</pub-id></mixed-citation></ref><ref id="bib-0013"><label>13</label><mixed-citation publication-type="journal" id="cit-0013">
+<string-name name-style="western">
+<surname>Khosropour</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Namavari</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shirali</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bootorabi</surname>
+<given-names>Z.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Khabazan</surname>
+<given-names>Z.</given-names>
+</string-name>, <article-title>Comparison of the Protective Immune Response of Live vs. Inactivated NC-A Strain as an Experimental Vaccine for <italic toggle="yes">Neospora caninum</italic> in Balb/c Mice</article-title>, <source>Veterinary Parasitology</source>. (<year>2026</year>) <volume>341</volume>, <pub-id pub-id-type="doi">10.1016/j.vetpar.2025.110625</pub-id>, <elocation-id>110625</elocation-id>.<pub-id pub-id-type="pmid">41172719</pub-id></mixed-citation></ref><ref id="bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cit-0014">
+<string-name name-style="western">
+<surname>Mendoza-Morales</surname>
+<given-names>L. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fiorani</surname>
+<given-names>F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Morán</surname>
+<given-names>K. D.</given-names>
+</string-name>, et al.<article-title>Immunogenicity, Safety and Dual DIVA-Like Character of a Recombinant Candidate Vaccine Against Neosporosis in Cattle</article-title>, <source>Acta Tropica</source>. (<year>2024</year>) <volume>257</volume>, <pub-id pub-id-type="doi">10.1016/j.actatropica.2024.107293</pub-id>, <elocation-id>107293</elocation-id>.<pub-id pub-id-type="pmid">38901525</pub-id></mixed-citation></ref><ref id="bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cit-0015">
+<string-name name-style="western">
+<surname>Yu</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liang</surname>
+<given-names>W.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>Q.</given-names>
+</string-name>, et al.<article-title>Immune Protective Evaluation Elicited by DNA Vaccination With, <italic toggle="yes">Neospora caninum</italic>, Dense Granules Proteins in Mice</article-title>, <source>Frontiers in Veterinary Science</source>. (<year>2021</year>) <volume>8</volume>, <pub-id pub-id-type="doi">10.3389/fvets.2021.638067</pub-id>, <elocation-id>638067</elocation-id>.<pub-id pub-id-type="pmcid">PMC7953147</pub-id><pub-id pub-id-type="pmid">33718474</pub-id></mixed-citation></ref><ref id="bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cit-0016">
+<string-name name-style="western">
+<surname>Aguado-Martínez</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Basto</surname>
+<given-names>A. P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Tanaka</surname>
+<given-names>S.</given-names>
+</string-name>, et al.<article-title>Immunization With a Cocktail of Antigens Fused With OprI Reduces <italic toggle="yes">Neospora caninum</italic> Vertical Transmission and Postnatal Mortality in Mice</article-title>, <source>Vaccine</source>. (<year>2019</year>) <volume>37</volume>, no. 3, <fpage>473</fpage>–<lpage>483</lpage>, <pub-id pub-id-type="doi">10.1016/j.vaccine.2018.11.060</pub-id>.<pub-id pub-id-type="pmid">30497830</pub-id></mixed-citation></ref><ref id="bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cit-0017">
+<string-name name-style="western">
+<surname>Suhaimi</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hiramatsu</surname>
+<given-names>R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>J.</given-names>
+</string-name>, et al.<article-title>Secretory Nanoparticles of, <italic toggle="yes">Neospora caninum</italic>, Profilin-Fused With the Transmembrane Domain of GP64 From Silkworm Hemolymph</article-title>, <source>Nanomaterials</source>. (<year>2019</year>) <volume>9</volume>, no. 4, <pub-id pub-id-type="doi">10.3390/nano9040593</pub-id>, <elocation-id>593</elocation-id>.<pub-id pub-id-type="pmcid">PMC6523865</pub-id><pub-id pub-id-type="pmid">30974883</pub-id></mixed-citation></ref><ref id="bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cit-0018">
+<string-name name-style="western">
+<surname>Abdou</surname>
+<given-names>A. M.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Nishikawa</surname>
+<given-names>Y.</given-names>
+</string-name>, <article-title>Protective Efficacy of the NcGRA7-Deficient Parasite as a Live Attenuated Vaccine Against <italic toggle="yes">Neospora caninum</italic> Infection in Mice</article-title>, <source>Journal of Veterinary Medical Science</source>. (<year>2025</year>) <volume>87</volume>, no. 5, <fpage>472</fpage>–<lpage>480</lpage>, <pub-id pub-id-type="doi">10.1292/jvms.24-0460</pub-id>.<pub-id pub-id-type="pmcid">PMC12150866</pub-id><pub-id pub-id-type="pmid">40128980</pub-id></mixed-citation></ref><ref id="bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cit-0019">
+<string-name name-style="western">
+<surname>Horcajo</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Regidor-Cerrillo</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Aguado-Martínez</surname>
+<given-names>A.</given-names>
+</string-name>, et al.<article-title>Vaccines for Bovine Neosporosis: Current Status and Key Aspects for Development</article-title>, <source>Parasite Immunology</source>. (<year>2016</year>) <volume>38</volume>, no. 12, <fpage>709</fpage>–<lpage>723</lpage>, <pub-id pub-id-type="doi">10.1111/pim.12342</pub-id>.<pub-id pub-id-type="pmid">27314818</pub-id></mixed-citation></ref><ref id="bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cit-0020">
+<string-name name-style="western">
+<surname>Su</surname>
+<given-names>X. Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Stadler</surname>
+<given-names>R. V.</given-names>
+</string-name>, et al.<article-title>Malaria: Factors Affecting Disease Severity, Immune Evasion Mechanisms, and Reversal of Immune Inhibition to Enhance Vaccine Efficacy</article-title>, <source>PLoS Pathogens</source>. (<year>2025</year>) <volume>21</volume>, no. 1, <pub-id pub-id-type="doi">10.1371/journal.ppat.1012853</pub-id>, <elocation-id>e1012853</elocation-id>.<pub-id pub-id-type="pmcid">PMC11756774</pub-id><pub-id pub-id-type="pmid">39847577</pub-id></mixed-citation></ref><ref id="bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cit-0021">
+<string-name name-style="western">
+<surname>Alshammari</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Immunological Insights and Vaccine Advances Against Apicomplexan Parasites: Emerging Concepts and Innovations</article-title>, <source>Microbial Pathogenesis</source>. (<year>2025</year>) <volume>209</volume>, <pub-id pub-id-type="doi">10.1016/j.micpath.2025.108074</pub-id>, <elocation-id>108074</elocation-id>.<pub-id pub-id-type="pmid">41033372</pub-id></mixed-citation></ref><ref id="bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cit-0022">
+<string-name name-style="western">
+<surname>Buxton</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Thomson</surname>
+<given-names>K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Maley</surname>
+<given-names>S.</given-names>
+</string-name>, et al.<article-title>Vaccination of Sheep With a Live Incomplete Strain (S48) of <italic toggle="yes">Toxoplasma gondii</italic> and Their Immunity to Challenge When Pregnant</article-title>, <source>Veterinary Record</source>. (<year>1991</year>) <volume>129</volume>, no. 5, <fpage>89</fpage>–<lpage>93</lpage>, <pub-id pub-id-type="doi">10.1136/vr.129.5.89</pub-id>.<pub-id pub-id-type="pmid">1926725</pub-id></mixed-citation></ref><ref id="bib-0023"><label>23</label><mixed-citation publication-type="journal" id="cit-0023">
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>Y.</given-names>
+</string-name>, et al.<article-title>Live-Attenuated ME49Δcdpk3 Strain of <italic toggle="yes">Toxoplasma gondii</italic> Protects Against Acute and Chronic Toxoplasmosis</article-title>, <source>npj Vaccines</source>. (<year>2022</year>) <volume>7</volume>, no. 1, <pub-id pub-id-type="doi">10.1038/s41541-022-00518-5</pub-id>, <elocation-id>98</elocation-id>.<pub-id pub-id-type="pmcid">PMC9391373</pub-id><pub-id pub-id-type="pmid">35986017</pub-id></mixed-citation></ref><ref id="bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cit-0024">
+<string-name name-style="western">
+<surname>Du</surname>
+<given-names>B. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>M. G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Chang</surname>
+<given-names>L.</given-names>
+</string-name>, et al.<article-title>Immunization With the NcMYR1 Gene Knockout Strain Effectively Protected C57BL/6 Mice and Their Pups Against the <italic toggle="yes">Neospora caninum</italic> Challenge</article-title>, <source>Virulence</source>. (<year>2024</year>) <volume>15</volume>, no. 1, <pub-id pub-id-type="doi">10.1080/21505594.2024.2427844</pub-id>, <elocation-id>2427844</elocation-id>.<pub-id pub-id-type="pmcid">PMC11610562</pub-id><pub-id pub-id-type="pmid">39607301</pub-id></mixed-citation></ref><ref id="bib-0025"><label>25</label><mixed-citation publication-type="journal" id="cit-0025">
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>J.</given-names>
+</string-name>, et al.<article-title>
+<italic toggle="yes">Neospora caninum</italic>, ROP16 Play an Important Role in the Pathogenicity by Phosphorylating Host Cell STAT3</article-title>, <source>Veterinary Parasitology</source>. (<year>2017</year>) <volume>243</volume>, <fpage>135</fpage>–<lpage>147</lpage>, <pub-id pub-id-type="doi">10.1016/j.vetpar.2017.04.020</pub-id>.<pub-id pub-id-type="pmid">28807283</pub-id></mixed-citation></ref><ref id="bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cit-0026">
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>M.</given-names>
+</string-name>, et al.<article-title>Rhoptry Protein 5 (ROP5) Is a Key Virulence Factor in, <italic toggle="yes">Neospora caninum</italic>
+</article-title>, <source>Frontiers in Microbiology</source>. (<year>2017</year>) <volume>8</volume>, <pub-id pub-id-type="doi">10.3389/fmicb.2017.00370</pub-id>, <elocation-id>370</elocation-id>.<pub-id pub-id-type="pmcid">PMC5340095</pub-id><pub-id pub-id-type="pmid">28326073</pub-id></mixed-citation></ref><ref id="bib-0027"><label>27</label><mixed-citation publication-type="journal" id="cit-0027">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fu</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nan</surname>
+<given-names>H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Q.</given-names>
+</string-name>, <article-title>Identification and Characterization of a Microneme Protein (NcMIC6) in, <italic toggle="yes">Neospora caninum</italic>
+</article-title>, <source>Parasitology Research</source>. (<year>2015</year>) <volume>114</volume>, no. 8, <fpage>2893</fpage>–<lpage>2902</lpage>, <pub-id pub-id-type="doi">10.1007/s00436-015-4490-3</pub-id>.<pub-id pub-id-type="pmid">25956399</pub-id></mixed-citation></ref><ref id="bib-0028"><label>28</label><mixed-citation publication-type="journal" id="cit-0028">
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>L.</given-names>
+</string-name>, et al.<article-title>NcGRA17 Is an Important Regulator of Parasitophorous Vacuole Morphology and Pathogenicity of, <italic toggle="yes">Neospora caninum</italic>
+</article-title>, <source>Veterinary Parasitology</source>. (<year>2018</year>) <volume>264</volume>, <fpage>26</fpage>–<lpage>34</lpage>, <pub-id pub-id-type="doi">10.1016/j.vetpar.2018.03.018</pub-id>.<pub-id pub-id-type="pmid">30503087</pub-id></mixed-citation></ref><ref id="bib-0029"><label>29</label><mixed-citation publication-type="journal" id="cit-0029">
+<string-name name-style="western">
+<surname>Strisovsky</surname>
+<given-names>K.</given-names>
+</string-name>, <article-title>Methods in Enzymology</article-title>, <source>Methods in Enzymology</source>. (<year>2017</year>) <volume>584</volume>, <fpage>279</fpage>–<lpage>293</lpage>, <pub-id pub-id-type="doi">10.1016/bs.mie.2016.10.014</pub-id>.<pub-id pub-id-type="pmid">28065267</pub-id></mixed-citation></ref><ref id="bib-0030"><label>30</label><mixed-citation publication-type="journal" id="cit-0030">
+<string-name name-style="western">
+<surname>Vaughan</surname>
+<given-names>A. M.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Kappe</surname>
+<given-names>S. H. I.</given-names>
+</string-name>, <article-title>Malaria Parasite Liver Infection and Exoerythrocytic Biology</article-title>, <source>Cold Spring Harbor Perspectives in Medicine</source>. (<year>2017</year>) <volume>7</volume>, no. 6, <pub-id pub-id-type="doi">10.1101/cshperspect.a025486</pub-id>, <elocation-id>a025486</elocation-id>.<pub-id pub-id-type="pmcid">PMC5453383</pub-id><pub-id pub-id-type="pmid">28242785</pub-id></mixed-citation></ref><ref id="bib-0031"><label>31</label><mixed-citation publication-type="journal" id="cit-0031">
+<string-name name-style="western">
+<surname>Srinivasan</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Coppens</surname>
+<given-names>I.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Jacobs-Lorena</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Distinct Roles of <italic toggle="yes">Plasmodium</italic> Rhomboid 1 in Parasite Development and Malaria Pathogenesis</article-title>, <source>PLoS Pathogens</source>. (<year>2009</year>) <volume>5</volume>, no. 1, <pub-id pub-id-type="doi">10.1371/journal.ppat.1000262</pub-id>, <elocation-id>e1000262</elocation-id>.<pub-id pub-id-type="pmcid">PMC2607553</pub-id><pub-id pub-id-type="pmid">19148267</pub-id></mixed-citation></ref><ref id="bib-0032"><label>32</label><mixed-citation publication-type="journal" id="cit-0032">
+<string-name name-style="western">
+<surname>O’Donnell</surname>
+<given-names>R. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hackett</surname>
+<given-names>F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Howell</surname>
+<given-names>S. A.</given-names>
+</string-name>, et al.<article-title>Intramembrane Proteolysis Mediates Shedding of a Key Adhesin During Erythrocyte Invasion by the Malaria Parasite</article-title>, <source>The Journal of Cell Biology</source>. (<year>2006</year>) <volume>174</volume>, no. 7, <fpage>1023</fpage>–<lpage>1033</lpage>, <pub-id pub-id-type="doi">10.1083/jcb.200604136</pub-id>.<pub-id pub-id-type="pmcid">PMC2064393</pub-id><pub-id pub-id-type="pmid">17000879</pub-id></mixed-citation></ref><ref id="bib-0033"><label>33</label><mixed-citation publication-type="journal" id="cit-0033">
+<string-name name-style="western">
+<surname>Foroutan</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zaki</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Tavakoli</surname>
+<given-names>S.</given-names>
+</string-name>, et al.<article-title>Rhomboid Antigens Are Promising Targets in the Vaccine Development Against, <italic toggle="yes">Toxoplasma gondii</italic>
+</article-title>, <source>Excli Journal</source>. (<year>2019</year>) <volume>18</volume>, <fpage>259</fpage>–<lpage>272</lpage>, <pub-id pub-id-type="doi">10.17179/excli2018-1993</pub-id>.<pub-id pub-id-type="pmcid">PMC6635731</pub-id><pub-id pub-id-type="pmid">31337999</pub-id></mixed-citation></ref><ref id="bib-0034"><label>34</label><mixed-citation publication-type="journal" id="cit-0034">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>N. Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>M.</given-names>
+</string-name>, et al.<article-title>Protective Efficacy of Two Novel DNA Vaccines Expressing <italic toggle="yes">Toxoplasma gondii</italic> Rhomboid 4 and Rhomboid 5 Proteins Against Acute and Chronic Toxoplasmosis in Mice</article-title>, <source>Expert Review of Vaccines</source>. (<year>2015</year>) <volume>14</volume>, no. 9, <fpage>1289</fpage>–<lpage>1297</lpage>, <pub-id pub-id-type="doi">10.1586/14760584.2015.1061938</pub-id>.<pub-id pub-id-type="pmid">26111968</pub-id></mixed-citation></ref><ref id="bib-0035"><label>35</label><mixed-citation publication-type="journal" id="cit-0035">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Han</surname>
+<given-names>Q.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Gong</surname>
+<given-names>P.</given-names>
+</string-name>, et al.<article-title>
+<italic toggle="yes">Toxoplasma gondii</italic> Rhomboid Protein 1 (TgROM1) Is a Potential Vaccine Candidate Against Toxoplasmosis</article-title>, <source>Veterinary Parasitology</source>. (<year>2012</year>) <volume>184</volume>, no. 2–4, <fpage>154</fpage>–<lpage>160</lpage>, <pub-id pub-id-type="doi">10.1016/j.vetpar.2011.08.014</pub-id>.<pub-id pub-id-type="pmid">21906881</pub-id></mixed-citation></ref><ref id="bib-0036"><label>36</label><mixed-citation publication-type="journal" id="cit-0036">
+<string-name name-style="western">
+<surname>Han</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lu</surname>
+<given-names>G.</given-names>
+</string-name>, et al.<article-title>Protection via a ROM4 DNA Vaccine and Peptide Against <italic toggle="yes">Toxoplasma gondii</italic> in BALB/c Mice</article-title>, <source>BMC Infectious Diseases</source>. (<year>2017</year>) <volume>17</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s12879-016-2104-z</pub-id>, <elocation-id>59</elocation-id>.<pub-id pub-id-type="pmcid">PMC5225637</pub-id><pub-id pub-id-type="pmid">28077075</pub-id></mixed-citation></ref><ref id="bib-0037"><label>37</label><mixed-citation publication-type="journal" id="cit-0037">
+<string-name name-style="western">
+<surname>Chang</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>X.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Gong</surname>
+<given-names>P.</given-names>
+</string-name>, et al.<article-title>Identification and Characterization of Letm1 Gene in, <italic toggle="yes">Toxoplasma gondii</italic>
+</article-title>, <source>Acta Biochimica et Biophysica Sinica</source>. (<year>2018</year>) <volume>51</volume>, no. 1, <fpage>78</fpage>–<lpage>87</lpage>, <pub-id pub-id-type="doi">10.1093/abbs/gmy138</pub-id>.<pub-id pub-id-type="pmid">30423025</pub-id></mixed-citation></ref><ref id="bib-0038"><label>38</label><mixed-citation publication-type="journal" id="cit-0038">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>N.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>S.</given-names>
+</string-name>, et al.<article-title>Protective Immunity Against, <italic toggle="yes">Neospora caninum</italic>, Infection Induced by 14-3-3 Protein in Mice</article-title>, <source>Frontiers in Veterinary Science</source>. (<year>2021</year>) <volume>8</volume>, <pub-id pub-id-type="doi">10.3389/fvets.2021.638173</pub-id>, <elocation-id>638173</elocation-id>.<pub-id pub-id-type="pmcid">PMC7965954</pub-id><pub-id pub-id-type="pmid">33748214</pub-id></mixed-citation></ref><ref id="bib-0039"><label>39</label><mixed-citation publication-type="journal" id="cit-0039">
+<string-name name-style="western">
+<surname>Costa</surname>
+<given-names>R. C.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Mesquita</surname>
+<given-names>L. P.</given-names>
+</string-name>, et al.<article-title>The Pathogenicity of Two <italic toggle="yes">Neospora caninum</italic> Goat Strains in a BALB/c Mouse Model</article-title>, <source>Experimental Parasitology</source>. (<year>2019</year>) <volume>205</volume>, <pub-id pub-id-type="doi">10.1016/j.exppara.2019.107736</pub-id>, <elocation-id>107736</elocation-id>.<pub-id pub-id-type="pmid">31442455</pub-id></mixed-citation></ref><ref id="bib-0040"><label>40</label><mixed-citation publication-type="journal" id="cit-0040">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Q.</given-names>
+</string-name>, <article-title>NcPuf1 Is a Key Virulence Factor in <italic toggle="yes">Neospora caninum</italic>
+</article-title>, <source>Pathogens</source>. (<year>2020</year>) <volume>9</volume>, no. 12, <pub-id pub-id-type="doi">10.3390/pathogens9121019</pub-id>, <elocation-id>1019</elocation-id>.<pub-id pub-id-type="pmcid">PMC7761618</pub-id><pub-id pub-id-type="pmid">33276672</pub-id></mixed-citation></ref><ref id="bib-0041"><label>41</label><mixed-citation publication-type="journal" id="cit-0041">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fu</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Yu</surname>
+<given-names>X.</given-names>
+</string-name>, et al.<article-title>WH3 Δrop18 Acts as a Live Attenuated Vaccine Against Acute and Chronic Toxoplasmosis</article-title>, <source>npj Vaccines</source>. (<year>2024</year>) <volume>9</volume>, no. 1, <pub-id pub-id-type="doi">10.1038/s41541-024-00996-9</pub-id>, <elocation-id>197</elocation-id>.<pub-id pub-id-type="pmcid">PMC11500380</pub-id><pub-id pub-id-type="pmid">39443531</pub-id></mixed-citation></ref><ref id="bib-0042"><label>42</label><mixed-citation publication-type="journal" id="cit-0042">
+<string-name name-style="western">
+<surname>Marugan-Hernandez</surname>
+<given-names>V.</given-names>
+</string-name>, <article-title>
+<italic toggle="yes">Neospora caninum</italic> and Bovine Neosporosis: Current Vaccine Research</article-title>, <source>Journal of Comparative Pathology</source>. (<year>2017</year>) <volume>157</volume>, no. 2-3, <fpage>193</fpage>–<lpage>200</lpage>, <pub-id pub-id-type="doi">10.1016/j.jcpa.2017.08.001</pub-id>.<pub-id pub-id-type="pmid">28942304</pub-id></mixed-citation></ref><ref id="bib-0043"><label>43</label><mixed-citation publication-type="journal" id="cit-0043">
+<string-name name-style="western">
+<surname>Cannas</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Naguleswaran</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Müller</surname>
+<given-names>N.</given-names>
+</string-name>, et al.<article-title>Vaccination of Mice Against Experimental <italic toggle="yes">Neospora caninum</italic> Infection Using NcSAG1- and NcSRS2-Based Recombinant Antigens and DNA Vaccines</article-title>, <source>Parasitology</source>. (<year>2003</year>) <volume>126</volume>, no. 4, <fpage>303</fpage>–<lpage>312</lpage>, <pub-id pub-id-type="doi">10.1017/S0031182002002895</pub-id>.<pub-id pub-id-type="pmid">12741509</pub-id></mixed-citation></ref><ref id="bib-0044"><label>44</label><mixed-citation publication-type="journal" id="cit-0044">
+<string-name name-style="western">
+<surname>Debache</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Guionaud</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Alaeddine</surname>
+<given-names>F.</given-names>
+</string-name>, et al.<article-title>Intraperitoneal and Intra-Nasal Vaccination of Mice With Three Distinct Recombinant <italic toggle="yes">Neospora caninum</italic> Antigens Results in Differential Effects With Regard to Protection Against Experimental Challenge With <italic toggle="yes">Neospora caninum</italic> Tachyzoites</article-title>, <source>Parasitology</source>. (<year>2010</year>) <volume>137</volume>, no. 2, <fpage>229</fpage>–<lpage>240</lpage>, <pub-id pub-id-type="doi">10.1017/S0031182009991259</pub-id>.<pub-id pub-id-type="pmid">19835644</pub-id></mixed-citation></ref><ref id="bib-0045"><label>45</label><mixed-citation publication-type="journal" id="cit-0045">
+<string-name name-style="western">
+<surname>Monney</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rütti</surname>
+<given-names>D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Schorer</surname>
+<given-names>M.</given-names>
+</string-name>, et al.<article-title>RecNcMIC3-1-R Is a Microneme- and Rhoptry-Based Chimeric Antigen that Protects Against Acute Neosporosis and Limits Cerebral Parasite Load in the Mouse Model for <italic toggle="yes">Neospora caninum</italic> Infection</article-title>, <source>Vaccine</source>. (<year>2011</year>) <volume>29</volume>, no. 40, <fpage>6967</fpage>–<lpage>6975</lpage>, <pub-id pub-id-type="doi">10.1016/j.vaccine.2011.07.038</pub-id>.<pub-id pub-id-type="pmid">21787824</pub-id></mixed-citation></ref><ref id="bib-0046"><label>46</label><mixed-citation publication-type="journal" id="cit-0046">
+<string-name name-style="western">
+<surname>Regidor-Cerrillo</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gómez-Bautista</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Pereira-Bueno</surname>
+<given-names>J.</given-names>
+</string-name>, et al.<article-title>Isolation and Genetic Characterization of <italic toggle="yes">Neospora caninum</italic> From Asymptomatic Calves in Spain</article-title>, <source>Parasitology</source>. (<year>2008</year>) <volume>135</volume>, no. 14, <fpage>1651</fpage>–<lpage>1659</lpage>, <pub-id pub-id-type="doi">10.1017/S003118200800509X</pub-id>.<pub-id pub-id-type="pmid">18980700</pub-id></mixed-citation></ref><ref id="bib-0047"><label>47</label><mixed-citation publication-type="journal" id="cit-0047">
+<string-name name-style="western">
+<surname>Rojo-Montejo</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Collantes-Fernández</surname>
+<given-names>E.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Pérez-Zaballos</surname>
+<given-names>F.</given-names>
+</string-name>, et al.<article-title>Effect of Vaccination of Cattle With the Low Virulence Nc-Spain 1H Isolate of <italic toggle="yes">Neospora caninum</italic> Against a Heterologous Challenge in Early and Mid-Gestation</article-title>, <source>Veterinary Research</source>. (<year>2013</year>) <volume>44</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/1297-9716-44-106</pub-id>, <elocation-id>106</elocation-id>.<pub-id pub-id-type="pmcid">PMC4176088</pub-id><pub-id pub-id-type="pmid">24180373</pub-id></mixed-citation></ref><ref id="bib-0048"><label>48</label><mixed-citation publication-type="journal" id="cit-0048">
+<string-name name-style="western">
+<surname>Marugán-Hernández</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ortega-Mora</surname>
+<given-names>L. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Aguado-Martínez</surname>
+<given-names>A.</given-names>
+</string-name>, et al.<article-title>Transgenic <italic toggle="yes">Neospora caninum</italic> Strains Constitutively Expressing the Bradyzoite NcSAG4 Protein Proved to Be Safe and Conferred Significant Levels of Protection Against Vertical Transmission When Used as Live Vaccines in Mice</article-title>, <source>Vaccine</source>. (<year>2011</year>) <volume>29</volume>, no. 44, <fpage>7867</fpage>–<lpage>7874</lpage>, <pub-id pub-id-type="doi">10.1016/j.vaccine.2011.07.091</pub-id>.<pub-id pub-id-type="pmid">21816191</pub-id></mixed-citation></ref><ref id="bib-0049"><label>49</label><mixed-citation publication-type="journal" id="cit-0049">
+<string-name name-style="western">
+<surname>Nishikawa</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shimoda</surname>
+<given-names>N.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Fereig</surname>
+<given-names>R. M.</given-names>
+</string-name>, et al.<article-title>
+<italic toggle="yes">Neospora caninum</italic>, Dense Granule Protein 7 Regulates the Pathogenesis of Neosporosis by Modulating Host Immune Response</article-title>, <source>Applied and Environmental Microbiology</source>. (<year>2018</year>) <volume>84</volume>, no. 18, <fpage>e01350</fpage>–<lpage>e01318</lpage>, <pub-id pub-id-type="doi">10.1128/AEM.01350-18</pub-id>.<pub-id pub-id-type="pmcid">PMC6121998</pub-id><pub-id pub-id-type="pmid">30006392</pub-id></mixed-citation></ref><ref id="bib-0050"><label>50</label><mixed-citation publication-type="journal" id="cit-0050">
+<string-name name-style="western">
+<surname>Besteiro</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dubremetz</surname>
+<given-names>J. F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lebrun</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>The Moving Junction of Apicomplexan Parasites: A Key Structure for Invasion</article-title>, <source>Cellular Microbiology</source>. (<year>2011</year>) <volume>13</volume>, no. 6, <fpage>797</fpage>–<lpage>805</lpage>, <pub-id pub-id-type="doi">10.1111/j.1462-5822.2011.01597.x</pub-id>.<pub-id pub-id-type="pmid">21535344</pub-id></mixed-citation></ref><ref id="bib-0051"><label>51</label><mixed-citation publication-type="journal" id="cit-0051">
+<string-name name-style="western">
+<surname>Buguliskis</surname>
+<given-names>J. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Brossier</surname>
+<given-names>F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Shuman</surname>
+<given-names>J.</given-names>
+</string-name>, et al.<article-title>Rhomboid 4 (ROM4) Affects the Processing of Surface Adhesins and Facilitates Host Cell Invasion by <italic toggle="yes">Toxoplasma gondii</italic>
+</article-title>, <source>PLoS Pathogens</source>. (<year>2010</year>) <volume>6</volume>, no. 4, <pub-id pub-id-type="doi">10.1371/journal.ppat.1000858</pub-id>, <elocation-id>e1000858</elocation-id>.<pub-id pub-id-type="pmcid">PMC2858701</pub-id><pub-id pub-id-type="pmid">20421941</pub-id></mixed-citation></ref><ref id="bib-0052"><label>52</label><mixed-citation publication-type="journal" id="cit-0052">
+<string-name name-style="western">
+<surname>Sayles</surname>
+<given-names>P. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gibson</surname>
+<given-names>G. W.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>L. L.</given-names>
+</string-name>, <article-title>B Cells Are Essential for Vaccination-Induced Resistance to Virulent <italic toggle="yes">Toxoplasma gondii</italic>
+</article-title>, <source>Infection and Immunity</source>. (<year>2000</year>) <volume>68</volume>, no. 3, <fpage>1026</fpage>–<lpage>1033</lpage>, <pub-id pub-id-type="doi">10.1128/IAI.68.3.1026-1033.2000</pub-id>.<pub-id pub-id-type="pmcid">PMC97244</pub-id><pub-id pub-id-type="pmid">10678903</pub-id></mixed-citation></ref><ref id="bib-0053"><label>53</label><mixed-citation publication-type="journal" id="cit-0053">
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J. L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>S. Y.</given-names>
+</string-name>, et al.<article-title>Immune Responses and Protection After DNA Vaccination Against <italic toggle="yes">Toxoplasma gondii</italic> Calcium-Dependent Protein Kinase 2 (TgCDPK2)</article-title>, <source>Parasite</source>. (<year>2017</year>) <volume>24</volume>, <pub-id pub-id-type="doi">10.1051/parasite/2017045</pub-id>, <elocation-id>41</elocation-id>.<pub-id pub-id-type="pmcid">PMC5678354</pub-id><pub-id pub-id-type="pmid">29119944</pub-id></mixed-citation></ref><ref id="bib-0054"><label>54</label><mixed-citation publication-type="journal" id="cit-0054">
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>I. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Schwartzman</surname>
+<given-names>J. D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Fonseka</surname>
+<given-names>S.</given-names>
+</string-name>, et al.<article-title>
+<italic toggle="yes">Neospora caninum</italic>: Role for Immune Cytokines in Host Immunity</article-title>, <source>Experimental Parasitology</source>. (<year>1997</year>) <volume>85</volume>, no. 1, <fpage>24</fpage>–<lpage>34</lpage>, <pub-id pub-id-type="doi">10.1006/expr.1996.4110</pub-id>.<pub-id pub-id-type="pmid">9024199</pub-id></mixed-citation></ref><ref id="bib-0055"><label>55</label><mixed-citation publication-type="journal" id="cit-0055">
+<string-name name-style="western">
+<surname>Zheng</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lou</surname>
+<given-names>D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ding</surname>
+<given-names>J.</given-names>
+</string-name>, et al.<article-title>GRA24-Based DNA Vaccine Prolongs Survival in Mice Challenged With a Virulent, <italic toggle="yes">Toxoplasma gondii</italic>, Strain</article-title>, <source>Frontiers in Immunology</source>. (<year>2019</year>) <volume>10</volume>, <pub-id pub-id-type="doi">10.3389/fimmu.2019.00418</pub-id>, <elocation-id>418</elocation-id>.<pub-id pub-id-type="pmcid">PMC6414464</pub-id><pub-id pub-id-type="pmid">30894865</pub-id></mixed-citation></ref><ref id="bib-0056"><label>56</label><mixed-citation publication-type="journal" id="cit-0056">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Xiu</surname>
+<given-names>F.</given-names>
+</string-name>, et al.<article-title>Characterization of Exosomes Derived From <italic toggle="yes">Toxoplasma gondii</italic> and Their Functions in Modulating Immune Responses</article-title>, <source>International Journal of Nanomedicine</source>. (<year>2018</year>) <volume>13</volume>, <fpage>467</fpage>–<lpage>477</lpage>, <pub-id pub-id-type="doi">10.2147/IJN.S151110</pub-id>.<pub-id pub-id-type="pmcid">PMC5783023</pub-id><pub-id pub-id-type="pmid">29403276</pub-id></mixed-citation></ref><ref id="bib-0057"><label>57</label><mixed-citation publication-type="journal" id="cit-0057">
+<string-name name-style="western">
+<surname>Oliveira</surname>
+<given-names>B. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sidónio</surname>
+<given-names>B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Correia</surname>
+<given-names>A.</given-names>
+</string-name>, et al.<article-title>Cytokine Production by Bovine Adipose Tissue Stromal Vascular Fraction Cells Upon <italic toggle="yes">Neospora caninum</italic> Stimulation</article-title>, <source>Scientific Reports</source>. (<year>2024</year>) <volume>14</volume>, no. 1, <pub-id pub-id-type="doi">10.1038/s41598-024-58885-z</pub-id>, <elocation-id>8444</elocation-id>.<pub-id pub-id-type="pmcid">PMC11006870</pub-id><pub-id pub-id-type="pmid">38600105</pub-id></mixed-citation></ref><ref id="bib-0058"><label>58</label><mixed-citation publication-type="journal" id="cit-0058">
+<string-name name-style="western">
+<surname>Jankovic</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kullberg</surname>
+<given-names>M. C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Feng</surname>
+<given-names>C. G.</given-names>
+</string-name>, et al.<article-title>Conventional T-Bet(+)Foxp3(-) Th1 Cells Are the Major Source of Host-Protective Regulatory IL-10 During Intracellular Protozoan Infection</article-title>, <source>The Journal of Experimental Medicine</source>. (<year>2007</year>) <volume>204</volume>, no. 2, <fpage>273</fpage>–<lpage>283</lpage>, <pub-id pub-id-type="doi">10.1084/jem.20062175</pub-id>.<pub-id pub-id-type="pmcid">PMC2118735</pub-id><pub-id pub-id-type="pmid">17283209</pub-id></mixed-citation></ref><ref id="bib-0059"><label>59</label><mixed-citation publication-type="journal" id="cit-0059">
+<string-name name-style="western">
+<surname>Rutz</surname>
+<given-names>S.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Ouyang</surname>
+<given-names>W.</given-names>
+</string-name>, <article-title>Regulation of Interleukin-10 Expression</article-title>, <source>Yeast Membrane Transport</source>. (<year>2016</year>) <volume>941</volume>, <fpage>89</fpage>–<lpage>116</lpage>, <pub-id pub-id-type="doi">10.1007/978-94-024-0921-5</pub-id>.<pub-id pub-id-type="pmid">27734410</pub-id></mixed-citation></ref><ref id="bib-0060"><label>60</label><mixed-citation publication-type="journal" id="cit-0060">
+<string-name name-style="western">
+<surname>Jenkins</surname>
+<given-names>M. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tuo</surname>
+<given-names>W.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Dubey</surname>
+<given-names>J. P.</given-names>
+</string-name>, <article-title>Evaluation of Vaccination With <italic toggle="yes">Neospora caninum</italic> Protein for Prevention of Fetal Loss Associated With Experimentally Induced Neosporosis in Sheep</article-title>, <source>American Journal of Veterinary Research</source>. (<year>2004</year>) <volume>65</volume>, no. 10, <fpage>1404</fpage>–<lpage>1408</lpage>, <pub-id pub-id-type="doi">10.2460/ajvr.2004.65.1404</pub-id>.<pub-id pub-id-type="pmid">15524328</pub-id></mixed-citation></ref><ref id="bib-0061"><label>61</label><mixed-citation publication-type="journal" id="cit-0061">
+<string-name name-style="western">
+<surname>Elkind</surname>
+<given-names>M. S.</given-names>
+</string-name>, <article-title>Secondary Stroke Prevention: Review of Clinical Trials</article-title>, <source>Clinical Cardiology</source>. (<year>2004</year>) <volume>27</volume>, no. S2, <fpage>25</fpage>–<lpage>35</lpage>, <pub-id pub-id-type="doi">10.1002/clc.4960271405</pub-id>.<pub-id pub-id-type="pmcid">PMC6654407</pub-id><pub-id pub-id-type="pmid">15188933</pub-id></mixed-citation></ref><ref id="bib-0062"><label>62</label><mixed-citation publication-type="journal" id="cit-0062">
+<string-name name-style="western">
+<surname>Tuo</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Feng</surname>
+<given-names>X.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Cao</surname>
+<given-names>L.</given-names>
+</string-name>, et al.<article-title>Vaccination With <italic toggle="yes">Neospora caninum</italic>-Cyclophilin and -Profilin Confers Partial Protection Against Experimental Neosporosis-Induced Abortion in Sheep</article-title>, <source>Vaccine</source>. (<year>2021</year>) <volume>39</volume>, no. 32, <fpage>4534</fpage>–<lpage>4544</lpage>, <pub-id pub-id-type="doi">10.1016/j.vaccine.2021.06.032</pub-id>.<pub-id pub-id-type="pmid">34176703</pub-id></mixed-citation></ref></ref-list></back></article>

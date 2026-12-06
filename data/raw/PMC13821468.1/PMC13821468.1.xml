@@ -1,0 +1,748 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="avj70145" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Aust Vet J</journal-id><journal-id journal-id-type="iso-abbrev">Aust Vet J</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">0370616</journal-id><journal-id journal-id-type="publisher-id">AVJ</journal-id><journal-title-group><journal-title>Australian Veterinary Journal</journal-title></journal-title-group><issn pub-type="ppub">0005-0423</issn><issn pub-type="epub">1751-0813</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13821468</article-id><article-id pub-id-type="pmcid-ver">PMC13821468.1</article-id><article-id pub-id-type="pmcaid">13821468</article-id><article-id pub-id-type="pmcaiid">13821468</article-id><article-id pub-id-type="pmid">42880357</article-id><article-id pub-id-type="doi">10.1111/avj.70145</article-id><article-id pub-id-type="publisher-id">AVJ70145</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Production Animals</subject></subj-group></article-categories><title-group><article-title>Prediction of pregnancy following transfer of in‐vitro produced embryos using recipient health records, accelerometer sensors and meteorological data in Australian dairy cows</article-title></title-group><contrib-group><contrib id="avj70145-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Johnston</surname><given-names initials="AM">AM</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0007-0927-519X</contrib-id><xref rid="avj70145-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="avj70145-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>anna.johnston@murdoch.edu.au</email></address></contrib><contrib id="avj70145-cr-0002" contrib-type="author"><name name-style="western"><surname>Greene</surname><given-names initials="MD">MD</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0007-8123-2880</contrib-id><xref rid="avj70145-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="avj70145-cr-0003" contrib-type="author"><name name-style="western"><surname>Nevard</surname><given-names initials="R">R</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-1223-6064</contrib-id><xref rid="avj70145-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="avj70145-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="avj70145-cr-0004" contrib-type="author"><name name-style="western"><surname>House</surname><given-names initials="J">J</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6174-6565</contrib-id><xref rid="avj70145-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="avj70145-cr-0005" contrib-type="author"><name name-style="western"><surname>Rowe</surname><given-names initials="S">S</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8336-6523</contrib-id><xref rid="avj70145-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="avj70145-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Sydney School of Veterinary Science</named-content>
+<institution>The University of Sydney</institution>
+<city>Camden</city>
+<named-content content-type="country-part">New South Wales</named-content>
+<country country="AU">Australia</country>
+</aff><aff id="avj70145-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">School of Veterinary Medicine</named-content>
+<institution>Murdoch University</institution>
+<city>Murdoch</city>
+<named-content content-type="country-part">Western Australia</named-content>
+<country country="AU">Australia</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+Corresponding author.<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>15</day><month>10</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>12</month><year>2026</year></pub-date><volume>104</volume><issue seq="20">12</issue><issue-id pub-id-type="pmc-issue-id">526258</issue-id><issue-id pub-id-type="doi">10.1111/avj.v104.12</issue-id><fpage>821</fpage><lpage>833</lpage><history><date date-type="rev-recd"><day>01</day><month>9</month><year>2026</year></date><date date-type="received"><day>30</day><month>3</month><year>2026</year></date><date date-type="accepted"><day>21</day><month>9</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>01</day><month>12</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>01</day><month>12</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-12-02 23:41:39.777"><day>02</day><month>12</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Australian Veterinary Journal</italic> published by John Wiley &amp; Sons Australia, Ltd on behalf of Australian Veterinary Association.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="AVJ-104-821.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:AVJ-104-821.pdf"/><abstract><p>Embryo transfer (ET) in dairy cattle has long been used for the dissemination of elite genetics. However, achieving consistently high pregnancy rates remains a major challenge, particularly in high‐producing lactating dairy cows receiving <italic toggle="no">in‐vitro</italic> produced (IVP) embryos. We hypothesised that recipient selection and ET program timing could be optimised using individual items of recipient and meteorological data that are routinely available on dairy farms. To investigate this hypothesis, we conducted an observational study that explored associations between recipient characteristics, health events, sensor‐derived activity alerts, meteorological variables and their ability to predict successful pregnancy following ET (P/ET) in an on‐farm IVP embryo program. Cow health data and ear tag health sensor alerts from a commercial dairy herd in southern Australia were used to compile a retrospective dataset of 5770 embryo transfers (ETs) in 4681 recipients. Meteorological records from two nearby weather stations were used to calculate temperature humidity index (THI). Univariable generalised linear models were used to test associations between predictors and P/ET. Outputs from models included risk differences (RD), P‐values, 95% confidence intervals and area under the curve (AUC). Population RD were calculated using tabular methods. Recipient parity, days in milk (DIM), calving interval, metritis events and ‘very sick’ ear‐tag sensor alerts were associated with P/ET, as were temperature and THI variables. Area under the curve values were close to 0.50 (range 0.50–0.55) and population RD values from many exposure variables were close to 0, indicating that optimising the ET program using individual variables as done in this study, under the conditions in this herd may have limited impact on the overall P/ET. Therefore, further research is needed to evaluate other methodologies to predict P/ET. Furthermore, future studies should incorporate non‐recipient factors, such as embryo quality. It is unclear if the associations observed in this study are due to causal relationships; therefore, we recommend that observational and intervention studies be conducted to verify this.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="avj70145-kwd-0001">climate</kwd><kwd id="avj70145-kwd-0002">Embryo transfer</kwd><kwd id="avj70145-kwd-0003">IVP embryo</kwd><kwd id="avj70145-kwd-0004">recipient cow</kwd><kwd id="avj70145-kwd-0005">remote monitoring</kwd><kwd id="avj70145-kwd-0006">sensors</kwd></kwd-group><counts><fig-count count="4"/><table-count count="7"/><page-count count="13"/><word-count count="10000"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:01.12.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="avj70145-body-0001"><def-list list-content="abbreviations" id="avj70145-dl-0101"><title>Abbreviations</title><def-item><term id="avj70145-li-0101">AI</term><def id="avj70145-li-0102"><p>artificial insemination</p></def></def-item><def-item><term id="avj70145-li-0103">AUC</term><def id="avj70145-li-0104"><p>area under the curve</p></def></def-item><def-item><term id="avj70145-li-0105">CL</term><def id="avj70145-li-0106"><p>corpus luteum</p></def></def-item><def-item><term id="avj70145-li-0107">COC</term><def id="avj70145-li-0108"><p>cumulus‐oocyte complexes</p></def></def-item><def-item><term id="avj70145-li-0109">DIM</term><def id="avj70145-li-0110"><p>days in milk</p></def></def-item><def-item><term id="avj70145-li-0011">ET</term><def id="avj70145-li-0012"><p>embryo transfer</p></def></def-item><def-item><term id="avj70145-li-0013">GnRH</term><def id="avj70145-li-0014"><p>Gonadotropin‐releasing hormone</p></def></def-item><def-item><term id="avj70145-li-0015">IVP</term><def id="avj70145-li-0016"><p>
+<italic toggle="yes">in vitro</italic> produced</p></def></def-item><def-item><term id="avj70145-li-0017">OPU</term><def id="avj70145-li-0018"><p>ovum pick‐up</p></def></def-item><def-item><term id="avj70145-li-0019">P/ET</term><def id="avj70145-li-0020"><p>pregnancy per embryo transfer</p></def></def-item><def-item><term id="avj70145-li-0021">RD</term><def id="avj70145-li-0022"><p>risk difference</p></def></def-item><def-item><term id="avj70145-li-0023">THI</term><def id="avj70145-li-0024"><p>temperature humidity index</p></def></def-item></def-list><p>Embryo transfer (ET) is increasingly used by dairy producers to achieve gains in productivity and profitability through the rapid dissemination of elite genetics.<xref rid="avj70145-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> However, ET programs using <italic toggle="yes">in vitro</italic> produced (IVP) embryos are labour intensive,<xref rid="avj70145-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> have a higher cost per breeding and pregnancy compared to artificial insemination (AI), and often have greater variability in pregnancy rates than AI and natural mating.<xref rid="avj70145-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> Although a plethora of research has focused on how donor preparation, oocyte harvest and <italic toggle="yes">in vitro</italic> embryo production impact P/ET, less is known about recipient factors, which could be used in the recipient selection process.<xref rid="avj70145-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>
+</p><p>For example, there is evidence that recipient cow demographics, such as parity, DIM, calving interval and dry period length are associated with P/ET and thus may be an important consideration in the enrolment of recipients in an ET program. However, much of the evidence of the association between these factors and P/ET is inconsistent. For example, the correlation between DIM of recipient cows and P/ET has both been reported to be positively associated in one study,<xref rid="avj70145-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> while another reported no associations.<xref rid="avj70145-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> Likewise, recipient cow parity has both been reported to have no relationship with ET success,<xref rid="avj70145-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> and to be negatively associated with P/ET.<xref rid="avj70145-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+</p><p>Recent recipient health events have also been found to be associated with P/ET and reproductive efficiency. For example, cows with a history of metritis have been found to have 5.5%–17.3% lower P/ET than cows without metritis,<xref rid="avj70145-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="avj70145-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> which is likely due to an unfavourable environment for the establishment and maintenance of pregnancy.<xref rid="avj70145-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> Mastitis has also been associated with reduced P/ET. For example, Barbosa, Oliveira, Pereira, Moreira, Vasconcelos, Silper, Cerri and Vasconcelos<xref rid="avj70145-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> found that recipients with elevated somatic cell counts had reduced P/ET. As a combined group, lameness, pneumonia and displaced abomasum events were not associated with a decrease in P/ET in other previous studies.<xref rid="avj70145-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> Furthermore, wearable precision dairy monitoring sensors are increasingly being used on farms to identify cows with disease events. Consequently, we hypothesise that alerts from such systems, which function as proxies for disease events, may also be associated with P/ET. In summary, we hypothesise that identification of recipient risk factors for P/ET could optimise the recipient selection process so that only recipients with a higher probability of pregnancy are enrolled in the ET program.</p><p>We also hypothesise that outcomes from ET programs could be improved by strategically timing the program to coincide with optimal weather conditions. It has long been acknowledged that the reproductive efficiency of dairy cattle is influenced by periods of heat stress. Heat stress has been reported to increase the incidence of anovulation at oestrus,<xref rid="avj70145-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> decrease fertilisation rate,<xref rid="avj70145-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> and reduce the rate of embryo development in the first few days after conception.<xref rid="avj70145-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> The temperature‐humidity index (THI) is commonly used as a measure of heat exposure in cattle, with various threshold values for negative reproductive effects being proposed to range from 68 to 74 THI units.<xref rid="avj70145-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> Decreased conception rates in AI systems have been reported by a threshold of THI 72,<xref rid="avj70145-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> THI 73,<xref rid="avj70145-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> and THI 75.<xref rid="avj70145-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> ET has previously been recommended as a tool that can be utilised to bypass some of the deleterious effects of heat stress on fertilisation and oocyte quality in heat‐stressed cows.<xref rid="avj70145-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="avj70145-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="avj70145-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> However, studies continue to report a negative association between warmer weather conditions and P/ET in lactating recipient cows.<xref rid="avj70145-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="avj70145-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> Therefore, more research is needed to explore associations between THI and P/ET so that the timing of ET programs can be optimised.</p><p>The objective of this study was to explore whether individual recipient data variables (demographics, health events, ear‐tag sensor alerts) and meteorological variables (temperature, humidity and THI) available on dairy farms were associated with, and could individually predict, pregnancy per ET (P/ET). We believed that identification of associations could be used to help farmers select fertile ET recipients and strategically time ET programs.</p><sec sec-type="materials-and-methods" id="avj70145-sec-0002"><title>Materials and methods</title><p>Animal ethics approval was not required as this analysis used retrospective herd records. It was determined that at least 695 ET events were needed to detect a difference in P/ET (10% in exposed vs 30% in unexposed, with an exposure prevalence of 5%), when using an alpha of 0.05 (two‐sided) and power of 0.8. We ultimately selected all available data, resulting in a much larger sample size (5770 ETs in 4681 animals).</p><sec id="avj70145-sec-0003"><title>
+Description of the study herd
+</title><p>Herd records were collected from a commercial year‐round calving Holstein dairy herd averaging 40.5 L milk/cow, located in southern Australia during October 2020 to March 2022. The cows were fed a total mixed ration and housed in a free‐stall tunnel barn system fitted with fans, using sand bedding. Sprinklers were used to cool cows when the ambient temperature exceeded 20°C. They were positioned in the feed lanes over the cows while they were eating and were activated by a timer either every 15 minutes (cooler temperatures) or every 5 minutes (warmer temperatures).</p></sec><sec id="avj70145-sec-0004"><title>
+Description of embryo transfer program
+</title><sec id="avj70145-sec-0005"><title>Ovum pick‐up program</title><p>Donor animals consisted of high genetic merit Holstein‐Friesian heifers aged approximately 13 months. An ovum pick‐up (OPU) program was implemented to retrieve the cumulus‐oocyte complexes (COC) using ultrasound‐guided transvaginal aspiration similar to previously described.<xref rid="avj70145-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> Prior to the procedure, donor animals received regional anaesthesia consisting of a caudal epidural using 1 mL/100 kg 2% lignocaine. All visible antral follicles were aspirated using a microconvex 5–10 MHz ultrasound transducer in a moulded probe casing with rigid needle guide (iC9OPU, E.I. Medical Imaging, USA) and aspiration pump (Cook®, Australia) into commercial aspiration media supplemented with heparin at 5–10 U/L. Vacuum pressure and flow rate consisted of 60–70 mmHg and flow rate 15–25 mL/min, respectively, and adjusted accordingly for an 18 gauge 3 inch aspiration needle. Following collection, cumulus‐oocyte complexes were graded according to previously recommended guidelines by the International Embryo Technology Society<xref rid="avj70145-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> and those graded 1, 2 or 3 were transferred into a commercial proprietary maturation medium and incubated at 38.5°C for 24 hours at 5% CO<sub>2</sub> and 95% atmospheric air with saturated humidity. Following the initial OPU, each donor heifer was artificially inseminated and underwent further OPU collections, with each subsequent procedure fortnightly for a total of 12 aspirations.</p></sec><sec id="avj70145-sec-0006"><title>In vitro embryo production</title><p>All stages of in vitro embryo production including maturation, fertilisation and culture were performed on‐site in a purpose‐built climatically controlled laboratory. Following approximately 24 h of maturation, appropriately staged Metaphase II oocytes were selected and co‐incubated with commercial sex‐sorted Holstein‐Friesian spermatozoa. The embryos were then cultured for 7 days in a proprietary medium to the blastocyst and expanded blastocyst stage and graded according to International Embryo Technology Society guidelines.<xref rid="avj70145-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> Following grading, embryos were either transferred fresh into recipients or stored frozen (grade 1 only) in ethylene glycol for later use.</p></sec><sec id="avj70145-sec-0007"><title>Embryo transfer</title><p>Multiple trained ET technicians and veterinarians (more than 10), with a range of experience levels and professional backgrounds, performed the non‐surgical ETs. These personnel were involved across multiple animal cohorts and across embryo types and grades. Both fresh and frozen embryos were used in the farm's ET program, and both were included in this study. Information about the embryos (e.g. fresh vs frozen, grade) was not available for use in this study. The farm's selection criteria for enrolment of recipient cows into the ET program were as follows: nulliparous heifers or parous cows of parity &lt;4 and DIM less than 120 days, presence of at least one corpus luteum at the time of ET, no more than two unsuccessful ETs in the current breeding period, and no detected health problems. It should be noted that ET technicians occasionally selected recipients that did not meet the farm's recipient selection criteria. These recipients were included in our analysis because they met the inclusion criteria for the study (i.e. all transfer events in nulliparous and parous cows with a known outcome confirmed by pregnancy diagnosis at 32–40 days gestation).</p><p>First time ET recipients underwent a modified G6G Presynch + Ovsynch synchronisation program as described by Astiz and Fargas.<xref rid="avj70145-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> The modified G6G consisted of 3 days between the initial Prostaglandin F2a (PG) injection and the first gonadotropin‐releasing hormone (GnRH) injection. Oestrus detection was performed using commercially available ear‐tag devices (CowManager®). Seven days after synchronised oestrus (D7), recipient cows underwent a reproductive examination using transrectal palpation and ultrasonography. The presence of a corpus luteum (CL) was confirmed, and embryos were transferred non‐surgically into the distal portion of the uterine horn ipsilateral to the corresponding ovary with a CL. Second or greater lactation recipient cows that failed to be diagnosed pregnant following their first transfer were subsequently re‐enrolled for a second transfer attempt. Second‐time recipients were resynchronised using the Double PG Ovsynch program as described by Carvalho, Fuenzalida, Ricci, Souza, Barletta, Wiltbank and Fricke.<xref rid="avj70145-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> ET on D7 followed the same protocol as ET in first‐time recipients. Synchrony programs are outlined in Figure <xref rid="avj70145-fig-0001" ref-type="fig">1</xref>.</p><fig position="float" fig-type="Figure" id="avj70145-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Timeline of the modified G6G synchronization program first time recipients and double PG OvSynch for second‐time recipients. Enrolment (day 0) into the study is indicated. GnRH, Gonadorelin; PG, Cloprostenol.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="AVJ-104-821-g004.webp"/></fig></sec></sec><sec id="avj70145-sec-0008"><title>
+Data collection
+</title><p>Recipient demographic and health predictor variables and outcome status were extracted from herd records (Dairy Comp 305, Valley Ag Software, Tulare, CA). The outcome variable was pregnancy per ET, defined as the presence of a viable conceptus diagnosed via transrectal ultrasonography. Pregnancy examinations were conducted by trained veterinarians or experienced technicians according to the routine reproductive management protocols of the study farm. Examinations were performed once between 32 and 40 days of presumed gestation (i.e. 25–33 days post transfer of day seven IVP embryo), and no subsequent pregnancy confirmation was used to define the outcome for this study. As a result, pregnancy losses occurring after the initial examination were not captured and would be classified as pregnant in the dataset. All ET events during the study period with a known pregnancy outcome at this examination were considered eligible and enrolled in the study. The day of enrolment was defined as the day of oestrus following the synchrony program (D0 in Figure <xref rid="avj70145-fig-0001" ref-type="fig">1</xref>).</p><sec id="avj70145-sec-0009"><title>Recipient demographic and health event predictors for P/<styled-content style="fixed-case" toggle="no">ET</styled-content>
+</title><p>Coding of demographic and health events predictors are outlined in Table <xref rid="avj70145-tbl-0001" ref-type="table">1</xref>. Demographic data evaluated as predictors for P/ET included parity, DIM, calving interval (prior to ET), and previous dry period length. Health events evaluated for parous cows included clinical mastitis, metritis, lameness and displaced abomasum. Cows were coded as being exposed (i.e. predictor = 1) to the health event if it was recorded between their most recent calving and enrolment into the study. Clinical mastitis events were detected by farm staff and veterinarians through routine pre‐stripping and visual observation of udders at milking time, and clinical examination of sick cows. Farm veterinarians detected and recorded cases of metritis and displaced abomasum by conducting health checks on cows with CowManager® ear‐tag health alerts or cows identified by farm staff showing signs of illness. Cases of metritis were identified as a cow with purulent or fetid exudate from the vagina in the early post‐partum period, with or without accompanying pyrexia, as defined by previous authors.<xref rid="avj70145-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="avj70145-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> Lameness was detected and treated by farm staff. Pneumonia was infrequently recorded in parous cows and was therefore only evaluated as a predictor in nulliparous heifers, with subjects being coded as exposed if they had at least one case between birth and enrolment. Cases of lameness, mastitis, displaced abomasum and metritis were uncommon in nulliparous heifers and were consequently not evaluated for that group.</p><table-wrap position="float" id="avj70145-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Summary of predictors derived from demographic and health event data in Australian Holstein embryo transfer (ET) recipients</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1">Variable</th><th align="center" valign="top" rowspan="1" colspan="1">Definition</th><th align="center" valign="top" rowspan="1" colspan="1">ET events analysed (excluded)</th></tr></thead><tbody valign="top"><tr><td colspan="3" align="left" valign="top" rowspan="1">Demographic predictor variables</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Parity</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>The parity of the subject at the time of enrolment. Categorical variable.</p>
+<p>0 = nulliparous, 1 = primiparous, 2 = second parity, 3 = third or greater parity.</p>
+</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">5770 (0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Days in milk</td><td align="left" valign="top" rowspan="1" colspan="1">The interval from calving to ET represented as a categorical variable. Groups included: 60–70, 71–80, 81–90, 91–100,101‐120,121–200. Nulliparous heifer ET events were coded as NA.</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">4696 (1074)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Dry period length</td><td align="left" valign="top" rowspan="1" colspan="1">Interval (days) between dry‐off and calving for most recent dry period (continuous variable). Nulliparous and primiparous ET events were coded as NA.</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">1859 (3911)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Calving interval</td><td align="left" valign="top" rowspan="1" colspan="1">Number of days between consecutive calvings. The average was taken for cows with multiple calving intervals. Subjects with less than two calving events were coded as NA. Intervals were grouped into the following categories: &lt;350, 351–370, 371–390, 391–410, 411–430, 431–450,451–500, &gt;500. Categorical variable.</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">1859 (3911)</td></tr><tr><td colspan="3" align="left" valign="top" rowspan="1">Health event predictor variables</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Mastitis</td><td align="left" valign="top" rowspan="1" colspan="1">Clinical mastitis event/s between most recent calving and enrolment. Binary variable. ET events in nulliparous animal were coded as NA.</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">4696 (1074)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Metritis</td><td align="left" valign="top" rowspan="1" colspan="1">Metritis event between most recent calving and enrolment. Binary variable. ET events in nulliparous animal were coded as NA.</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">4696 (1074)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Lame</td><td align="left" valign="top" rowspan="1" colspan="1">Lameness event/s between most recent calving and enrolment. Binary variable. ET events in nulliparous animal were coded as NA.</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">4696 (1074)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Displaced abomasum</td><td align="left" valign="top" rowspan="1" colspan="1">Displaced abomasum event/s between most recent calving and enrolment. Binary variable. ET events in nulliparous animal were coded as NA.</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">4696 (1074)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Pneumonia</td><td align="left" valign="top" rowspan="1" colspan="1">Pneumonia event/s between birth and enrolment. ET events in parous animals were coded as NA. Binary variable.</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">1074 (4696)</td></tr></tbody></table><table-wrap-foot id="avj70145-ntgp-0001"><fn id="avj70145-note-0001"><p>
+<italic toggle="yes">Note</italic>: NA denotes ‘not available’ data.</p></fn></table-wrap-foot></table-wrap></sec><sec id="avj70145-sec-0010"><title>Sensor alert data</title><p>All cows were fitted with a triaxial accelerometer ear‐tag sensor (CowManager®, Agis, Harmelen, the Netherlands) at least 1 month prior to their first calving, which was then left in place for subsequent lactations. Nulliparous heifers were excluded from sensor alert variable analysis as no sensor data were available. The sensor alert predictor variables were ‘suspicious sick alert’, ‘sick alert’, ‘very sick alert’, ‘no movement alert’ and ‘transition alert’. The manufacturers’ descriptions of each alert are shown in Table <xref rid="avj70145-tbl-0002" ref-type="table">2</xref>. Sensor alert predictors were coded as exposed if an alert was recorded between the most recent calving and enrolment into the study for all alert types except for transition alerts, which were coded as exposed if an alert was recorded during the dry period prior to most recent calving.</p><table-wrap position="float" id="avj70145-tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Summary of predictors derived from ear‐tag sensor data in Australian Holstein embryo transfer (ET) recipients</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1">Variable</th><th align="center" valign="top" rowspan="1" colspan="1">Definition</th><th align="center" valign="top" rowspan="1" colspan="1">ET events analysed (excluded)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Suspicious sick alert</td><td align="left" valign="top" rowspan="1" colspan="1">An ear‐tag sensor alert indicating that the cow had decreased activity or moderately impaired eating and rumination time between most recent calving and selection for the ET program. 1 = one or more alerts. 0 = no alerts</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">3600 (2170)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Sick alert</td><td align="left" valign="top" rowspan="1" colspan="1">An ear‐tag sensor alert indicating that the cow was much less active with greatly reduced eating and rumination time between most recent calving and selection for the ET program. 1 = one or more alerts. 0 = no alerts</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">3600 (2170)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Very sick alert</td><td align="left" valign="top" rowspan="1" colspan="1">An ear‐tag sensor alert indicating that the cow was seriously reduced in activity and had seriously reduced eating and rumination time between most recent calving and selection for the ET program. 1 = one or more alerts. 0 = no alerts</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">3600 (2170)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Transition alert</td><td align="left" valign="top" rowspan="1" colspan="1">An ear‐tag sensor alert signifying that the animal could be at risk for health issues following calving. Transition alerts can be triggered from 50 days prior to expected calving date until date of calving. Multiple alerts can be recorded for a single animal during this period.</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">4213 (1557)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">No movement alert</td><td align="left" valign="top" rowspan="1" colspan="1">An ear‐tag sensor alert indicating that there had been no movement detected in the sensor, with possible reasons for this including the sensor no longer being attached to the cow's ear or the cow failing to move between most recent calving and selection for the ET program.1 = one or more alerts. 0 = no alerts</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">3600 (2170)</td></tr></tbody></table></table-wrap></sec><sec id="avj70145-sec-0011"><title>Meteorological data</title><p>Daily minimum, maximum and mean temperatures, daily average temperature (using all available observations), and all three hourly relative humidity percentages from two nearby Australian Bureau of Meteorology weather stations (38 and 40 km from the farm). An average of the values taken from the two stations was used for each daily value. The THI was calculated using the following equation,<xref rid="avj70145-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> where T indicates temperature, and RH indicates the average daily relative humidity:<disp-formula id="avj70145-disp-0001">
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-1" display="block" overflow="scroll"><mml:mrow><mml:mi>THI</mml:mi><mml:mo linebreak="goodbreak">=</mml:mo><mml:mfenced open="(" close=")"><mml:mrow><mml:mn>1.8</mml:mn><mml:mo linebreak="goodbreak">×</mml:mo><mml:mi mathvariant="normal">T</mml:mi><mml:mo linebreak="goodbreak">+</mml:mo><mml:mn>32</mml:mn></mml:mrow></mml:mfenced><mml:mo linebreak="goodbreak">−</mml:mo><mml:mfenced open="(" close=")"><mml:mrow><mml:mfenced open="(" close=")"><mml:mrow><mml:mn>0.55</mml:mn><mml:mo linebreak="goodbreak">−</mml:mo><mml:mn>0.0055</mml:mn><mml:mo linebreak="goodbreak">×</mml:mo><mml:mi>RH</mml:mi></mml:mrow></mml:mfenced><mml:mo linebreak="goodbreak">×</mml:mo><mml:mfenced open="(" close=")"><mml:mrow><mml:mn>1.8</mml:mn><mml:mo linebreak="goodbreak">×</mml:mo><mml:mi mathvariant="normal">T</mml:mi><mml:mo linebreak="goodbreak">−</mml:mo><mml:mn>26</mml:mn></mml:mrow></mml:mfenced></mml:mrow></mml:mfenced></mml:mrow></mml:math>
+</disp-formula>The data extracted from the Australian Bureau of Meteorology cited the following calculations for estimating relative humidity: Vapor pressure = exp (1.8096 + (17.269425 × Dew_Point)/(237.3 + Dew_Point)). Saturated Vapour pressure = exp (1.8096 + (17.269425 × Air_Temperature)/(237.3 + Air_Temperature)). Relative Humidity = Vapor pressure / Saturated vapour pressure × 100.</p><p>For each recipient, a daily mean, maximum and minimum THI was calculated for each day in the 3‐, 5‐ and 10‐day periods preceding enrolment into the study (i.e. 7 days prior to anticipated ET). The period‐level mean THI was the average of the daily mean THI values, the period‐level maximum THI was the highest daily maximum THI value, and the period‐level minimum THI was the lowest daily minimum THI value, across each respective period. Daily relative humidity data from the Bureau of Meteorology was only available for two fixed synoptic times (9 am and 3 pm) – the mean of these two time points was used as a single daily humidity value. The same daily relative humidity value was thus used with each of the three daily temperature values. The 3‐, 5‐ and 10‐day periods preceding enrolment were chosen arbitrarily rather than based on known critical windows for heat stress. A summary of predictors derived from meteorological data is outlined in Table <xref rid="avj70145-tbl-0003" ref-type="table">3</xref>.</p><table-wrap position="float" id="avj70145-tbl-0003" content-type="Table" orientation="portrait"><label>Table 3</label><caption><p>Meteorological data sourced from two weather stations (Australian Bureau of Meteorology), each 50 km from the study site</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1">Variable</th><th align="center" valign="top" rowspan="1" colspan="1">Definition</th><th align="center" valign="top" rowspan="1" colspan="1">ET events analysed (excluded)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Mean temperature</td><td align="left" valign="top" rowspan="1" colspan="1">Average temperature on the day of enrolment using all available temperature readings from that day.</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">5770 (0)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Min temperature</td><td align="left" valign="top" rowspan="1" colspan="1">Minimum temperature on the day of enrolment.</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">5770 (0)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Max temperature</td><td align="left" valign="top" rowspan="1" colspan="1">Maximum temperature on the day of enrolment.</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">5770 (0)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Mean humidity</td><td align="left" valign="top" rowspan="1" colspan="1">Average of 9 am and 3 pm measurements of humidity on the day of enrolment.</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">5770 (0)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Mean THI</td><td align="left" valign="top" rowspan="1" colspan="1">Daily THI calculated from mean temperature and mean humidity. Reported for the day of enrolment, and as the average of daily values over the 3, 5, and 10 days preceding enrolment.</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">5770 (0)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Max THI</td><td align="left" valign="top" rowspan="1" colspan="1">Daily THI calculated from maximum temperature and mean humidity. Reported for the day of enrolment, and as the highest daily value over the 3, 5, and 10 days preceding enrolment.</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">5770 (0)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Min THI</td><td align="left" valign="top" rowspan="1" colspan="1">Daily THI calculated from minimum temperature and mean humidity. Reported for the day of enrolment, and as the lowest daily value over the 3, 5, and 10 days preceding enrolment.</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">5770 (0)</td></tr></tbody></table></table-wrap></sec><sec id="avj70145-sec-0012"><title>Statistical analysis</title><p>Statistical analyses were conducted using R.<xref rid="avj70145-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> The primary objective of the analytical approach was to identify individual recipient and meteorological variables associated with P/ET at the univariable level, to inform practical selection criteria for ET recipients. Pregnancy outcome was treated as a binary dependent variable for each ET event.</p><p>Associations between independent variables (outlined in Tables <xref rid="avj70145-tbl-0001" ref-type="table">1</xref>, <xref rid="avj70145-tbl-0002" ref-type="table">2</xref> and <xref rid="avj70145-tbl-0003" ref-type="table">3</xref>) and the dependent variable (P/ET) were estimated using univariable generalised linear models (GLMs) with a binomial distribution and identity link. The identity link was used to allow direct estimation of absolute differences in P/ET between exposure groups.</p><p>For all models, each ET event was treated as an independent observation, and no adjustment was made for repeated use of individual animals as clustering was low (intraclass correlation coefficient &lt;0.02) and generalised linear mixed models that accounted for clustering delivered similar output parameter estimates to models where this was not accounted for.</p><p>Linear and quadratic regression models were run for continuous predictor variables, and the model with the best fit (based on AIC) was chosen. If models had similar fit (within two AIC units), then the linear model was reported. Model outputs included risk difference (RD) estimates and their corresponding 95% confidence intervals and P‐values (null hypothesis = no difference in P/ET), along with area under the curve (AUC). The importance of binary and categorical predictor variables at the population level (i.e. herd level) was assessed using a population RD (also known as population attributable risk). Population RD was calculated for each level of binary and categorical predictors as the crude P/ET for the overall population minus the crude P/ET among recipients not in that level, treating each level as a binary indicator. For variables with more than two levels, this means the reference level can also have a nonzero population RD, unlike the fixed‐baseline RD column. Population RD reflects both a level's crude P/ET and its prevalence, indicating its impact on P/ET for the entire ET program. In the context of this study, the population RD indicates the relative impact of including recipients with the feature of interest (e.g. parity = 0) on the P/ET of the entire ET program. Similarly, the AUC parameter provided an overall measure of prediction ability using the feature of interest. Pearson's correlation coefficient values were used to measure correlation between meteorological predictor variables. The number of events analysed for each predictor depended on data availability. For example, nulliparous and multiparous animals were coded as NA for predictors requiring at least two calving events (e.g. calving interval, dry period length).</p></sec></sec></sec><sec sec-type="results" id="avj70145-sec-0013"><title>Results</title><sec id="avj70145-sec-0014"><title>
+Descriptive results
+</title><p>A total of 5770 ETs were carried out during the study period. Of these, 4696 transfers were in lactating recipients (2837 primiparous, 1694 two parities, 165 three or more parities) and 1074 were transferred into nulliparous cows. Some cows were re‐used on more than one occasion over the study period. Of the 5770 transfers, 2105 (36.5%) were diagnosed as pregnant at 32–40 days gestation. The mean age of recipients was 28.6 months (SD = 9.8, min = 10.2, median = 26.3, max = 91.3). The mean DIM was 86.1 (SD = 20, min = 34, median = 74, max = 150), the mean calving interval was 389.3 days (SD = 43.6, min = 310, median = 376, max = 575) and the mean dry period was 52.7 days (SD = 9.4, min = 11, median = 52, max = 104).</p><p>Daily THI measurements (mean, min, max) over the study period are outlined in Figure <xref rid="avj70145-fig-0002" ref-type="fig">2</xref>, which showed a strong seasonal effect. After adjusting for the seasonal effect, the standard deviations in average, minimum and maximum daily THI were 2.5, 3.0 and 3.2, respectively, indicating that THI fluctuated somewhat within season. All temperature and THI predictor variables were highly correlated with each other (Pearson's correlation coefficient &gt;0.80, Figure <xref rid="avj70145-fig-0003" ref-type="fig">3</xref>). Humidity was negatively correlated with temperature, and also THI.</p><fig position="float" fig-type="Figure" id="avj70145-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Description of the average (red), minimum (green), maximum (blue) temperature humidity index (THI) over a 30‐month study period in an Australian dairy herd.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="AVJ-104-821-g003.webp"/></fig><fig position="float" fig-type="Figure" id="avj70145-fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>Correlation matrix of meteorological predictors, including temperature, humidity, rainfall, and wind speed variables measured over the study period. Definitions for THI calculations are outlined in Table <xref rid="avj70145-tbl-0003" ref-type="table">3</xref>.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="AVJ-104-821-g002.webp"/></fig></sec><sec id="avj70145-sec-0015"><title>
+Evaluation of recipient demographics, health events and health alerts as potential predictors of P/<styled-content style="fixed-case" toggle="no">ET</styled-content>
+</title><p>The results for associations between demographic factors and pregnancy following ET are presented in Table <xref rid="avj70145-tbl-0004" ref-type="table">4</xref>. Parity, DIM and calving interval were associated with P/ET, with lower P/ET observed in recipients with higher parities, higher DIM, and at calving intervals &gt;350d. Table <xref rid="avj70145-tbl-0005" ref-type="table">5</xref> and Table <xref rid="avj70145-tbl-0006" ref-type="table">6</xref> summarise findings evaluating recipient health events and sensor health alerts as predictors for P/ET, respectively. Cows with a history of metritis between their most recent calving and selection for ET had substantially lower P/ET than cows without metritis (28.2 vs 36.6%, RD = −8.4%, 95% CI: −15.2, −1.6%). However, the population RD was much smaller (−0.3%) due to metritis events being relatively uncommon. Other events (mastitis, lameness, pneumonia and displaced abomasum) were uncommon and had weak or negligible associations with P/ET (RD ranging from −1.3 to 3.5%). Cows with ‘Sick’ (RD = −5.4%, 95% CI: −17.6 to 6.6%) and ‘Very Sick’ (RD = −4.5%, 95% CI: −8.2 and −0.7%) alerts had lower P/ET than cows without alerts. The population RD showed that exclusion of very sick cows from the ET program pregnancy risk could be improved by 0.9%. Other alerts (‘Transition’, ‘No Movement’ and ‘Suspicious Sick’) were not strongly associated with P/ET (RD range: −3.8% to 1.2%).</p><table-wrap position="float" id="avj70145-tbl-0004" content-type="Table" orientation="portrait"><label>Table 4</label><caption><p>Univariable associations (generalised linear models) between embryo transfer (ET) recipient demographic variables and pregnancies per ET (P/ET) in Australian Holstein ET recipients</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1">Variable</th><th align="center" valign="top" rowspan="1" colspan="1">P/ET (%)</th><th align="center" valign="top" rowspan="1" colspan="1">RD</th><th align="center" valign="top" rowspan="1" colspan="1">Pop RD</th><th align="center" valign="top" rowspan="1" colspan="1">P</th><th align="center" valign="top" rowspan="1" colspan="1">P type 2</th><th align="center" valign="top" rowspan="1" colspan="1">AUC</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Parity</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="char" char="." valign="top" rowspan="1" colspan="1">0.00</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.53</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Parity 0<xref rid="avj70145-note-0002" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">400/1074 (37.2%)</td><td align="center" valign="top" rowspan="1" colspan="1">Reference</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.2%</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Parity 1</td><td align="left" valign="top" rowspan="1" colspan="1">1096/2837 (38.6%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">1.4% (−2 to 4.8)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">2.1%</td><td align="left" valign="top" rowspan="1" colspan="1">0.42</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Parity 2</td><td align="left" valign="top" rowspan="1" colspan="1">569/1694 (33.6%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">−3.7% (−7.3 to 0)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−1.2%</td><td align="left" valign="top" rowspan="1" colspan="1">0.05</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Parity 3+</td><td align="left" valign="top" rowspan="1" colspan="1">40/165 (24.2%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">−13% (−19.8 to −5.5)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−0.4%</td><td align="left" valign="top" rowspan="1" colspan="1">0.00</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Days in Milk (categorical)</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="char" char="." valign="top" rowspan="1" colspan="1">0.08</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.52</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">60–70<xref rid="avj70145-note-0002" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">353/949 (37.2%)</td><td align="center" valign="top" rowspan="1" colspan="1">Reference</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.4%</td><td align="left" valign="top" rowspan="1" colspan="1">NA</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">70–80</td><td align="left" valign="top" rowspan="1" colspan="1">657/1780 (36.9%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">−0.3% (−4.1 to 3.5)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.6%</td><td align="left" valign="top" rowspan="1" colspan="1">0.88</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">80–90</td><td align="left" valign="top" rowspan="1" colspan="1">65/166 (39.2%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">2.0% (−5.9 to 10.1)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.3%</td><td align="left" valign="top" rowspan="1" colspan="1">0.63</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">90–100</td><td align="left" valign="top" rowspan="1" colspan="1">310/811 (38.2%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">1.0% (−3.5 to 5.6)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.6%</td><td align="left" valign="top" rowspan="1" colspan="1">0.66</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">100–120</td><td align="left" valign="top" rowspan="1" colspan="1">226/695 (32.5%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">−4.7% (−9.3 to 0)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−0.5%</td><td align="left" valign="top" rowspan="1" colspan="1">0.05</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">120–200</td><td align="left" valign="top" rowspan="1" colspan="1">93/294 (31.6%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">−5.6% (−11.6 to 0.7)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−0.1%</td><td align="left" valign="top" rowspan="1" colspan="1">0.08</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Days in milk (numerical)</td><td align="left" valign="top" rowspan="1" colspan="1">NA</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">−0.1% (−0.1 to 0)</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">0.03</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="char" char="." valign="top" rowspan="1" colspan="1">0.51</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Dry period length (d)</td><td align="left" valign="top" rowspan="1" colspan="1">NA</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">−0.2% (−0.4 to 0.1)</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">0.15</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="char" char="." valign="top" rowspan="1" colspan="1">0.52</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Calving interval (days)</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="char" char="." valign="top" rowspan="1" colspan="1">0.01</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.55</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">&lt;350<xref rid="avj70145-note-0002" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">125/294 (42.5%)</td><td align="center" valign="top" rowspan="1" colspan="1">Reference</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1.8%</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">350–370</td><td align="left" valign="top" rowspan="1" colspan="1">164/510 (32.2%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">−10.4% (−17.3 to −3.4)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−0.2%</td><td align="left" valign="top" rowspan="1" colspan="1">0.00</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">370–390</td><td align="left" valign="top" rowspan="1" colspan="1">105/330 (31.8%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">−10.7% (−18.2 to −3.1)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−0.2%</td><td align="left" valign="top" rowspan="1" colspan="1">0.01</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">390–410</td><td align="left" valign="top" rowspan="1" colspan="1">80/244 (32.8%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">−9.7% (−17.8 to −1.5)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.0%</td><td align="left" valign="top" rowspan="1" colspan="1">0.02</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">410–430</td><td align="left" valign="top" rowspan="1" colspan="1">45/169 (26.6%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">−15.9% (−24.4 to −7)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−0.6%</td><td align="left" valign="top" rowspan="1" colspan="1">0.00</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">430–450</td><td align="left" valign="top" rowspan="1" colspan="1">33/106 (31.1%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">−11.4% (−21.5 to −0.7)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−0.1%</td><td align="left" valign="top" rowspan="1" colspan="1">0.03</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">450–500</td><td align="left" valign="top" rowspan="1" colspan="1">44/159 (27.7%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">−14.8% (−23.6 to −5.7)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−0.5%</td><td align="left" valign="top" rowspan="1" colspan="1">0.00</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">&gt;500</td><td align="left" valign="top" rowspan="1" colspan="1">13/47 (27.7%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">−14.9% (−27.7 to −0.1)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−0.1%</td><td align="left" valign="top" rowspan="1" colspan="1">0.04</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr></tbody></table><table-wrap-foot id="avj70145-ntgp-0002"><fn id="avj70145-note-0002"><label>
+<sup>a</sup>
+</label><p>Reference level of this categorical predictor variable. Risk difference, risk ratio and their respective P values for this category are therefore unable to be calculated.</p></fn></table-wrap-foot></table-wrap><table-wrap position="float" id="avj70145-tbl-0005" content-type="Table" orientation="portrait"><label>Table 5</label><caption><p>Univariable associations (generalised linear models) between embryo transfer (ET) recipient health events and pregnancies per ET (P/ET) in Australian Holstein ET recipients</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1">Variable</th><th align="center" valign="top" rowspan="1" colspan="1">P/ET (%) in exposed group</th><th align="center" valign="top" rowspan="1" colspan="1">P/ET (%) in unexposed group</th><th align="center" valign="top" rowspan="1" colspan="1">Risk difference (RD)</th><th align="center" valign="top" rowspan="1" colspan="1">Pop RD</th><th align="center" valign="top" rowspan="1" colspan="1">P</th><th align="center" valign="top" rowspan="1" colspan="1">AUC</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Metritis</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">50/177 (28.2%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">1655/4519 (36.6%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">−8.4% (−15.2 to −1.6)</td><td align="center" valign="top" rowspan="1" colspan="1">−0.3%</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.03</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.51</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Mastitis</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">37/93 (39.8%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">1668/4603 (36.2%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">3.5% (−6.5 to 13.6)</td><td align="center" valign="top" rowspan="1" colspan="1">0.1%</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.51</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.50</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Lame</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">13/36 (36.1%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">1692/4660 (36.3%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">−0.2% (−15.9 to 15.6)</td><td align="center" valign="top" rowspan="1" colspan="1">0%</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1.00</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.50</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Pneumonia</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">158/433 (36.5%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">242/641 (37.8%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">−1.3% (−7.1 to 4.6)</td><td align="center" valign="top" rowspan="1" colspan="1">−0.5%</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.70</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.51</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Displaced abomasum</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">14/40 (35%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">1691/4656 (36.3%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">−1.3% (−16.2 to 13.5)</td><td align="center" valign="top" rowspan="1" colspan="1">0%</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1.00</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.50</td></tr></tbody></table></table-wrap><table-wrap position="float" id="avj70145-tbl-0006" content-type="Table" orientation="portrait"><label>Table 6</label><caption><p>Univariable associations (generalised linear models) between embryo transfer (ET) recipient ear‐tag sensor alerts and pregnancies per ET (P/ET) at 32–40 days gestation in Australian Holstein ET recipients</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1">Variable</th><th align="center" valign="top" rowspan="1" colspan="1">P/ET in exposed group</th><th align="center" valign="top" rowspan="1" colspan="1">P/ET in unexposed group</th><th align="center" valign="top" rowspan="1" colspan="1">RD</th><th align="center" valign="top" rowspan="1" colspan="1">Pop RD</th><th align="center" valign="top" rowspan="1" colspan="1">P</th><th align="center" valign="top" rowspan="1" colspan="1">AUC</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Sick alert</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">17/56 (30.4%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">1269/3544 (35.8%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">−5.4% (−17.6 to 6.7)</td><td align="left" valign="top" rowspan="1" colspan="1">−0.1%</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.48</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.50</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Very sick alert</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">243/755 (32.2%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">1043/2845 (36.7%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">−4.5% (−8.2 to −0.7)</td><td align="left" valign="top" rowspan="1" colspan="1">−0.9%</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.02</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.52</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Transition alert</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">80/242 (33.1%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">1464/3971 (36.9%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">−3.8% (−9.9 to 2.3)</td><td align="left" valign="top" rowspan="1" colspan="1">−0.2%</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.24</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.50</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">No movement alert</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">45/122 (36.9%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">1241/3478 (35.7%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">1.2% (−7.5 to 9.9)</td><td align="center" valign="top" rowspan="1" colspan="1">0%</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.77</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.50</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Suspicious sick alert</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">311/859 (36.2%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">1394/3837 (36.3%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">−0.1% (−3.7 to 3.4)</td><td align="center" valign="top" rowspan="1" colspan="1">0%</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.97</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.50</td></tr></tbody></table></table-wrap></sec><sec id="avj70145-sec-0016"><title>
+Evaluation of meteorological data variables as potential predictors of P/<styled-content style="fixed-case" toggle="no">ET</styled-content>
+</title><p>Associations between meteorological predictors and P/ET are presented in Table <xref rid="avj70145-tbl-0007" ref-type="table">7</xref>. Loess smoother plots for the relationship between temperature humidity index (average, minimum, maximum) on the day of enrolment are shown in Figure <xref rid="avj70145-fig-0004" ref-type="fig">4</xref>. Temperature and THI‐based predictors were negatively associated with P/ET. The model output parameters (beta coefficients, p‐values, AUC) were similar for all temperature and THI‐based predictor variables (Figure <xref rid="avj70145-fig-0003" ref-type="fig">3</xref>). For each degree increase in the average temperature on the day the recipient cow was selected, the risk of the cow becoming pregnant decreased by 0.4% (95% CI for RD: −0.6, −0.1%). The same risk difference was observed for average THI (95% CI: −0.7, −0.2), and minimum THI (95% CI: −0.6, −0.1) on the day of recipient selection. The predictive relationships between each of maximum temperature, average humidity and maximum THI on the day of enrolment and pregnancy risk were best explained by quadratic models (i.e. linear and quadratic terms both fitted). Pregnancy risk per ET tended to decline when the average THI on the day of enrolment exceeded 60 and when the maximum THI on the day of enrolment exceeded 65 (Figure <xref rid="avj70145-fig-0004" ref-type="fig">4</xref>). In contrast, humidity was positively associated with P/ET, which may have been due to humidity being negatively correlated with temperature.</p><table-wrap position="float" id="avj70145-tbl-0007" content-type="Table" orientation="portrait"><label>Table 7</label><caption><p>Univariable associations (generalised linear models) between meteorological data (temperature, humidity and THI) around the time of embryo transfer (ET) and subsequent pregnancy risk at 32–40 days gestation in Australian Holstein ET recipients</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1">Variable</th><th align="center" valign="top" rowspan="1" colspan="1">Model</th><th align="center" valign="top" rowspan="1" colspan="1">β1</th><th align="center" valign="top" rowspan="1" colspan="1">β2</th><th align="center" valign="top" rowspan="1" colspan="1">Risk difference</th><th align="center" valign="top" rowspan="1" colspan="1">P for β1</th><th align="center" valign="top" rowspan="1" colspan="1">P for β2</th><th align="center" valign="top" rowspan="1" colspan="1">AUC</th></tr></thead><tbody valign="top"><tr><td colspan="8" align="left" valign="top" rowspan="1">Day of enrolment</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Mean temperature</td><td align="left" valign="top" rowspan="1" colspan="1">Linear</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−0.004</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">−0.4% (−0.6 to −0.1)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.00</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="char" char="." valign="top" rowspan="1" colspan="1">0.53</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Min temperature</td><td align="left" valign="top" rowspan="1" colspan="1">Linear</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−0.003</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">−0.3% (−0.5 to −0.1)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.00</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="char" char="." valign="top" rowspan="1" colspan="1">0.53</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Max temperature</td><td align="left" valign="top" rowspan="1" colspan="1">Quadratic</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.050</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−0.001</td><td align="center" valign="top" rowspan="1" colspan="1">NA</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.04</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.01</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.52</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Mean humidity</td><td align="left" valign="top" rowspan="1" colspan="1">Quadratic</td><td align="char" char="." valign="top" rowspan="1" colspan="1">3.500</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−2.270</td><td align="center" valign="top" rowspan="1" colspan="1">NA</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.00</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.01</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.53</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Mean THI</td><td align="left" valign="top" rowspan="1" colspan="1">Linear</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−0.004</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">−0.4% (−0.7 to −0.2)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.00</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="char" char="." valign="top" rowspan="1" colspan="1">0.52</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Max THI</td><td align="left" valign="top" rowspan="1" colspan="1">Quadratic</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.260</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−0.002</td><td align="center" valign="top" rowspan="1" colspan="1">NA</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.01</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.01</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.53</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Min THI</td><td align="left" valign="top" rowspan="1" colspan="1">Linear</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−0.004</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">−0.4% (−0.6 to −0.1)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.00</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="char" char="." valign="top" rowspan="1" colspan="1">0.54</td></tr><tr><td colspan="8" align="left" valign="top" rowspan="1">3‐day period before enrolment</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Mean THI</td><td align="left" valign="top" rowspan="1" colspan="1">Linear</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−0.004</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">−0.4% (−0.7 to −0.2)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.00</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="char" char="." valign="top" rowspan="1" colspan="1">0.53</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Max THI</td><td align="left" valign="top" rowspan="1" colspan="1">Linear</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−0.004</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">−0.4% (−0.6 to −0.1)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.00</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="char" char="." valign="top" rowspan="1" colspan="1">0.52</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Min THI</td><td align="left" valign="top" rowspan="1" colspan="1">Linear</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−0.004</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">−0.4% (−0.6 to −0.1)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.00</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="char" char="." valign="top" rowspan="1" colspan="1">0.52</td></tr><tr><td colspan="8" align="left" valign="top" rowspan="1">5‐day period before enrolment</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Mean THI</td><td align="left" valign="top" rowspan="1" colspan="1">Linear</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−0.004</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">−0.4% (−0.7 to −0.2)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.00</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="char" char="." valign="top" rowspan="1" colspan="1">0.53</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Max THI</td><td align="left" valign="top" rowspan="1" colspan="1">Linear</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−0.004</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">−0.4% (−0.6 to −0.2)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.00</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="char" char="." valign="top" rowspan="1" colspan="1">0.53</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Min THI</td><td align="left" valign="top" rowspan="1" colspan="1">Linear</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−0.004</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">−0.4% (−0.6 to −0.1)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.01</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="char" char="." valign="top" rowspan="1" colspan="1">0.52</td></tr><tr><td colspan="8" align="left" valign="top" rowspan="1">10‐day period before enrolment</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Mean THI</td><td align="left" valign="top" rowspan="1" colspan="1">Linear</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−0.005</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">−0.5% (−0.8 to −0.2)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.000</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="char" char="." valign="top" rowspan="1" colspan="1">0.53</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Max THI</td><td align="left" valign="top" rowspan="1" colspan="1">Linear</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−0.005</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">−0.5% (−0.7 to −0.2)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.000</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="char" char="." valign="top" rowspan="1" colspan="1">0.53</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Min THI</td><td align="left" valign="top" rowspan="1" colspan="1">Linear</td><td align="char" char="." valign="top" rowspan="1" colspan="1">−0.004</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">−0.4% (−0.7 to −0.1)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.002</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="char" char="." valign="top" rowspan="1" colspan="1">0.52</td></tr></tbody></table></table-wrap><fig position="float" fig-type="Figure" id="avj70145-fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>Lines (loess smoother) plotting the relationship between temperature humidity index (average, minimum, maximum) on the day of enrolment and P/ET in Australian dairy cows. Definitions for the THI calculation are outlined in Table <xref rid="avj70145-tbl-0003" ref-type="table">3</xref>.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="AVJ-104-821-g001.webp"/></fig></sec></sec><sec sec-type="discussion" id="avj70145-sec-0017"><title>Discussion</title><sec id="avj70145-sec-0018"><title>
+Farm records could be used to identify optimal recipients in <styled-content style="fixed-case" toggle="no">ET</styled-content> programs
+</title><p>We found that demographic, health and sensor data could predict outcomes from ET programs, indicating that those factors could be considered when selecting individual recipient cows for enrolment in an ET program.</p></sec><sec id="avj70145-sec-0019"><title>
+Cows with a history of metritis should not be used as <styled-content style="fixed-case" toggle="no">ET</styled-content> recipients
+</title><p>We found that ET recipients with a history of metritis had 8.4% lower risk of pregnancy (28.2%) compared to those without (36.6%). This finding is consistent with other studies, such as Estrada‐Cortés, Ortiz, Chebel, Jannaman, Moss, de Castro, Zolini, Staples and Hansen<xref rid="avj70145-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> who found cows with a previous metritis diagnosis had 17.3% lower risk of P/ET than those that hadn't, and Ribeiro, Gomes, Greco, Cerri, Vieira‐Neto, Monteiro, Lima, Bisinotto, Thatcher and Santos<xref rid="avj70145-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref> who demonstrated an association between diagnosis of uterine disease in the early postpartum period with reduced pregnancy success following ET. Consequently, we recommend that producers avoid selecting recipients with a history of metritis.</p></sec><sec id="avj70145-sec-0020"><title>
+Demographic factors should be considered when selecting recipients
+</title><p>The recipients with the highest P/ET in our study had DIM between 60 and 100, parity &lt;3, and calving intervals &lt;350 days. Our findings are consistent with related studies that report decreased fertility and pregnancy outcome in higher parity cows.<xref rid="avj70145-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="avj70145-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="avj70145-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>, <xref rid="avj70145-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> Higher parities have been reported to be related to increases in days to conception, reductions in pregnancy per AI and decreases in the intensity and duration of oestrus in dairy cattle.<xref rid="avj70145-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="avj70145-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref> This outcome is likely associated with a cow's age, as opposed to parity alone, with cows of higher parities being older.<xref rid="avj70145-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>
+</p><p>Increasing DIM at ET of recipient cows was associated with decreased P/ET in this study. This finding is corroborated in related research,<xref rid="avj70145-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="avj70145-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> however, it is equally contradicted by other studies. Ferraz, Burnley, Karanja, Viera‐Neto, Santos, Chebel and Galvão<xref rid="avj70145-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> and Estrada‐Cortés, Ortiz, Chebel, Jannaman, Moss, de Castro, Zolini, Staples and Hansen<xref rid="avj70145-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> both did not observe an association between DIM and P/ET, while Vasconcelos, Demétrio, Santos, Chiari, Rodrigues and Filho<xref rid="avj70145-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> found a positive association between DIM and P/ET. We also found that cows with short calving intervals had higher P/ET than cows with longer intervals. We hypothesise that the lower P/ET observed in high DIM and calving interval recipients may be a consequence of unmeasured drivers of fertility rather than having a direct influence on risk of pregnancy. For example, it is likely that highly fertile cows would become pregnant early in lactation and therefore would be unrepresented in the recipients receiving an embryo later in lactation. Therefore, we suggest readers avoid concluding that these associations are evidence of a causal relationship. Nonetheless, they can be utilised as an indicator of past recipient fertility to aid in decision making for the enrolment of the most fertile recipients.</p></sec><sec id="avj70145-sec-0021"><title>
+Sensor‐based sickness alerts could be considered when selecting recipients
+</title><p>In the present study, CowManager® triaxial accelerometer ear tags were used to capture individualised health data, including sickness and movement alerts. These triaxial accelerometers have undergone trials to validate their efficacy in detecting heat events and rumination in dairy cows,<xref rid="avj70145-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>, <xref rid="avj70145-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>, <xref rid="avj70145-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>, <xref rid="avj70145-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref> however, they have not been evaluated for their associations with P/ET. In this study, only one of the triaxial accelerometer alerts was associated with P/ET, the ‘very sick’ alert, whereby ET recipients that received a very sick alert in their most recent lactation prior to transfer had a 4.5% reduction in their risk of pregnancy (32.2%) compared to those that did not receive a very sick alert (36.7%). One of the challenges with using sensor‐based data in decision‐making is the low prevalence of the disease in most herds, which causes positive predictive values to be low. For example, a study by Brassel, Rohrssen, Failing and Wehrend<xref rid="avj70145-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> found that only 9.7% of the health alerts were confirmed as true health disorders, and 90.3% were deemed to be false positives. This may provide some explanation as to the limited association between triaxial accelerometer alerts and P/ET in our own study.</p></sec><sec id="avj70145-sec-0022"><title>
+We observed limitations to overall predictive performance and population‐level measures of impact
+</title><p>There is a limit to the expected impact of implementing ET program interventions based on the findings from this study. Firstly, the prediction potential of each of the factors discussed above is far from perfect, as demonstrated by the low range of their AUC values (0.50–0.55). This is because there are many interacting factors that determine the outcome for an individual ET, many of which were not evaluated in this study (e.g. factors relating to the production of embryos prior their transfer into recipients). Furthermore, many of the predictors that were associated with P/ET were uncommon in the study herd, which imposes a limit on the expected impact of removing recipients that are predicted to be less fertile on the overall P/ET. For example, we observed that cows with a history of metritis had 8.4% lower P/ET than cows without a history of metritis. However, because only 177 of 4696 transfers were in cows with a history of metritis, the population RD was −0.3%, indicating that removing these animals from the ET program in this herd would increase P/ET of the program by 0.3% points (36.3% vs 36.6%, a potentially negligible difference). However, this finding is still significant as the population impact could be higher in herds where the incidence of metritis is higher, which has been documented to occur.<xref rid="avj70145-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref>
+</p></sec><sec id="avj70145-sec-0023"><title>
+Temperature and <styled-content style="fixed-case" toggle="no">THI</styled-content> were negatively associated with P/<styled-content style="fixed-case" toggle="no">ET</styled-content>
+</title><sec id="avj70145-sec-0024"><title>Temperature and <styled-content style="fixed-case" toggle="no">THI</styled-content> measurements could be used to predict optimal time periods for <styled-content style="fixed-case" toggle="no">ET</styled-content> programs</title><p>Temperature and THI variables measured on the day of enrolment (7d prior to transfer), and during the 3‐, 5‐ and 10‐day periods prior to enrolment were all negatively associated with P/ET. The findings from these models and the observed seasonal fluctuations in THI (Figure <xref rid="avj70145-fig-0002" ref-type="fig">2</xref>) indicate that overall P/ET could be increased by performing fewer ET during hot seasons of the year. However, this may not be a practical solution in year‐round calving systems. The daily, non‐seasonal fluctuations in THI (SD ranging from 2.5 to 3.2) indicate that there may be opportunities for farmers to strategically enrol more or fewer animals during non‐winter seasons depending on recent weather reports from their local weather station. However, more research (simulations, economic analysis and clinical trials) is needed to explore the feasibility of this. The high correlations between temperature and THI variables, and the similarities between their model outputs indicate that the type of predictor may not be very important from a prediction standpoint, at least in the climatic environment of the herd being studied. More research is needed to identify if this finding can be replicated in dairy farming regions of Australia with different climate.</p></sec><sec id="avj70145-sec-0025"><title>Heat load may negatively impact P/<styled-content style="fixed-case" toggle="no">ET</styled-content>
+</title><p>Observational studies have demonstrated that heat stress up to 5 weeks preceding and at least 1 week succeeding AI has a negative impact on conception rates in lactating dairy cattle,<xref rid="avj70145-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="avj70145-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> suggesting that oocytes and embryos in their early stages of development are most susceptible to the detrimental effects of heat load.<xref rid="avj70145-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>, <xref rid="avj70145-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref> In‐vitro production of embryos and ET have been promoted as a method to bypass many of the detrimental effects of heat load on reproduction in dairy cattle.<xref rid="avj70145-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="avj70145-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="avj70145-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref> The rationale behind this recommendation is that oocytes can be collected during cool periods and transferred in hotter periods and that the embryo grading process prevents the use of heat‐damaged embryos.<xref rid="avj70145-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> Nevertheless, we found that P/ET was negatively associated with temperature and THI. This result aligns with previous studies that have also observed adverse effects on P/ET in lactating dairy cows at increasing ambient temperatures and THI.<xref rid="avj70145-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="avj70145-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> Yet, other studies have not identified associations with THI. For example, one study failed to demonstrate an association between P/ET and THI.<xref rid="avj70145-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref> However, the study by Lee, Lee, Ryu, Kim, Baek, Kim, Lee, Kim, Kim, Dang, Choi and Choi<xref rid="avj70145-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref> study did not evaluate THI &gt;76. Given that data for fresh vs cryopreserved ET is not available, we are unable to completely discern at what stage during the entire IVP/ET process that heat load is most detrimental.</p><p>One possible explanation for the association between meteorological variables and P/ET demonstrated in this study is that a substantial proportion of the IVP embryos were not cryopreserved and transferred fresh, suggesting a plausible link between the effects of heat on oocyte viability and early embryo development in fresh IVP embryos produced. Therefore, the embryos transferred during periods of warmer weather may have been less viable as the harvested oocytes had likely already been exposed to the detrimental effects of heat load. Previous experiments have shown that damage to the oocyte within the follicle during periods of hot weather manifests as reduced embryo development during subsequent in‐vitro culture, potentially due to transcriptomic aberrations and/or errors during oocyte genome activation and nuclear maturation.<xref rid="avj70145-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="avj70145-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>, <xref rid="avj70145-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref>, <xref rid="avj70145-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref>
+</p><p>However, what is particularly noteworthy is that in previous studies it was shown that the time of year at which the embryos were produced in‐vitro had no influence on subsequent pregnancy rates at transfer on a later date, but rather manifested during in vitro culture as reduced embryo development/blastocyst rates. This suggests that most of the damage is appreciable during in‐vitro culture by failing to reach the blastocyst stage. Previously, it was shown that embryos which were able to endure heat stress during the first few days following fertilisation were able to maintain pregnancy similarly to those which were produced during cooler months.<xref rid="avj70145-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref> The findings in this present study may suggest otherwise by demonstrating a possible effect of increased THI prior to ET and a further analysis of cryopreserved vs fresh transferred embryos would be necessary to investigate this. Within the current study population, it is unknown what proportion of oocytes developed into blastocysts during in‐vitro culture, nor the proportion of IVP embryos that were either transferred fresh or subsequently cryopreserved and transferred later.</p></sec></sec><sec id="avj70145-sec-0026"><title>
+<styled-content style="fixed-case" toggle="no">THI</styled-content> thresholds for P/<styled-content style="fixed-case" toggle="no">ET</styled-content> may be an overestimation in some contexts
+</title><p>The data presented in this research may challenge the previously accepted THI threshold for heat stress in dairy cattle in certain contexts. It is generally accepted that a THI exceeding 72 marks the point where cows will begin to experience heat stress, which manifests as reduced pregnancy per AI.<xref rid="avj70145-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref>, <xref rid="avj70145-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref> In the context of dairy cows undergoing ET, previous research has demonstrated variation in reported THI thresholds regarding P/ET. Reductions in P/ET have been reported when THI exceeds 72,<xref rid="avj70145-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> and 75.<xref rid="avj70145-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+</p><p>Despite this, our research findings suggest that P/ET declined at lower THI than previously accepted thresholds. With regards to the average THI on the day of enrolment, P/ET tended to decline around THI &gt;60 (Figure <xref rid="avj70145-fig-0004" ref-type="fig">4</xref>). This may suggest that previously accepted thresholds for impacts of heat load may be an overestimation. However, variation in reported THI thresholds across the literature may not solely reflect biological differences. The THI formulae used by Ferraz et al.<xref rid="avj70145-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> and Nishiszou et al.<xref rid="avj70145-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> are functionally equivalent to the one applied in the present study, thus differences in reported thresholds are not attributable to differences in THI calculations per se. However, direct comparison of THI thresholds across studies additionally requires that studies measure THI over comparable time periods and using comparable measures. As these parameters were not fully aligned between the present study and previous reports, caution should be applied when directly comparing threshold values, and the observed discrepancy may reflect differences in THI parameters, biological variation or both.</p><p>Furthermore, no empirical analyses to identify THI thresholds for effects on P/ET were performed in this study, and more extensive observational research is needed to investigate this further. Consideration should also be given to the fact that this study population is not an accurate representation of the ‘average’ Australian herd – these are high‐producing cows, housed in barns and exposed to additional heat mitigation strategies. Few Australian herds are housed, so to that extent, this study population is atypical for most pasture‐based herds. Thus, this may only be applicable to herds with similar production units and housing. Further, the study period only encompassed two summer periods, and it is possible that the observed impacts on P/ET during high THI periods are unrelated to meteorological factors and rather influenced by unmeasured variables.</p></sec><sec id="avj70145-sec-0027"><title>
+Study strengths and limitations
+</title><p>This study does not represent a comprehensive evaluation of all factors associated with P/ET. Some factors known to influence P/ET were not evaluated, including technician skill and embryo‐related characteristics such as frozen versus fresh status and embryo grade, which have been shown to be important determinants of pregnancy outcomes.<xref rid="avj70145-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> The absence of these variables likely contributes to unexplained variation in P/ET. In addition, this study did not explore all possible coding strategies for the variables evaluated. Health events and sensor alerts were coded in a relatively simple manner as binary indicators representing the presence or absence of one or more events or alerts. More sophisticated coding approaches, such as modelling the number of events as a count variable or incorporating the timing of events relative to calving or the ET event, were outside the scope of the present study. These alternative representations may capture additional predictive information and warrant investigation in future studies.</p><p>Case definitions for the diagnosis of health events were consistent with other cases described in the literature, and detection and diagnosis of diseases were performed by veterinarians and other trained personnel following standard operating procedures and protocols. The meteorologic data were derived from data from two government weather stations, each approximately 40 km from the farm. Daily relative humidity data from these weather stations were only available at two fixed synoptic times (9 am and 3 pm), not hourly. The mean relative humidity of these two times was thus used as a single daily humidity value for the mean, maximum and minimum THI calculations. This approach did not assume that maximum or minimum humidity coincided with maximum or minimum temperature; rather it reflects the humidity data available. A more accurate way of assessing the ability for THI to predict risk of P/ET would have been to measure hourly temperature and humidity observations from inside the barns where subjects were housed.</p><p>We discourage readers from making causal conclusions based on the findings of this study alone, as we did not take steps to control for confounding, selection bias or clustering. The primary objective of this work was not causal inference, but rather identification of individual associations that could be used to guide practical decision making by producers, particularly in the context of recipient selection and timing of ET programs. For this purpose, transparent univariable associations provide information that is readily interpretable and easily integrated into current on farm decision support protocols. We acknowledge that more sophisticated models (e.g. machine learning approaches) would likely provide improved predictive performance by accounting for correlated observations, interactions between predictors and unmeasured heterogeneity. Development and validation of such models was outside the scope of the present study. As a result, the findings presented here should be viewed as exploratory and foundational, intended to inform future model development rather than to represent a comprehensive or optimised prediction framework.</p><p>The ET program, including the synchronisation programs employed in this study, is based on relatively standardised procedures.<xref rid="avj70145-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="avj70145-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="avj70145-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref> However, the intensive dairy farming systems are currently relatively uncommon in Australia but common to overseas dairy production systems. Furthermore, the study data were collected from one farm only, and thus the on‐farm practices, management and aspects of the ET program could differ from those of other farms and may not be representative of other dairy operations. The study included ET events during a 30‐month period, which means that only two summer and winter seasons were included in the dataset, which may limit the generalisability of the findings for meteorological predictor variables.</p></sec><sec id="avj70145-sec-0028"><title>
+Future research
+</title><p>Future research is required to determine whether predictions for P/ET for the data used in this study could be improved by interpreting them in combination. Furthermore, other biological variables should be evaluated for predictive accuracy, such as factors relating to oocyte and embryo quality prior to transfer. Additional factors such as technician effects or laboratory protocols also warrant investigation. Machine learning algorithms should be trained and evaluated for this purpose using such data. Novel associations observed in this study may represent true causal relationships and could be evaluated in future studies. For example, more research could be conducted to understand if and how THI impacts P/ET in recipients.</p></sec></sec><sec sec-type="conclusions" id="avj70145-sec-0029"><title>Conclusions</title><p>In a retrospective observational study, we identified a number of recipient and meteorological variables that predicted the success of individual ET events. Our findings indicate that recipients with each of the following characteristics are likely to have the highest P/ET: DIM between 60 and 100, parity &lt;3, calving interval &lt;350d, no history of metritis or sickness alerts. Furthermore, we found that ET occurring during periods of lower temperature and THI had higher P/ET. We hypothesise that these findings could be used to inform selection criteria for recipients and for strategically timing ET programs. Further research is needed to evaluate if these associations are due to causal effects. Further research should be conducted to identify if machine learning methods can increase the value to predict the success of ET programs using these data.</p></sec><sec id="avj70145-sec-0030"><title>Ethics statement</title><p>Animal ethics approval was not required as this analysis focused on retrospective herd records.</p></sec><sec sec-type="COI-statement" id="avj70145-sec-0031"><title>Conflicts of interest and sources of funding</title><p>The authors declare no conflicts of interest or specific sources of funding for the work presented in this manuscript.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="avj70145-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Appendix S1.</bold> The STROBE‐Vet statement checklist.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="AVJ-104-821-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="avj70145-sec-8001"><title>Acknowledgment</title><p>Open access publishing facilitated by The University of Sydney, as part of the Wiley ‐ The University of Sydney agreement via the Council of Australasian University Librarians.</p></ack><sec sec-type="data-availability" id="avj70145-sec-0033"><title>Data availability statement</title><p>Research data are not shared.</p></sec><ref-list id="avj70145-bibl-0001" content-type="cited-references"><title>References</title><ref id="avj70145-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="avj70145-cit-0001">
+<string-name name-style="western">
+<surname>Kaniyamattam</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Block</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hansen</surname>
+<given-names>PJ</given-names>
+</string-name> et al. <article-title>Economic and genetic performance of various combinations of in vitro‐produced embryo transfers and artificial insemination in a dairy herd</article-title>. <source>J Dairy Sci</source>
+<year>2018</year>;<volume>101</volume>:<fpage>1540</fpage>–<lpage>1553</lpage>. <pub-id pub-id-type="doi">10.3168/jds.2017-13475</pub-id>.<pub-id pub-id-type="pmid">29153526</pub-id></mixed-citation></ref><ref id="avj70145-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="avj70145-cit-0002">
+<string-name name-style="western">
+<surname>Ribeiro</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Galvão</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thatcher</surname>
+<given-names>W</given-names>
+</string-name> et al. <article-title>Economic aspects of applying reproductive technologies to dairy herds</article-title>. <source>Anim Reprod</source>
+<year>2012</year>;<volume>9</volume>:<fpage>370</fpage>–<lpage>387</lpage>.</mixed-citation></ref><ref id="avj70145-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="avj70145-cit-0003">
+<string-name name-style="western">
+<surname>Daly</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McGrice</surname>
+<given-names>HA</given-names>
+</string-name> et al. <article-title>Towards improving the outcomes of assisted reproductive Technologies of Cattle and Sheep, with particular focus on recipient management</article-title>. <source>Animals (Basel)</source>
+<year>2020</year>;<volume>10</volume>:<elocation-id>293</elocation-id>. <pub-id pub-id-type="doi">10.3390/ani10020293</pub-id>.<pub-id pub-id-type="pmcid">PMC7070504</pub-id><pub-id pub-id-type="pmid">32069818</pub-id></mixed-citation></ref><ref id="avj70145-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="avj70145-cit-0004">
+<string-name name-style="western">
+<surname>Vasconcelos</surname>
+<given-names>JLM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Demétrio</surname>
+<given-names>DGB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Santos</surname>
+<given-names>RM</given-names>
+</string-name> et al. <article-title>Factors potentially affecting fertility of lactating dairy cow recipients</article-title>. <source>Theriogenology</source>
+<year>2006</year>;<volume>65</volume>:<fpage>192</fpage>–<lpage>200</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2005.09.030</pub-id>.<pub-id pub-id-type="pmid">16290259</pub-id></mixed-citation></ref><ref id="avj70145-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="avj70145-cit-0005">
+<string-name name-style="western">
+<surname>Estrada‐Cortés</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ortiz</surname>
+<given-names>WG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chebel</surname>
+<given-names>RC</given-names>
+</string-name> et al. <article-title>Embryo and cow factors affecting pregnancy per embryo transfer for multiple‐service, lactating Holstein recipients</article-title>. <source>Transl Anim Sci</source>
+<year>2019</year>;<volume>3</volume>:<fpage>60</fpage>–<lpage>65</lpage>. <pub-id pub-id-type="doi">10.1093/tas/txz009</pub-id>.<pub-id pub-id-type="pmcid">PMC7200515</pub-id><pub-id pub-id-type="pmid">32704778</pub-id></mixed-citation></ref><ref id="avj70145-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="avj70145-cit-0006">
+<string-name name-style="western">
+<surname>Ferraz</surname>
+<given-names>PA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burnley</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Karanja</surname>
+<given-names>J</given-names>
+</string-name> et al. <article-title>Factors affecting the success of a large embryo transfer program in Holstein cattle in a commercial herd in the southeast region of the United States</article-title>. <source>Theriogenology</source>
+<year>2016</year>;<volume>86</volume>:<fpage>1834</fpage>–<lpage>1841</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2016.05.032</pub-id>.<pub-id pub-id-type="pmid">27364084</pub-id></mixed-citation></ref><ref id="avj70145-bib-0007"><label>7</label><mixed-citation publication-type="book" id="avj70145-cit-0007">
+<string-name name-style="western">
+<surname>McEntee</surname>
+<given-names>K</given-names>
+</string-name>. <source>Reproductive pathology of domestic mammals</source>. <publisher-loc>Burlington</publisher-loc>, <publisher-name>Elsevier Science</publisher-name>, <year>2012</year>.</mixed-citation></ref><ref id="avj70145-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="avj70145-cit-0008">
+<string-name name-style="western">
+<surname>Barbosa</surname>
+<given-names>LFSP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oliveira</surname>
+<given-names>WVC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pereira</surname>
+<given-names>MHC</given-names>
+</string-name> et al. <article-title>Somatic cell count and type of intramammary infection impacts fertility from in vitro produced embryo transfer</article-title>. <source>Theriogenology</source>
+<year>2018</year>;<volume>108</volume>:<fpage>291</fpage>–<lpage>296</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2017.12.025</pub-id>.<pub-id pub-id-type="pmid">29277069</pub-id></mixed-citation></ref><ref id="avj70145-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="avj70145-cit-0009">
+<string-name name-style="western">
+<surname>Edelhoff</surname>
+<given-names>INF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pereira</surname>
+<given-names>MHC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bromfield</surname>
+<given-names>JJ</given-names>
+</string-name> et al. <article-title>Inflammatory diseases in dairy cows: risk factors and associations with pregnancy after embryo transfer</article-title>. <source>J Dairy Sci</source>
+<year>2020</year>;<volume>103</volume>:<fpage>11970</fpage>–<lpage>11987</lpage>. <pub-id pub-id-type="doi">10.3168/jds.2020-19070</pub-id>.<pub-id pub-id-type="pmid">33010915</pub-id></mixed-citation></ref><ref id="avj70145-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="avj70145-cit-0010">
+<string-name name-style="western">
+<surname>López‐Gatius</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>López‐Béjar</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fenech</surname>
+<given-names>M</given-names>
+</string-name> et al. <article-title>Ovulation failure and double ovulation in dairy cattle: risk factors and effects</article-title>. <source>Theriogenology</source>
+<year>2005</year>;<volume>63</volume>:<fpage>1298</fpage>–<lpage>1307</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2004.06.010</pub-id>.<pub-id pub-id-type="pmid">15725438</pub-id></mixed-citation></ref><ref id="avj70145-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="avj70145-cit-0011">
+<string-name name-style="western">
+<surname>Sartori</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sartor‐Bergfelt</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mertens</surname>
+<given-names>SA</given-names>
+</string-name> et al. <article-title>Fertilization and early embryonic development in heifers and lactating cows in summer and lactating and dry cows in winter</article-title>. <source>J Dairy Sci</source>
+<year>2002</year>;<volume>85</volume>:<fpage>2803</fpage>–<lpage>2812</lpage>. <pub-id pub-id-type="doi">10.3168/jds.S0022-0302(02)74367-1</pub-id>.<pub-id pub-id-type="pmid">12487447</pub-id></mixed-citation></ref><ref id="avj70145-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="avj70145-cit-0012">
+<string-name name-style="western">
+<surname>Ealy</surname>
+<given-names>AD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Drost</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hansen</surname>
+<given-names>PJ</given-names>
+</string-name>. <article-title>Developmental changes in embryonic resistance to adverse effects of maternal heat stress in cows</article-title>. <source>J Dairy Sci</source>
+<year>1993</year>;<volume>76</volume>:<fpage>2899</fpage>–<lpage>2905</lpage>. <pub-id pub-id-type="doi">10.3168/jds.S0022-0302(93)77629-8</pub-id>.<pub-id pub-id-type="pmid">8227617</pub-id></mixed-citation></ref><ref id="avj70145-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="avj70145-cit-0013">
+<string-name name-style="western">
+<surname>Gauly</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bollwein</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Breves</surname>
+<given-names>G</given-names>
+</string-name> et al. <article-title>Future consequences and challenges for dairy cow production systems arising from climate change in Central Europe – a review</article-title>. <source>Animal</source>
+<year>2013</year>;<volume>7</volume>:<fpage>843</fpage>–<lpage>859</lpage>. <pub-id pub-id-type="doi">10.1017/S1751731112002352</pub-id>.<pub-id pub-id-type="pmid">23253935</pub-id></mixed-citation></ref><ref id="avj70145-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="avj70145-cit-0014">
+<string-name name-style="western">
+<surname>Morton</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tranter</surname>
+<given-names>WP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mayer</surname>
+<given-names>DG</given-names>
+</string-name> et al. <article-title>Effects of environmental heat on conception rates in lactating dairy cows: critical periods of exposure</article-title>. <source>J Dairy Sci</source>
+<year>2007</year>;<volume>90</volume>:<fpage>2271</fpage>–<lpage>2278</lpage>. <pub-id pub-id-type="doi">10.3168/jds.2006-574</pub-id>.<pub-id pub-id-type="pmid">17430927</pub-id></mixed-citation></ref><ref id="avj70145-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="avj70145-cit-0015">
+<string-name name-style="western">
+<surname>Schüller</surname>
+<given-names>LK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burfeind</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heuwieser</surname>
+<given-names>W</given-names>
+</string-name>. <article-title>Impact of heat stress on conception rate of dairy cows in the moderate climate considering different temperature–humidity index thresholds, periods relative to breeding, and heat load indices</article-title>. <source>Theriogenology</source>
+<year>2014</year>;<volume>81</volume>:<fpage>1050</fpage>–<lpage>1057</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2014.01.029</pub-id>.<pub-id pub-id-type="pmid">24612695</pub-id></mixed-citation></ref><ref id="avj70145-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="avj70145-cit-0016">
+<string-name name-style="western">
+<surname>Nishisozu</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Singh</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abe</surname>
+<given-names>A</given-names>
+</string-name> et al. <article-title>Effects of the temperature‐humidity index on conception rates in Holstein heifers and cows receiving in vitro‐produced Japanese black cattle embryos</article-title>. <source>J Reprod Dev</source>
+<year>2023</year>;<volume>69</volume>:<fpage>72</fpage>–<lpage>77</lpage>. <pub-id pub-id-type="doi">10.1262/jrd.2022-112</pub-id>.<pub-id pub-id-type="pmcid">PMC10085771</pub-id><pub-id pub-id-type="pmid">36724994</pub-id></mixed-citation></ref><ref id="avj70145-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="avj70145-cit-0017">
+<string-name name-style="western">
+<surname>Hansen</surname>
+<given-names>PJ</given-names>
+</string-name>. <article-title>The incompletely fulfilled promise of embryo transfer in cattle‐why aren't pregnancy rates greater and what can we do about it?</article-title>
+<source>J Anim Sci</source>
+<year>2020</year>;<volume>98</volume>:<fpage>1</fpage>–<lpage>20</lpage>. <pub-id pub-id-type="doi">10.1093/jas/skaa288</pub-id>.<pub-id pub-id-type="pmcid">PMC7608916</pub-id><pub-id pub-id-type="pmid">33141879</pub-id></mixed-citation></ref><ref id="avj70145-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="avj70145-cit-0018">
+<string-name name-style="western">
+<surname>Baruselli</surname>
+<given-names>PS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferreira</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vieira</surname>
+<given-names>LM</given-names>
+</string-name> et al. <article-title>Use of embryo transfer to alleviate infertility caused by heat stress</article-title>. <source>Theriogenology</source>
+<year>2020</year>;<volume>155</volume>:<fpage>1</fpage>–<lpage>11</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2020.04.028</pub-id>.<pub-id pub-id-type="pmid">32562738</pub-id></mixed-citation></ref><ref id="avj70145-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="avj70145-cit-0019">
+<string-name name-style="western">
+<surname>Sammad</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Umer</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shi</surname>
+<given-names>R</given-names>
+</string-name> et al. <article-title>Dairy cow reproduction under the influence of heat stress</article-title>. <source>J Anim Physiol Anim Nutr</source>
+<year>2020</year>;<volume>104</volume>:<fpage>978</fpage>–<lpage>986</lpage>. <pub-id pub-id-type="doi">10.1111/jpn.13257</pub-id>.<pub-id pub-id-type="pmid">31782564</pub-id></mixed-citation></ref><ref id="avj70145-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="avj70145-cit-0020">
+<string-name name-style="western">
+<surname>Chebel</surname>
+<given-names>RC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Demétrio</surname>
+<given-names>DGB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Metzger</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Factors affecting success of embryo collection and transfer in large dairy herds</article-title>. <source>Theriogenology</source>
+<year>2008</year>;<volume>69</volume>:<fpage>98</fpage>–<lpage>106</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2007.09.008</pub-id>.<pub-id pub-id-type="pmid">18023856</pub-id></mixed-citation></ref><ref id="avj70145-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="avj70145-cit-0021">
+<string-name name-style="western">
+<surname>Ferré</surname>
+<given-names>LB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alvarez‐Gallardo</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Romo</surname>
+<given-names>S</given-names>
+</string-name> et al. <article-title>Transvaginal ultrasound‐guided oocyte retrieval in cattle: state‐of‐the‐art and its impact on the in vitro fertilization embryo production outcome</article-title>. <source>Reprod Domest Anim</source>
+<year>2023</year>;<volume>58</volume>:<fpage>363</fpage>–<lpage>378</lpage>. <pub-id pub-id-type="doi">10.1111/rda.14303</pub-id>.<pub-id pub-id-type="pmid">36510745</pub-id></mixed-citation></ref><ref id="avj70145-bib-0022"><label>22</label><mixed-citation publication-type="miscellaneous" id="avj70145-cit-0022">
+<string-name name-style="western">
+<surname>Demetrio</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barfield</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>IETS Manual (5th edition) – Appendix 2: Photographic illustrations of bovine cumulus‐oocyte complexes</article-title>. <year>2021</year>.</mixed-citation></ref><ref id="avj70145-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="avj70145-cit-0023">
+<string-name name-style="western">
+<surname>Astiz</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fargas</surname>
+<given-names>O</given-names>
+</string-name>. <article-title>Pregnancy per AI differences between primiparous and multiparous high‐yield dairy cows after using Double Ovsynch or G6G synchronization protocols</article-title>. <source>Theriogenology</source>
+<year>2013</year>;<volume>79</volume>:<fpage>1065</fpage>–<lpage>1070</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2013.01.026</pub-id>.<pub-id pub-id-type="pmid">23453255</pub-id></mixed-citation></ref><ref id="avj70145-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="avj70145-cit-0024">
+<string-name name-style="western">
+<surname>Carvalho</surname>
+<given-names>PD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fuenzalida</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ricci</surname>
+<given-names>A</given-names>
+</string-name> et al. <article-title>Modifications to Ovsynch improve fertility during resynchronization: evaluation of presynchronization with gonadotropin‐releasing hormone 6 d before initiation of Ovsynch and addition of a second prostaglandin F2α treatment</article-title>. <source>J Dairy Sci</source>
+<year>2015</year>;<volume>98</volume>:<fpage>8741</fpage>–<lpage>8752</lpage>. <pub-id pub-id-type="doi">10.3168/jds.2015-9719</pub-id>.<pub-id pub-id-type="pmid">26433420</pub-id></mixed-citation></ref><ref id="avj70145-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="avj70145-cit-0025">
+<string-name name-style="western">
+<surname>Sheldon</surname>
+<given-names>IM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cronin</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goetze</surname>
+<given-names>L</given-names>
+</string-name> et al. <article-title>Defining postpartum uterine disease and the mechanisms of infection and immunity in the female reproductive tract in cattle</article-title>. <source>Biol Reprod</source>
+<year>2009</year>;<volume>81</volume>:<fpage>1025</fpage>–<lpage>1032</lpage>. <pub-id pub-id-type="doi">10.1095/biolreprod.109.077370</pub-id>.<pub-id pub-id-type="pmcid">PMC2784443</pub-id><pub-id pub-id-type="pmid">19439727</pub-id></mixed-citation></ref><ref id="avj70145-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="avj70145-cit-0026">
+<string-name name-style="western">
+<surname>Ravagnolo</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Misztal</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hoogenboom</surname>
+<given-names>G</given-names>
+</string-name>. <article-title>Genetic component of heat stress in dairy cattle, development of heat index function</article-title>. <source>J Dairy Sci</source>
+<year>2000</year>;<volume>83</volume>:<fpage>2120</fpage>–<lpage>2125</lpage>. <pub-id pub-id-type="doi">10.3168/jds.S0022-0302(00)75094-6</pub-id>.<pub-id pub-id-type="pmid">11003246</pub-id></mixed-citation></ref><ref id="avj70145-bib-0027"><label>27</label><mixed-citation publication-type="miscellaneous" id="avj70145-cit-0027">
+<collab collab-type="authors">R Core Team</collab>
+. <article-title>R: a language and environment for statistical computing. R Foundation for Statistical Computing, Vienna, Austria</article-title>. <year>2018</year>.</mixed-citation></ref><ref id="avj70145-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="avj70145-cit-0028">
+<string-name name-style="western">
+<surname>Ribeiro</surname>
+<given-names>ES</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gomes</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Greco</surname>
+<given-names>LF</given-names>
+</string-name> et al. <article-title>Carryover effect of postpartum inflammatory diseases on developmental biology and fertility in lactating dairy cows</article-title>. <source>J Dairy Sci</source>
+<year>2016</year>;<volume>99</volume>:<fpage>2201</fpage>–<lpage>2220</lpage>. <pub-id pub-id-type="doi">10.3168/jds.2015-10337</pub-id>.<pub-id pub-id-type="pmid">26723113</pub-id></mixed-citation></ref><ref id="avj70145-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="avj70145-cit-0029">
+<string-name name-style="western">
+<surname>Balendran</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gordon</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pretheeban</surname>
+<given-names>T</given-names>
+</string-name> et al. <article-title>Decreased fertility with increasing parity in lactating dairy cows</article-title>. <source>Can J Anim Sci</source>
+<year>2008</year>;<volume>88</volume>:<fpage>425</fpage>–<lpage>428</lpage>. <pub-id pub-id-type="doi">10.4141/CJAS07127</pub-id>.</mixed-citation></ref><ref id="avj70145-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="avj70145-cit-0030">
+<string-name name-style="western">
+<surname>Lean</surname>
+<given-names>IJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Golder</surname>
+<given-names>HM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>LeBlanc</surname>
+<given-names>SJ</given-names>
+</string-name> et al. <article-title>Increased parity is negatively associated with survival and reproduction in different production systems</article-title>. <source>J Dairy Sci</source>
+<year>2023</year>;<volume>106</volume>:<fpage>476</fpage>–<lpage>499</lpage>. <pub-id pub-id-type="doi">10.3168/jds.2021-21672</pub-id>.<pub-id pub-id-type="pmid">36460503</pub-id></mixed-citation></ref><ref id="avj70145-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="avj70145-cit-0031">
+<string-name name-style="western">
+<surname>Burnett</surname>
+<given-names>TA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Madureira</surname>
+<given-names>AML</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Silper</surname>
+<given-names>BF</given-names>
+</string-name> et al. <article-title>Integrating an automated activity monitor into an artificial insemination program and the associated risk factors affecting reproductive performance of dairy cows</article-title>. <source>J Dairy Sci</source>
+<year>2017</year>;<volume>100</volume>:<fpage>5005</fpage>–<lpage>5018</lpage>. <pub-id pub-id-type="doi">10.3168/jds.2016-12246</pub-id>.<pub-id pub-id-type="pmid">28434750</pub-id></mixed-citation></ref><ref id="avj70145-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="avj70145-cit-0032">
+<string-name name-style="western">
+<surname>Fricke</surname>
+<given-names>PM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giordano</surname>
+<given-names>JO</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Valenza</surname>
+<given-names>A</given-names>
+</string-name> et al. <article-title>Reproductive performance of lactating dairy cows managed for first service using timed artificial insemination with or without detection of estrus using an activity‐monitoring system</article-title>. <source>J Dairy Sci</source>
+<year>2014</year>;<volume>97</volume>:<fpage>2771</fpage>–<lpage>2781</lpage>. <pub-id pub-id-type="doi">10.3168/jds.2013-7366</pub-id>.<pub-id pub-id-type="pmid">24630667</pub-id></mixed-citation></ref><ref id="avj70145-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="avj70145-cit-0033">
+<string-name name-style="western">
+<surname>Martínez</surname>
+<given-names>JF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Galina</surname>
+<given-names>CS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ortiz</surname>
+<given-names>P</given-names>
+</string-name> et al. <article-title>Effects of season on donor and recipient cows and calf performance from birth to weaning in embryo transfer programs in the tropics</article-title>. <source>Animals (Basel)</source>
+<year>2021</year>;<volume>11</volume>:<fpage>11</fpage>. <pub-id pub-id-type="doi">10.3390/ani11123596</pub-id>.<pub-id pub-id-type="pmcid">PMC8698055</pub-id><pub-id pub-id-type="pmid">34944371</pub-id></mixed-citation></ref><ref id="avj70145-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="avj70145-cit-0034">
+<string-name name-style="western">
+<surname>Demetrio</surname>
+<given-names>DGB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Santos</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Demetrio</surname>
+<given-names>CGB</given-names>
+</string-name> et al. <article-title>Factors affecting conception rates following artificial insemination or embryo transfer in lactating Holstein cows</article-title>. <source>J Dairy Sci</source>
+<year>2007</year>;<volume>90</volume>:<fpage>5073</fpage>–<lpage>5082</lpage>. <pub-id pub-id-type="doi">10.3168/jds.2007-0223</pub-id>.<pub-id pub-id-type="pmid">17954747</pub-id></mixed-citation></ref><ref id="avj70145-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="avj70145-cit-0035">
+<string-name name-style="western">
+<surname>Bikker</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Laar</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rump</surname>
+<given-names>P</given-names>
+</string-name> et al. <article-title>Technical note: evaluation of an ear‐attached movement sensor to record cow feeding behavior and activity</article-title>. <source>J Dairy Sci</source>
+<year>2014</year>;<volume>97</volume>:<fpage>2974</fpage>–<lpage>2979</lpage>. <pub-id pub-id-type="doi">10.3168/jds.2013-7560</pub-id>.<pub-id pub-id-type="pmid">24630647</pub-id></mixed-citation></ref><ref id="avj70145-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="avj70145-cit-0036">
+<string-name name-style="western">
+<surname>Borchers</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chang</surname>
+<given-names>YM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsai</surname>
+<given-names>IC</given-names>
+</string-name> et al. <article-title>A validation of technologies monitoring dairy cow feeding, ruminating, and lying behaviors</article-title>. <source>J Dairy Sci</source>
+<year>2016</year>;<volume>99</volume>:<fpage>7458</fpage>–<lpage>7466</lpage>. <pub-id pub-id-type="doi">10.3168/jds.2015-10843</pub-id>.<pub-id pub-id-type="pmid">27423949</pub-id></mixed-citation></ref><ref id="avj70145-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="avj70145-cit-0037">
+<string-name name-style="western">
+<surname>Dolecheck</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Silvia</surname>
+<given-names>WJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heersche</surname>
+<given-names>G</given-names>
+</string-name> et al. <article-title>Behavioral and physiological changes around estrus events identified using multiple automated monitoring technologies</article-title>. <source>J Dairy Sci</source>
+<year>2015</year>;<volume>98</volume>:<fpage>8723</fpage>–<lpage>8731</lpage>. <pub-id pub-id-type="doi">10.3168/jds.2015-9645</pub-id>.<pub-id pub-id-type="pmid">26427547</pub-id></mixed-citation></ref><ref id="avj70145-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="avj70145-cit-0038">
+<string-name name-style="western">
+<surname>Stygar</surname>
+<given-names>AH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gómez</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berteselli</surname>
+<given-names>GV</given-names>
+</string-name> et al. <article-title>A systematic review on commercially available and validated sensor technologies for welfare assessment of dairy cattle</article-title>. <source>Front Vet Sci</source>
+<year>2021</year>;<volume>8</volume>:<elocation-id>634338</elocation-id>. <pub-id pub-id-type="doi">10.3389/fvets.2021.634338</pub-id>.<pub-id pub-id-type="pmcid">PMC8044875</pub-id><pub-id pub-id-type="pmid">33869317</pub-id></mixed-citation></ref><ref id="avj70145-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="avj70145-cit-0039">
+<string-name name-style="western">
+<surname>Brassel</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rohrssen</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Failing</surname>
+<given-names>K</given-names>
+</string-name> et al. <article-title>Automated detection of health disorders in lactating dairy cattle on pasture: a preliminary study</article-title>. <source>Pol J Vet Sci</source>
+<year>2019</year>;<volume>22</volume>:<fpage>761</fpage>–<lpage>767</lpage>. <pub-id pub-id-type="doi">10.24425/pjvs.2019.131406</pub-id>.<pub-id pub-id-type="pmid">31867938</pub-id></mixed-citation></ref><ref id="avj70145-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="avj70145-cit-0040">
+<string-name name-style="western">
+<surname>Benzaquen</surname>
+<given-names>ME</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Risco</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Archbald</surname>
+<given-names>LF</given-names>
+</string-name> et al. <article-title>Rectal temperature, calving‐related factors, and the incidence of puerperal metritis in postpartum dairy cows</article-title>. <source>J Dairy Sci</source>
+<year>2007</year>;<volume>90</volume>:<fpage>2804</fpage>–<lpage>2814</lpage>. <pub-id pub-id-type="doi">10.3168/jds.2006-482</pub-id>.<pub-id pub-id-type="pmid">17517721</pub-id></mixed-citation></ref><ref id="avj70145-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="avj70145-cit-0041">
+<string-name name-style="western">
+<surname>Hansen</surname>
+<given-names>PJ</given-names>
+</string-name>. <article-title>Reproductive physiology of the heat‐stressed dairy cow: implications for fertility and assisted reproduction</article-title>. <source>Anim Reprod</source>
+<year>2019</year>;<volume>16</volume>:<fpage>497</fpage>–<lpage>507</lpage>. <pub-id pub-id-type="doi">10.21451/1984-3143-ar2019-0053</pub-id>.<pub-id pub-id-type="pmcid">PMC7234026</pub-id><pub-id pub-id-type="pmid">32435293</pub-id></mixed-citation></ref><ref id="avj70145-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="avj70145-cit-0042">
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ryu</surname>
+<given-names>G</given-names>
+</string-name> et al. <article-title>A retrospective analysis of conception per embryo transfer in dairy cattle in South Korea</article-title>. <source>Theriogenology</source>
+<year>2024</year>;<volume>226</volume>:<fpage>363</fpage>–<lpage>368</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2024.07.001</pub-id>.<pub-id pub-id-type="pmid">38968679</pub-id></mixed-citation></ref><ref id="avj70145-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="avj70145-cit-0043">
+<string-name name-style="western">
+<surname>Al‐Katanani</surname>
+<given-names>YM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paula‐Lopes</surname>
+<given-names>FF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hansen</surname>
+<given-names>PJ</given-names>
+</string-name>. <article-title>Effect of season and exposure to heat stress on oocyte competence in Holstein cows</article-title>. <source>J Dairy Sci</source>
+<year>2002</year>;<volume>85</volume>:<fpage>390</fpage>–<lpage>396</lpage>. <pub-id pub-id-type="doi">10.3168/jds.s0022-0302(02)74086-1</pub-id>.<pub-id pub-id-type="pmid">11913699</pub-id></mixed-citation></ref><ref id="avj70145-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="avj70145-cit-0044">
+<string-name name-style="western">
+<surname>Ferreira</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ayres</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chiaratti</surname>
+<given-names>MR</given-names>
+</string-name> et al. <article-title>The low fertility of repeat‐breeder cows during summer heat stress is related to a low oocyte competence to develop into blastocysts</article-title>. <source>J Dairy Sci</source>
+<year>2011</year>;<volume>94</volume>:<fpage>2383</fpage>–<lpage>2392</lpage>. <pub-id pub-id-type="doi">10.3168/jds.2010-3904</pub-id>.<pub-id pub-id-type="pmid">21524528</pub-id></mixed-citation></ref><ref id="avj70145-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="avj70145-cit-0045">
+<string-name name-style="western">
+<surname>Rocha</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Randel</surname>
+<given-names>RD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Broussard</surname>
+<given-names>JR</given-names>
+</string-name> et al. <article-title>High environmental temperature and humidity decrease oocyte quality in Bos taurus but not in Bos indicus cows</article-title>. <source>Theriogenology</source>
+<year>1998</year>;<volume>49</volume>:<fpage>657</fpage>–<lpage>665</lpage>. <pub-id pub-id-type="doi">10.1016/S0093-691X(98)00016-8</pub-id>.<pub-id pub-id-type="pmid">10732044</pub-id></mixed-citation></ref><ref id="avj70145-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="avj70145-cit-0046">
+<string-name name-style="western">
+<surname>Vieira</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rodrigues</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mendanha</surname>
+<given-names>MF</given-names>
+</string-name> et al. <article-title>Donor category and seasonal climate associated with embryo production and survival in multiple ovulation and embryo transfer programs in Holstein cattle</article-title>. <source>Theriogenology</source>
+<year>2014</year>;<volume>82</volume>:<fpage>204</fpage>–<lpage>212</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2014.03.018</pub-id>.<pub-id pub-id-type="pmid">24768006</pub-id></mixed-citation></ref><ref id="avj70145-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="avj70145-cit-0047">
+<string-name name-style="western">
+<surname>Armstrong</surname>
+<given-names>DV</given-names>
+</string-name>. <article-title>Heat stress interaction with shade and cooling</article-title>. <source>J Dairy Sci</source>
+<year>1994</year>;<volume>77</volume>:<fpage>2044</fpage>–<lpage>2050</lpage>. <pub-id pub-id-type="doi">10.3168/jds.S0022-0302(94)77149-6</pub-id>.<pub-id pub-id-type="pmid">7929964</pub-id></mixed-citation></ref><ref id="avj70145-bib-0048"><label>48</label><mixed-citation publication-type="book" id="avj70145-cit-0048">
+<collab collab-type="authors">Dairy Australia</collab>
+. <source>Cool cows: strategies for managing heat stress in dairy cows</source>. <publisher-loc>Southbank Victoria</publisher-loc>, <publisher-name>Dairy Australia Limited</publisher-name>, <year>2020</year>;<fpage>1</fpage>–<lpage>44</lpage>.</mixed-citation></ref><ref id="avj70145-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="avj70145-cit-0049">
+<string-name name-style="western">
+<surname>Bello</surname>
+<given-names>NM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steibel</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pursley</surname>
+<given-names>JR</given-names>
+</string-name>. <article-title>Optimizing ovulation to first GnRH improved outcomes to each hormonal injection of Ovsynch in lactating dairy cows</article-title>. <source>J Dairy Sci</source>
+<year>2006</year>;<volume>89</volume>:<fpage>3413</fpage>–<lpage>3424</lpage>. <pub-id pub-id-type="doi">10.3168/jds.S0022-0302(06)72378-5</pub-id>.<pub-id pub-id-type="pmid">16899674</pub-id></mixed-citation></ref></ref-list></back></article>

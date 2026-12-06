@@ -1,0 +1,851 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vetr70731" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Rec</journal-id><journal-id journal-id-type="iso-abbrev">Vet Rec</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">0031164</journal-id><journal-id journal-id-type="publisher-id">VETR</journal-id><journal-title-group><journal-title>The Veterinary Record</journal-title></journal-title-group><issn pub-type="ppub">0042-4900</issn><issn pub-type="epub">2042-7670</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13768725</article-id><article-id pub-id-type="pmcid-ver">PMC13768725.1</article-id><article-id pub-id-type="pmcaid">13768725</article-id><article-id pub-id-type="pmcaiid">13768725</article-id><article-id pub-id-type="pmid">42126006</article-id><article-id pub-id-type="doi">10.1002/vetr.70731</article-id><article-id pub-id-type="publisher-id">VETR70731</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research</subject></subj-group><subj-group subj-group-type="heading"><subject>Research</subject><subj-group subj-group-type="heading"><subject>Original Research</subject></subj-group></subj-group></article-categories><title-group><article-title>Assessing veterinary students’ attitudes towards pain in cattle before and after final‐year clinical training</article-title></title-group><contrib-group><contrib id="vetr70731-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Tschoner</surname><given-names initials="T">Theresa</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9640-9190</contrib-id><xref rid="vetr70731-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>t.tschoner@med.vetmed.uni-muenchen.de</email></address></contrib><contrib id="vetr70731-cr-0002" contrib-type="author"><name name-style="western"><surname>Mueller</surname><given-names initials="KR">Kristina R.</given-names></name><xref rid="vetr70731-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vetr70731-cr-0003" contrib-type="author"><name name-style="western"><surname>Zablotski</surname><given-names initials="Y">Yury</given-names></name><xref rid="vetr70731-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vetr70731-cr-0004" contrib-type="author"><name name-style="western"><surname>Feist</surname><given-names initials="M">Melanie</given-names></name><xref rid="vetr70731-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="vetr70731-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Clinic for Ruminants with Ambulatory and Herd Health Services</named-content>
+<named-content content-type="organisation-division">Centre for Clinical Veterinary Medicine</named-content>
+<institution>Ludwig Maximilians University Munich</institution>
+<city>Oberschleissheim</city>
+<country country="DE">Germany</country>
+</aff><aff id="vetr70731-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">School of Veterinary Science</named-content>
+<institution>Massey University</institution>
+<city>Palmerston North</city>
+<country country="NZ">New Zealand</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>:<break/>Theresa Tschoner, Clinic for Ruminants with Ambulatory and Herd Health Services, Centre for Clinical Veterinary Medicine, Ludwig Maximilians University Munich, Oberschleissheim, Germany.<break/> Email: <email>t.tschoner@med.vetmed.uni-muenchen.de</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>13</day><month>5</month><year>2026</year></pub-date><pub-date pub-type="ppub"><day>14</day><month>11</month><year>2026</year></pub-date><volume>199</volume><issue seq="290">10</issue><issue-id pub-id-type="pmc-issue-id">525344</issue-id><issue-id pub-id-type="doi">10.1002/vetr.v199.10</issue-id><fpage>e435</fpage><lpage>e444</lpage><history><date date-type="rev-recd"><day>18</day><month>2</month><year>2026</year></date><date date-type="received"><day>16</day><month>10</month><year>2025</year></date><date date-type="accepted"><day>20</day><month>2</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>14</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>15</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-15 00:06:23.163"><day>15</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Record</italic> published by John Wiley &amp; Sons Ltd on behalf of British Veterinary Association.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VETR-199-.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VETR-199-.pdf"/><abstract><title>Abstract</title><sec id="vetr70731-sec-0010"><title>Background</title><p>Cattle only show subtle signs of pain, making pain assessment difficult. The approach to pain and the use of analgesics depend on the treating person's experience and opinions.</p></sec><sec id="vetr70731-sec-0020"><title>Methods</title><p>Bavarian veterinary students were asked to answer two identical questionnaires before and after 12 weeks of clinical training in a ruminant clinic. A total of 60 students answered both questionnaires.</p></sec><sec id="vetr70731-sec-0030"><title>Results</title><p>Out of 28 behavioural expressions of pain, six parameters were selected significantly more often following clinical training. Following training, pain scoring changed significantly for 10 of 20 conditions and three of 15 procedures in adult cattle, with enucleation of the eye bulb, claw amputation and caesarean section judged to be the most painful procedures. Castration (both surgical and Burdizzo) and laparotomy were scored as the most painful procedures in calves. Selected analgesic regimens did not change significantly, except for management for tenotomy of contracted tendons in calves. Students’ opinions about farmers’ attitudes towards pain and willingness to pay for analgesics differed after clinical training.</p></sec><sec id="vetr70731-sec-0040"><title>Limitations</title><p>The high proportion of female participants could have influenced the study's results.</p></sec><sec id="vetr70731-sec-0050"><title>Conclusion</title><p>Practical experience influences veterinary students’ attitudes towards pain recognition in cattle, but not towards pain management. Working with farmers changes students’ opinions about farmers’ preferences.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vetr70731-kwd-0001">analgesics</kwd><kwd id="vetr70731-kwd-0002">pain assessment</kwd><kwd id="vetr70731-kwd-0003">pain management</kwd><kwd id="vetr70731-kwd-0004">ruminants</kwd><kwd id="vetr70731-kwd-0005">survey</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Deutsche Forschungsgemeinschaft</institution><institution-id institution-id-type="doi">10.13039/501100001659</institution-id></institution-wrap>
+</funding-source><award-id>505835300</award-id></award-group></funding-group><counts><fig-count count="0"/><table-count count="7"/><page-count count="11"/><word-count count="7413"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>14/21 November 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:14.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="vetr70731-sec-0060"><title>INTRODUCTION</title><p>According to veterinary association oaths, veterinarians have a professional duty to relieve pain and suffering in animals.<xref rid="vetr70731-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> Pain in animals, whether caused by disease, husbandry practices or veterinary procedures, is a frequent welfare concern.<xref rid="vetr70731-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70731-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="vetr70731-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="vetr70731-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> Its identification, assessment and quantification are important for effective treatment.<xref rid="vetr70731-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> Pain management in cattle is fundamental to prevent and manage pain in animals,<xref rid="vetr70731-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> and veterinarians play a central role in ensuring cattle welfare.<xref rid="vetr70731-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> Cattle are not able to self‐report pain, and the assessment of pain by veterinarians will always be subjective to a certain degree.<xref rid="vetr70731-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> People respond differently to their own pain, resulting in a wide range of veterinarians’ attitudes towards pain in animals<xref rid="vetr70731-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> and individual differences in pain evaluation.<xref rid="vetr70731-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+</p><p>Cattle, as prey animals, strongly mask their pain, making the evaluation and assessment of pain difficult,<xref rid="vetr70731-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="vetr70731-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="vetr70731-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> often leading to the assumption that cattle are insensitive to pain.<xref rid="vetr70731-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> In addition to the limited ability to identify and assess pain in cattle, various other factors, such as inadequate analgesic interventions, research deficiencies (limited use of farm animals in pain research or lack of market demand for analgesic drugs in farm animals), and public expectation and perception (the issue of pain being overshadowed by topics such as movement restriction and space allowance), have led to limited efforts to alleviate pain in farm animals.<xref rid="vetr70731-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+</p><p>Administration of analgesics in cattle depends on veterinarians and producers recognising pain.<xref rid="vetr70731-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> However, even if behavioural parameters such as ethograms<xref rid="vetr70731-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> or facial grimace scales<xref rid="vetr70731-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> are used to assess pain, the approach to pain might vary among veterinarians, as the response to pain is subjective<xref rid="vetr70731-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> and depends on the attitude and experience of the observer.<xref rid="vetr70731-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+</p><p>One method to subjectively assess attitudes towards pain in veterinary medicine is by use of pain scales, such as the numerical rating scale (NRS) or visual analogue scale, with the NRS being used most frequently.<xref rid="vetr70731-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>
+</p><p>Studies assessing the attitudes of veterinarians,<xref rid="vetr70731-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="vetr70731-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="vetr70731-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> farmers and producers<xref rid="vetr70731-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="vetr70731-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> and other staff<xref rid="vetr70731-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="vetr70731-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> towards pain and pain management have been published, with a limited number of studies about the attitudes of veterinary students towards pain in cattle<xref rid="vetr70731-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="vetr70731-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> and no published study<xref rid="vetr70731-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> about the influence of clinical training in cattle on pain assessment.</p><p>The objective of the present paper was to evaluate the influence of 12 weeks of clinical training in a clinic for ruminants on the attitudes of Bavarian veterinary students regarding (i) the estimated severity of pain (pain scores) in cattle and calves for various procedures and diseases; (ii) use of different analgesic regimens; and (iii) statements towards pain in cattle.</p></sec><sec id="vetr70731-sec-0070"><title>MATERIALS AND METHODS</title><sec id="vetr70731-sec-0080"><title>Questionnaire</title><p>A power analysis for a paired <italic toggle="yes">t</italic>‐test (effect size = 0.5, power = 90%, 20% reserve) indicated that 53 paired surveys were required for statistical evaluation. A ‘moderate’ effect size was used to calculate the number of observations needed in the analysis due to the study being explorative.</p><p>A questionnaire with two surveys was developed based on questionnaires used by Huxley and Whay<xref rid="vetr70731-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> and Tschoner et al.<xref rid="vetr70731-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="vetr70731-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> The questionnaire was developed using the software evasys V9.1 (2467) (evasys, Lüneburg, Germany). Questions were set up as either single‐ or multiple‐choice questions.</p><p>Students were asked to complete the questionnaire in their first (Week 1) and last week (Week 12) of clinical training. Participation was voluntary and conducted in accordance with data protection regulations. To pair individual questionnaires from both weeks, students had to create an anonymous individualised code. The questionnaire was accessible online through a link or a QR code, which was provided to students in the first and last weeks of their training during a lecture, as well as via mail. Data were exported via Excel.</p><p>A pilot test of the questionnaire was conducted before the start of data collection. Students were asked to test the questionnaire for understandability and conclusiveness. Data collection was conducted from 26 June 2023 to 8 December 2024, and included six different clinical rotation rounds with a total of 93 students.</p><p>Both questionnaires contained seven categories:
+<list list-type="order" id="vetr70731-list-0001"><list-item><p>Consent and data privacy protection</p></list-item><list-item><p>Code for pairing</p></list-item><list-item><p>Demographic data</p></list-item><list-item><p>Expression of pain in cattle</p></list-item><list-item><p>Pain assessment</p></list-item><list-item><p>Necessity of pain management</p></list-item><list-item><p>Questions and statements about pain in cattle</p></list-item></list>
+</p><p>The two questionnaires were identical, except for the category assessing demographic data. For the first questionnaire, demographic questions included, among others, questions about age, gender, previous experience with cattle and planned specialisation. For the second questionnaire, demographic questions only inquired about the planned specialisation. For Section 4, students were presented with different behaviours in cattle (e.g., reduced feed intake, bruxism) without images and asked if they considered the individual parameters as signs of pain in cattle. For Section 5, students were asked to evaluate the painfulness of different diseases and procedures in adult cattle and calves under the assumption that no analgesia was provided, using an NRS ranging from 0 (<italic toggle="yes">no pain</italic>) to 10 (<italic toggle="yes">worst pain imaginable</italic>). For Section 6, students had to choose which combination of analgesia they would use for different procedures. The last section consisted of questions about pain in cattle and statement questions. A copy of the questionnaire is given in File <xref rid="vetr70731-supinfo-0001" ref-type="">S1</xref>.</p></sec><sec id="vetr70731-sec-0090"><title>Clinical training</title><p>Students take part in their clinical rotation during the 9th and 10th semesters (out of 11). The rotation is selective according to students’ interests and planned specialisation, and is done at a university‐owned clinic. Students attend the Clinic for Ruminants with Ambulatory and Herd Health Services for 12 weeks, rotating between the four disciplines (Internal Medicine and Surgery, Orthopaedics, Reproduction and Small Ruminants, Ambulatory Services) for 3 weeks each. During this time, they take part in examinations, treatments, rounds, surgeries and other clinical work, including participation in night and weekend shifts.</p></sec><sec id="vetr70731-sec-0100"><title>Statistical analysis</title><p>Data were analysed using R 4.5.0 (2025‐04‐11) statistical software. Categories for Sections 6 and 7 were combined due to a low number of results per category. For Section 6, analgesics were combined as either one analgesic (sedation, local anaesthesia or NSAID), two analgesics (combination of either sedation and local anaesthesia, sedation and NSAID, or local anaesthesia and NSAID) or three analgesics (sedation, local anaesthesia and NSAID). For Section 7, answers were combined as ‘yes’ (yes and rather yes), ‘no’ (no and rather no), and ‘no idea’. A one‐sample proportion test was conducted to compare two proportions between Weeks 1 and 12. McNemar's test was used for paired binary categorical data, while the Cochran <italic toggle="yes">Q</italic> test was employed for paired categorical data with more than two categories. Paired continuous scores (e.g., pain scores) between Weeks 1 and 12 were analysed using the non‐parametric Wilcoxon signed‐rank test. Due to the exploratory design and limited sample size (<italic toggle="yes">n</italic> = 60), unadjusted univariable tests were conducted to maximise sensitivity for potential associations. Given the multiple comparisons typical of questionnaire‐based studies, adjustments such as Bonferroni corrections would drastically reduce statistical power. Thus, we report effect sizes (percentages, medians) alongside <italic toggle="yes">p</italic>‐values, emphasising meaningful associations and acknowledging the elevated risk of false positives. The findings are considered hypothesis generating and require validation in larger independent cohorts. The <italic toggle="yes">p</italic>‐values of 0.05 or less were considered statistically significant.</p></sec></sec><sec id="vetr70731-sec-0110"><title>RESULTS</title><sec id="vetr70731-sec-0120"><title>Demographic data</title><p>Out of 93 students, 86 (92.5%) answered the first questionnaire, and 65 (69.9%) answered the second one. Of the 65 paired surveys, five surveys had to be excluded from statistical analysis. Reasons for exclusion were: completing the questionnaire after Week 1 of the rotation, which also resulted in the exclusion of the data for Week 12 (<italic toggle="yes">n</italic> = 1), participation after Week 12 of rotation (<italic toggle="yes">n</italic> = 1), participation in only the second survey (<italic toggle="yes">n</italic> = 2) and being unable to pair one questionnaire (<italic toggle="yes">n</italic> = 1). A summary of demographic data is given in Table <xref rid="vetr70731-tbl-0001" ref-type="table">1</xref>. Planned specialisation did not differ between Week 1 and Week 12 of clinical training.</p><table-wrap position="float" id="vetr70731-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Demographic data for Bavarian veterinary students (<italic toggle="yes">n</italic> = 60) participating in a survey investigating their attitudes towards pain and pain management in cattle.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="char" char="." span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Variable</th><th align="left" rowspan="1" colspan="1">Percentage of respondents (<italic toggle="yes">n</italic> = 60)</th></tr></thead><tbody><tr><td colspan="2" align="left" rowspan="1">
+<bold>Age</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">20–25 years</td><td align="char" rowspan="1" colspan="1">65.0%</td></tr><tr><td align="left" rowspan="1" colspan="1">26–30 years</td><td align="char" rowspan="1" colspan="1">25.0%</td></tr><tr><td align="left" rowspan="1" colspan="1">30–35 years</td><td align="char" rowspan="1" colspan="1">10.0%</td></tr><tr><td align="left" rowspan="1" colspan="1">&gt;35 years</td><td align="left" rowspan="1" colspan="1">0%</td></tr><tr><td colspan="2" align="left" rowspan="1">
+<bold>Gender</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Female</td><td align="char" rowspan="1" colspan="1">93.3%</td></tr><tr><td align="left" rowspan="1" colspan="1">Male</td><td align="char" rowspan="1" colspan="1">6.7%</td></tr><tr><td align="left" rowspan="1" colspan="1">Other</td><td align="left" rowspan="1" colspan="1">0%</td></tr><tr><td colspan="2" align="left" rowspan="1">
+<bold>Where did you grow up?</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Rural area (&lt;5000 inhabitants)</td><td align="char" rowspan="1" colspan="1">58.3%</td></tr><tr><td align="left" rowspan="1" colspan="1">Town (5000–19,999 inhabitants)</td><td align="char" rowspan="1" colspan="1">16.7%</td></tr><tr><td align="left" rowspan="1" colspan="1">City (20,000–100,000 inhabitants)</td><td align="char" rowspan="1" colspan="1">10.0%</td></tr><tr><td align="left" rowspan="1" colspan="1">Large city (&gt;100,000 inhabitants)</td><td align="char" rowspan="1" colspan="1">15.0%</td></tr><tr><td colspan="2" align="left" rowspan="1">
+<bold>Do you have siblings?</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">None</td><td align="char" rowspan="1" colspan="1">5.0%</td></tr><tr><td align="left" rowspan="1" colspan="1">1</td><td align="char" rowspan="1" colspan="1">38.3%</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="char" rowspan="1" colspan="1">31.7%</td></tr><tr><td align="left" rowspan="1" colspan="1">3 or more</td><td align="char" rowspan="1" colspan="1">25.0%</td></tr><tr><td colspan="2" align="left" rowspan="1">
+<bold>Did you gain experience with cattle before starting your studies? (multiple answers allowed)</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">No</td><td align="char" rowspan="1" colspan="1">30.0%</td></tr><tr><td align="left" rowspan="1" colspan="1">Yes, I grew up on a farm</td><td align="char" rowspan="1" colspan="1">13.3%</td></tr><tr><td align="left" rowspan="1" colspan="1">Yes, family/friends own a farm</td><td align="char" rowspan="1" colspan="1">41.7%</td></tr><tr><td align="left" rowspan="1" colspan="1">Yes, through work experience</td><td align="char" rowspan="1" colspan="1">41.7%</td></tr></tbody></table><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1"/><th align="left" rowspan="1" colspan="1">Week 1</th><th align="left" rowspan="1" colspan="1">Week 12</th><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<bold>Planned specialisation? (multiple answers allowed)</bold>
+</td><td align="char" rowspan="1" colspan="1"/><td align="char" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">Small animals</td><td align="char" rowspan="1" colspan="1">38%</td><td align="char" rowspan="1" colspan="1">42%</td><td align="left" rowspan="1" colspan="1">0.414</td></tr><tr><td align="left" rowspan="1" colspan="1">Horses</td><td align="char" rowspan="1" colspan="1">18%</td><td align="char" rowspan="1" colspan="1">20%</td><td align="left" rowspan="1" colspan="1">0.655</td></tr><tr><td align="left" rowspan="1" colspan="1">Exotic animals</td><td align="char" rowspan="1" colspan="1">7%</td><td align="char" rowspan="1" colspan="1">3%</td><td align="left" rowspan="1" colspan="1">0.517</td></tr><tr><td align="left" rowspan="1" colspan="1">Cattle/Ruminants</td><td align="char" rowspan="1" colspan="1">72%</td><td align="char" rowspan="1" colspan="1">73%</td><td align="left" rowspan="1" colspan="1">0.782</td></tr><tr><td align="left" rowspan="1" colspan="1">Food industry</td><td align="char" rowspan="1" colspan="1">5%</td><td align="char" rowspan="1" colspan="1">5%</td><td align="left" rowspan="1" colspan="1">1.000</td></tr><tr><td align="left" rowspan="1" colspan="1">Pigs</td><td align="char" rowspan="1" colspan="1">8%</td><td align="char" rowspan="1" colspan="1">7%</td><td align="left" rowspan="1" colspan="1">0.317</td></tr><tr><td align="left" rowspan="1" colspan="1">Poultry</td><td align="char" rowspan="1" colspan="1">10%</td><td align="char" rowspan="1" colspan="1">5%</td><td align="left" rowspan="1" colspan="1">0.083</td></tr><tr><td align="left" rowspan="1" colspan="1">Not decided yet</td><td align="char" rowspan="1" colspan="1">32%</td><td align="char" rowspan="1" colspan="1">22%</td><td align="left" rowspan="1" colspan="1">0.058</td></tr></tbody></table><table-wrap-foot><fn id="vetr70731-tbl1-note-0001"><p>
+<italic toggle="yes">Note</italic>: The question on planned specialisation was asked in Weeks 1 and 12, and <italic toggle="yes">p</italic>‐values comparing these answers between the two time points were determined by McNemar's test.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vetr70731-sec-0130"><title>Expression of pain in cattle</title><p>The parameter most students relied on for pain assessment was reduced feed intake (95%), followed by an arched back (94%), moaning (94%) and changes in stance or gait (93%) (Table <xref rid="vetr70731-tbl-0002" ref-type="table">2</xref>). Fever, wrinkling of the skin on the nose and lacrimation were the least frequently chosen pain signals (26%, 24% and 8%, respectively). Recognition of moaning (<italic toggle="yes">p</italic> = 0.046), bruxism (<italic toggle="yes">p</italic> = 0.008), sad, introverted eyes (<italic toggle="yes">p</italic> = 0.008), shivering (<italic toggle="yes">p</italic> = 0.005), wrinkling of skin on the nose (<italic toggle="yes">p</italic> &lt; 0.001) and lacrimation (<italic toggle="yes">p</italic> = 0.014) as signs of pain increased significantly between Weeks 1 and 12.</p><table-wrap position="float" id="vetr70731-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Parameters chosen by Bavarian veterinary students (<italic toggle="yes">n</italic> = 60) to assess pain in cattle and calves.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Parameter</th><th align="left" rowspan="1" colspan="1">Week 1 (%)</th><th align="left" rowspan="1" colspan="1">Week 12 (%)</th><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Arched back</td><td align="char" rowspan="1" colspan="1">97</td><td align="char" rowspan="1" colspan="1">98</td><td align="char" rowspan="1" colspan="1">0.564</td></tr><tr><td align="left" rowspan="1" colspan="1">Changes in stance or gait</td><td align="char" rowspan="1" colspan="1">93</td><td align="char" rowspan="1" colspan="1">97</td><td align="char" rowspan="1" colspan="1">0.414</td></tr><tr><td align="left" rowspan="1" colspan="1">Moaning</td><td align="char" rowspan="1" colspan="1">93</td><td align="char" rowspan="1" colspan="1">100</td><td align="char" rowspan="1" colspan="1">
+<bold>0.046</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Reduced feed intake</td><td align="char" rowspan="1" colspan="1">93</td><td align="char" rowspan="1" colspan="1">93</td><td align="char" rowspan="1" colspan="1">1.000</td></tr><tr><td align="left" rowspan="1" colspan="1">Head lowered</td><td align="char" rowspan="1" colspan="1">90</td><td align="char" rowspan="1" colspan="1">87</td><td align="char" rowspan="1" colspan="1">0.414</td></tr><tr><td align="left" rowspan="1" colspan="1">Difficulties in rising</td><td align="char" rowspan="1" colspan="1">87</td><td align="char" rowspan="1" colspan="1">83</td><td align="char" rowspan="1" colspan="1">0.593</td></tr><tr><td align="left" rowspan="1" colspan="1">Lameness</td><td align="char" rowspan="1" colspan="1">87</td><td align="char" rowspan="1" colspan="1">90</td><td align="char" rowspan="1" colspan="1">0.527</td></tr><tr><td align="left" rowspan="1" colspan="1">Rigid, tense posture</td><td align="char" rowspan="1" colspan="1">87</td><td align="char" rowspan="1" colspan="1">88</td><td align="char" rowspan="1" colspan="1">0.763</td></tr><tr><td align="left" rowspan="1" colspan="1">Tucked up abdomen</td><td align="char" rowspan="1" colspan="1">87</td><td align="char" rowspan="1" colspan="1">95</td><td align="char" rowspan="1" colspan="1">0.096</td></tr><tr><td align="left" rowspan="1" colspan="1">Increased breathing rate</td><td align="char" rowspan="1" colspan="1">82</td><td align="char" rowspan="1" colspan="1">83</td><td align="char" rowspan="1" colspan="1">0.763</td></tr><tr><td align="left" rowspan="1" colspan="1">Apathy</td><td align="char" rowspan="1" colspan="1">80</td><td align="char" rowspan="1" colspan="1">78</td><td align="char" rowspan="1" colspan="1">0.796</td></tr><tr><td align="left" rowspan="1" colspan="1">Bruxism</td><td align="char" rowspan="1" colspan="1">78</td><td align="char" rowspan="1" colspan="1">95</td><td align="char" rowspan="1" colspan="1">
+<bold>0.008</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Sad, introverted eyes</td><td align="char" rowspan="1" colspan="1">73</td><td align="char" rowspan="1" colspan="1">92</td><td align="char" rowspan="1" colspan="1">
+<bold>0.008</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Reduced milk yield</td><td align="char" rowspan="1" colspan="1">65</td><td align="char" rowspan="1" colspan="1">63</td><td align="char" rowspan="1" colspan="1">0.808</td></tr><tr><td align="left" rowspan="1" colspan="1">Increased lying time</td><td align="char" rowspan="1" colspan="1">63</td><td align="char" rowspan="1" colspan="1">73</td><td align="char" rowspan="1" colspan="1">0.157</td></tr><tr><td align="left" rowspan="1" colspan="1">Ears held back</td><td align="char" rowspan="1" colspan="1">62</td><td align="char" rowspan="1" colspan="1">70</td><td align="char" rowspan="1" colspan="1">0.225</td></tr><tr><td align="left" rowspan="1" colspan="1">Wide open nostrils</td><td align="char" rowspan="1" colspan="1">55</td><td align="char" rowspan="1" colspan="1">58</td><td align="char" rowspan="1" colspan="1">0.683</td></tr><tr><td align="left" rowspan="1" colspan="1">Decubitus<xref rid="vetr70731-tbl2-note-0002" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="char" rowspan="1" colspan="1">53</td><td align="char" rowspan="1" colspan="1">55</td><td align="char" rowspan="1" colspan="1">0.827</td></tr><tr><td align="left" rowspan="1" colspan="1">Rising like a horse</td><td align="char" rowspan="1" colspan="1">53</td><td align="char" rowspan="1" colspan="1">67</td><td align="char" rowspan="1" colspan="1">0.088</td></tr><tr><td align="left" rowspan="1" colspan="1">Changed social behaviour</td><td align="char" rowspan="1" colspan="1">48</td><td align="char" rowspan="1" colspan="1">38</td><td align="char" rowspan="1" colspan="1">0.134</td></tr><tr><td align="left" rowspan="1" colspan="1">Bellowing</td><td align="char" rowspan="1" colspan="1">47</td><td align="char" rowspan="1" colspan="1">48</td><td align="char" rowspan="1" colspan="1">0.827</td></tr><tr><td align="left" rowspan="1" colspan="1">Dull, sunken eyes</td><td align="char" rowspan="1" colspan="1">45</td><td align="char" rowspan="1" colspan="1">53</td><td align="char" rowspan="1" colspan="1">0.297</td></tr><tr><td align="left" rowspan="1" colspan="1">Emaciation/Cachexia</td><td align="char" rowspan="1" colspan="1">43</td><td align="char" rowspan="1" colspan="1">48</td><td align="char" rowspan="1" colspan="1">0.439</td></tr><tr><td align="left" rowspan="1" colspan="1">Shivering</td><td align="char" rowspan="1" colspan="1">38</td><td align="char" rowspan="1" colspan="1">60</td><td align="char" rowspan="1" colspan="1">
+<bold>0.005</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Feed intake while lying</td><td align="char" rowspan="1" colspan="1">35</td><td align="char" rowspan="1" colspan="1">35</td><td align="char" rowspan="1" colspan="1">1.000</td></tr><tr><td align="left" rowspan="1" colspan="1">Fever</td><td align="char" rowspan="1" colspan="1">30</td><td align="char" rowspan="1" colspan="1">25</td><td align="char" rowspan="1" colspan="1">0.467</td></tr><tr><td align="left" rowspan="1" colspan="1">Wrinkling of skin on nose</td><td align="char" rowspan="1" colspan="1">23</td><td align="char" rowspan="1" colspan="1">48</td><td align="char" rowspan="1" colspan="1">
+<bold>&lt;0.001</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Lacrimation</td><td align="char" rowspan="1" colspan="1">8</td><td align="char" rowspan="1" colspan="1">18</td><td align="char" rowspan="1" colspan="1">
+<bold>0.014</bold>
+</td></tr></tbody></table><table-wrap-foot><fn id="vetr70731-tbl2-note-0001"><p>
+<italic toggle="yes">Note</italic>: The proportions of students who selected each parameter were compared between Week 1 (before) and Week 12 (at the end) of clinical training via McNemar's test. <italic toggle="yes">p</italic>‐values ≤0.05 were considered statistically significant and are indicated in bold.</p></fn><fn id="vetr70731-tbl2-note-0002"><label>
+<sup>a</sup>
+</label><p>Pressure sore.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vetr70731-sec-0140"><title>Pain assessment of conditions</title><p>In adult cattle, long bone fracture, laminitis, septic arthritis/polyarthritis and uterine torsion were considered the most painful conditions in Week 1 (each with a median score of 8), whereas ketosis (median score 3), chronic mastitis (median score 4) and hypocalcaemia (median score 4) were considered the least painful (Table <xref rid="vetr70731-tbl-0003" ref-type="table">3</xref>). Pain scoring in Week 12 differed significantly from that in Week 1 for rupture of muscle, decubitus (pressure sore), laminitis, puerperal metritis, uterine prolapse, uterine torsion, left displaced abomasum, intertrigo (dermatitis of skin fold of udder), hypocalcaemia and ketosis (<italic toggle="yes">p</italic> &lt; 0.05).</p><table-wrap position="float" id="vetr70731-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Median, range and IQR of estimated severity of pain for conditions in adult cattle and calves, as stated by Bavarian veterinary students (<italic toggle="yes">n</italic> = 60) in Weeks 1 and 12 of ruminant clinical rotation, compared via paired Wilcoxon tests.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="char" char="ndash" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="char" char="ndash" span="1"/><col align="left" span="1"/><col align="char" char="." span="1"/><thead><tr><th align="left" rowspan="1" colspan="1"/><th align="left" colspan="3" style="border-bottom:solid 1px #000000" rowspan="1">Week 1</th><th align="left" colspan="3" style="border-bottom:solid 1px #000000" rowspan="1">Week 12</th><th align="char" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1"/><th align="left" rowspan="1" colspan="1">Median</th><th align="left" rowspan="1" colspan="1">Range</th><th align="left" rowspan="1" colspan="1">IQR</th><th align="left" rowspan="1" colspan="1">Median</th><th align="left" rowspan="1" colspan="1">Range</th><th align="left" rowspan="1" colspan="1">IQR</th><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<bold>Condition: Adult cattle</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="char" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="char" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="char" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">Fracture of a long bone</td><td align="left" rowspan="1" colspan="1">8</td><td align="char" rowspan="1" colspan="1">5–10</td><td align="left" rowspan="1" colspan="1">7–9</td><td align="left" rowspan="1" colspan="1">8</td><td align="char" rowspan="1" colspan="1">4–10</td><td align="left" rowspan="1" colspan="1">7–9</td><td align="char" rowspan="1" colspan="1">0.70</td></tr><tr><td align="left" rowspan="1" colspan="1">Rupture of a muscle</td><td align="left" rowspan="1" colspan="1">7</td><td align="char" rowspan="1" colspan="1">3–9</td><td align="left" rowspan="1" colspan="1">6–9</td><td align="left" rowspan="1" colspan="1">7</td><td align="char" rowspan="1" colspan="1">4–10</td><td align="left" rowspan="1" colspan="1">6.75–9</td><td align="char" rowspan="1" colspan="1">
+<bold>0.004</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Intertrigo<xref rid="vetr70731-tbl3-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="left" rowspan="1" colspan="1">5</td><td align="char" rowspan="1" colspan="1">0–9</td><td align="left" rowspan="1" colspan="1">4–6</td><td align="left" rowspan="1" colspan="1">4</td><td align="char" rowspan="1" colspan="1">0–8</td><td align="left" rowspan="1" colspan="1">3–6.25</td><td align="char" rowspan="1" colspan="1">
+<bold>0.03</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Decubitus<xref rid="vetr70731-tbl3-note-0003" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="left" rowspan="1" colspan="1">5</td><td align="char" rowspan="1" colspan="1">1–8</td><td align="left" rowspan="1" colspan="1">3.5–6</td><td align="left" rowspan="1" colspan="1">3</td><td align="char" rowspan="1" colspan="1">1–9</td><td align="left" rowspan="1" colspan="1">3–5</td><td align="char" rowspan="1" colspan="1">
+<bold>0.004</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Laminitis</td><td align="left" rowspan="1" colspan="1">8</td><td align="char" rowspan="1" colspan="1">3–10</td><td align="left" rowspan="1" colspan="1">7–9</td><td align="left" rowspan="1" colspan="1">7</td><td align="char" rowspan="1" colspan="1">2–10</td><td align="left" rowspan="1" colspan="1">6–9</td><td align="char" rowspan="1" colspan="1">
+<bold>0.006</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Sole ulcer</td><td align="left" rowspan="1" colspan="1">6</td><td align="char" rowspan="1" colspan="1">0–8</td><td align="left" rowspan="1" colspan="1">4–7</td><td align="left" rowspan="1" colspan="1">6</td><td align="char" rowspan="1" colspan="1">1–9</td><td align="left" rowspan="1" colspan="1">5–7</td><td align="char" rowspan="1" colspan="1">0.09</td></tr><tr><td align="left" rowspan="1" colspan="1">Dermatitis digitalis</td><td align="left" rowspan="1" colspan="1">6</td><td align="char" rowspan="1" colspan="1">0–9</td><td align="left" rowspan="1" colspan="1">4–7.25</td><td align="left" rowspan="1" colspan="1">6</td><td align="char" rowspan="1" colspan="1">0–10</td><td align="left" rowspan="1" colspan="1">4–7</td><td align="char" rowspan="1" colspan="1">0.71</td></tr><tr><td align="left" rowspan="1" colspan="1">Septic arthritis/polyarthritis</td><td align="left" rowspan="1" colspan="1">8</td><td align="char" rowspan="1" colspan="1">3–10</td><td align="left" rowspan="1" colspan="1">7–9</td><td align="left" rowspan="1" colspan="1">8</td><td align="char" rowspan="1" colspan="1">3–10</td><td align="left" rowspan="1" colspan="1">6.75–9</td><td align="char" rowspan="1" colspan="1">0.46</td></tr><tr><td align="left" rowspan="1" colspan="1">Puerperal metritis</td><td align="left" rowspan="1" colspan="1">7</td><td align="char" rowspan="1" colspan="1">1–10</td><td align="left" rowspan="1" colspan="1">6–8</td><td align="left" rowspan="1" colspan="1">6</td><td align="char" rowspan="1" colspan="1">1–10</td><td align="left" rowspan="1" colspan="1">4–8</td><td align="char" rowspan="1" colspan="1">
+<bold>0.007</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Uterine eversion</td><td align="left" rowspan="1" colspan="1">7</td><td align="char" rowspan="1" colspan="1">0–10</td><td align="left" rowspan="1" colspan="1">6–8</td><td align="left" rowspan="1" colspan="1">6</td><td align="char" rowspan="1" colspan="1">1–10</td><td align="left" rowspan="1" colspan="1">4–8</td><td align="char" rowspan="1" colspan="1">
+<bold>0.002</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Uterine torsion</td><td align="left" rowspan="1" colspan="1">8</td><td align="char" rowspan="1" colspan="1">1–10</td><td align="left" rowspan="1" colspan="1">7–9</td><td align="left" rowspan="1" colspan="1">7</td><td align="char" rowspan="1" colspan="1">1–10</td><td align="left" rowspan="1" colspan="1">5.75–8</td><td align="char" rowspan="1" colspan="1">
+<bold>&lt;0.001</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Tissue injuries following birth</td><td align="left" rowspan="1" colspan="1">6.5</td><td align="char" rowspan="1" colspan="1">2–10</td><td align="left" rowspan="1" colspan="1">4–8</td><td align="left" rowspan="1" colspan="1">6</td><td align="char" rowspan="1" colspan="1">2–10</td><td align="left" rowspan="1" colspan="1">5–7.25</td><td align="char" rowspan="1" colspan="1">0.52</td></tr><tr><td align="left" rowspan="1" colspan="1">Right displaced abomasum</td><td align="left" rowspan="1" colspan="1">7</td><td align="char" rowspan="1" colspan="1">0–10</td><td align="left" rowspan="1" colspan="1">5–8</td><td align="left" rowspan="1" colspan="1">6</td><td align="char" rowspan="1" colspan="1">1–10</td><td align="left" rowspan="1" colspan="1">5–8</td><td align="char" rowspan="1" colspan="1">0.66</td></tr><tr><td align="left" rowspan="1" colspan="1">Left displaced abomasum</td><td align="left" rowspan="1" colspan="1">7</td><td align="char" rowspan="1" colspan="1">0–10</td><td align="left" rowspan="1" colspan="1">5–8</td><td align="left" rowspan="1" colspan="1">5</td><td align="char" rowspan="1" colspan="1">1–10</td><td align="left" rowspan="1" colspan="1">4–7</td><td align="char" rowspan="1" colspan="1">
+<bold>0.004</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Chronic mastitis (clots in milk only)</td><td align="left" rowspan="1" colspan="1">4</td><td align="char" rowspan="1" colspan="1">0–9</td><td align="left" rowspan="1" colspan="1">2.75–6</td><td align="left" rowspan="1" colspan="1">4</td><td align="char" rowspan="1" colspan="1">1–9</td><td align="left" rowspan="1" colspan="1">2–5</td><td align="char" rowspan="1" colspan="1">0.46</td></tr><tr><td align="left" rowspan="1" colspan="1">Acute mastitis (<italic toggle="yes">Escherichia coli</italic>)</td><td align="left" rowspan="1" colspan="1">7</td><td align="char" rowspan="1" colspan="1">0–10</td><td align="left" rowspan="1" colspan="1">5–8</td><td align="left" rowspan="1" colspan="1">7</td><td align="char" rowspan="1" colspan="1">0–10</td><td align="left" rowspan="1" colspan="1">6–8.25</td><td align="char" rowspan="1" colspan="1">0.34</td></tr><tr><td align="left" rowspan="1" colspan="1">Open teat injury</td><td align="left" rowspan="1" colspan="1">7</td><td align="char" rowspan="1" colspan="1">3–10</td><td align="left" rowspan="1" colspan="1">5–8</td><td align="left" rowspan="1" colspan="1">7</td><td align="char" rowspan="1" colspan="1">2–10</td><td align="left" rowspan="1" colspan="1">5–8</td><td align="char" rowspan="1" colspan="1">0.42</td></tr><tr><td align="left" rowspan="1" colspan="1">Hypocalcaemia</td><td align="left" rowspan="1" colspan="1">4</td><td align="char" rowspan="1" colspan="1">0–8</td><td align="left" rowspan="1" colspan="1">3–6</td><td align="left" rowspan="1" colspan="1">3</td><td align="char" rowspan="1" colspan="1">0–9</td><td align="left" rowspan="1" colspan="1">2–5</td><td align="char" rowspan="1" colspan="1">
+<bold>0.04</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Ketosis</td><td align="left" rowspan="1" colspan="1">3</td><td align="char" rowspan="1" colspan="1">0–8</td><td align="left" rowspan="1" colspan="1">2–6</td><td align="left" rowspan="1" colspan="1">3</td><td align="char" rowspan="1" colspan="1">0–9</td><td align="left" rowspan="1" colspan="1">2–5</td><td align="char" rowspan="1" colspan="1">
+<bold>0.04</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Uveitis</td><td align="left" rowspan="1" colspan="1">6</td><td align="char" rowspan="1" colspan="1">2–10</td><td align="left" rowspan="1" colspan="1">4.75–8</td><td align="left" rowspan="1" colspan="1">7</td><td align="char" rowspan="1" colspan="1">0–10</td><td align="left" rowspan="1" colspan="1">5–8</td><td align="char" rowspan="1" colspan="1">0.43</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Condition: Calves</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="char" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="char" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="char" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">Fracture of a long bone</td><td align="left" rowspan="1" colspan="1">8</td><td align="char" rowspan="1" colspan="1">4–10</td><td align="left" rowspan="1" colspan="1">7–9</td><td align="left" rowspan="1" colspan="1">8</td><td align="char" rowspan="1" colspan="1">4–10</td><td align="left" rowspan="1" colspan="1">6.75–9</td><td align="char" rowspan="1" colspan="1">0.59</td></tr><tr><td align="left" rowspan="1" colspan="1">Arthritis/Polyarthritis</td><td align="left" rowspan="1" colspan="1">8</td><td align="char" rowspan="1" colspan="1">3–10</td><td align="left" rowspan="1" colspan="1">8–9</td><td align="left" rowspan="1" colspan="1">8.5</td><td align="char" rowspan="1" colspan="1">3–10</td><td align="left" rowspan="1" colspan="1">7–9</td><td align="char" rowspan="1" colspan="1">0.70</td></tr><tr><td align="left" rowspan="1" colspan="1">Contracted tendons</td><td align="left" rowspan="1" colspan="1">4</td><td align="char" rowspan="1" colspan="1">0–9</td><td align="left" rowspan="1" colspan="1">2–6</td><td align="left" rowspan="1" colspan="1">4</td><td align="char" rowspan="1" colspan="1">0–10</td><td align="left" rowspan="1" colspan="1">3–6</td><td align="char" rowspan="1" colspan="1">0.34</td></tr><tr><td align="left" rowspan="1" colspan="1">Omphalitis</td><td align="left" rowspan="1" colspan="1">7</td><td align="char" rowspan="1" colspan="1">2–10</td><td align="left" rowspan="1" colspan="1">6–8</td><td align="left" rowspan="1" colspan="1">7</td><td align="char" rowspan="1" colspan="1">1–10</td><td align="left" rowspan="1" colspan="1">5.75–8</td><td align="char" rowspan="1" colspan="1">0.37</td></tr><tr><td align="left" rowspan="1" colspan="1">Following dystocia</td><td align="left" rowspan="1" colspan="1">6</td><td align="char" rowspan="1" colspan="1">1–10</td><td align="left" rowspan="1" colspan="1">4–7</td><td align="left" rowspan="1" colspan="1">6</td><td align="char" rowspan="1" colspan="1">1–10</td><td align="left" rowspan="1" colspan="1">4–7</td><td align="char" rowspan="1" colspan="1">0.47</td></tr><tr><td align="left" rowspan="1" colspan="1">Ruminal acidosis</td><td align="left" rowspan="1" colspan="1">6</td><td align="char" rowspan="1" colspan="1">1–9</td><td align="left" rowspan="1" colspan="1">4–7</td><td align="left" rowspan="1" colspan="1">5</td><td align="char" rowspan="1" colspan="1">0–9</td><td align="left" rowspan="1" colspan="1">3–7</td><td align="char" rowspan="1" colspan="1">0.16</td></tr><tr><td align="left" rowspan="1" colspan="1">Enteritis/Diarrhoea</td><td align="left" rowspan="1" colspan="1">5</td><td align="char" rowspan="1" colspan="1">1–8</td><td align="left" rowspan="1" colspan="1">3.75–7</td><td align="left" rowspan="1" colspan="1">5</td><td align="char" rowspan="1" colspan="1">1–10</td><td align="left" rowspan="1" colspan="1">4–7</td><td align="char" rowspan="1" colspan="1">0.93</td></tr><tr><td align="left" rowspan="1" colspan="1">Ileus</td><td align="left" rowspan="1" colspan="1">8</td><td align="char" rowspan="1" colspan="1">3–10</td><td align="left" rowspan="1" colspan="1">7–9</td><td align="left" rowspan="1" colspan="1">9</td><td align="char" rowspan="1" colspan="1">2–10</td><td align="left" rowspan="1" colspan="1">7–10</td><td align="char" rowspan="1" colspan="1">0.06</td></tr><tr><td align="left" rowspan="1" colspan="1">Bronchopneumonia</td><td align="left" rowspan="1" colspan="1">6</td><td align="char" rowspan="1" colspan="1">0–9</td><td align="left" rowspan="1" colspan="1">4–7</td><td align="left" rowspan="1" colspan="1">5</td><td align="char" rowspan="1" colspan="1">0–10</td><td align="left" rowspan="1" colspan="1">4–6.25</td><td align="char" rowspan="1" colspan="1">0.12</td></tr><tr><td align="left" rowspan="1" colspan="1">Cerebrocortical necrosis</td><td align="left" rowspan="1" colspan="1">8</td><td align="char" rowspan="1" colspan="1">0–10</td><td align="left" rowspan="1" colspan="1">5.75–9</td><td align="left" rowspan="1" colspan="1">7</td><td align="char" rowspan="1" colspan="1">1–10</td><td align="left" rowspan="1" colspan="1">5.75–9</td><td align="char" rowspan="1" colspan="1">0.53</td></tr><tr><td align="left" rowspan="1" colspan="1">Meningitis</td><td align="left" rowspan="1" colspan="1">9</td><td align="char" rowspan="1" colspan="1">0–10</td><td align="left" rowspan="1" colspan="1">7–10</td><td align="left" rowspan="1" colspan="1">8</td><td align="char" rowspan="1" colspan="1">2–10</td><td align="left" rowspan="1" colspan="1">7–10</td><td align="char" rowspan="1" colspan="1">0.57</td></tr></tbody></table><table-wrap-foot><fn id="vetr70731-tbl3-note-0001"><p>
+<italic toggle="yes">Note</italic>: Students were asked to assess pain using a numerical rating scale with the endpoints 0 (<italic toggle="yes">no pain</italic>) and 10 (<italic toggle="yes">worst pain imaginable</italic>), assuming no analgesia was provided. <italic toggle="yes">p</italic>‐values ≤0.05 were considered statistically significant and are indicated in bold.</p></fn><fn id="vetr70731-tbl3-note-0002"><p>Abbreviation: IQR, interquartile range.</p></fn><fn id="vetr70731-tbl3-note-0003"><label>
+<sup>a</sup>
+</label><p>Dermatitis of the skin fold of the udder.</p></fn><fn id="vetr70731-tbl3-note-0004"><label>
+<sup>b</sup>
+</label><p>Pressure sore.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>In calves, meningitis was considered the most painful condition (median score 9) in Week 1, followed by long bone fracture, arthritis/polyarthritis, ileus and cerebrocortical necrosis (median score of 8 for each) (Table <xref rid="vetr70731-tbl-0003" ref-type="table">3</xref>). Contracted tendons were considered the least painful condition (median score 4). There were no significant differences in pain scoring between Weeks 1 and 12.</p></sec><sec id="vetr70731-sec-0150"><title>Pain assessment of procedures</title><p>In Week 1 of the rotation, enucleation of the eye bulb (median score 10), claw amputation (median score 9) and caesarean section (median score 9) were considered the most painful procedures in adult cattle, whereas rectal examination and artificial insemination (median score of 1 for each) were considered the least painful (Table <xref rid="vetr70731-tbl-0004" ref-type="table">4</xref>). Pain scoring was significantly lower in Week 12 than in Week 1 for fetotomy, caesarean section and artificial insemination (<italic toggle="yes">p</italic> &lt; 0.05).</p><table-wrap position="float" id="vetr70731-tbl-0004" content-type="TABLE" orientation="portrait"><label>TABLE 4</label><caption><p>Median, range and IQR of estimated severity of pain for procedures performed in adult cattle and calves, as stated by Bavarian veterinary students (<italic toggle="yes">n</italic> = 60) in Weeks 1 and 12 of ruminant clinical rotation.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr><th align="left" rowspan="1" colspan="1"/><th colspan="3" style="border-bottom:solid 1px #000000" align="left" rowspan="1">Week 1</th><th colspan="3" style="border-bottom:solid 1px #000000" align="left" rowspan="1">Week 12</th><th align="left" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1"/><th align="left" rowspan="1" colspan="1">Median</th><th align="left" rowspan="1" colspan="1">Range</th><th align="left" rowspan="1" colspan="1">IQR</th><th align="left" rowspan="1" colspan="1">Median</th><th align="left" rowspan="1" colspan="1">Range</th><th align="left" rowspan="1" colspan="1">IQR</th><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Procedures: Adult cattle</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">Treatment of a sole ulcer</td><td align="left" rowspan="1" colspan="1">7</td><td align="left" rowspan="1" colspan="1">0–10</td><td align="left" rowspan="1" colspan="1">5–8</td><td align="left" rowspan="1" colspan="1">6</td><td align="left" rowspan="1" colspan="1">0–10</td><td align="left" rowspan="1" colspan="1">5–8</td><td align="left" rowspan="1" colspan="1">0.18</td></tr><tr><td align="left" rowspan="1" colspan="1">Treatment of interdigital hyperplasia</td><td align="left" rowspan="1" colspan="1">7</td><td align="left" rowspan="1" colspan="1">2–10</td><td align="left" rowspan="1" colspan="1">6–8</td><td align="left" rowspan="1" colspan="1">7</td><td align="left" rowspan="1" colspan="1">3–10</td><td align="left" rowspan="1" colspan="1">6–8</td><td align="left" rowspan="1" colspan="1">0.75</td></tr><tr><td align="left" rowspan="1" colspan="1">Claw amputation</td><td align="left" rowspan="1" colspan="1">9</td><td align="left" rowspan="1" colspan="1">6–10</td><td align="left" rowspan="1" colspan="1">9–10</td><td align="left" rowspan="1" colspan="1">10</td><td align="left" rowspan="1" colspan="1">7–10</td><td align="left" rowspan="1" colspan="1">9–10</td><td align="left" rowspan="1" colspan="1">0.24</td></tr><tr><td align="left" rowspan="1" colspan="1">Dehorning</td><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1">2–10</td><td align="left" rowspan="1" colspan="1">7–9.25</td><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1">2–10</td><td align="left" rowspan="1" colspan="1">7–9.25</td><td align="left" rowspan="1" colspan="1">0.85</td></tr><tr><td align="left" rowspan="1" colspan="1">Enucleation</td><td align="left" rowspan="1" colspan="1">10</td><td align="left" rowspan="1" colspan="1">4–10</td><td align="left" rowspan="1" colspan="1">9–10</td><td align="left" rowspan="1" colspan="1">10</td><td align="left" rowspan="1" colspan="1">5–10</td><td align="left" rowspan="1" colspan="1">8–10</td><td align="left" rowspan="1" colspan="1">0.82</td></tr><tr><td align="left" rowspan="1" colspan="1">Laparoscopic fixation of LDA</td><td align="left" rowspan="1" colspan="1">7</td><td align="left" rowspan="1" colspan="1">2–10</td><td align="left" rowspan="1" colspan="1">6–8</td><td align="left" rowspan="1" colspan="1">7</td><td align="left" rowspan="1" colspan="1">2–10</td><td align="left" rowspan="1" colspan="1">5–8</td><td align="left" rowspan="1" colspan="1">0.08</td></tr><tr><td align="left" rowspan="1" colspan="1">Laparotomy</td><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1">2–10</td><td align="left" rowspan="1" colspan="1">8–9</td><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1">3–10</td><td align="left" rowspan="1" colspan="1">6–9</td><td align="left" rowspan="1" colspan="1">0.29</td></tr><tr><td align="left" rowspan="1" colspan="1">Fixation of the abomasum (Dirksen/omentopexy)</td><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1">2–10</td><td align="left" rowspan="1" colspan="1">7–9</td><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1">3–10</td><td align="left" rowspan="1" colspan="1">6.25–9</td><td align="left" rowspan="1" colspan="1">0.62</td></tr><tr><td align="left" rowspan="1" colspan="1">Dystocia</td><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1">2–10</td><td align="left" rowspan="1" colspan="1">7.5–9</td><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1">3–10</td><td align="left" rowspan="1" colspan="1">6–9</td><td align="left" rowspan="1" colspan="1">0.21</td></tr><tr><td align="left" rowspan="1" colspan="1">Fetotomy</td><td align="left" rowspan="1" colspan="1">7</td><td align="left" rowspan="1" colspan="1">2–10</td><td align="left" rowspan="1" colspan="1">5–9</td><td align="left" rowspan="1" colspan="1">7</td><td align="left" rowspan="1" colspan="1">0–10</td><td align="left" rowspan="1" colspan="1">4.75–8</td><td align="left" rowspan="1" colspan="1">
+<bold>0.02</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Caesarean section</td><td align="left" rowspan="1" colspan="1">9</td><td align="left" rowspan="1" colspan="1">4–10</td><td align="left" rowspan="1" colspan="1">8–10</td><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1">2–10</td><td align="left" rowspan="1" colspan="1">7–10</td><td align="left" rowspan="1" colspan="1">
+<bold>0.02</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Removal of RFM</td><td align="left" rowspan="1" colspan="1">5</td><td align="left" rowspan="1" colspan="1">0–10</td><td align="left" rowspan="1" colspan="1">3–6.25</td><td align="left" rowspan="1" colspan="1">4</td><td align="left" rowspan="1" colspan="1">0–9</td><td align="left" rowspan="1" colspan="1">2.75–6</td><td align="left" rowspan="1" colspan="1">0.12</td></tr><tr><td align="left" rowspan="1" colspan="1">Rectal examination</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">0–10</td><td align="left" rowspan="1" colspan="1">1–2</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">0–5</td><td align="left" rowspan="1" colspan="1">0–1</td><td align="left" rowspan="1" colspan="1">
+<bold>0.02</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Artificial insemination</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">0–10</td><td align="left" rowspan="1" colspan="1">1–2</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">0–5</td><td align="left" rowspan="1" colspan="1">0–2</td><td align="left" rowspan="1" colspan="1">0.12</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Procedures: Calves</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">Surgical castration</td><td align="left" rowspan="1" colspan="1">9</td><td align="left" rowspan="1" colspan="1">3–10</td><td align="left" rowspan="1" colspan="1">7–10</td><td align="left" rowspan="1" colspan="1">9</td><td align="left" rowspan="1" colspan="1">4–10</td><td align="left" rowspan="1" colspan="1">7–10</td><td align="left" rowspan="1" colspan="1">0.97</td></tr><tr><td align="left" rowspan="1" colspan="1">Castration with Burdizzo</td><td align="left" rowspan="1" colspan="1">9</td><td align="left" rowspan="1" colspan="1">4–10</td><td align="left" rowspan="1" colspan="1">7–10</td><td align="left" rowspan="1" colspan="1">8.5</td><td align="left" rowspan="1" colspan="1">4–10</td><td align="left" rowspan="1" colspan="1">7–10</td><td align="left" rowspan="1" colspan="1">0.24</td></tr><tr><td align="left" rowspan="1" colspan="1">Umbilical surgery</td><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1">4–10</td><td align="left" rowspan="1" colspan="1">7–10</td><td align="left" rowspan="1" colspan="1">9</td><td align="left" rowspan="1" colspan="1">4–10</td><td align="left" rowspan="1" colspan="1">7–10</td><td align="left" rowspan="1" colspan="1">0.06</td></tr><tr><td align="left" rowspan="1" colspan="1">Laparotomy</td><td align="left" rowspan="1" colspan="1">9</td><td align="left" rowspan="1" colspan="1">4–10</td><td align="left" rowspan="1" colspan="1">8–10</td><td align="left" rowspan="1" colspan="1">9</td><td align="left" rowspan="1" colspan="1">2–10</td><td align="left" rowspan="1" colspan="1">7–10</td><td align="left" rowspan="1" colspan="1">0.55</td></tr><tr><td align="left" rowspan="1" colspan="1">Dehorning</td><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1">1–10</td><td align="left" rowspan="1" colspan="1">6–9</td><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1">1–10</td><td align="left" rowspan="1" colspan="1">6–9</td><td align="left" rowspan="1" colspan="1">0.25</td></tr><tr><td align="left" rowspan="1" colspan="1">Tenotomy of contracted tendons</td><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1">2–10</td><td align="left" rowspan="1" colspan="1">6–9</td><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1">2–10</td><td align="left" rowspan="1" colspan="1">6–9</td><td align="left" rowspan="1" colspan="1">0.95</td></tr><tr><td align="left" rowspan="1" colspan="1">Intravenous vein catheter placement</td><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">0–6</td><td align="left" rowspan="1" colspan="1">1–3</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">0–6</td><td align="left" rowspan="1" colspan="1">1–2</td><td align="left" rowspan="1" colspan="1">0.18</td></tr><tr><td align="left" rowspan="1" colspan="1">Ear tagging</td><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">0–9</td><td align="left" rowspan="1" colspan="1">2–4</td><td align="left" rowspan="1" colspan="1">3</td><td align="left" rowspan="1" colspan="1">0–9</td><td align="left" rowspan="1" colspan="1">1–4</td><td align="left" rowspan="1" colspan="1">0.69</td></tr></tbody></table><table-wrap-foot><fn id="vetr70731-tbl4-note-0001"><p>
+<italic toggle="yes">Note</italic>: Students were asked to assess pain using a numerical rating scale with the endpoints 0 (<italic toggle="yes">no pain</italic>) and 10 (<italic toggle="yes">worst pain imaginable</italic>), assuming no analgesia was provided. <italic toggle="yes">p</italic>‐values ≤0.05 were considered statistically significant and are indicated in bold.</p></fn><fn id="vetr70731-tbl4-note-0002"><p>Abbreviations: IQR, interquartile range; LDA, left displaced abomasum; RFM, retained fetal membranes.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>In calves, surgical castration, castration with Burdizzo and laparotomy (median score of 9 for each) were considered the most painful procedures, whereas ear tagging and placement of an intravenous ear catheter (median score of 2 for each) were considered the least painful (Table <xref rid="vetr70731-tbl-0004" ref-type="table">4</xref>). There were no significant differences in pain scoring between Weeks 1 and 12.</p></sec><sec id="vetr70731-sec-0160"><title>Necessity for pain management</title><p>The use of ‘3 analgesics’ was chosen by 87.0%, 80.0% and 75.0% of students for enucleation, claw amputation and laparotomy in cows, respectively, and by 82.0% for both surgical castration and laparotomy in calves (Table <xref rid="vetr70731-tbl-0005" ref-type="table">5</xref>, <xref rid="vetr70731-supinfo-0001" ref-type="">Supporting Information S2</xref>). No analgesia was deemed necessary for rectal examination (93.0%) and artificial insemination (92.0%) in cows and placement of an intravenous ear catheter (90.0%) and ear tagging (63.0%) in calves. The proportion of agreement was significantly lower for ‘2 analgesics’ for tenotomy of contracted tendons in calves (<italic toggle="yes">p</italic> = 0.003).</p><table-wrap position="float" id="vetr70731-tbl-0005" content-type="TABLE" orientation="portrait"><label>TABLE 5</label><caption><p>Necessity of analgesia for different procedures in adult cattle and calves, as stated by Bavarian veterinary students (<italic toggle="yes">n</italic> = 60).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="left" span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="left" span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="left" span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="left" span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="left" span="1"/><thead><tr><th align="left" rowspan="1" colspan="1"/><th align="left" colspan="3" style="border-bottom:solid 1px #000000" rowspan="1">1 Analgesic<xref rid="vetr70731-tbl5-note-0001" ref-type="table-fn">
+<bold>
+<sup>a</sup>
+</bold>
+</xref>
+</th><th align="left" colspan="3" style="border-bottom:solid 1px #000000" rowspan="1">2 Analgesics<xref rid="vetr70731-tbl5-note-0002" ref-type="table-fn">
+<bold>
+<sup>b</sup>
+</bold>
+</xref>
+</th><th align="left" colspan="3" style="border-bottom:solid 1px #000000" rowspan="1">3 Analgesics<xref rid="vetr70731-tbl5-note-0003" ref-type="table-fn">
+<bold>
+<sup>c</sup>
+</bold>
+</xref>
+</th><th align="left" colspan="3" style="border-bottom:solid 1px #000000" rowspan="1">None</th><th align="left" colspan="3" style="border-bottom:solid 1px #000000" rowspan="1">No idea</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Week</th><th align="left" rowspan="1" colspan="1">Week 1</th><th align="left" rowspan="1" colspan="1">Week 12</th><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th><th align="left" rowspan="1" colspan="1">Week 1</th><th align="left" rowspan="1" colspan="1">Week 12</th><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th><th align="left" rowspan="1" colspan="1">Week 1</th><th align="left" rowspan="1" colspan="1">Week 12</th><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th><th align="left" rowspan="1" colspan="1">Week 1</th><th align="left" rowspan="1" colspan="1">Week 12</th><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th><th align="left" rowspan="1" colspan="1">Week 1</th><th align="left" rowspan="1" colspan="1">Week 12</th><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr></thead><tbody><tr><td colspan="16" align="left" rowspan="1">
+<bold>Procedures: Adult cattle</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Treatment of a sole ulcer</td><td align="char" rowspan="1" colspan="1">30.0</td><td align="char" rowspan="1" colspan="1">25.0</td><td align="left" rowspan="1" colspan="1">0.60</td><td align="char" rowspan="1" colspan="1">45.0</td><td align="char" rowspan="1" colspan="1">35.0</td><td align="left" rowspan="1" colspan="1">0.39</td><td align="char" rowspan="1" colspan="1">15.0</td><td align="char" rowspan="1" colspan="1">25.0</td><td align="left" rowspan="1" colspan="1">0.22</td><td align="char" rowspan="1" colspan="1">8.3</td><td align="char" rowspan="1" colspan="1">15.0</td><td align="left" rowspan="1" colspan="1">0.29</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0.32</td></tr><tr><td align="left" rowspan="1" colspan="1">Treatment of interdigital hyperplasia</td><td align="char" rowspan="1" colspan="1">25.0</td><td align="char" rowspan="1" colspan="1">15.0</td><td align="left" rowspan="1" colspan="1">0.22</td><td align="char" rowspan="1" colspan="1">58.0</td><td align="char" rowspan="1" colspan="1">52.0</td><td align="left" rowspan="1" colspan="1">0.62</td><td align="char" rowspan="1" colspan="1">17.0</td><td align="char" rowspan="1" colspan="1">30.0</td><td align="left" rowspan="1" colspan="1">0.13</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="left" rowspan="1" colspan="1">0.32</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="left" rowspan="1" colspan="1">0.32</td></tr><tr><td align="left" rowspan="1" colspan="1">Claw amputation</td><td align="char" rowspan="1" colspan="1">3.3</td><td align="char" rowspan="1" colspan="1">5.0</td><td align="left" rowspan="1" colspan="1">0.65</td><td align="char" rowspan="1" colspan="1">17.0</td><td align="char" rowspan="1" colspan="1">15.0</td><td align="left" rowspan="1" colspan="1">0.82</td><td align="char" rowspan="1" colspan="1">80.0</td><td align="char" rowspan="1" colspan="1">80.0</td><td align="left" rowspan="1" colspan="1">1.00</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">NA</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">Dehorning</td><td align="char" rowspan="1" colspan="1">10.0</td><td align="char" rowspan="1" colspan="1">5.1</td><td align="left" rowspan="1" colspan="1">0.32</td><td align="char" rowspan="1" colspan="1">33.0</td><td align="char" rowspan="1" colspan="1">32.0</td><td align="left" rowspan="1" colspan="1">0.87</td><td align="char" rowspan="1" colspan="1">55.0</td><td align="char" rowspan="1" colspan="1">63.0</td><td align="left" rowspan="1" colspan="1">0.63</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">NA</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0.32</td></tr><tr><td align="left" rowspan="1" colspan="1">Enucleation</td><td align="char" rowspan="1" colspan="1">3.3</td><td align="char" rowspan="1" colspan="1">6.7</td><td align="left" rowspan="1" colspan="1">0.41</td><td align="char" rowspan="1" colspan="1">10.0</td><td align="char" rowspan="1" colspan="1">3.3</td><td align="left" rowspan="1" colspan="1">0.16</td><td align="char" rowspan="1" colspan="1">87.0</td><td align="char" rowspan="1" colspan="1">90.0</td><td align="left" rowspan="1" colspan="1">0.85</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">NA</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">Laparoscopic fixation of LDA</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="char" rowspan="1" colspan="1">6.7</td><td align="left" rowspan="1" colspan="1">0.18</td><td align="char" rowspan="1" colspan="1">63.0</td><td align="char" rowspan="1" colspan="1">43.0</td><td align="left" rowspan="1" colspan="1">0.17</td><td align="char" rowspan="1" colspan="1">36.0</td><td align="char" rowspan="1" colspan="1">47.0</td><td align="left" rowspan="1" colspan="1">0.32</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">3.3</td><td align="left" rowspan="1" colspan="1">0.16</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">Laparotomy</td><td align="char" rowspan="1" colspan="1">5.0</td><td align="char" rowspan="1" colspan="1">5.0</td><td align="left" rowspan="1" colspan="1">1.00</td><td align="char" rowspan="1" colspan="1">20.0</td><td align="char" rowspan="1" colspan="1">33.0</td><td align="left" rowspan="1" colspan="1">0.16</td><td align="char" rowspan="1" colspan="1">75.0</td><td align="char" rowspan="1" colspan="1">62.0</td><td align="left" rowspan="1" colspan="1">0.38</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">NA</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">Dirksen/Omentopexy</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="char" rowspan="1" colspan="1">8.3</td><td align="left" rowspan="1" colspan="1">0.10</td><td align="char" rowspan="1" colspan="1">37.0</td><td align="char" rowspan="1" colspan="1">32.0</td><td align="left" rowspan="1" colspan="1">0.64</td><td align="char" rowspan="1" colspan="1">57.0</td><td align="char" rowspan="1" colspan="1">60.0</td><td align="left" rowspan="1" colspan="1">0.81</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0.32</td><td align="char" rowspan="1" colspan="1">3.3</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0.16</td></tr><tr><td align="left" rowspan="1" colspan="1">Dystocia</td><td align="char" rowspan="1" colspan="1">42.0</td><td align="char" rowspan="1" colspan="1">48.0</td><td align="left" rowspan="1" colspan="1">0.59</td><td align="char" rowspan="1" colspan="1">42.0</td><td align="char" rowspan="1" colspan="1">32.0</td><td align="left" rowspan="1" colspan="1">0.37</td><td align="char" rowspan="1" colspan="1">10.0</td><td align="char" rowspan="1" colspan="1">10.0</td><td align="left" rowspan="1" colspan="1">1.00</td><td align="char" rowspan="1" colspan="1">3.3</td><td align="char" rowspan="1" colspan="1">10.0</td><td align="left" rowspan="1" colspan="1">0.16</td><td align="char" rowspan="1" colspan="1">3.3</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0.16</td></tr><tr><td align="left" rowspan="1" colspan="1">Fetotomy</td><td align="char" rowspan="1" colspan="1">27.0</td><td align="char" rowspan="1" colspan="1">36.0</td><td align="left" rowspan="1" colspan="1">0.41</td><td align="char" rowspan="1" colspan="1">37.0</td><td align="char" rowspan="1" colspan="1">36.0</td><td align="left" rowspan="1" colspan="1">0.88</td><td align="char" rowspan="1" colspan="1">30.0</td><td align="char" rowspan="1" colspan="1">17.0</td><td align="left" rowspan="1" colspan="1">0.13</td><td align="char" rowspan="1" colspan="1">5.0</td><td align="char" rowspan="1" colspan="1">8.5</td><td align="left" rowspan="1" colspan="1">0.483</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="char" rowspan="1" colspan="1">3.4</td><td align="left" rowspan="1" colspan="1">0.56</td></tr><tr><td align="left" rowspan="1" colspan="1">Caesarean section</td><td align="char" rowspan="1" colspan="1">5.0</td><td align="char" rowspan="1" colspan="1">8.3</td><td align="left" rowspan="1" colspan="1">0.48</td><td align="char" rowspan="1" colspan="1">38.0</td><td align="char" rowspan="1" colspan="1">37.0</td><td align="left" rowspan="1" colspan="1">0.88</td><td align="char" rowspan="1" colspan="1">55.0</td><td align="char" rowspan="1" colspan="1">55.0</td><td align="left" rowspan="1" colspan="1">1.00</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">NA</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0.32</td></tr><tr><td align="left" rowspan="1" colspan="1">Removal of RFM</td><td align="char" rowspan="1" colspan="1">33.0</td><td align="char" rowspan="1" colspan="1">33.0</td><td align="left" rowspan="1" colspan="1">1.00</td><td align="char" rowspan="1" colspan="1">13.0</td><td align="char" rowspan="1" colspan="1">5.0</td><td align="left" rowspan="1" colspan="1">0.13</td><td align="char" rowspan="1" colspan="1">10.0</td><td align="char" rowspan="1" colspan="1">3.3</td><td align="left" rowspan="1" colspan="1">0.16</td><td align="char" rowspan="1" colspan="1">37.0</td><td align="char" rowspan="1" colspan="1">53.0</td><td align="left" rowspan="1" colspan="1">0.17</td><td align="char" rowspan="1" colspan="1">6.7</td><td align="char" rowspan="1" colspan="1">5.0</td><td align="left" rowspan="1" colspan="1">0.71</td></tr><tr><td align="left" rowspan="1" colspan="1">Rectal examination</td><td align="char" rowspan="1" colspan="1">5.0</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="left" rowspan="1" colspan="1">0.32</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">NA</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="left" rowspan="1" colspan="1">0.32</td><td align="char" rowspan="1" colspan="1">93.0</td><td align="char" rowspan="1" colspan="1">97.0</td><td align="left" rowspan="1" colspan="1">0.85</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0.32</td></tr><tr><td align="left" rowspan="1" colspan="1">Artificial insemination</td><td align="char" rowspan="1" colspan="1">6.8</td><td align="char" rowspan="1" colspan="1">3.3</td><td align="left" rowspan="1" colspan="1">0.41</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">NA</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">NA</td><td align="char" rowspan="1" colspan="1">92.0</td><td align="char" rowspan="1" colspan="1">97.0</td><td align="left" rowspan="1" colspan="1">0.71</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0.32</td></tr><tr><td colspan="16" align="left" rowspan="1">
+<bold>Procedures: Calves</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Surgical castration</td><td align="char" rowspan="1" colspan="1">5.0</td><td align="char" rowspan="1" colspan="1">8.3</td><td align="left" rowspan="1" colspan="1">0.48</td><td align="char" rowspan="1" colspan="1">13.0</td><td align="char" rowspan="1" colspan="1">6.7</td><td align="left" rowspan="1" colspan="1">0.25</td><td align="char" rowspan="1" colspan="1">82.0</td><td align="char" rowspan="1" colspan="1">85.0</td><td align="left" rowspan="1" colspan="1">0.84</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">NA</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">Castration with Burdizzo</td><td align="char" rowspan="1" colspan="1">8.3</td><td align="char" rowspan="1" colspan="1">8.3</td><td align="left" rowspan="1" colspan="1">1.00</td><td align="char" rowspan="1" colspan="1">28.0</td><td align="char" rowspan="1" colspan="1">22.0</td><td align="left" rowspan="1" colspan="1">0.47</td><td align="char" rowspan="1" colspan="1">63.0</td><td align="char" rowspan="1" colspan="1">68.0</td><td align="left" rowspan="1" colspan="1">0.74</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">NA</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="left" rowspan="1" colspan="1">0.32</td></tr><tr><td align="left" rowspan="1" colspan="1">Umbilical surgery</td><td align="char" rowspan="1" colspan="1">3.3</td><td align="char" rowspan="1" colspan="1">8.3</td><td align="left" rowspan="1" colspan="1">0.26</td><td align="char" rowspan="1" colspan="1">15.0</td><td align="char" rowspan="1" colspan="1">6.7</td><td align="left" rowspan="1" colspan="1">0.17</td><td align="char" rowspan="1" colspan="1">80.0</td><td align="char" rowspan="1" colspan="1">85.0</td><td align="left" rowspan="1" colspan="1">0.76</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">NA</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0.32</td></tr><tr><td align="left" rowspan="1" colspan="1">Laparotomy</td><td align="char" rowspan="1" colspan="1">3.3</td><td align="char" rowspan="1" colspan="1">8.3</td><td align="left" rowspan="1" colspan="1">0.26</td><td align="char" rowspan="1" colspan="1">15.0</td><td align="char" rowspan="1" colspan="1">12.0</td><td align="left" rowspan="1" colspan="1">0.62</td><td align="char" rowspan="1" colspan="1">82.0</td><td align="char" rowspan="1" colspan="1">80.0</td><td align="left" rowspan="1" colspan="1">0.92</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">NA</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">Dehorning</td><td align="char" rowspan="1" colspan="1">12.0</td><td align="char" rowspan="1" colspan="1">8.3</td><td align="left" rowspan="1" colspan="1">0.56</td><td align="char" rowspan="1" colspan="1">33.0</td><td align="char" rowspan="1" colspan="1">17.0</td><td align="left" rowspan="1" colspan="1">0.07</td><td align="char" rowspan="1" colspan="1">53.0</td><td align="char" rowspan="1" colspan="1">75.0</td><td align="left" rowspan="1" colspan="1">0.14</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">NA</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0.32</td></tr><tr><td align="left" rowspan="1" colspan="1">Tenotomy of contracted tendons</td><td align="char" rowspan="1" colspan="1">8.3</td><td align="char" rowspan="1" colspan="1">8.3</td><td align="left" rowspan="1" colspan="1">1.00</td><td align="char" rowspan="1" colspan="1">37.0</td><td align="char" rowspan="1" colspan="1">10.0</td><td align="left" rowspan="1" colspan="1">
+<bold>0.003</bold>
+</td><td align="char" rowspan="1" colspan="1">53.0</td><td align="char" rowspan="1" colspan="1">80.0</td><td align="left" rowspan="1" colspan="1">0.07</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">NA</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="left" rowspan="1" colspan="1">1.00</td></tr><tr><td align="left" rowspan="1" colspan="1">Intravenous vein catheter placement</td><td align="char" rowspan="1" colspan="1">3.3</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="left" rowspan="1" colspan="1">0.56</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">NA</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="left" rowspan="1" colspan="1">1.00</td><td align="char" rowspan="1" colspan="1">90.0</td><td align="char" rowspan="1" colspan="1">95.0</td><td align="left" rowspan="1" colspan="1">0.78</td><td align="char" rowspan="1" colspan="1">5.0</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="left" rowspan="1" colspan="1">0.32</td></tr><tr><td align="left" rowspan="1" colspan="1">Ear tagging</td><td align="char" rowspan="1" colspan="1">25.0</td><td align="char" rowspan="1" colspan="1">18.0</td><td align="left" rowspan="1" colspan="1">0.43</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="left" rowspan="1" colspan="1">1.00</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="char" rowspan="1" colspan="1">5.0</td><td align="left" rowspan="1" colspan="1">0.32</td><td align="char" rowspan="1" colspan="1">63.0</td><td align="char" rowspan="1" colspan="1">72.0</td><td align="left" rowspan="1" colspan="1">0.50</td><td align="char" rowspan="1" colspan="1">8.5</td><td align="char" rowspan="1" colspan="1">3.3</td><td align="left" rowspan="1" colspan="1">0.26</td></tr></tbody></table><table-wrap-foot><fn id="vetr70731-tbl5-note-0001"><p>
+<italic toggle="yes">Note</italic>: Results were compared between Week 1 and Week 12 of the ruminant clinical rotation using a one‐sample proportion test. Agreement is given in %. <italic toggle="yes">p</italic>‐values ≤0.05 were considered statistically significant and are indicated in bold.</p></fn><fn id="vetr70731-tbl5-note-0002"><p>Abbreviations: LDA, left displaced abomasum; RFM, retained fetal membranes.</p></fn><fn id="vetr70731-tbl5-note-0003"><label>
+<sup>a</sup>
+</label><p>Either sedation, local anaesthesia (LA) or non‐steroidal anti‐inflammatory drug (NSAID).</p></fn><fn id="vetr70731-tbl5-note-0004"><label>
+<sup>b</sup>
+</label><p>Either sedation and LA, sedation and NSAID, or LA and NSAID.</p></fn><fn id="vetr70731-tbl5-note-0005"><label>
+<sup>c</sup>
+</label><p>Combination of sedation, LA and NSAID.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vetr70731-sec-0170"><title>Questions and statements regarding pain in cattle</title><p>A total of 82.0% of students stated that pain recognition in cattle is difficult in Week 1, compared with 67.0% in Week 12 (<italic toggle="yes">p</italic> = 0.039). Overall, 90.0% thought that it is easier to recognise pain in other species (e.g., dogs and horses), both in Weeks 1 and 12 (Table <xref rid="vetr70731-tbl-0006" ref-type="table">6</xref>, <xref rid="vetr70731-supinfo-0001" ref-type="">Supporting Information S3</xref>). Opinions about farmers’ willingness to pay for analgesia changed significantly (<italic toggle="yes">p</italic> &lt; 0.001) following the clinical training, with 57% answering ‘yes’ in Week 1 and 90% answering ‘yes’ in Week 12. ‘No idea’ was selected by 20% in Week 1 and 0% in Week 12.</p><table-wrap position="float" id="vetr70731-tbl-0006" content-type="TABLE" orientation="portrait"><label>TABLE 6</label><caption><p>Proportion of Bavarian veterinary students (<italic toggle="yes">n</italic> = 60) answering ‘yes’ or ‘no’ to questions asked about pain assessment and management in cattle in Weeks 1 and 12 of a ruminant clinical rotation.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><thead><tr><th align="left" rowspan="1" colspan="1"/><th align="left" colspan="2" style="border-bottom:solid 1px #000000" rowspan="1">Yes</th><th align="left" colspan="2" style="border-bottom:solid 1px #000000" rowspan="1">No</th><th align="left" colspan="2" style="border-bottom:solid 1px #000000" rowspan="1">No idea</th><th align="char" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Question</th><th align="left" rowspan="1" colspan="1">Week 1</th><th align="left" rowspan="1" colspan="1">Week 12</th><th align="left" rowspan="1" colspan="1">Week 1</th><th align="left" rowspan="1" colspan="1">Week 12</th><th align="left" rowspan="1" colspan="1">Week 1</th><th align="left" rowspan="1" colspan="1">Week 12</th><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Is it difficult to recognise pain in cattle?</td><td align="left" rowspan="1" colspan="1">82.0</td><td align="left" rowspan="1" colspan="1">67.0</td><td align="char" rowspan="1" colspan="1">18.0</td><td align="char" rowspan="1" colspan="1">33.0</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">
+<bold>0.039</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Is it easier to recognise pain in other animals (dogs, horses, …) compared with cattle?</td><td align="left" rowspan="1" colspan="1">90.0</td><td align="left" rowspan="1" colspan="1">90.0</td><td align="char" rowspan="1" colspan="1">8.3</td><td align="char" rowspan="1" colspan="1">10.0</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">1.0</td></tr><tr><td align="left" rowspan="1" colspan="1">Are farm animals less sensitive to pain compared with small and companion animals?</td><td align="left" rowspan="1" colspan="1">17.0</td><td align="left" rowspan="1" colspan="1">15.0</td><td align="char" rowspan="1" colspan="1">78.0</td><td align="char" rowspan="1" colspan="1">85.0</td><td align="char" rowspan="1" colspan="1">5.0</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0.346</td></tr><tr><td align="left" rowspan="1" colspan="1">Is the owner more capable of recognising pain in their animal than the veterinarian?</td><td align="left" rowspan="1" colspan="1">37.0</td><td align="left" rowspan="1" colspan="1">28.0</td><td align="char" rowspan="1" colspan="1">53.0</td><td align="char" rowspan="1" colspan="1">57.0</td><td align="char" rowspan="1" colspan="1">10.0</td><td align="char" rowspan="1" colspan="1">15.0</td><td align="char" rowspan="1" colspan="1">0.346</td></tr><tr><td align="left" rowspan="1" colspan="1">Do animals recover faster from surgery when given analgesia?</td><td align="left" rowspan="1" colspan="1">85.0</td><td align="left" rowspan="1" colspan="1">93.0</td><td align="char" rowspan="1" colspan="1">3.3</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="char" rowspan="1" colspan="1">12.0</td><td align="char" rowspan="1" colspan="1">5.0</td><td align="char" rowspan="1" colspan="1">0.059</td></tr><tr><td align="left" rowspan="1" colspan="1">Is a certain level of pain following a surgery helpful, as it decreases movement of the patient?</td><td align="left" rowspan="1" colspan="1">58.0</td><td align="left" rowspan="1" colspan="1">55.0</td><td align="char" rowspan="1" colspan="1">32.0</td><td align="char" rowspan="1" colspan="1">42.0</td><td align="char" rowspan="1" colspan="1">10.0</td><td align="char" rowspan="1" colspan="1">3.3</td><td align="char" rowspan="1" colspan="1">0.433</td></tr><tr><td align="left" rowspan="1" colspan="1">Are farmers willing to pay for analgesia to be used in their animals?</td><td align="left" rowspan="1" colspan="1">57.0</td><td align="left" rowspan="1" colspan="1">90.0</td><td align="char" rowspan="1" colspan="1">23.0</td><td align="char" rowspan="1" colspan="1">10.0</td><td align="char" rowspan="1" colspan="1">20.0</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">
+<bold>&lt;0.001</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Do you think that the pain management used in animals treated for diseases at the Clinic for Ruminants is sufficient?</td><td align="left" rowspan="1" colspan="1">22.0</td><td align="left" rowspan="1" colspan="1">93.0</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="char" rowspan="1" colspan="1">6.7</td><td align="char" rowspan="1" colspan="1">77.0</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">
+<bold>&lt;0.001</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Do you think that the pain management used in animals following surgeries at the Clinic for Ruminants is sufficient?</td><td align="left" rowspan="1" colspan="1">20.0</td><td align="left" rowspan="1" colspan="1">93.0</td><td align="char" rowspan="1" colspan="1">1.7</td><td align="char" rowspan="1" colspan="1">6.7</td><td align="char" rowspan="1" colspan="1">78.0</td><td align="char" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">
+<bold>&lt;0.001</bold>
+</td></tr></tbody></table><table-wrap-foot><fn id="vetr70731-tbl6-note-0001"><p>
+<italic toggle="yes">Note</italic>: The differences between Weeks 1 and 2 were analysed using a Cochran test. <italic toggle="yes">p</italic>‐values ≤0.05 were considered statistically significant and are shown in bold. Proportions do not add up to 100% for some questions due to missing answers.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>When asked to agree or disagree with given statements (Table <xref rid="vetr70731-tbl-0007" ref-type="table">7</xref>), 20.0% of students agreed that pain has no protective effect in Week 1, compared with 33.0% in Week 12 (<italic toggle="yes">p</italic> = 0.033). In Week 1, 20.0% of students stated that they had not given any consideration to analgesia in cattle, compared with 2.0% in Week 12 (<italic toggle="yes">p</italic> = 0.003).</p><table-wrap position="float" id="vetr70731-tbl-0007" content-type="TABLE" orientation="portrait"><label>TABLE 7</label><caption><p>Proportion of Bavarian veterinary students agreeing with statements about pain assessment and management in cattle in Weeks 1 and 12 of a ruminant clinical rotation.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Statement</th><th align="left" rowspan="1" colspan="1">Week 1</th><th align="left" rowspan="1" colspan="1">Week 12</th><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Pain has a protective effect as animals do not become too active and recover faster</td><td align="left" rowspan="1" colspan="1">68.0</td><td align="left" rowspan="1" colspan="1">60.0</td><td align="left" rowspan="1" colspan="1">0.251</td></tr><tr><td align="left" rowspan="1" colspan="1">Pain has no protective effect, as animals recover more slowly when in pain</td><td align="left" rowspan="1" colspan="1">20.0</td><td align="left" rowspan="1" colspan="1">33.0</td><td align="left" rowspan="1" colspan="1">
+<bold>0.033</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Animals, which are in pain, eat less, which results in lower milk yield and average daily weight gain</td><td align="left" rowspan="1" colspan="1">93.0</td><td align="left" rowspan="1" colspan="1">98.0</td><td align="left" rowspan="1" colspan="1">0.180</td></tr><tr><td align="left" rowspan="1" colspan="1">Cattle recover faster from diseases/injuries if given analgesic medication</td><td align="left" rowspan="1" colspan="1">72.0</td><td align="left" rowspan="1" colspan="1">85.0</td><td align="left" rowspan="1" colspan="1">0.059</td></tr><tr><td align="left" rowspan="1" colspan="1">Every pain should be avoided</td><td align="left" rowspan="1" colspan="1">33.0</td><td align="left" rowspan="1" colspan="1">37.0</td><td align="left" rowspan="1" colspan="1">0.564</td></tr><tr><td align="left" rowspan="1" colspan="1">Minor surgery can be performed without analgesia/anaesthesia to save money and time</td><td align="left" rowspan="1" colspan="1">13.0</td><td align="left" rowspan="1" colspan="1">8.0</td><td align="left" rowspan="1" colspan="1">0.257</td></tr><tr><td align="left" rowspan="1" colspan="1">Up until now, I paid no attention to the question of analgesia in cattle</td><td align="left" rowspan="1" colspan="1">20.0</td><td align="left" rowspan="1" colspan="1">2.0</td><td align="left" rowspan="1" colspan="1">
+<bold>0.003</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Treatment costs are not important for farmers; health of their animals and animal well‐being is their top priority</td><td align="left" rowspan="1" colspan="1">5.0</td><td align="left" rowspan="1" colspan="1">2.0</td><td align="left" rowspan="1" colspan="1">0.317</td></tr><tr><td align="left" rowspan="1" colspan="1">Costs are the main factor that limits farmers from having animals treated with analgesic drugs</td><td align="left" rowspan="1" colspan="1">53.0</td><td align="left" rowspan="1" colspan="1">37.0</td><td align="left" rowspan="1" colspan="1">
+<bold>0.018</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Farmers rank costs first; costs for treatments for an animal need to stay within certain limits</td><td align="left" rowspan="1" colspan="1">63.0</td><td align="left" rowspan="1" colspan="1">47.0</td><td align="left" rowspan="1" colspan="1">
+<bold>0.050</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Farmers would be more willing to spend more money on analgesic drugs if the positive effects of analgesic drugs could be perceived economically</td><td align="left" rowspan="1" colspan="1">72.0</td><td align="left" rowspan="1" colspan="1">82.0</td><td align="left" rowspan="1" colspan="1">0.109</td></tr><tr><td align="left" rowspan="1" colspan="1">Farmers would like their cattle to receive more analgesia, but they are concerned about possible side effects</td><td align="left" rowspan="1" colspan="1">5.0</td><td align="left" rowspan="1" colspan="1">17.0</td><td align="left" rowspan="1" colspan="1">
+<bold>0.020</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Farmers would like their cattle to receive more analgesia, but they are concerned about withdrawal times</td><td align="left" rowspan="1" colspan="1">75.0</td><td align="left" rowspan="1" colspan="1">85.0</td><td align="left" rowspan="1" colspan="1">0.109</td></tr></tbody></table><table-wrap-foot><fn id="vetr70731-tbl7-note-0001"><p>
+<italic toggle="yes">Note</italic>: The differences between Weeks 1 and 2 were analysed using McNemar's test. <italic toggle="yes">p</italic>‐values ≤0.05 were considered statistically significant and are indicated in bold.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec></sec><sec id="vetr70731-sec-0180"><title>DISCUSSION</title><p>The return rates of 90.3% for Week 1 and 69.9% for Week 12 were higher than for surveys among veterinary students in Norway (57%<xref rid="vetr70731-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>), Bavarian veterinarians (26.2%<xref rid="vetr70731-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>), and other European surveys among veterinarians.<xref rid="vetr70731-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70731-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="vetr70731-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="vetr70731-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> Return rates increased after participation was included in the curriculum in the first and last week of the rotation. This may have biased the results, as students could indirectly have felt urged to participate and not have been equally motivated. The distribution of demographic data was similar to Norwegian veterinary students, where 64.3% of students were aged 20–25 years and 80.1% were female,<xref rid="vetr70731-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> but differed from previous studies, which included 17.5%–44% of female participants.<xref rid="vetr70731-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70731-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="vetr70731-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="vetr70731-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> However, these studies were conducted among veterinarians and not veterinary students, which could explain the differences in numbers.</p><p>The high number of students wanting to specialise in ruminants can be explained by students being able to select their clinical rotation according to their interests, which could have biased the study population towards those particularly interested in farm animals and their health.</p><p>Cattle mask their discomfort strongly and only show subtle signs of pain, such as decreased social interaction, flank watching, ear twitching or changed levels of responsiveness.<xref rid="vetr70731-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> Therefore, it is easier to recognise obvious behavioural parameters indicative of pain, such as an arched back, changes in stance or gait or reduced feed intake, which were chosen most frequently in our survey. Recognition of subtle changes of behaviour (e.g., lacrimation, pain face) and vocalisation (e.g., bruxism) increased significantly following 12 weeks of clinical training, indicating that veterinary students are not aware that features of the bovine pain face<xref rid="vetr70731-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="vetr70731-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> or bruxism<xref rid="vetr70731-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> can be used to assess pain before the clinical training. Our results also suggest that time spent working with ruminant health professionals and cattle results in improved recognition of pain expressions, and that training and experience are necessary for assessment of behavioural parameters, which is in accordance with previous research.<xref rid="vetr70731-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+</p><p>Our findings regarding the perceived most painful conditions and procedures are in accordance with data from a previous survey among Bavarian veterinary students<xref rid="vetr70731-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> and show similar distributions as described for Norwegian students.<xref rid="vetr70731-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> Other surveys also found claw amputation,<xref rid="vetr70731-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="vetr70731-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="vetr70731-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="vetr70731-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> caesarean section<xref rid="vetr70731-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70731-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="vetr70731-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="vetr70731-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> and (repair of) fracture of the long bone<xref rid="vetr70731-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="vetr70731-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="vetr70731-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> to be assessed with the highest pain scores. However, Bavarian veterinary students rated castration pain higher than practising veterinarians from the UK,<xref rid="vetr70731-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70731-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> Canada<xref rid="vetr70731-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> and New Zealand.<xref rid="vetr70731-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> Higher awareness of castration pain has also been reported among practising Bavarian veterinarians.<xref rid="vetr70731-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> Awareness of pain due to husbandry procedures might be higher in Germany due to the German Animal Welfare Law, given the fact that age restrictions are provided for dehorning, castration and tail docking,<xref rid="vetr70731-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref> and that dehorning must not be done without sedation and NSAIDs in Cross Compliance‐supported farms.<xref rid="vetr70731-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> As 38% and 18% of students participating in this survey wanted to work with either small animals or horses, knowledge about pain management during castration in these species might have influenced our results. Previous studies found that female veterinarians awarded significantly higher pain scores compared with their male colleagues.<xref rid="vetr70731-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70731-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="vetr70731-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="vetr70731-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="vetr70731-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> This was also published for Bavarian veterinary students in 2012.<xref rid="vetr70731-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> As only 6.7% (<italic toggle="yes">n</italic> = 4) of our participants were male, we did not assess the difference in pain scores between genders. The high proportion of female participants could be considered a limitation, as previous research indicates that female students tend to express greater empathy towards animals compared to their male counterparts.<xref rid="vetr70731-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>, <xref rid="vetr70731-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>
+</p><p>After 12 weeks of clinical training, mean pain scores were significantly lower for 10 of 20 conditions and three of 15 procedures in adult cattle. This is not in accordance with the results presented in a study from 2012, which stated that students gave significantly higher pain scores for 12 of 23 conditions and for one of 16 procedures, and significantly lower scores for two conditions and three procedures.<xref rid="vetr70731-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> The decrease in pain scores for about 50% of diseases in adult cattle could be explained by students gaining experience and possibly seeing these conditions and identifying them as less painful than previously estimated, but it could also be due to changes in the empathy levels of students during their education. Students’ empathy scores are lower in later years of their programmes.<xref rid="vetr70731-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> Levels of sentience attributed to various animals by students in their clinical year were found to be lower compared with students in their pre‐clinical year, which indicated that students’ attitudes harden during education to detach themselves from the patients’ suffering.<xref rid="vetr70731-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> It is possible that pain scoring changed for conditions and procedures that the students saw, experienced and worked with over the 12‐week clinical training. The practical component of workplace learning tends to have a stronger influence on students’ personal beliefs about animal welfare than academic courses.<xref rid="vetr70731-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> We did not assess which conditions and procedures students were familiar with before clinical training, nor did we document which procedures and conditions students experienced during the rotation. As some conditions or procedures are more common than others, we could not guarantee that all students experienced everything, which is a limitation of the study. A person's response to pain is subjective,<xref rid="vetr70731-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> depending on their attitude towards and experience with pain.<xref rid="vetr70731-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> This was also true for the present study, as the ranges of pain scores given by students show a wide variation, indicating that the perception of pain differs between individual students. As students worked with different veterinarians during the clinical training, their opinions and attitudes could also have rubbed off on students.</p><p>For pain management, sedation with xylazine, which is an alpha‐2 agonist, was included as an analgesic due to its mild analgesic effect caused by the inhibition of the release of norepinephrine and substance P.<xref rid="vetr70731-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref> Chosen analgesic regimens only differed for ‘tenotomy of contracted tendons’, with a significant decrease in ‘2 analgesics’ and an increase in; 3 analgesics;. As the opinion only changed regarding this specific procedure, it is possible that a high number of students experienced this surgery during their rotation. Use of ‘3 analgesics’ decreased about 13% for laparotomy in adult cattle. This could be explained by students often assuming that laparotomies in adult cattle would be performed with animals under general anaesthesia, as in small animals and horses, resulting in lower numbers for sedation following the clinical training. As the rotation was at a university‐owned clinic, with students spending time in speciality hospital services and working with clinicians being teachers, conversations and lectures about treatment options, as well as pain relief, could have influenced the results due to students’ continuing learning on pain management. Clinicians were not blinded to the study, which could further influence the results and bias the study. Students participated in tutorials on claw surgeries and caesarean section in sheep, but not in lectures about pain management to avoid influencing the study's results.</p><p>As participation in the study was voluntary, a certain preselection of students interested in pain and pain management in cattle is possible, which might have influenced our results. Additionally, over 50% of students stated that they were interested in specialising in small animals and/or horses. Scales for the assessment of pain have been available for many years for companion animals such as dogs<xref rid="vetr70731-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>, <xref rid="vetr70731-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> and cats,<xref rid="vetr70731-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>, <xref rid="vetr70731-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref> as well as for horses,<xref rid="vetr70731-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>, <xref rid="vetr70731-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> raising a higher awareness of pain and pain management in these species. Therefore, different attitudes and opinions of these students, as well as shared lectures on pain management in small and companion animals and horses, could be a reason for our results.</p><p>After 12 weeks of clinical experience, agreement with the statement that recognition of pain is difficult in cattle decreased by 15%, indicating that with increasing theoretical and clinical experience, students felt more confident in recognising behaviour associated with pain. However, 67% of students still thought that pain recognition is difficult in cattle, which agrees with previous studies, where veterinarians stated that their knowledge about the recognition and management of pain is not sufficient.<xref rid="vetr70731-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="vetr70731-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="vetr70731-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> This indicates that veterinary schools should focus on education on pain management in all species, including cattle. While only 7.7% of Bavarian cattle veterinarians stated that cattle are less sensitive to pain compared with other animals,<xref rid="vetr70731-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> 17% and 15% of students agreed with that statement in Weeks 1 and 12, respectively. It is possible that gaining experience as a practising veterinarian over the years changes the perception of pain in cattle. It is alarming that 6.7% of students stated that the pain management at the clinic was inadequate. We did not further explore these statements and, due to the low number of participants, did not assess the influence of demographic data on these results. It is possible that demographic background, as well as planned specialisation (small animals, horses) and experiences during the rotation, could have led to these results.</p><p>Due to the low number of participants, we did not assess the influence of demographic data (age, gender, specialisation) on these results, but it is possible that students who planned to specialise in small animals or horses expect or are used to different approaches to pain. We also could not assess the influence of the different clinicians on the students. As students worked with different clinicians and were exposed to their different opinions, this could also have influenced responses to these statements.</p><p>Working with farmers positively changed students’ opinions about farmers’ preferences. As veterinary students worked alongside farmers during their rotation and were also included in discussions with farmers about the treatment plan for their animals, their opinions likely changed due to these experiences. Being serviced by a teaching hospital could be a reason why farmers engage in pain management. However, previous research already found that farmers are more willing to pay for analgesia than veterinarians believe them to be.<xref rid="vetr70731-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="vetr70731-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="vetr70731-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>
+</p><p>As the student population included in this project were from the same institution and received the same training and lectures, the results could be unique to this clinic. Further studies comparing national or international populations should be considered to better assess the effects of training.</p><p>According to previous studies, French veterinarians reported that they feel like veterinary school failed to teach them to evaluate pain.<xref rid="vetr70731-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> In Germany, 87.6% of Bavarian bovine veterinarians thought that veterinary school did not give them enough information about the assessment of pain in cattle,<xref rid="vetr70731-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> and only 59.8% of Brazilian veterinarians stated that they acquired their knowledge about pain assessment in college, with 84.1% of Brazilian veterinarians thinking that their pain recognition skills are not adequate.<xref rid="vetr70731-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> Lack of recognition of pain is therefore likely a widespread issue in veterinary medicine.<xref rid="vetr70731-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> Inadequate recognition of pain is perceived strongly as a barrier to providing pain management on‐farm.<xref rid="vetr70731-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> Therefore, education on pain assessment and recognition, focusing on the expression of pain in cattle, is fundamental to preparing future veterinarians to adequately manage pain in cattle.</p></sec><sec id="vetr70731-sec-0190"><title>CONCLUSION</title><p>The results of this study indicate that clinical training in ruminants influences students’ attitudes and opinions about pain and pain management in cattle, as well as assumptions about farmers’ opinions regarding pain management. This highlights the important role that practical experience plays in veterinary education. Veterinary schools should focus on educating students about how to recognise and manage pain in cattle to improve welfare in these animals.</p></sec><sec id="vetr70731-sec-0200"><title>AUTHOR CONTRIBUTIONS</title><p>
+<bold>Theresa Tschoner</bold>: Conceptualisation, methodology, formal analysis, investigation, resources, data curation, writing—original draft, visualisation, project administration. <bold>Kristina R. Mueller</bold>: Conceptualisation, resources, data curation, writing—review and editing, visualisation, project administration. <bold>Yury Zablotski</bold>: Methodology, format analysis, data curation, writing—review and editing. <bold>Melanie Feist</bold>: Conceptualisation, formal analysis, investigation, resources, data curation, writing—review and editing, supervision, project administration.</p></sec><sec sec-type="COI-statement" id="vetr70731-sec-0220"><title>CONFLICT OF INTEREST STATEMENT</title><p>The authors declare no conflicts of interest.</p></sec><sec id="vetr70731-sec-0250"><title>ETHICS STATEMENT</title><p>The study was conducted following approval by the ethics committee of the Department for Veterinary Medicine of the Ludwigs Maximilians University, Munich (reference number 358‐20‐04‐2023).</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="vetr70731-supinfo-0001" position="float" content-type="local-data" orientation="portrait"/><supplementary-material id="vetr70731-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Supporting Information</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VETR-199--s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="vetr70731-sec-0210"><title>ACKNOWLEDGEMENTS</title><p>Open access funding enabled and organized by Projekt DEAL.</p><p>Theresa Tschoner was funded with a research position by the Deutsche Forschungsgemeinschaft (DFG), grant number 505835300.</p></ack><sec sec-type="data-availability" id="vetr70731-sec-0240"><title>DATA AVAILABILITY STATEMENT</title><p>Data available on request from the authors.</p></sec><ref-list id="vetr70731-bibl-0001"><title>REFERENCES</title><ref id="vetr70731-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vetr70731-cit-0001">
+<string-name name-style="western">
+<surname>Steagall</surname>
+<given-names>PV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bustamante</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>CB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Turner</surname>
+<given-names>PV</given-names>
+</string-name>. <article-title>Pain management in farm animals: focus on cattle, sheep and pigs</article-title>. <source>Animals</source>. <year>2021</year>;<volume>11</volume>(<issue>6</issue>):<fpage>1483</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ani11061483</pub-id><pub-id pub-id-type="pmcid">PMC8223984</pub-id><pub-id pub-id-type="pmid">34063847</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vetr70731-cit-0002">
+<string-name name-style="western">
+<surname>Remnant</surname>
+<given-names>JG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tremlett</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huxley</surname>
+<given-names>JN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hudson</surname>
+<given-names>CD</given-names>
+</string-name>. <article-title>Clinical attitudes to pain and use of analgesia in cattle—where are we 10 years on?</article-title>
+<source>Vet Rec</source>. <year>2017</year>;<volume>181</volume>(<issue>15</issue>):<fpage>400</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.104428</pub-id><pub-id pub-id-type="pmid">28814534</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vetr70731-cit-0004">
+<string-name name-style="western">
+<surname>Mich</surname>
+<given-names>PM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hellyer</surname>
+<given-names>PW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kogan</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schoenfeld‐Tacher</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Effects of a pilot training program on veterinary students' pain knowledge, attitude, and assessment skills</article-title>. <source>J Vet Med Educ</source>. <year>2010</year>;<volume>37</volume>(<issue>4</issue>):<fpage>358</fpage>–<lpage>368</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3138/jvme.37.4.358</pub-id><pub-id pub-id-type="pmid">21135403</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0004"><label>4</label><mixed-citation publication-type="book" id="vetr70731-cit-0005">
+<string-name name-style="western">
+<surname>Cockcroft</surname>
+<given-names>PD</given-names>
+</string-name>. <part-title>Pain management in cattle practice</part-title>. In: <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Cockcroft</surname>
+<given-names>PD</given-names>
+</string-name>
+</person-group>, editor. <source>Bovine medicine</source>. <publisher-name>Wiley Blackwell</publisher-name>; <year>2015</year>. p. <fpage>238</fpage>–<lpage>245</lpage>
+</mixed-citation></ref><ref id="vetr70731-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vetr70731-cit-0006">
+<string-name name-style="western">
+<surname>Laven</surname>
+<given-names>RA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huxley</surname>
+<given-names>JN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Whay</surname>
+<given-names>HR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stafford</surname>
+<given-names>KJ</given-names>
+</string-name>. <article-title>Results of a survey of attitudes of dairy veterinarians in New Zealand regarding painful procedures and conditions in cattle</article-title>. <source>New Z Vet J</source>. <year>2009</year>;<volume>57</volume>(<issue>4</issue>):<fpage>215</fpage>–<lpage>20</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/00480169.2009.36904</pub-id><pub-id pub-id-type="pmid">19649015</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vetr70731-cit-0003">
+<string-name name-style="western">
+<surname>Anil</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Anil</surname>
+<given-names>SS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Deen</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Pain detection and amelioration in animals on the farm: issues and options</article-title>. <source>J Appl Anim Welf Sci</source>. <year>2005</year>;<volume>8</volume>(<issue>4</issue>):<fpage>261</fpage>–<lpage>278</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1207/s15327604jaws0804_3</pub-id><pub-id pub-id-type="pmid">16436030</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vetr70731-cit-0007">
+<string-name name-style="western">
+<surname>Reader</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Clinicians' attitudes to pain and the use of anagesia in cattle</article-title>. <source>Vet Rec</source>. <year>2017</year>;<volume>181</volume>:<fpage>397</fpage>–<lpage>399</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.j4724</pub-id><pub-id pub-id-type="pmid">29030513</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vetr70731-cit-0008">
+<string-name name-style="western">
+<surname>Hudson</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Whay</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huxley</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Recognition and management of pain in cattle</article-title>. <source>In Pract</source>. <year>2008</year>;<volume>30</volume>:<fpage>126</fpage>–<lpage>134</lpage>.</mixed-citation></ref><ref id="vetr70731-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vetr70731-cit-0009">
+<string-name name-style="western">
+<surname>Feist</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Köstlin</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nuss</surname>
+<given-names>K</given-names>
+</string-name>. <article-title>Claw surgery in cattle: the benefit of perioperative analgesics</article-title>. <source>Tierarztl Prax G</source>. <year>2008</year>;<volume>36</volume>:<fpage>367</fpage>–<lpage>376</lpage>.</mixed-citation></ref><ref id="vetr70731-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vetr70731-cit-0010">
+<string-name name-style="western">
+<surname>Gleerup</surname>
+<given-names>KB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Andersen</surname>
+<given-names>PH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Munksgaard</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Forkman</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>Pain evaluation in dairy cattle</article-title>. <source>Appl Anim Behav Sci</source>. <year>2015</year>;<volume>171</volume>:<fpage>25</fpage>–<lpage>32</lpage>.</mixed-citation></ref><ref id="vetr70731-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vetr70731-cit-0011">
+<string-name name-style="western">
+<surname>Tschoner</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mueller</surname>
+<given-names>KR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zablotski</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Feist</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Pain assessment in cattle by use of numerical rating and visual analogue scales—a systematic review and meta‐analysis</article-title>. <source>Animals</source>. <year>2024</year>;<volume>14</volume>(<issue>2</issue>):<fpage>351</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ani14020351</pub-id><pub-id pub-id-type="pmcid">PMC10812761</pub-id><pub-id pub-id-type="pmid">38275811</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vetr70731-cit-0012">
+<string-name name-style="western">
+<surname>Huxley</surname>
+<given-names>JN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Whay</surname>
+<given-names>HR</given-names>
+</string-name>. <article-title>Current attitudes of cattle practitioners to pain and the use of analgesics in cattle</article-title>. <source>Vet Rec</source>. <year>2006</year>;<volume>159</volume>(<issue>20</issue>):<fpage>662</fpage>–<lpage>8</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.159.20.662</pub-id><pub-id pub-id-type="pmid">17099174</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vetr70731-cit-0013">
+<string-name name-style="western">
+<surname>Van Dyke</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Connor</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miele</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>An investigation into the perceptions of veterinarians towards perioperative pain management in calves</article-title>. <source>Animals</source>. <year>2021</year>;<volume>11</volume>(<issue>7</issue>):<fpage>1882</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ani11071882</pub-id><pub-id pub-id-type="pmcid">PMC8300249</pub-id><pub-id pub-id-type="pmid">34202730</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vetr70731-cit-0014">
+<string-name name-style="western">
+<surname>Tschoner</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sauter‐Louis</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peinhofer</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Feist</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Exploring the attitudes of Bavarian farmers towards pain in cattle and how they differ from the attitudes of bovine veterinarians</article-title>. <source>Vet Rec</source>. <year>2021</year>;<volume>189</volume>(<issue>8</issue>):<elocation-id>e515</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/vetr.515</pub-id><pub-id pub-id-type="pmid">34047373</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vetr70731-cit-0015">
+<string-name name-style="western">
+<surname>Wikman</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hokkanen</surname>
+<given-names>A‐H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pastell</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kauppinen</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Valros</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hänninen</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Dairy producer attitudes to pain in cattle in relation to disbudding calves</article-title>. <source>J Dairy Sci</source>. <year>2013</year>;<volume>96</volume>(<issue>11</issue>):<fpage>6894</fpage>–<lpage>6903</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3168/jds.2012-6128</pub-id><pub-id pub-id-type="pmid">24054284</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vetr70731-cit-0016">
+<string-name name-style="western">
+<surname>Becker</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reist</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Friedli</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Strabel</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wüthrich</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steiner</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Current attitudes of bovine practitioners, claw‐trimmers and farmers in Switzerland to pain and painful interventions in the feet in dairy cattle</article-title>. <source>Vet J</source>. <year>2013</year>;<volume>196</volume>(<issue>3</issue>):<fpage>467</fpage>–<lpage>476</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2012.12.021</pub-id><pub-id pub-id-type="pmid">23369385</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vetr70731-cit-0017">
+<string-name name-style="western">
+<surname>Shi</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shu</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yu</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Current attitudes of Chinese dairy practitioners to pain and its management in intensively raised dairy cattle</article-title>. <source>Animals</source>. <year>2022</year>;<volume>12</volume>(<issue>22</issue>):<fpage>3140</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ani12223140</pub-id><pub-id pub-id-type="pmcid">PMC9686729</pub-id><pub-id pub-id-type="pmid">36428368</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="vetr70731-cit-0018">
+<string-name name-style="western">
+<surname>Kielland</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Skjerve</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zanella</surname>
+<given-names>AJ</given-names>
+</string-name>. <article-title>Attitudes of veterinary students to pain in cattle</article-title>. <source>Vet Rec</source>. <year>2009</year>;<volume>165</volume>(<issue>9</issue>):<fpage>254</fpage>–<lpage>8</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.165.9.254</pub-id><pub-id pub-id-type="pmid">19717829</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vetr70731-cit-0019">
+<string-name name-style="western">
+<surname>Norring</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wikman</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hokkanen</surname>
+<given-names>A‐H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kujala</surname>
+<given-names>MV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hänninen</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Empathic veterinarians score cattle pain higher</article-title>. <source>Vet J</source>. <year>2014</year>;<volume>200</volume>(<issue>1</issue>):<fpage>186</fpage>–<lpage>190</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2014.02.005</pub-id><pub-id pub-id-type="pmid">24685101</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0020"><label>20</label><mixed-citation publication-type="miscellaneous" id="vetr70731-cit-0020">
+<string-name name-style="western">
+<surname>Müller</surname>
+<given-names>KR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Feist</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Attitudes of German veterinary students to pain in cattle and the influence of participation in ruminant clinical rotation on their assessment of pain. Paper presented at the 1st dairy cattle welfare symposium</article-title>. Guelph, Canada: <year>2012</year>. p. <fpage>212</fpage>–<lpage>3</lpage>.</mixed-citation></ref><ref id="vetr70731-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vetr70731-cit-0021">
+<string-name name-style="western">
+<surname>Tschoner</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peinhofer</surname>
+<given-names>VC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sauter‐Louis</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Feist</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Attitudes of Bavarian bovine veterinarians towards pain and pain management in cattle</article-title>. <source>Vet Rec</source>. <year>2020</year>;<volume>187</volume>:<elocation-id>e90</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.105920</pub-id><pub-id pub-id-type="pmid">32967935</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vetr70731-cit-0022">
+<string-name name-style="western">
+<surname>Thomsen</surname>
+<given-names>PT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Anneberg</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Herskin</surname>
+<given-names>MS</given-names>
+</string-name>. <article-title>Differences in attitudes of farmers and veterinarians towards pain in dairy cows</article-title>. <source>Vet J</source>. <year>2012</year>;<volume>194</volume>(<issue>1</issue>):<fpage>94</fpage>‐<lpage>7</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2012.02.025</pub-id><pub-id pub-id-type="pmid">22516921</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="vetr70731-cit-0023">
+<string-name name-style="western">
+<surname>Lorena</surname>
+<given-names>SE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Luna</surname>
+<given-names>SP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lascelles</surname>
+<given-names>BDX</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Corrente</surname>
+<given-names>JE</given-names>
+</string-name>
+<article-title>Attitude of Brazilian veterinarians in the recognition and treatment of pain in horses and cattle</article-title>. <source>Vet Anaesth Analg</source>. <year>2013</year>;<volume>40</volume>(<issue>4</issue>):<fpage>410</fpage>–<lpage>8</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vaa.12025</pub-id><pub-id pub-id-type="pmid">23461405</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vetr70731-cit-0024">
+<string-name name-style="western">
+<surname>Whay</surname>
+<given-names>HR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hudson</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huxley</surname>
+<given-names>JN</given-names>
+</string-name>. <article-title>Where are we with Pain Recognition and Management in Cattle</article-title>. <source>AABP Proc</source>. <year>2008</year>;<volume>41</volume>:<fpage>54</fpage>–<lpage>59</lpage>.</mixed-citation></ref><ref id="vetr70731-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="vetr70731-cit-0025">
+<string-name name-style="western">
+<surname>Feist</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tschoner</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>Ansätze zur Schmerzbeobachtung bei Kälbern–ein Überblick</article-title>. <source>Vet Spiegel</source>. <year>2023</year>;<volume>33</volume>(<issue>2</issue>):<fpage>64</fpage>–<lpage>73</lpage>.</mixed-citation></ref><ref id="vetr70731-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="vetr70731-cit-0026">
+<string-name name-style="western">
+<surname>Hugonnard</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leblond</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Keroack</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cadore</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Troncy</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>Attitudes and concerns of French veterinarians towards pain and analgesia in dogs and cats</article-title>. <source>Vet Anaesth Analg</source>. <year>2004</year>;<volume>31</volume>(<issue>3</issue>):<fpage>154</fpage>–<lpage>163</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1467-2987.2004.00175.x</pub-id><pub-id pub-id-type="pmid">15268686</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="vetr70731-cit-0027">
+<string-name name-style="western">
+<surname>Hewson</surname>
+<given-names>CJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dohoo</surname>
+<given-names>IR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lemke</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barkema</surname>
+<given-names>HW</given-names>
+</string-name>. <article-title>Canadian veterinarian's use of analgesics in cattle, pigs and horses in 2004 and 2005</article-title>. <source>CanVet J</source>. <year>2007</year>;<volume>48</volume>(<issue>2</issue>):<fpage>155</fpage>–<lpage>164</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.4141/cjas68-021</pub-id><pub-id pub-id-type="pmcid">PMC1780232</pub-id><pub-id pub-id-type="pmid">17334029</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0028"><label>28</label><mixed-citation publication-type="miscellaneous" id="vetr70731-cit-0028">
+<article-title>Tierschutzgesetz (Animal Welfare Act)</article-title>. Federal Ministry of Justice and Consumer Protection, Germany; <year>2018</year>. Accessed May 12, 2018. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.gesetze-im-internet.de/tierschg/BJNR012770972.html" ext-link-type="uri">https://www.gesetze‐im‐internet.de/tierschg/BJNR012770972.html</ext-link>
+</mixed-citation></ref><ref id="vetr70731-bib-0029"><label>29</label><mixed-citation publication-type="book" id="vetr70731-cit-0029">
+<source>Cross Compliance 2022</source>. <publisher-name>BAYERN/DIREKT</publisher-name>; <year>2022</year>. Accessed December 17, 2025. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.stmelf.bayern.de/mam/cms01/allgemein/publikationen/broschuere_cross_compliance.pdf" ext-link-type="uri">https://www.stmelf.bayern.de/mam/cms01/allgemein/publikationen/broschuere_cross_compliance.pdf</ext-link>
+</mixed-citation></ref><ref id="vetr70731-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="vetr70731-cit-0030">
+<string-name name-style="western">
+<surname>Paul</surname>
+<given-names>ES</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Podberscek</surname>
+<given-names>AL</given-names>
+</string-name>. <article-title>Veterinary education and students' attitudes towards animal welfare</article-title>. <source>Vet Rec</source>. <year>2000</year>;<volume>146</volume>(<issue>10</issue>):<fpage>269</fpage>–<lpage>272</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.146.10.269</pub-id><pub-id pub-id-type="pmid">10749039</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="vetr70731-cit-0031">
+<string-name name-style="western">
+<surname>Pollard‐Williams</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Doyle</surname>
+<given-names>RE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Freire</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>The influence of workplace learning on attitudes toward animal welfare in veterinary students</article-title>. <source>J Vet Med Educ</source>. <year>2014</year>;<volume>41</volume>(<issue>3</issue>):<fpage>253</fpage>–<lpage>7</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3138/jvme.0114-006R1</pub-id><pub-id pub-id-type="pmid">24981422</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="vetr70731-cit-0032">
+<string-name name-style="western">
+<surname>Anderson</surname>
+<given-names>DE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Muir</surname>
+<given-names>WW</given-names>
+</string-name>. <article-title>Pain management in cattle</article-title>. <source>Vet Clin North Am Food Anim Pract</source>. <year>2005</year>;<volume>21</volume>:<fpage>623</fpage>–<lpage>635</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvfa.2005.07.002</pub-id><pub-id pub-id-type="pmid">16243627</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="vetr70731-cit-0033">
+<string-name name-style="western">
+<surname>Anderson</surname>
+<given-names>DE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Edmondson</surname>
+<given-names>MA</given-names>
+</string-name>. <article-title>Prevention and management of surgical pain in cattle</article-title>. <source>Vet Clin North Am Food Anim Pract</source>. <year>2013</year>;<volume>29</volume>:<fpage>157</fpage>–<lpage>184</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvfa.2012.11.006</pub-id><pub-id pub-id-type="pmid">23438404</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="vetr70731-cit-0034">
+<string-name name-style="western">
+<surname>Holton</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reid</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scottt</surname>
+<given-names>EM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pawson</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nolan</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Development of a behaviour‐based scale to measure acute pain in dogs</article-title>. <source>Vet Rec</source>. <year>2001</year>;<volume>148</volume>(<issue>17</issue>):<fpage>525</fpage>–<lpage>531</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.148.17.525</pub-id><pub-id pub-id-type="pmid">11354645</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="vetr70731-cit-0035">
+<string-name name-style="western">
+<surname>Morton</surname>
+<given-names>CM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reid</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scott</surname>
+<given-names>EM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Holton</surname>
+<given-names>LL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nolan</surname>
+<given-names>AM</given-names>
+</string-name>. <article-title>Application of a scaling model to establish and validate an interval level pain scale for assessment of acute pain in dogs</article-title>. <source>Am J Vet Res</source>. <year>2005</year>;<volume>66</volume>(<issue>12</issue>):<fpage>2154</fpage>–<lpage>2166</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/ajvr.2005.66.2154</pub-id><pub-id pub-id-type="pmid">16379662</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="vetr70731-cit-0036">
+<string-name name-style="western">
+<surname>Brondani</surname>
+<given-names>JT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Luna</surname>
+<given-names>SPL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Padovani</surname>
+<given-names>CR</given-names>
+</string-name>. <article-title>Refinement and initial validation of a multidimensional composite scale for use in assessing acute postoperative pain in cats</article-title>. <source>Am J Vet Res</source>. <year>2011</year>;<volume>72</volume>(<issue>2</issue>):<fpage>174</fpage>–<lpage>183</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/ajvr.72.2.174</pub-id><pub-id pub-id-type="pmid">21281191</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="vetr70731-cit-0037">
+<string-name name-style="western">
+<surname>Brondani</surname>
+<given-names>JT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mama</surname>
+<given-names>KR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Luna</surname>
+<given-names>SP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wright</surname>
+<given-names>BD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Niyom</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ambrosio</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Validation of the English version of the UNESP‐Botucatu multidimensional composite pain scale for assessing postoperative pain in cats</article-title>. <source>BMC Vet Res</source>. <year>2013</year>;<volume>9</volume>:<fpage>1</fpage>43.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/1746-6148-9-143</pub-id><pub-id pub-id-type="pmcid">PMC3722032</pub-id><pub-id pub-id-type="pmid">23867090</pub-id></mixed-citation></ref><ref id="vetr70731-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="vetr70731-cit-0038">
+<string-name name-style="western">
+<surname>Van Loon</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Back</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hellebrekers</surname>
+<given-names>LJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Van Weeren</surname>
+<given-names>PR</given-names>
+</string-name>. <article-title>Application of a composite pain scale to objectively monitor horses with somatic and visceral pain under hospital conditions</article-title>. <source>J Equine Vet Sci</source>. <year>2010</year>;<volume>30</volume>(<issue>11</issue>):<fpage>641</fpage>–<lpage>9</lpage>.</mixed-citation></ref><ref id="vetr70731-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="vetr70731-cit-0039">
+<string-name name-style="western">
+<surname>Bussières</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jacques</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lainay</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beauchamp</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leblond</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cadoré</surname>
+<given-names>J‐L</given-names>
+</string-name>, et al. <article-title>Development of a composite orthopaedic pain scale in horses</article-title>. <source>Res Vet Sci</source>. <year>2008</year>;<volume>85</volume>(<issue>2</issue>):<fpage>294</fpage>–<lpage>306</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.rvsc.2007.10.011</pub-id><pub-id pub-id-type="pmid">18061637</pub-id></mixed-citation></ref></ref-list></back></article>

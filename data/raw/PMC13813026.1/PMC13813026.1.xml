@@ -1,0 +1,761 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="tbed2667314" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Transbound Emerg Dis</journal-id><journal-id journal-id-type="iso-abbrev">Transbound Emerg Dis</journal-id><journal-id journal-id-type="pmc-domain-id">4732</journal-id><journal-id journal-id-type="pmc-domain">tbed</journal-id><journal-id journal-id-type="nlm-id">101319538</journal-id><journal-id journal-id-type="publisher-id">TBED</journal-id><journal-title-group><journal-title>Transboundary and Emerging Diseases</journal-title></journal-title-group><issn pub-type="ppub">1865-1674</issn><issn pub-type="epub">1865-1682</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13813026</article-id><article-id pub-id-type="pmcid-ver">PMC13813026.1</article-id><article-id pub-id-type="pmcaid">13813026</article-id><article-id pub-id-type="pmcaiid">13813026</article-id><article-id pub-id-type="pmid">43101974</article-id><article-id pub-id-type="doi">10.1155/tbed/2667314</article-id><article-id pub-id-type="publisher-id">TBED2667314</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>Comparison of Concentration–Extraction‐Based Direct Gene Detection and Conventional Virus Isolation for H5N1 High‐Pathogenicity Avian Influenza Virus in Crane Roost Water in the Izumi Plain During the 2024/25 Winter Season</article-title></title-group><contrib-group><contrib id="cr-0001" contrib-type="author"><name name-style="western"><surname>Esaki</surname><given-names initials="M">Mana</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0001-3440-2687</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0002" contrib-type="author"><name name-style="western"><surname>Okuya</surname><given-names initials="K">Kosuke</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7987-9884</contrib-id><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0003" contrib-type="author"><name name-style="western"><surname>Tokorozaki</surname><given-names initials="K">Kaori</given-names></name><xref rid="aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="cr-0004" contrib-type="author"><name name-style="western"><surname>Haraguchi</surname><given-names initials="Y">Yuko</given-names></name><xref rid="aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="cr-0005" contrib-type="author"><name name-style="western"><surname>Tashima</surname><given-names initials="S">Soichiro</given-names></name><xref rid="aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="cr-0006" contrib-type="author"><name name-style="western"><surname>Hori</surname><given-names initials="M">Masanobu</given-names></name><xref rid="aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="cr-0007" contrib-type="author"><name name-style="western"><surname>Ando</surname><given-names initials="Y">Yoshinori</given-names></name><xref rid="aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="cr-0008" contrib-type="author" corresp="yes"><name name-style="western"><surname>Ozawa</surname><given-names initials="M">Makoto</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7731-5321</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><address><email>mozawa@vet.kagoshima-u.ac.jp</email></address></contrib></contrib-group><contrib-group><contrib id="cr-0009" contrib-type="editor"><name name-style="western"><surname>Chen</surname><given-names initials="NH">Nan-hua</given-names></name><address><email>chnhlh@126.com</email></address></contrib></contrib-group><aff id="aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>Joint Graduate School of Veterinary Medicine</institution>
+<institution>Kagoshima University</institution>
+<city>Kagoshima</city>
+<postal-code>890-0065</postal-code>
+<country country="JP">Japan</country>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://kagoshima-u.ac.jp" ext-link-type="uri">kagoshima-u.ac.jp</ext-link>
+</aff><aff id="aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Joint Faculty of Veterinary Medicine</named-content>
+<institution>Kagoshima University</institution>
+<city>Kagoshima</city>
+<postal-code>890-0065</postal-code>
+<country country="JP">Japan</country>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://kagoshima-u.ac.jp" ext-link-type="uri">kagoshima-u.ac.jp</ext-link>
+</aff><aff id="aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Transboundary Animal Diseases Research Center</named-content>
+<named-content content-type="organisation-division">Joint Faculty of Veterinary Medicine</named-content>
+<institution>Kagoshima University</institution>
+<city>Kagoshima</city>
+<postal-code>890-0065</postal-code>
+<country country="JP">Japan</country>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://kagoshima-u.ac.jp" ext-link-type="uri">kagoshima-u.ac.jp</ext-link>
+</aff><aff id="aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Kagoshima Crane Conservancy</named-content>
+<city>Izumi</city>
+<postal-code>899-0208</postal-code>
+<country country="JP">Japan</country>
+</aff><aff id="aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">AdvanSentinel Inc., Chuo-ku</named-content>
+<city>Osaka</city>
+<postal-code>541-0045</postal-code>
+<country country="JP">Japan</country>
+</aff><pub-date pub-type="epub"><day>27</day><month>11</month><year>2026</year></pub-date><pub-date pub-type="collection"><year>2026</year></pub-date><volume>2026</volume><issue-id pub-id-type="pmc-issue-id">503610</issue-id><elocation-id>2667314</elocation-id><history><date date-type="rev-recd"><day>01</day><month>9</month><year>2026</year></date><date date-type="received"><day>16</day><month>6</month><year>2026</year></date><date date-type="accepted"><day>21</day><month>9</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>27</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>28</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-12-01 05:10:53.717"><day>01</day><month>12</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">Copyright © 2026 Mana Esaki et al. Transboundary and Emerging Diseases published by John Wiley &amp; Sons Ltd.</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="TBED-2026-2667314.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:TBED-2026-2667314.pdf"/><abstract><p>Environmental water surveillance is increasingly used to monitor high‐pathogenicity avian influenza viruses (HPAIVs) in wild bird habitats, but the performance of molecular concentration‐based detection has rarely been directly compared with conventional virus isolation using matched longitudinal field samples. In this study, we compared a concentration–extraction‐based direct gene detection assay with conventional virus isolation for detecting H5 HPAIVs in crane roost water collected from the Izumi Plain, Japan, during the 2024/25 winter season. Among 160 matched water samples from the roosting site, the concentration–extraction assay detected H5 HPAIV RNA in 60 samples, whereas conventional virus isolation yielded H5 HPAIVs from 36 samples. The concentration–extraction assay also detected H5 HPAIV RNA across more sampling weeks and extended the final detection date by approximately 2 weeks compared with virus isolation. Subgroup‐specific analysis based on hemagglutinin (HA) phylogeny showed that the concentration–extraction assay detected significantly more G2d‐subgroup‐positive sampling points than conventional virus isolation, suggesting HA‐lineage‐dependent differences in isolation efficiency. Phylogenetic and genotyping analyses provided seasonal context, showing a shift toward an emerging genotype after January 2025. These findings indicate that concentration–extraction‐based direct gene detection is a sensitive and rapid screening tool that complements conventional virus isolation in environmental water surveillance.</p></abstract><kwd-group><title>Keywords</title><kwd id="kwd-0001">concentration–extraction assay</kwd><kwd id="kwd-0002">crane roost water</kwd><kwd id="kwd-0003">environmental water surveillance</kwd><kwd id="kwd-0004">high-pathogenicity avian influenza virus</kwd><kwd id="kwd-0005">molecular detection</kwd><kwd id="kwd-0006">virus isolation</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Kagoshima Crane Conservancy</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="6"/><table-count count="2"/><ref-count count="50"/><page-count count="14"/><word-count count="6836"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:27.11.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="tbed2667314-cit-2001">
+<string-name name-style="western">
+<surname>Esaki</surname>, <given-names>Mana</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Okuya</surname>, <given-names>Kosuke</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tokorozaki</surname>, <given-names>Kaori</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Haraguchi</surname>, <given-names>Yuko</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tashima</surname>, <given-names>Soichiro</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hori</surname>, <given-names>Masanobu</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ando</surname>, <given-names>Yoshinori</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ozawa</surname>, <given-names>Makoto</given-names>
+</string-name>, 
+<article-title>Comparison of Concentration–Extraction‐Based Direct Gene Detection and Conventional Virus Isolation for H5N1 High‐Pathogenicity Avian Influenza Virus in Crane Roost Water in the Izumi Plain During the 2024/25 Winter Season</article-title>, 
+<source>Transboundary and Emerging Diseases</source>, <volume>2026</volume>, <elocation-id>2667314</elocation-id>, 14 pages, <year>2026</year>. 
+<pub-id pub-id-type="doi">10.1155/tbed/2667314</pub-id>
+<pub-id pub-id-type="pmcid">PMC13813026</pub-id><pub-id pub-id-type="pmid">43101974</pub-id></mixed-citation>
+</p><fn-group id="tbed2667314-ntgp-0001"><fn id="tbed2667314-note-0001"><p>
+<bold>Academic Editor:</bold> Nan‐hua Chen</p></fn></fn-group></notes></front><body><sec id="sec-0001"><title>1. Introduction</title><p>Avian influenza viruses (AIVs) are segmented, negative‐sense RNA viruses belonging to the genus <italic toggle="yes">Alphainfluenzavirus</italic> and are widely maintained in wild aquatic birds as natural reservoirs [<xref rid="bib-0001" ref-type="bibr">1</xref>, <xref rid="bib-0002" ref-type="bibr">2</xref>]. While most AIVs circulating in wild birds are low‐pathogenicity AIVs (LPAIVs), high‐pathogenicity AIVs (HPAIVs), particularly of the H5 subtype, have caused substantial mortality in both poultry and wild bird populations. Since the emergence and subsequent global spread of clade 2.3.4.4 H5Nx HPAIVs in 2014 [<xref rid="bib-0003" ref-type="bibr">3</xref>, <xref rid="bib-0004" ref-type="bibr">4</xref>], large‐scale outbreaks have been reported across Europe, North America, and Asia, with unprecedented impacts on wildlife [<xref rid="bib-0005" ref-type="bibr">5</xref>–<xref rid="bib-0008" ref-type="bibr">8</xref>].</p><p>In Japan, recurrent incursions of H5 HPAIVs have been documented during winter migratory seasons, affecting both poultry and wild birds [<xref rid="bib-0009" ref-type="bibr">9</xref>–<xref rid="bib-0011" ref-type="bibr">11</xref>]. Among the affected overwintering sites, the Izumi Plain in Kagoshima Prefecture represents one of the most important crane habitats in East Asia, hosting tens of thousands of hooded cranes (<italic toggle="yes">Grus monacha</italic>) and white‐naped cranes (<italic toggle="yes">Grus vipio</italic>) each winter [<xref rid="bib-0012" ref-type="bibr">12</xref>, <xref rid="bib-0013" ref-type="bibr">13</xref>]. In addition to cranes, large numbers of migratory waterfowl also congregate in this area. Within the protected areas, two artificial roosting sites consisting of shallowly flooded paddy fields have been maintained, both of which are used at night by large numbers of cranes and waterfowl. High densities of wild birds using shared aquatic habitats may increase the environmental viral load and facilitate AIV transmission. Because numerous poultry farms are located near these overwintering habitats, improved detection of HPAIV activity in environmental water may support earlier situational awareness for regional biosecurity. Consequently, long‐term surveillance of AIVs has been conducted in this region for more than a decade [<xref rid="bib-0014" ref-type="bibr">14</xref>, <xref rid="bib-0015" ref-type="bibr">15</xref>]. As part of this surveillance, water samples have been collected from both artificial crane roosts, and AIV activity has been monitored through virus isolation.</p><p>Wild bird surveillance for avian influenza has traditionally relied on direct sampling from birds, including tracheal or cloacal swabs, fecal samples, and tissues collected from dead birds [<xref rid="bib-0016" ref-type="bibr">16</xref>–<xref rid="bib-0018" ref-type="bibr">18</xref>]. Environmental sampling has also been used as a complementary approach, although studies focusing specifically on environmental water remain less common than those based on fecal samples or other bird‐associated environmental substrates [<xref rid="bib-0019" ref-type="bibr">19</xref>, <xref rid="bib-0020" ref-type="bibr">20</xref>]. In environmental water surveillance, virus isolation in embryonated chicken eggs has been used to obtain infectious AIVs, enabling isolation of viable virus and subsequent full‐genome characterization [<xref rid="bib-0021" ref-type="bibr">21</xref>]. However, this approach is labor‐intensive, time‐consuming, and requires high‐level biosafety procedures for handling viable HPAIVs. Furthermore, successful isolation depends on viral infectivity and a sufficient viral load, which may limit sensitivity when virus concentrations are low or when viral particles have been partially degraded. By contrast, recent advances in molecular diagnostics, including PCR‐based detection of viral genetic material, have expanded the application of environmental water surveillance. These approaches have demonstrated that natural water bodies can be used to detect influenza A viruses, including HPAIVs, in association with waterfowl activity patterns [<xref rid="bib-0020" ref-type="bibr">20</xref>, <xref rid="bib-0022" ref-type="bibr">22</xref>, <xref rid="bib-0023" ref-type="bibr">23</xref>]. Molecular assays detect viral RNA, which may derive from infectious virus, residual genomes, or partially degraded particles, whereas virus isolation specifically detects infectious virus. Molecular concentration‐based assays are thus best positioned as screening or complementary tools rather than complete replacements for conventional virus isolation. Nevertheless, practical challenges remain with respect to sensitivity, field applicability, and comparative performance relative to conventional virus isolation. Moreover, few studies have directly compared molecular concentration‐based detection with conventional isolation using matched field water samples collected longitudinally from a single HPAIV‐affected overwintering site.</p><p>In the present study, we applied a concentration–extraction‐based direct gene detection assay to detect HPAIV genes from crane roost water samples. This assay combines QuickConc, which has been reported for concentrating eDNA from environmental water [<xref rid="bib-0024" ref-type="bibr">24</xref>], with COPMAN, which has been developed for extraction and detection of viral nucleic acids, including RNA targets, from wastewater [<xref rid="bib-0025" ref-type="bibr">25</xref>, <xref rid="bib-0026" ref-type="bibr">26</xref>], and is followed by PCR targeting the influenza A viral gene. Among the two artificial crane roosts in the Izumi Plain, we selected the Arasaki roosting site for the direct assay comparison because previous surveillance had yielded more frequent AIV isolations from this site [<xref rid="bib-0015" ref-type="bibr">15</xref>, <xref rid="bib-0027" ref-type="bibr">27</xref>]. We primarily compared its detection performance with that of conventional virus isolation using matched longitudinal crane roost water samples with the aim of evaluating its utility for timely environmental surveillance of HPAIV activity at a wildlife–poultry interface. Specifically, we evaluated whether this assay increased the detection frequency, extended the temporal detection window, and improved surveillance resolution by identifying subgroup‐dependent differences in detection between the two assays. Phylogenetic and genotyping analyses of viruses detected or isolated during the same season were used to provide an epidemiological context for interpreting the surveillance findings.</p></sec><sec id="sec-0002"><title>2. Materials and Methods</title><sec id="sec-0003"><title>2.1. Sample Collection</title><p>At the Arasaki roosting site in the Izumi Plain, a 100‐mL water sample was collected weekly from each of 10 sampling points from November 4, 2024 to February 24, 2025. Sampling points A and J were located near inlets supplying river water to the roost, whereas the remaining eight sampling points were located near drainage outlets (Figure <xref rid="fig-0001" ref-type="fig">1</xref>). To compare assay performance, water samples were then divided into equal volumes (50 mL per tube) and subjected to the concentration–extraction assay and to the virus isolation assay, respectively (Figure <xref rid="fig-0002" ref-type="fig">2</xref>). The collected water samples were stored at ≤4°C until further use.</p><fig position="float" fig-type="Figure" id="fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Aerial view of artificial crane roosts in the Izumi Plain. Red letters A–J indicate water sampling points. Blue and yellow arrows indicate water inlets and outlets, respectively.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="TBED-2026-2667314-g006.webp"/></fig><fig position="float" fig-type="Figure" id="fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Workflow for HPAIV detection in crane roost water samples. 100 mL of water was collected from each sampling point and divided equally for the concentration–extraction assay and the conventional virus isolation assay. In the concentration–extraction assay, H5 HPAIV RNA was detected, and viral pathogenicity was determined by sequencing of the H5 HA cleavage site. In the conventional virus isolation assay, each water sample was inoculated into four embryonated chicken eggs, and H5 HPAIV was identified from the allantoic fluid by RT‐qPCR and sequence analysis. Approximate turnaround times for each workflow are indicated.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="TBED-2026-2667314-g005.webp"/></fig></sec><sec id="sec-0004"><title>2.2. Concentration and Direct Nucleic Acid Extraction of Crane Roost Water Samples</title><p>Water samples were processed using QuickConc (AdvanSentinel Inc., Osaka, Japan) and the COPMAN nucleic acid extraction kit (AdvanSentinel Inc.), with minor modifications, as described previously [<xref rid="bib-0024" ref-type="bibr">24</xref>–<xref rid="bib-0026" ref-type="bibr">26</xref>]. Briefly, 50 mL of each water sample was mixed with 50 mL of distilled water and processed according to the manufacturer’s protocol for highly turbid water samples. The mixture was concentrated using glass‐fiber capture, and nucleic acids were extracted and purified with magnetic beads to a final volume of 60 µL. The glass‐fiber sheet was visually confirmed to be well dispersed in the liquid after agitation. The extracted RNA samples were subjected to targeted sequencing of the H5 hemagglutinin (HA) cleavage site (Figure <xref rid="fig-0002" ref-type="fig">2</xref>).</p></sec><sec id="sec-0005"><title>2.3. Targeted Sequencing of H5 HA Cleavage Site</title><p>The sample‐derived RNAs were subjected to sequencing of the H5 HA cleavage site to genetically evaluate viral pathogenicity (Figure <xref rid="fig-0002" ref-type="fig">2</xref>). We confirmed the presence of multiple basic amino acid residues at the HA cleavage site, which indicates high pathogenicity, as described previously [<xref rid="bib-0028" ref-type="bibr">28</xref>]. Because the concentration–extraction assay directly targeted viral RNA extracted from environmental water without virus propagation in embryonated chicken eggs, nested PCR was used to improve detection sensitivity for low‐abundance viral genetic material. In the first PCR, the primer set H5‐uni‐f_mod and H5_cle‐1176R (5<sup>′</sup>‐CCATCTATTGCCTTTTGGGTGGA‐3<sup>′</sup>) was used, followed by nested PCR with H5_713F and H5_cle‐1149R. The forward primer H5‐uni‐f_mod was used to broadly amplify H5 HA genes, whereas the newly designed reverse primer H5_cle‐1176R was positioned near the HA cleavage site. This primer combination was designed to enable amplification of diverse H5 HA genes while allowing the first PCR product to be directly subjected to Sanger sequencing of the HA cleavage site when sufficient amplification was obtained. Based on the original water volume and final extract volume, this corresponded theoretically to ~0.83 mL of the original water sample per PCR, assuming complete recovery. Amplicons were Sanger sequenced (Azenta Inc., Tokyo, Japan), and pathogenicity was determined from the HA cleavage‐site sequence in accordance with the WOAH criteria [<xref rid="bib-0029" ref-type="bibr">29</xref>].</p></sec><sec id="sec-0006"><title>2.4. AIV Isolation Assay for Crane Roost Water Samples</title><p>For AIV isolation from the crane roost water, the collected samples were processed according to established protocols [<xref rid="bib-0021" ref-type="bibr">21</xref>]. Briefly, chicken red blood cells (CRBCs) were added to water samples, and the mixtures were inoculated into the allantoic cavity of 11‐day‐old embryonated chicken eggs. Because 50 mL of water was processed for each sample and divided among four eggs, each egg theoretically corresponded to ~12.5 mL of the original water sample, assuming complete recovery during CRBC adsorption. The inoculated eggs were incubated at 37°C for 2 days. AIV isolation was confirmed using a hemagglutination assay [<xref rid="bib-0030" ref-type="bibr">30</xref>].</p><p>RNA was extracted from the allantoic fluids using the innuPREP Virus DNA/RNA Kit (Analytik Jena AG, Jena, Germany) and used for influenza A viral gene detection via one‐step real‐time reverse transcription (RT)‐PCR with the iTaq Universal SYBR Green One‐Step Kit (Bio‐Rad, Hercules, CA, USA) and primer sets specific for the H5 HA and matrix (M) genes, as described previously [<xref rid="bib-0031" ref-type="bibr">31</xref>]. When the H5 HA gene was detected by real‐time RT‐PCR, the corresponding allantoic‐fluid RNA was further subjected to targeted sequencing of the H5 HA cleavage site, as described above, to genetically evaluate viral pathogenicity (Figure <xref rid="fig-0002" ref-type="fig">2</xref>). For each PCR reaction, 1 μL of RNA extract was used as a template; however, because this RNA was extracted after virus propagation in embryonated eggs, it was not directly equivalent to a defined volume of the original water sample.</p></sec><sec id="sec-0007"><title>2.5. HA and NA Subtyping</title><p>To distinguish single‐subtype isolates from mixed isolates in the allantoic fluids inoculated with the crane roost water samples, M‐gene‐positive allantoic fluid samples were further tested with HA subtype‐specific real‐time RT‐PCR assays for subtypes frequently detected in Izumi Plain [<xref rid="bib-0027" ref-type="bibr">27</xref>]. Single‐subtype samples were subjected to conventional PCR‐based HA and NA subtyping using subtype‐specific primers, as described previously [<xref rid="bib-0032" ref-type="bibr">32</xref>, <xref rid="bib-0033" ref-type="bibr">33</xref>].</p></sec><sec id="sec-0008"><title>2.6. Comprehensive Sequencing of AIV Genes</title><p>Full‐length viral gene segments were amplified using segment‐specific primers [<xref rid="bib-0034" ref-type="bibr">34</xref>], and open reading frame sequences were determined by nanopore sequencing with the MinION Mk1b system, as described previously [<xref rid="bib-0035" ref-type="bibr">35</xref>]. Consensus sequences were generated using Geneious Prime v.2025.1.1 and deposited in GISAID (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://platform.gisaid.org/" ext-link-type="uri">http://platform.gisaid.org/</ext-link>) under the accession numbers listed in Appendix Table <xref rid="tbl-0002" ref-type="table">A1</xref>.</p></sec><sec id="sec-0009"><title>2.7. Phylogenetic Analyses</title><p>Phylogenetic analyses were performed using the open reading frames of each viral gene segment determined in this study, together with representative sequences retrieved from the GISAID database, to reflect the temporal and spatial distribution of AIVs. For the H5 HA gene analysis, partial HA sequences containing the cleavage site obtained by the concentration–extraction assay were also included. Sequences were aligned using CLUSTAL W [<xref rid="bib-0036" ref-type="bibr">36</xref>], and maximum‐likelihood trees were constructed in MEGA 7 [<xref rid="bib-0037" ref-type="bibr">37</xref>] with 1000 bootstrap replicates. To classify genotypes, phylogenetic trees were constructed for each of the eight gene segments, and the clades containing isolates from this study were identified and numbered I, II, III, and so on according to the earliest collection date of isolates belonging to each clade. H5 HA genes were further assigned to the previously described G2a, G2b, G2c, G2d, or G2e subgroups within clade 2.3.4.4b according to [<xref rid="bib-0038" ref-type="bibr">38</xref>, <xref rid="bib-0039" ref-type="bibr">39</xref>]. Genotypes were defined by the combination of clade assignments across all eight gene segments and numbered chronologically.</p></sec><sec id="sec-0010"><title>2.8. Statistical Analyses</title><p>To compare H5 HPAIV detection between the concentration–extraction assay and the conventional virus isolation assay, paired detection outcomes for each sampling point were analyzed using the McNemar’s chi‐squared test. In the concentration–extraction assay, a sample was considered positive when H5 HPAIV RNA was detected from a single water sample collected at a given sampling point. In the conventional virus isolation assay, a sample was considered positive when H5 HPAIV was isolated from at least one of the four embryonated chicken eggs inoculated with the corresponding water sample. In addition, subgroup‐specific detection outcomes for G2c and G2d viruses were analyzed separately as paired binary data, and differences in detection frequency between the two assays were evaluated using the McNemar’s chi‐squared test. Statistical analyses were performed using graphical user interface software (EZR Version 1.70, Saitama Medical Center, Jichi Medical University, Saitama, Japan) for R Version 4.0.3 (The R Foundation for Statistical Computing, Vienna, Austria) [<xref rid="bib-0040" ref-type="bibr">40</xref>], and <italic toggle="yes">p</italic> values less than 0.05 were considered statistically significant.</p></sec><sec id="sec-0011"><title>2.9. Ethics Statement</title><p>This study complied with relevant Japanese wildlife conservation regulations and Kagoshima University research ethics requirements. No experimental infection or animal experiments were conducted. Samples were collected from debilitated or dead wild birds by veterinary staff during surveillance activities, with handling procedures designed to minimize stress.</p></sec></sec><sec id="sec-0012"><title>3. Results</title><sec id="sec-0013"><title>3.1. Comparison of H5 HPAIV Detection Outcomes Between the Two Assays</title><p>To compare the H5 HPAIV detection outcomes between the concentration–extraction assay and the conventional virus isolation assay, we analyzed water samples collected weekly from 10 sampling points at the Arasaki roosting site in the Izumi Plain between November 4, 2024 and February 24, 2025. A total of 160 matched water samples were tested by both assays. For the conventional virus isolation assay, each water sample was inoculated into four embryonated chicken eggs, resulting in 640 inoculated eggs in total. H5 HPAIVs were isolated either alone or together with other AIV subtypes from 94 eggs. A water sample was considered positive by conventional virus isolation when H5 HPAIV was isolated from at least one of the four inoculated eggs. Based on this sample‐level definition, H5 HPAIVs were isolated from 36 of 160 water samples (36/160 = 22.5%).</p><p>Paired outcomes are summarized in Table <xref rid="tbl-0001" ref-type="table">1</xref>. The concentration–extraction assay detected H5 HPAIV RNA in 60 samples (60/160 = 37.5%), whereas H5 HPAIVs were isolated in 36 samples, as described above. The detection rate of the concentration–extraction assay was significantly higher than that of the conventional virus isolation assay (<italic toggle="yes">p</italic> = 0.000276 by McNemar’s Chi‐squared test).</p><table-wrap position="float" id="tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Paired comparison of H5 HPAIV detection in 160 crane roost water samples by the concentration–extraction assay and the conventional virus isolation assay.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th rowspan="2" align="center" colspan="1"/><th rowspan="2" align="center" colspan="1"/><th colspan="2" align="center" rowspan="1">Conventional virus isolation assay</th><th rowspan="2" align="center" colspan="1">Total</th></tr><tr><th align="center" rowspan="1" colspan="1">Positive</th><th align="center" rowspan="1" colspan="1">Negative</th></tr></thead><tbody><tr><td rowspan="2" align="left" colspan="1">Concentration–extraction assay</td><td align="center" rowspan="1" colspan="1">Positive</td><td align="center" rowspan="1" colspan="1">28</td><td align="center" rowspan="1" colspan="1">32</td><td align="center" rowspan="1" colspan="1">60</td></tr><tr><td align="center" rowspan="1" colspan="1">Negative</td><td align="center" rowspan="1" colspan="1">8</td><td align="center" rowspan="1" colspan="1">92</td><td align="center" rowspan="1" colspan="1">100</td></tr><tr><td rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">Total</td><td align="center" rowspan="1" colspan="1">36</td><td align="center" rowspan="1" colspan="1">124</td><td align="center" rowspan="1" colspan="1">160</td></tr></tbody></table><table-wrap-foot><fn id="tbed2667314-note-0002"><p>
+<italic toggle="yes">Note:</italic> In the concentration–extraction assay, positivity was defined as detection of H5 HPAIV RNA from a water sample. In the conventional virus isolation assay, positivity was defined as successful isolation of H5 HPAIV from the corresponding matched water sample.</p></fn></table-wrap-foot></table-wrap><p>In the conventional virus isolation assay, H5 HPAIVs were isolated in 11 of 16 sampling weeks, whereas the concentration–extraction assay detected H5 HPAIV RNA in 15 weeks (Figure <xref rid="fig-0003" ref-type="fig">3</xref>). H5 HPAIV RNA was detected exclusively by the concentration–extraction assay in four sampling weeks (December 2 and 23, 2024; February 3 and 24, 2025). The last positive result obtained by the conventional virus isolation assay occurred on February 10, 2025, at sampling point J, whereas the concentration–extraction assay continued to detect H5 HPAIV RNA until February 24, 2025, the final sampling week. Although many positive samples were detected only by the concentration–extraction assay, a subset of samples yielded H5 HPAIVs only by the conventional virus isolation assay. These included eight samples in total—four from sampling point B, one from point I, and three from point J (Figure <xref rid="fig-0003" ref-type="fig">3</xref>).</p><fig position="float" fig-type="Figure" id="fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>Spatiotemporal matrix of H5 HPAIV detection. Detection and isolation results of H5 HPAIV across sampling points (A–J) and sampling dates. Symbols indicate the results of the concentration–extraction assay: yellow “+,” detection of H5 HA sequences assigned to the G2c subgroup; red “+,” detection of H5 HA sequences assigned to the G2d subgroup; and “–,” no H5 HA sequence detected. Background shading indicates the results of the conventional virus isolation assay: yellow, isolation of G2c‐subgroup H5 HPAIV; red, isolation of G2d‐subgroup H5 HPAIV; and green, isolation of both G2c‐ and G2d‐subgroup H5 HPAIVs. Cells without background shading indicate samples from which H5 HPAIV was not isolated. No samples were collected on December 30, 2024.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="TBED-2026-2667314-g004.webp"/></fig></sec><sec id="sec-0014"><title>3.2. Phylogenetic Analysis of the H5 HA Genes Detected in Crane Roost Water</title><p>H5 HA phylogenetic analysis was performed to interpret the assay‐dependent detection patterns. Analysis of the H5 HA gene revealed that all H5 HA genes belonged to either the G2c or G2d subgroup within clade 2.3.4.4b (Appendix Figure <xref rid="sec-0024" ref-type="sec">A1</xref>). Among viruses belonging to the G2c subgroup (Figure <xref rid="fig-0004" ref-type="fig">4</xref>a), most of those detected by the concentration–extraction assay were placed more basally within the G2c subgroup, whereas viruses isolated by the conventional virus isolation assay clustered in a more derived clade. Most viruses belonging to the G2d subgroup formed a single clade composed of Izumi isolates (Figure <xref rid="fig-0004" ref-type="fig">4</xref>b). The same clade also included viruses isolated from wild birds in Japan and South Korea during the same season. Viruses detected from crane roost water in 2024 included both the G2c and G2d subgroups. However, from the beginning of 2025 onward, only H5 HPAIVs belonging to the G2c subgroup were isolated or detected.</p><fig-group position="float" id="fig-0004" content-type="Figure" orientation="portrait"><label>Figure 4</label><caption><p>Phylogenetic trees of H5 HA genes. Phylogenetic trees of the H5 HA genes were constructed. (a) Enlarged view of the G2c subgroup. (b) Enlarged view of the G2d subgroup. Overall maximum‐likelihood phylogenetic tree of the H5 HA genes is provided in Appendix Figure <xref rid="sec-0024" ref-type="sec">A1</xref>. Symbols indicate the origin of sequences as follows: isolates from crane roost water by the conventional virus isolation assay are shown as red circles; sequences detected from crane roost water by the concentration–extraction assay are shown as blue circles. The maximum likelihood method with 1000 bootstrap replicates was used, and nodes with bootstrap values exceeding 10% are displayed. The scale bar represents the number of nucleotide substitutions per site.</p></caption><fig position="anchor" fig-type="Figure" id="figpt-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="TBED-2026-2667314-g003.webp"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0002" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="TBED-2026-2667314-g002.webp"/></fig></fig-group></sec><sec id="sec-0015"><title>3.3. Genetic Constellation‐Based Genotyping of the AIV Isolates</title><p>To characterize the epidemiological context of H5N1 HPAIVs circulating in the Izumi Plain during the study period, H5N1 isolates were classified into genotypes based on the combinations of genetic clades across all eight gene segments. The isolates were classified into six genotypes, and all isolates obtained in 2025 belonged to genotype H5N1‐VI, which had not been detected in 2024 (Appendix Table <xref rid="tbl-0002" ref-type="table">A1</xref>). This genotype was characterized by a PB1 gene segment belonging to clade PB1‐III. These findings indicate a seasonal genotype turnover after January 2025 and support the interpretation that late‐season detections reflected renewed viral circulation rather than the persistence of the early‐season genotype. Detailed PB1 phylogeny and database comparisons are provided in Appendix Figure <xref rid="sec-0024" ref-type="sec">A2</xref>c.</p></sec><sec id="sec-0016"><title>3.4. Subgroup‐Dependent Differences in H5 HPAIV Detection Outcomes</title><p>To compare weekly patterns of H5 detection between the concentration–extraction assay and the conventional virus isolation assay, the numbers of H5‐positive sampling points were summarized for each week and classified according to the detected subgroup composition (G2c, G2d, or both) (Figure <xref rid="fig-0005" ref-type="fig">5</xref>). Overall, the concentration–extraction assay detected H5 viruses at 25 G2c‐positive and 35 G2d‐positive sampling points (Figure <xref rid="fig-0005" ref-type="fig">5</xref>a), whereas the conventional virus isolation assay detected H5 viruses at 27 G2c‐positive and 13 G2d‐positive sampling points (Figure <xref rid="fig-0005" ref-type="fig">5</xref>b). Paired comparison of subgroup‐specific detection outcomes using McNemar’s chi‐squared test showed a significant difference between the two assays for G2d detection (<italic toggle="yes">p</italic> = 0.0000381), but not for G2c detection (<italic toggle="yes">p</italic> = 0.85).</p><fig position="float" fig-type="Figure" id="fig-0005" orientation="portrait"><label>Figure 5</label><caption><p>Weekly detection patterns of H5‐positive sampling points classified by G2c/G2d subgroup composition at crane roosts. Bars show the numbers of sampling points positive for H5 in each week, color‐coded according to subgroup composition: yellow, G2c only; red, G2d only; and green, both G2c and G2d. (a) H5 gene detections from crane roost water by the concentration–extraction assay. (b) H5 virus isolations from the corresponding water samples by the conventional virus isolation assay.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="TBED-2026-2667314-g001.webp"/></fig><p>The sample‐level comparison revealed that subgroup assignments were not always concordant between the two assays (Figure <xref rid="fig-0003" ref-type="fig">3</xref>, Appendix Table <xref rid="sec-0024" ref-type="sec">A2</xref>). Among the discordant paired results, five samples were assigned to the G2c subgroup by conventional virus isolation but to the G2d subgroup by the concentration–extraction assay. The reverse pattern, assignment to G2d by conventional virus isolation and to G2c by the concentration–extraction assay, was not observed. Samples that were negative by the concentration–extraction assay but positive by conventional virus isolation yielded either G2c‐subgroup viruses or mixed G2c‐ and G2d‐subgroup viruses but not G2d‐subgroup viruses alone. Among the paired‐positive samples shown in Appendix Figure <xref rid="sec-0024" ref-type="sec">A3</xref>, identical H5 HA sequences were obtained by both assays in two samples (Appendix Figure <xref rid="sec-0024" ref-type="sec">A3</xref>m, n). In contrast, paired sequences differed in the remaining 15 samples. Among these, sequences detected by the concentration–extraction assay were positioned more basally than the corresponding viruses isolated by conventional virus isolation in 12 samples (Appendix Figure <xref rid="sec-0024" ref-type="sec">A3</xref>a–i, j, l, q), whereas this pattern was not observed in three samples (Appendix Figure <xref rid="sec-0024" ref-type="sec">A3</xref>k, o, p).</p><p>This analysis compared subgroup‐specific positivity at each sampling point and did not assess whether identical H5 HA sequences were obtained by the two assays. Therefore, the absence of a significant difference in the G2c detection frequency does not necessarily indicate that the same G2c viral populations were detected by both methods. These results indicate that the concentration–extraction assay identified more G2d‐positive sampling points than conventional virus isolation, while the sample‐level comparison further revealed assay‐dependent mismatches in subgroup detection.</p></sec></sec><sec id="sec-0017"><title>4. Discussion</title><p>In this study, we compared the performance of a concentration–extraction‐based direct gene detection assay with that of a conventional virus isolation assay for H5 HPAIV detection in crane roost water samples collected longitudinally from the Izumi Plain during the 2024/25 winter season. The main findings were that the concentration–extraction assay detected H5 HPAIV RNA with a higher frequency, extended the temporal detection window, and revealed subgroup‐dependent differences in detection that were not apparent from conventional virus isolation alone. Phylogenetic and genotyping analyses further provided a seasonal context for these surveillance findings, showing a shift in the circulating H5 HPAIV genotype after January 2025. These findings indicate that environmental RNA detection can provide earlier and more continuous warning of HPAIV activity in wild‐bird habitats where infection pressure may affect nearby poultry operations.</p><p>The higher detection rate of the concentration–extraction assay increased both the number of positive samples and the number of positive sampling weeks (Table <xref rid="tbl-0001" ref-type="table">1</xref>, Figure <xref rid="fig-0003" ref-type="fig">3</xref>). It also filled temporal gaps when virus isolation was negative and extended the final detection date by approximately 2 weeks. These findings indicate that HPAIV genetic material remained detectable late in the overwintering season and that environmental RNA detection may provide a longer surveillance window than virus isolation alone. Because the two crane roost sites in the Izumi Plain are artificially flooded paddies maintained for cranes, and the water was drained during the first week of March, these results also suggest that HPAIVs may still have remained detectable in surrounding aquatic environments used by waterfowl even after water was removed from the managed roosts.</p><p>Another important finding was that the difference in detection performance between the two assays appeared to depend on viral subgroup. The concentration–extraction assay detected significantly more G2d‐subgroup‐positive samples than the conventional virus isolation assay (Figure <xref rid="fig-0005" ref-type="fig">5</xref>). Conversely, this result suggests that the conventional virus isolation assay may have underestimated the prevalence of G2d‐subgroup viruses. One plausible explanation is that this bias may arise during the initial concentration step of the conventional assay, in which viruses in water samples are adsorbed onto CRBCs before inoculation into embryonated eggs. Influenza viruses are known to differ in their ability to agglutinate CRBCs, and this phenotype may be altered by single or multiple amino acid changes in HA [<xref rid="bib-0041" ref-type="bibr">41</xref>]. In addition, H5 viruses of different lineages have been reported to exhibit distinguishable receptor‐binding properties, raising the possibility that amino acid differences between the G2c and G2d subgroups may affect the binding to CRBCs [<xref rid="bib-0042" ref-type="bibr">42</xref>, <xref rid="bib-0043" ref-type="bibr">43</xref>]. These observations are consistent with the hypothesis that subgroup‐dependent differences in H5 detection may, at least in part, reflect variation in the CRBC adsorption efficiency. However, this hypothesis warrants direct experimental validation. Further studies comparing hemagglutination and recovery efficiencies between representative G2c and G2d viruses will be necessary to clarify the mechanism underlying this bias.</p><p>The sample‐level comparison showed that weekly aggregate counts alone could obscure mismatches in subgroup detection between the two assays. The asymmetric pattern, in which several samples were assigned to G2c by virus isolation but to G2d by direct molecular detection, whereas the reverse pattern was not observed, suggests that the two assays may have captured different components of mixed viral populations in environmental water. In paired‐positive samples, H5 HA sequences obtained by the two assays were identical in some cases but were not always phylogenetically identical. In addition, sequences detected by the concentration–extraction assay tended to be positioned more basally than the corresponding viruses isolated by conventional virus isolation.</p><p>The absence of a significant difference in G2c detection frequency should therefore not be interpreted as evidence that the two assays detected identical G2c viral populations because the subgroup‐specific statistical analysis evaluated only paired positivity, not sequence identity. The concentration–extraction assay directly amplified viral RNA from environmental water, whereas conventional virus isolation involved CRBC adsorption and propagation in embryonated chicken eggs. This process may selectively recover infectious variants capable of efficient egg replication. Previous work has shown that AIV propagation in embryonated chicken eggs can be accompanied by mutations in the viral genome [<xref rid="bib-0044" ref-type="bibr">44</xref>]. Although egg‐associated sequence changes were not directly evaluated in the present study, such changes, together with selective amplification during virus isolation, may explain why G2c sequences obtained by conventional virus isolation were phylogenetically distinct from those detected directly from water samples.</p><p>The concentration–extraction assay also offers practical advantages. Conventional virus isolation requires handling infectious virus and therefore requires stricter biosafety management in Japan [<xref rid="bib-0045" ref-type="bibr">45</xref>, <xref rid="bib-0046" ref-type="bibr">46</xref>]. In contrast, the concentration–extraction assay is based on viral gene detection using extracted nucleic acids and does not require propagation of viable HPAIVs, making it a comparatively safer option for routine surveillance. It also reduced the interval from sample collection to sequence‐based pathogenicity confirmation from approximately 6 to 4 days by bypassing egg‐based virus propagation (Figure <xref rid="fig-0002" ref-type="fig">2</xref>). This shorter turnaround time may support more timely risk assessment and biosecurity responses in the Izumi Plain, where poultry farms are located near overwintering habitats used by cranes, ducks, and other migratory waterbirds.</p><p>However, the concentration–extraction assay also had limitations. Eight samples were positive only by conventional isolation, including four from sampling point B (Figure <xref rid="fig-0003" ref-type="fig">3</xref>), where the water was frequently turbid and contained sand and mud. This suggests that high levels of suspended material may compromise the detection sensitivity. Molecular detection from environmental water can be inhibited by matrix components such as dissolved organic matter and turbidity, including humic‐ and fulvic‐like substances [<xref rid="bib-0047" ref-type="bibr">47</xref>, <xref rid="bib-0048" ref-type="bibr">48</xref>]. Coconcentrated PCR inhibitors may therefore have contributed to false‐negative results in highly turbid samples [<xref rid="bib-0049" ref-type="bibr">49</xref>]. Prefiltration, inhibitor‐removal, or nucleic‐acid dilution steps may improve performance in such matrices [<xref rid="bib-0050" ref-type="bibr">50</xref>]. Further optimization of these steps may improve the reliability of this assay for routine surveillance in turbid wetland or roost‐water environments.</p><p>Although the present study demonstrated improved detection of H5 HPAIV RNA using the concentration–extraction assay, the recovery efficiency of viral RNA or viral particles during the QuickConc concentration step was not directly evaluated. We did not assess whether residual viral RNA or viral particles remained in the wastewater after glass‐fiber capture. Therefore, the theoretical original‐water‐volume equivalents should be interpreted with caution because they assume complete recovery during concentration and extraction. Future studies should directly evaluate the recovery efficiency of this workflow for crane roost water samples.</p><p>The phylogenetic and genotyping analyses provided additional context for interpreting the surveillance results. HPAIV detections in both crane roost water and wild birds increased again after the beginning of 2025, and this late‐season increase was mainly associated with subgroup G2c and genotype H5N1‐VI. Because this genotype had not been detected earlier in the season, these findings suggest that the late‐season positives detected by the concentration–extraction assay reflected a seasonal shift in circulating viruses rather than the emergence of a local reassortant. Thus, molecular detection, when interpreted together with virus isolation and phylogenetic analysis, can improve the temporal resolution of environmental surveillance.</p><p>Conventional virus isolation nevertheless remains essential because it directly demonstrates infectious virus and provides isolates for full‐genome sequencing and genotype‐based analyses. By contrast, the concentration–extraction assay detects viral RNA, which may derive from infectious virus, residual genomes, or degraded particles, and therefore cannot alone confirm viable virus in environmental water. In this study, combining RNA detection with virus isolation and phylogenetic analysis improved temporal resolution and showed that late‐season positives reflected a shift toward subgroup G2c and genotype H5N1‐VI. These findings support an integrated environmental surveillance framework in which concentration–extraction‐based gene detection provides rapid screening for HPAIV activity in wild‐bird habitats at wildlife–poultry interfaces, while virus isolation remains essential for confirming the infectious virus and enabling genomic characterization.</p></sec><sec id="sec-0018"><title>Author Contributions</title><p>
+<bold>Mana Esaki</bold>: writing – original draft, Visualization, methodology, investigation, formal analysis, data curation. <bold>Kosuke Okuya</bold>: writing – review and editing, validation. <bold>Kaori Tokorozaki, Yuko Haraguchi, Soichiro Tashima, and Masanobu Hori</bold>: resources. <bold>Yoshinori Ando:</bold> resources, methodology. <bold>Makoto Ozawa</bold>: writing – review and editing, validation, supervision, conceptualization.</p></sec><sec id="sec-0020"><title>Funding</title><p>This work was supported by the contracted research activity for crane conservation with the City of Izumi, Japan. This research was commissioned by the Kagoshima Crane Conservancy.</p></sec><sec sec-type="COI-statement" id="sec-0021"><title>Conflicts of Interest</title><p>Yoshinori Ando is affiliated with AdvanSentinel Inc., which manufactures the QuickConc and COPMAN systems used in this study. The other authors declare that they have no competing interests.</p></sec><sec id="sec-0024"><title>Supporting Information</title><p>Additional supporting information can be found online in the Supporting Information section.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="link-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting Information</bold> Figure A1: Overall maximum‐likelihood phylogenetic tree of the H5 HA genes. Symbols indicate the origin of sequences as follows: isolates from crane roost water by the conventional virus isolation assay are shown as red circles; sequences detected from crane roost water by the concentration–extraction assay are shown as blue circles. The maximum likelihood method with 1000 bootstrap replicates was used, and nodes with bootstrap values exceeding 10% are displayed. The scale bar represents the number of nucleotide substitutions per site. Figure A2: Phylogenetic trees of N1 NA, PB2, PB1, PA, NP, M, and NS genes. Phylogenetic trees of N1 NA (a), PB2 (b), PB1 (c), PA (d), NP (e), M (f), and NS (g) gene segments were constructed. Symbols indicate the origin of sequences as follows: HPAIV isolates from crane roost water by the conventional virus isolation assay are shown as red circles; isolates from Japan and South Korea during the 2024/25 season are shown as green circles; and isolates from the Izumi Plain in previous seasons are shown as yellow squares. The maximum likelihood method with 1000 bootstrap replicates was used, and nodes with bootstrap values exceeding 10% are displayed. The scale bar represents the number of nucleotide substitutions per site. Figure A3: Expanded phylogenetic views of paired H5 HA sequences from the same water samples. Expanded views of the H5 HA phylogeny are shown for paired‐positive water samples analyzed by both the concentration–extraction assay and conventional virus isolation. Subfigures (a–i) correspond to the G2c subgroup and subfigures (j–q) to the G2d subgroup. In each subfigure, the paired sequences obtained from the same sample are highlighted in yellow. Symbols indicate the origin of sequences as follows: isolates from crane roost water by the conventional virus isolation assay are shown as red circles; sequences detected from crane roost water by the concentration–extraction assay are shown as blue circles. The scale bar represents the number of nucleotide substitutions per site. Table A2: Paired H5 HA subgroup detection outcomes by sampling point and sampling date in crane roost water samples tested by the concentration–extraction assay and conventional virus isolation.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="TBED-2026-2667314-s001.zip" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="sec-0019"><title>Acknowledgments</title><p>We thank the Ministry of Agriculture, Forestry and Fisheries, the Ministry of the Environment, the Prefecture of Kagoshima, and the City of Izumi for their kind cooperation.</p></ack><sec sec-type="data-availability" id="sec-0023"><title>Data Availability Statement</title><p>The nucleotide sequences generated in this study have been deposited in the Global Initiative on Sharing Avian Influenza Data (GISAID) database and are available under the accession numbers listed in Appendix Tables <xref rid="tbl-0002" ref-type="table">A1</xref> and <xref rid="sec-0024" ref-type="sec">A2</xref>. Other data supporting the findings of this study are included in the article and its Appendix material.</p></sec><ref-list><ref id="bib-0001"><label>1</label><mixed-citation publication-type="journal" id="cit-0001">
+<string-name name-style="western">
+<surname>Keawcharoen</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Van Riel</surname>
+<given-names>D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Van Amerongen</surname>
+<given-names>G.</given-names>
+</string-name>, et al.<article-title>Wild Ducks as Long-Distance Vectors of Highly Pathogenic Avian Influenza Virus (H5N1)</article-title>, <source>Emerging Infectious Diseases</source>. (<year>2008</year>) <volume>14</volume>, no. 4, <fpage>600</fpage>–<lpage>607</lpage>, <pub-id pub-id-type="doi">10.3201/eid1404.071016</pub-id>.<pub-id pub-id-type="pmcid">PMC2570914</pub-id><pub-id pub-id-type="pmid">18394278</pub-id></mixed-citation></ref><ref id="bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cit-0002">
+<string-name name-style="western">
+<surname>van den Brand</surname>
+<given-names>J. M. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Verhagen</surname>
+<given-names>J. H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Veldhuis Kroeze</surname>
+<given-names>E. J. B.</given-names>
+</string-name>, et al.<article-title>Wild Ducks Excrete Highly Pathogenic Avian Influenza Virus H5N8 (2014–2015) Without Clinical or Pathological Evidence of Disease Article</article-title>, <source>Emerging Microbes &amp; Infections</source>. (<year>2018</year>) <volume>7</volume>, no. 1, <fpage>1</fpage>–<lpage>10</lpage>, <pub-id pub-id-type="doi">10.1038/s41426-018-0070-9</pub-id>.<pub-id pub-id-type="pmcid">PMC5906613</pub-id><pub-id pub-id-type="pmid">29670093</pub-id></mixed-citation></ref><ref id="bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cit-0003">
+<string-name name-style="western">
+<surname>Yamaji</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Saad</surname>
+<given-names>M. D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Davis</surname>
+<given-names>C. T.</given-names>
+</string-name>, et al.<article-title>Pandemic Potential of Highly Pathogenic Avian Influenza Clade 2.3.4.4 A(H5) Viruses</article-title>, <source>Reviews in Medical Virology</source>. (<year>2020</year>) <volume>30</volume>, no. 3, <fpage>1</fpage>–<lpage>16</lpage>, <pub-id pub-id-type="doi">10.1002/rmv.2099</pub-id>.<pub-id pub-id-type="pmcid">PMC9285678</pub-id><pub-id pub-id-type="pmid">32135031</pub-id></mixed-citation></ref><ref id="bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cit-0004">
+<string-name name-style="western">
+<surname>Bertran</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Pantin-jackwood</surname>
+<given-names>M. J.</given-names>
+</string-name>, et al.<article-title>Pathobiology of Clade 2.3.4.4 H5Nx High-Pathogenicity Avian Influenza Virus Infections in Minor Gallinaceous Poultry Supports Early Backyard Flock Introductions in the Western United States in 2014–2015</article-title>, <source>Journal of Virology</source>. (<year>2017</year>) <volume>91</volume>, no. 21, <pub-id pub-id-type="doi">10.1128/JVI.00960-17</pub-id>.<pub-id pub-id-type="pmcid">PMC5640860</pub-id><pub-id pub-id-type="pmid">28794040</pub-id></mixed-citation></ref><ref id="bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cit-0005">
+<string-name name-style="western">
+<surname>Graziosi</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lupini</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Catelli</surname>
+<given-names>E.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Carnaccini</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Highly Pathogenic Avian Influenza (HPAI) H5 Clade 2.3.4.4b Virus Infection in Birds and Mammals</article-title>, <source>Animals</source>. (<year>2024</year>) <volume>14</volume>, no. 9, <pub-id pub-id-type="doi">10.3390/ani14091372</pub-id>, <elocation-id>1372</elocation-id>.<pub-id pub-id-type="pmcid">PMC11083745</pub-id><pub-id pub-id-type="pmid">38731377</pub-id></mixed-citation></ref><ref id="bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cit-0006">
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>J. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jeong</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>D. W.</given-names>
+</string-name>, et al.<article-title>Genomic Epidemiology of Highly Pathogenic Avian Influenza A (H5N1) Virus in Wild Birds in South Korea During 2021–2022: Changes in Viral Epidemic Patterns</article-title>, <source>Virus Evolution</source>. (<year>2024</year>) <volume>10</volume>, no. 1, <pub-id pub-id-type="doi">10.1093/ve/veae014</pub-id>.<pub-id pub-id-type="pmcid">PMC10919474</pub-id><pub-id pub-id-type="pmid">38455682</pub-id></mixed-citation></ref><ref id="bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cit-0007">
+<string-name name-style="western">
+<surname>Fusaro</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zecchin</surname>
+<given-names>B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Giussani</surname>
+<given-names>E.</given-names>
+</string-name>, et al.<article-title>High Pathogenic Avian Influenza A(H5) Viruses of Clade 2.3.4.4b in Europe—Why Trends of Virus Evolution Are More Difficult to Predict</article-title>, <source>Virus Evolution</source>. (<year>2024</year>) <volume>10</volume>, no. 1, <pub-id pub-id-type="doi">10.1093/ve/veae027</pub-id>.<pub-id pub-id-type="pmcid">PMC11065109</pub-id><pub-id pub-id-type="pmid">38699215</pub-id></mixed-citation></ref><ref id="bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cit-0008">
+<string-name name-style="western">
+<surname>Olsen</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Munster</surname>
+<given-names>V. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wallensten</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Waldenström</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Osterhaus</surname>
+<given-names>A. D. M. E.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Fouchier</surname>
+<given-names>R. A. M.</given-names>
+</string-name>, <article-title>Global Patterns of Influenza A Virus in Wild Birds</article-title>, <source>Science</source>. (<year>2006</year>) <volume>312</volume>, no. 5772, <fpage>384</fpage>–<lpage>388</lpage>, <pub-id pub-id-type="doi">10.1126/science.1122438</pub-id>.<pub-id pub-id-type="pmid">16627734</pub-id></mixed-citation></ref><ref id="bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cit-0009">
+<string-name name-style="western">
+<surname>Takemae</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tsunekuni</surname>
+<given-names>R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Sharshov</surname>
+<given-names>K.</given-names>
+</string-name>, et al.<article-title>Five Distinct Reassortants of H5N6 Highly Pathogenic Avian Influenza A Viruses Affected Japan During the Winter of 2016–2017</article-title>, <source>Virology</source>. (<year>2017</year>) <volume>512</volume>, <fpage>8</fpage>–<lpage>20</lpage>, <pub-id pub-id-type="doi">10.1016/j.virol.2017.08.035</pub-id>.<pub-id pub-id-type="pmid">28892736</pub-id></mixed-citation></ref><ref id="bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cit-0010">
+<string-name name-style="western">
+<surname>Sakuma</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Uchida</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kajita</surname>
+<given-names>M.</given-names>
+</string-name>, et al.<article-title>First Outbreak of an h5n8 Highly Pathogenic Avian Influenza Virus on a Chicken Farm in Japan in 2020</article-title>, <source>Viruses</source>. (<year>2021</year>) <volume>13</volume>, no. 3, <pub-id pub-id-type="doi">10.3390/v13030489</pub-id>, <elocation-id>489</elocation-id>.<pub-id pub-id-type="pmcid">PMC8001370</pub-id><pub-id pub-id-type="pmid">33809529</pub-id></mixed-citation></ref><ref id="bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cit-0011">
+<string-name name-style="western">
+<surname>Isoda</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hew</surname>
+<given-names>L. Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Nishikawa</surname>
+<given-names>K.</given-names>
+</string-name>, et al.<article-title>Genetic Diversity of Highly Pathogenic Avian Influenza Viruses Isolated in Hokkaido, Japan, During Winter 2024–2025</article-title>, <source>Pathogens</source>. (<year>2025</year>) <volume>14</volume>, no. 9, <pub-id pub-id-type="doi">10.3390/pathogens14090951</pub-id>.<pub-id pub-id-type="pmcid">PMC12472925</pub-id><pub-id pub-id-type="pmid">41011850</pub-id></mixed-citation></ref><ref id="bib-0012"><label>12</label><mixed-citation publication-type="book" id="cit-0012">
+<string-name name-style="western">
+<surname>BirdLife International</surname>
+</string-name>, <source>Antigone vipio. The IUCN Red List of Threatened Species. 2018</source>, <year>2018</year>, <volume>8235</volume>, <publisher-name>BirdLife International</publisher-name>.</mixed-citation></ref><ref id="bib-0013"><label>13</label><mixed-citation publication-type="book" id="cit-0013">
+<string-name name-style="western">
+<surname>BirdLife International</surname>
+</string-name>, <source>Grus monacha. The IUCN Red List of Threatened Species 2016</source>, <year>2016</year>, <volume>8235</volume>, <publisher-name>BirdLife International</publisher-name>.</mixed-citation></ref><ref id="bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cit-0014">
+<string-name name-style="western">
+<surname>Okuya</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kawabata</surname>
+<given-names>T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Nagano</surname>
+<given-names>K.</given-names>
+</string-name>, et al.<article-title>Isolation and Characterization of Influenza A Viruses From Environmental Water at an Overwintering Site of Migratory Birds in Japan</article-title>, <source>Archives of Virology</source>. (<year>2015</year>) <volume>160</volume>, no. 12, <fpage>3037</fpage>–<lpage>3052</lpage>, <pub-id pub-id-type="doi">10.1007/s00705-015-2610-0</pub-id>.<pub-id pub-id-type="pmid">26392284</pub-id></mixed-citation></ref><ref id="bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cit-0015">
+<string-name name-style="western">
+<surname>Esaki</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Okuya</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tokorozaki</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Haraguchi</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ito</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ozawa</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Surveillance of Avian Influenza Viruses in the Izumi Plain Reveals the Role of Wild Ducks in the Introduction of H5N1 HPAIVs During the 2023/24 Winter Season</article-title>, <source>Comparative Immunology, Microbiology and Infectious Diseases</source>. (<year>2025</year>) <volume>123</volume>, no. May, <pub-id pub-id-type="doi">10.1016/j.cimid.2025.102389</pub-id>, <elocation-id>102389</elocation-id>.<pub-id pub-id-type="pmid">40782548</pub-id></mixed-citation></ref><ref id="bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cit-0016">
+<string-name name-style="western">
+<surname>Hoye</surname>
+<given-names>B. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Munster</surname>
+<given-names>V. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nishiura</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Klaassen</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Fouchier</surname>
+<given-names>R. A. M.</given-names>
+</string-name>, <article-title>Surveillance of Wild Birds for Avian Influenza Virus</article-title>, <source>Emerging Infectious Diseases</source>. (<year>2010</year>) <volume>16</volume>, no. 12, <fpage>1827</fpage>–<lpage>1834</lpage>, <pub-id pub-id-type="doi">10.3201/eid1612.100589</pub-id>.<pub-id pub-id-type="pmcid">PMC3294547</pub-id><pub-id pub-id-type="pmid">21122209</pub-id></mixed-citation></ref><ref id="bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cit-0017">
+<string-name name-style="western">
+<surname>Machalaba</surname>
+<given-names>C. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Elwood</surname>
+<given-names>S. E.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Forcella</surname>
+<given-names>S.</given-names>
+</string-name>, et al.<article-title>Global Avian Influenza Surveillance in Wild Birds: A Strategy to Capture Viral Diversity</article-title>, <source>Emerging Infectious Diseases</source>. (<year>2015</year>) <volume>21</volume>, no. 4, <pub-id pub-id-type="doi">10.3201/eid2104.141415</pub-id>.<pub-id pub-id-type="pmcid">PMC4378471</pub-id><pub-id pub-id-type="pmid">25811221</pub-id></mixed-citation></ref><ref id="bib-0018"><label>18</label><mixed-citation publication-type="book" id="cit-0018">
+<string-name name-style="western">
+<surname>Food and Agriculture Organization of the United Nations (FAO)</surname>
+</string-name>, <source>Wild Birds and Avian Influenza: An Introduction to Applied Field Research and Disease Sampling Techniques</source>, <year>2007</year>, <publisher-name>FAO Animal Production and Health Manual No. 5</publisher-name>.</mixed-citation></ref><ref id="bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cit-0019">
+<string-name name-style="western">
+<surname>Ahrens</surname>
+<given-names>A. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Selinka</surname>
+<given-names>H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wylezich</surname>
+<given-names>C.</given-names>
+</string-name>, et al.<article-title>Investigating Environmental Matrices for Use in Avian Influenza</article-title>, <source>Microbiology Spectrum</source>. (<year>2023</year>) <volume>11</volume>, no. 2, <pub-id pub-id-type="doi">10.1128/spectrum.02664-22</pub-id>.<pub-id pub-id-type="pmcid">PMC10100768</pub-id><pub-id pub-id-type="pmid">36700688</pub-id></mixed-citation></ref><ref id="bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cit-0020">
+<string-name name-style="western">
+<surname>Hood</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Roche</surname>
+<given-names>X.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Brioudes</surname>
+<given-names>A.</given-names>
+</string-name>, et al.<article-title>A Literature Review of the use of Environmental Sampling in the Surveillance of Avian Influenza Viruses</article-title>, <source>Transboundary and Emerging Diseases</source>. (<year>2021</year>) <volume>68</volume>, no. 1, <fpage>110</fpage>–<lpage>126</lpage>, <pub-id pub-id-type="doi">10.1111/tbed.13633</pub-id>.<pub-id pub-id-type="pmcid">PMC8048529</pub-id><pub-id pub-id-type="pmid">32652790</pub-id></mixed-citation></ref><ref id="bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cit-0021">
+<string-name name-style="western">
+<surname>Khalil</surname>
+<given-names>A. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kojima</surname>
+<given-names>I.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Fukunaga</surname>
+<given-names>W.</given-names>
+</string-name>, et al.<article-title>Improved Method for Avian Influenza Virus Isolation From Environmental Water Samples</article-title>, <source>Transboundary and Emerging Diseases</source>. (<year>2022</year>) <volume>69</volume>, no. 5, <fpage>e2889</fpage>–<lpage>e2897</lpage>, <pub-id pub-id-type="doi">10.1111/tbed.14639</pub-id>.<pub-id pub-id-type="pmid">35737749</pub-id></mixed-citation></ref><ref id="bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cit-0022">
+<string-name name-style="western">
+<surname>Hubbard</surname>
+<given-names>L. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Givens</surname>
+<given-names>C. E.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Stelzer</surname>
+<given-names>E. A.</given-names>
+</string-name>, et al.<article-title>Environmental Surveillance and Detection of Infectious Highly Pathogenic Avian Influenza Virus in Iowa Wetlands</article-title>, <source>Environmental Science &amp; Technology Letters</source>. (<year>2023</year>) <volume>10</volume>, no. 12, <fpage>1181</fpage>–<lpage>1187</lpage>, <pub-id pub-id-type="doi">10.1021/acs.estlett.3c00668</pub-id>.<pub-id pub-id-type="pmcid">PMC10720465</pub-id><pub-id pub-id-type="pmid">38106530</pub-id></mixed-citation></ref><ref id="bib-0023"><label>23</label><mixed-citation publication-type="journal" id="cit-0023">
+<string-name name-style="western">
+<surname>Gouthro</surname>
+<given-names>M. T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hayes</surname>
+<given-names>E. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Prest</surname>
+<given-names>T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Gagnon</surname>
+<given-names>G. A.</given-names>
+</string-name>, <article-title>Detection of Avian Influenza Virus in Surface Waters Using Passive Samplers</article-title>, <source>npj Viruses</source>. (<year>2025</year>) <volume>3</volume>, no. 1, <fpage>1</fpage>–<lpage>7</lpage>, <pub-id pub-id-type="doi">10.1038/s44298-025-00141-w</pub-id>.<pub-id pub-id-type="pmcid">PMC12271343</pub-id><pub-id pub-id-type="pmid">40676192</pub-id></mixed-citation></ref><ref id="bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cit-0024">
+<string-name name-style="western">
+<surname>Kuroita</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Iwamoto</surname>
+<given-names>R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Minamoto</surname>
+<given-names>T.</given-names>
+</string-name>, <article-title>QuickConc: A Rapid, Efficient, and Power-Free eDNA Concentration Method With Cationic-Assisted Capture</article-title>, <source>Ecology and Evolution</source>. (<year>2025</year>) <volume>15</volume>, no. 10, <pub-id pub-id-type="doi">10.1002/ece3.72269</pub-id>.<pub-id pub-id-type="pmcid">PMC12508262</pub-id><pub-id pub-id-type="pmid">41080482</pub-id></mixed-citation></ref><ref id="bib-0025"><label>25</label><mixed-citation publication-type="journal" id="cit-0025">
+<string-name name-style="western">
+<surname>Adachi Katayama</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hayase</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ando</surname>
+<given-names>Y.</given-names>
+</string-name>, et al.<article-title>COPMAN: A Novel High-Throughput and Highly Sensitive Method to Detect Viral Nucleic Acids including SARS-CoV-2 RNA in Wastewater</article-title>, <source>Science of the Total Environment</source>. (<year>2023</year>) <volume>856</volume>, no. Pt 1, <pub-id pub-id-type="doi">10.1016/j.scitotenv.2022.158966</pub-id>, <elocation-id>158966</elocation-id>.<pub-id pub-id-type="pmcid">PMC9502438</pub-id><pub-id pub-id-type="pmid">36162583</pub-id></mixed-citation></ref><ref id="bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cit-0026">
+<string-name name-style="western">
+<surname>Katayama</surname>
+<given-names>Y. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hayase</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Iwamoto</surname>
+<given-names>R.</given-names>
+</string-name>, et al.<article-title>Simultaneous Extraction and Detection of DNA and RNA From Viruses, Prokaryotes, and Eukaryotes in Wastewater Using a Modified COPMAN</article-title>, <source>Science of The Total Environment</source>. (<year>2024</year>) <volume>907</volume>, <pub-id pub-id-type="doi">10.1016/j.scitotenv.2023.167866</pub-id>, <elocation-id>167866</elocation-id>.<pub-id pub-id-type="pmid">37863234</pub-id></mixed-citation></ref><ref id="bib-0027"><label>27</label><mixed-citation publication-type="journal" id="cit-0027">
+<string-name name-style="western">
+<surname>Okuya</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khalil</surname>
+<given-names>A. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Esaki</surname>
+<given-names>M.</given-names>
+</string-name>, et al.<article-title>Newly Emerged Genotypes of Highly Pathogenic H5N8 Avian Influenza Viruses in Kagoshima Prefecture, Japan During Winter 2020/21</article-title>, <source>Journal of General Virology</source>. (<year>2023</year>) <volume>104</volume>, no. 6, <fpage>1</fpage>–<lpage>14</lpage>, <pub-id pub-id-type="doi">10.1099/jgv.0.001870</pub-id>.<pub-id pub-id-type="pmid">37351928</pub-id></mixed-citation></ref><ref id="bib-0028"><label>28</label><mixed-citation publication-type="journal" id="cit-0028">
+<string-name name-style="western">
+<surname>Esaki</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Okuya</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tokorozaki</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Haraguchi</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hasegawa</surname>
+<given-names>T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ozawa</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Highly Pathogenic Avian Influenza A(H5N1) Outbreak in Endangered Cranes, Izumi Plain, Japan, 2022–23</article-title>, <source>Emerging Infectious Diseases</source>. (<year>2025</year>) <volume>31</volume>, no. 5, <fpage>937</fpage>–<lpage>947</lpage>, <pub-id pub-id-type="doi">10.3201/eid3105.241410</pub-id>.<pub-id pub-id-type="pmcid">PMC12044252</pub-id><pub-id pub-id-type="pmid">40305301</pub-id></mixed-citation></ref><ref id="bib-0029"><label>29</label><mixed-citation publication-type="miscellaneous" id="cit-0029">
+<string-name name-style="western">
+<surname>World Organisation for Animal Health</surname>
+</string-name>, <article-title>Avian Influenza (Including Infection With High Pathogenicity Avian Influenza Viruses) [Internet]. Manual of Diagnostic Tests and Vaccines for Terrestrial Animals</article-title>, <year>2021</year>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.woah.org/fileadmin/Home/eng/Health_standards/tahm/3.03.04_AI.pdf" ext-link-type="uri">https://www.woah.org/fileadmin/Home/eng/Health_standards/tahm/3.03.04_AI.pdf</ext-link>, [cited 2026 Jul 3].</mixed-citation></ref><ref id="bib-0030"><label>30</label><mixed-citation publication-type="journal" id="cit-0030">
+<string-name name-style="western">
+<surname>Nakagawa</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Okuya</surname>
+<given-names>K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kawabata</surname>
+<given-names>T.</given-names>
+</string-name>, et al.<article-title>Genetic Characterization of Low-Pathogenic Avian Influenza Viruses Isolated on the Izumi Plain in Japan: Possible Association of Dynamic Movements of Wild Birds With AIV Evolution</article-title>, <source>Archives of Virology</source>. (<year>2018</year>) <volume>163</volume>, no. 4, <fpage>911</fpage>–<lpage>923</lpage>, <pub-id pub-id-type="doi">10.1007/s00705-017-3698-1</pub-id>.<pub-id pub-id-type="pmid">29299682</pub-id></mixed-citation></ref><ref id="bib-0031"><label>31</label><mixed-citation publication-type="journal" id="cit-0031">
+<string-name name-style="western">
+<surname>Heine</surname>
+<given-names>H. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Foord</surname>
+<given-names>A. J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J.</given-names>
+</string-name>, et al.<article-title>Detection of Highly Pathogenic Zoonotic Influenza Virus H5N6 by Reverse-Transcriptase Quantitative Polymerase Chain Reaction</article-title>, <source>Virology Journal</source>. (<year>2015</year>) <volume>12</volume>, no. 1, <fpage>10</fpage>–<lpage>13</lpage>, <pub-id pub-id-type="doi">10.1186/s12985-015-0250-3</pub-id>.<pub-id pub-id-type="pmcid">PMC4328077</pub-id><pub-id pub-id-type="pmid">25889293</pub-id></mixed-citation></ref><ref id="bib-0032"><label>32</label><mixed-citation publication-type="journal" id="cit-0032">
+<string-name name-style="western">
+<surname>Tsukamoto</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ashizawa</surname>
+<given-names>H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Nakanishi</surname>
+<given-names>K.</given-names>
+</string-name>, et al.<article-title>Subtyping of Avian Influenza Viruses H1 to H15 on the Basis of Hemagglutinin Genes by PCR Assay and Molecular Determination of Pathogenic Potential</article-title>, <source>Journal of Clinical Microbiology</source>. (<year>2008</year>) <volume>46</volume>, no. 9, <fpage>3048</fpage>–<lpage>3055</lpage>, <pub-id pub-id-type="doi">10.1128/JCM.02386-07</pub-id>.<pub-id pub-id-type="pmcid">PMC2546769</pub-id><pub-id pub-id-type="pmid">18596143</pub-id></mixed-citation></ref><ref id="bib-0033"><label>33</label><mixed-citation publication-type="journal" id="cit-0033">
+<string-name name-style="western">
+<surname>Tsukamoto</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ashizawa</surname>
+<given-names>T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Nakanishi</surname>
+<given-names>K.</given-names>
+</string-name>, et al.<article-title>Use of Reverse Transcriptase PCR to Subtype N1 to N9 Neuraminidase Genes of Avian Influenza Viruses</article-title>, <source>Journal of Clinical Microbiology</source>. (<year>2009</year>) <volume>47</volume>, no. 7, <fpage>2301</fpage>–<lpage>2303</lpage>, <pub-id pub-id-type="doi">10.1128/JCM.02366-08</pub-id>.<pub-id pub-id-type="pmcid">PMC2708491</pub-id><pub-id pub-id-type="pmid">19403772</pub-id></mixed-citation></ref><ref id="bib-0034"><label>34</label><mixed-citation publication-type="journal" id="cit-0034">
+<string-name name-style="western">
+<surname>Hoffmann</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Stech</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Guan</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Webster</surname>
+<given-names>R. G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Perez</surname>
+<given-names>D. R.</given-names>
+</string-name>, <article-title>Universal Primer Set for the Full-Length Amplification of All Influenza A Viruses</article-title>, <source>Archives of Virology</source>. (<year>2001</year>) <volume>146</volume>, no. 12, <fpage>2275</fpage>–<lpage>2289</lpage>, <pub-id pub-id-type="doi">10.1007/s007050170002</pub-id>.<pub-id pub-id-type="pmid">11811679</pub-id></mixed-citation></ref><ref id="bib-0035"><label>35</label><mixed-citation publication-type="journal" id="cit-0035">
+<string-name name-style="western">
+<surname>Khalil</surname>
+<given-names>A. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hatai</surname>
+<given-names>H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Fujimoto</surname>
+<given-names>Y.</given-names>
+</string-name>, et al.<article-title>A Lethal Case of Natural Infection With the H5N8 Highly Pathogenic Avian Influenza Virus of Clade 2.3.4.4 in a Mandarin Duck</article-title>, <source>Zoonotic Diseases</source>. (<year>2022</year>) <volume>2</volume>, no. 1, <fpage>32</fpage>–<lpage>36</lpage>, <pub-id pub-id-type="doi">10.3390/zoonoticdis2010004</pub-id>.</mixed-citation></ref><ref id="bib-0036"><label>36</label><mixed-citation publication-type="journal" id="cit-0036">
+<string-name name-style="western">
+<surname>Thompson</surname>
+<given-names>J. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Higgins</surname>
+<given-names>D. G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Gibson</surname>
+<given-names>T. J.</given-names>
+</string-name>, <article-title>CLUSTAL W: Improving the Sensitivity of Progressive Multiple Sequence Alignment Through Sequence Weighting, Position-Specific Gap Penalties and Weight Matrix Choice</article-title>, <source>Nucleic Acids Research</source>. (<year>1994</year>) <volume>22</volume>, no. 22, <fpage>4673</fpage>–<lpage>4680</lpage>, <pub-id pub-id-type="doi">10.1093/nar/22.22.4673</pub-id>.<pub-id pub-id-type="pmcid">PMC308517</pub-id><pub-id pub-id-type="pmid">7984417</pub-id></mixed-citation></ref><ref id="bib-0037"><label>37</label><mixed-citation publication-type="journal" id="cit-0037">
+<string-name name-style="western">
+<surname>Kumar</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Stecher</surname>
+<given-names>G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Tamura</surname>
+<given-names>K.</given-names>
+</string-name>, <article-title>MEGA7: Molecular Evolutionary Genetics Analysis Version 7.0 for Bigger Datasets</article-title>, <source>Molecular Biology and Evolution</source>. (<year>2016</year>) <volume>33</volume>, no. 7, <fpage>1870</fpage>–<lpage>1874</lpage>, <pub-id pub-id-type="doi">10.1093/molbev/msw054</pub-id>.<pub-id pub-id-type="pmcid">PMC8210823</pub-id><pub-id pub-id-type="pmid">27004904</pub-id></mixed-citation></ref><ref id="bib-0038"><label>38</label><mixed-citation publication-type="journal" id="cit-0038">
+<string-name name-style="western">
+<surname>Takadate</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mine</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Tsunekuni</surname>
+<given-names>R.</given-names>
+</string-name>, et al.<article-title>Genetic Diversity of H5N1 and H5N2 High Pathogenicity Avian Influenza Viruses Isolated From Poultry in Japan During the Winter of 2022–2023</article-title>, <source>Virus Research</source>. (<year>2024</year>) <volume>347</volume>, <pub-id pub-id-type="doi">10.1016/j.virusres.2024.199425</pub-id>, <elocation-id>199425</elocation-id>.<pub-id pub-id-type="pmcid">PMC11250885</pub-id><pub-id pub-id-type="pmid">38906223</pub-id></mixed-citation></ref><ref id="bib-0039"><label>39</label><mixed-citation publication-type="journal" id="cit-0039">
+<string-name name-style="western">
+<surname>Nabeshima</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Takadate</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Soda</surname>
+<given-names>K.</given-names>
+</string-name>, et al.<article-title>Detection of H5N1 High Pathogenicity Avian Influenza Viruses in Four Raptors and Two Geese in Japan in the Fall of 2022</article-title>, <source>Viruses</source>. (<year>2023</year>) <volume>15</volume>, no. 9, <pub-id pub-id-type="doi">10.3390/v15091865</pub-id>, <elocation-id>1865</elocation-id>.<pub-id pub-id-type="pmcid">PMC10537537</pub-id><pub-id pub-id-type="pmid">37766272</pub-id></mixed-citation></ref><ref id="bib-0040"><label>40</label><mixed-citation publication-type="journal" id="cit-0040">
+<string-name name-style="western">
+<surname>Kanda</surname>
+<given-names>Y.</given-names>
+</string-name>, <article-title>Investigation of the Freely Available Easy-to-use Software “EZR” for Medical Statistics</article-title>, <source>Bone Marrow Transplantation</source>. (<year>2013</year>) <volume>48</volume>, no. 3, <fpage>452</fpage>–<lpage>458</lpage>, <pub-id pub-id-type="doi">10.1038/bmt.2012.244</pub-id>.<pub-id pub-id-type="pmcid">PMC3590441</pub-id><pub-id pub-id-type="pmid">23208313</pub-id></mixed-citation></ref><ref id="bib-0041"><label>41</label><mixed-citation publication-type="journal" id="cit-0041">
+<string-name name-style="western">
+<surname>Morishita</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nobusawa</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nakajima</surname>
+<given-names>K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Nakajima</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Studies on the Molecular Basis for Loss of the Ability of Recent Influenza A (H1N1) Virus Strains to Agglutinate Chicken Erythrocytes</article-title>, <source>Journal of General Virology</source>. (<year>1996</year>) <volume>77</volume>, no. 10, <fpage>2499</fpage>–<lpage>2506</lpage>, <pub-id pub-id-type="doi">10.1099/0022-1317-77-10-2499</pub-id>.<pub-id pub-id-type="pmid">8887483</pub-id></mixed-citation></ref><ref id="bib-0042"><label>42</label><mixed-citation publication-type="journal" id="cit-0042">
+<string-name name-style="western">
+<surname>Matrosovich</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kawaoka</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Webster</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>The Surface Glycoproteins of H5 Influenza Viruses Isolated From Humans, Chickens, and Wild Aquatic Birds Have Distinguishable Properties</article-title>, <source>Journal of Virology</source>. (<year>1999</year>) <volume>73</volume>, no. 2, <fpage>1146</fpage>–<lpage>1155</lpage>, <pub-id pub-id-type="doi">10.1128/JVI.73.2.1146-1155.1999</pub-id>.<pub-id pub-id-type="pmcid">PMC103935</pub-id><pub-id pub-id-type="pmid">9882316</pub-id></mixed-citation></ref><ref id="bib-0043"><label>43</label><mixed-citation publication-type="journal" id="cit-0043">
+<string-name name-style="western">
+<surname>Gambaryan</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tuzikov</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pazynina</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bovin</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Balish</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Klimov</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Evolution of the Receptor Binding Phenotype of Influenza A (H5) Viruses</article-title>, <source>Virology</source>. (<year>2006</year>) <volume>344</volume>, no. 2, <fpage>432</fpage>–<lpage>438</lpage>, <pub-id pub-id-type="doi">10.1016/j.virol.2005.08.035</pub-id>.<pub-id pub-id-type="pmid">16226289</pub-id></mixed-citation></ref><ref id="bib-0044"><label>44</label><mixed-citation publication-type="journal" id="cit-0044">
+<string-name name-style="western">
+<surname>Kato</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kojima</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fukunaga</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Masatani</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kuwahara</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ozawa</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Impact of the Embryonated Chicken Egg Isolation Process Used for Avian Influenza Viruses on Subsequent Characterization of Viral Hemagglutinin Gene</article-title>, <source>SF Vet Hospital: Veterinarian in San Francisco, CA</source>. (<year>2020</year>) <volume>1</volume>, no. 1, <elocation-id>1001</elocation-id>.</mixed-citation></ref><ref id="bib-0045"><label>45</label><mixed-citation publication-type="miscellaneous" id="cit-0045">
+<article-title>Japan Institute for Health Security. Risk Assessment and Response to Human Cases of Highly Pathogenic Avian Influenza Virus A (H5N1) [Internet]</article-title>, <year>2025</year>, [cited 2026 Apr 23]. Available from: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://id-info.jihs.go.jp/risk-assessment/avian-influenza-a-h5n1/20230413/260406_JIHS_H5N1_RA.pdf" ext-link-type="uri">https://id-info.jihs.go.jp/risk-assessment/avian-influenza-a-h5n1/20230413/260406_JIHS_H5N1_RA.pdf</ext-link>.</mixed-citation></ref><ref id="bib-0046"><label>46</label><mixed-citation publication-type="miscellaneous" id="cit-0046">
+<string-name name-style="western">
+<surname>Ministry of Agriculture F and F</surname>
+</string-name>, <article-title>Specific Domestic Animal Infectious Disease Control Guideline for Highly Pathogenic Avian Influenza and Low Pathogenic Avian Influenza [Internet]</article-title>, <year>2015</year>, [cited 2026 Apr 23]. Available from: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.maff.go.jp/j/syouan/douei/katiku_yobo/attach/pdf/byokanshishin-11.pdf" ext-link-type="uri">https://www.maff.go.jp/j/syouan/douei/katiku_yobo/attach/pdf/byokanshishin-11.pdf</ext-link>.</mixed-citation></ref><ref id="bib-0047"><label>47</label><mixed-citation publication-type="journal" id="cit-0047">
+<string-name name-style="western">
+<surname>Gentry-Shields</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cory</surname>
+<given-names>R. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Stewart</surname>
+<given-names>J. R.</given-names>
+</string-name>, <article-title>Determination of Specific Types and Relative Levels of QPCR Inhibitors in Environmental Water Samples Using Excitation-Emission Matrix Spectroscopy and PARAFAC</article-title>, <source>Water Research</source>. (<year>2013</year>) <volume>47</volume>, no. 10, <fpage>3467</fpage>–<lpage>3476</lpage>, <pub-id pub-id-type="doi">10.1016/j.watres.2013.03.049</pub-id>.<pub-id pub-id-type="pmid">23601829</pub-id></mixed-citation></ref><ref id="bib-0048"><label>48</label><mixed-citation publication-type="journal" id="cit-0048">
+<string-name name-style="western">
+<surname>Holmes</surname>
+<given-names>A. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Baerwald</surname>
+<given-names>M. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rodzen</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Schreier</surname>
+<given-names>B. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mahardja</surname>
+<given-names>B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Finger</surname>
+<given-names>A. J.</given-names>
+</string-name>, <article-title>Evaluating Environmental DNA Detection of a Rare Fish in Turbid Water Using Field and Experimental Approaches</article-title>, <source>PeerJ</source>. (<year>2024</year>) <volume>11</volume>, <pub-id pub-id-type="doi">10.7717/peerj.16453</pub-id>.<pub-id pub-id-type="pmcid">PMC10768661</pub-id><pub-id pub-id-type="pmid">38188170</pub-id></mixed-citation></ref><ref id="bib-0049"><label>49</label><mixed-citation publication-type="journal" id="cit-0049">
+<string-name name-style="western">
+<surname>Takasaki</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Aihara</surname>
+<given-names>H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Imanaka</surname>
+<given-names>T.</given-names>
+</string-name>, et al.<article-title>Water Pre-Filtration Methods to Improve Environmental DNA Detection by Real-Time PCR and Metabarcoding</article-title>, <source>PLoS ONE</source>. (<year>2021</year>) <volume>16</volume>, no. 5, <pub-id pub-id-type="doi">10.1371/journal.pone.0250162</pub-id>.<pub-id pub-id-type="pmcid">PMC8104373</pub-id><pub-id pub-id-type="pmid">33961651</pub-id></mixed-citation></ref><ref id="bib-0050"><label>50</label><mixed-citation publication-type="journal" id="cit-0050">
+<string-name name-style="western">
+<surname>Linzner</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bartel</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Schumacher</surname>
+<given-names>V.</given-names>
+</string-name>, et al.<article-title>Effective Inhibitor Removal From Wastewater Samples Increases Sensitivity of RT-dPCR and Sequencing Analyses and Enhances the Stability of Wastewater-Based Surveillance</article-title>, <source>Microorganisms</source>. (<year>2024</year>) <volume>12</volume>, no. 12, <pub-id pub-id-type="doi">10.3390/microorganisms12122475</pub-id>, <elocation-id>2475</elocation-id>.<pub-id pub-id-type="pmcid">PMC11728302</pub-id><pub-id pub-id-type="pmid">39770678</pub-id></mixed-citation></ref></ref-list><app-group><app id="app-0001" content-type="appendix"><sec id="sec-0025"><title>Appendix A</title><table-wrap position="anchor" id="tbl-0002" content-type="Table" orientation="portrait"><label>Table A1</label><caption><p>Genetic clades of viral gene segments from H5N1 HPAIVs isolated in this study.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th rowspan="2" align="left" colspan="1">Collection date</th><th rowspan="2" align="center" colspan="1">Isolate</th><th rowspan="2" align="center" colspan="1">GISAID accession number</th><th colspan="8" align="center" rowspan="1">Genetic clade of the following gene segment</th><th rowspan="2" align="center" colspan="1">Genotype<sup>a</sup>
+</th></tr><tr><th align="center" rowspan="1" colspan="1">HA</th><th align="center" rowspan="1" colspan="1">NA</th><th align="center" rowspan="1" colspan="1">PB2</th><th align="center" rowspan="1" colspan="1">PB1</th><th align="center" rowspan="1" colspan="1">PA</th><th align="center" rowspan="1" colspan="1">NP</th><th align="center" rowspan="1" colspan="1">M</th><th align="center" rowspan="1" colspan="1">NS</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">November 4, 2024</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24B1/2024(H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19534182</td><td align="center" rowspan="1" colspan="1">G2d</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">H5N1‐I</td></tr><tr><td align="left" rowspan="1" colspan="1">November 4, 2024</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24C1/2024(H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19534183</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐II</td></tr><tr><td align="left" rowspan="1" colspan="1">November 4, 2024</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24D1/2024(H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19534184</td><td align="center" rowspan="1" colspan="1">G2d</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">H5N1‐I</td></tr><tr><td align="left" rowspan="1" colspan="1">November 4, 2024</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24G1/2024(H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19534185</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐II</td></tr><tr><td align="left" rowspan="1" colspan="1">November 4, 2024</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐B2/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19624044</td><td align="center" rowspan="1" colspan="1">G2d</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">H5N1‐I</td></tr><tr><td align="left" rowspan="1" colspan="1">November 4, 2024</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐B3/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19624045</td><td align="center" rowspan="1" colspan="1">G2d</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">H5N1‐I</td></tr><tr><td align="left" rowspan="1" colspan="1">November 4, 2024</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐B4/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19624046</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐III</td></tr><tr><td align="left" rowspan="1" colspan="1">November 4, 2024</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐D2/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19624050</td><td align="center" rowspan="1" colspan="1">G2d</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">H5N1‐I</td></tr><tr><td align="left" rowspan="1" colspan="1">November 4, 2024</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐D3/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19624051</td><td align="center" rowspan="1" colspan="1">G2d</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">H5N1‐I</td></tr><tr><td align="left" rowspan="1" colspan="1">November 4, 2024</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐D4/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19624052</td><td align="center" rowspan="1" colspan="1">G2d</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">H5N1‐I</td></tr><tr><td align="left" rowspan="1" colspan="1">November 4, 2024</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐G2/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19700404</td><td align="center" rowspan="1" colspan="1">G2d</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">H5N1‐I</td></tr><tr><td align="left" rowspan="1" colspan="1">November 4, 2024</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐G3/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19624053</td><td align="center" rowspan="1" colspan="1">G2d</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">H5N1‐I</td></tr><tr><td align="left" rowspan="1" colspan="1">November 4, 2024</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐G4/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19624054</td><td align="center" rowspan="1" colspan="1">G2d</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">H5N1‐I</td></tr><tr><td align="left" rowspan="1" colspan="1">November 11, 2024</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐B5/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19624047</td><td align="center" rowspan="1" colspan="1">G2d</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">H5N1‐I</td></tr><tr><td align="left" rowspan="1" colspan="1">November 11, 2024</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐B7/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19624344</td><td align="center" rowspan="1" colspan="1">G2d</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">H5N1‐I</td></tr><tr><td align="left" rowspan="1" colspan="1">November 11, 2024</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐C2/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19624345</td><td align="center" rowspan="1" colspan="1">G2d</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">H5N1‐I</td></tr><tr><td align="left" rowspan="1" colspan="1">November 11, 2024</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐C3/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_20051056</td><td align="center" rowspan="1" colspan="1">G2d</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">H5N1‐I</td></tr><tr><td align="left" rowspan="1" colspan="1">November 11, 2024</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐G5/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19645354</td><td align="center" rowspan="1" colspan="1">G2d</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">H5N1‐I</td></tr><tr><td align="left" rowspan="1" colspan="1">November 11, 2024</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐J1/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19645356</td><td align="center" rowspan="1" colspan="1">G2d</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">H5N1‐I</td></tr><tr><td align="left" rowspan="1" colspan="1">November 11, 2024</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐J3/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19645358</td><td align="center" rowspan="1" colspan="1">G2d</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">H5N1‐IV</td></tr><tr><td align="left" rowspan="1" colspan="1">November 11, 2024</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐J4/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19645351</td><td align="center" rowspan="1" colspan="1">G2d</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">H5N1‐I</td></tr><tr><td align="left" rowspan="1" colspan="1">November 18, 2024</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐G6/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19645350</td><td align="center" rowspan="1" colspan="1">G2d</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">I</td><td align="center" rowspan="1" colspan="1">H5N1‐I</td></tr><tr><td align="left" rowspan="1" colspan="1">January 13, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐B36/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19776382</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 13, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐C12/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19769506</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 13, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐C13/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19776464</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 13, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐C14/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19776383</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 13, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐D14/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19776384</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 13, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐D15/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19776385</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 13, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐D16/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19776386</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 13, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐D17/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19776387</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 13, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐E6/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19776388</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 13, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐G16/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19776389</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 13, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐G17/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19776390</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 13, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐G18/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19776391</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 13, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐H14/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19776392</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 13, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐H16/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19776393</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 13, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐I2/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19776394</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 13, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐I3/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19776456</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 13, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐I4/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19776458</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 13, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐I5/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19776459</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 13, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐J6/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19776460</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 20, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐B37/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19767065</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 20, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐B38/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19767066</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 20, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐C15/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_20051054</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 20, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐C16/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19767068</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 20, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐E7/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19863355</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 20, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐E8/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19863356</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 20, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐E9/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19863357</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 20, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐G19/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19772329</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 20, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐G21/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19772330</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 20, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐G22/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19772331</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 20, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐I6/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19772328</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">January 27, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐B41/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19767067</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">February 10, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐J9/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19866251</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr><tr><td align="left" rowspan="1" colspan="1">February 10, 2025</td><td align="center" rowspan="1" colspan="1">A/environment/Kagoshima/KU‐24‐J11/2024 (H5N1)</td><td align="center" rowspan="1" colspan="1">EPI_ISL_19866253</td><td align="center" rowspan="1" colspan="1">G2c</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">III</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">II</td><td align="center" rowspan="1" colspan="1">H5N1‐V</td></tr></tbody></table><table-wrap-foot><fn id="tbed2667314-note-0003"><p>
+<sup>a</sup>Genotypes were defined by the combination of clade assignments across all eight gene segments and numbered chronologically.</p></fn></table-wrap-foot></table-wrap></sec></app></app-group></back></article>

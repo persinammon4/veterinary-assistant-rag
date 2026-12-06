@@ -1,0 +1,564 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vms371309" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Med Sci</journal-id><journal-id journal-id-type="iso-abbrev">Vet Med Sci</journal-id><journal-id journal-id-type="pmc-domain-id">3144</journal-id><journal-id journal-id-type="pmc-domain">vetmedsci</journal-id><journal-id journal-id-type="nlm-id">101678837</journal-id><journal-id journal-id-type="publisher-id">VMS3</journal-id><journal-title-group><journal-title>Veterinary Medicine and Science</journal-title></journal-title-group><issn pub-type="epub">2053-1095</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13731731</article-id><article-id pub-id-type="pmcid-ver">PMC13731731.1</article-id><article-id pub-id-type="pmcaid">13731731</article-id><article-id pub-id-type="pmcaiid">13731731</article-id><article-id pub-id-type="pmid">42977713</article-id><article-id pub-id-type="doi">10.1002/vms3.71309</article-id><article-id pub-id-type="publisher-id">VMS371309</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject><subj-group subj-group-type="heading"><subject>Poultry</subject></subj-group></subj-group></article-categories><title-group><article-title>Phylogenetic Analysis of the Most Common Chicken Coccidia, <italic toggle="yes">Eimeria acervulina</italic>, Isolated From Commercial Poultry Farms in Bangladesh</article-title></title-group><contrib-group><contrib id="vms371309-cr-0001" contrib-type="author"><name name-style="western"><surname>Karmakar</surname><given-names initials="BC">Bimal Chandra</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0007-0124-4866</contrib-id><xref rid="vms371309-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms371309-cr-0002" contrib-type="author"><name name-style="western"><surname>Shohana</surname><given-names initials="NN">Nusrat Nowrin</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8130-8570</contrib-id><xref rid="vms371309-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms371309-cr-0003" contrib-type="author" corresp="yes"><name name-style="western"><surname>Sarker</surname><given-names initials="S">Subir</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2685-8377</contrib-id><xref rid="vms371309-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>subir.sarker@jcu.edu.au</email></address></contrib><contrib id="vms371309-cr-0004" contrib-type="author"><name name-style="western"><surname>Dey</surname><given-names initials="AR">Anita Rani</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-5462-7982</contrib-id><xref rid="vms371309-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms371309-cr-0005" contrib-type="author"><name name-style="western"><surname>Anisuzzaman</surname></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7350-3093</contrib-id><xref rid="vms371309-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms371309-cr-0006" contrib-type="author"><name name-style="western"><surname>Rony</surname><given-names initials="SA">Sharmin Aqter</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2754-0571</contrib-id><xref rid="vms371309-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms371309-cr-0007" contrib-type="author"><name name-style="western"><surname>Parvin</surname><given-names initials="S">Shanaz</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9913-7327</contrib-id><xref rid="vms371309-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="vms371309-cr-0008" contrib-type="author"><name name-style="western"><surname>Debnath</surname><given-names initials="SK">Saykat Kumar</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0008-2185-4378</contrib-id><xref rid="vms371309-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms371309-cr-0009" contrib-type="author"><name name-style="western"><surname>Akter</surname><given-names initials="S">Shirin</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6319-0636</contrib-id><xref rid="vms371309-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms371309-cr-0010" contrib-type="author" corresp="yes"><name name-style="western"><surname>Alam</surname><given-names initials="MZ">Mohammad Zahangir</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8040-2103</contrib-id><xref rid="vms371309-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>mzalam@bau.edu.bd</email></address></contrib></contrib-group><aff id="vms371309-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Parasitology</named-content>
+<named-content content-type="organisation-division">Faculty of Veterinary Science</named-content>
+<institution>Bangladesh Agricultural University</institution>
+<city>Mymensingh</city>
+<country country="BD">Bangladesh</country>
+</aff><aff id="vms371309-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Biomedical Sciences and Molecular Biology</named-content>
+<named-content content-type="organisation-division">College of Medicine and Dentistry</named-content>
+<institution>James Cook University</institution>
+<city>Townsville</city>
+<named-content content-type="country-part">Queensland</named-content>
+<country country="AU">Australia</country>
+</aff><aff id="vms371309-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Para‐Clinical Courses, Faculty of Veterinary and Animal Sciences</named-content>
+<institution>Gono Bishwabidyalay Savar</institution>
+<city>Dhaka</city>
+<country country="BD">Bangladesh</country>
+</aff><pub-date pub-type="epub"><day>03</day><month>11</month><year>2026</year></pub-date><pub-date pub-type="collection"><month>11</month><year>2026</year></pub-date><volume>12</volume><issue seq="570">6</issue><issue-id pub-id-type="pmc-issue-id">522433</issue-id><issue-id pub-id-type="doi">10.1002/vms3.v12.6</issue-id><elocation-id>e71309</elocation-id><history><date date-type="rev-recd"><day>04</day><month>10</month><year>2026</year></date><date date-type="received"><day>25</day><month>4</month><year>2026</year></date><date date-type="accepted"><day>24</day><month>10</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>03</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>05</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-27 17:05:08.437"><day>27</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Medicine and Science</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VMS3-12-e71309.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VMS3-12-e71309.pdf"/><abstract><title>ABSTRACT</title><sec id="vms371309-sec-0010"><title>Background</title><p>
+<italic toggle="yes">Eimeria acervulina</italic> is the predominant species of coccidia infecting chickens worldwide, leading to significant production losses. The study explores molecular detection and phylogenetic relationships of <italic toggle="yes">E. acervulina</italic> in poultry farms of Bangladesh.</p></sec><sec id="vms371309-sec-0020"><title>Methods</title><p>A total of 206 microscopically positive faecal samples were processed for PCR amplification. Oocysts were isolated using flotation techniques following microscopic examination. After recovering the genomic DNA, PCR amplification was performed using species‐specific primers focusing on the internal transcribed spacer‐1 (ITS‐1) region. A subset of 36 <italic toggle="yes">E. acervulina</italic>‐positive samples was randomly sequenced and analysed for genetic diversity and phylogenetic relationships.</p></sec><sec id="vms371309-sec-0030"><title>Results</title><p>A total of 198 (96.11%) <italic toggle="yes">E. acervulina</italic> samples with a specific 321‐bp amplicon were detected. Sequence analysis identified 15 distinct genotypes and seven single‐nucleotide substitutions, indicating intra‐species genetic variation. Nucleotide diversity (0.00717) and genotype diversity (0.911) suggested a genetically diverse population with closely related variants. The studied genotypes of <italic toggle="yes">E. acervulina</italic> formed a cluster with the previously identified reference sequence retrieved from GenBank with strong bootstrap support (98%). Similarly, other <italic toggle="yes">Eimeria</italic> species formed distinct clades independent of geographic origin. Among the studied sequences, two major clusters were observed, with no clear regional structuring.</p></sec><sec id="vms371309-sec-0040"><title>Conclusion</title><p>This study provides the first molecular characterization of <italic toggle="yes">E. acervulina</italic> from commercial poultry farms in Bangladesh. The findings reveal measurable genetic diversity of <italic toggle="yes">E. acervulina</italic> circulating in Bangladesh, providing baseline data for epidemiological understanding and control strategies for avian coccidiosis.</p></sec></abstract><abstract id="vms371309-abs-0001" abstract-type="graphical"><p>The ITS‐1 PCR assay detected 96.11% <italic toggle="yes">E. acervulina</italic> in coccidia‐positive faecal samples from commercial poultry farms. The sequence analysis revealed 15 genotypes and seven single‐nucleotide substitutions, indicating significant genetic diversity. This is the first report of molecular characterization of <italic toggle="yes">E. acervulina</italic> in Bangladesh. 
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VMS3-12-e71309-g001.webp"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vms371309-kwd-0001">Bangladesh</kwd><kwd id="vms371309-kwd-0002">chicken coccidia</kwd><kwd id="vms371309-kwd-0003"><italic toggle="yes">E. acervulina</italic></kwd><kwd id="vms371309-kwd-0004">ITS‐1</kwd><kwd id="vms371309-kwd-0005">phylogenetic analysis</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>BAS‐USDA</institution></institution-wrap>
+</funding-source></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>BAS‐USDA: 5th Phase</institution></institution-wrap>
+</funding-source><award-id>LS‐06</award-id></award-group></funding-group><counts><fig-count count="4"/><table-count count="3"/><page-count count="8"/><word-count count="5224"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>November 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:03.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="vms371309-sec-0050"><label>1</label><title>Introduction</title><p>The poultry industry stands as one of the most progressive agricultural fields globally and plays a critical role in food security and nutrition. Demand for poultry products is predicted to continue rising during the coming days (Mottet and Tempio <xref rid="vms371309-bib-0026" ref-type="bibr">2017</xref>). However, productivity is constrained by various infectious agents, including those caused by protozoan parasites. Among protozoa, <italic toggle="yes">Eimeria</italic> species are responsible for a commercially important disease, coccidiosis, where <italic toggle="yes">Eimeria acervulina</italic>, <italic toggle="yes">Eimeria tenella</italic>, <italic toggle="yes">Eimeria necatrix</italic>, <italic toggle="yes">Eimeria maxima</italic>, <italic toggle="yes">Eimeria brunetti</italic>, <italic toggle="yes">Eimeria mitis</italic> and <italic toggle="yes">Eimeria praecox</italic> are commonly reported and infect specific regions of the gastrointestinal tract (Soulsby <xref rid="vms371309-bib-0033" ref-type="bibr">1982</xref>). For instance, <italic toggle="yes">E. acervulina</italic> primarily localizes in the upper gastrointestinal tract, specifically the duodenum and the proximal jejunum (Campos et al. <xref rid="vms371309-bib-0008" ref-type="bibr">2024</xref>). Infection involves repeated invasion and destruction of entero‐epithelial cells, resulting in intestinal inflammation and, in severe cases, haemorrhage. In commercial production systems, contaminated feed, water or litter serves as a rapid route of disease transmission (Conway and McKenzie <xref rid="vms371309-bib-0009" ref-type="bibr">2007</xref>). The higher prevalence of <italic toggle="yes">E. acervulina</italic> in the litter sample of commercial poultry farms in Bangladesh was reported (Alam et al. <xref rid="vms371309-bib-0001" ref-type="bibr">2020</xref>). It causes malabsorptive coccidiosis, a disease characterized by mucoid enteritis, where inflammation occurs in the intestinal tract and accumulation of mucus may lead to weight loss (Blake and Tomley <xref rid="vms371309-bib-0007" ref-type="bibr">2014</xref>). <italic toggle="yes">Eimeria</italic> lesions can predispose chickens to <italic toggle="yes">Clostridium perfringens</italic> infection, resulting in mortality from necrotic enteritis (Moore <xref rid="vms371309-bib-0025" ref-type="bibr">2016</xref>). Consequently, coccidiosis imposes a substantial economic burden, with global losses estimated at approximately US$14 billion annually, including impacts in Bangladesh (Blake et al. <xref rid="vms371309-bib-0006" ref-type="bibr">2020</xref>; Rony et al. <xref rid="vms371309-bib-0029" ref-type="bibr">2021</xref>). Coccidiosis is widely reported in poultry farms across America, Europe and Asia (Fornace et al. <xref rid="vms371309-bib-0011" ref-type="bibr">2013</xref>). In Bangladesh, multiple studies using conventional and molecular methods have identified several <italic toggle="yes">Eimeria</italic> species (Karim and Begum <xref rid="vms371309-bib-0017" ref-type="bibr">1994</xref>; Karim and Trees <xref rid="vms371309-bib-0018" ref-type="bibr">1990</xref>), showing bird‐level prevalence of 22%–34.48% (Alam et al. <xref rid="vms371309-bib-0001" ref-type="bibr">2020</xref>, <xref rid="vms371309-bib-0002" ref-type="bibr">2021</xref>). Given its high prevalence and its use as a model organism for homologous and heterologous vaccine studies (Tang et al. <xref rid="vms371309-bib-0036" ref-type="bibr">2018</xref>), precise identification and genetic lineage‐related characterization are essential.</p><p>Traditional diagnostic methods, including oocyst morphology, sporulation time and lesion scoring, are limited by morphological overlap among species and require considerable expertise, increasing the risk of misidentification (Long and Joyner <xref rid="vms371309-bib-0022" ref-type="bibr">1984</xref>). Molecular approaches targeting internal transcribed spacer‐1 (ITS‐1) (Schnitzler et al. <xref rid="vms371309-bib-0031" ref-type="bibr">1999</xref>), ITS‐2 (Lien et al. <xref rid="vms371309-bib-0021" ref-type="bibr">2007</xref>) and the 5.8S rRNA gene (Molloy et al. <xref rid="vms371309-bib-0024" ref-type="bibr">1998</xref>) provide reliable tools for species identification. As genetic diversity influences epidemiological trends, pathogenicity and control outcomes, phylogenetic analysis of <italic toggle="yes">E. acervulina</italic> is important for improving diagnostics and informing control strategies. Although substantial research has focused on <italic toggle="yes">E. tenella</italic> due to its pathogenicity and economic importance (Blake et al. <xref rid="vms371309-bib-0005" ref-type="bibr">2015</xref>; Võ et al. <xref rid="vms371309-bib-0037" ref-type="bibr">2021</xref>; Alam et al. <xref rid="vms371309-bib-0003" ref-type="bibr">2022</xref>), <italic toggle="yes">E. acervulina</italic> has received comparatively minor attention. This is notable given its widespread occurrence and role in subclinical infections that reduce production efficiency. Therefore, this research focused on investigating the genetic diversity of <italic toggle="yes">E. acervulina</italic> isolates from Bangladesh using the ITS‐1 gene region.</p></sec><sec id="vms371309-sec-0060"><label>2</label><title>Materials and Methods</title><sec id="vms371309-sec-0070"><label>2.1</label><title>Study Area and Poultry Farm Selection</title><p>A total of 350 fresh faecal samples were collected from seven major poultry‐producing regions of Bangladesh, such as Mymensingh, Cumilla, Barishal, Gazipur, Rangpur, Joypurhat and Sylhet. The sample size was calculated through the equation given by Thrusfield (<xref rid="vms371309-bib-0039" ref-type="bibr">1995</xref>). According to this formula, sample size (<italic toggle="yes">n</italic>) = <italic toggle="yes">Z</italic>
+<sup>2</sup>[P(1 − P)]/d<sup>2</sup>. Here, <italic toggle="yes">n</italic> = sample size and <italic toggle="yes">Z</italic> = the standard normal deviate for the desired confidence level. For a standard 95% confidence interval, <italic toggle="yes">Z</italic> = 1.96. <italic toggle="yes">P</italic> = expected prevalence: 65% (<italic toggle="yes">P</italic> = 0.65), d = absolute precision: 5% = 0.05. So, <italic toggle="yes">n</italic> = 349.44 ≈ 350. Due to the low probability of <italic toggle="yes">Eimeria</italic> infection in birds below 15 days of age (Adhikari et al. <xref rid="vms371309-bib-0040" ref-type="bibr">2008</xref>; Iqbal and Begum <xref rid="vms371309-bib-0041" ref-type="bibr">2010</xref>), 15‐ to 60‐day‐old Sonali and Broiler farms, reared on floor‐rearing system, were purposively selected for sample collection.</p></sec><sec id="vms371309-sec-0080"><label>2.2</label><title>Sample Collection and Oocyst Isolation</title><p>About 100 g of fresh faecal material was obtained from each farm. Samples positive for <italic toggle="yes">Eimeria</italic> oocysts upon microscopic examination were processed for isolation according to the procedure of Alam et al. (<xref rid="vms371309-bib-0001" ref-type="bibr">2020</xref>). Oocysts were concentrated using a flotation technique with saturated sodium chloride solution (specific gravity 1.18–1.20). Sporulation was induced by incubating oocysts in 2.5% potassium dichromate at 28°C for 24–48 h, followed by subsequent pellet formation through repeated centrifugation and removal of the supernatant. Among the microscopically positive samples, 206 samples were processed for molecular study. In this case, a minor modified McMaster technique (Soulsby <xref rid="vms371309-bib-0033" ref-type="bibr">1982</xref>) was used to determine the number of oocysts per gram of faeces. Here, one gram of faeces contains ≥ 50 oocysts of any species of <italic toggle="yes">Eimeria;</italic> the poultry farm was considered for coccidia‐positive; otherwise, negative (Alemayehu et al. <xref rid="vms371309-bib-0042" ref-type="bibr">2013</xref>). In our study, 10 oocysts in a McMaster chamber (≥ 500 OPG) were processed for molecular analysis.</p></sec><sec id="vms371309-sec-0090"><label>2.3</label><title>Genomic DNA Extraction</title><p>Diluted oocyst samples were subjected to repeated centrifugation followed by resuspension in water to clean them (Alam et al. <xref rid="vms371309-bib-0003" ref-type="bibr">2022</xref>). Then, the samples were allowed to undergo repeated freezing, thawing and sonication using a specialized tissue homogenizer to crush the oocysts. Finally, genomic DNA was extracted according to the manufacturer's protocol using the QIAamp stool DNA isolation kit (Qiagen, Germany). Eventually, the extracted DNA samples were kept at –20°C until further processing.</p></sec><sec id="vms371309-sec-0100"><label>2.4</label><title>PCR Amplification and Sequencing of the ITS‐1 Gene</title><p>Species‐specific identification of <italic toggle="yes">E. acervulina</italic> was performed using a single PCR assay targeting the ITS‐1 region, as described by Schnitzler et al. (<xref rid="vms371309-bib-0031" ref-type="bibr">1999</xref>). The forward and reverse primers used were EaF (5′‐GGCTTGGATGATGTTTGCTG‐3′) and EaR (5′‐CGAACGCAATAACACACGCT‐3′), respectively. PCR amplification was carried out in a 25 µL reaction mixture containing 2 µL template DNA, 10 pmol of each primer, 3.0 mM MgCl<sub>2</sub>, 2.0 µL 10× PCR buffer, 200 µM of each dNTP and 0.4 U Taq DNA polymerase. The thermal cycling conditions included an initial denaturation at 95°C for 5 min, followed by 35 cycles of 95°C for 30 s, 60°C for 30 s and 72°C for 1 min, with a final extension at 72°C for 10 min. PCR products were visualized on a 2% agarose gels to confirm the expected amplicon size. A subset of 36 positive samples was purified using QIAquick kits (Qiagen) and sequenced on an automated sequencer using forward and reverse primers.</p></sec><sec id="vms371309-sec-0110"><label>2.5</label><title>Phylogenetic and Sequence Analysis</title><p>ITS‐1 sequences were aligned using ClustalW implemented in MEGA software. Besides, nucleotide diversity, genotype diversity and average number of nucleotide differences were calculated using DnaSP v5.1 (Rozas <xref rid="vms371309-bib-0030" ref-type="bibr">2009</xref>). Pairwise sequence identity (%) was determined using BioEdit (Hall <xref rid="vms371309-bib-0012" ref-type="bibr">1999</xref>) through comparison with previously published sequences. Phylogenetic relationships were inferred using the maximum likelihood (ML) method based on the Tamura–Nei model (Tamura et al. <xref rid="vms371309-bib-0034" ref-type="bibr">2013</xref>). Node support was evaluated using 1000 bootstrap replicates, and a 50% cut‐off was applied to generate the consensus tree.</p></sec></sec><sec id="vms371309-sec-0120"><label>3</label><title>Results</title><sec id="vms371309-sec-0130"><label>3.1</label><title>Species Determination and Genotyping of <italic toggle="yes">E. acervulina</italic>
+</title><p>Out of 206 coccidia‐positive faecal specimens obtained from commercial poultry farms across major poultry‐producing regions of Bangladesh, PCR amplification targeting the ITS‐1 region confirmed 198 samples (96.11%) as <italic toggle="yes">E. acervulina</italic> with a single species‐specific amplicon size of 321 bp (Figure <xref rid="vms371309-fig-0001" ref-type="fig">1</xref>). To investigate genetic variation, 36 representative PCR‐positive samples were selected for sequencing. The sequences showed strong homogeneity (99.20%–100%) with previously reported <italic toggle="yes">E. acervulina</italic> sequences through a BLASTn search, confirming accurate species identification.</p><fig position="float" fig-type="FIGURE" id="vms371309-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Agarose gel electrophoresis of the PCR products. Amplification of ∼321 bp ITS‐1 gene for <italic toggle="yes">E. acervulina</italic> represented on a 2% agarose gel; M, 100 bp marker; 1, positive control; 2–7, ITS‐1 gene product from samples; 8, negative control. In lane 7, the faint band indicates a low DNA concentration in the PCR product, likely due to a lower number of oocysts in the sample.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VMS3-12-e71309-g002.webp"/></fig><p>Despite this overall similarity, notable intra‐species variation was observed. Analysis of ITS‐1 sequences identified 15 distinct genotypes among the 36 isolates, indicating substantial genetic heterogeneity. However, these distinct genotypes were not correlated with the samples collected from different age and bird groups. Pairwise sequence identity ranged from 98.38% to 100% when compared both within study isolates and against reference sequences (GenBank accession numbers <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="MN727044.1">MN727044.1</ext-link> and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="FJ449688.1">FJ449688.1</ext-link>). Alignment with the reference sequences (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="MN727044.1">MN727044.1</ext-link> and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PQ282965.1">PQ282965.1</ext-link>) revealed seven single‐nucleotide substitutions at positions 99, 119, 122, 151, 160, 174 and 264. These substitutions included four transversions and three transitions (Table <xref rid="vms371309-tbl-0001" ref-type="table">1</xref>). Population genetic indices further characterized this variation. The nucleotide diversity (π) was relatively low (0.00717), whereas genotype diversity was high (0.911) (Table <xref rid="vms371309-tbl-0002" ref-type="table">2</xref>).</p><table-wrap position="float" id="vms371309-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Nucleotide variations and distribution of 15 genotypes of <italic toggle="yes">E. acervulina</italic> isolates with the reference sequences of <italic toggle="yes">E. acervulina</italic> of ITS‐1 gene.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th rowspan="2" align="left" colspan="1">Genotypes</th><th colspan="7" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Nucleotide positions</th><th align="center" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><th align="center" rowspan="1" colspan="1">99</th><th align="center" rowspan="1" colspan="1">119</th><th align="center" rowspan="1" colspan="1">122</th><th align="center" rowspan="1" colspan="1">151</th><th align="center" rowspan="1" colspan="1">160</th><th align="center" rowspan="1" colspan="1">174</th><th align="center" rowspan="1" colspan="1">264</th><th align="center" rowspan="1" colspan="1">Number of isolates</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="MN727044.1">MN727044.1</ext-link> S. Africa</td><td align="center" rowspan="1" colspan="1">
+<bold>A</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>G</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>C</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>G</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>A</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>G</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>T</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>—</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PQ282965.1">PQ282965.1</ext-link> India</td><td align="center" rowspan="1" colspan="1">
+<bold>A</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>G</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>C</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>G</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>A</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>G</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>T</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>—</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">BDMYMEa3 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235324">PZ235324</ext-link>)</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">T</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">3</td></tr><tr><td align="left" rowspan="1" colspan="1">BDMYMEa5 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235325">PZ235325</ext-link>)</td><td align="center" rowspan="1" colspan="1">G</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">6</td></tr><tr><td align="left" rowspan="1" colspan="1">BDCUMEa8 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235326">PZ235326</ext-link>)</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">T</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">G</td><td align="center" rowspan="1" colspan="1">5</td></tr><tr><td align="left" rowspan="1" colspan="1">BDJOYEa11 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235327">PZ235327</ext-link>)</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">T</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">A</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">4</td></tr><tr><td align="left" rowspan="1" colspan="1">BDMYMEa17 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235328">PZ235328</ext-link>)</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">T</td><td align="center" rowspan="1" colspan="1">T</td><td align="center" rowspan="1" colspan="1">T</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">A</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td align="left" rowspan="1" colspan="1">BDMYMEa18 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235329">PZ235329</ext-link>)</td><td align="center" rowspan="1" colspan="1">G</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">A</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">2</td></tr><tr><td align="left" rowspan="1" colspan="1">BDMYMEa23 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235330">PZ235330</ext-link>)</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">T</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">A</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td align="left" rowspan="1" colspan="1">BDMYMEa25 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235331">PZ235331</ext-link>)</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">7</td></tr><tr><td align="left" rowspan="1" colspan="1">BDGAZEa28 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235332">PZ235332</ext-link>)</td><td align="center" rowspan="1" colspan="1">G</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">G</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td align="left" rowspan="1" colspan="1">BDGAZEa29 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235333">PZ235333</ext-link>)</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">A</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td align="left" rowspan="1" colspan="1">BDRANEa36 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235334">PZ235334</ext-link>)</td><td align="center" rowspan="1" colspan="1">G</td><td align="center" rowspan="1" colspan="1">T</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td align="left" rowspan="1" colspan="1">BDRANEa37 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235335">PZ235335</ext-link>)</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">A</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td align="left" rowspan="1" colspan="1">BDSYLEa45 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235336">PZ235336</ext-link>)</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">A</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td align="left" rowspan="1" colspan="1">BDRANEa49 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235337">PZ235337</ext-link>)</td><td align="center" rowspan="1" colspan="1">G</td><td align="center" rowspan="1" colspan="1">T</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">T</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td align="left" rowspan="1" colspan="1">BDGAZEa57 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235338">PZ235338</ext-link>)</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">T</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">T</td><td align="center" rowspan="1" colspan="1">A</td><td align="center" rowspan="1" colspan="1">.</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td colspan="7" align="left" rowspan="1">Total</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">
+<bold>36</bold>
+</td></tr></tbody></table><table-wrap-foot><fn id="vms371309-tbl1-note-0001"><p>
+<italic toggle="yes">Note</italic>: Dot (.) represents similar position with reference sequences.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><table-wrap position="float" id="vms371309-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Genotype and nucleotide diversity of <italic toggle="yes">E. acervulina</italic> collected from poultry farms of different regions of Bangladesh.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Geographic regions</th><th align="center" rowspan="1" colspan="1">Number of sequences (<italic toggle="yes">N</italic>)</th><th align="center" rowspan="1" colspan="1">Number of genotypes (<italic toggle="yes">n</italic>)</th><th align="center" rowspan="1" colspan="1">Genotype diversity (Gd)</th><th align="center" rowspan="1" colspan="1">Nucleotide diversity (Nd)</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Barishal</td><td align="center" rowspan="1" colspan="1">4</td><td align="center" rowspan="1" colspan="1">3</td><td align="center" rowspan="1" colspan="1">0.833</td><td align="center" rowspan="1" colspan="1">0.00469</td></tr><tr><td align="left" rowspan="1" colspan="1">Cumilla</td><td align="center" rowspan="1" colspan="1">4</td><td align="center" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">0.500</td><td align="center" rowspan="1" colspan="1">0.00313</td></tr><tr><td align="left" rowspan="1" colspan="1">Gazipur</td><td align="center" rowspan="1" colspan="1">6</td><td align="center" rowspan="1" colspan="1">4</td><td align="center" rowspan="1" colspan="1">0.889</td><td align="center" rowspan="1" colspan="1">0.00833</td></tr><tr><td align="left" rowspan="1" colspan="1">Joypurhat</td><td align="center" rowspan="1" colspan="1">4</td><td align="center" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">0.500</td><td align="center" rowspan="1" colspan="1">0.00156</td></tr><tr><td align="left" rowspan="1" colspan="1">Mymensingh</td><td align="center" rowspan="1" colspan="1">8</td><td align="center" rowspan="1" colspan="1">5</td><td align="center" rowspan="1" colspan="1">0.893</td><td align="center" rowspan="1" colspan="1">0.00826</td></tr><tr><td align="left" rowspan="1" colspan="1">Rangpur</td><td align="center" rowspan="1" colspan="1">5</td><td align="center" rowspan="1" colspan="1">5</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">0.00813</td></tr><tr><td align="left" rowspan="1" colspan="1">Sylhet</td><td align="center" rowspan="1" colspan="1">5</td><td align="center" rowspan="1" colspan="1">4</td><td align="center" rowspan="1" colspan="1">0.900</td><td align="center" rowspan="1" colspan="1">0.00563</td></tr><tr><td align="left" rowspan="1" colspan="1">Overall</td><td align="center" rowspan="1" colspan="1">36</td><td align="center" rowspan="1" colspan="1">15</td><td align="center" rowspan="1" colspan="1">0.911</td><td align="center" rowspan="1" colspan="1">0.00717</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms371309-sec-0140"><label>3.2</label><title>Phylogenetic Analysis of <italic toggle="yes">E. acervulina</italic>
+</title><p>Phylogenetic analysis was performed using 51 ITS‐1 sequences (15 study genotypes, 35 reference sequences and one outgroup) representing different <italic toggle="yes">Eimeria</italic> species from various geographic regions. The ML method based on the Tamura–Nei model was used, with <italic toggle="yes">Eimeria bovis</italic> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="MK951685.1">MK951685.1</ext-link>) serving as the outgroup. The study clearly placed all study‐derived sequences (designated with the prefix “BD” and further lebelled with PZ as individual accession number in the parentheses), such as BDMYMEa3 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235324">PZ235324</ext-link>), BDMYMEa5 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235325">PZ235325</ext-link>), BDCUMEa8 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235326">PZ235326</ext-link>), BDJOYEa11 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235327">PZ235327</ext-link>), BDMYMEa17 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235328">PZ235328</ext-link>), BDMYMEa18 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235329">PZ235329</ext-link>), BDMYMEa23 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235330">PZ235330</ext-link>), BDMYMEa25 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235331">PZ235331</ext-link>), BDGAZEa28 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235332">PZ235332</ext-link>), BDGAZEa29 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235333">PZ235333</ext-link>), BDRANEa36 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235334">PZ235334</ext-link>), BDRANEa37 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235335">PZ235335</ext-link>), BDSYLEa45 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235336">PZ235336</ext-link>), BDRANEa49 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235337">PZ235337</ext-link>) and BDGAZEa57 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PZ235338">PZ235338</ext-link>). The resulting phylogenetic tree demonstrated clear separation of <italic toggle="yes">Eimeria</italic> species into distinct clusters, supported by bootstrap values ranging from 73% to 98%. The isolates obtained in this study clustered strongly with previously reported <italic toggle="yes">E. acervulina</italic> sequences, with 82% bootstrap support, confirming their taxonomic identity (Figure <xref rid="vms371309-fig-0002" ref-type="fig">2</xref>).</p><fig position="float" fig-type="FIGURE" id="vms371309-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Maximum likelihood (ML) phylogeny of ITS‐1 gene sequences of <italic toggle="yes">E. acervulina</italic>. The analysis involved 51 nucleotide sequences (15 studied genotype sequences and 36 reference sequences, retrieved from the GenBank database). The percentage of replicate trees in which the associated taxa clustered together in the bootstrap test (1000 replicates) is shown next to the branches. Red bullets indicate studied genotype sequences.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VMS3-12-e71309-g004.webp"/></fig><p>A close evolutionary relationship was observed between <italic toggle="yes">E. acervulina</italic> and <italic toggle="yes">E. praecox</italic>, which formed a sister clade with a bootstrap value of 77%. In contrast, <italic toggle="yes">E. tenella</italic> and <italic toggle="yes">E. necatrix</italic> grouped in a separate clade with strong support (98%), consistent with their recognized biological and pathogenic similarities. Other species, including <italic toggle="yes">E. maxima</italic>, <italic toggle="yes">E. mitis</italic> and <italic toggle="yes">E. brunetti</italic>, generated a separate cluster within the phylogenetic tree. Notably, the clustering pattern did not correspond to geographic origin, as sequences from different continents were intermixed within species‐specific clades. Phylogenetic analysis restricted to the 36 ITS‐1 sequences from Bangladesh revealed two distinct clusters of <italic toggle="yes">E. acervulina</italic> (Figure <xref rid="vms371309-fig-0003" ref-type="fig">3</xref>). These clusters showed no clear association with sampling locations.</p><fig position="float" fig-type="FIGURE" id="vms371309-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Maximum likelihood (ML) phylogeny showing the relationship among 36 <italic toggle="yes">E. acervulina</italic> sequences isolated from poultry farms in different regions of Bangladesh based on ITS‐1 sequences. The percentage of replicate trees in which the associated taxa clustered together in the bootstrap test (1000 replicates) is shown next to the branches.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="VMS3-12-e71309-g003.webp"/></fig></sec></sec><sec id="vms371309-sec-0150"><label>4</label><title>Discussion</title><p>Coccidiosis caused by <italic toggle="yes">Eimeria</italic> spp. remains a critical obstacle to poultry production globally, including in Bangladesh (Ithurbide et al. <xref rid="vms371309-bib-0014" ref-type="bibr">2026</xref>; Alam et al. <xref rid="vms371309-bib-0001" ref-type="bibr">2020</xref>; Jenkins et al. <xref rid="vms371309-bib-0016" ref-type="bibr">2017</xref>). Among the different species, <italic toggle="yes">E. acervulina</italic> is frequently reported as one of the most prevalent species and is primarily associated with subclinical infections that adversely affect production efficiency. The high prevalence observed in this study (96.11%) reinforces its epidemiological significance and suggests widespread distribution across commercial poultry systems in Bangladesh.</p><p>Morphological similarities among <italic toggle="yes">Eimeria</italic> species, together with variation associated with host factors and infection dynamics, can lead to misidentification by conventional microscopic examination (Vrba et al. <xref rid="vms371309-bib-0038" ref-type="bibr">2010</xref>; Samuel Olufemi et al. <xref rid="vms371309-bib-0028" ref-type="bibr">2020</xref>). Moreover, the frequent occurrence of mixed infections under field conditions further complicates accurate species identification (Kumar et al. <xref rid="vms371309-bib-0020" ref-type="bibr">2014</xref>). These limitations highlight the importance of molecular approaches for reliable species‐level detection. In the present study, PCR amplification targeting the ITS‐1 region enabled specific identification of <italic toggle="yes">E. acervulina</italic>. Molecular techniques generally provide greater sensitivity and specificity than conventional diagnostic methods and can facilitate the detection of low‐intensity infections and different parasite developmental stages (Jatau et al. <xref rid="vms371309-bib-0015" ref-type="bibr">2016</xref>). Several ribosomal DNA regions, including ITS‐1, ITS‐2, 18S rDNA and small‐subunit ribosomal RNA, have been widely used for species identification, population genetic studies and phylogenetic analysis of <italic toggle="yes">Eimeria</italic> and other parasitic organisms (Ogedengbe et al. <xref rid="vms371309-bib-0027" ref-type="bibr">2018</xref>; Tan et al. <xref rid="vms371309-bib-0035" ref-type="bibr">2017</xref>; Alam et al. <xref rid="vms371309-bib-0003" ref-type="bibr">2022</xref>). Although DNA extraction and amplification may be affected by the resistant nature of the oocyst wall and the presence of PCR inhibitors (Fernandez et al. <xref rid="vms371309-bib-0010" ref-type="bibr">2003</xref>; Haug et al. <xref rid="vms371309-bib-0013" ref-type="bibr">2007</xref>), the successful amplification obtained in this study indicates that the adopted protocols were effective.</p><p>The ITS‐1 region is particularly useful for <italic toggle="yes">Eimeria</italic> characterization because it contains conserved and variable sequences that facilitate species discrimination while also allowing assessment of intraspecific genetic variation (Alam et al. <xref rid="vms371309-bib-0002" ref-type="bibr">2021</xref>; Kawahara et al. <xref rid="vms371309-bib-0019" ref-type="bibr">2010</xref>; Schnitzler et al. <xref rid="vms371309-bib-0031" ref-type="bibr">1999</xref>). Their multiple‐copy nature, ease of amplification, conserved flanking regions and sufficient sequence variability make them valuable markers for molecular diagnosis and phylogenetic inference, particularly among closely related taxa (Schnitzler et al. <xref rid="vms371309-bib-0031" ref-type="bibr">1999</xref>; Schwarz et al. <xref rid="vms371309-bib-0032" ref-type="bibr">2009</xref>). In the present study, high sequence similarity with reference strains confirmed the identity of <italic toggle="yes">E. acervulina</italic>. However, the detection of 15 genotypes and seven nucleotide substitutions indicates appreciable genetic variation within the studied population. The combination of low nucleotide diversity and relatively high genotype diversity suggests the circulation of multiple closely related variants, potentially resulting from mutation, recombination or selection pressures.</p><p>The relatively high genetic diversity observed among the <italic toggle="yes">E. acervulina</italic> sequences may partly reflect intra‐genomic variation within the ITS‐1 region rather than exclusively representing variation among parasite isolates. The nuclear ribosomal DNA array occurs in multiple copies, and sequence homogenisation among these copies through concerted evolution may be incomplete. Consequently, individual <italic toggle="yes">Eimeria</italic> isolates may contain non‐identical ITS‐1 copies, and direct PCR amplification could recover different ribosomal variants from the same genome. Such intra‐genomic polymorphism may contribute to the detection of multiple genotypes and inflate estimates of genotype and nucleotide diversity. Therefore, the 15 genotypes and seven SNPs identified among the 36 <italic toggle="yes">E. acervulina</italic> sequences may represent a combination of genuine population‐level variation and heterogeneity among ITS‐1 copies within individual parasite genomes. Sequence variation within the ITS‐1 region of chicken‐infecting <italic toggle="yes">Eimeria</italic> species has previously been reported, including differences between field‐derived sequences and corresponding reference sequences in GenBank. However, whether such variation reflects geographical differentiation, variation among isolates or heterogeneity among ribosomal copies remains difficult to determine using ITS‐1 alone (Bhaskaran et al. <xref rid="vms371309-bib-0004" ref-type="bibr">2010</xref>). Studies of <italic toggle="yes">E. tenella</italic> have also identified ITS‐1 SNPs among isolates, although phylogenetic analyses indicated overall low diversity and no consistent geographical pattern (Loo et al. <xref rid="vms371309-bib-0023" ref-type="bibr">2022</xref>). In the present study, the absence of clear geographical structuring among Bangladeshi <italic toggle="yes">E. acervulina</italic> genotypes could therefore reflect both parasite movement among poultry‐producing regions and the limitations associated with interpreting diversity from a multicopy ribosomal marker. Accordingly, the observed ITS‐1 variation should not be interpreted as definitive evidence of distinct circulating populations without validation using independent genetic loci or genome‐wide data.</p><p>Phylogenetic analysis provided further insight into the evolutionary relationships among the <italic toggle="yes">Eimeria</italic> isolates. The distinct separation of different <italic toggle="yes">Eimeria</italic> species and the strong clustering of <italic toggle="yes">E. acervulina</italic> isolates with corresponding reference sequences further support the suitability of ITS‐1 for phylogenetic analysis. The close association between <italic toggle="yes">E. acervulina</italic> and <italic toggle="yes">E. praecox</italic> observed in this study agrees with previous findings (Alam et al. <xref rid="vms371309-bib-0003" ref-type="bibr">2022</xref>), suggesting a close evolutionary relationship between these species. Similarly, the clustering of <italic toggle="yes">E. tenella</italic> and <italic toggle="yes">E. necatrix</italic> is consistent with their recognized biological and pathogenic similarities. Comparable phylogenetic patterns have been reported in previous studies, in which closely related <italic toggle="yes">Eimeria</italic> species clustered together irrespective of their geographic origin. Within Bangladesh, the occurrence of two major <italic toggle="yes">E. acervulina</italic> clusters suggests the presence of at least two circulating genetic populations. The absence of clear geographic structuring indicates that these populations are not restricted to particular regions. This pattern may be associated with a relatively small geographic area of Bangladesh and the widespread use of commercially sourced feed, litter and other farm inputs, which may facilitate the dissemination of genetically related parasite populations between poultry‐producing regions. From a disease‐control perspective, the observed genetic variation may have important implications, because differences among parasite populations could potentially influence virulence, host immune responses and susceptibility to anticoccidial drugs or vaccines. Therefore, continued molecular surveillance of <italic toggle="yes">E. acervulina</italic> populations is important for understanding their population structure and for developing more effective and sustainable strategies for coccidiosis control.</p><sec id="vms371309-sec-0160"><label>4.1</label><title>Study Limitations</title><p>This study has several limitations. First, genetic diversity and phylogenetic analyses were based exclusively on the ITS‐1 region. Although ITS‐1 is useful for molecular identification of <italic toggle="yes">Eimeria</italic> species because of its sequence variability, it is a multicopy ribosomal marker and may contain intra‐genomic variation. Consequently, differences among ITS‐1 sequences may not always represent true genetic differentiation among <italic toggle="yes">E. acervulina</italic> isolates. Reliance on a single locus also means that the resulting phylogeny reflects the evolutionary history of ITS‐1 rather than that of the complete parasite genome. The identification of two phylogenetic clusters should therefore be interpreted cautiously and should not, by itself, be considered conclusive evidence of two genetically discrete <italic toggle="yes">E. acervulina</italic> populations. Second, only 36 PCR‐positive samples were sequenced, although samples were collected from seven major poultry‐producing regions of Bangladesh. This subset may not capture the complete genetic diversity of <italic toggle="yes">E. acervulina</italic> circulating throughout the country. Differences in the number of samples obtained from individual regions, farms, production systems or chicken types may also have influenced genotype frequencies and the apparent absence of geographical structuring. Furthermore, samples originated from commercial broiler and Sonali farms operating under floor‐rearing systems; therefore, the findings may not be fully representative of backyard poultry, layer farms, breeder flocks or other management systems. Future studies should include larger and more geographically balanced sample sets and incorporate independent single‐copy nuclear markers, mitochondrial loci, antigen‐associated genes or whole‐genome sequencing. Analysing multiple molecular markers would help distinguish intra‐genomic ITS‐1 polymorphism from genuine variation among isolates and provide more robust evidence of the population structure and geographical distribution of <italic toggle="yes">E. acervulina</italic> in Bangladesh.</p></sec></sec><sec id="vms371309-sec-0170"><label>5</label><title>Conclusion</title><p>This study provides the first comprehensive molecular characterization and phylogenetic analysis of <italic toggle="yes">E. acervulina</italic> isolates from poultry in Bangladesh using the ITS‐1 gene. A high prevalence of <italic toggle="yes">E. acervulina</italic> confirmed its dominant role in chicken coccidiosis in the studied regions. Phylogenetic analysis demonstrated clear species‐level clustering and revealed the presence of two genetically distinct populations circulating in Bangladesh. These findings highlight the utility of ITS‐1 as a reliable molecular marker for species identification and genetic analysis of <italic toggle="yes">E. acervulina</italic>. Overall, this study establishes a foundation for future investigations employing higher‐resolution approaches, such as multi‐locus sequence typing (MLST) or whole‐genome analysis, to support improved epidemiological monitoring, vaccine development and control strategies for coccidiosis in poultry.</p></sec><sec id="vms371309-sec-0180"><title>Author Contributions</title><p>
+<bold>Bimal Chandra Karmakar</bold>: introduction, methodology, investigation, software, data curation, data analysis, writing – review and editing, writing – original draft, visualization. <bold>Nusrat Nowrin Shohana</bold>: methodology, writing – original draft, writing – review and editing, software. <bold>Subir Sarker</bold>: software, writing – review and editing. <bold>Anita Rani Dey</bold>: writing – review and editing, formal analysis, software, validation, supervision. <bold>Anisuzzaman Anisuzzaman</bold>: validation, formal analysis, supervision, writing – review and editing. <bold>Sharmin Aqter Rony</bold>: methodology, funding acquisition, writing – review and editing. <bold>Shanaz Parvin</bold>: methodology, writing – review and editing. <bold>Saykat Kumar Debnath</bold>: methodology, writing – review and editing. <bold>Shirin Akter</bold>: methodology, writing – review and editing. <bold>Mohammad Zahangir Alam</bold>: conceptualization, methodology, supervision, funding acquisition, writing – review and editing, validation, project administration, resources, visualization.</p></sec><sec id="vms371309-sec-0190"><title>Funding</title><p>This work was supported by BAS‐USDA (Project number: LS‐06, 5th phase).</p></sec><sec id="vms371309-sec-0200"><title>Ethics Statement</title><p>The study was approved by the Animal Welfare and Experimentation Ethics Committee of Bangladesh Agricultural University, Mymensingh (Approval number: AWEEC/BAU/2023 (46)).</p></sec><sec sec-type="COI-statement" id="vms371309-sec-0210"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><sec sec-type="data-availability" id="vms371309-sec-0230"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list id="vms371309-bibl-0001"><title>References</title><ref id="vms371309-bib-0040"><mixed-citation publication-type="journal" id="vms371309-cit-0040">
+<string-name name-style="western">
+<surname>Adhikari</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Gupta</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G. R.</given-names>
+<surname>Pant</surname>
+</string-name>. <year>2008</year>. “<article-title>Prevalence and Identification Ofcoccidian Parasite (Eimeria spp.) in Layer Chicken of Ratnanagar Municipality, Chitwan District, Nepal</article-title>.” <source>Journal of Natural History Museum</source>
+<volume>23</volume>: <fpage>45</fpage>–<lpage>50</lpage>.</mixed-citation></ref><ref id="vms371309-bib-0001"><mixed-citation publication-type="journal" id="vms371309-cite-0001">
+<string-name name-style="western">
+<surname>Alam</surname>, <given-names>M. Z.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Akter</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. T.</given-names>
+<surname>Islam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Khatun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Parvin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Dey</surname>
+</string-name>. <year>2020</year>. “<article-title>Investigation of <italic toggle="yes">Eimeria</italic> Oocyst Concentrations and Species Composition in Litter From Commercial Broiler Farms</article-title>.” <source>Journal of the Bangladesh Agricultural University</source>
+<volume>18</volume>: <fpage>1001</fpage>–<lpage>1006</lpage>.</mixed-citation></ref><ref id="vms371309-bib-0002"><mixed-citation publication-type="journal" id="vms371309-cite-0002">
+<string-name name-style="western">
+<surname>Alam</surname>, <given-names>M. Z.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Dey</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Parvin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Akter</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Rony</surname>
+</string-name>. <year>2021</year>. “<article-title>ITS1‐PCR Based Identification of Chicken <italic toggle="yes">Eimeria</italic> Species in Poultry Litter From Mymensingh District, Bangladesh</article-title>.” <source>Journal of Advanced Veterinary and Animal Research</source>
+<volume>8</volume>: <fpage>489</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.5455/javar.2021.h538</pub-id><pub-id pub-id-type="pmcid">PMC8520159</pub-id><pub-id pub-id-type="pmid">34722748</pub-id></mixed-citation></ref><ref id="vms371309-bib-0003"><mixed-citation publication-type="journal" id="vms371309-cite-0003">
+<string-name name-style="western">
+<surname>Alam</surname>, <given-names>M. Z.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Dey</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Rony</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Parvin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Akter</surname>
+</string-name>. <year>2022</year>. “<article-title>Phylogenetic Analysis of <italic toggle="yes">Eimeria tenella</italic> Isolated From the Litter of Different Chicken Farms in Mymensingh, Bangladesh</article-title>.” <source>Veterinary Medicine and Science</source>
+<volume>8</volume>: <fpage>1563</fpage>–<lpage>1569</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/vms3.799</pub-id><pub-id pub-id-type="pmcid">PMC9297755</pub-id><pub-id pub-id-type="pmid">35384356</pub-id></mixed-citation></ref><ref id="vms371309-bib-0042"><mixed-citation publication-type="journal" id="vms371309-cit-0042">
+<string-name name-style="western">
+<surname>Alemayehu</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Nuru</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Belina</surname>
+</string-name>. <year>2013</year>. “<article-title>Prevalence of Bovine Coccidiain Kombolcha District of South Wollo, Ethiopia</article-title>.” <source>Journal of Veterinary Medicine and Animal Health</source>
+<volume>5</volume>, no. <issue>2</issue>: <fpage>41</fpage>–<lpage>45</lpage>.</mixed-citation></ref><ref id="vms371309-bib-0004"><mixed-citation publication-type="journal" id="vms371309-cite-0004">
+<string-name name-style="western">
+<surname>Bhaskaran</surname>, <given-names>M. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Venkatesan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Aadimoolam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Tirunelveli Jayagopal</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Sriraman</surname>
+</string-name>. <year>2010</year>. “<article-title>Sequence Diversity of Internal Transcribed Spacer‐1 (ITS‐1) Region of <italic toggle="yes">Eimeria</italic> Infecting Chicken and its Relevance in Species Identification From Indian Field Samples</article-title>.” <source>Parasitology Research</source>
+<volume>106</volume>: <fpage>513</fpage>–<lpage>521</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00436-009-1696-2</pub-id><pub-id pub-id-type="pmid">20012096</pub-id></mixed-citation></ref><ref id="vms371309-bib-0005"><mixed-citation publication-type="journal" id="vms371309-cite-0005">
+<string-name name-style="western">
+<surname>Blake</surname>, <given-names>D. P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Clark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Macdonald</surname>
+</string-name>, et al. <year>2015</year>. “<article-title>Population, Genetic and Antigenic Diversity of the Apicomplexan <italic toggle="yes">Eimeria tenella</italic> and Their Relevance to Vaccine Development</article-title>.” <source>Proceedings of the National Academy of Sciences of the United States of America</source>
+<volume>112</volume>: <fpage>E5343</fpage>–<lpage>E5350</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1506468112</pub-id><pub-id pub-id-type="pmcid">PMC4586875</pub-id><pub-id pub-id-type="pmid">26354122</pub-id></mixed-citation></ref><ref id="vms371309-bib-0006"><mixed-citation publication-type="journal" id="vms371309-cite-0006">
+<string-name name-style="western">
+<surname>Blake</surname>, <given-names>D. P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Knox</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Dehaeck</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Re‐Calculating the Cost of Coccidiosis in Chickens</article-title>.” <source>Veterinary Research</source>
+<volume>51</volume>, no. <issue>1</issue>: <fpage>115</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13567-020-00837-2</pub-id><pub-id pub-id-type="pmcid">PMC7488756</pub-id><pub-id pub-id-type="pmid">32928271</pub-id></mixed-citation></ref><ref id="vms371309-bib-0007"><mixed-citation publication-type="journal" id="vms371309-cite-0007">
+<string-name name-style="western">
+<surname>Blake</surname>, <given-names>D. P.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>F. M.</given-names>
+<surname>Tomley</surname>
+</string-name>. <year>2014</year>. “<article-title>Securing Poultry Production From the Ever‐Present Eimeria Challenge</article-title>.” <source>Trends in Parasitology</source>
+<volume>30</volume>: <fpage>12</fpage>–<lpage>19</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.pt.2013.10.003</pub-id><pub-id pub-id-type="pmid">24238797</pub-id></mixed-citation></ref><ref id="vms371309-bib-0008"><mixed-citation publication-type="journal" id="vms371309-cite-0008">
+<string-name name-style="western">
+<surname>Campos</surname>, <given-names>P. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K. B.</given-names>
+<surname>Miska</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Jenkins</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Yan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Proszkowiec‐Weglarz</surname>
+</string-name>. <year>2024</year>. “<article-title>Effects of <italic toggle="yes">Eimeria acervulina</italic> Infection on the Luminal and Mucosal Microbiota of the Cecum and Ileum in Broiler Chickens</article-title>.” <source>Scientific Reports</source>
+<volume>14</volume>: <elocation-id>10702</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-024-61299-6</pub-id><pub-id pub-id-type="pmcid">PMC11087572</pub-id><pub-id pub-id-type="pmid">38729976</pub-id></mixed-citation></ref><ref id="vms371309-bib-0009"><mixed-citation publication-type="book" id="vms371309-cite-0009">
+<string-name name-style="western">
+<surname>Conway</surname>, <given-names>D. P.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M. E.</given-names>
+<surname>McKenzie</surname>
+</string-name>. <year>2007</year>. <source>Poultry Coccidiosis: Diagnostic and Testing Procedures</source>. <publisher-name>John Wiley &amp; Sons</publisher-name>.</mixed-citation></ref><ref id="vms371309-bib-0010"><mixed-citation publication-type="journal" id="vms371309-cite-0010">
+<string-name name-style="western">
+<surname>Fernandez</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Pagotto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Furtado</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Katsuyama</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Madeira</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Gruber</surname>
+</string-name>. <year>2003</year>. “<article-title>A Multiplex PCR Assay for the Simultaneous Detection and Discrimination of the Seven <italic toggle="yes">Eimeria</italic> Species that Infect Domestic Fowl</article-title>.” <source>Parasitology</source>
+<volume>127</volume>: <fpage>317</fpage>–<lpage>325</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1017/s0031182003003883</pub-id><pub-id pub-id-type="pmid">14636018</pub-id></mixed-citation></ref><ref id="vms371309-bib-0011"><mixed-citation publication-type="journal" id="vms371309-cite-0011">
+<string-name name-style="western">
+<surname>Fornace</surname>, <given-names>K. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E. L.</given-names>
+<surname>Clark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. E.</given-names>
+<surname>Macdonald</surname>
+</string-name>, et al. <year>2013</year>. “<article-title>Occurrence of <italic toggle="yes">Eimeria</italic> Species Parasites on Small‐Scale Commercial Chicken Farms in Africa and Indication of Economic Profitability</article-title>.” <source>PLoS ONE</source>
+<volume>8</volume>: <elocation-id>e84254</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0084254</pub-id><pub-id pub-id-type="pmcid">PMC3877271</pub-id><pub-id pub-id-type="pmid">24391923</pub-id></mixed-citation></ref><ref id="vms371309-bib-0012"><mixed-citation publication-type="journal" id="vms371309-cite-0012">
+<string-name name-style="western">
+<surname>Hall</surname>, <given-names>T. A.</given-names>
+</string-name>
+<year>1999</year>. “<article-title>BioEdit: A User‐Friendly Biological Sequence Alignment Editor and Analysis Program for Windows 95/98/NT</article-title>.” <source>Nucleic Acids Symposium Series</source>
+<volume>41</volume>: <fpage>95</fpage>–<lpage>98</lpage>.</mixed-citation></ref><ref id="vms371309-bib-0013"><mixed-citation publication-type="journal" id="vms371309-cite-0013">
+<string-name name-style="western">
+<surname>Haug</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Thebo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. G.</given-names>
+<surname>Mattsson</surname>
+</string-name>. <year>2007</year>. “<article-title>A Simplified Protocol for Molecular Identification of <italic toggle="yes">Eimeria</italic> Species in Field Samples</article-title>.” <source>Veterinary Parasitology</source>
+<volume>146</volume>: <fpage>35</fpage>–<lpage>45</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.vetpar.2006.12.015</pub-id><pub-id pub-id-type="pmid">17386979</pub-id></mixed-citation></ref><ref id="vms371309-bib-0014"><mixed-citation publication-type="journal" id="vms371309-cite-0014">
+<string-name name-style="western">
+<surname>Ithurbide</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. H.</given-names>
+<surname>Pinard van der Laan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. D.</given-names>
+<surname>Hulst</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. C. M.</given-names>
+<surname>De Jong</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Doeschl‐Wilson</surname>
+</string-name>. <year>2026</year>. “<article-title>Understanding the Direct and Indirect Impacts of Disease Response Phenotypes on Chicken Coccidiosis Epidemiology: A Modelling Approach</article-title>.” <source>PLoS ONE</source>
+<volume>21</volume>, no. <issue>3</issue>: <elocation-id>e0343712</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0343712</pub-id><pub-id pub-id-type="pmcid">PMC12962546</pub-id><pub-id pub-id-type="pmid">41785225</pub-id></mixed-citation></ref><ref id="vms371309-bib-0041"><mixed-citation publication-type="journal" id="vms371309-cit-0041">
+<string-name name-style="western">
+<surname>Iqbal</surname>, <given-names>M. A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Begum</surname>
+</string-name>. <year>2010</year>. “<article-title>Prevalence of Coccidiosis in Broilerchicken</article-title>.” <source>International Journal of Animal and Fisheries Science</source>
+<volume>3</volume>, no. <issue>1</issue>: <fpage>270</fpage>–<lpage>273</lpage>.</mixed-citation></ref><ref id="vms371309-bib-0015"><mixed-citation publication-type="journal" id="vms371309-cite-0015">
+<string-name name-style="western">
+<surname>Jatau</surname>, <given-names>I. D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>I. A.</given-names>
+<surname>Lawal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Kwaga</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. M.</given-names>
+<surname>Tomley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. P.</given-names>
+<surname>Blake</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Nok</surname>
+</string-name>. <year>2016</year>. “<article-title>Three Operational Taxonomic Units of <italic toggle="yes">Eimeria</italic> Are Common in Nigerian Chickens and May Undermine Effective Molecular Diagnosis of Coccidiosis</article-title>.” <source>BMC Veterinary Research</source>
+<volume>12</volume>: <fpage>1</fpage>–<lpage>6</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12917-016-0713-9</pub-id><pub-id pub-id-type="pmcid">PMC4893269</pub-id><pub-id pub-id-type="pmid">27259544</pub-id></mixed-citation></ref><ref id="vms371309-bib-0016"><mixed-citation publication-type="journal" id="vms371309-cite-0016">
+<string-name name-style="western">
+<surname>Jenkins</surname>, <given-names>M. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Parker</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Ritter</surname>
+</string-name>. <year>2017</year>. “<article-title>
+<italic toggle="yes">Eimeria</italic> Oocyst Concentrations and Species Composition in Litter From Commercial Broiler Farms During Anticoccidial Drug or Live <italic toggle="yes">Eimeria</italic> Oocyst Vaccine Control Programs</article-title>.” <source>Avian Diseases</source>
+<volume>61</volume>: <fpage>214</fpage>–<lpage>220</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1637/11578-010317-Reg.1</pub-id><pub-id pub-id-type="pmid">28665719</pub-id></mixed-citation></ref><ref id="vms371309-bib-0017"><mixed-citation publication-type="journal" id="vms371309-cite-0017">
+<string-name name-style="western">
+<surname>Karim</surname>, <given-names>M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Begum</surname>
+</string-name>. <year>1994</year>. “<article-title>Morphological and Biological Characterization of Chicken <italic toggle="yes">Eimeria</italic> With Special Reference to Species Identification</article-title>.” <source>Veterinary Review Pakhribas Agriculture Centre (PAC)</source>
+<volume>9</volume>: <fpage>7</fpage>–<lpage>9</lpage>.</mixed-citation></ref><ref id="vms371309-bib-0018"><mixed-citation publication-type="journal" id="vms371309-cite-0018">
+<string-name name-style="western">
+<surname>Karim</surname>, <given-names>M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Trees</surname>
+</string-name>. <year>1990</year>. “<article-title>Isolation of Five Species of <italic toggle="yes">Eimeria</italic> From Chickens in Bangladesh</article-title>.” <source>Tropical Animal Health and Production</source>
+<volume>22</volume>: <fpage>153</fpage>–<lpage>159</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/BF02241006</pub-id><pub-id pub-id-type="pmid">2219455</pub-id></mixed-citation></ref><ref id="vms371309-bib-0019"><mixed-citation publication-type="journal" id="vms371309-cite-0019">
+<string-name name-style="western">
+<surname>Kawahara</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. N.</given-names>
+<surname>Mingala</surname>
+</string-name>, et al. <year>2010</year>. “<article-title>Genetic Analysis and Development of Species‐Specific PCR Assays Based on ITS‐1 Region of rRNA in Bovine <italic toggle="yes">Eimeria</italic> Parasites</article-title>.” <source>Veterinary Parasitology</source>
+<volume>174</volume>: <fpage>49</fpage>–<lpage>57</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.vetpar.2010.08.001</pub-id><pub-id pub-id-type="pmid">20817404</pub-id></mixed-citation></ref><ref id="vms371309-bib-0020"><mixed-citation publication-type="journal" id="vms371309-cite-0020">
+<string-name name-style="western">
+<surname>Kumar</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Garg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Moftah</surname>
+</string-name>, et al. <year>2014</year>. “<article-title>An Optimised Protocol for Molecular Identification of <italic toggle="yes">Eimeria</italic> From Chickens</article-title>.” <source>Veterinary Parasitology</source>
+<volume>199</volume>: <fpage>24</fpage>–<lpage>31</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.vetpar.2013.09.026</pub-id><pub-id pub-id-type="pmcid">PMC3858809</pub-id><pub-id pub-id-type="pmid">24138724</pub-id></mixed-citation></ref><ref id="vms371309-bib-0021"><mixed-citation publication-type="journal" id="vms371309-cite-0021">
+<string-name name-style="western">
+<surname>Lien</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sheu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Liu</surname>
+</string-name>, et al. <year>2007</year>. “<article-title>Cloning and Nucleotide Sequencing of the Second Internal Transcribed Spacer of Ribosomal DNA for Three Species of <italic toggle="yes">Eimeria</italic> From Chickens in Taiwan</article-title>.” <source>Veterinary Journal</source>
+<volume>173</volume>: <fpage>184</fpage>–<lpage>189</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2005.09.017</pub-id><pub-id pub-id-type="pmid">16314128</pub-id></mixed-citation></ref><ref id="vms371309-bib-0022"><mixed-citation publication-type="journal" id="vms371309-cite-0022">
+<string-name name-style="western">
+<surname>Long</surname>, <given-names>P.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Joyner</surname>
+</string-name>. <year>1984</year>. “<article-title>Problems in the Identification of Species of <italic toggle="yes">Eimeria</italic>
+</article-title>.” <source>Journal of Protozoology</source>
+<volume>31</volume>: <fpage>535</fpage>–<lpage>541</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1550-7408.1984.tb05498.x</pub-id><pub-id pub-id-type="pmid">6392531</pub-id></mixed-citation></ref><ref id="vms371309-bib-0023"><mixed-citation publication-type="journal" id="vms371309-cite-0023">
+<string-name name-style="western">
+<surname>Loo</surname>, <given-names>S. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F. S.</given-names>
+<surname>Mohd‐Taib</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. K.</given-names>
+<surname>Khoo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. L.</given-names>
+<surname>Wan</surname>
+</string-name>. <year>2022</year>. “<article-title>Characterization of Internal Transcribed Spacer‐1 and Apical Membrane Antigen‐1 Sequences Provides Insights Into the Genetic Diversity of <italic toggle="yes">Eimeria tenella</italic> Strains</article-title>.” <source>Tropical Biomedicine</source>
+<volume>39</volume>: <fpage>476</fpage>–<lpage>482</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.47665/tb.39.3.020</pub-id><pub-id pub-id-type="pmid">36214447</pub-id></mixed-citation></ref><ref id="vms371309-bib-0024"><mixed-citation publication-type="journal" id="vms371309-cite-0024">
+<string-name name-style="western">
+<surname>Molloy</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Eaves</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Jeston</surname>
+</string-name>, et al. <year>1998</year>. “<article-title>Detection of <italic toggle="yes">Eimeria acervulina</italic> Using the Polymerase Chain Reaction</article-title>.” <source>Avian Diseases</source>
+<volume>42</volume>: <fpage>119</fpage>–<lpage>123</lpage>.<pub-id pub-id-type="pmid">9533088</pub-id></mixed-citation></ref><ref id="vms371309-bib-0025"><mixed-citation publication-type="journal" id="vms371309-cite-0025">
+<string-name name-style="western">
+<surname>Moore</surname>, <given-names>R. J.</given-names>
+</string-name>
+<year>2016</year>. “<article-title>Necrotic Enteritis Predisposing Factors in Broiler Chickens</article-title>.” <source>Avian Pathology</source>
+<volume>45</volume>, no. <issue>3</issue>: <fpage>275</fpage>–<lpage>281</lpage>. <pub-id pub-id-type="doi">10.1080/03079457.2016.1150587</pub-id>.<pub-id pub-id-type="pmid">26926926</pub-id></mixed-citation></ref><ref id="vms371309-bib-0026"><mixed-citation publication-type="journal" id="vms371309-cite-0026">
+<string-name name-style="western">
+<surname>Mottet</surname>, <given-names>A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Tempio</surname>
+</string-name>. <year>2017</year>. “<article-title>Global Poultry Production: Current State and Future Outlook and Challenges</article-title>.” <source>World's Poultry Science Journal</source>
+<volume>73</volume>, no. <issue>2</issue>: <fpage>245</fpage>–<lpage>256</lpage>.</mixed-citation></ref><ref id="vms371309-bib-0027"><mixed-citation publication-type="journal" id="vms371309-cite-0027">
+<string-name name-style="western">
+<surname>Ogedengbe</surname>, <given-names>M. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>El‐Sherry</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Ogedengbe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. D.</given-names>
+<surname>Chapman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Barta</surname>
+</string-name>. <year>2018</year>. “<article-title>Phylogenies Based on Combined Mitochondrial and Nuclear Sequences Conflict With Morphologically Defined Genera in the <italic toggle="yes">Eimeriid</italic> Coccidia (Apicomplexa)</article-title>.” <source>International Journal for Parasitology</source>
+<volume>48</volume>: <fpage>59</fpage>–<lpage>69</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ijpara.2017.07.008</pub-id><pub-id pub-id-type="pmid">28989067</pub-id></mixed-citation></ref><ref id="vms371309-bib-0028"><mixed-citation publication-type="journal" id="vms371309-cite-0028">
+<string-name name-style="western">
+<surname>Olufemi</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Olatoye</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Oladele</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. O.</given-names>
+<surname>Adejimi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G. A. T.</given-names>
+<surname>Ogundipe</surname>
+</string-name>. <year>2020</year>. “<article-title>Morphometric and Molecular Identification of <italic toggle="yes">Eimeria</italic> Species From Commercial Chickens in Nigeria</article-title>.” <source>Journal of Dairy, Veterinary &amp; Animal Research</source>
+<volume>9</volume>: <fpage>104</fpage>–<lpage>108</lpage>.</mixed-citation></ref><ref id="vms371309-bib-0029"><mixed-citation publication-type="journal" id="vms371309-cite-0029">
+<string-name name-style="western">
+<surname>Rony</surname>, <given-names>S. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Islam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Anisuzzaman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. Z.</given-names>
+<surname>Alam</surname>
+</string-name>. <year>2021</year>. “<article-title>Small‐Scale Farmers' Perception and Practice on Coccidiosis Management in Broiler Farm at Gazipur, Bangladesh</article-title>.” <source>Annals of Parasitology</source>
+<volume>67</volume>, no. <issue>1</issue>: <fpage>85</fpage>–<lpage>94</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.17420/ap6701.315</pub-id><pub-id pub-id-type="pmid">34021983</pub-id></mixed-citation></ref><ref id="vms371309-bib-0030"><mixed-citation publication-type="journal" id="vms371309-cite-0030">
+<string-name name-style="western">
+<surname>Rozas</surname>, <given-names>J.</given-names>
+</string-name>
+<year>2009</year>. “<article-title>DNA Sequence Polymorphism Analysis Using DnaSP</article-title>.” <source>Methods in Molecular Biology</source>
+<volume>537</volume>: <fpage>337</fpage>–<lpage>350</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/978-1-59745-251-9_17</pub-id><pub-id pub-id-type="pmid">19378153</pub-id></mixed-citation></ref><ref id="vms371309-bib-0031"><mixed-citation publication-type="journal" id="vms371309-cite-0031">
+<string-name name-style="western">
+<surname>Schnitzler</surname>, <given-names>B. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P. L.</given-names>
+<surname>Thebo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. M.</given-names>
+<surname>Tomley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Uggla</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Shirley</surname>
+</string-name>. <year>1999</year>. “<article-title>PCR Identification of Chicken <italic toggle="yes">Eimeria</italic>: A Simplified Read‐Out</article-title>.” <source>Avian Pathology</source>
+<volume>28</volume>: <fpage>89</fpage>–<lpage>93</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/03079459995091</pub-id><pub-id pub-id-type="pmid">16147553</pub-id></mixed-citation></ref><ref id="vms371309-bib-0032"><mixed-citation publication-type="journal" id="vms371309-cite-0032">
+<string-name name-style="western">
+<surname>Schwarz</surname>, <given-names>R. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Jenkins</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Klopp</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. B.</given-names>
+<surname>Miska</surname>
+</string-name>. <year>2009</year>. “<article-title>Genomic Analysis of <italic toggle="yes">Eimeria</italic> spp. Populations in Relation to Performance Levels of Broiler Chicken Farms in Arkansas and North Carolina</article-title>.” <source>Journal of Parasitology</source>
+<volume>95</volume>: <fpage>871</fpage>–<lpage>880</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1645/GE-1898.1</pub-id><pub-id pub-id-type="pmid">20049993</pub-id></mixed-citation></ref><ref id="vms371309-bib-0033"><mixed-citation publication-type="book" id="vms371309-cite-0033">
+<string-name name-style="western">
+<surname>Soulsby</surname>, <given-names>E. J. L.</given-names>
+</string-name>
+<year>1982</year>. <source>Helminths, Arthropod and Protozoa of Domesticated Animals</source>, <edition>7th ed</edition>. <publisher-name>Bailliere Tindal and Cassell Ltd</publisher-name>.</mixed-citation></ref><ref id="vms371309-bib-0034"><mixed-citation publication-type="journal" id="vms371309-cite-0034">
+<string-name name-style="western">
+<surname>Tamura</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Stecher</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Peterson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Filipski</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kumar</surname>
+</string-name>. <year>2013</year>. “<article-title>MEGA6: Molecular Evolutionary Genetics Analysis Version 6.0</article-title>.” <source>Molecular Biology and Evolution</source>
+<volume>30</volume>: <fpage>2725</fpage>–<lpage>2729</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/molbev/mst197</pub-id><pub-id pub-id-type="pmcid">PMC3840312</pub-id><pub-id pub-id-type="pmid">24132122</pub-id></mixed-citation></ref><ref id="vms371309-bib-0035"><mixed-citation publication-type="journal" id="vms371309-cite-0035">
+<string-name name-style="western">
+<surname>Tan</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Yang</surname>
+</string-name>, et al. <year>2017</year>. “<article-title>Genetic Diversity and Drug Sensitivity Studies on <italic toggle="yes">Eimeria tenella</italic> Field Isolates From Hubei Province of China</article-title>.” <source>Parasites &amp; Vectors</source>
+<volume>10</volume>: <fpage>1</fpage>–<lpage>10</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13071-017-2067-y</pub-id><pub-id pub-id-type="pmcid">PMC5343410</pub-id><pub-id pub-id-type="pmid">28274278</pub-id></mixed-citation></ref><ref id="vms371309-bib-0036"><mixed-citation publication-type="journal" id="vms371309-cite-0036">
+<string-name name-style="western">
+<surname>Tang</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Yin</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>A Novel Vaccine Delivery Model of the Apicomplexan <italic toggle="yes">Eimeria tenella</italic> Expressing <italic toggle="yes">Eimeria maxima</italic> Antigen Protects Chickens Against Infection of the Two Parasites</article-title>.” <source>Frontiers in Immunology</source>
+<volume>8</volume>: <fpage>1982</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fimmu.2017.01982</pub-id><pub-id pub-id-type="pmcid">PMC5767589</pub-id><pub-id pub-id-type="pmid">29375584</pub-id></mixed-citation></ref><ref id="vms371309-bib-0039"><mixed-citation publication-type="journal" id="vms371309-cit-0039">
+<string-name name-style="western">
+<surname>Thrusfield</surname>, <given-names>M.</given-names>
+</string-name>
+<year>1995</year>. “<article-title>Sampling. In: Veterinary Epidemiology</article-title>.” <source>2nd Edition Black Well Science Ltd</source> London, <fpage>179</fpage>–<lpage>284</lpage>.</mixed-citation></ref><ref id="vms371309-bib-0037"><mixed-citation publication-type="journal" id="vms371309-cite-0037">
+<string-name name-style="western">
+<surname>Võ</surname>, <given-names>T. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Naw</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Flores</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Genetic Diversity of Microneme Protein 2 and Surface Antigen 1 of <italic toggle="yes">Eimeria tenella</italic>
+</article-title>.” <source>Genes</source>
+<volume>12</volume>: <fpage>1418</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/genes12091418</pub-id><pub-id pub-id-type="pmcid">PMC8470435</pub-id><pub-id pub-id-type="pmid">34573400</pub-id></mixed-citation></ref><ref id="vms371309-bib-0038"><mixed-citation publication-type="journal" id="vms371309-cite-0038">
+<string-name name-style="western">
+<surname>Vrba</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D. P.</given-names>
+<surname>Blake</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Poplstein</surname>
+</string-name>. <year>2010</year>. “<article-title>Quantitative Real‐Time PCR Assays for Detection and Quantification of All Seven <italic toggle="yes">Eimeria</italic> Species That Infect the Chicken</article-title>.” <source>Veterinary Parasitology</source>
+<volume>174</volume>: <fpage>183</fpage>–<lpage>190</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.vetpar.2010.09.006</pub-id><pub-id pub-id-type="pmid">20888693</pub-id></mixed-citation></ref></ref-list></back></article>

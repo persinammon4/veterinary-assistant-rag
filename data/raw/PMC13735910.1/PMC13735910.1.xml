@@ -1,0 +1,696 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="tbed7746288" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Transbound Emerg Dis</journal-id><journal-id journal-id-type="iso-abbrev">Transbound Emerg Dis</journal-id><journal-id journal-id-type="pmc-domain-id">4732</journal-id><journal-id journal-id-type="pmc-domain">tbed</journal-id><journal-id journal-id-type="nlm-id">101319538</journal-id><journal-id journal-id-type="publisher-id">TBED</journal-id><journal-title-group><journal-title>Transboundary and Emerging Diseases</journal-title></journal-title-group><issn pub-type="ppub">1865-1674</issn><issn pub-type="epub">1865-1682</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13735910</article-id><article-id pub-id-type="pmcid-ver">PMC13735910.1</article-id><article-id pub-id-type="pmcaid">13735910</article-id><article-id pub-id-type="pmcaiid">13735910</article-id><article-id pub-id-type="pmid">42984334</article-id><article-id pub-id-type="doi">10.1155/tbed/7746288</article-id><article-id pub-id-type="publisher-id">TBED7746288</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>Genomic Recombination and Genetic Diversity of Emerging Novel Duck Orthoreovirus in China, 2018–2023</article-title></title-group><contrib-group><contrib id="cr-0001" contrib-type="author"><name name-style="western"><surname>Jiang</surname><given-names initials="C">Chenchen</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0002" contrib-type="author"><name name-style="western"><surname>Liu</surname><given-names initials="R">Rongchang</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0000-7997-3275</contrib-id><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0003" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="B">Bing</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0002-8569-7486</contrib-id><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0004" contrib-type="author"><name name-style="western"><surname>Liu</surname><given-names initials="W">Wenzhe</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0005" contrib-type="author"><name name-style="western"><surname>Lei</surname><given-names initials="D">Di</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0006" contrib-type="author"><name name-style="western"><surname>Huang</surname><given-names initials="Y">Yu</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-3654-8898</contrib-id><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0007" contrib-type="author"><name name-style="western"><surname>Wan</surname><given-names initials="C">Chunhe</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-2011-5609</contrib-id><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0008" contrib-type="author" corresp="yes"><name name-style="western"><surname>Tang</surname><given-names initials="Y">Yi</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-5002-8253</contrib-id><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><address><email>tangyi@caas.cn</email></address></contrib><contrib id="cr-0009" contrib-type="author" corresp="yes"><name name-style="western"><surname>Fang</surname><given-names initials="R">Rendong</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-3094-5059</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>rdfang@swu.edu.cn</email></address></contrib><contrib id="cr-0010" contrib-type="author" corresp="yes"><name name-style="western"><surname>Wang</surname><given-names initials="H">Hongzhi</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6323-052X</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>whz20220904@swu.edu.cn</email></address></contrib></contrib-group><contrib-group><contrib id="cr-0011" contrib-type="editor"><name name-style="western"><surname>Wu</surname><given-names initials="Z">Zongfu</given-names></name><address><email>wuzongfu@njau.edu.cn</email></address></contrib></contrib-group><aff id="aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>College of Veterinary Medicine</institution>
+<institution>Southwest University</institution>
+<named-content content-type="street">Beibei</named-content>
+<city>Chongqing</city>
+<country country="CN">China</country>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://swu.edu.cn" ext-link-type="uri">swu.edu.cn</ext-link>
+</aff><aff id="aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Fujian Provincial Key Laboratory for Avian Diseases Control and Prevention</named-content>
+<institution>Institute of Animal Husbandry and Veterinary Medicine of Fujian Academy of Agricultural Sciences</institution>
+<city>Fuzhou</city>
+<named-content content-type="country-part">Fujian</named-content>
+<country country="CN">China</country>
+</aff><aff id="aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>Institute of Animal Sciences of Chinese Academy of Agricultural Sciences</institution>
+<named-content content-type="street">Haidian</named-content>
+<city>Beijing</city>
+<country country="CN">China</country>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://caas.cn" ext-link-type="uri">caas.cn</ext-link>
+</aff><pub-date pub-type="epub"><day>05</day><month>11</month><year>2026</year></pub-date><pub-date pub-type="collection"><year>2026</year></pub-date><volume>2026</volume><issue-id pub-id-type="pmc-issue-id">503610</issue-id><elocation-id>7746288</elocation-id><history><date date-type="rev-recd"><day>10</day><month>10</month><year>2026</year></date><date date-type="received"><day>14</day><month>9</month><year>2026</year></date><date date-type="accepted"><day>14</day><month>10</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>05</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>06</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-06 09:55:00.970"><day>06</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">Copyright © 2026 Chenchen Jiang et al. Transboundary and Emerging Diseases published by John Wiley &amp; Sons Ltd.</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link>, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="TBED-2026-7746288.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:TBED-2026-7746288.pdf"/><abstract><p>Novel duck orthoreovirus (NDRV) represents a major pathogen severely affecting the waterfowl farming industry in China, yet its evolutionary dynamics and reassortment patterns remain poorly defined. In this study, we sequenced the full genomes of 10 NDRV isolates obtained from Shandong and Jiangsu provinces (2018–2023) and analyzed their genetic features through sequence identity, phylogenetics, and reassortment detection. We also evaluated pathogenicity in 1‐day‐old ducklings for three representative isolates via intravenous injection. Our results show that nucleotide (nt) homologies across all gene segments ranged from 86.9% to 99.9%, and the L2, M1, S2, and S4 segments displayed greater sequence variability than the traditionally hypervariable S1 gene in our isolates. We identified recombination events in the M2 segment of strain XT18 (with SDYC and HN5d as parental strains) and the S4 segment of strain LY20 (with GX‐Y7 and SDYC as parents), which, to our knowledge, represent the first reports of recombination in the M2 and S4 segments of NDRV. In pathogenicity tests, strain SDYC induced the most severe splenic lesions and maintained the highest viral loads in vivo. Collectively, these findings clarify the molecular evolution and reassortment landscape of currently circulating NDRV strains and offer a scientific basis for selecting vaccine candidates and designing precision control strategies.</p></abstract><kwd-group><title>Keywords</title><kwd id="kwd-0001">genetic evolution</kwd><kwd id="kwd-0002">novel duck orthoreovirus</kwd><kwd id="kwd-0003">pathogenicity</kwd><kwd id="kwd-0004">recombination</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Yunnan Province Major Science and Technology Special Project</institution></institution-wrap>
+</funding-source><award-id>202602AE090011</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>Chongqing Technology Innovation and Application Development Project</institution></institution-wrap>
+</funding-source><award-id>CSTB2025TIAD-GPX0004</award-id></award-group><award-group id="funding-0003"><funding-source>
+<institution-wrap><institution>Program of Fujian Provincial Key Laboratory for Avian Diseases Control and Prevention</institution></institution-wrap>
+</funding-source><award-id>FKADL-2025-02</award-id></award-group><award-group id="funding-0004"><funding-source>
+<institution-wrap><institution>Chongqing Modern Agricultural Industry Technology System</institution></institution-wrap>
+</funding-source><award-id>CQMAITS202614</award-id></award-group><award-group id="funding-0005"><funding-source>
+<institution-wrap><institution>Earmarked Fund for China Agriculture Research System</institution><institution-id institution-id-type="doi">10.13039/501100010038</institution-id></institution-wrap>
+</funding-source><award-id>CARS-42-19</award-id></award-group></funding-group><counts><fig-count count="5"/><table-count count="4"/><ref-count count="37"/><page-count count="12"/><word-count count="6091"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:05.11.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="tbed7746288-cit-2001">
+<string-name name-style="western">
+<surname>Jiang</surname>, <given-names>Chenchen</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>Rongchang</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>Bing</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>Wenzhe</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lei</surname>, <given-names>Di</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Huang</surname>, <given-names>Yu</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wan</surname>, <given-names>Chunhe</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tang</surname>, <given-names>Yi</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fang</surname>, <given-names>Rendong</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>Hongzhi</given-names>
+</string-name>, 
+<article-title>Genomic Recombination and Genetic Diversity of Emerging Novel Duck Orthoreovirus in China, 2018–2023</article-title>, 
+<source>Transboundary and Emerging Diseases</source>, <volume>2026</volume>, <elocation-id>7746288</elocation-id>, 12 pages, <year>2026</year>. 
+<pub-id pub-id-type="doi">10.1155/tbed/7746288</pub-id>
+<pub-id pub-id-type="pmcid">PMC13735910</pub-id><pub-id pub-id-type="pmid">42984334</pub-id></mixed-citation>
+</p><fn-group id="tbed7746288-ntgp-0001"><fn id="tbed7746288-note-0002"><p>
+<bold>Academic Editor:</bold> Zongfu Wu</p></fn></fn-group></notes></front><body><sec id="sec-0001"><title>1. Introduction</title><p>A novel duck orthoreovirus (NDRV) has emerged as a major threat to China’s waterfowl industry, and its ongoing spread and evolution undermine the sector’s sustainability [<xref rid="bib-0001" ref-type="bibr">1</xref>]. This virus primarily affects ducklings, causing splenic enlargement and necrosis, hepatic hemorrhagic necrosis, and tarsal joint swelling, with relatively high morbidity and mortality [<xref rid="bib-0002" ref-type="bibr">2</xref>–<xref rid="bib-0004" ref-type="bibr">4</xref>]. More critically, NDRV can trigger immunosuppression, which increases the risk of secondary infections and leads to growth retardation, vaccination failure, and reduced feed conversion efficiency; even recovered ducks often show persistent growth retardation syndrome [<xref rid="bib-0005" ref-type="bibr">5</xref>]. A key turning point came in 2017, when variant strains such as XT18 began driving significantly higher morbidity and mortality [<xref rid="bib-0002" ref-type="bibr">2</xref>].</p><p>Taxonomically, NDRV belongs to the family Reoviridae, genus <italic toggle="yes">Orthoreovirus</italic>. The virions are icosahedral, nonenveloped, and have a double‐layered capsid [<xref rid="bib-0006" ref-type="bibr">6</xref>]. Its genome consists of 10 segments of double‐stranded RNA (dsRNA), grouped by molecular weight into large (L1–L3), medium (M1–M3), and small (S1–S4) [<xref rid="bib-0007" ref-type="bibr">7</xref>, <xref rid="bib-0008" ref-type="bibr">8</xref>]. Each segment carries highly conserved terminal sequences (5<sup>′</sup>‐GCUUUU and 3<sup>′</sup>‐UCAUC‐5<sup>′</sup>) that are essential for transcription and replication [<xref rid="bib-0009" ref-type="bibr">9</xref>]. Like avian orthoreovirus (ARV), the S1 gene is the most variable and functionally complex, with a unique tricistronic structure encoding three proteins, σC, p10, and p17. Of these, σC serves as the major outer capsid protein and type‐specific antigen, responsible for receptor binding and able to induce neutralizing antibodies, making it a key target for genetic analysis and recombinant vaccine development [<xref rid="bib-0010" ref-type="bibr">10</xref>, <xref rid="bib-0011" ref-type="bibr">11</xref>]. As for antigenic properties, NDRV shares group‐specific antigens with ARV, but the antigenic relationships among different isolates remain unclear.</p><p>The genetic evolution of NDRV is driven primarily by two molecular mechanisms, genetic drift via point mutations and genetic shift via gene segment reassortment [<xref rid="bib-0012" ref-type="bibr">12</xref>]. These act together to drive continuous viral change. Although currently circulating strains maintain relatively high nucleotide (nt) identity (typically ≥ 85%) [<xref rid="bib-0007" ref-type="bibr">7</xref>, <xref rid="bib-0013" ref-type="bibr">13</xref>], even minor variations in key genes can significantly affect biological properties. For example, mutations in core proteins involved in attachment, entry, or replication can alter virulence, and the 18‐amino acid (aa) deletion in the σC protein of HN5d correlates strongly with its high pathogenicity [<xref rid="bib-0014" ref-type="bibr">14</xref>].</p><p>Reassortment is a typical feature of segmented RNA viruses [<xref rid="bib-0015" ref-type="bibr">15</xref>], and the segmented genome of orthoreoviruses makes reassortment likely to occur during coinfection. Comparative genomic studies have documented reassortment across the <italic toggle="yes">Reoviridae</italic> in different hosts [<xref rid="bib-0016" ref-type="bibr">16</xref>, <xref rid="bib-0017" ref-type="bibr">17</xref>]. For instance, the μB‐ and σC‐encoding genes of the classical duck orthoreovirus (DRV) isolate TH11 may have originated from reassortment between ARV and Muscovy DRV (MDRV) [<xref rid="bib-0018" ref-type="bibr">18</xref>], while the German isolate D2533/4/1‐10 appears to have arisen from reassortment involving at least three different host‐derived viruses, including classical and novel waterfowl orthoreoviruses plus an unidentified ARV [<xref rid="bib-0019" ref-type="bibr">19</xref>]. In NDRV, the L1 segment of isolate FJ19 was confirmed as a recombinant of strains 03G and J18 [<xref rid="bib-0020" ref-type="bibr">20</xref>]. Notably, significant genetic linkage may exist among the gene segments encoding μB, σB, and σC proteins, with specific gene combinations exhibiting codistribution patterns with strain pathologies [<xref rid="bib-0021" ref-type="bibr">21</xref>]. Despite the accumulation of whole‐genome sequencing data, the precise mechanisms by which particular gene combinations determine viral virulence and pathotype remain incompletely understood.</p><p>As NDRV continues to evolve, its host range expands, and the risk of cross‐species transmission poses new challenges [<xref rid="bib-0004" ref-type="bibr">4</xref>, <xref rid="bib-0013" ref-type="bibr">13</xref>, <xref rid="bib-0022" ref-type="bibr">22</xref>]. Recent studies have isolated NDRV from geese, while goose orthoreovirus (GRV) and novel GRV (NGRV) can also infect ducks and cause disease, indicating that waterfowl orthoreoviruses have broad cross‐infection capacity [<xref rid="bib-0004" ref-type="bibr">4</xref>]. More concerning is the emerging threat to chickens, as the FJ19 strain caused hepatic and splenic hemorrhage and necrosis in chickens, unlike earlier reports suggesting low pathogenicity in this host [<xref rid="bib-0020" ref-type="bibr">20</xref>]. These observations suggest that NDRV is no longer restricted to its traditional host range, and that natural reassortment between waterfowl‐ and chicken‐origin orthoreoviruses may further promote gene exchange at the wild bird–domestic poultry interface [<xref rid="bib-0023" ref-type="bibr">23</xref>], indicating that the underlying evolutionary drivers warrant further investigation.</p><p>In this study, we performed whole‐genome sequencing on NDRV field isolates and conducted phylogenetic analysis to clarify their evolutionary positions across different gene segments and identify potential genetic reassortment events. These data deepen our understanding of NDRV molecular epidemiology and provide a critical foundation for precise control strategies.</p></sec><sec id="sec-0002"><title>2. Materials and Methods</title><sec id="sec-0003"><title>2.1. Clinical Samples and Virus Isolates</title><p>Between 2018 and 2023, spleen and tendon samples were collected from ducks with suspected disease aged 4–18 days on large‐scale farms in Shandong, Jiangsu, and other provinces for case diagnosis and pathogen isolation. Tissue samples that tested positive for NDRV by PCR were subjected to virus isolation in LMH (Leghorn male‐chicken hepatocellular‐carcinoma, ATCC CRL‐2117) cells following routine procedures, and 10 NDRV isolates were finally obtained. Reference strains of waterfowl‐origin orthoreoviruses were collected from the literature and public databases. Detailed information on the reference strains is provided in Table <xref rid="tbl-0001" ref-type="table">1</xref>.</p><table-wrap position="float" id="tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Information of waterfowl‐derived orthoreovirus strains used in this study.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Category</th><th align="center" rowspan="1" colspan="1">Strain</th><th align="center" rowspan="1" colspan="1">Location</th><th align="center" rowspan="1" colspan="1">Time</th><th align="center" rowspan="1" colspan="1">Host</th><th align="center" rowspan="1" colspan="1">Accession n</th></tr></thead><tbody><tr><td rowspan="3" align="left" colspan="1">DRV</td><td align="center" rowspan="1" colspan="1">091</td><td align="center" rowspan="1" colspan="1">China</td><td align="center" rowspan="1" colspan="1">2009</td><td align="center" rowspan="1" colspan="1">Pekin duck</td><td align="center" rowspan="1" colspan="1">JX478J250–<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="JX478259">JX478259</ext-link></td></tr><tr><td align="center" rowspan="1" colspan="1">TH11</td><td align="center" rowspan="1" colspan="1">China, Jiangsu</td><td align="center" rowspan="1" colspan="1">2011</td><td align="center" rowspan="1" colspan="1">Pekin duck</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="KC493571:KC493574">KC493571–KC493574</ext-link></p></list-item><list-item><p><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="JX440512:JX440514">JX440512–JX440514</ext-link></p></list-item><list-item><p><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="JX826588">JX826588</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="JX826589">JX826589</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="JQ664689">JQ664689</ext-link></p></list-item></list>
+</td></tr><tr><td align="center" rowspan="1" colspan="1">HN5d</td><td align="center" rowspan="1" colspan="1">China</td><td align="center" rowspan="1" colspan="1">2013</td><td align="center" rowspan="1" colspan="1">Pekin duck</td><td align="center" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="KT861587:KT861596">KT861587–KT861596</ext-link></td></tr><tr><td rowspan="17" align="left" colspan="1">NDRV</td><td align="center" rowspan="1" colspan="1">XT18 <sup>∗</sup>
+</td><td align="center" rowspan="1" colspan="1">China, Shandong</td><td align="center" rowspan="1" colspan="1">2018</td><td align="center" rowspan="1" colspan="1">Pekin duck</td><td align="center" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="MK749398:MK749407">MK749398–MK749407</ext-link></td></tr><tr><td align="center" rowspan="1" colspan="1">SDYC <sup>∗</sup>
+</td><td align="center" rowspan="1" colspan="1">China, Shandong</td><td align="center" rowspan="1" colspan="1">2018</td><td align="center" rowspan="1" colspan="1">Pekin duck</td><td align="center" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="ON009427:ON009436">ON009427–ON009436</ext-link></td></tr><tr><td align="center" rowspan="1" colspan="1">SDLS <sup>∗</sup>
+</td><td align="center" rowspan="1" colspan="1">China, Shandong</td><td align="center" rowspan="1" colspan="1">2018</td><td align="center" rowspan="1" colspan="1">Pekin duck</td><td align="center" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="ON009437:ON009446">ON009437–ON009446</ext-link></td></tr><tr><td align="center" rowspan="1" colspan="1">GX‐Y7</td><td align="center" rowspan="1" colspan="1">China, Guangxi</td><td align="center" rowspan="1" colspan="1">2018</td><td align="center" rowspan="1" colspan="1">Pekin duck</td><td align="center" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="MN747004:MN747013">MN747004–MN747013</ext-link></td></tr><tr><td align="center" rowspan="1" colspan="1">SY</td><td align="center" rowspan="1" colspan="1">China</td><td align="center" rowspan="1" colspan="1">2018</td><td align="center" rowspan="1" colspan="1">Cherry Valley duck</td><td align="center" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="MK955818:MK955827">MK955818–MK955827</ext-link></td></tr><tr><td align="center" rowspan="1" colspan="1">SD19‐6201</td><td align="center" rowspan="1" colspan="1">China, Shandong</td><td align="center" rowspan="1" colspan="1">2019</td><td align="center" rowspan="1" colspan="1">Cherry Valley duck</td><td align="center" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="MT829205:MT829214">MT829205–MT829214</ext-link></td></tr><tr><td align="center" rowspan="1" colspan="1">LRS‐GD20</td><td align="center" rowspan="1" colspan="1">China, Guangdong</td><td align="center" rowspan="1" colspan="1">2020</td><td align="center" rowspan="1" colspan="1">Muscovy duck</td><td align="center" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="OM930745:OM930754">OM930745–OM930754</ext-link></td></tr><tr><td align="center" rowspan="1" colspan="1">ZSS‐FJ20</td><td align="center" rowspan="1" colspan="1">China, Fujian</td><td align="center" rowspan="1" colspan="1">2020</td><td align="center" rowspan="1" colspan="1">Muscovy ducks</td><td align="center" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="OM930755:OM930764">OM930755–OM930764</ext-link></td></tr><tr><td align="center" rowspan="1" colspan="1">YL</td><td align="center" rowspan="1" colspan="1">China</td><td align="center" rowspan="1" colspan="1">2020</td><td align="center" rowspan="1" colspan="1">Duck</td><td align="center" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="MZ733722:MZ733731">MZ733722–MZ733731</ext-link></td></tr><tr><td align="center" rowspan="1" colspan="1">SDWF21 <sup>∗</sup>
+</td><td align="center" rowspan="1" colspan="1">China, Shandong</td><td align="center" rowspan="1" colspan="1">2021</td><td align="center" rowspan="1" colspan="1">Pekin duck</td><td align="center" rowspan="1" colspan="1">PZ829670–PZ829679</td></tr><tr><td align="center" rowspan="1" colspan="1">LY20 <sup>∗</sup>
+</td><td align="center" rowspan="1" colspan="1">China</td><td align="center" rowspan="1" colspan="1">2021</td><td align="center" rowspan="1" colspan="1">Pekin duck</td><td align="center" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="ON040907:ON040916">ON040907–ON040916</ext-link></td></tr><tr><td align="center" rowspan="1" colspan="1">JSSQ22 <sup>∗</sup>
+</td><td align="center" rowspan="1" colspan="1">China, Jiangsu</td><td align="center" rowspan="1" colspan="1">2022</td><td align="center" rowspan="1" colspan="1">Pekin duck</td><td align="center" rowspan="1" colspan="1">PZ829680–PZ829689</td></tr><tr><td align="center" rowspan="1" colspan="1">JS0122 <sup>∗</sup>
+</td><td align="center" rowspan="1" colspan="1">China, Jiangsu</td><td align="center" rowspan="1" colspan="1">2022</td><td align="center" rowspan="1" colspan="1">Pekin duck</td><td align="center" rowspan="1" colspan="1">PZ829690–PZ829699</td></tr><tr><td align="center" rowspan="1" colspan="1">QAU‐001</td><td align="center" rowspan="1" colspan="1">China</td><td align="center" rowspan="1" colspan="1">2022</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Anas platyrhynchos</italic>
+</td><td align="center" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="OQ446451:OQ446460">OQ446451–OQ446460</ext-link></td></tr><tr><td align="center" rowspan="1" colspan="1">SDLH23 <sup>∗</sup>
+</td><td align="center" rowspan="1" colspan="1">China, Shandong</td><td align="center" rowspan="1" colspan="1">2023</td><td align="center" rowspan="1" colspan="1">Pekin duck</td><td align="center" rowspan="1" colspan="1">PZ829700–PZ829709</td></tr><tr><td align="center" rowspan="1" colspan="1">SDLC23 <sup>∗</sup>
+</td><td align="center" rowspan="1" colspan="1">China, Shandong</td><td align="center" rowspan="1" colspan="1">2023</td><td align="center" rowspan="1" colspan="1">Pekin duck</td><td align="center" rowspan="1" colspan="1">PZ829710–PZ829719</td></tr><tr><td align="center" rowspan="1" colspan="1">SDZB23 <sup>∗</sup>
+</td><td align="center" rowspan="1" colspan="1">China, Shandong</td><td align="center" rowspan="1" colspan="1">2023</td><td align="center" rowspan="1" colspan="1">Pekin duck</td><td align="center" rowspan="1" colspan="1">PZ829720–PZ829729</td></tr><tr><td rowspan="3" align="left" colspan="1">MDRV</td><td align="center" rowspan="1" colspan="1">D1546</td><td align="center" rowspan="1" colspan="1">France</td><td align="center" rowspan="1" colspan="1">2010</td><td align="center" rowspan="1" colspan="1">Muscovy duck</td><td align="center" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="KJ871017:KJ871026">KJ871017–KJ871026</ext-link></td></tr><tr><td align="center" rowspan="1" colspan="1">ZJ2000M</td><td align="center" rowspan="1" colspan="1">China, Zhejiang</td><td align="center" rowspan="1" colspan="1">2011</td><td align="center" rowspan="1" colspan="1">Muscovy duck</td><td align="center" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="KF306082:KF306091">KF306082–KF306091</ext-link></td></tr><tr><td align="center" rowspan="1" colspan="1">D2044</td><td align="center" rowspan="1" colspan="1">France</td><td align="center" rowspan="1" colspan="1">2012</td><td align="center" rowspan="1" colspan="1">Muscovy duck</td><td align="center" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="KJ871007:KJ871016">KJ871007–KJ871016</ext-link></td></tr><tr><td rowspan="6" align="left" colspan="1">NMDRV</td><td align="center" rowspan="1" colspan="1">J18</td><td align="center" rowspan="1" colspan="1">China, Fujian</td><td align="center" rowspan="1" colspan="1">2008</td><td align="center" rowspan="1" colspan="1">Muscovy duck</td><td align="center" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="JX478260:JX478269">JX478260–JX478269</ext-link></td></tr><tr><td align="center" rowspan="1" colspan="1">NP03</td><td align="center" rowspan="1" colspan="1">China</td><td align="center" rowspan="1" colspan="1">2009</td><td align="center" rowspan="1" colspan="1">Muscovy duck</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="KC312699:KC312702">KC312699–KC312702</ext-link></p></list-item><list-item><p><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="JF320800:JF320803">JF320800–JF320803</ext-link></p></list-item><list-item><p><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="GU338025">GU338025</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="GQ888710">GQ888710</ext-link></p></list-item></list>
+</td></tr><tr><td align="center" rowspan="1" colspan="1">ZJ00M</td><td align="center" rowspan="1" colspan="1">China, Zhejiang</td><td align="center" rowspan="1" colspan="1">2000</td><td align="center" rowspan="1" colspan="1">Muscovy duck</td><td align="center" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="KF154110:KF154119">KF154110–KF154119</ext-link></td></tr><tr><td align="center" rowspan="1" colspan="1">SH12</td><td align="center" rowspan="1" colspan="1">China, Guangdong</td><td align="center" rowspan="1" colspan="1">2012</td><td align="center" rowspan="1" colspan="1">Muscovy duck</td><td align="center" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="MH510245:MH510254">MH510245–MH510254</ext-link></td></tr><tr><td align="center" rowspan="1" colspan="1">SD‐12</td><td align="center" rowspan="1" colspan="1">China, Shandong</td><td align="center" rowspan="1" colspan="1">2012</td><td align="center" rowspan="1" colspan="1">Mallard wild duck</td><td align="center" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="KJ879924:KJ879933">KJ879924–KJ879933</ext-link></td></tr><tr><td align="center" rowspan="1" colspan="1">DH13</td><td align="center" rowspan="1" colspan="1">China</td><td align="center" rowspan="1" colspan="1">2013</td><td align="center" rowspan="1" colspan="1">Muscovy duck</td><td align="center" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="MH510255:MH510264">MH510255–MH510264</ext-link></td></tr><tr><td align="left" rowspan="1" colspan="1">GRV</td><td align="center" rowspan="1" colspan="1">D20‐99</td><td align="center" rowspan="1" colspan="1">Hungary</td><td align="center" rowspan="1" colspan="1">1999</td><td align="center" rowspan="1" colspan="1">Goose</td><td align="center" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="KF809662:KF809671">KF809662–KF809671</ext-link></td></tr><tr><td align="left" rowspan="1" colspan="1">NGRV</td><td align="center" rowspan="1" colspan="1">03G</td><td align="center" rowspan="1" colspan="1">China</td><td align="center" rowspan="1" colspan="1">2003</td><td align="center" rowspan="1" colspan="1">Goose</td><td align="center" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="JX145328:JX145337">JX145328–JX145337</ext-link></td></tr></tbody></table><table-wrap-foot><fn id="tbed7746288-note-0003"><p>
+<italic toggle="yes">Note</italic>: Strains marked with  <sup>∗</sup> in the upper right corner are isolates from this study. XT18 and LY20 were sequenced in our previous studies, and the other eight isolates were newly sequenced here.</p></fn></table-wrap-foot></table-wrap></sec><sec id="sec-0004"><title>2.2. Viral Whole‐Genome Sequencing and Assembly</title><p>Viral RNA was extracted using the Total Viral RNA Isolation Kit. Sequencing libraries were constructed with the TruSeq RNA Sample Preparation Kit. Following mRNA purification, RNA was fragmented and reverse‐transcribed to synthesize first‐strand cDNA, followed by second‐strand cDNA synthesis. After end repair, A‐tailing, and Illumina adapter ligation, the libraries were enriched by PCR amplification. Purified libraries were subjected to paired‐end sequencing on the HiSeq platform by Shanghai Personal Biotechnology Co., Ltd. Raw reads were processed to remove adapters and nontarget sequences such as ribosomal RNA and then de novo assembly using CLC Genomic Workbench V7.5. The resulting contigs were aligned against reference genomes and refined by remapping raw reads, and consensus sequences were finally extracted.</p></sec><sec id="sec-0005"><title>2.3. Sequence Analysis</title><p>The obtained NDRV sequences were edited, assembled, and corrected using EditSeq from the DNASTAR Lasergene 12 Core Suite (DNASTAR, Inc.), and predicted open reading frames (ORFs) with corresponding deduced aa sequences. Sequence homology assessments were performed using BLASTN online (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://blast.ncbi.nlm.nih.gov/Blast.cgi" ext-link-type="uri">http://blast.ncbi.nlm.nih.gov/Blast.cgi</ext-link>) against published sequences. nt and aa identity alignments were conducted using Clustal W in MegAlign. aa disorder analysis was done using Jalview desktop Version 2.11.5.2.</p></sec><sec id="sec-0006"><title>2.4. Phylogenetic Analysis</title><p>We constructed phylogenetic trees using MEGA V7.0 for all 10 gene‐segment sequences from this study and the corresponding reference sequences (Table <xref rid="tbl-0001" ref-type="table">1</xref>). Trees were generated with the neighbor‐joining method, and branch node confidence was assessed via 1000 bootstrap replicates.</p></sec><sec id="sec-0007"><title>2.5. Whole‐Genome Visualization Analysis</title><p>Whole‐genome visualization analysis was performed using the mVISTA online platform (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://genome.lbl.gov/vista/mvista/submit.shtml" ext-link-type="uri">http://genome.lbl.gov/vista/mvista/submit.shtml</ext-link>). Sequence identity curves were generated to display conserved regions and variable hotspots among different strains, with pink regions indicating identity ≥95% and white regions indicating identity &lt;95%.</p></sec><sec id="sec-0008"><title>2.6. Recombination Analysis</title><p>Recombination signal scanning across the NDRV whole‐genome sequences was performed using the recombination detection program (RDP5, Version 5.5) and similarity plotting (Simplot). In RDP5, we simultaneously applied seven detection algorithms: RDP, GENECONV, MaxChi, Chimaera, SiScan, LARD, and 3Seq. To control false positives, we considered a gene segment as harboring a credible recombination event only when detected by five or more algorithms with a <italic toggle="yes">p</italic>‐value &lt; 10<sup>−14</sup>. Subsequently, maximum likelihood (ML) phylogenetic trees were constructed in MEGA V7.0 to confirm precise breakpoints and likely parental sources.</p></sec><sec id="sec-0009"><title>2.7. Pathogenicity Analysis Against Spleen</title><p>We selected three representative NDRV isolates (XT18, SDLS, and SDYC) and administered them at the same dose (10<sup>5</sup> TCID<sub>50</sub> per duckling) via intravenous injection to 1‐day‐old Cherry Valley ducklings. The ducklings were purchased from a commercial hatchery in Tai’an, Shandong Province. Before inoculation, serum and cloacal swab samples were collected and tested by qPCR to confirm that the ducklings were free of NDRV and other duck pathogens, and serum samples were confirmed negative for NDRV antibodies using an indirect ELISA. At 1, 2, 3, 5, 7, 9, 11, 13, 15, 17, 19, and 21 days postinfection (dpi), three experimental ducklings were randomly selected from each group. Prior to euthanasia, ducklings were rendered deeply unconscious via inhalation of high‐concentration CO<sub>2</sub>, followed immediately by intravenous exsanguination to ensure rapid, humane death. Following euthanasia, spleen tissues were collected, fixed in 10% neutral formalin, paraffin‐embedded, sectioned, and stained with hematoxylin–eosin (HE) for histopathological examination. We extracted total RNA from spleens and quantified viral loads using a TaqMan probe‐based real‐time quantitative PCR assay previously established [<xref rid="bib-0024" ref-type="bibr">24</xref>], with primer and probe as follows: NDRV‐F: CCCGGATTCTCGATGAATGGT, NDRV‐R: CGACCCACTGCTGGATACAAG, NDRV‐probe: FAM‐AACGCCTGTGCACGAGCTGAAC‐TAMRA. Fluorescence signals were analyzed using LightCycler96 SW 1.1 software. At each time point, three ducklings per group were sampled as three biological replicates, and the extracted total RNA was diluted to the same concentration prior to quantification. Viral loads are expressed as viral genome copies per μg of total RNA (copy numbers/μg RNA), and data are presented as the mean ± standard deviation (SD). Statistical analyses were performed using GraphPad Prism 9.0 (GraphPad Software, USA).</p></sec></sec><sec id="sec-0010"><title>3. Results</title><sec id="sec-0011"><title>3.1. Genomic Characteristics of the Isolates</title><p>Ten NDRV strains isolated between 2018 and 2023 were analyzed in this study. Eight of them were newly sequenced, while the genomes of XT18 and LY20 were previously deposited by our team and were reanalyzed here. The assembled full‐length genome was 23,418 bp, comprising 10 linear dsRNA segments, ranging from 1191 bp (S4) to 3959 bp (L1). All segments had the ARV species‐specific conserved terminal sequences at both ends (5<sup>′</sup>‐GCUUUU and 3<sup>′</sup>‐UCAUC). Except for the tricistronic S1 gene, the remaining nine segments were monocistronic, encoding a total of 12 viral proteins from 98 aa (p10) to 1294 aa (λA). Coding assignments matched those of other known NDRV strains.</p></sec><sec id="sec-0012"><title>3.2. Sequence Identity Analysis</title><p>To assess the genetic diversity, we performed nt and deduced aa sequence homology analyses on the complete genome sequences. The nt identity among our isolates ranged from 86.9% to 99.9% and aa identity from 94.8% to 100.0% across all segments (Table <xref rid="tbl-0002" ref-type="table">2</xref>). However, variation varied markedly among segments. Specifically, the L2 (nt 93.3%–95.3%), M1 (nt 94.3%–97.1%), S2 (nt 86.9%–96.4%), S3 (nt 95.3%–98.2%), and S4 (nt 93.9%–97.2%) showed relatively lower nt homologies, with their encoded proteins (λB, μA, σA, σB, and σNS) also showing corresponding aa variations. Notably, the σC encoding gene, which is traditionally considered a hypervariable region, showed nt and aa identities of 97.2%–99.6% and 97.2%–99.7%, respectively, in this study, not exhibiting the expected higher variability. These results indicate that, in addition to the traditionally hypervariable S1 gene, other segments such as L2, M1, S2, and S4 also harbor considerable sequence diversity among currently circulating NDRV strains. Whether this variability reflects differential selection pressure requires formal selection analysis in future studies.</p><table-wrap position="float" id="tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Sequence identities between NDRV isolate SDYC and other waterfowl‐derived orthoreovirus strains.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th rowspan="2" align="left" colspan="1">Strain</th><th colspan="3" align="center" rowspan="1">Highest identity NDRV strain</th><th colspan="2" align="center" rowspan="1">Among all NDRV strains</th><th colspan="2" align="center" rowspan="1">Among DRV strains</th><th align="center" rowspan="1" colspan="1">Highest identity other strain</th></tr><tr><th align="center" rowspan="1" colspan="1">Strain</th><th align="center" rowspan="1" colspan="1">nt</th><th align="center" rowspan="1" colspan="1">aa</th><th align="center" rowspan="1" colspan="1">nt</th><th align="center" rowspan="1" colspan="1">aa</th><th align="center" rowspan="1" colspan="1">nt</th><th align="center" rowspan="1" colspan="1">aa</th><th align="center" rowspan="1" colspan="1">(nt/aa)</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">λA</td><td align="center" rowspan="1" colspan="1">XT18</td><td align="center" rowspan="1" colspan="1">99.2</td><td align="center" rowspan="1" colspan="1">99.8</td><td align="center" rowspan="1" colspan="1">96.6–99.2</td><td align="center" rowspan="1" colspan="1">99.4–99.8</td><td align="center" rowspan="1" colspan="1">97.1–98.0</td><td align="center" rowspan="1" colspan="1">99.1–99.8</td><td align="center" rowspan="1" colspan="1">SH12 (98.6/99.8)</td></tr><tr><td align="left" rowspan="1" colspan="1">λB</td><td align="center" rowspan="1" colspan="1">XT18</td><td align="center" rowspan="1" colspan="1">95.3</td><td align="center" rowspan="1" colspan="1">97.9</td><td align="center" rowspan="1" colspan="1">92.9–95.3</td><td align="center" rowspan="1" colspan="1">97.3–97.9</td><td align="center" rowspan="1" colspan="1">93.6–93.8</td><td align="center" rowspan="1" colspan="1">97.9</td><td align="center" rowspan="1" colspan="1">NP03 (94.1/97.6)</td></tr><tr><td align="left" rowspan="1" colspan="1">λC</td><td align="center" rowspan="1" colspan="1">SDWF21</td><td align="center" rowspan="1" colspan="1">99.0</td><td align="center" rowspan="1" colspan="1">99.5</td><td align="center" rowspan="1" colspan="1">96.8–99.0</td><td align="center" rowspan="1" colspan="1">98.8–99.7</td><td align="center" rowspan="1" colspan="1">96.5–98.4</td><td align="center" rowspan="1" colspan="1">98.8–99.2</td><td align="center" rowspan="1" colspan="1">ZJ00M (98.6/99.3)</td></tr><tr><td align="left" rowspan="1" colspan="1">μA</td><td align="center" rowspan="1" colspan="1">XT18</td><td align="center" rowspan="1" colspan="1">97.1</td><td align="center" rowspan="1" colspan="1">99.0</td><td align="center" rowspan="1" colspan="1">94.3–97.1</td><td align="center" rowspan="1" colspan="1">96.3–99.0</td><td align="center" rowspan="1" colspan="1">95.5–96.5</td><td align="center" rowspan="1" colspan="1">98.4–98.5</td><td align="center" rowspan="1" colspan="1">ZJ00M (95.7/98.2)</td></tr><tr><td align="left" rowspan="1" colspan="1">μB</td><td align="center" rowspan="1" colspan="1">XT18</td><td align="center" rowspan="1" colspan="1">99.7</td><td align="center" rowspan="1" colspan="1">99.7</td><td align="center" rowspan="1" colspan="1">96.8–99.7</td><td align="center" rowspan="1" colspan="1">97.9–100</td><td align="center" rowspan="1" colspan="1">96.8–98.2</td><td align="center" rowspan="1" colspan="1">97.8–98.8</td><td align="center" rowspan="1" colspan="1">SD‐12 (98.0/98.5)</td></tr><tr><td align="left" rowspan="1" colspan="1">μNS</td><td align="center" rowspan="1" colspan="1">SDWF21</td><td align="center" rowspan="1" colspan="1">99.9</td><td align="center" rowspan="1" colspan="1">100</td><td align="center" rowspan="1" colspan="1">96.0–99.9</td><td align="center" rowspan="1" colspan="1">97.6–100</td><td align="center" rowspan="1" colspan="1">97.8–98.3</td><td align="center" rowspan="1" colspan="1">98.4–98.9</td><td align="center" rowspan="1" colspan="1">ZJ00M (98.4/98.7)</td></tr><tr><td align="left" rowspan="1" colspan="1">p10</td><td align="center" rowspan="1" colspan="1">XT18/SDLC23/SY</td><td align="center" rowspan="1" colspan="1">99.9</td><td align="center" rowspan="1" colspan="1">100</td><td align="center" rowspan="1" colspan="1">95.9–99.0</td><td align="center" rowspan="1" colspan="1">96.9–100</td><td align="center" rowspan="1" colspan="1">96.6–97.6</td><td align="center" rowspan="1" colspan="1">98.0–99.0</td><td align="center" rowspan="1" colspan="1">SD‐12 (98.0/99.0)</td></tr><tr><td align="left" rowspan="1" colspan="1">p17</td><td align="center" rowspan="1" colspan="1">JSSQ22/SDLH23</td><td align="center" rowspan="1" colspan="1">99.0</td><td align="center" rowspan="1" colspan="1">99.4</td><td align="center" rowspan="1" colspan="1">96.3–99.0</td><td align="center" rowspan="1" colspan="1">95.1–99.4</td><td align="center" rowspan="1" colspan="1">96.3–97.8</td><td align="center" rowspan="1" colspan="1">95.7–96.3</td><td align="center" rowspan="1" colspan="1">NP03(97.8/95.7)</td></tr><tr><td align="left" rowspan="1" colspan="1">σC</td><td align="center" rowspan="1" colspan="1">XT18/JSSQ22/SY</td><td align="center" rowspan="1" colspan="1">99.6</td><td align="center" rowspan="1" colspan="1">99.7</td><td align="center" rowspan="1" colspan="1">95.0–99.6</td><td align="center" rowspan="1" colspan="1">94.1–99.7</td><td align="center" rowspan="1" colspan="1">95.7–97.9</td><td align="center" rowspan="1" colspan="1">96.7–98.8</td><td align="center" rowspan="1" colspan="1">SD‐12 (98.2/97.8)</td></tr><tr><td align="left" rowspan="1" colspan="1">σA</td><td align="center" rowspan="1" colspan="1">XT18</td><td align="center" rowspan="1" colspan="1">96.4</td><td align="center" rowspan="1" colspan="1">98.8</td><td align="center" rowspan="1" colspan="1">86.7–96.4</td><td align="center" rowspan="1" colspan="1">96.6–98.8</td><td align="center" rowspan="1" colspan="1">86.1–95.6</td><td align="center" rowspan="1" colspan="1">97.1–98.6</td><td align="center" rowspan="1" colspan="1">SH12 (95.9/98.6)</td></tr><tr><td align="left" rowspan="1" colspan="1">σB</td><td align="center" rowspan="1" colspan="1">SDWF21</td><td align="center" rowspan="1" colspan="1">98.2</td><td align="center" rowspan="1" colspan="1">98.6</td><td align="center" rowspan="1" colspan="1">95.3–98.2</td><td align="center" rowspan="1" colspan="1">94.8–98.6</td><td align="center" rowspan="1" colspan="1">96.1–97.5</td><td align="center" rowspan="1" colspan="1">96.5–98.4</td><td align="center" rowspan="1" colspan="1">SH12 (97.3/98.4)</td></tr><tr><td align="left" rowspan="1" colspan="1">σNS</td><td align="center" rowspan="1" colspan="1">SDWF21</td><td align="center" rowspan="1" colspan="1">97.3</td><td align="center" rowspan="1" colspan="1">99.7</td><td align="center" rowspan="1" colspan="1">93.9–97.1</td><td align="center" rowspan="1" colspan="1">98.9–99.7</td><td align="center" rowspan="1" colspan="1">91.8–96.5</td><td align="center" rowspan="1" colspan="1">97.0–99.5</td><td align="center" rowspan="1" colspan="1">SH12 (96.0/99.5)</td></tr></tbody></table><table-wrap-foot><fn id="tbed7746288-note-0004"><p>
+<italic toggle="yes">Note</italic>: “nt” represents nucleotide sequences, while “aa” denotes amino acid sequences. Screening for the strain with the highest identity is primarily based on nucleotide sequence identity. The term “highest identity with other strains” specifically refers to the identity comparison between the SDYC strain and isolates of MDRV, NDRV, GRV, and NGRV.</p></fn></table-wrap-foot></table-wrap><p>Comparison of our isolates with domestic and international reference strains revealed nt identities of 86.7%–99.9% and aa identities of 94.1%–100.0% across all gene segments. Against representative DRV strains, the nt and aa identities were 86.1%–98.4% and 95.7%–99.8%, respectively, further substantiating the marked genetic divergence between NDRV and classical DRV. Taking isolate SDYC as an example, its different gene segments showed the highest sequence identity with strains of different origins, such as XT18 and SDWF21. This mosaic distribution provides fresh evidence for frequent reassortment during NDRV evolution.</p></sec><sec id="sec-0013"><title>3.3. Phylogenetic Analysis</title><p>To investigate the phylogenetic relationships, we built trees based on the nt sequences of all 10 segments (Figure <xref rid="fig-0001" ref-type="fig">1</xref>). In general, for L and M genes, NDRV isolates, both ours and reference strains, clustered together, with clear genetic differentiation from classical DRV, MDRV, and GRV. However, some NDRV isolates clustered closely with classical strains in specific segments. For instance, strain SD19‐6201 clustered tightly with the DRV isolate TH11 at the L1 gene. Strain JS0122 clustered closely with the MDRV isolate J18 across multiple gene segments (L1, L2, M1, and M2) but was genetically distant from other NDRV isolates in the remaining gene segments. This topological incongruence among segment‐specific phylogenies suggests that JS0122 may have arisen through reassortment between the NDRV and MDRV lineages. A similar pattern was observed for SD19‐6201. At the S1 locus, all NDRV isolates except JS0122 and SD19‐6201 formed a highly clustered group. In contrast, certain NDRV isolates formed independent phylogenetic lineages at the S2, S3, and S4 gene, namely, SDYC (S2), JS0122 (S3), and SDLH23 (S4), which may also reflect reassortment or strong lineage‐specific selection in these segments.</p><fig position="float" fig-type="Figure" id="fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Phylogenetic analysis of waterfowl‐derived orthoreovirus. The NDRV isolates obtained in this study are marked with red triangles.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="TBED-2026-7746288-g005.webp"/></fig></sec><sec id="sec-0014"><title>3.4. Whole‐Genome Visualization Analysis</title><p>We performed whole‐genome identity comparisons between our isolates and reference strains using mVISTA. The overall similarity was high across the entire genome, indicating that the NDRV genome is highly conserved (Figure <xref rid="fig-0002" ref-type="fig">2</xref>). Nevertheless, we observed significant variations (identity &lt; 95%) in the L2, M1, S2, and S4 segments among different strains, pointing to local mutation hotspots. Several strains, including GX‐Y7, SD19‐6201, and SDWF21, showed some degree of sequence divergence from the main group in multiple segments. Overall, the NDRV genomic backbone is highly conserved, but specific gene segments display considerable sequence diversity, which may relate to immune evasion and adaptive evolution.</p><fig position="float" fig-type="Figure" id="fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Whole‐genome visualization analysis using mVISTA. Pink areas represent ≥95% identity, white areas represent &lt;95% identity. The scale bar indicates the approximate length of the concatenated genome.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="TBED-2026-7746288-g002.webp"/></fig></sec><sec id="sec-0015"><title>3.5. aa Variation Analysis</title><p>In the four proteins λB, μA, σA, and σNS, known functional motifs, including the RNA polymerase motif in λB and the dsRNA‐binding active sites in σA, remained intact, with no aa substitutions or deletions detected. In contrast, the σC protein exhibited marked aa sequence diversity. Within its antigen‐binding and cell receptor‐binding regions, the newly isolated strains SDYC, SDWF21, LY20, JS0122, SDLH23, and SDZB23 all had aa mutations to varying degrees. Notably, JS0122 carried 6 and 4 aa variations in these two functional regions, respectively, while the reference strain ZSS‐FJ20 showed 9 and 10 variations. Of particular interest, JS0122 and ZSS‐FJ20 shared a highly consistent pattern of aa substitutions at multiple positions (Table <xref rid="tbl-0003" ref-type="table">3</xref>).</p><table-wrap position="float" id="tbl-0003" content-type="Table" orientation="portrait"><label>Table 3</label><caption><p>Amino acid variations in NDRV isolates at the conserved functional motifs of σC, λA, μA, σA, and σNS proteins.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th rowspan="2" align="left" colspan="1">Protein</th><th rowspan="2" align="center" colspan="1">Conserved motifs with different biological functions</th><th colspan="3" align="center" rowspan="1">Amino acid variant sites</th></tr><tr><th align="center" rowspan="1" colspan="1">Strain</th><th align="center" rowspan="1" colspan="1">Number</th><th align="center" rowspan="1" colspan="1">Difference site of aa</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">λB</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p>RNA polymerase</p></list-item><list-item><p>(<sup>522</sup>RxxRxI<sup>527</sup>, <sup>584</sup>DxxxxDxS<sup>591</sup>, <sup>680</sup>PSGxxxT<sup>686</sup>, <sup>732</sup>GDD<sup>734</sup>)</p></list-item></list>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1">μA</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p>ATPase conserved <sup>(403</sup>GLCMPKGSFKS<sup>413</sup>)</p></list-item><list-item><p>N6‐adenine‐specific DNA methyltransferase (<sup>458</sup>LALDPPF<sup>464</sup>)</p></list-item></list>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td rowspan="12" align="left" colspan="1">σC</td><td rowspan="12" align="center" colspan="1">
+<list list-type="simple"><list-item><p>Antigenicity‐related (22–76, 119−177)</p></list-item><list-item><p>Receptor binding (151–326)</p></list-item></list>
+</td><td align="center" rowspan="1" colspan="1">SDYC <sup>∗</sup>
+</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">298: V‐A</td></tr><tr><td align="center" rowspan="1" colspan="1">SDWF21 <sup>∗</sup>
+</td><td align="center" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">36: D‐E, 151: T‐M</td></tr><tr><td align="center" rowspan="1" colspan="1">LY20 <sup>∗</sup>
+</td><td align="center" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">151: T‐M, 212: I‐L</td></tr><tr><td align="center" rowspan="1" colspan="1">JS0122 <sup>∗</sup>
+</td><td align="center" rowspan="1" colspan="1">8</td><td align="center" rowspan="1" colspan="1">132: A‐S, 138: R‐Q, 149: A‐V, 150: P‐L, 152: Q‐R, 158: H‐Q, 253: A‐V, 277: F‐R</td></tr><tr><td align="center" rowspan="1" colspan="1">SDLH23 <sup>∗</sup>
+</td><td align="center" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">138: R‐Q, 306: T‐I</td></tr><tr><td align="center" rowspan="1" colspan="1">SDZB23 <sup>∗</sup>
+</td><td align="center" rowspan="1" colspan="1">3</td><td align="center" rowspan="1" colspan="1">199: S‐A, 212: I‐L, 293: S‐A</td></tr><tr><td align="center" rowspan="1" colspan="1">GX‐Y7</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">199: S‐A</td></tr><tr><td align="center" rowspan="1" colspan="1">SD19‐6201</td><td align="center" rowspan="1" colspan="1">5</td><td align="center" rowspan="1" colspan="1">63: T‐I, 74: S‐G, 138: R‐Q, 158: H‐Q, 253: A‐V, 306: T‐I, 310: Q‐R</td></tr><tr><td align="center" rowspan="1" colspan="1">LRS‐GD20</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">199: S‐A</td></tr><tr><td align="center" rowspan="1" colspan="1">ZSS‐FJ20</td><td align="center" rowspan="1" colspan="1">14</td><td align="center" rowspan="1" colspan="1">55: T‐M, 57: A‐T, 132: A‐S, 138: R‐Q, 149: A‐V, 150: P‐L, 152: Q‐R, 158: S‐Q, 161: N‐D, 183: A‐T, 223: M‐L, 226: Q‐P, 227: N‐T, 247: I‐M, 253: A‐V, 310: Q‐L</td></tr><tr><td align="center" rowspan="1" colspan="1">YL</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">151: T‐M, 200: G‐D, 310: Q‐R</td></tr><tr><td align="center" rowspan="1" colspan="1">QAU001</td><td align="center" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">25: T‐M, 132: A‐S, 151: T‐M, 200: G‐D, 310: F‐R</td></tr><tr><td align="left" rowspan="1" colspan="1">σA</td><td align="center" rowspan="1" colspan="1">dsRNA‐binding active site motif (<sup>155</sup>R–R<sup>172</sup>)</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1">σNS</td><td align="center" rowspan="1" colspan="1">ssRNA binding arginine residues (R<sup>6</sup>, R<sup>11</sup>, R<sup>234</sup>, R<sup>287</sup>, R<sup>365</sup>)</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr></tbody></table><table-wrap-foot><fn id="tbed7746288-note-0005"><p>
+<italic toggle="yes">Note</italic>: Strains marked with  <sup>∗</sup> in the upper right corner are isolates from this study.</p></fn></table-wrap-foot></table-wrap><p>Further analysis of the spatial distribution of variant sites revealed that the region spanning aa 85–158 of the σC constitutes a hypervariable domain (Figure <xref rid="fig-0003" ref-type="fig">3</xref>). In λB, variations are primarily in the N‐terminal residues 11–50. Strain LY20 harbors a high density of variant sites in μA. Variations in σA are distributed randomly across the full‐length sequence, whereas variations in σNS are relatively clustered in the C‐terminal region spanning residues 321–340 (Supporting Information: Figures <xref rid="sec-0026" ref-type="sec">S1</xref>–<xref rid="sec-0026" ref-type="sec">S4</xref>).</p><fig position="float" fig-type="Figure" id="fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>Amino acid sequence variation in the σC protein of NDRV isolates.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="TBED-2026-7746288-g004.webp"/></fig></sec><sec id="sec-0016"><title>3.6. Recombination Analysis</title><p>As a segmented RNA virus, NDRV can undergo both intrasegment recombination and segment reassortment during mixed infections. Our recombination analysis revealed that strains XT18 and LY20 each carried intrasegment recombination events. Specifically, the M2 segment of XT18 was identified as a recombinant sequence, with SDYC as the major parent and HN5d as the minor parent (Figure <xref rid="fig-0004" ref-type="fig">4</xref>A). The S4 segment of LY20 was likewise a recombinant, with GX‐Y7 as the major parent and SDYC as the minor parent (Figure <xref rid="fig-0004" ref-type="fig">4</xref>B). All these recombination events met the statistical criteria of positive detection by at least five recombination algorithms with <italic toggle="yes">p</italic>‐values &lt; 10<sup>−14</sup> (Table <xref rid="tbl-0004" ref-type="table">4</xref>), whereas no reliable recombination signals were detected in the other segments.</p><fig position="float" fig-type="Figure" id="fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>Reassortment Analysis of NDRV Isolates XT18 and LY20. (A) Reassortment analysis between strain XT18 and other isolates (B) Reassortment analysis between strain LY20 and other isolates.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="TBED-2026-7746288-g003.webp"/></fig><table-wrap position="float" id="tbl-0004" content-type="Table" orientation="portrait"><label>Table 4</label><caption><p>Possible recombination events present in NDRV XT18 and LY20 strains.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Strain</th><th align="center" rowspan="1" colspan="1">Gene segment</th><th align="center" rowspan="1" colspan="1">
+<p>Major parent</p>
+<p>(similarity %)</p>
+</th><th align="center" rowspan="1" colspan="1">
+<p>Minor parent</p>
+<p>(similarity %)</p>
+</th><th align="center" rowspan="1" colspan="1">
+<p>Detection methods</p>
+<p>(<italic toggle="yes">p</italic>‐value)</p>
+</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">XT18</td><td align="center" rowspan="1" colspan="1">M2</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p>SDYC</p></list-item><list-item><p>(99%)</p></list-item></list>
+</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p>HN5d</p></list-item><list-item><p>(99.2%)</p></list-item></list>
+</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p>RDP (1.424 × 10<sup>−15</sup>)</p></list-item><list-item><p>GENECONV (3.023 × 10<sup>−14</sup>)</p></list-item><list-item><p>MaxChi (4.379 × 10<sup>−16</sup>)</p></list-item><list-item><p>Chimaera (3.679 × 10<sup>−16</sup>)</p></list-item><list-item><p>3Seq (3.093 × 10<sup>−17</sup>)</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">LY20</td><td align="center" rowspan="1" colspan="1">S4</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p>GX‐Y7</p></list-item><list-item><p>(98.4%)</p></list-item></list>
+</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p>SDYC</p></list-item><list-item><p>(99.3%)</p></list-item></list>
+</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p>RDP (8.538 × 10<sup>−15</sup>)</p></list-item><list-item><p>GENECONV (1.858 × 10<sup>−15</sup>)</p></list-item><list-item><p>MaxChi (1.967 × 10<sup>−14</sup>)</p></list-item><list-item><p>Chimaera (5.737 × 10<sup>−15</sup>)</p></list-item><list-item><p>SiScan (4.404 × 10<sup>−15</sup>)</p></list-item><list-item><p>3Seq (5.307 × 10<sup>−10</sup>)</p></list-item></list>
+</td></tr></tbody></table></table-wrap></sec><sec id="sec-0017"><title>3.7. Pathogenicity Analysis Against Spleen</title><p>Pathogenicity analysis in duckling spleens revealed that XT18 infection caused relatively mild splenic lesions, with only scattered necrotic foci. In contrast, SDLS and SDYC induced severe splenic necrosis at 7 dpi and 5 dpi, respectively, with necrotic lesions almost covering the entire splenic surface. By 15 dpi, necrotic symptoms had markedly improved in all groups (Figure <xref rid="fig-0005" ref-type="fig">5</xref>A). Histopathological examination revealed significant differences in the extent and progression of splenic damage among the three isolates. XT18 showed the weakest pathogenicity, with no obvious lesions at 2 dpi, necrosis of white pulp lymphoid follicles with architecture that remained discernible at 5 dpi, splenic sinus dilation and lymphocyte depletion at 7 dpi, and only mild congestion and macrophage infiltration with gradual recovery by 15 dpi. SDLS presented with splenic pulp congestion, fibrinoid exudation, and lymphocyte necrosis at 2 dpi, aggravated congestion and structural obliteration at 5 dpi, tissue necrolysis with neutrophilic infiltration at 9–11 dpi, and persistent congestion and macrophage infiltration at 15 dpi. SDYC exhibited the most severe splenic pathology, with severe splenic pulp congestion and extensive fibrinoid exudation at 2 dpi, tissue necrolysis at 5 dpi, marked lymphocyte depletion and vascular wall thickening at 7 dpi, granuloma formation at 9 dpi, and replacement of necrotic areas by fibrous tissue at 15 dpi, representing the longest duration of lesions (Figure <xref rid="fig-0005" ref-type="fig">5</xref>B). Dynamic viral load monitoring showed that in the early phase, all three strains were detectable with an upward trend. During the middle and late phases, SDYC maintained relatively higher viral loads, being significantly higher than XT18 at 7 dpi (<italic toggle="yes">p</italic> = 0.028) and significantly higher than both XT18 and SDLS at 13 dpi (<italic toggle="yes">p</italic> = 0.0003 and <italic toggle="yes">p</italic> = 0.0006, respectively) (Figure <xref rid="fig-0005" ref-type="fig">5</xref>C). This indicates that SDYC may have a greater adaptive capacity for sustained replication in the spleen.</p><fig position="float" fig-type="Figure" id="fig-0005" orientation="portrait"><label>Figure 5</label><caption><p>Splenic pathological damage induced by NDRV infection in ducklings. (A) Gross pathological changes in the spleens of ducklings following NDRV infection. (B) Histopathological changes in the spleens of ducklings following NDRV infection. No significant pathological changes were observed in the control group from 2 to 15 dpi. XT18‐infected group: at 2 dpi, no obvious pathological changes were evident; at 5 dpi, lymphoid follicle necrosis was observed in the splenic white pulp, with relatively clear demarcation between the white and red pulp; at 7 dpi, splenic sinus dilation was noted, with reduced lymphocyte necrosis and loss of clear splenic architecture; at 9 dpi, lymphocyte necrosis persisted with red pulp cell necrosis and vascular wall thickening; at 11 dpi, splenic sinus dilation and reticular cell hyperplasia were observed; and at 15 dpi, mild splenic congestion and macrophage infiltration were present. SDLS‐infected group: at 2 dpi, splenic pulp congestion, fibrinoid exudation, and lymphocyte necrosis were evident; at 5 dpi, splenic congestion, lymphocyte necrosis and disintegration, reduced red pulp cell numbers, loss of structural integrity, and macrophage infiltration were observed; at 7 dpi, diminished lymphocyte necrosis was accompanied by splenic corpuscle and cord atrophy, with substantial fibrinoid exudation and inflammatory cell infiltration; at 9 dpi, tissue necrosis and disintegration, congestion, and neutrophilic infiltration were seen; at 11 dpi, congestion and neutrophilic infiltration persisted; and at 15 dpi, splenic congestion and macrophage infiltration were noted. SDYC‐infected group: at 2 dpi, severe splenic pulp congestion was accompanied by abundant homogeneously eosinophilic fibrinoid exudate, with scattered neutrophils and lymphocytes; at 5 dpi, focal tissue necrosis and disintegration, congestion, lymphocytolysis, and neutrophilic infiltration were observed; at 7 dpi, extensive tissue necrosis and disintegration with marked lymphocyte depletion due to necrosis, vascular wall thickening, and abundant lymphocytes aggregated along the inner vascular wall were seen; at 9 dpi, focal tissue necrosis with granuloma formation was evident; at 11 dpi, splenic sinus dilation, focal necrosis and disintegration, and macrophage infiltration were present; and at 15 dpi, necrotic areas of the spleen were replaced by fibrous tissue, with scattered lymphocytes. (C) Dynamic changes in splenic viral loads in ducklings postinfection, as determined by quantitative real‐time PCR. Three ducklings were sampled at each time point as biological replicates. Total RNA was normalized to the same concentration, and data are presented as mean ± SD (copy numbers/μg RNA).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="TBED-2026-7746288-g001.webp"/></fig></sec></sec><sec id="sec-0018"><title>4. Discussion</title><p>The ongoing prevalence and evolution of NDRV pose a persistent threat to China’s waterfowl industry, making the dynamic surveillance of genetic variation, reassortment, and pathogenicity changes critical. Here, we conducted whole‐genome phylogenetic analysis, reassortment detection, and pathogenicity evaluation in ducklings for Chinese NDRV isolates. We identified L2, M1, S2, and S4 as variable hotspot genes, confirmed statistically significant recombination events in the M2 gene of XT18 and the S4 gene of LY20, and found marked differences in splenic pathogenicity and viral replication capacity among isolates (SDYC, SDLS, and XT18). These findings not only enrich the molecular epidemiological data for NDRV but also lay a foundation for understanding the mechanistic links between viral evolution and pathogenicity.</p><p>The continuous evolution of key gene segments represents a crucial strategy for the virus to breach host immune barriers and sustain circulation [<xref rid="bib-0025" ref-type="bibr">25</xref>, <xref rid="bib-0026" ref-type="bibr">26</xref>]. Different NDRV gene segments may have been subjected to divergent selection pressures, with L2, M1, S2, and S4 emerging as new diversity‐rich regions. The traditional view holds that the S1 gene is the most variable segment, as its encoded σC protein is directly exposed to host immune selection [<xref rid="bib-0027" ref-type="bibr">27</xref>]. In our isolates, S1 showed nt homologies of 97.2%–99.6%, and aa variation analysis revealed extensive mutations in σC within both the antigen‐binding and receptor‐binding domains, with the region spanning residues 85–158 showing particularly high variability. Multiple isolates shared a highly consistent pattern of aa substitutions, suggesting that specific mutation combinations may be under positive selection during adaptive evolution. Furthermore, the L2, M1, S2, and S4 segments showed more pronounced diversity. This suggests that beyond the traditional immune‐related genes, segments encoding proteins involved in replication, transcription, or assembly may also accumulate considerable sequence diversity during sustained NDRV prevalence, although the underlying evolutionary forces remain to be determined by formal selection analysis. Existing studies estimate that the average evolutionary rate of ARV is ~2.3 × 10<sup>−3</sup> substitutions per site per year [<xref rid="bib-0028" ref-type="bibr">28</xref>], this relatively rapid rate may indeed underline the differential variation among gene segments. The evolutionary rate differences and their functional implications warrant quantitative assessment in future studies.</p><p>Both intrasegment recombination and segment reassortment contribute to the evolution of orthoreoviruses. In this study, topological incongruence among segment‐specific phylogenies suggested possible reassortment in isolates such as JS0122 and SD19‐6201, whereas RDP5 analysis identified recombination events in the M2 segment of XT18 and the S4 segment of LY20. All recombination events met the criteria of detection by at least five algorithms with <italic toggle="yes">p</italic>‐values &lt; 10<sup>−14</sup>, ensuring high statistical reliability [<xref rid="bib-0029" ref-type="bibr">29</xref>]. Furthermore, our homology analysis yielded a key insight, taking SDYC as an example, different gene segments share the highest sequence identity with distinct donor strains, such as XT18 and SDWF21, and this mosaic distribution itself constitutes indirect evidence for recombination [<xref rid="bib-0019" ref-type="bibr">19</xref>]. Specifically, the M2 segment of XT18 had SDYC as the major parent and HN5d as the minor parent, while the S4 segment of LY20 had GX‐Y7 as the major parent and SDYC as the minor parent. Compared with previously reported recombination or reassortment events in waterfowl orthoreoviruses, which involved the μB‐ and σC‐encoding genes of classical DRV isolate TH11 [<xref rid="bib-0018" ref-type="bibr">18</xref>], multiple host‐derived viruses in the German isolate D2533/4/1‐10 [<xref rid="bib-0019" ref-type="bibr">19</xref>], and the L1 segment of NDRV isolate FJ19 [<xref rid="bib-0020" ref-type="bibr">20</xref>], the M2 and S4 segments identified here have not been previously associated with recombination in NDRV. In addition, the parental strains involved in our events were all of Chinese origin and are currently cocirculating in domestic ducks, suggesting that recombination is occurring among local NDRV strains rather than involving geographically distant or cross‐species donors. Notably, SDYC was confirmed in this study as the most pathogenic strain and also served as a parental strain in both recombination events, and HN5d has been previously reported to carry an 18‐aa deletion in its σC linked to high pathogenicity [<xref rid="bib-0014" ref-type="bibr">14</xref>]. Whether the integration of genetic material from these highly pathogenic strains directly contributes to the pathogenic characteristics of XT18 and LY20 warrants further investigation.</p><p>The host range of NDRV continues to expand, with recent reports increasingly breaking down traditional host barriers [<xref rid="bib-0020" ref-type="bibr">20</xref>, <xref rid="bib-0022" ref-type="bibr">22</xref>, <xref rid="bib-0030" ref-type="bibr">30</xref>], and genetic reassortment may be a key factor driving this expansion [<xref rid="bib-0031" ref-type="bibr">31</xref>, <xref rid="bib-0032" ref-type="bibr">32</xref>]. The newly isolated reassortment strain HZ01/22 has been confirmed to infect chickens and replicate effectively, with partial lethality [<xref rid="bib-0004" ref-type="bibr">4</xref>], contrasting sharply with the conventional view that NDRV has low pathogenicity in chickens. More importantly, natural reassortment events between waterfowl‐ and chicken‐origin orthoreovirus have been clearly documented, confirming active gene exchange at the waterfowl–poultry interface [<xref rid="bib-0033" ref-type="bibr">33</xref>, <xref rid="bib-0034" ref-type="bibr">34</xref>]. Accumulating evidence also supports the role of Anseriformes wild birds as potential reservoir hosts. DRV nucleic acid has been detected in feces from wild ducks, egrets, and swans in eastern China’s coastal wetlands [<xref rid="bib-0022" ref-type="bibr">22</xref>], and Australian researchers have further reported NDRV infection in Pacific black ducks, suggesting transregional spread via the East Asia‐Australasia migratory pathway [<xref rid="bib-0030" ref-type="bibr">30</xref>]. The 10 NDRV isolates in this study were primarily collected from Shandong and Jiangsu, which are key nodes along migratory bird routes. Therefore, the risk of virus introduction through wild waterfowl and subsequent sustained transmission and reassortment in domestic poultry cannot be overlooked, and continued surveillance at the wild bird–domestic poultry interface is warranted.</p><p>Pathogenicity varies considerably among NDRV isolates and correlates closely with genetic characteristics and replication capacity [<xref rid="bib-0003" ref-type="bibr">3</xref>, <xref rid="bib-0035" ref-type="bibr">35</xref>]. In our duckling infection experiments, SDYC caused the most severe splenic lesions and maintained the highest viral loads throughout the middle and late stages of infection among the three tested strains, indicating a stronger ability to induce splenic damage and sustain replication in this target organ. It should be noted, however, that virulence here was inferred from splenic pathology and viral load dynamics rather than being quantitatively compared through comprehensive lesion scoring. Previous studies have indicated that although reassortment between NDRV and classical DRV is common, significant genetic linkage may exist among the gene segments encoding μB, σB, and σC proteins, with specific gene combinations codistribution with pathotypes [<xref rid="bib-0021" ref-type="bibr">21</xref>]. In this study, we found that aa variations in SDYC are primarily concentrated in the N‐terminal region of λB (residues 11–40), which has accumulated extensive substitutions. Given that λB serves as the core RNA‐dependent RNA polymerase mediating transcription and replication, mutations in this region could modulate virulence by altering the enzyme activity or protein–protein interactions. However, this hypothesis requires validation via reverse genetics. NDRV infection can induce immunosuppression in ducks, increasing the risk of secondary bacterial infections such as <italic toggle="yes">Escherichia coli</italic> and <italic toggle="yes">Riemerella anatipestifer</italic> [<xref rid="bib-0027" ref-type="bibr">27</xref>, <xref rid="bib-0036" ref-type="bibr">36</xref>]. However, coinfection does not always lead to aggravated lesions [<xref rid="bib-0037" ref-type="bibr">37</xref>]. The varying degrees of splenic damage induced by different strains may directly modulate the host’s immune response and consequently affect the occurrence and severity of secondary infections.</p><p>This work reports, for the first time, the recombination events and parental origins of the M2 and S4 segments in NDRV, and reveals significant pathogenicity differences among different NDRV isolates. These findings provide important fundamental data for molecular epidemiological surveillance. Future efforts should focus on continued surveillance of NDRV transmission chains, with particular attention to host range dynamics and cross‐species transmission events. The molecular mechanisms underlying viral evolution, especially how specific gene combinations determine virulence and pathotype, merit in‐depth investigation. Strengthening biosecurity measures on farms and reducing mixed infections are essential to minimize viral reassortment events at the source. Only through systematic integration of molecular surveillance, functional validation, and field‐based control measures can effective management of NDRV be achieved in the context of continuous viral evolution.</p></sec><sec id="sec-0019"><title>Author Contributions</title><p>
+<bold>Chenchen Jiang</bold>: investigation, visualization, writing – original draft. <bold>Rongchang Liu</bold>: investigation, visualization, writing – original draft. <bold>Bing Li</bold>: investigation, visualization. <bold>Wenzhe Liu</bold>: investigation, data curation. <bold>Di Lei</bold>: visualization, software. <bold>Yu Huang and Chunhe Wan</bold>: methodology, resources, data curation. <bold>Yi Tang</bold>: conceptualization, data curation, funding acquisition. <bold>Rendong Fang</bold>: funding acquisition, writing – review and editing. <bold>Hongzhi Wang</bold>: conceptualization, funding acquisition, writing – review and editing.</p></sec><sec id="sec-0020"><title>Funding</title><p>This study was supported by grants from the Yunnan Province Major Science and Technology Special Project (Grant 202602AE090011), the Chongqing Technology Innovation and Application Development Project (Grant CSTB2025TIAD‐GPX0004), the Program of Fujian Provincial Key Laboratory for Avian Diseases Control and Prevention (Grant FKADL‐2025‐02), the Chongqing Modern Agricultural Industry Technology System (Grant CQMAITS202614), and the earmarked fund for the China Agriculture Research System (Grant CARS‐42‐19).</p></sec><sec id="sec-0021"><title>Disclosure</title><p>All authors have read and approved the final version of the manuscript.</p></sec><sec id="sec-0022"><title>Ethics Statement</title><p>All animal experiments were performed strictly in accordance with the ARRIVE guidelines and approved by the Animal Ethics Committee of Southwest University (Approval Number LAC2024‐1‐0266). The animal experimental subjects were 1‐day‐old domestic ducklings. Written informed consent was obtained from the animal owners after full explanation of the purpose and procedures of this research prior to the study.</p></sec><sec sec-type="COI-statement" id="sec-0023"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec id="sec-0026"><title>Supporting Information</title><p>Additional supporting information can be found online in the Supporting Information section.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="link-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting Information 1</bold> Figure S1. Amino acid sequence variation in the λB protein of NDRV isolates Supplementary.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="TBED-2026-7746288-s001.jpg" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="link-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting Information 2</bold> Figure S2. Amino acid sequence variation in the μA protein of NDRV isolates.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="TBED-2026-7746288-s004.jpg" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="link-0003" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting Information 3</bold> Figure S3. Amino acid sequence variation in the σA protein of NDRV isolates.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="TBED-2026-7746288-s002.jpg" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="link-0004" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting Information 4</bold> Figure S4. Amino acid sequence variation in the σNS protein of NDRV isolates</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="TBED-2026-7746288-s003.jpg" position="float" orientation="portrait"/></supplementary-material></sec></body><back><sec sec-type="data-availability" id="sec-0025"><title>Data Availability Statement</title><p>All data and results from this study are publicly available. Raw data and Supporting Information supporting the findings have been deposited in Figshare repository (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.6084/m9.figshare.33363789" ext-link-type="uri" specific-use="dataset is-supplemented-by">https://doi.org/10.6084/m9.figshare.33363789</ext-link>). The complete genome sequences of the NDRV isolates generated in this study have been deposited in the NCBI (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/nuccore/" ext-link-type="uri" specific-use="software is-supplemented-by">https://www.ncbi.nlm.nih.gov/nuccore/</ext-link>) under the Accession Number <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="MK749398">MK749398</ext-link> and other associated accession numbers, all of which are listed explicitly in Table <xref rid="tbl-0001" ref-type="table">1</xref>.</p></sec><ref-list><ref id="bib-0001"><label>1</label><mixed-citation publication-type="journal" id="cit-0001">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>X.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>W.</given-names>
+</string-name>, et al.<article-title>Research Note: Genetic Characterization of Novel Duck Reoviruses From Shandong Province, China in 2022</article-title>, <source>Poultry Science</source>. (<year>2023</year>) <volume>102</volume>, no. 10, <pub-id pub-id-type="doi">10.1016/j.psj.2023.102969</pub-id>, <elocation-id>102969</elocation-id>.<pub-id pub-id-type="pmcid">PMC10440558</pub-id><pub-id pub-id-type="pmid">37566967</pub-id></mixed-citation></ref><ref id="bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cit-0002">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gao</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Diao</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Tang</surname>
+<given-names>Y.</given-names>
+</string-name>, <article-title>Isolation and Characterization of a Variant Duck Orthoreovirus Causing Spleen Necrosis in Peking Ducks, China</article-title>, <source>Transboundary and Emerging Diseases</source>. (<year>2019</year>) <volume>66</volume>, no. 5, <fpage>2033</fpage>–<lpage>2044</lpage>, <pub-id pub-id-type="doi">10.1111/tbed.13252</pub-id>.<pub-id pub-id-type="pmid">31131546</pub-id></mixed-citation></ref><ref id="bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cit-0003">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>X.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>S.</given-names>
+</string-name>, et al.<article-title>Isolation and Pathogenicity Analysis of a Novel Orthoreovirus Caused the Outbreak of Duck Viral Arthritis in China</article-title>, <source>Transboundary and Emerging Diseases</source>. (<year>2023</year>) <volume>2023</volume>, 2023<pub-id pub-id-type="doi">10.1155/2023/8179312</pub-id>, <elocation-id>8179312</elocation-id>.<pub-id pub-id-type="pmcid">PMC12016782</pub-id><pub-id pub-id-type="pmid">40303738</pub-id></mixed-citation></ref><ref id="bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cit-0004">
+<string-name name-style="western">
+<surname>Sun</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Guo</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Shen</surname>
+<given-names>J.</given-names>
+</string-name>, et al.<article-title>Genetics and Biological Characteristics of Duck Reoviruses Isolated From Ducks and Geese in China</article-title>, <source>Veterinary Research</source>. (<year>2025</year>) <volume>56</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s13567-025-01470-7</pub-id>, <elocation-id>30</elocation-id>.<pub-id pub-id-type="pmcid">PMC11803967</pub-id><pub-id pub-id-type="pmid">39915856</pub-id></mixed-citation></ref><ref id="bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cit-0005">
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yu</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wei</surname>
+<given-names>W.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Novel Duck Reovirus: A Comprehensive Review of Molecular Pathogenesis and Advances in Diagnosis and Vaccination</article-title>, <source>Poultry Science</source>. (<year>2026</year>) <volume>105</volume>, no. 4, <pub-id pub-id-type="doi">10.1016/j.psj.2026.106468</pub-id>, <elocation-id>106468</elocation-id>.<pub-id pub-id-type="pmcid">PMC12860602</pub-id><pub-id pub-id-type="pmid">41587526</pub-id></mixed-citation></ref><ref id="bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cit-0006">
+<string-name name-style="western">
+<surname>Benavente</surname>
+<given-names>J.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Martínez-Costas</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Avian Reovirus: Structure and Biology</article-title>, <source>Virus Research</source>. (<year>2007</year>) <volume>123</volume>, no. 2, <fpage>105</fpage>–<lpage>119</lpage>, <pub-id pub-id-type="doi">10.1016/j.virusres.2006.09.005</pub-id>.<pub-id pub-id-type="pmid">17018239</pub-id></mixed-citation></ref><ref id="bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cit-0007">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gao</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Baker</surname>
+<given-names>M.</given-names>
+</string-name>, et al.<article-title>The Structure of a 12-Segmented dsRNA Reovirus: New Insights Into Capsid Stabilization and Organization</article-title>, <source>PLoS Pathogens</source>. (<year>2023</year>) <volume>19</volume>, no. 4, <pub-id pub-id-type="doi">10.1371/journal.ppat.1011341</pub-id>, <elocation-id>e1011341</elocation-id>.<pub-id pub-id-type="pmcid">PMC10155992</pub-id><pub-id pub-id-type="pmid">37083840</pub-id></mixed-citation></ref><ref id="bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cit-0008">
+<string-name name-style="western">
+<surname>Nour</surname>
+<given-names>I.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Mohanty</surname>
+<given-names>S. K.</given-names>
+</string-name>, <article-title>Avian Reovirus: From Molecular Biology to Pathogenesis and Control</article-title>, <source>Viruses</source>. (<year>2024</year>) <volume>16</volume>, no. 12, <pub-id pub-id-type="doi">10.3390/v16121966</pub-id>, <elocation-id>1966</elocation-id>.<pub-id pub-id-type="pmcid">PMC11728826</pub-id><pub-id pub-id-type="pmid">39772272</pub-id></mixed-citation></ref><ref id="bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cit-0009">
+<string-name name-style="western">
+<surname>Kudo</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Uyeda</surname>
+<given-names>I.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Shikata</surname>
+<given-names>E.</given-names>
+</string-name>, <article-title>Viruses in the Phytoreovirus Genus of the Reoviridae Family Have the Same Conserved Terminal Sequences</article-title>, <source>Journal of General Virology</source>. (<year>1991</year>) <volume>72</volume>, no. 12, <fpage>2857</fpage>–<lpage>2866</lpage>, <pub-id pub-id-type="doi">10.1099/0022-1317-72-12-2857</pub-id>.<pub-id pub-id-type="pmid">1765764</pub-id></mixed-citation></ref><ref id="bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cit-0010">
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yan</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tang</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Diao</surname>
+<given-names>Y.</given-names>
+</string-name>, <article-title>Sequencing and Phylogenetic Analysis of Partial S1 Genes of Avian Orthoreovirus Isolates in Shandong Province During 2015–2017</article-title>, <source>Poultry Science</source>. (<year>2020</year>) <volume>99</volume>, no. 5, <fpage>2416</fpage>–<lpage>2423</lpage>, <pub-id pub-id-type="doi">10.1016/j.psj.2019.11.067</pub-id>.<pub-id pub-id-type="pmcid">PMC7597403</pub-id><pub-id pub-id-type="pmid">32359576</pub-id></mixed-citation></ref><ref id="bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cit-0011">
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Luo</surname>
+<given-names>X.</given-names>
+</string-name>, et al.<article-title>Rapid and Visual Detection of Muscovy Duck Reovirus Using a Reverse Transcription Recombinase-Aided Amplification Assay in a Lyophilized Format for Point-of-Care Applications</article-title>, <source>Transboundary and Emerging Diseases</source>. (<year>2026</year>) <volume>2026</volume>, no. 1, <pub-id pub-id-type="doi">10.1155/tbed/5924181</pub-id>.<pub-id pub-id-type="pmcid">PMC12933139</pub-id><pub-id pub-id-type="pmid">41757367</pub-id></mixed-citation></ref><ref id="bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cit-0012">
+<string-name name-style="western">
+<surname>Farkas</surname>
+<given-names>S. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lanszki</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Malik</surname>
+<given-names>Y. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Martella</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Palya</surname>
+<given-names>V.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Bányai</surname>
+<given-names>K.</given-names>
+</string-name>, <article-title>Update on Reovirus Infections in Waterfowls</article-title>, <source>Animals</source>. (<year>2025</year>) <volume>15</volume>, no. 20, <pub-id pub-id-type="doi">10.3390/ani15203053</pub-id>, <elocation-id>3053</elocation-id>.<pub-id pub-id-type="pmcid">PMC12561871</pub-id><pub-id pub-id-type="pmid">41153981</pub-id></mixed-citation></ref><ref id="bib-0013"><label>13</label><mixed-citation publication-type="journal" id="cit-0013">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>X.</given-names>
+</string-name>, et al.<article-title>The Genomic Constellation of a Novel Duck Reovirus Strain Associated With Hemorrhagic Necrotizing Hepatitis and Splenitis in Muscovy Ducklings in Fujian, China</article-title>, <source>Molecular and Cellular Probes</source>. (<year>2020</year>) <volume>53</volume>, <pub-id pub-id-type="doi">10.1016/j.mcp.2020.101604</pub-id>, <elocation-id>101604</elocation-id>.<pub-id pub-id-type="pmid">32502523</pub-id></mixed-citation></ref><ref id="bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cit-0014">
+<string-name name-style="western">
+<surname>Zheng</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ning</surname>
+<given-names>K.</given-names>
+</string-name>, et al.<article-title>A Duck Reovirus Variant With a Unique Deletion in the Sigma C Gene Exhibiting High Pathogenicity in Pekin Ducklings</article-title>, <source>Virus Research</source>. (<year>2016</year>) <volume>215</volume>, <fpage>37</fpage>–<lpage>41</lpage>, <pub-id pub-id-type="doi">10.1016/j.virusres.2016.01.020</pub-id>.<pub-id pub-id-type="pmid">26829009</pub-id></mixed-citation></ref><ref id="bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cit-0015">
+<string-name name-style="western">
+<surname>McDonald</surname>
+<given-names>S. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nelson</surname>
+<given-names>M. I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Turner</surname>
+<given-names>P. E.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Patton</surname>
+<given-names>J. T.</given-names>
+</string-name>, <article-title>Reassortment in Segmented RNA Viruses: Mechanisms and Outcomes</article-title>, <source>Nature Reviews Microbiology</source>. (<year>2016</year>) <volume>14</volume>, no. 7, <fpage>448</fpage>–<lpage>460</lpage>, <pub-id pub-id-type="doi">10.1038/nrmicro.2016.46</pub-id>.<pub-id pub-id-type="pmcid">PMC5119462</pub-id><pub-id pub-id-type="pmid">27211789</pub-id></mixed-citation></ref><ref id="bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cit-0016">
+<string-name name-style="western">
+<surname>McDonald</surname>
+<given-names>S. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>McKell</surname>
+<given-names>A. O.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Rippinger</surname>
+<given-names>C. M.</given-names>
+</string-name>, et al.<article-title>Diversity and Relationships of Cocirculating Modern Human Rotaviruses Revealed Using Large-Scale Comparative Genomics</article-title>, <source>Journal of Virology</source>. (<year>2012</year>) <volume>86</volume>, no. 17, <fpage>9148</fpage>–<lpage>9162</lpage>, <pub-id pub-id-type="doi">10.1128/JVI.01105-12</pub-id>.<pub-id pub-id-type="pmcid">PMC3416154</pub-id><pub-id pub-id-type="pmid">22696651</pub-id></mixed-citation></ref><ref id="bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cit-0017">
+<string-name name-style="western">
+<surname>Nomikou</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hughes</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wash</surname>
+<given-names>R.</given-names>
+</string-name>, et al.<article-title>Widespread Reassortment Shapes the Evolution and Epidemiology of Bluetongue Virus Following European Invasion</article-title>, <source>PLoS Pathogens</source>. (<year>2015</year>) <volume>11</volume>, no. 8, <pub-id pub-id-type="doi">10.1371/journal.ppat.1005056</pub-id>, <elocation-id>e1005056</elocation-id>.<pub-id pub-id-type="pmcid">PMC4529188</pub-id><pub-id pub-id-type="pmid">26252219</pub-id></mixed-citation></ref><ref id="bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cit-0018">
+<string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>Y.-Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>C.-F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Bi</surname>
+<given-names>Z.-L.</given-names>
+</string-name>, et al.<article-title>Molecular Characterization of a Novel Reovirus Isolated From Pekin Ducklings in China</article-title>, <source>Archives of Virology</source>. (<year>2015</year>) <volume>160</volume>, no. 1, <fpage>365</fpage>–<lpage>369</lpage>, <pub-id pub-id-type="doi">10.1007/s00705-014-2241-x</pub-id>.<pub-id pub-id-type="pmid">25287130</pub-id></mixed-citation></ref><ref id="bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cit-0019">
+<string-name name-style="western">
+<surname>Farkas</surname>
+<given-names>S. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Varga-Kugler</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Marton</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lengyel</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Palya</surname>
+<given-names>V.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Bányai</surname>
+<given-names>K.</given-names>
+</string-name>, <article-title>Genomic Sequence and Phylogenetic Analyses of Two Novel Orthoreovirus Strains Isolated From Pekin Ducks in 2014 in Germany</article-title>, <source>Virus Research</source>. (<year>2018</year>) <volume>257</volume>, <fpage>57</fpage>–<lpage>62</lpage>, <pub-id pub-id-type="doi">10.1016/j.virusres.2018.09.001</pub-id>.<pub-id pub-id-type="pmid">30194945</pub-id></mixed-citation></ref><ref id="bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cit-0020">
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>W.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>M.</given-names>
+</string-name>, et al.<article-title>Characterization and Pathogenicity Evaluation of Recombinant Novel Duck Reovirus Isolated From Southeast China</article-title>, <source>Frontiers in Veterinary Science</source>. (<year>2023</year>) <volume>10</volume>, <pub-id pub-id-type="doi">10.3389/fvets.2023.1124999</pub-id>, <elocation-id>1124999</elocation-id>.<pub-id pub-id-type="pmcid">PMC10043381</pub-id><pub-id pub-id-type="pmid">36998638</pub-id></mixed-citation></ref><ref id="bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cit-0021">
+<string-name name-style="western">
+<surname>Farkas</surname>
+<given-names>S. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dandár</surname>
+<given-names>E.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Marton</surname>
+<given-names>S.</given-names>
+</string-name>, et al.<article-title>Detection of Shared Genes Among Asian and European Waterfowl Reoviruses in the Whole Genome Constellations</article-title>, <source>Infection, Genetics and Evolution</source>. (<year>2014</year>) <volume>28</volume>, <fpage>55</fpage>–<lpage>57</lpage>, <pub-id pub-id-type="doi">10.1016/j.meegid.2014.08.029</pub-id>.<pub-id pub-id-type="pmid">25219343</pub-id></mixed-citation></ref><ref id="bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cit-0022">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lei</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fang</surname>
+<given-names>R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Tang</surname>
+<given-names>Y.</given-names>
+</string-name>, <article-title>Continuous Surveillance of Pathogens Detects Excretion of Avian Orthoreovirus and Parvovirus by Several Wild Waterfowl: Possible Wild Bird Reservoirs</article-title>, <source>Poultry Science</source>. (<year>2024</year>) <volume>103</volume>, no. 8, <pub-id pub-id-type="doi">10.1016/j.psj.2024.103940</pub-id>, <elocation-id>103940</elocation-id>.<pub-id pub-id-type="pmcid">PMC11253670</pub-id><pub-id pub-id-type="pmid">38909506</pub-id></mixed-citation></ref><ref id="bib-0023"><label>23</label><mixed-citation publication-type="journal" id="cit-0023">
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>S. W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Choi</surname>
+<given-names>Y. R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Park</surname>
+<given-names>J. Y.</given-names>
+</string-name>, et al.<article-title>Isolation and Genomic Characterization of Avian Reovirus From Wild Birds in South Korea</article-title>, <source>Frontiers in Veterinary Science</source>. (<year>2022</year>) <volume>9</volume>, <pub-id pub-id-type="doi">10.3389/fvets.2022.794934</pub-id>, <elocation-id>794934</elocation-id>.<pub-id pub-id-type="pmcid">PMC8831841</pub-id><pub-id pub-id-type="pmid">35155656</pub-id></mixed-citation></ref><ref id="bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cit-0024">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gao</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Diao</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Tang</surname>
+<given-names>Y.</given-names>
+</string-name>, <article-title>A TaqMan-Based Real-Time PCR Assay for Specific Detection of Novel Duck Reovirus in China</article-title>, <source>BMC Veterinary Research</source>. (<year>2020</year>) <volume>16</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s12917-020-02523-z</pub-id>, <elocation-id>306</elocation-id>.<pub-id pub-id-type="pmcid">PMC7445919</pub-id><pub-id pub-id-type="pmid">32843030</pub-id></mixed-citation></ref><ref id="bib-0025"><label>25</label><mixed-citation publication-type="journal" id="cit-0025">
+<string-name name-style="western">
+<surname>Fiske</surname>
+<given-names>K. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Brigleb</surname>
+<given-names>P. H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Sanchez</surname>
+<given-names>L. M.</given-names>
+</string-name>, et al.<article-title>Strain-Specific Differences in Reovirus Infection of Murine Macrophages Segregate With Polymorphisms in Viral Outer-Capsid Protein σ3</article-title>, <source>Journal of Virology</source>. (<year>2024</year>) <volume>98</volume>, no. 11, <pub-id pub-id-type="doi">10.1128/jvi.01147-24</pub-id>.<pub-id pub-id-type="pmcid">PMC11575339</pub-id><pub-id pub-id-type="pmid">39431846</pub-id></mixed-citation></ref><ref id="bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cit-0026">
+<string-name name-style="western">
+<surname>Solarte-Murillo</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Reyes</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ojeda</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cárcamo</surname>
+<given-names>J. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pontigo</surname>
+<given-names>J. P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Loncoman</surname>
+<given-names>C. A.</given-names>
+</string-name>, <article-title>Analyses and Insights Into Genetic Reassortment and Natural Selection as Key Drivers of Piscine Orthoreovirus Evolution</article-title>, <source>Viruses</source>. (<year>2024</year>) <volume>16</volume>, no. 4, <pub-id pub-id-type="doi">10.3390/v16040556</pub-id>, <elocation-id>556</elocation-id>.<pub-id pub-id-type="pmcid">PMC11053957</pub-id><pub-id pub-id-type="pmid">38675898</pub-id></mixed-citation></ref><ref id="bib-0027"><label>27</label><mixed-citation publication-type="journal" id="cit-0027">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mao</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>H.</given-names>
+</string-name>, et al.<article-title>Synergistic Pathogenicity of Novel Duck Orthoreovirus and Salmonella Typhimurium in Ducks</article-title>, <source>Poultry Science</source>. (<year>2025</year>) <volume>104</volume>, no. 4, <pub-id pub-id-type="doi">10.1016/j.psj.2025.104929</pub-id>, <elocation-id>104929</elocation-id>.<pub-id pub-id-type="pmcid">PMC11910094</pub-id><pub-id pub-id-type="pmid">40014975</pub-id></mixed-citation></ref><ref id="bib-0028"><label>28</label><mixed-citation publication-type="journal" id="cit-0028">
+<string-name name-style="western">
+<surname>Ayalew</surname>
+<given-names>L. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ahmed</surname>
+<given-names>K. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Mekuria</surname>
+<given-names>Z. H.</given-names>
+</string-name>, et al.<article-title>The Dynamics of Molecular Evolution of Emerging Avian Reoviruses Through Accumulation of Point Mutations and Genetic Re-Assortment</article-title>, <source>Virus Evolution</source>. (<year>2020</year>) <volume>6</volume>, no. 1, <pub-id pub-id-type="doi">10.1093/ve/veaa025</pub-id>.<pub-id pub-id-type="pmcid">PMC7211400</pub-id><pub-id pub-id-type="pmid">32411390</pub-id></mixed-citation></ref><ref id="bib-0029"><label>29</label><mixed-citation publication-type="journal" id="cit-0029">
+<string-name name-style="western">
+<surname>Thoner</surname>
+<given-names>T. W. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Meloy</surname>
+<given-names>M. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Long</surname>
+<given-names>J. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Diller</surname>
+<given-names>J. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Slaughter</surname>
+<given-names>J. C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ogden</surname>
+<given-names>K. M.</given-names>
+</string-name>, <article-title>Reovirus Efficiently Reassorts Genome Segments During Coinfection and Superinfection</article-title>, <source>Journal of Virology</source>. (<year>2022</year>) <volume>96</volume>, no. 18, <pub-id pub-id-type="doi">10.1128/jvi.00910-22</pub-id>.<pub-id pub-id-type="pmcid">PMC9517712</pub-id><pub-id pub-id-type="pmid">36094315</pub-id></mixed-citation></ref><ref id="bib-0030"><label>30</label><mixed-citation publication-type="journal" id="cit-0030">
+<string-name name-style="western">
+<surname>Vibin</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chamings</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Klaassen</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Alexandersen</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Metagenomic Characterisation of Additional and Novel Avian Viruses From Australian Wild Ducks</article-title>, <source>Scientific Reports</source>. (<year>2020</year>) <volume>10</volume>, no. 1, <pub-id pub-id-type="doi">10.1038/s41598-020-79413-9</pub-id>, <elocation-id>22284</elocation-id>.<pub-id pub-id-type="pmcid">PMC7747739</pub-id><pub-id pub-id-type="pmid">33335272</pub-id></mixed-citation></ref><ref id="bib-0031"><label>31</label><mixed-citation publication-type="journal" id="cit-0031">
+<string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>J.</given-names>
+</string-name>, et al.<article-title>Genetic Characterization and Pathogenicity of a Divergent Broiler-Origin Orthoreovirus Causing Arthritis in China</article-title>, <source>Transboundary and Emerging Diseases</source>. (<year>2021</year>) <volume>68</volume>, no. 6, <fpage>3552</fpage>–<lpage>3562</lpage>, <pub-id pub-id-type="doi">10.1111/tbed.13961</pub-id>.<pub-id pub-id-type="pmid">33342050</pub-id></mixed-citation></ref><ref id="bib-0032"><label>32</label><mixed-citation publication-type="journal" id="cit-0032">
+<string-name name-style="western">
+<surname>Niu</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>Z.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Pan</surname>
+<given-names>S.</given-names>
+</string-name>, et al.<article-title>Genetic and Pathogenic Characteristics of Variant Avian Reovirus Strains Isolated From Diseased Chickens in China</article-title>, <source>Microorganisms</source>. (<year>2025</year>) <volume>13</volume>, no. 11, <pub-id pub-id-type="doi">10.3390/microorganisms13112450</pub-id>, <elocation-id>2450</elocation-id>.<pub-id pub-id-type="pmcid">PMC12654140</pub-id><pub-id pub-id-type="pmid">41304136</pub-id></mixed-citation></ref><ref id="bib-0033"><label>33</label><mixed-citation publication-type="journal" id="cit-0033">
+<string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yao</surname>
+<given-names>Z.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>He</surname>
+<given-names>D.</given-names>
+</string-name>, et al.<article-title>Genetic and Pathogenic Characteristics of Two Novel/Recombinant Avian Orthoreovirus</article-title>, <source>Veterinary Microbiology</source>. (<year>2022</year>) <volume>275</volume>, <pub-id pub-id-type="doi">10.1016/j.vetmic.2022.109601</pub-id>, <elocation-id>109601</elocation-id>.<pub-id pub-id-type="pmid">36375369</pub-id></mixed-citation></ref><ref id="bib-0034"><label>34</label><mixed-citation publication-type="journal" id="cit-0034">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>H.</given-names>
+</string-name>, et al.<article-title>Recombinant Characteristics, Pathogenicity, and Transmissibility of a Variant Goose Orthoreovirus Derived From Inter-Lineage Recombination</article-title>, <source>BMC Veterinary Research</source>. (<year>2020</year>) <volume>16</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s12917-020-02520-2</pub-id>.<pub-id pub-id-type="pmid">36543090</pub-id></mixed-citation></ref><ref id="bib-0035"><label>35</label><mixed-citation publication-type="journal" id="cit-0035">
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Z.</given-names>
+</string-name>, et al.<article-title>Isolation and Characterization of a Duck Reovirus Strain From Mature Ducks in China</article-title>, <source>Poultry Science</source>. (<year>2023</year>) <volume>102</volume>, no. 2, <pub-id pub-id-type="doi">10.1016/j.psj.2022.102345</pub-id>, <elocation-id>102345</elocation-id>.<pub-id pub-id-type="pmcid">PMC9800190</pub-id><pub-id pub-id-type="pmid">36571873</pub-id></mixed-citation></ref><ref id="bib-0036"><label>36</label><mixed-citation publication-type="journal" id="cit-0036">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Sui</surname>
+<given-names>Z.</given-names>
+</string-name>, et al.<article-title>Epidemiological Investigation of <italic toggle="yes">Riemerella anatipestifer</italic> in Large-Scale Chicken Farms in 29 Provinces of China From 2021 to 2024</article-title>, <source>Poultry Science</source>. (<year>2025</year>) <volume>104</volume>, no. 9, <pub-id pub-id-type="doi">10.1016/j.psj.2025.105467</pub-id>, <elocation-id>105467</elocation-id>.<pub-id pub-id-type="pmcid">PMC12269571</pub-id><pub-id pub-id-type="pmid">40602097</pub-id></mixed-citation></ref><ref id="bib-0037"><label>37</label><mixed-citation publication-type="journal" id="cit-0037">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liang</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Shi</surname>
+<given-names>M.</given-names>
+</string-name>, et al.<article-title>The Diagnosis and Successful Replication of a Clinical Case of Duck Spleen Necrosis Disease: An Experimental Co-Infection of an Emerging Unique Reovirus and Salmonella indiana Reveals the Roles of Each of the Pathogens</article-title>, <source>Veterinary Microbiology</source>. (<year>2020</year>) <volume>246</volume>, <pub-id pub-id-type="doi">10.1016/j.vetmic.2020.108723</pub-id>, <elocation-id>108723</elocation-id>.<pub-id pub-id-type="pmid">32605746</pub-id></mixed-citation></ref></ref-list></back></article>

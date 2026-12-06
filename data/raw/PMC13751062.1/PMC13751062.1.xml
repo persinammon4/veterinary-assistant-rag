@@ -1,0 +1,483 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vde70106" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Dermatol</journal-id><journal-id journal-id-type="iso-abbrev">Vet Dermatol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">9426187</journal-id><journal-id journal-id-type="publisher-id">VDE</journal-id><journal-title-group><journal-title>Veterinary Dermatology</journal-title></journal-title-group><issn pub-type="ppub">0959-4493</issn><issn pub-type="epub">1365-3164</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13751062</article-id><article-id pub-id-type="pmcid-ver">PMC13751062.1</article-id><article-id pub-id-type="pmcaid">13751062</article-id><article-id pub-id-type="pmcaiid">13751062</article-id><article-id pub-id-type="pmid">42754303</article-id><article-id pub-id-type="doi">10.1111/vde.70106</article-id><article-id pub-id-type="publisher-id">VDE70106</article-id><article-id pub-id-type="other">9120324</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Antipruritic therapy</subject><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></subj-group></article-categories><title-group><article-title>Efficacy and Field Safety of the Second‐Generation, Highly Selective <styled-content style="fixed-case" toggle="no">JAK1</styled-content> Inhibitor Atinvicitinib for the Treatment of Canine Atopic Dermatitis: A Multicentre, Blinded, Randomised, Placebo‐Controlled Clinical Trial in Client‐Owned Dogs</article-title></title-group><contrib-group><contrib id="vde70106-cr-0001" contrib-type="author"><name name-style="western"><surname>Jirjis</surname><given-names initials="F">Faris</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0009-6940-5771</contrib-id><xref rid="vde70106-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vde70106-cr-0002" contrib-type="author"><name name-style="western"><surname>Kowalski</surname><given-names initials="TJ">Timothy J.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-0659-9857</contrib-id><xref rid="vde70106-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vde70106-cr-0003" contrib-type="author"><name name-style="western"><surname>Lynn</surname><given-names initials="RC">Robin C.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0005-2346-0784</contrib-id><xref rid="vde70106-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vde70106-cr-0004" contrib-type="author"><name name-style="western"><surname>Overbey</surname><given-names initials="L">Lindsey</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0000-0119-1011</contrib-id><xref rid="vde70106-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vde70106-cr-0005" contrib-type="author"><name name-style="western"><surname>Cao</surname><given-names initials="Q">Qi</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7104-4719</contrib-id><xref rid="vde70106-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vde70106-cr-0006" contrib-type="author"><name name-style="western"><surname>Stock</surname><given-names initials="M">Matthew</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0002-9054-7773</contrib-id><xref rid="vde70106-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vde70106-cr-0007" contrib-type="author" corresp="yes"><name name-style="western"><surname>Kuhlmann</surname><given-names initials="I">Inka</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0006-9344-6635</contrib-id><xref rid="vde70106-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><address><email>inka.kuhlmann@msd.de</email></address></contrib></contrib-group><aff id="vde70106-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>Merck Animal Health</institution>
+<city>Rahway</city>
+<named-content content-type="country-part">New Jersey</named-content>
+<country country="US">USA</country>
+</aff><aff id="vde70106-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>MSD Animal Health</institution>
+<city>Boxmeer</city>
+<country country="NL">the Netherlands</country>
+</aff><aff id="vde70106-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>MSD Animal Health</institution>
+<city>Schwabenheim</city>
+<country country="DE">Germany</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Inka Kuhlmann (<email>inka.kuhlmann@msd.de</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>17</day><month>9</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>12</month><year>2026</year></pub-date><volume>37</volume><issue seq="40">6</issue><issue-id pub-id-type="pmc-issue-id">525095</issue-id><issue-id pub-id-type="doi">10.1111/vde.v37.6</issue-id><fpage>916</fpage><lpage>923</lpage><history><date date-type="rev-recd"><day>17</day><month>5</month><year>2026</year></date><date date-type="received"><day>18</day><month>2</month><year>2026</year></date><date date-type="accepted"><day>09</day><month>6</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>10</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>11</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-28 11:33:39.740"><day>28</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 Merck &amp; Co., Inc. Veterinary Dermatology published by John Wiley &amp; Sons Ltd on behalf of ESVD and ACVD.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VDE-37-916.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VDE-37-916.pdf"/><abstract><title>ABSTRACT</title><sec id="vde70106-sec-0001"><title>Background</title><p>Janus kinase (JAK) inhibitors alleviate pruritus and clinical signs of canine atopic dermatitis (cAD).</p></sec><sec id="vde70106-sec-0002"><title>Objective</title><p>To confirm the optimal dosing regimen of atinvicitinib, a second‐generation highly selective inhibitor of JAK1 in dogs.</p></sec><sec id="vde70106-sec-0003"><title>Animals</title><p>Sixty‐one client‐owned dogs, ≥ 12 months and ≥ 2 kg, with cAD.</p></sec><sec id="vde70106-sec-0004"><title>Materials and Methods</title><p>In a randomised, masked, placebo‐controlled clinical trial, dogs received atinvicitinib, with food, at 0.8–1.2 mg/kg, once daily for 28 days (q.d. group, <italic toggle="no">n</italic> = 21) or 0.4–0.6 mg/kg twice daily for 14 days followed by once daily dosing for 14 days (b.i.d.–q.d. group, <italic toggle="no">n</italic> = 21); or placebo b.i.d.–q.d. (control group, <italic toggle="no">n</italic> = 19). Owners assessed pruritus (Day [D]0–7, D14, D28) using a Visual Analog Scale (PVAS); veterinary surgeons assessed skin lesions (D0, D28) using the cAD Extent and Severity Index, 4th iteration (CADESI‐04). On D0, D14 and D28, blood and urine samples were collected. Treatment success was defined as a ≥ 50% reduction from baseline PVAS or CADESI‐04 on D28. Proportions of dogs with ≥ 2 PVAS reduction, and reduction in PVAS and/or CADESI‐04 from baseline, also were assessed.</p></sec><sec id="vde70106-sec-0005"><title>Results</title><p>Treatment success was 87.5% for the q.d. group (<italic toggle="no">p</italic> = 0.011) and 73.3% for the b.i.d.–q.d. group (<italic toggle="no">p</italic> = 0.033) (23.1% control group). There was ≥ 2 decrease in PVAS in 80.0% of q.d. dogs. (16.7% controls, <italic toggle="no">p</italic> = 0.042). Compared to controls, atinvicitinib‐treated dogs had a significantly greater reduction in PVAS (q.d., <italic toggle="no">p</italic> = 0.003, b.i.d.–q.d., <italic toggle="no">p</italic> = 0.001) and CADESI‐04 (q.d. group, <italic toggle="no">p</italic> = 0.046). Mean results of clinical pathological values remained within reference ranges. Treatment was well‐tolerated.</p></sec><sec id="vde70106-sec-0006"><title>Conclusions and Clinical Relevance</title><p>Once‐daily atinvicitinib was safe, well‐tolerated and effective at rapidly reducing pruritus and resolving cAD‐associated skin lesions.</p></sec></abstract><abstract abstract-type="graphical"><p>Background: Janus kinase (<styled-content style="fixed-case" toggle="no">JAK</styled-content>) inhibitors alleviate pruritus and clinical signs of canine atopic dermatitis (<styled-content style="fixed-case" toggle="no">cAD</styled-content>). Objective: To confirm the optimal dosing regimen of atinvicitinib, a second‐generation highly selective inhibitor of <styled-content style="fixed-case" toggle="no">JAK1</styled-content> in dogs. Conclusions and Clinical Relevance: Once‐daily atinvicitinib was safe, well‐tolerated and effective at rapidly reducing pruritus and resolving cAD‐associated skin lesions.<boxed-text position="anchor" content-type="graphic" id="vde70106-blkfxd-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VDE-37-916-g001.webp"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vde70106-kwd-0001">atopic dermatitis</kwd><kwd id="vde70106-kwd-0002">dogs</kwd><kwd id="vde70106-kwd-0003">Janus kinase 1</kwd><kwd id="vde70106-kwd-0004">Janus kinase inhibitors</kwd><kwd id="vde70106-kwd-0005">pruritus</kwd><kwd id="vde70106-kwd-0006">pyrazoles</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Merck Sharp and Dohme</institution><institution-id institution-id-type="doi">10.13039/100012781</institution-id></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="3"/><table-count count="2"/><page-count count="8"/><word-count count="6000"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:10.11.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="vde70106-cit-1001">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Jirjis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Kowalski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. C.</given-names>
+<surname>Lynn</surname>
+</string-name>, et al., “<article-title>Efficacy and Field Safety of the Second‐Generation, Highly Selective <styled-content style="fixed-case" toggle="no">JAK1</styled-content> Inhibitor Atinvicitinib for the Treatment of Canine Atopic Dermatitis: A Multicentre, Blinded, Randomised, Placebo‐Controlled Clinical Trial in Client‐Owned Dogs</article-title>,” <source>Veterinary Dermatology</source>
+<volume>37</volume>, no. <issue>6</issue> (<year>2026</year>): <fpage>916</fpage>–<lpage>923</lpage>, <pub-id pub-id-type="doi">10.1111/vde.70106</pub-id>.<pub-id pub-id-type="pmcid">PMC13751062</pub-id><pub-id pub-id-type="pmid">42754303</pub-id></mixed-citation>
+</p><fn-group id="vde70106-ntgp-0001"><fn fn-type="generalState" id="vde70106-note-0002"><p>Senior author: Inka Kuhlmann.</p></fn><fn fn-type="paperPresentation" id="vde70106-note-0003"><p>Presented in abstract form and as an oral presentation at the 35th European Veterinary Dermatology Congress in Bilbao, Spain, 11–13 September 2025.</p></fn></fn-group></notes></front><body id="vde70106-body-0001"><sec id="vde70106-sec-0007"><label>1</label><title>Introduction</title><p>Janus kinases (JAKs) are a family of four intracellular receptor‐associated tyrosine kinase enzymes—JAK1, JAK2, JAK3 and tyrosine kinase 2 (TYK2)—that modulate an array of immunological responses, cell growth and haematopoiesis [<xref rid="vde70106-bib-0001" ref-type="bibr">1</xref>]. JAK1‐regulated pro‐inflammatory cytokines, such as interleukin (IL)‐4, IL‐5, IL‐13 and IL‐31, are associated with the pruritus and clinical signs of atopic dermatitis (AD) [<xref rid="vde70106-bib-0001" ref-type="bibr">1</xref>, <xref rid="vde70106-bib-0002" ref-type="bibr">2</xref>, <xref rid="vde70106-bib-0003" ref-type="bibr">3</xref>]. Targeted inhibition of JAK1 can block the signalling of those cytokines to allow resolution of AD‐related pruritus and clinical signs.</p><p>In veterinary medicine, two first generation, nonselective JAK inhibitors oclacitinib (Apoquel; Zoetis Inc.) and ilunocitinib (Zenrelia; Elanco Inc.) have been shown to be safe and effective in canine atopic dermatitis (cAD) [<xref rid="vde70106-bib-0004" ref-type="bibr">4</xref>, <xref rid="vde70106-bib-0005" ref-type="bibr">5</xref>]. Oclacitinib is approved for the control of pruritus associated with allergic dermatitis and the control of clinical signs of cAD in dogs ≥ 12 months of age and weighing ≥ 3 kg [<xref rid="vde70106-bib-0006" ref-type="bibr">6</xref>]. Ilunocitinib is approved for the same minimum age, minimum weight and indications as oclacitinib, yet with a once‐daily treatment regimen [<xref rid="vde70106-bib-0007" ref-type="bibr">7</xref>]. Although JAK1 is key to regulating cytokines involved in pruritus and allergic inflammation [<xref rid="vde70106-bib-0001" ref-type="bibr">1</xref>], first‐generation JAK inhibitors may inhibit other JAK family members at therapeutic doses [<xref rid="vde70106-bib-0006" ref-type="bibr">6</xref>, <xref rid="vde70106-bib-0007" ref-type="bibr">7</xref>]. These compounds have been associated with altered immune responses, such as immunosuppression (e.g., papilloma, pneumonia) and risk of inadequate serological response to vaccination, based on vaccine response studies included on product labels, as well as effects on blood cell production and differentiation [<xref rid="vde70106-bib-0004" ref-type="bibr">4</xref>, <xref rid="vde70106-bib-0006" ref-type="bibr">6</xref>, <xref rid="vde70106-bib-0007" ref-type="bibr">7</xref>, <xref rid="vde70106-bib-0008" ref-type="bibr">8</xref>].</p><p>In human medicine, both first‐generation, pan‐JAK inhibitors and second‐generation more selective JAK inhibitors are used to treat AD [<xref rid="vde70106-bib-0009" ref-type="bibr">9</xref>]. Second‐generation JAK inhibitors, particularly those with greater JAK1 selectivity, were designed to offer similar or better efficacy with an improved safety profile (e.g., fewer haematological changes and less herpes zoster activation) compared with first‐generation agents [<xref rid="vde70106-bib-0009" ref-type="bibr">9</xref>, <xref rid="vde70106-bib-0010" ref-type="bibr">10</xref>]. Atinvicitinib (Numelvi; MSD Animal Health) is a novel, second‐generation JAK inhibitor that is highly selective for JAK1 [<xref rid="vde70106-bib-0011" ref-type="bibr">11</xref>]. It has unique pyrazole chemistry and is ≥ 10‐fold more selective for JAK1 than for the other JAK enzymes in vitro, with minimal or no effect on JAK2, JAK3 or TYK2 [<xref rid="vde70106-bib-0011" ref-type="bibr">11</xref>], which modulate host defence mechanisms and haematopoiesis. Once‐daily atinvicitinib has been shown to be safe and effective for use in dogs and puppies from 6 months of age [<xref rid="vde70106-bib-0012" ref-type="bibr">12</xref>].</p><p>Dose selection studies in a preclinical model of canine IL‐31‐induced pruritus informed the dose rates and regimens for testing in client‐owned dogs [<xref rid="vde70106-bib-0013" ref-type="bibr">13</xref>]. This multicentre, field study was designed to confirm the optimal dosing regimen of atinvicitinib, a second‐generation highly selective inhibitor of JAK1 in dogs with cAD.</p></sec><sec sec-type="materials-and-methods" id="vde70106-sec-0008"><label>2</label><title>Materials and Methods</title><sec id="vde70106-sec-0009"><label>2.1</label><title>Ethics</title><p>Study procedures were reviewed and approved by the Animal Care and Use Committee at Merck Animal Health, Rahway, New Jersey, USA and by participating site investigators. Owners signed an informed written consent before enrolment.</p></sec><sec id="vde70106-sec-0010"><label>2.2</label><title>Study Design</title><p>A double‐masked, randomised, placebo‐controlled, multicentre clinical trial was conducted at six veterinary clinics in five U.S. states by three board‐certified referral clinicians and three general practitioners, in accordance with the VICH GL9 Good Clinical Practice Guidance Document no. 85, 9 May 2001. Dogs with a confirmed diagnosis of cAD, were randomised (1:1:1) to receive oral doses of once‐daily atinvicitinib for 28 days (q.d. group), or twice‐daily atinvicitinib or placebo for 14 days then once‐daily for 14 days (b.i.d.‐q.d. group or control group, respectively). Sample size calculations estimated 33 evaluable subjects (22 atinvicitinib, 11 placebo) to detect a significant difference in owner‐assessed pruritus Visual Analog Scale (PVAS) score (a reduction of ≥ 2 cm on Day [D]28 compared to baseline) between groups [<xref rid="vde70106-bib-0014" ref-type="bibr">14</xref>, <xref rid="vde70106-bib-0015" ref-type="bibr">15</xref>], with a power of 80.9% at a 5% significance level with success rates of 66% for atinvicitinib and 4% for placebo. For cAD Extent and Severity Index, 4th iteration (CADESI‐04) [<xref rid="vde70106-bib-0016" ref-type="bibr">16</xref>] it was estimated that ≥ 54 evaluable subjects (36 atinvicitinib, 18 placebo) would be needed to detect ≥ 50% reduction on D28 (compared to baseline) between groups, with a power of 82.8% at a 5% significance level with success rates of 49% for atinvicitinib and 4% for placebo. To generate robust data and allow for dropouts, the target for enrolment was ≥ 20 subjects per group.</p></sec><sec id="vde70106-sec-0011"><label>2.3</label><title>Inclusion and Exclusion Criteria</title><p>Client‐owned dogs of any breed, sex, ≥ 12 months of age and weighing 2.0–76.8 kg (4.4–169 lb) were eligible. Dogs had to have a diagnosis of cAD based on history, clinical signs, exclusion of other pruritic skin diseases, and fulfilment of at least six of Favrot's criteria [<xref rid="vde70106-bib-0017" ref-type="bibr">17</xref>], and could have seasonal or nonseasonal disease. Completion of an elimination diet trial was not mandatory for enrolment yet the dogs had to remain on the same diet throughout the study. The dogs had to be in good general health (based on physical examination and clinical pathological results), with a PVAS score of ≥ 6/10, and have no evidence of fleas, ticks, mites or other ectoparasites; continuous use of flea control was mandatory.</p><p>Dogs with well‐controlled chronic disease or on continuous medication could be enrolled if skin lesions related to the underlying condition (e.g., hair loss caused by endocrine disease) or treatment were stable for ≥ 6 weeks before enrolment with no changes anticipated and/or unlikely to interfere with evaluations (e.g., parasiticides and vaccinations). Nonmedicated shampoos, moisturisers, and other topical products without antihistamines, anaesthetic agents or corticosteroids were allowed.</p><p>Washout periods for prohibited medications (e.g., JAK inhibitors, glucocorticoids, systemic ciclosporin, anti‐IL‐31 monoclonal antibody, systemic antimicrobials, local anaesthetics, antihistamines) were observed (see Table <xref rid="vde70106-supitem-0001" ref-type="supplementary-material">S1</xref>). Allergen‐specific immunotherapy (ASIT) was conditionally allowed if used for ≥ 12 months, with a stable regimen for ≥ 6 months, and no changes were noted during the trial.</p><p>Dogs with obvious clinical signs of superficial or deep microbial skin infection, (e.g., bacterial pyoderma and <italic toggle="yes">Malassezia</italic> dermatitis), pregnant or lactating dogs, dogs intended to be used for breeding, and dogs with malignant neoplasia or immune‐modifying conditions (e.g., hyperadrenocorticism) were excluded.</p></sec><sec id="vde70106-sec-0012"><label>2.4</label><title>Randomisation and Masking</title><p>All dogs were randomly allocated to study groups stratified by site in 1:1:1 blocks (atinvicitinib q.d. group, atinvicitinib b.i.d.‐q.d. group, or control [b.i.d.‐q.d.] group) using a <sc>excel</sc> (Microsoft) randomisation list provided by a statistician. Study site personnel, owners and company personnel remained masked to treatment through D28, except for those handling randomisation and dispensing. At each site, the dispenser designated by the investigator provided assigned atinvicitinib or placebo tablets to owners.</p></sec><sec id="vde70106-sec-0013"><label>2.5</label><title>Treatment Administration</title><p>Single‐scored 30 mg/g atinvicitinib/g tablets were used with four strengths each (4.8, 7.2, 21.6 and 31.6 mg) for q.d. and (2.4, 3.6, 10.8 and 15.8 mg) b.i.d.‐q.d. dosing. One size of single‐scored standard placebo tablets was used for the control group. Tablets could be split in half and combined (1/2–2 tablets) to achieve the target dose, with placebo tablet quantities matched by body weight. Owners were instructed to dose at approximately the same time each day, within 30 min of feeding. For q.d administration, doses delayed ≤ 12 h could still be administered; if &gt; 12 h late, the dose was skipped. For b.i.d. administration, doses delayed ≤ 6 h could be given; if &gt; 6 h late, the dose was skipped. Dogs missing more than two doses between D0 and 28 were withdrawn from the efficacy evaluation.</p></sec><sec id="vde70106-sec-0014"><label>2.6</label><title>Study Activities</title><p>Two established scoring systems were used to evaluate the response to treatment. Owner‐assessed PVAS (0–10, with zero corresponding to normal skin, and 10 extremely severe pruritus) was used for pruritus [<xref rid="vde70106-bib-0008" ref-type="bibr">8</xref>, <xref rid="vde70106-bib-0014" ref-type="bibr">14</xref>, <xref rid="vde70106-bib-0015" ref-type="bibr">15</xref>]. Veterinary surgeons assessed CADESI‐04 (0–180, grading erythema, lichenification, alopecia and excoriation from 0 (none) to 3 (severe) at 20 body sites) [<xref rid="vde70106-bib-0016" ref-type="bibr">16</xref>].</p><p>Baseline data (clinical history, concomitant treatment, body weight, physical examination, PVAS and CADESI‐04) were collected on D0. Owners assessed PVAS daily at home from D1 to D7. The same owner scored PVAS and the same veterinary surgeon CADESI‐04 throughout, remaining masked to their previous scores. Follow‐up visits were conducted on D14 (±2) and D28 (±2) (or earlier if needed). At each clinic visit, data from physical examination (including body weight measurement), PVAS and CADESI‐04 were collected. To avoid bias, the PVAS was not shared with the veterinary surgeon and was collected before the veterinary surgeon made any comments about the dog or performed the CADESI‐04 scoring. Owners kept daily logs of feeding, dosing and observations including PVAS scores and adverse events (AEs). Blood and urine samples collected on D0, D14 and D28 were analysed by Antech Diagnostics (Fishers, Indiana, USA).</p></sec><sec id="vde70106-sec-0015"><label>2.7</label><title>Safety Assessment</title><p>All dogs that received at least one dose of atinvicitinib or placebo were included in the safety evaluation. Safety was assessed using reported adverse effects (AEs), physical examination findings, body weights and clinical pathological results (haematological, serum chemical and urinalysis). Any abnormal clinical sign after dosing on D0 through the end of the study was reported as an AE.</p></sec><sec id="vde70106-sec-0016"><label>2.8</label><title>Efficacy Assessment</title><p>Efficacy evaluations were performed on the per‐protocol population (PPP), the subset of dogs who met protocol‐defined requirements and procedures. Primary treatment success was defined as a ≥ 50% reduction from baseline in PVAS or CADESI‐04 scores on D28. Secondary end‐points included evaluation of the (i) reductions in PVAS over all time points, (ii) proportion of dogs in each group with a ≥ 2 cm reduction in PVAS on D28 and (iii) reduction in CADESI‐04 from baseline to D28.</p></sec><sec id="vde70106-sec-0017"><label>2.9</label><title>Statistical Analysis</title><p>All statistical analyses were conducted using SAS/STAT v9.4 at a two‐tailed level of significance <italic toggle="yes">p</italic> &lt; 0.05, with the individual dog as the experimental unit.</p><p>The primary analysis compared percentage success between each atinvicitinib group and placebo using a generalised linear mixed model for binomial data with a logit link (SAS PROC GLIMMIX), including treatment as a fixed effect, and site and site‐by‐treatment as random effects.</p><p>Secondary efficacy analyses were as follows: (i) PVAS over time using a linear mixed model with repeated measures (SAS PROC MIXED), with fixed effects of treatment, day and treatment‐by‐day and random effects of or site, site‐by‐treatment, and site‐by‐treatment‐by‐day. (ii) PVAS treatment success (decrease of ≥ 2 in PVAS score from D0 to D28) using a GLMM for binomials with a logit link (SAS PROC GLIMMIX), with treatment as fixed effect and site and site‐by‐treatment as random effects. (iii) CADESI‐04 scores using a GLMM for repeated ordinal measures with a cumulative logit link (SAS PROC GLIMMIX), with treatment, day and treatment‐by‐day as fixed effects, and site, site‐by‐treatment and site‐by‐treatment‐by‐day as random effects.</p><p>Dogs were excluded from the PPP for major protocol deviations that could affect outcomes. Dogs withdrawn for perceived lack of efficacy or not meeting the target PVAS or CADESI‐04 reductions were retained in the PPP and classified as treatment failures.</p><p>Baseline homogeneity of treatment groups was evaluated descriptively. Safety was assessed in all animals receiving at least one dose of atinvicitinib or placebo by tabulating and summarising any AEs and serious AEs, using VeDDRA coding (system organ class and preferred term) [<xref rid="vde70106-bib-0018" ref-type="bibr">18</xref>]. Concurrent medications were coded using the ATCVet classification system and summarised descriptively [<xref rid="vde70106-bib-0019" ref-type="bibr">19</xref>].</p></sec></sec><sec sec-type="results" id="vde70106-sec-0018"><label>3</label><title>Results</title><sec id="vde70106-sec-0019"><label>3.1</label><title>Baseline Demographic Characteristics</title><p>A total of 61 dogs were enrolled between August 2020 and October 2021 and received either atinvicitinib (<italic toggle="yes">n</italic> = 42; 21 dogs in the q.d. group, 21 dogs in the b.i.d‐q.d. group) or placebo (<italic toggle="yes">n</italic> = 19, control group). At baseline, the mean age was 6.5 ± 3.2 years and the mean body weight was 23.3 ± 13.4 kg. The study population comprised 65.6% pure‐bred and 34.4% mixed‐breed dogs. The shih tzu (6.6%) was the only pure‐bred dog representing more than 5% of the population. There were no notable differences between treatment groups in demographics, PVAS or CADESI‐04 on D0 (Table <xref rid="vde70106-tbl-0001" ref-type="table">1</xref>).</p><table-wrap position="float" id="vde70106-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Baseline demographic characteristics of study population on Day 0.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Variable</th><th align="center" valign="bottom" rowspan="1" colspan="1">Atinvicitinib q.d. group</th><th align="center" valign="bottom" rowspan="1" colspan="1">Atinvicitinib b.i.d.‐q.d. group</th><th align="center" valign="bottom" rowspan="1" colspan="1">Placebo group</th></tr></thead><tbody valign="top"><tr><td align="left" colspan="4" valign="top" rowspan="1">Sex distribution [<italic toggle="yes">n</italic> (%)]</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Female</td><td align="center" valign="top" rowspan="1" colspan="1">13<xref rid="vde70106-note-0006" ref-type="table-fn">
+<sup>a</sup>
+</xref> (61.9)</td><td align="center" valign="top" rowspan="1" colspan="1">9 (42.9)</td><td align="center" valign="top" rowspan="1" colspan="1">11<xref rid="vde70106-note-0006" ref-type="table-fn">
+<sup>a</sup>
+</xref> (57.9)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Male</td><td align="center" valign="top" rowspan="1" colspan="1">8 (38.1)</td><td align="center" valign="top" rowspan="1" colspan="1">12<xref rid="vde70106-note-0006" ref-type="table-fn">
+<sup>a</sup>
+</xref> (57.1)</td><td align="center" valign="top" rowspan="1" colspan="1">8 (42.1)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Mean age at trial onset [years (range)]</td><td align="center" valign="top" rowspan="1" colspan="1">6.5 (3.0–16.3)</td><td align="center" valign="top" rowspan="1" colspan="1">7.1 (1.4–13.1)</td><td align="center" valign="top" rowspan="1" colspan="1">5.7 (1.6–11.8)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Mean weight at trial onset [kg (range)]</td><td align="center" valign="top" rowspan="1" colspan="1">27.1 (3.8–60.2)</td><td align="center" valign="top" rowspan="1" colspan="1">20.4 (4.3–51.9)</td><td align="center" valign="top" rowspan="1" colspan="1">22.2 (5.0–39.3)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">CADESI‐04 score at trial onset [arithmetic mean (range)]</td><td align="center" valign="top" rowspan="1" colspan="1">41.6 (2–91)</td><td align="center" valign="top" rowspan="1" colspan="1">46.6 (5–119)</td><td align="center" valign="top" rowspan="1" colspan="1">44.3 (0–117)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Owner PVAS score at trial onset [arithmetic mean; cm (range)]</td><td align="center" valign="top" rowspan="1" colspan="1">6.9 (6.0–8.1)</td><td align="center" valign="top" rowspan="1" colspan="1">6.8 (4.5–8.6)</td><td align="center" valign="top" rowspan="1" colspan="1">7.5 (5.4–9.7)</td></tr></tbody></table><table-wrap-foot id="vde70106-ntgp-0002"><fn id="vde70106-note-0004"><p>
+<italic toggle="yes">Note:</italic> q.d. group, atinvicitinib 0.8–1.2 mg/kg, once daily for 28 days; b.i.d.‐q.d. group, atinvicitinib 0.4–0.6 mg/kg twice daily for 14 days followed by once daily dosing for 14 days; placebo group, placebo b.i.d.‐q.d. regime.</p></fn><fn id="vde70106-note-0005"><p>Abbreviations: CADESI‐04, Canine Atopic Dermatitis Extent and Severity Score, 4th iteration; PVAS, pruritus Visual Analog Scale.</p></fn><fn id="vde70106-note-0006"><label>
+<sup>a</sup>
+</label><p>One intact, the rest spayed/neutered.</p></fn></table-wrap-foot></table-wrap><p>Of the 61 dogs, seven (four in the q.d. group, two in the b.i.d.‐q.d. group and one in the control group) were excluded from the efficacy assessment owing to early withdrawal unrelated to treatment failure or major protocol deviations, leaving a PPP of 54 dogs on atinvicitinib and 18 on placebo. A further 10 dogs (one in the q.d. group, four in the b.i.d.‐q.d. group and five in the control group) were partially removed because primary end‐point data on D28 were missing or incorrect. Forty‐four (16 in the q.d. group, 15 in the b.i.d.‐q.d. group and 13 in the control group) had complete primary efficacy data.</p></sec><sec id="vde70106-sec-0020"><label>3.2</label><title>Efficacy Analyses</title><sec id="vde70106-sec-0021"><label>3.2.1</label><title>Treatment Success</title><p>On D28, the proportion of dogs achieving treatment success was significantly higher in the atinvicitinib groups (q.d., 87.5%, <italic toggle="yes">p</italic> = 0.011; b.i.d.‐q.d., 73.3%, <italic toggle="yes">p</italic> = 0.033) compared with the control group (23.1%) (Table <xref rid="vde70106-tbl-0002" ref-type="table">2</xref>).</p><table-wrap position="float" id="vde70106-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Percentage treatment success (≥ 50% reduction in pruritus Visual Analog Scale score or Canine Atopic Dermatitis Extent and Severity Score, 4th iteration score from baseline).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="2" valign="bottom" colspan="1">Group</th><th align="center" rowspan="2" valign="bottom" colspan="1">
+<italic toggle="yes">n</italic>
+</th><th align="center" colspan="2" valign="bottom" rowspan="1">Success</th><th align="center" colspan="2" valign="bottom" rowspan="1">Failure</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">n</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">%</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">n</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">%</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">q.d.</td><td align="center" valign="top" rowspan="1" colspan="1">16</td><td align="center" valign="top" rowspan="1" colspan="1">14</td><td align="center" valign="top" rowspan="1" colspan="1">87.5</td><td align="center" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">12.5</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">b.i.d.‐q.d.</td><td align="center" valign="top" rowspan="1" colspan="1">15</td><td align="center" valign="top" rowspan="1" colspan="1">11</td><td align="center" valign="top" rowspan="1" colspan="1">73.3</td><td align="center" valign="top" rowspan="1" colspan="1">4</td><td align="center" valign="top" rowspan="1" colspan="1">26.7</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Placebo</td><td align="center" valign="top" rowspan="1" colspan="1">13</td><td align="center" valign="top" rowspan="1" colspan="1">3</td><td align="center" valign="top" rowspan="1" colspan="1">23.1</td><td align="center" valign="top" rowspan="1" colspan="1">10</td><td align="center" valign="top" rowspan="1" colspan="1">76.9</td></tr></tbody></table><table-wrap-foot id="vde70106-ntgp-0003"><fn id="vde70106-note-0007"><p>
+<italic toggle="yes">Note:</italic> q.d. group, atinvicitinib 0.8–1.2 mg/kg, once daily for 28 days; b.i.d.‐q.d. group, atinvicitinib 0.4–0.6 mg/kg twice daily for 14 days followed by once daily dosing for 14 days; placebo group, placebo b.i.d.‐q.d. regime.</p></fn></table-wrap-foot></table-wrap></sec><sec id="vde70106-sec-0022"><label>3.2.2</label><title>Owner‐Assessed Pruritus Scores</title><p>Figure <xref rid="vde70106-fig-0001" ref-type="fig">1</xref> displays mean PVAS scores over time, showing a steep decline in mean PVAS scores in the atinvicitinib groups starting as early as D1. The decline continued through D14 in the q.d. and b.i.d.‐q.d. groups, and then the slope continued to decrease in the q.d. group while scores increased slightly in the b.i.d.‐q.d. group. The mean PVAS scores from D0–7, D14 and D28 were significantly lower in the atinvicitinib q.d. (<italic toggle="yes">p</italic> = 0.003) and b.i.d.‐q.d. (<italic toggle="yes">p</italic> = 0.001) groups compared to the placebo group, even though five placebo‐treated dogs had been withdrawn as treatment failures by D14, three of whom still had high PVAS scores (&gt; 6) at withdrawal. No dogs were withdrawn from the atinvicitinib groups because of treatment failure.</p><fig position="float" fig-type="FIGURE" id="vde70106-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Mean pruritus Visual Analog Scale (PVAS) scores over time in the atinvicitinib and placebo groups. Error bars are standard errors of the mean (SEM). Atinvicitinib group scores were significantly different from those in the placebo group: *q.d. group, <italic toggle="yes">p</italic> = 0.003; **b.i.d.‐q.d. group, <italic toggle="yes">p</italic> = 0.001.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VDE-37-916-g002.webp"/></fig><p>On D28, the proportion of dogs achieving a reduction in PVAS of ≥ 2 was significantly higher in the atinvicitinib q.d. (80.0%, <italic toggle="yes">p</italic> = 0.042) group than in the placebo group (16.7%). In the atinvicitinib b.i.d.‐q.d. group, 61.5% achieved a reduction in PVAS of ≥ 2 (<italic toggle="yes">p</italic> &gt; 0.050).</p></sec><sec id="vde70106-sec-0023"><label>3.2.3</label><title>Investigator‐Assessed Skin Lesion Scores (<styled-content style="fixed-case" toggle="no">CADESI</styled-content>‐04)</title><p>Figure <xref rid="vde70106-fig-0002" ref-type="fig">2</xref> displays mean CADESI‐04 scores, showing a decrease in scores in all three groups from D0 to D28. Although there appeared to be a similar pattern of decrease in all three groups, the slope was steeper in the atinvicitinib groups. Compared to baseline, the mean CADESI‐04 scores on D28 were lower in the atinvicitinib q.d. group compared to the control group (<italic toggle="yes">p</italic> = 0.046) (Figure <xref rid="vde70106-fig-0002" ref-type="fig">2</xref>).</p><fig position="float" fig-type="FIGURE" id="vde70106-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Mean Canine Atopic Dermatitis Extent and Severity Index, 4th iteration (CADESI‐04) scores on Day (D)0 and D28 in the atinvicitinib and placebo groups. Error bars are standard errors of the mean (SEM). *Atinvicitinib q.d. group score was significantly different from placebo group score, <italic toggle="yes">p</italic> = 0.046.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VDE-37-916-g003.webp"/></fig></sec></sec><sec id="vde70106-sec-0024"><label>3.3</label><title>Assessment of Safety</title><p>All 61 dogs that received at least one treatment administration were included in the safety analysis.</p><p>The percentage of dogs with one or more AEs up to D28 were similar between the three treatment groups (40.5% in the atinvicitinib [<italic toggle="yes">n</italic> = 42] and 31.6% in the control group [<italic toggle="yes">n</italic> = 19]). The most reported AEs were, in a descending order of frequency, digestive tract disorders (61.1%) and systemic disorders (22.2%, anorexia, lethargy and polydipsia). Additionally, one dog each was reported to have inappropriate urination (q.d. group), adverse food reaction (vomiting) (b.i.d.‐q.d. group), pruritus (b.i.d.‐q.d. group), bacterial skin infection (control group) and two dogs had otitis externa (control group). There were no papilloma, cutaneous or subcutaneous masses, neoplasia or serious infections reported during the study. Investigators assessed all reported AEs to be nonserious and either unrelated (69%) or of unknown relation (31%) to treatment. In most cases, the clinical signs were mild and self‐resolving. In most of the affected dogs, the clinical signs had resolved before exit from the study.</p><p>The red blood cell count, haematocrit, haemoglobin concentration, urinalysis and serum chemical results did not demonstrate any substantial differences or trends either between treatment groups or from baseline. There was a decrease in mean absolute white blood cell counts, mean neutrophil counts, mean eosinophil counts and mean monocyte counts in dogs treated with atinvicitinib q.d. and b.i.d.‐q.d., yet these remained within the reference ranges.</p></sec><sec id="vde70106-sec-0025"><label>3.4</label><title>Concomitant Medications</title><p>A variety of concomitant medications and therapies, representative of those used in the general canine population, were administered to 11 (26.2%) atinvicitinib‐ and six (31.6%) placebo‐treated dogs. Dogs could receive more than one concomitant treatment and/or more than one dose of the same product. Flea prevention was required for study participation and could have been given before enrolment or on D0. During the study, nine (21.4%) atinvicitinib‐ and five (26.3%) placebo‐treated dogs received an approved flea control product (most commonly an isoxazoline [57.1%] or fipronil [28.6%]). Frequently used concomitant medications included heartworm preventives, topical antimicrobials, topical skin and otic cleansers, and nonmedicated shampoos. Two dogs in the q.d. group received ASIT. No AEs were associated with concurrent use of atinvicitinib with other medications.</p></sec></sec><sec sec-type="discussion" id="vde70106-sec-0026"><label>4</label><title>Discussion</title><p>This study shows that atinvicitinib is highly effective in reducing pruritus (owner‐assessed PVAS) and improving clinical signs (CADESI‐04) in dogs with cAD. Established scoring systems for pruritus (PVAS) [<xref rid="vde70106-bib-0014" ref-type="bibr">14</xref>, <xref rid="vde70106-bib-0015" ref-type="bibr">15</xref>] and clinical signs of cAD (CADESI‐04) [<xref rid="vde70106-bib-0016" ref-type="bibr">16</xref>] were used along with well‐established success criteria—namely a reduction in PVAS or CADESI‐04 of ≥ 50% [<xref rid="vde70106-bib-0004" ref-type="bibr">4</xref>, <xref rid="vde70106-bib-0005" ref-type="bibr">5</xref>, <xref rid="vde70106-bib-0020" ref-type="bibr">20</xref>, <xref rid="vde70106-bib-0021" ref-type="bibr">21</xref>, <xref rid="vde70106-bib-0022" ref-type="bibr">22</xref>, <xref rid="vde70106-bib-0023" ref-type="bibr">23</xref>, <xref rid="vde70106-bib-0024" ref-type="bibr">24</xref>] and a reduction in PVAS from baseline of ≥ 2 [<xref rid="vde70106-bib-0005" ref-type="bibr">5</xref>, <xref rid="vde70106-bib-0020" ref-type="bibr">20</xref>, <xref rid="vde70106-bib-0024" ref-type="bibr">24</xref>]. Both regimens tested (0.8–1.2 mg/kg once daily and 0.4–0.6 mg/kg twice daily for 14 days followed by once daily for 14 days) produced a rapid and sustained reduction in PVAS. Notably, PVAS continued to improve beyond D14 in the q.d. group yet remained stable in the b.i.d.‐q.d. group after changing from 0.4 to 0.6 mg/kg twice daily to once daily. Only the once‐daily regimen produced a statistically significant improvement in clinical signs of cAD (CADESI‐04 scores). Moreover, the q.d. treatment regimen consistently performed better across all assessments. Overall, atinvicitinib administered once‐daily with food at 0.8–1.2 mg/kg was confirmed as the most suitable dose based on efficacy in reducing pruritus and clinical signs of cAD. Removal of the need for a second daily dose further reduces the caregiver burden with potential improvement of the dog and dog owner's quality‐of‐life and reduced risk of treatment failure through missed doses. That, in turn, also reduces the risk of a rebound in pruritus that can be associated with a change from twice daily to once daily dosing [<xref rid="vde70106-bib-0025" ref-type="bibr">25</xref>].</p><p>There was a pronounced placebo effect. This finding is consistent with other studies in dogs with cAD [<xref rid="vde70106-bib-0020" ref-type="bibr">20</xref>, <xref rid="vde70106-bib-0022" ref-type="bibr">22</xref>]. Possible explanations include the subjective nature of the outcome measures, natural fluctuations in clinical signs and owner expectation bias. Five dogs (of 19, 26%) were withdrawn from the placebo group as treatment failures before evaluation of the primary end‐point on D28. Three of these dogs (of 19, 16%) still had high PVAS scores (&gt; 6) at withdrawal, which also may have contributed to the pronounced placebo effect by removing severe cases from the control group over the course of the study. These issues underscore the need for randomised, blinded, controlled trials with standardised outcomes to distinguish treatment effects from placebo effects.</p><p>Atinvicitinib has been shown to have a wide margin of safety in dogs and puppies from 6 months of age [<xref rid="vde70106-bib-0012" ref-type="bibr">12</xref>]. At the time this study was conducted the margin of safety of atinvicitinib had not been confirmed in dogs &lt; 12 months of age. Thus, the safety profile of oclacitinib was used as the basis for setting the minimum age for dogs enrolled in this study at 12 months. Following this study, the safety of atinvicitinib in a younger age group also was demonstrated in preclinical safety studies and a subsequent study allowed client‐owned dogs aged ≥ 6 months to be enrolled [<xref rid="vde70106-bib-0026" ref-type="bibr">26</xref>]. This is important because dogs may present with cAD before they are 12 months old [<xref rid="vde70106-bib-0027" ref-type="bibr">27</xref>, <xref rid="vde70106-bib-0028" ref-type="bibr">28</xref>]. In a longitudinal, prospective study of the evolution and clinical signs of cAD in West Highland white terriers, a breed that is genetically predisposed to this condition, 60% of dogs had an onset before 6 months of age [<xref rid="vde70106-bib-0027" ref-type="bibr">27</xref>]. In a retrospective study of the records of 1096 dogs, 46.5% had food‐induced cAD and 38.6% nonfood‐induced cAD were &lt; 12 months of age [<xref rid="vde70106-bib-0028" ref-type="bibr">28</xref>]. An oral JAK inhibitor approved for use in dogs from 6 months of age provides a first‐line treatment that also is suitable for younger dogs. The availability of a more target‐specific therapy for dogs offers a promising alternative to glucocorticoids [<xref rid="vde70106-bib-0029" ref-type="bibr">29</xref>], ciclosporin [<xref rid="vde70106-bib-0030" ref-type="bibr">30</xref>] and first‐generation JAK inhibitors (oclacitinib, ilunocitinib) [<xref rid="vde70106-bib-0004" ref-type="bibr">4</xref>, <xref rid="vde70106-bib-0005" ref-type="bibr">5</xref>, <xref rid="vde70106-bib-0012" ref-type="bibr">12</xref>, <xref rid="vde70106-bib-0020" ref-type="bibr">20</xref>, <xref rid="vde70106-bib-0021" ref-type="bibr">21</xref>, <xref rid="vde70106-bib-0022" ref-type="bibr">22</xref>].</p><p>There were challenges with adhering to all protocol requirements and study monitoring during this study, which was conducted during the COVID‐19 pandemic. All three study groups met sample size requirements (PPP) for PVAS. The fact that sample size (PPP) for CADESI‐04 was not met (16 q.d., 15 b.i.d.‐q.d., 13 control) was not considered to be a major issue because the primary end‐point required success in either PVAS or CADESI‐04. Thus, the study was still considered to have sufficient power.</p><p>Second‐generation JAK inhibitors such as atinvicitinib are designed to provide enhanced selectivity for targeted JAK subtypes, thereby reducing the likelihood of adverse effects resulting from inhibition of other JAK family members, particularly JAK2 and TYK2. Consequently, second‐generation JAK inhibitors may have an improved overall safety profile compared with first‐generation JAK inhibitors, based on comparable preclinical safety studies, while maintaining at least comparable clinical efficacy in allergic dermatitis, including cAD [<xref rid="vde70106-bib-0006" ref-type="bibr">6</xref>, <xref rid="vde70106-bib-0007" ref-type="bibr">7</xref>]. In dogs, adverse effects that are related to immunosuppression (such as papilloma, serious infections, anaemia, neutropenia) have been reported following the use of first‐generation JAK inhibitors in the treatment of allergic dermatitis including cAD [<xref rid="vde70106-bib-0006" ref-type="bibr">6</xref>, <xref rid="vde70106-bib-0007" ref-type="bibr">7</xref>]. Initial clinical findings with atinvicitinib are promising; however, larger‐scale, longer‐duration field studies are required to better characterise potential safety differences during clinical use.</p><p>Previous research with first‐generation, nonselective JAK inhibitors (oclacitinib and ilunocitinib) indicates that some dogs may be slow responders. With those compounds, treatment for &gt; 28 days may increase the success of treatment in these dogs [<xref rid="vde70106-bib-0004" ref-type="bibr">4</xref>, <xref rid="vde70106-bib-0005" ref-type="bibr">5</xref>, <xref rid="vde70106-bib-0020" ref-type="bibr">20</xref>, <xref rid="vde70106-bib-0021" ref-type="bibr">21</xref>, <xref rid="vde70106-bib-0022" ref-type="bibr">22</xref>]. In the present study, dogs appeared to respond rapidly during the 28 day treatment course. This may be related to the fact that atinvicitinib is a second‐generation JAK1 selective inhibitor. The efficacy of second‐generation JAK1 inhibitors in AD in humans (upadacitinib and abrocitinib) is well‐established and is associated with their preferential selectivity for JAK1 [<xref rid="vde70106-bib-0010" ref-type="bibr">10</xref>]. JAK1 signals downstream of IL‐4, IL‐13 and IL‐31, as well as IL‐5 and IL‐22, and thus inhibits signalling of a broad range of cytokines involved in AD [<xref rid="vde70106-bib-0031" ref-type="bibr">31</xref>]. Meta‐analysis using established clinical end‐points, such as the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubmed.ncbi.nlm.nih.gov/11168575/" ext-link-type="uri">eczema</ext-link>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubmed.ncbi.nlm.nih.gov/11168575/" ext-link-type="uri">area</ext-link> and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubmed.ncbi.nlm.nih.gov/11168575/" ext-link-type="uri">severity</ext-link>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubmed.ncbi.nlm.nih.gov/11168575/" ext-link-type="uri">index</ext-link> (EASI) [<xref rid="vde70106-bib-0032" ref-type="bibr">32</xref>], shows that JAK1‐selective agents consistently exceed the results for first‐generation (nonselective) JAK inhibitors in AD in humans [<xref rid="vde70106-bib-0010" ref-type="bibr">10</xref>, <xref rid="vde70106-bib-0033" ref-type="bibr">33</xref>]. JAK1 selectivity is expected to confer efficacy benefits across species.</p><p>Importantly, clinical trial data on atinvicitinib indicate that it exhibits a favourable and predictable safety profile in dogs, with mostly mild gastrointestinal or systemic (e.g., anorexia, lethargy) AEs reported [<xref rid="vde70106-bib-0012" ref-type="bibr">12</xref>, <xref rid="vde70106-bib-0026" ref-type="bibr">26</xref>]. By contrast, nonselective JAK inhibitors may pose greater concern owing to broader pathway inhibition and a higher likelihood of immunosuppression‐related AEs [<xref rid="vde70106-bib-0006" ref-type="bibr">6</xref>, <xref rid="vde70106-bib-0007" ref-type="bibr">7</xref>]. As this was a 28 day study, future research will focus on confirming the efficacy and safety advantages of atinvicitinib in dogs aged 6 months and older in larger scale, longer duration studies.</p></sec><sec sec-type="conclusions" id="vde70106-sec-0027"><label>5</label><title>Conclusions</title><p>Atinvicitinib, administered at 0.8–1.2 mg/kg, once daily with food for 28 days, or at 0.4–0.6 mg/kg twice daily for 14 days then once daily for 14 days, is safe and effective in rapidly reducing pruritus and resolving skin lesions associated with cAD. Both regimens were safe and well‐tolerated. Once‐daily dosing was clinically superior and selected as the treatment regimen for further clinical trials. Atinvicitinib once daily represents an effective and safe option for managing cAD.</p></sec><sec id="vde70106-sec-0033"><title>Author Contributions</title><p>
+<bold>Timothy J. Kowalski:</bold> writing – review and editing, methodology, conceptualization. <bold>Faris Jirjis:</bold> conceptualization, writing – review and editing, methodology, supervision. <bold>Qi Cao:</bold> writing – review and editing, methodology, formal analysis. <bold>Inka Kuhlmann:</bold> writing – review and editing, methodology, supervision, project administration, conceptualization. <bold>Lindsey Overbey:</bold> writing – review and editing, supervision, methodology. <bold>Matthew Stock:</bold> writing – review and editing, supervision, conceptualization. <bold>Robin C. Lynn:</bold> writing – review and editing, methodology, supervision.</p></sec><sec id="vde70106-sec-0030"><title>Funding</title><p>The study was funded by Merck Sharp &amp; Dohme LLC, a subsidiary of Merck &amp; Co. Inc., Rahway, NJ, USA.</p></sec><sec sec-type="COI-statement" id="vde70106-sec-0029"><title>Conflicts of Interest</title><p>The authors are employed by MSD Animal Health.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="vde70106-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S1:</bold> Prohibited medications with specific washout periods.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VDE-37-916-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="vde70106-sec-0028"><title>Acknowledgements</title><p>We would like to thank all of the dog owners and the following who enrolled dogs in this study: Lindsay Mckay, Kristin Holm, Samuel Geller, Klaus Loft, Bob Sarsfield, and Maghan Wormuth. Editorial/medical writing support under the guidance of authors was provided by Ryan Mitchell Associates. The authors would like to thank Linda Horspool, Intervet International BV, for critical review, preparation, and editing of the manuscript.</p></ack><sec sec-type="data-availability" id="vde70106-sec-0032"><title>Data Availability Statement</title><p>Research data are not shared.</p></sec><ref-list content-type="cited-references" id="vde70106-bibl-0001"><title>References</title><ref id="vde70106-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vde70106-cit-0001">
+<string-name name-style="western">
+<given-names>I. H.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. H.</given-names>
+<surname>Chung</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. C.</given-names>
+<surname>Wu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. B.</given-names>
+<surname>Chen</surname>
+</string-name>, “<article-title>JAK–STAT Signaling Pathway in the Pathogenesis of Atopic Dermatitis: An Updated Review</article-title>,” <source>Frontiers in Immunology</source>
+<volume>13</volume> (<year>2022</year>): <elocation-id>1068260</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fimmu.2022.1068260</pub-id><pub-id pub-id-type="pmcid">PMC9773077</pub-id><pub-id pub-id-type="pmid">36569854</pub-id></mixed-citation></ref><ref id="vde70106-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vde70106-cit-0002">
+<string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Gentry</surname>
+</string-name>, “<article-title>Updates on the Pathogenesis of Canine Atopic Dermatitis and Feline Atopic Skin Syndrome: Part 2, the Skin Barrier, the Microbiome, and Immune System Dysfunction</article-title>,” <source>Veterinary Clinics of North America: Small Animal Practice</source>
+<volume>55</volume> (<year>2025</year>): <fpage>173</fpage>–<lpage>187</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2024.11.002</pub-id><pub-id pub-id-type="pmid">39732547</pub-id></mixed-citation></ref><ref id="vde70106-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vde70106-cit-0003">
+<string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Shawky</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. A.</given-names>
+<surname>Almalki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. N.</given-names>
+<surname>Abdalla</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. H.</given-names>
+<surname>Abdelazeem</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Gouda</surname>
+</string-name>, “<article-title>A Comprehensive Overview of Globally Approved JAK Inhibitors</article-title>,” <source>Pharmaceutics</source>
+<volume>14</volume> (<year>2022</year>): <elocation-id>1001</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/pharmaceutics14051001</pub-id><pub-id pub-id-type="pmcid">PMC9146299</pub-id><pub-id pub-id-type="pmid">35631587</pub-id></mixed-citation></ref><ref id="vde70106-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vde70106-cit-0004">
+<string-name name-style="western">
+<given-names>S. B.</given-names>
+<surname>Cosgrove</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. M.</given-names>
+<surname>Cleaver</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. L.</given-names>
+<surname>King</surname>
+</string-name>, et al., “<article-title>Long‐Term Compassionate Use of Oclacitinib in Dogs With Atopic and Allergic Skin Disease: Safety, Efficacy and Quality of Life</article-title>,” <source>Veterinary Dermatology</source>
+<volume>26</volume> (<year>2015</year>): <fpage>171</fpage>–<lpage>179</lpage>, e35.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.12194</pub-id><pub-id pub-id-type="pmid">25688708</pub-id></mixed-citation></ref><ref id="vde70106-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vde70106-cit-0005">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Forster</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Boegel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Despa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Trout</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>King</surname>
+</string-name>, “<article-title>Comparative Efficacy and Safety of Ilunocitinib and Oclacitinib for the Control of Pruritus and Associated Skin Lesions in Dogs With Atopic Dermatitis</article-title>,” <source>Veterinary Dermatology</source>
+<volume>36</volume> (<year>2025</year>): <fpage>165</fpage>–<lpage>176</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.13319</pub-id><pub-id pub-id-type="pmcid">PMC11885073</pub-id><pub-id pub-id-type="pmid">39757965</pub-id></mixed-citation></ref><ref id="vde70106-bib-0006"><label>6</label><mixed-citation publication-type="miscellaneous" id="vde70106-cit-0006">
+<collab collab-type="authors">FDA</collab>
+, “<article-title>Freedom of Information Summary for the Original Approval of NADA 141–345 Apoquel (Oclacitinib Tablet)</article-title>,” 2013, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/902" ext-link-type="uri">https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/902</ext-link>.</mixed-citation></ref><ref id="vde70106-bib-0007"><label>7</label><mixed-citation publication-type="miscellaneous" id="vde70106-cit-0007">
+<collab collab-type="authors">FDA</collab>
+, “<article-title>Freedom of Information Summary for the Original Approval of NADA 141–585 Zenrelia (Ilunocitinib Tablet)</article-title>,” 2024, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/15865" ext-link-type="uri">https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/15865</ext-link>.</mixed-citation></ref><ref id="vde70106-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vde70106-cit-0008">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Marsella</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Doerr</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Gonzales</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Rosenkrantz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Schissler</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>White</surname>
+</string-name>, “<article-title>Oclacitinib 10 Years Later: Lessons Learned and Directions for the Future</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>261</volume>, no. <issue>S1</issue> (<year>2023</year>): <fpage>S36</fpage>–<lpage>S47</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.22.12.0570</pub-id><pub-id pub-id-type="pmid">36944222</pub-id></mixed-citation></ref><ref id="vde70106-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vde70106-cit-0009">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Gadina</surname>
+</string-name>, “<article-title>JAK Inhibitors: Is Specificity at All Relevant?</article-title>,” <source>Seminars in Arthritis and Rheumatism</source>
+<volume>64S</volume> (<year>2024</year>): <elocation-id>152327</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.semarthrit.2023.152327</pub-id><pub-id pub-id-type="pmcid">PMC10939910</pub-id><pub-id pub-id-type="pmid">38007359</pub-id></mixed-citation></ref><ref id="vde70106-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vde70106-cit-0010">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Gao</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Zhang</surname>
+</string-name>, “<article-title>Efficacy and Safety of Janus Kinase Selective Inhibitors in the Treatment of Atopic Dermatitis: A Systematic Review and Meta‐Analysis</article-title>,” <source>Allergy and Asthma Proceedings</source>
+<volume>46</volume> (<year>2025</year>): <fpage>88</fpage>–<lpage>97</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2500/aap.2025.46.240113</pub-id><pub-id pub-id-type="pmid">40011984</pub-id></mixed-citation></ref><ref id="vde70106-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vde70106-cit-0011">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kowalski</surname>
+</string-name> and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Schuette</surname>
+</string-name>, “<article-title>The Second‐Generation Janus Kinase Inhibitor Atinvicitinib Is a Potent and Highly Selective Inhibitor of JAK1</article-title>,” <source>Veterinary Dermatology</source>
+<volume>37</volume> (<year>2026</year>): <fpage>179</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.70106</pub-id><pub-id pub-id-type="pmcid">PMC13751062</pub-id><pub-id pub-id-type="pmid">42754303</pub-id></mixed-citation></ref><ref id="vde70106-bib-0012"><label>12</label><mixed-citation publication-type="miscellaneous" id="vde70106-cit-0012">
+<collab collab-type="authors">European Medicines Agency</collab>
+, “<article-title>Summary of Product Characteristics Numelvi, Atinvicitinib Tablets for Dogs. Union Product Database</article-title>,” 2025, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://medicines.health.europa.eu/veterinary/en/documents/download/7afee6c1-cf8c-4386-8d28-9a2572242783" ext-link-type="uri">https://medicines.health.europa.eu/veterinary/en/documents/download/7afee6c1‐cf8c‐4386‐8d28‐9a2572242783</ext-link>.</mixed-citation></ref><ref id="vde70106-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vde70106-cit-0013">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kowalski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Prohaczik</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Locke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Samson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hope</surname>
+</string-name>, “<article-title>The Second‐Generation Janus Kinase Inhibitor Atinvicitinib Significantly Reduces Pruritus 2–4 h After Dosing Dogs in a Canine Interleukin‐31 Model</article-title>,” <source>Veterinary Dermatology</source>
+<volume>37</volume>, no. <issue>17</issue> (<year>2026</year>): <fpage>179</fpage>–<lpage>180</lpage>.</mixed-citation></ref><ref id="vde70106-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vde70106-cit-0014">
+<string-name name-style="western">
+<given-names>P. B.</given-names>
+<surname>Hill</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Lau</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Rybnicek</surname>
+</string-name>, “<article-title>Development of an Owner‐Assessed Scale to Measure the Severity of Pruritus in Dogs</article-title>,” <source>Veterinary Dermatology</source>
+<volume>18</volume> (<year>2007</year>): <fpage>301</fpage>–<lpage>308</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1365-3164.2007.00616.x</pub-id><pub-id pub-id-type="pmid">17845617</pub-id></mixed-citation></ref><ref id="vde70106-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vde70106-cit-0015">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Rybnícek</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Lau‐Gillard</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Harvey</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. B.</given-names>
+<surname>Hill</surname>
+</string-name>, “<article-title>Further Validation of a Pruritus Severity Scale for Use in Dogs</article-title>,” <source>Veterinary Dermatology</source>
+<volume>20</volume> (<year>2009</year>): <fpage>115</fpage>–<lpage>122</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1365-3164.2008.00728.x</pub-id><pub-id pub-id-type="pmid">19171021</pub-id></mixed-citation></ref><ref id="vde70106-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vde70106-cit-0016">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Olivry</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Manolis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Nuttall</surname>
+</string-name>, et al., “<article-title>Validation of the Canine Atopic Dermatitis Extent and Severity Index (CADESI)‐4, a Simplified Severity Scale for Assessing Skin Lesions of Atopic Dermatitis in Dogs</article-title>,” <source>Veterinary Dermatology</source>
+<volume>25</volume> (<year>2014</year>): <fpage>77</fpage>–<lpage>85</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.12107</pub-id><pub-id pub-id-type="pmid">24461108</pub-id></mixed-citation></ref><ref id="vde70106-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vde70106-cit-0017">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Favrot</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Steffan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Seewald</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Picco</surname>
+</string-name>, “<article-title>A Prospective Study on the Clinical Features of Chronic Canine Atopic Dermatitis and Its Diagnosis</article-title>,” <source>Veterinary Dermatology</source>
+<volume>21</volume> (<year>2010</year>): <fpage>23</fpage>–<lpage>31</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1365-3164.2009.00758.x</pub-id><pub-id pub-id-type="pmid">20187911</pub-id></mixed-citation></ref><ref id="vde70106-bib-0018"><label>18</label><mixed-citation publication-type="miscellaneous" id="vde70106-cit-0018">
+<collab collab-type="authors">EMA</collab>
+, “<article-title>Combined VeDDRA List of Clinical Terms for Reporting Suspected Adverse Events in Animals and Humans to Veterinary Medicinal Products</article-title>,” 2025, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ema.europa.eu/en/documents/other/combined-veddra-list-clinical-terms-reportingsuspected-adverse-events-animals-humans-veterinary-medicinal-products_en.xlsx" ext-link-type="uri">https://www.ema.europa.eu/en/documents/other/combined‐veddra‐list‐clinical‐terms‐reportingsuspected‐adverse‐events‐animals‐humans‐veterinary‐medicinal‐products_en.xlsx</ext-link>.</mixed-citation></ref><ref id="vde70106-bib-0019"><label>19</label><mixed-citation publication-type="book" id="vde70106-cit-0019">
+<collab collab-type="authors">WHO Collaborating Centre for Drug Statistics Methodology</collab>
+, <source>ATCvet Index 2026</source> (<publisher-name>Norwegian Institute of Public Health</publisher-name>), <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.atcddd.fhi.no/atcvet/atcvet_index/" ext-link-type="uri">https://www.atcddd.fhi.no/atcvet/atcvet_index/</ext-link>.</mixed-citation></ref><ref id="vde70106-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vde70106-cit-0020">
+<string-name name-style="western">
+<given-names>S. B.</given-names>
+<surname>Cosgrove</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Wren</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. M.</given-names>
+<surname>Cleaver</surname>
+</string-name>, et al., “<article-title>Efficacy and Safety of Oclacitinib for the Control of Pruritus and Associated Skin Lesions in Dogs With Canine Allergic Dermatitis</article-title>,” <source>Veterinary Dermatology</source>
+<volume>24</volume> (<year>2013</year>): <fpage>479‐e114</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.12047</pub-id><pub-id pub-id-type="pmcid">PMC4282347</pub-id><pub-id pub-id-type="pmid">23829933</pub-id></mixed-citation></ref><ref id="vde70106-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vde70106-cit-0021">
+<string-name name-style="western">
+<given-names>P. R.</given-names>
+<surname>Little</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. L.</given-names>
+<surname>King</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. R.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. B.</given-names>
+<surname>Cosgrove</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Stegemann</surname>
+</string-name>, “<article-title>A Blinded, Randomized Clinical Trial Comparing the Efficacy and Safety of Oclacitinib and Ciclosporin for the Control of Atopic Dermatitis in Client‐Owned Dogs</article-title>,” <source>Veterinary Dermatology</source>
+<volume>26</volume> (<year>2015</year>): <fpage>23</fpage>–<lpage>30</lpage>, e7‐8.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.12186</pub-id><pub-id pub-id-type="pmcid">PMC4365754</pub-id><pub-id pub-id-type="pmid">25496303</pub-id></mixed-citation></ref><ref id="vde70106-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vde70106-cit-0022">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Forster</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Trout</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Despa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Boegel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Berger</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>King</surname>
+</string-name>, “<article-title>Efficacy and Field Safety of Ilunocitinib for the Control of Atopic Dermatitis in Client‐Owned Dogs: A Multicentre, Double‐Masked, Randomised, Placebo‐Controlled Clinical Trial</article-title>,” <source>Veterinary Dermatology</source>
+<volume>36</volume> (<year>2025</year>): <fpage>825</fpage>–<lpage>837</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.70009</pub-id><pub-id pub-id-type="pmcid">PMC12590097</pub-id><pub-id pub-id-type="pmid">40741942</pub-id></mixed-citation></ref><ref id="vde70106-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="vde70106-cit-0023">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Van Brussel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Moyaert</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Escalada</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. P.</given-names>
+<surname>Mahabir</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Stegemann</surname>
+</string-name>, “<article-title>A Masked, Randomised Clinical Trial Evaluating the Efficacy and Safety of Lokivetmab Compared to Saline Control in Client‐Owned Dogs With Allergic Dermatitis</article-title>,” <source>Veterinary Dermatology</source>
+<volume>32</volume> (<year>2021</year>): <fpage>477‐e131</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.12984</pub-id><pub-id pub-id-type="pmcid">PMC8519066</pub-id><pub-id pub-id-type="pmid">34180084</pub-id></mixed-citation></ref><ref id="vde70106-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vde70106-cit-0024">
+<string-name name-style="western">
+<given-names>C. P.</given-names>
+<surname>Souza</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. A. W.</given-names>
+<surname>Rosychuk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. T.</given-names>
+<surname>Contreras</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Schissler</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Simpson</surname>
+</string-name>, “<article-title>A Retrospective Analysis of the Use of Lokivetmab in the Management of Allergic Pruritus in a Referral Population of 135 Dogs in the Western USA</article-title>,” <source>Veterinary Dermatology</source>
+<volume>29</volume> (<year>2018</year>): <fpage>489‐e164</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.12682</pub-id><pub-id pub-id-type="pmid">30141223</pub-id></mixed-citation></ref><ref id="vde70106-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="vde70106-cit-0025">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Olivry</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Lokianskiene</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Blanco</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. D.</given-names>
+<surname>Mestre</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Bergvall</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Beco</surname>
+</string-name>, “<article-title>A Randomised Controlled Trial Testing the Rebound‐Preventing Benefit of Four Days of Prednisolone During the Induction of Oclacitinib Therapy in Dogs With Atopic Dermatitis</article-title>,” <source>Veterinary Dermatology</source>
+<volume>34</volume> (<year>2023</year>): <fpage>99</fpage>–<lpage>106</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.13134</pub-id><pub-id pub-id-type="pmid">36330780</pub-id></mixed-citation></ref><ref id="vde70106-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="vde70106-cit-0026">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Stock</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Jirjis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Domann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Overbey</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Cao</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Kuhlmann</surname>
+</string-name>, “<article-title>The Second‐Generation Janus Kinase 1 Selective Inhibitor Atinvicitinib Is a Safe and Effective Once‐Daily Treatment for Pruritus in Dogs With Allergic Dermatitis</article-title>,” <source>Veterinary Dermatology</source>
+<volume>37</volume> (<year>2026</year>): <fpage>17</fpage>–<lpage>194</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.70106</pub-id><pub-id pub-id-type="pmcid">PMC13751062</pub-id><pub-id pub-id-type="pmid">42754303</pub-id></mixed-citation></ref><ref id="vde70106-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="vde70106-cit-0027">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Favrot</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Fischer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Olivry</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Zwickl</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Audergon</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Rostaher</surname>
+</string-name>, “<article-title>Atopic Dermatitis in West Highland White Terriers—Part I: Natural History of Atopic Dermatitis in the First Three Years of Life</article-title>,” <source>Veterinary Dermatology</source>
+<volume>31</volume> (<year>2020</year>): <fpage>106</fpage>–<lpage>110</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.12801</pub-id><pub-id pub-id-type="pmid">31646697</pub-id></mixed-citation></ref><ref id="vde70106-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="vde70106-cit-0028">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Olivry</surname>
+</string-name> and <string-name name-style="western">
+<given-names>R. S.</given-names>
+<surname>Mueller</surname>
+</string-name>, “<article-title>Critically Appraised Topic on Adverse Food Reactions of Companion Animals (7): Signalment and Cutaneous Manifestations of Dogs and Cats With Adverse Food Reactions</article-title>,” <source>BMC Veterinary Research</source>
+<volume>15</volume> (<year>2019</year>): <fpage>140</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12917-019-1880-2</pub-id><pub-id pub-id-type="pmcid">PMC6507158</pub-id><pub-id pub-id-type="pmid">31072328</pub-id></mixed-citation></ref><ref id="vde70106-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="vde70106-cit-0029">
+<string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Squires</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Crawford</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Marcondes</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Whitley</surname>
+</string-name>, “<article-title>2024 Guidelines for the Vaccination of Dogs and Cats – Compiled by the Vaccination Guidelines Group (VGG) of the World Small Animal Veterinary Association (WSAVA)</article-title>,” <source>Journal of Small Animal Practice</source>
+<volume>65</volume> (<year>2024</year>): <fpage>277</fpage>–<lpage>316</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jsap.13718</pub-id><pub-id pub-id-type="pmid">38568777</pub-id></mixed-citation></ref><ref id="vde70106-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="vde70106-cit-0030">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Nuttall</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Reece</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Roberts</surname>
+</string-name>, “<article-title>Life‐Long Diseases Need Life‐Long Treatment: Long‐Term Safety of Ciclosporin in Canine Atopic Dermatitis</article-title>,” <source>Veterinary Record</source>
+<volume>174</volume>, no. <issue>S2</issue> (<year>2014</year>): <fpage>3</fpage>–<lpage>12</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.102471</pub-id><pub-id pub-id-type="pmcid">PMC3995266</pub-id><pub-id pub-id-type="pmid">24682696</pub-id></mixed-citation></ref><ref id="vde70106-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="vde70106-cit-0031">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kamata</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. I.</given-names>
+<surname>Suni</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. S.</given-names>
+<surname>Paller</surname>
+</string-name>, “<article-title>Deciding Which Patients With Atopic Dermatitis to Prioritize for Biologics and Janus Kinase Inhibitors</article-title>,” <source>Journal of Allergy and Clinical Immunology. In Practice</source>
+<volume>13</volume> (<year>2025</year>): <fpage>1901</fpage>–<lpage>1910</lpage>.e1.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jaip.2025.04.042</pub-id><pub-id pub-id-type="pmid">40368249</pub-id></mixed-citation></ref><ref id="vde70106-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="vde70106-cit-0032">
+<string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Hanifin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Thurston</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Omoto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Cherill</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Tofte</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Graeber</surname>
+</string-name>, “<article-title>The Eczema Area and Severity Index (EASI): Assessment of Reliability in Atopic Dermatitis. EASI Evaluator Group</article-title>,” <source>Experimental Dermatology</source>
+<volume>10</volume> (<year>2001</year>): <fpage>11</fpage>–<lpage>18</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1034/j.1600-0625.2001.100102.x</pub-id><pub-id pub-id-type="pmid">11168575</pub-id></mixed-citation></ref><ref id="vde70106-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="vde70106-cit-0033">
+<string-name name-style="western">
+<given-names>J. I.</given-names>
+<surname>Silverberg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. C.</given-names>
+<surname>Hong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. M.</given-names>
+<surname>Calimlim</surname>
+</string-name>, et al., “<article-title>Comparative Efficacy of Targeted Systemic Therapies for Moderate‐To‐Severe Atopic Dermatitis Without Topical Corticosteroids: An Updated Network Meta‐Analysis</article-title>,” <source>Dermatol. Ther. (Heidelb.)</source>
+<volume>13</volume> (<year>2023</year>): <fpage>2247</fpage>–<lpage>2264</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s13555-023-01000-3</pub-id><pub-id pub-id-type="pmcid">PMC10539231</pub-id><pub-id pub-id-type="pmid">37658223</pub-id></mixed-citation></ref></ref-list></back></article>

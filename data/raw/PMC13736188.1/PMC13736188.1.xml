@@ -1,0 +1,801 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vsu70138" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Surg</journal-id><journal-id journal-id-type="iso-abbrev">Vet Surg</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8113214</journal-id><journal-id journal-id-type="publisher-id">VSU</journal-id><journal-title-group><journal-title>Veterinary Surgery</journal-title></journal-title-group><issn pub-type="ppub">0161-3499</issn><issn pub-type="epub">1532-950X</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13736188</article-id><article-id pub-id-type="pmcid-ver">PMC13736188.1</article-id><article-id pub-id-type="pmcaid">13736188</article-id><article-id pub-id-type="pmcaiid">13736188</article-id><article-id pub-id-type="pmid">42548148</article-id><article-id pub-id-type="doi">10.1111/vsu.70138</article-id><article-id pub-id-type="publisher-id">VSU70138</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Clinical Research</subject></subj-group><subj-group subj-group-type="heading"><subject>Clinical Research</subject></subj-group></article-categories><title-group><article-title>An exploratory evaluation of the frequency of perioperative changes in electrolyte, acid–base, creatinine, glucose, and lactate variables in dogs and cats undergoing cranial surgery for tumor resection</article-title><alt-title alt-title-type="left-running-head">Weiss et al.</alt-title></title-group><contrib-group><contrib id="vsu70138-cr-0001" contrib-type="author"><name name-style="western"><surname>Weiss</surname><given-names initials="ZE">Zoe E.</given-names></name><degrees>BS</degrees><xref rid="vsu70138-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vsu70138-cr-0002" contrib-type="author"><name name-style="western"><surname>Murthy</surname><given-names initials="VD">Vishal D.</given-names></name><degrees>DVM, DACVIM (Neurology)</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2879-9593</contrib-id><xref rid="vsu70138-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vsu70138-cr-0003" contrib-type="author"><name name-style="western"><surname>Epstein</surname><given-names initials="SE">Steven E.</given-names></name><degrees>DVM, DACVECC</degrees><xref rid="vsu70138-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vsu70138-cr-0004" contrib-type="author"><name name-style="western"><surname>Hopper</surname><given-names initials="K">Kate</given-names></name><degrees>BVSc, MVS, PhD, DACVECC</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-3658-5840</contrib-id><xref rid="vsu70138-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vsu70138-cr-0005" contrib-type="author" corresp="yes"><name name-style="western"><surname>Hoehne</surname><given-names initials="SN">Sabrina N.</given-names></name><degrees>PD Dr. med. vet., DACVECC, DECVECC</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-0884-6268</contrib-id><xref rid="vsu70138-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>snhoehne@ucdavis.edu</email></address></contrib></contrib-group><aff id="vsu70138-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Weill School of Veterinary Medicine</named-content>
+<institution>University of California, Davis</institution>
+<city>Davis</city>
+<named-content content-type="country-part">California</named-content>
+<country country="US">USA</country>
+</aff><aff id="vsu70138-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Surgical and Radiological Sciences</named-content>
+<institution>Weill School of Veterinary Medicine, University of California, Davis</institution>
+<city>Davis</city>
+<named-content content-type="country-part">California</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Sabrina N. Hoehne, Department of Surgical and Radiological Sciences, Weill School of Veterinary Medicine, University of California, Davis, Davis, CA, USA.<break/>
+Email: <email>snhoehne@ucdavis.edu</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>03</day><month>8</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>11</month><year>2026</year></pub-date><volume>55</volume><issue seq="120">8</issue><issue-id pub-id-type="pmc-issue-id">524811</issue-id><issue-id pub-id-type="doi">10.1111/vsu.v55.8</issue-id><fpage>1409</fpage><lpage>1419</lpage><history><date date-type="rev-recd"><day>17</day><month>6</month><year>2026</year></date><date date-type="received"><day>20</day><month>2</month><year>2026</year></date><date date-type="accepted"><day>16</day><month>7</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>05</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>06</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-27 21:32:40.947"><day>27</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Surgery</italic> published by Wiley Periodicals LLC on behalf of American College of Veterinary Surgeons.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbynclicense">https://creativecommons.org/licenses/by-nc/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc/4.0/">http://creativecommons.org/licenses/by-nc/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited and is not used for commercial purposes.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VSU-55-1409.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VSU-55-1409.pdf"/><abstract><title>Abstract</title><sec id="vsu70138-sec-0001"><title>Objective</title><p>To explore the frequency and severity of abnormalities in perioperative point‐of‐care bloodwork in dogs and cats undergoing cranial surgery for tumor resection with particular emphasis on dyskalemia development.</p></sec><sec id="vsu70138-sec-0002"><title>Study design</title><p>Retrospective observational study.</p></sec><sec id="vsu70138-sec-0003"><title>Animals</title><p>A total of 61 dogs and 14 cats undergoing cranial surgery for tumor resection between 2009 and 2023.</p></sec><sec id="vsu70138-sec-0004"><title>Methods</title><p>Medical records and point‐of‐care blood variables of dogs and cats undergoing surgical tumor resection were reviewed. Electrolyte, acid–base, creatinine, glucose, and lactate concentrations were recorded preoperatively, intraoperatively, and immediately postoperatively and compared to reference intervals. Medications and IV fluids administered were recorded.</p></sec><sec id="vsu70138-sec-0005"><title>Results</title><p>Intraoperative mannitol was administered to 24/61 (39%) dogs and 5/14 (36%) cats, and hypertonic saline to 1/61 dog. Two of 75 (3%) animals experienced mild intraoperative hyperkalemia (&lt;5.9 mmol/L), none experienced moderate or severe hyperkalemia. Intraoperative hypokalemia was present in 6/75 (8%) animals. Mean (±SD) preoperative potassium concentration ([K<sup>+</sup>]; mmol/L) was 3.75 (±0.45), increasing to 3.91 (±0.46) intraoperatively, and decreasing postoperatively to 3.74 (±0.46). Intraoperative [K<sup>+</sup>] was significantly higher than postoperative (<italic toggle="no">p</italic> &lt; .001). Intraoperative bicarbonate, sodium, and ionized calcium concentrations were lower than preoperative concentrations but returned to baseline postoperatively and largely remained within institutional reference intervals.</p></sec><sec id="vsu70138-sec-0006"><title>Conclusion</title><p>Intraoperative alterations in [K<sup>+</sup>], bicarbonate, sodium, and ionized calcium concentrations occurred during cranial surgery in dogs and cats, but were generally mild and transient. Clinically relevant hyperkalemia was not observed in this cohort.</p></sec><sec id="vsu70138-sec-0007"><title>Clinical significance</title><p>Clinically significant hyperkalemia may be uncommon in veterinary cranial surgery, but routine perioperative point‐of‐care bloodwork remains advised to monitor electrolyte and acid–base status.</p></sec></abstract><counts><fig-count count="4"/><table-count count="1"/><page-count count="11"/><word-count count="6500"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>November 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:04.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="vsu70138-body-0001"><def-list list-content="abbreviations" id="vsu70138-dl-0001"><title>Abbreviations</title><def-item><term id="vsu70138-li-0001">AG</term><def id="vsu70138-li-0002"><p>anion gap</p></def></def-item><def-item><term id="vsu70138-li-0005">FiO<sub>2</sub>
+</term><def id="vsu70138-li-0006"><p>fraction of inspired oxygen</p></def></def-item><def-item><term id="vsu70138-li-0007">HCO₃</term><def id="vsu70138-li-0008"><p>bicarbonate</p></def></def-item><def-item><term id="vsu70138-li-0009">HTS</term><def id="vsu70138-li-0010"><p>hypertonic saline</p></def></def-item><def-item><term id="vsu70138-li-0011">ICU</term><def id="vsu70138-li-0012"><p>intensive care unit</p></def></def-item><def-item><term id="vsu70138-li-0013">[K<sup>+</sup>]</term><def id="vsu70138-li-0014"><p>potassium concentration</p></def></def-item><def-item><term id="vsu70138-li-0015">Pa/vCO<sub>2</sub>
+</term><def id="vsu70138-li-0016"><p>partial pressure of arterial/venous carbon dioxide</p></def></def-item><def-item><term id="vsu70138-li-0017">Pa/vO<sub>2</sub>
+</term><def id="vsu70138-li-0018"><p>partial pressure of arterial/venous oxygen</p></def></def-item><def-item><term id="vsu70138-li-0019">PCV</term><def id="vsu70138-li-0020"><p>packed cell volume</p></def></def-item><def-item><term id="vsu70138-li-0021">POC</term><def id="vsu70138-li-0022"><p>point‐of‐care</p></def></def-item><def-item><term id="vsu70138-li-0023">SBE</term><def id="vsu70138-li-0024"><p>standard base excess</p></def></def-item><def-item><term id="vsu70138-li-0027">TP</term><def id="vsu70138-li-0028"><p>total protein</p></def></def-item></def-list><sec id="vsu70138-sec-0008"><label>1</label><title>INTRODUCTION</title><p>Craniotomy and craniectomy have become common treatments for intracranial and calvarial tumors of dogs and cats.<xref rid="vsu70138-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="vsu70138-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> As imaging, surgical techniques, and anesthesia protocols continue to advance, these procedures are increasingly performed with greater success.<xref rid="vsu70138-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="vsu70138-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> Despite their widespread use, there is limited information regarding perioperative physiologic changes, especially concerning electrolyte and acid–base balance.<xref rid="vsu70138-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>
+</p><p>Cranial surgeries are frequently lengthy<xref rid="vsu70138-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> and prolonged general anesthesia has been reported to cause relevant alterations in serum electrolytes, acid base balance, and glucose concentrations in dogs.<xref rid="vsu70138-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> These changes may be attributable to anesthetic depth, ventilation strategies, total body water shifts, or tissue manipulation, all of which also impact intracranial pressure.<xref rid="vsu70138-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vsu70138-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> Intraoperative monitoring of point‐of‐care (POC) blood variables is critical for identifying physiologic trends and preventing complications.<xref rid="vsu70138-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> In patients with cerebral edema, these perianesthetic changes could additionally be exacerbated by the administration of hyperosmolar therapies.<xref rid="vsu70138-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> A majority of veterinary neurosurgical patients with brain tumors show evidence of pre‐existing perilesional edema on magnetic resonance imaging (MRI) and surgical manipulation can exacerbate edema.<xref rid="vsu70138-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="vsu70138-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="vsu70138-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> Hyperosmolar therapy in the form of mannitol or hypertonic saline (HTS) is commonly used to manage the resultant increase in intracranial pressure. In human medicine, administration of these agents has been associated with intraoperative hyperkalemia through osmotic shifts and redistribution mechanisms.<xref rid="vsu70138-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="vsu70138-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="vsu70138-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="vsu70138-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> Two veterinary studies have examined the physiologic effects of hyperosmolar agents in dogs with suspected intracranial hypertension and found that HTS causes significant increases in serum sodium and chloride concentration, accompanied by hyperchloremic metabolic acidosis, whereas mannitol produces more modest changes.<xref rid="vsu70138-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="vsu70138-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> While both agents reduce intracranial pressure through osmotic mechanisms, they differ in the degree and nature of systemic electrolyte and acid–base alterations.<xref rid="vsu70138-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>
+</p><p>The intraoperative hyperkalemia reported in human neurosurgical patients is an uncommon, but clinically important complication.<xref rid="vsu70138-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="vsu70138-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="vsu70138-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> Proposed mechanisms include potassium release from the intracellular space during tumor manipulation, ischemia–reperfusion injury, and disruption of the blood–brain barrier.<xref rid="vsu70138-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="vsu70138-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="vsu70138-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> These processes may contribute to cellular injury promoting rapid efflux of intracellular potassium and subsequently elevating serum potassium concentrations. Additionally, the use of mannitol and hypertonic saline has been implicated in acute intraoperative hyperkalemia through osmotic expansion and redistribution of intracellular potassium.<xref rid="vsu70138-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="vsu70138-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="vsu70138-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="vsu70138-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>
+</p><p>Whether similar alterations occur in veterinary patients has not been systemically evaluated. This exploratory study therefore aimed to describe the frequency of perioperative electrolyte, acid–base, creatinine, glucose, and lactate abnormalities in dogs and cats undergoing cranial surgery for intracranial or calvarial tumor resection. Particular emphasis was placed on characterizing perioperative potassium concentrations and identifying the frequency and potential clinical relevance of intraoperative hyperkalemia.</p></sec><sec sec-type="materials-and-methods" id="vsu70138-sec-0009"><label>2</label><title>MATERIALS AND METHODS</title><p>Medical records of dogs and cats undergoing craniotomy or craniectomy for intracranial or calvarial tumor resection at the William R. Pritchard Veterinary Medical Teaching Hospital, University of California, Davis, from June 10, 2009 to July 12, 2023, were retrospectively reviewed.</p><p>Animals of interest were identified by searching the electronic medical record system for relevant charge codes (cranial surgery and at least one POC blood panel in the same visit). The resultant list of medical records was then further screened per the criteria below.</p><p>Patients were included in the study if they underwent a cranial surgery (for the purposes of this study, craniotomy and craniectomy were combined) and had POC blood panels (ABL 800, Radiometer Medical A/S, Copenhagen, Denmark) available for analyses at three time points: preoperatively, intraoperatively, and immediately postoperatively. Preoperative POC blood panels were defined as those collected prior to induction of general anesthesia, at the time point closest to anesthesia induction if multiple panels were available. If no POC blood panels were obtained prior to anesthesia induction, panels within the first 75 min after induction were included in the study. This was chosen based on our average institutional time from anesthesia induction to surgical start. Intraoperative POC panels were defined as those measured during tumor resection if the resection interval was specifically noted in the anesthesia records. If tumor resection time could not be identified and multiple intraoperative POC panels were performed, the panel with the highest [K<sup>+</sup>] was included to maximize detection of intraoperative hyperkalemia. Immediate postoperative POC panels were defined as the first panel obtained at intensive care unit (ICU) admission after the surgical procedure.</p><p>Patients were excluded from the study if POC bloodwork at each time point specified above was not available, or if a complete anesthesia record was not available, specifically if details of anesthetic protocol, intraoperative monitoring, drug administration, or surgical timing could not be obtained. Other exclusion criteria included missing ICU admission notes or lack of documentation confirming that cranial surgery for tumor resection had been performed. For patients undergoing more than one cranial surgery in the study time period, each surgery that met inclusion criteria was treated as a separate entry.</p><p>For patients that met the inclusion criteria outlined above, further information was extracted from the medical record and included species, breed, age, sex, weight, clinical diagnosis, and visit discharge status (recorded as alive, died, or euthanized). Patient histories were screened and pretreatment with glucocorticoids and the presence of diabetes mellitus as a comorbidity were noted. Total time of general anesthesia and procedure time for surgery was recorded. If available, specific times of tumor resection and handling were noted. Any intraoperative administration, dosage, and number of doses of HTS, mannitol, sodium bicarbonate, dextrose, potassium chloride, the administered type of isotonic crystalloids, and administration and type of blood products were recorded.</p><p>From the included POC blood samples, the following information were recorded at each time point: the type of blood sample (arterial or venous), patient body temperature at the time of sample collection, fraction of inspired oxygen (FiO<sub>2</sub>), pH, partial pressures of arterial or venous carbon dioxide (Pa/vCO<sub>2</sub>) and oxygen (Pa/vO<sub>2</sub>), bicarbonate concentration (HCO₃<sup>−</sup>), anion gap (AG), standard base excess (SBE) or deficit, concentrations of sodium, potassium ([K<sup>+</sup>]), ionized calcium, chloride, glucose, lactate, creatinine, as well as packed cell volume (PCV), and total protein (TP). Both arterial and venous POC samples were included in the study but only arterial PO<sub>2</sub> was further analyzed and only when arterial samples were available for all three time points of interest.</p><p>Throughout the study period, POC blood work was collected and processed in an institutionally standardized manner. Heparinized venous or arterial whole blood samples were obtained and analyzed within 10 min of collection using a POC blood gas analyzer (ABL 800, Radiometer Medical A/S). The analyzer measured pH, Pa/vCO<sub>2</sub>, Pa/vO<sub>2</sub>, and concentrations of sodium, chloride, potassium, ionized calcium, glucose, and lactate. Bicarbonate and SBE were calculated by the analyzer software using standard algorithms.</p><p>To assess electrolyte, blood gas, acid base, glucose, and lactate concentrations species‐ and sample‐type specific reference intervals were applied where available.<xref rid="vsu70138-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="vsu70138-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="vsu70138-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="vsu70138-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> For dogs, arterial and venous blood gas and acid–base variables were assessed using previously published, sample‐type specific reference intervals,<xref rid="vsu70138-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> while electrolytes, glucose, and lactate concentrations were assessed using venous reference intervals obtained from healthy dogs.<xref rid="vsu70138-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> For cats, arterial blood gas and acid base variables were assessed using reference intervals established for arterial samples, whereas venous samples were assessed using venous reference intervals established in clinically healthy cats.<xref rid="vsu70138-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="vsu70138-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> Due to a lack of established reference intervals for arterial samples, feline electrolyte, glucose, and lactate concentrations were evaluated using venous reference intervals for both arterial and venous samples.<xref rid="vsu70138-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> The frequency of abnormalities outside species‐specific reference intervals was assessed at each sampling time point. For the purpose of this study, hyperkalemia was categorized as follows: mild if [K<sup>+</sup>] was greater than the upper reference limit up to 5.9 mmol/L, moderate if between 6.0 and 6.9 mmol/L, and severe if 7 mmol/L and above.<xref rid="vsu70138-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> Hyperkalemia was considered clinically relevant if the treating veterinarian instituted medical therapies specifically intended for cardiac membrane stabilization or to lower serum potassium concentration. Creatinine concentration was considered elevated if ≥1.4 mg/dL (125 umol/L) for dogs and ≥1.6 mg/dL (140 umol/L) for cats.<xref rid="vsu70138-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>
+</p><sec id="vsu70138-sec-0010"><label>2.1</label><title>Statistical analysis</title><p>Statistical consultation was sought (Center for Interdisciplinary Statistical Education and Research, Washington State University, Pullman, Washington) and statistical tests performed using commercially available statistical software (GraphPad Prism, GraphPad Software LLC, San Diego, California). Continuous variables were assessed for normality using the D'Agostino‐Pearson test and by examining QQ plots. Normally distributed data are presented as mean ± SD, whereas non‐normally distributed data are presented as median (interquartile range [IQR]). Electrolyte, acid–base, creatinine, glucose, and lactate values were additionally categorized as below, within, or above species‐ and sample type specific reference intervals, and the frequency of abnormalities at each perioperative time point was summarized descriptively. Because characterization of perioperative potassium concentrations was a primary focus of this study and they can be affected by the administration of hyperosmolar therapy, changes in potassium concentration over time and among patients that did and did not receive hyperosmolar therapy were compared using two‐way repeated measures ANOVA.<xref rid="vsu70138-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="vsu70138-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="vsu70138-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> Geisser–Greenhouse corrections were applied where appropriate and <italic toggle="yes">p</italic>‐values &lt; .05 were considered statistically significant.</p></sec></sec><sec sec-type="results" id="vsu70138-sec-0011"><label>3</label><title>RESULTS</title><sec id="vsu70138-sec-0012"><label>3.1</label><title>Patient variables</title><p>A total of 75 animals met the inclusion criteria, including 61 dogs and 14 cats. A breakdown of the case enrollment is provided in Figure <xref rid="vsu70138-fig-0001" ref-type="fig">1</xref>.</p><fig position="float" fig-type="FIGURE" id="vsu70138-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Flow chart depicting number of cases included and excluded for various reasons.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VSU-55-1409-g002.webp"/></fig><p>Of the 61 included dogs, the majority (14/61, 23%) were of mixed breed, followed by Boxer (6/61, 10%), Golden Retriever (5/61, 8%), Australian Cattle dog (2/61, 3%), Bichon Frise (2/61, 3%), Boston Terrier (2/61, 3%), Bulldog (2/61, 3%), French Bulldog (2/61, 3%), German Shepherd dog (2/61, 3%), Labrador Retriever (2/61, 3%), Pomeranian (2/61, 3%), Weimaraner (2/61, 3%), and one each (1/61, 2%) of Cavalier King Charles Spaniel, Dachshund, German Shorthaired Pointer, German Wirehaired Pointer, Jack Russell Terrier, Mastiff, Miniature Pinscher, Newfoundland, Pit Bull Terrier, Toy Poodle, Portuguese Water Spaniel, Samoyed, Miniature Schnauzer, Shetland Sheepdog, Siberian Husky, Soft Coated Wheaten Terrier, Cardigan Welsh Corgi, Pembroke Welsh Corgi. The majority of cats (6/14, 43%) were domestic shorthaired cats, followed by mixed breed cats (3/14, 21%), Maine Coon cats (2/14, 14%), and one each (1/14, 7%) of Bengal cat, Domestic Longhair cat, and Domestic Medium Hair cat.</p><p>A total of 33 dogs (33/61, 54%) were male castrated, 22/61 (36%) were female spayed, and 6/61 (10%) were male intact. Of the included cats, 12/14 (86%) were male castrated and 2/14 (14%) were female spayed. Median weight for dogs included in the study was 24.8 kg (range: 4–53 kg) and mean weight for cats was 5.4 kg ± 2.2 kg. Mean age of included dogs was 8.6 years ± 2.8 years and for cats was 10.6 years ± 2.8 years.</p><p>At the time of presentation, 34/75 (45%) animals had previously been prescribed prednisone, 9/75 (12%) prednisolone, and 5/75 (7%) dexamethasone. Three dogs (3/61, 5%) were previously diagnosed with diabetes mellitus. Additional comorbidities included chronic kidney disease or renal changes in 3/75 (4%) patients, hyperadrenocorticism in 2/75 (3%) patients, hypothyroidism in 1/75 (1%) patient, and cardiac disease in 4/75 (5%) patients.</p><p>All dogs and cats included in the study underwent a single cranial surgery procedure for intracranial or calvarial tumor resection. Tumor types stratified by species are shown in Figure <xref rid="vsu70138-fig-0002" ref-type="fig">2</xref>. Median time from anesthesia induction for tumor resection to admission to the ICU for extubation was reported for 75 animals and was 370 min (range: 200–781 min) and median documented surgical time reported for 74 animals was 223.5 min (range: 113–435 min). Specific times of tumor handling were not reported in the anesthesia report for any animals.</p><fig position="float" fig-type="FIGURE" id="vsu70138-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Histopathologic diagnoses of intracranial and calvarial tumors in (A) 61 dogs and (B) 14 cats undergoing cranial surgery. Values presented are number of animals.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VSU-55-1409-g004.webp"/></fig><p>A total of 56 of 61 (92%) dogs included in this study survived to hospital discharge, 3/61 (5%) experienced cardiopulmonary arrest, and 2/61 (3%) were euthanized. Similarly, 12/14 (86%) cats survived to hospital discharge and 2/14 (14%) were euthanized.</p></sec><sec id="vsu70138-sec-0013"><label>3.2</label><title>Perianesthetic treatment</title><p>All animals received perianesthetic isotonic crystalloid fluid infusions, whereof 33/75 (44%) received Lactated Ringer's Solution, 48/75 (64%) received 0.9% sodium chloride, 5/75 (7%) received Plasma‐Lyte 148, and 11/75 (15%) received multiple isotonic crystalloids. Intraoperative mannitol (Mannitol 20% solution; Osmitrol, Baxter Healthcare Corporation, Deerfield, Illinois) was administered to 28/75 (37%) animals, while 7.2% hypertonic saline (hypertonic saline 7.2%; Vetivex 7.2% hypertonic saline, Dechra Veterinary Products, Overland Park, Kansas) was given to one dog (1/61, 1%). One (1/75, 1%) patient received both mannitol and 7.2% hypertonic saline during the same surgery and 47/75 (63%) animals were not administered any hyperosmolar therapy during surgery. Other perioperatively administered medications included sodium bicarbonate constant rate infusions in 6/75 (8%) animals and potassium chloride additives to isotonic crystalloids in 2/75 (3%) animals. Blood products were administered intraoperatively to a subset of 14/75 (19%) patients, with 12/75 (16%) receiving packed red blood cells and 5/75 (7%) receiving plasma; 3/75 (4%) received both.</p></sec><sec id="vsu70138-sec-0014"><label>3.3</label><title>
+<styled-content style="fixed-case" toggle="no">POC</styled-content> bloodwork</title><p>The majority of preoperative (<italic toggle="yes">n</italic> = 68; 91%), intraoperative (<italic toggle="yes">n</italic> = 73; 97%), and postoperative (<italic toggle="yes">n</italic> = 71; 95%) POC blood panels included in the study were arterial. For one animal, POC panels obtained at all three sampling time points were venous, for six animals, preoperative samples were venous and intra‐ and postoperative samples were arterial. For an additional two animals, an arterial blood sample was obtained pre‐ and intraoperatively but only a venous postoperative sample was available for analyses, and for one animal, the preoperative sample was arterial but intra‐ and postoperative samples were venous. Data from these four animals were excluded from further analyses of PaO<sub>2</sub>. One patient received treatment with potassium bromide and chloride measurements were excluded from analysis due to bromide interference with chloride sensitive electrodes. Table <xref rid="vsu70138-tbl-0001" ref-type="table">1</xref> summarizes the pre‐, intra‐, and postoperative POC blood values obtained from the 75 dogs and cats included in the study.</p><table-wrap position="float" id="vsu70138-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Pre‐, intra‐, and postoperatively obtained acid–base, electrolyte, glucose, lactate, and creatinine values of 61 dogs and 14 cats undergoing craniotomy for tumor resection.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th rowspan="2" align="left" valign="bottom" colspan="1"/><th colspan="2" align="left" valign="bottom" rowspan="1">Preoperative</th><th colspan="2" align="left" valign="bottom" rowspan="1">Intraoperative</th><th colspan="2" align="left" valign="bottom" rowspan="1">Postoperative</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</th><th align="left" valign="bottom" rowspan="1" colspan="1">Mean ± SD or median (IQR)</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</th><th align="left" valign="bottom" rowspan="1" colspan="1">Mean ± SD or median (IQR)</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</th><th align="left" valign="bottom" rowspan="1" colspan="1">Mean ± SD or median (IQR)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">pH</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">7.368 ± 0.07</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">7.342 (7.309–7.377)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">7.314 ± 0.06</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Pa/vCO<sub>2</sub>
+</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">35.4 (32.7–39.3)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">34.1 (32.1–36.2)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">39.4 ± 7.0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">PaO<sub>2</sub>
+</td><td align="char" char="." valign="top" rowspan="1" colspan="1">68</td><td align="left" valign="top" rowspan="1" colspan="1">485.0 (397.3–531.8)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">73</td><td align="left" valign="top" rowspan="1" colspan="1">495.0 (445.5–525.5)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">71</td><td align="left" valign="top" rowspan="1" colspan="1">99.4 (86.9–163.0)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">P/F ratio</td><td align="char" char="." valign="top" rowspan="1" colspan="1">62</td><td align="left" valign="top" rowspan="1" colspan="1">481.9 (436.0–539.5)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">72</td><td align="left" valign="top" rowspan="1" colspan="1">502.0 (453.0–531.5)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">69</td><td align="left" valign="top" rowspan="1" colspan="1">454.3 (408.8–526.2)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">HCO<sub>3</sub>−</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">19.9 ± 2.8</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">18.0 (16.7–20.2)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">19.4 ± 3.0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">BE</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">−4.5 ± 3.1</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">−6.5 (−8.2 – −4.1)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">−5.7 ± 3.2</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Na+</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">149.5 ± 4.3</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">148.0 (145.0–150.0)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">149.8 ± 4.1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">K+</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">3.7 ± 0.45</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">3.9 ± 0.46</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">3.7 ± 0.46</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">iCa2++</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">1.3 ± 0.1</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">1.2 ± 0.1</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">1.3 ± 0.1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cl−</td><td align="char" char="." valign="top" rowspan="1" colspan="1">74</td><td align="left" valign="top" rowspan="1" colspan="1">117.4 ± 7.1</td><td align="char" char="." valign="top" rowspan="1" colspan="1">74</td><td align="left" valign="top" rowspan="1" colspan="1">118.2 ± 6.1</td><td align="char" char="." valign="top" rowspan="1" colspan="1">74</td><td align="left" valign="top" rowspan="1" colspan="1">118.8 ± 5.6</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Gluc</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">111.0 (91.0–121.0)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">74</td><td align="left" valign="top" rowspan="1" colspan="1">101.0 (93.0–126.3)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">122.0 (108.0–155.0)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Lact</td><td align="char" char="." valign="top" rowspan="1" colspan="1">74</td><td align="left" valign="top" rowspan="1" colspan="1">2.2 (1.2–4.1)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">2.2 (0.9–4.6)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">75</td><td align="left" valign="top" rowspan="1" colspan="1">2.4 (1.4–4.1)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Creat</td><td align="char" char="." valign="top" rowspan="1" colspan="1">19</td><td align="left" valign="top" rowspan="1" colspan="1">0.73 (0.53–1.06)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">19</td><td align="left" valign="top" rowspan="1" colspan="1">0.88 ± 0.4</td><td align="char" char="." valign="top" rowspan="1" colspan="1">19</td><td align="left" valign="top" rowspan="1" colspan="1">0.94 ± 0.4</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">AG</td><td align="char" char="." valign="top" rowspan="1" colspan="1">21</td><td align="left" valign="top" rowspan="1" colspan="1">17.9 (15.0–20.1)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">21</td><td align="left" valign="top" rowspan="1" colspan="1">16.5 (13.6–19.6)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">22</td><td align="left" valign="top" rowspan="1" colspan="1">15.65 (12.4–17.8)</td></tr></tbody></table><table-wrap-foot id="vsu70138-ntgp-0002"><fn id="vsu70138-note-0002"><p>
+<italic toggle="yes">Note</italic>: Results are presented as median ± SD for normally distributed data and median (IQR) for non‐normally distributed data. N denotes the number of animals for which variables were available per time point.</p></fn><fn id="vsu70138-note-0003"><p>Abbreviations: AG, anion gap; BE, base excess; Cl‐, chloride; Creat, creatinine; Gluc, glucose; HCO<sub>3</sub>‐, bicarbonate; IQR, interquartile range; iCa2+, ionized calcium; K+, potassium; Lact, lactate; Na+, sodium; P/F ratio, partial pressure of arterial oxygen/fraction of inspired oxygen; Pa/vCO<sub>2</sub>, partial pressure of arterial or venous carbon dioxide; PaO<sub>2</sub>, partial pressure of arterial oxygen.</p></fn></table-wrap-foot></table-wrap><p>The frequencies of analytes with values outside the institutional or previously reported species‐specific reference intervals across the three perioperative timepoints are summarized in Figures <xref rid="vsu70138-fig-0003" ref-type="fig">3</xref> and <xref rid="vsu70138-fig-0004" ref-type="fig">4</xref>. Abnormalities in electrolyte, acid–base, creatinine, glucose, and lactate variables were commonly identified throughout the perioperative period, although the majority of measured values remained within their respective reference intervals. All identified cases of hyperkalemia were mild (&lt;5.9 mmol/L) and none required medical intervention. Two‐way repeated measures ANOVA identified a significant effect of time on [K<sup>+</sup>] (<italic toggle="yes">p</italic> &lt; .001), with intraoperative [K<sup>+</sup>] significantly higher than both pre and postoperative values, while pre‐ and postoperative values did not significantly differ. No association between hyperosmolar therapy and potassium concentration was identified within this cohort (<italic toggle="yes">p</italic> = .56), nor was there a significant interaction between hyperosmolar therapy and time (<italic toggle="yes">p</italic> = .35).</p><fig position="float" fig-type="FIGURE" id="vsu70138-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Distribution of electrolyte, glucose, and lactate concentrations in 61 dogs and 14 cats undergoing cranial surgery. Variables are categorized as below (low), within (normal), or above (high) reference intervals for the species at the respective pre‐, intra‐, and postoperative sampling time points. Stacked bar graphs represent the proportion of measurements within each category.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VSU-55-1409-g003.webp"/></fig><fig position="float" fig-type="FIGURE" id="vsu70138-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Distribution of blood gas and acid base variables in 61 dogs and 14 cats undergoing cranial surgery. Variables are categorized as below (low), within (normal), or above (high) reference intervals for the species at the respective pre‐, intra‐, and postoperative sampling time points. Stacked bar graphs represent the proportion of measurements within each category.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="VSU-55-1409-g001.webp"/></fig><p>Point‐of‐care PCV and TP measurements were not recorded in the medical record for any animals during the pre‐ or intraoperative time points and were only available for 12 animals postoperatively and thus were not included in statistical analyses. Accordingly, no trends in perioperative PCV or TP could be assessed in this dataset.</p></sec></sec><sec sec-type="discussion" id="vsu70138-sec-0015"><label>4</label><title>DISCUSSION</title><p>This exploratory study identified frequent small, transient perioperative abnormalities in electrolyte, acid–base, creatinine, glucose, and lactate variables in dogs and cats undergoing cranial surgery for tumor resection. Potassium concentrations increased significantly during surgery; however, only two animals developed mild hyperkalemia and no cases of moderate to severe hyperkalemia were identified.</p><p>Of the potential perioperative alterations, hyperkalemia was the focus of this study due to several reports of clinically relevant hyperkalemia in human patients with intracranial disease or after the administration of hyperosmolar therapies.<xref rid="vsu70138-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="vsu70138-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="vsu70138-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="vsu70138-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="vsu70138-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> In people, hyperosmolar therapies have been associated with acute increases in [K<sup>+</sup>] occasionally resulting in life threatening arrhythmias and cardiac arrest.<xref rid="vsu70138-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="vsu70138-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="vsu70138-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> Potential mechanisms contributing to hyperkalemia in neurosurgical and oncologic patients include transcellular potassium shifts or reduced renal potassium excretion associated with mannitol or HTS administration and potential potassium release from injured neuronal or neoplastic tissue during tumor manipulation.<xref rid="vsu70138-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="vsu70138-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="vsu70138-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="vsu70138-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="vsu70138-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="vsu70138-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>
+</p><p>In contrast to human reports, potassium abnormalities observed in this study were uncommon and mild. Although intraoperative [K<sup>+</sup>] were statistically significantly higher than pre‐ and postoperative concentrations, only two animals experienced mild hyperkalemia. Similarly, the administration of hyperosmolar therapy was not associated with higher [K<sup>+</sup>] in this cohort. The observed perioperative abnormalities likely reflected combined effects of multiple physiologic and treatment related factors, including perianesthetic IV fluid administration, osmotic shifts, and underlying disease processes.</p><p>Several factors may have contributed to this discrepancy between human and veterinary findings. Most animals in this study either received no or a single intraoperative dose of hyperosmolar therapy, which has previously been shown to only produced minor, self‐limiting electrolyte changes.<xref rid="vsu70138-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> In contrast, reports of severe hyperkalemia in people often involve larger doses, repeated administration, or patients with pre‐existing renal dysfunction.<xref rid="vsu70138-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="vsu70138-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> Additionally, the predominance of meningiomas in this study might be relevant. Meningiomas are typically tumors with relatively low proliferative activity and lower cellular fragility which may reduce the likelihood of tumor lysis syndrome compared to tumor types such as round cell tumors with higher cellular fragility or as seen in patients with higher tumor burden.<xref rid="vsu70138-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="vsu70138-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="vsu70138-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>
+</p><p>Descriptions of intraoperative dyskalemia are limited in the veterinary literature, however, isolated reports including recurrent hyperkalemia during anesthesia in a dog highlight that they can occur unpredictably in the perianesthetic period.<xref rid="vsu70138-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>, <xref rid="vsu70138-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> In the present study, the mild intraoperative increases in serum [K<sup>+</sup>] may be physiologically consistent with a combination of perioperative factors, such as prolonged anesthesia and mild decreases in pH and bicarbonate concentration which can promote transcellular potassium shifts.<xref rid="vsu70138-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>, <xref rid="vsu70138-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> Concurrent crystalloid fluid administration may have attenuated the magnitude of potassium increases associated with hyperosmolar therapy.<xref rid="vsu70138-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> Despite the absence of clinically important hyperkalemia in this patient population, the severity of reported complications in people and the unpredictable nature of perianesthetic dyskalemia support continued intraoperative monitoring of serum [K<sup>+</sup>], particularly in patients receiving repeated doses of hyperosmolar therapies.</p><p>Mild perioperative sodium and chloride abnormalities were observed in this study. Choice of IV fluid type has been associated with intraoperative changes in sodium concentration in human studies, but as the majority of patients in this study received 0.9% sodium chloride, the choice of fluid therapy alone is unlikely to fully explain the observed findings.<xref rid="vsu70138-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> Other potential contributors include neurohormonal effects on renal water handling or dilutional effects of mannitol administration.<xref rid="vsu70138-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="vsu70138-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref> Chloride abnormalities may reflect the administration of high chloride containing fluids such as 0.9% NaCl and similar divergent sodium and chloride changes have been described in human neurosurgical patients.<xref rid="vsu70138-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="vsu70138-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>
+</p><p>Acid–base changes, including pH, bicarbonate, and SBE parallelled sodium and chloride alterations and could have been influenced by perioperative fluid administration. The majority of patients received crystalloids such as 0.9% NaCl, which can contribute to a non‐anion gap metabolic acidosis through bicarbonate dilution and chloride gain.<xref rid="vsu70138-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="vsu70138-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> Similar effects have been reported in human neurosurgical patients receiving saline‐based fluid regimens during craniotomy.<xref rid="vsu70138-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>, <xref rid="vsu70138-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> The observed intraoperative decrease in pH and bicarbonate concentrations may have contributed to transcellular potassium shifts and the mild intraoperative increase in [K<sup>+</sup>].</p><p>Ionized hypocalcemia was frequently observed pre‐ and intraoperatively and the cause of this change is not obvious from the present data. The perioperative acid–base abnormalities observed in this patient population would be expected to increase ionized calcium concentrations, therefore acid base effects are unlikely to explain the observed decrease.<xref rid="vsu70138-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref> Additional mechanisms may have contributed, including dilutional effects from fluid administration, citrate exposure, and calcium chelation in patients receiving blood products.<xref rid="vsu70138-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>
+</p><p>The common occurrence of postoperative hyperglycemia is consistent with stress‐induced hyperglycemia described in the human and veterinary perioperative literature and may reflect activation of the hypothalamic–pituitary–adrenal axis, cortisol, and catecholamine release leading to transient insulin resistance.<xref rid="vsu70138-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>, <xref rid="vsu70138-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref>, <xref rid="vsu70138-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref> While mild perioperative hyperglycemia might be expected, it has been associated with increased disease severity and poorer outcomes in neurosurgical patients.<xref rid="vsu70138-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="vsu70138-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref> Persistent or marked hyperglycemia may therefore warrant closer perioperative monitoring, particularly in patients with preexisting endocrine disease.</p><p>Lactate concentrations were elevated in many animals throughout the perioperative period. Even though hematopoietic and extracranial solid tumors have not consistently been associated with type B hyperlactatemia in dogs, dogs with meningioma have previously been reported to have mean lactate concentrations exceeding 2.5 mmol/L.<xref rid="vsu70138-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>, <xref rid="vsu70138-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref> Given the high prevalence of canine meningioma in this study, the mild hyperlactatemia observed may therefore reflect altered carbohydrate metabolism of malignancy.</p><p>Mean creatinine concentrations remained below the threshold used to define azotemia for most patients throughout the perioperative period and few animals exhibited variations of ≥0.3 mg/dL that would be considered clinically relevant.<xref rid="vsu70138-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref> These findings suggest that renal function was generally preserved during the perioperative period and support prior evidence that cranial surgery in hemodynamically stable patients receiving appropriate fluid therapy is unlikely to result in acute kidney injury.<xref rid="vsu70138-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref>
+</p><p>Overall, the magnitude of the observed sodium, chloride, calcium, glucose, and acid–base abnormalities was small and most values remained within species‐specific institutional reference intervals.</p><sec id="vsu70138-sec-0016"><label>4.1</label><title>Limitations</title><p>This study should be interpreted in light of limitations inherent to its retrospective design and relatively small patient population, including non‐standardized timing of blood sample collection and incomplete data for certain POC blood variables. Only a minority of patients received hyperosmolar therapy, and only one patient received hypertonic saline, limiting the study's ability to evaluate the effects of these treatments on electrolyte and acid–base variables.</p><p>Additional perioperative factors with the potential to influence electrolyte and acid–base status were not standardized because of the retrospective study design. Variability in crystalloid selection, administration of blood products, sodium bicarbonate therapy, glucocorticoid use, catecholamine administration, and other anesthetic management may have contributed to observed electrolyte fluctuations, including changes in potassium concentration. These variables were not incorporated into the statistical model because the relatively small sample size and low frequency of several exposures limited the feasibility of meaningful multivariable analyses. Therefore, the independent effects of these factors on perioperative electrolyte and acid–base variables could not be determined.</p><p>Precise timing of tumor manipulation could not be reliably determined from the medical record. In cases where the timing of tumor resection was unclear and multiple intraoperative POC panels were available, the panel with the highest recorded potassium concentration was intentionally selected for analysis. While this approach introduced variability in sampling timepoints, it was designed to capture peak potassium concentrations during anesthesia in an attempt to reduce underestimation of the incidence or magnitude of intraoperative hyperkalemia. Additionally, the predominance of meningiomas in this study limits extrapolation of these findings to patients with more aggressive or rapidly proliferative tumors that may carry a higher risk of metabolic derangements.</p></sec></sec><sec sec-type="conclusions" id="vsu70138-sec-0017"><label>5</label><title>CONCLUSION</title><p>In dogs and cats undergoing cranial surgery for tumor resection, perioperative electrolyte, glucose, and acid base changes were common but generally mild and transient. While potassium concentrations increased during surgery, hyperkalemia was rare and did not warrant medical intervention in any cases. The observed changes were likely multifactorial and may have reflected the combined effects of prolonged anesthesia, fluid administration, and total body water shifts. These support the continued use intraoperative POC bloodwork to monitor electrolyte and acid–base changes during cranial surgery. Prospective studies with standardized sampling at defined surgical phases are warranted to better characterize perioperative physiologic alterations and their clinical relevance. Investigations into correlations between tumor type, surgical complexity, and metabolic derangements may be useful as future directions.</p></sec><sec id="vsu70138-sec-0018"><title>AUTHOR CONTRIBUTIONS</title><p>Weiss ZE: Identified suitable medical records and collected data, drafted and revised the manuscript. Murthy VD, DVM, DACVIM (Neurology): Jointly conceived of study, assisted in study design, data collection and analysis, manuscript preparation and in‐line editing of manuscript. Epstein SE, DVM, DACVECC: Assisted in study design, data collection, statistical analyses, and in‐line editing of manuscript. Hopper K, BVSc, MVS, PhD, DACVECC: Assisted in study design, data interpretation, and in‐line editing of manuscript. Hoehne SN, PD Dr. med. vet., DACVECC, DECVECC: Jointly conceived of study, assisted in study design, data interpretation and statistical analysis, manuscript preparation and in‐line editing of manuscript. All authors critically reviewed and approved the final manuscript. All authors are aware of their respective contributions and have confidence in the integrity of all contributions.</p></sec><sec sec-type="COI-statement" id="vsu70138-sec-0020"><title>CONFLICT OF INTEREST STATEMENT</title><p>The authors declare no conflicts of interest related to this manuscript.</p></sec></body><back><ack id="vsu70138-sec-0019"><title>ACKNOWLEDGMENTS</title><p>The authors would like to thank Trey DeJong, PhD, at the Center for Interdisciplinary Statistical Education and Research at Washington State University, for statistical consultation and guidance on this study.</p></ack><sec sec-type="data-availability" id="vsu70138-sec-0021"><title>DATA AVAILABILITY STATEMENT</title><p>This work was presented in an abstract form as a poster at the European Veterinary Emergency and Critical Care (EVECC) Congress, Dubrovnik, Croatia, June 2025.</p></sec><ref-list id="vsu70138-bibl-0001" content-type="cited-references"><title>REFERENCES</title><ref id="vsu70138-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vsu70138-cit-0001">
+<string-name name-style="western">
+<surname>Morton</surname>
+<given-names>BA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Selmic</surname>
+<given-names>LE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vitale</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Indications, complications, and mortality rate following craniotomy or craniectomy in dogs and cats: 165 cases (1995–2016)</article-title>. <source>J Am Vet Med Assoc</source>. <year>2022</year>;<volume>260</volume>(<issue>9</issue>):<fpage>1048</fpage>‐<lpage>1056</lpage>. doi:<pub-id pub-id-type="doi">10.2460/javma.21.04.0189</pub-id>
+<pub-id pub-id-type="pmid">35417413</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vsu70138-cit-0002">
+<string-name name-style="western">
+<surname>Shores</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mendoza</surname>
+<given-names>ML</given-names>
+</string-name>. <article-title>Complications in intracranial surgery of companion animals</article-title>. <source>Vet Clin North Am Small Anim Pract</source>. <year>2025</year>;<volume>55</volume>(<issue>1</issue>):<fpage>57</fpage>‐<lpage>66</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.cvsm.2024.07.006</pub-id>
+<pub-id pub-id-type="pmid">39244444</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vsu70138-cit-0003">
+<string-name name-style="western">
+<surname>Forward</surname>
+<given-names>AK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Volk</surname>
+<given-names>HA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Decker</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Postoperative survival and early complications after intracranial surgery in dogs</article-title>. <source>Vet Surg</source>. <year>2018</year>;<volume>47</volume>(<issue>4</issue>):<fpage>549</fpage>‐<lpage>554</lpage>. doi:<pub-id pub-id-type="doi">10.1111/vsu.12785</pub-id>
+<pub-id pub-id-type="pmid">29603777</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vsu70138-cit-0004">
+<string-name name-style="western">
+<surname>Beer</surname>
+<given-names>KS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Waddell</surname>
+<given-names>LS</given-names>
+</string-name>. <article-title>Perioperative acid‐base and electrolyte disturbances</article-title>. <source>Vet Clin North Am Small Anim Pract</source>. <year>2015</year>;<volume>45</volume>(<issue>5</issue>):<fpage>941</fpage>‐<lpage>952</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.cvsm.2015.04.003</pub-id>
+<pub-id pub-id-type="pmid">26026501</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vsu70138-cit-0005">
+<string-name name-style="western">
+<surname>Seo</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jung</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>A prospective randomized trial of the optimal dose of mannitol for intraoperative brain relaxation in patients undergoing craniotomy for supratentorial brain tumor resection</article-title>. <source>J Neurosurg</source>. <year>2017</year>;<volume>126</volume>(<issue>6</issue>):<fpage>1839</fpage>‐<lpage>1846</lpage>. doi:<pub-id pub-id-type="doi">10.3171/2016.6.JNS16537</pub-id>
+<pub-id pub-id-type="pmid">27540904</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vsu70138-cit-0006">
+<string-name name-style="western">
+<surname>Sturges</surname>
+<given-names>BK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dickinson</surname>
+<given-names>PJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bollen</surname>
+<given-names>AW</given-names>
+</string-name>, et al. <article-title>Magnetic resonance imaging and histological classification of intracranial meningiomas in 112 dogs</article-title>. <source>J Vet Intern Med</source>. <year>2008</year>;<volume>22</volume>(<issue>3</issue>):<fpage>586</fpage>‐<lpage>595</lpage>. doi:<pub-id pub-id-type="doi">10.1111/j.1939-1676.2008.00042.x</pub-id>
+<pub-id pub-id-type="pmid">18466258</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vsu70138-cit-0007">
+<string-name name-style="western">
+<surname>Wisner</surname>
+<given-names>ER</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dickinson</surname>
+<given-names>PJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Higgins</surname>
+<given-names>RJ</given-names>
+</string-name>. <article-title>Magnetic resonance imaging features of canine intracranial neoplasia</article-title>. <source>Vet Radiol Ultrasound</source>. <year>2011</year>;<volume>52</volume>(<issue>1 Suppl 1</issue>):<fpage>S52</fpage>‐<lpage>S61</lpage>. doi:<pub-id pub-id-type="doi">10.1111/j.1740-8261.2010.01785.x</pub-id>
+<pub-id pub-id-type="pmid">21392157</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vsu70138-cit-0008">
+<string-name name-style="western">
+<surname>Rossmeisl</surname>
+<given-names>JH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Garcia‐Mora</surname>
+<given-names>JK</given-names>
+</string-name>. <article-title>Acute evolution of neurological signs and magnetic resonance imaging features in dogs with brain tumors receiving treatment with corticosteroids and anticonvulsants</article-title>. <source>J Vet Intern Med</source>. <year>2025</year>;<volume>39</volume>(<issue>3</issue>):<elocation-id>e70126</elocation-id>. doi:<pub-id pub-id-type="doi">10.1111/jvim.70126</pub-id>
+<pub-id pub-id-type="pmcid">PMC12086991</pub-id><pub-id pub-id-type="pmid">40387432</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vsu70138-cit-0009">
+<string-name name-style="western">
+<surname>Makoff</surname>
+<given-names>DL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Da Silva</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosenbaum</surname>
+<given-names>BJ</given-names>
+</string-name>. <article-title>On the mechanism of hyperkalaemia due to hyperosmotic expansion with saline or mannitol</article-title>. <source>Clin Sci</source>. <year>1971</year>;<volume>41</volume>(<issue>5</issue>):<fpage>383</fpage>‐<lpage>393</lpage>. doi:<pub-id pub-id-type="doi">10.1042/cs0410383</pub-id>
+<pub-id pub-id-type="pmid">5123226</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vsu70138-cit-0010">
+<string-name name-style="western">
+<surname>Conte</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dal Canton</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Imperatore</surname>
+<given-names>P</given-names>
+</string-name>, et al. <article-title>Acute increase in plasma osmolality as a cause of hyperkalemia in patients with renal failure</article-title>. <source>Kidney Int</source>. <year>1990</year>;<volume>38</volume>(<issue>2</issue>):<fpage>301</fpage>‐<lpage>307</lpage>. doi:<pub-id pub-id-type="doi">10.1038/ki.1990.200</pub-id>
+<pub-id pub-id-type="pmid">2402122</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vsu70138-cit-0011">
+<string-name name-style="western">
+<surname>Fanous</surname>
+<given-names>AA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tick</surname>
+<given-names>RC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gu</surname>
+<given-names>EY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fenstermaker</surname>
+<given-names>RA</given-names>
+</string-name>. <article-title>Life‐threatening mannitol‐induced hyperkalemia in neurosurgical patients</article-title>. <source>World Neurosurg</source>. <year>2016</year>;<volume>91</volume>:<fpage>672.e5</fpage>‐<lpage>672.e9</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.wneu.2016.04.021</pub-id>
+<pub-id pub-id-type="pmid">27086258</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vsu70138-cit-0012">
+<string-name name-style="western">
+<surname>Sharma</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Salhotra</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Mannitol‐induced intraoperative hyperkalemia, a little‐known clinical entity</article-title>. <source>J Anaesthesiol Clin Pharmacol</source>. <year>2012</year>;<volume>28</volume>(<issue>4</issue>):<fpage>546</fpage>‐<lpage>547</lpage>. doi:<pub-id pub-id-type="doi">10.4103/0970-9185.101965</pub-id>
+<pub-id pub-id-type="pmcid">PMC3511974</pub-id><pub-id pub-id-type="pmid">23225957</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vsu70138-cit-0013">
+<string-name name-style="western">
+<surname>Hoehne</surname>
+<given-names>SN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yozova</surname>
+<given-names>ID</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vidondo</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adamik</surname>
+<given-names>KN</given-names>
+</string-name>. <article-title>Comparison of the effects of 7.2% hypertonic saline and 20% mannitol on electrolyte and acid‐base variables in dogs with suspected intracranial hypertension</article-title>. <source>J Vet Intern Med</source>. <year>2021</year>;<volume>35</volume>(<issue>1</issue>):<fpage>341</fpage>‐<lpage>351</lpage>. doi:<pub-id pub-id-type="doi">10.1111/jvim.15973</pub-id>
+<pub-id pub-id-type="pmcid">PMC7848367</pub-id><pub-id pub-id-type="pmid">33236379</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vsu70138-cit-0014">
+<string-name name-style="western">
+<surname>Yozova</surname>
+<given-names>ID</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Howard</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Henke</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dirkmann</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adamik</surname>
+<given-names>KN</given-names>
+</string-name>. <article-title>Comparison of the effects of 7.2% hypertonic saline and 20% mannitol on whole blood coagulation and platelet function in dogs with suspected intracranial hypertension ‐ a pilot study</article-title>. <source>BMC Vet Res</source>. <year>2017</year>;<volume>13</volume>:<elocation-id>185</elocation-id>. doi:<pub-id pub-id-type="doi">10.1186/s12917-017-1108-2</pub-id>
+<pub-id pub-id-type="pmcid">PMC5477108</pub-id><pub-id pub-id-type="pmid">28629456</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vsu70138-cit-0015">
+<string-name name-style="western">
+<surname>Hinson</surname>
+<given-names>HE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stein</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sheth</surname>
+<given-names>KN</given-names>
+</string-name>. <article-title>Hypertonic saline and mannitol therapy in critical care neurology</article-title>. <source>J Intensive Care Med</source>. <year>2013</year>;<volume>28</volume>(<issue>1</issue>):<fpage>3</fpage>‐<lpage>11</lpage>. doi:<pub-id pub-id-type="doi">10.1177/0885066611400688</pub-id>
+<pub-id pub-id-type="pmid">21436162</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vsu70138-cit-0016">
+<string-name name-style="western">
+<surname>Schaefer</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Link</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hannemann</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rudolph</surname>
+<given-names>KH</given-names>
+</string-name>. <article-title>Excessive hypokalemia and hyperkalemia following head injury</article-title>. <source>Intensive Care Med</source>. <year>1995</year>;<volume>21</volume>(<issue>3</issue>):<fpage>235</fpage>‐<lpage>237</lpage>. doi:<pub-id pub-id-type="doi">10.1007/BF01701479</pub-id>
+<pub-id pub-id-type="pmid">7790611</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vsu70138-cit-0017">
+<string-name name-style="western">
+<surname>Zheng</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cao</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gao</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wan</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Luo</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Hyperkalemic cardiac arrest induced by mannitol administration during craniotomy: a case report and review of the literature</article-title>. <source>Front Surg</source>. <year>2022</year>;<volume>9</volume>:<fpage>9</fpage>. doi:<pub-id pub-id-type="doi">10.3389/fsurg.2022.1019101</pub-id>
+<pub-id pub-id-type="pmcid">PMC9592835</pub-id><pub-id pub-id-type="pmid">36303859</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="vsu70138-cit-0018">
+<string-name name-style="western">
+<surname>Vanova‐Uhrikova</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rauserova‐Lexmaulova</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rehakova</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scheer</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Doubek</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Determination of reference intervals of acid‐base parameters in clinically healthy dogs</article-title>. <source>J Vet Emerg Crit Care</source>. <year>2017</year>;<volume>27</volume>(<issue>3</issue>):<fpage>325</fpage>‐<lpage>332</lpage>. doi:<pub-id pub-id-type="doi">10.1111/vec.12589</pub-id>
+<pub-id pub-id-type="pmid">28420042</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vsu70138-cit-0019">
+<string-name name-style="western">
+<surname>Hoehne</surname>
+<given-names>SN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hopper</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Epstein</surname>
+<given-names>SE</given-names>
+</string-name>. <article-title>Association of point‐of‐care blood variables obtained from dogs and cats during cardiopulmonary resuscitation and following return of spontaneous circulation with patient outcomes</article-title>. <source>J Vet Emerg Crit Care</source>. <year>2023</year>;<volume>33</volume>(<issue>2</issue>):<fpage>223</fpage>‐<lpage>235</lpage>. doi:<pub-id pub-id-type="doi">10.1111/vec.13267</pub-id>
+<pub-id pub-id-type="pmid">36537864</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vsu70138-cit-0020">
+<string-name name-style="western">
+<surname>Preteseille</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Epstein</surname>
+<given-names>SE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hopper</surname>
+<given-names>K</given-names>
+</string-name>. <article-title>Determination of reference intervals of venous blood gas and acid–base parameters in clinically healthy awake cats</article-title>. <source>J Vet Emerg Crit Care</source>. <year>2025</year>;<volume>35</volume>(<issue>1</issue>):<fpage>92</fpage>‐<lpage>95</lpage>. doi:<pub-id pub-id-type="doi">10.1111/vec.13441</pub-id>
+<pub-id pub-id-type="pmid">39831431</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vsu70138-cit-0021">
+<string-name name-style="western">
+<surname>Breytenbach</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Michaletos</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zeiler</surname>
+<given-names>GE</given-names>
+</string-name>. <article-title>Relationships between arterial and central venous blood acid–base variables in anaesthetised cats during euvolaemic and hypovolaemic states</article-title>. <source>J Feline Med Surg</source>. <year>2025</year>;<volume>27</volume>(<issue>3</issue>):<elocation-id>1098612X241309829</elocation-id>. doi:<pub-id pub-id-type="doi">10.1177/1098612X241309829</pub-id>
+<pub-id pub-id-type="pmcid">PMC11938473</pub-id><pub-id pub-id-type="pmid">40119721</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vsu70138-cit-0022">
+<string-name name-style="western">
+<surname>Hoehne</surname>
+<given-names>SN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hopper</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Epstein</surname>
+<given-names>SE</given-names>
+</string-name>. <article-title>Retrospective evaluation of the severity of and prognosis associated with potassium abnormalities in dogs and cats presenting to an emergency room (January 2014–august 2015): 2441 cases</article-title>. <source>J Vet Emerg Crit Care</source>. <year>2019</year>;<volume>29</volume>(<issue>6</issue>):<fpage>653</fpage>‐<lpage>661</lpage>. doi:<pub-id pub-id-type="doi">10.1111/vec.12889</pub-id>
+<pub-id pub-id-type="pmid">31482659</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0023"><label>23</label><mixed-citation publication-type="miscellaneous" id="vsu70138-cit-0023">
+<collab collab-type="authors">IRIS Guidelines</collab>
+. <article-title>International Renal Interest Society (IRIS) Ltd</article-title>. Accessed Febuary 10, 2026 <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.iris-kidney.com/iris-guidelines-1" ext-link-type="uri">https://www.iris-kidney.com/iris-guidelines-1</ext-link>
+</mixed-citation></ref><ref id="vsu70138-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vsu70138-cit-0024">
+<string-name name-style="western">
+<surname>Blanca</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Arnau</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>García‐Castro</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alarcón</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bono</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Non‐normal data in repeated measures ANOVA: impact on type I error and power</article-title>. <source>Psicothema</source>. <year>2023</year>;<volume>1</volume>(<issue>35</issue>):<fpage>21</fpage>‐<lpage>29</lpage>. doi:<pub-id pub-id-type="doi">10.7334/psicothema2022.292</pub-id>
+<pub-id pub-id-type="pmid">36695847</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="vsu70138-cit-0025">
+<string-name name-style="western">
+<surname>Blanca</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Arnau</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>García‐Castro</surname>
+<given-names>FJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alarcón</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bono</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Repeated measures ANOVA and adjusted F‐tests when sphericity is violated: which procedure is best?</article-title>
+<source>Front Psychol</source>. <year>2023</year>;<volume>14</volume>:<elocation-id>1192453</elocation-id>. doi:<pub-id pub-id-type="doi">10.3389/fpsyg.2023.1192453</pub-id>
+<pub-id pub-id-type="pmcid">PMC10499170</pub-id><pub-id pub-id-type="pmid">37711324</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="vsu70138-cit-0026">
+<string-name name-style="western">
+<surname>Mouri</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Natsumeda</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Okubo</surname>
+<given-names>N</given-names>
+</string-name>, et al. <article-title>Successful treatment of acute uric acid nephropathy with Rasburicase in a primary central nervous system lymphoma patient showing a dramatic response to methotrexate—case report</article-title>. <source>J Clin Med</source>. <year>2022</year>;<volume>11</volume>(<issue>19</issue>):<fpage>5548</fpage>. doi:<pub-id pub-id-type="doi">10.3390/jcm11195548</pub-id>
+<pub-id pub-id-type="pmcid">PMC9571497</pub-id><pub-id pub-id-type="pmid">36233415</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="vsu70138-cit-0027">
+<string-name name-style="western">
+<surname>Tumielewicz</surname>
+<given-names>KL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hudak</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hunley</surname>
+<given-names>DW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Murphy</surname>
+<given-names>LA</given-names>
+</string-name>. <article-title>Review of oncological emergencies in small animal patients</article-title>. <source>Vet Med Sci</source>. <year>2019</year>;<volume>5</volume>(<issue>3</issue>):<fpage>271</fpage>‐<lpage>296</lpage>. doi:<pub-id pub-id-type="doi">10.1002/vms3.164</pub-id>
+<pub-id pub-id-type="pmcid">PMC6682806</pub-id><pub-id pub-id-type="pmid">30900396</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="vsu70138-cit-0028">
+<string-name name-style="western">
+<surname>Miller</surname>
+<given-names>AD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miller</surname>
+<given-names>CR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rossmeisl</surname>
+<given-names>JH</given-names>
+</string-name>. <article-title>Canine primary intracranial cancer: a clinicopathologic and comparative review of glioma, meningioma, and choroid plexus tumors</article-title>. <source>Front Oncol</source>. <year>2019</year>;<volume>9</volume>:<elocation-id>1151</elocation-id>. doi:<pub-id pub-id-type="doi">10.3389/fonc.2019.01151</pub-id>
+<pub-id pub-id-type="pmcid">PMC6856054</pub-id><pub-id pub-id-type="pmid">31788444</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="vsu70138-cit-0029">
+<string-name name-style="western">
+<surname>Tong</surname>
+<given-names>CW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Balakrishnan</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wynne</surname>
+<given-names>RM</given-names>
+</string-name>. <article-title>Recurrent hyperkalemia during general anesthesia in a dog</article-title>. <source>Front Vet Sci</source>. <year>2020</year>;<volume>7</volume>:<fpage>7</fpage>. doi:<pub-id pub-id-type="doi">10.3389/fvets.2020.00210</pub-id>
+<pub-id pub-id-type="pmcid">PMC7197330</pub-id><pub-id pub-id-type="pmid">32395461</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="vsu70138-cit-0030">
+<string-name name-style="western">
+<surname>Tisotti</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sanchez</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nickell</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>
+<given-names>CK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hofmeister</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>Retrospective evaluation of acute hyperkalemia of unknown origin during general anesthesia in dogs</article-title>. <source>Vet Anaesth Analg</source>. <year>2023</year>;<volume>50</volume>(<issue>2</issue>):<fpage>129</fpage>‐<lpage>135</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.vaa.2022.12.005</pub-id>
+<pub-id pub-id-type="pmid">36658066</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="vsu70138-cit-0031">
+<string-name name-style="western">
+<surname>Bhagat</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Singhal</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dash</surname>
+<given-names>HH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mahajan</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mishra</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pandia</surname>
+<given-names>MP</given-names>
+</string-name>. <article-title>Comparative evaluation of intraoperative use of normal saline, Ringer's lactate, and combination of normal saline and Ringer's lactate in neurosurgical patients ‐ a preliminary randomized clinical trial</article-title>. <source>Neurol India</source>. <year>2019</year>;<volume>67</volume>(<issue>2</issue>):<fpage>452</fpage>‐<lpage>458</lpage>. doi:<pub-id pub-id-type="doi">10.4103/0028-3886.258047</pub-id>
+<pub-id pub-id-type="pmid">31085860</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="vsu70138-cit-0032">
+<string-name name-style="western">
+<surname>Xing</surname>
+<given-names>MW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>HT</given-names>
+</string-name>, et al. <article-title>Intraoperative isotonic balanced versus hypotonic crystalloids on postoperative sodium homeostasis in small children undergoing major neurosurgery: a randomized controlled trial</article-title>. <source>BMC Pediatr</source>. <year>2025</year>;<volume>25</volume>(<issue>1</issue>):<fpage>195</fpage>. doi:<pub-id pub-id-type="doi">10.1186/s12887-025-05543-6</pub-id>
+<pub-id pub-id-type="pmcid">PMC11909862</pub-id><pub-id pub-id-type="pmid">40089683</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="vsu70138-cit-0033">
+<string-name name-style="western">
+<surname>Shrivastava</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Murmu</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suman</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>The effect on serum electrolytes in patients undergoing elective craniotomy for supratentorial brain tumors using PlasmaLyte a and normal saline as intravenous replacement fluid</article-title>. <source>Cureus</source>. <year>2023</year>;<volume>15</volume>(<issue>7</issue>):<elocation-id>e42656</elocation-id>. doi:<pub-id pub-id-type="doi">10.7759/cureus.42656</pub-id>
+<pub-id pub-id-type="pmcid">PMC10461887</pub-id><pub-id pub-id-type="pmid">37644938</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="vsu70138-cit-0034">
+<string-name name-style="western">
+<surname>Wan Hassan</surname>
+<given-names>WMN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suut</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tan</surname>
+<given-names>PCS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zaini</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Balanced versus saline‐based fluid regimen for elective supratentorial craniotomy: acid‐base and electrolyte changes</article-title>. <source>Middle East J Anesthesiol</source>. <year>2017</year>;<volume>24</volume>:<fpage>195</fpage>‐<lpage>203</lpage>.</mixed-citation></ref><ref id="vsu70138-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="vsu70138-cit-0035">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>GH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yan</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shen</surname>
+<given-names>HP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chu</surname>
+<given-names>Z</given-names>
+</string-name>. <article-title>The clinical characteristics of electrolyte disturbance in patients with moderate and severe traumatic brain injury who underwent craniotomy and its influence on prognosis</article-title>. <source>J Korean Neurosurg Soc</source>. <year>2022</year>;<volume>66</volume>(<issue>3</issue>):<fpage>332</fpage>‐<lpage>339</lpage>. doi:<pub-id pub-id-type="doi">10.3340/jkns.2022.0078</pub-id>
+<pub-id pub-id-type="pmcid">PMC10183264</pub-id><pub-id pub-id-type="pmid">36239079</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="vsu70138-cit-0036">
+<string-name name-style="western">
+<surname>Parker</surname>
+<given-names>VJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chew</surname>
+<given-names>DJ</given-names>
+</string-name>. <article-title>A quick reference on hypocalcemia</article-title>. <source>Vet Clin North Am Small Anim Pract</source>. <year>2026</year>;<volume>56</volume>(<issue>1</issue>):<fpage>101</fpage>‐<lpage>110</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.cvsm.2025.09.013</pub-id>
+<pub-id pub-id-type="pmid">41087253</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="vsu70138-cit-0037">
+<string-name name-style="western">
+<surname>Coady</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fletcher</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goggs</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Severity of ionized hypercalcemia and hypocalcemia is associated with etiology in dogs and cats</article-title>. <source>Front Vet Sci</source>. <year>2019</year>;<volume>6</volume>:<fpage>6</fpage>. doi:<pub-id pub-id-type="doi">10.3389/fvets.2019.00276</pub-id>
+<pub-id pub-id-type="pmcid">PMC6714612</pub-id><pub-id pub-id-type="pmid">31508432</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="vsu70138-cit-0038">
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Park</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Son</surname>
+<given-names>W g</given-names>
+</string-name>. <article-title>Incidence and risk factors for intra‐anesthetic hyperglycemia in 400 nondiabetic dogs: a retrospective cohort study</article-title>. <source>Vet Anaesth Analg</source>. <year>2025</year>;<volume>53</volume>(<issue>2</issue>):<fpage>101165</fpage>. doi:<pub-id pub-id-type="doi">10.1016/j.vaa.2025.12.001</pub-id>
+<pub-id pub-id-type="pmid">41494931</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="vsu70138-cit-0039">
+<string-name name-style="western">
+<surname>Sermkasemsin</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rungreungvanich</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Apinyachon</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sangasilpa</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Srichot</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pisitsak</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Incidence and risk factors of intraoperative hyperglycemia in non‐diabetic patients: a prospective observational study</article-title>. <source>BMC Anesthesiol</source>. <year>2022</year>;<volume>22</volume>(<issue>1</issue>):<fpage>287</fpage>. doi:<pub-id pub-id-type="doi">10.1186/s12871-022-01829-9</pub-id>
+<pub-id pub-id-type="pmcid">PMC9463729</pub-id><pub-id pub-id-type="pmid">36088294</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="vsu70138-cit-0040">
+<string-name name-style="western">
+<surname>Bhattacharjee</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Layek</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maitra</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sen</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pal</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gozi</surname>
+<given-names>NK</given-names>
+</string-name>. <article-title>Perioperative glycemic status of adult traumatic brain injury patients undergoing craniotomy: a prospective observational study</article-title>. <source>J Neurosurg Anesthesiol</source>. <year>2014</year>;<volume>26</volume>(<issue>4</issue>):<fpage>313</fpage>‐<lpage>319</lpage>. doi:<pub-id pub-id-type="doi">10.1097/ANA.0000000000000057</pub-id>
+<pub-id pub-id-type="pmid">24633214</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="vsu70138-cit-0041">
+<string-name name-style="western">
+<surname>He</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jia</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>Association of persistent postoperative hyperglycemia with mortality after elective craniotomy</article-title>. <source>J Neurosurg</source>. <year>2023</year>;<volume>140</volume>(<issue>4</issue>):<fpage>1080</fpage>‐<lpage>1090</lpage>. doi:<pub-id pub-id-type="doi">10.3171/2023.7.JNS23777</pub-id>
+<pub-id pub-id-type="pmid">38564805</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="vsu70138-cit-0042">
+<string-name name-style="western">
+<surname>Touret</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boysen</surname>
+<given-names>SR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nadeau</surname>
+<given-names>ME</given-names>
+</string-name>. <article-title>Prospective evaluation of clinically relevant type B hyperlactatemia in dogs with cancer</article-title>. <source>J Vet Intern Med</source>. <year>2010</year>;<volume>24</volume>(<issue>6</issue>):<fpage>1458</fpage>‐<lpage>1461</lpage>. doi:<pub-id pub-id-type="doi">10.1111/j.1939-1676.2010.0626.x</pub-id>
+<pub-id pub-id-type="pmid">21155190</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="vsu70138-cit-0043">
+<string-name name-style="western">
+<surname>Sullivan</surname>
+<given-names>LA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Campbell</surname>
+<given-names>VL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Klopp</surname>
+<given-names>LS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rao</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Blood lactate concentrations in anesthetized dogs with intracranial disease</article-title>. <source>J Vet Intern Med</source>. <year>2009</year>;<volume>23</volume>(<issue>3</issue>):<fpage>488</fpage>‐<lpage>492</lpage>. doi:<pub-id pub-id-type="doi">10.1111/j.1939-1676.2009.0309.x</pub-id>
+<pub-id pub-id-type="pmid">19422472</pub-id></mixed-citation></ref><ref id="vsu70138-bib-0044"><label>44</label><mixed-citation publication-type="miscellaneous" id="vsu70138-cit-0044">
+<collab collab-type="authors">IRIS Kidney ‐ Guidelines ‐ IRIS Grading of AKI</collab>
+. <article-title>International Renal Interest Society (IRIS) Ltd</article-title>. Accessed Febuary 10, 2022 <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.iris-kidney.com/guidelines/grading.html" ext-link-type="uri">http://www.iris-kidney.com/guidelines/grading.html</ext-link>
+</mixed-citation></ref><ref id="vsu70138-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="vsu70138-cit-0045">
+<string-name name-style="western">
+<surname>Duplechin</surname>
+<given-names>MO</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Folds</surname>
+<given-names>GT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Duplechin</surname>
+<given-names>DP</given-names>
+</string-name>, et al. <article-title>Prevention and management of perioperative acute kidney injury: a narrative review</article-title>. <source>Diseases (Basel)</source>. <year>2025</year>;<volume>13</volume>(<issue>9</issue>):<elocation-id>295</elocation-id>. doi:<pub-id pub-id-type="doi">10.3390/diseases13090295</pub-id>
+<pub-id pub-id-type="pmcid">PMC12468136</pub-id><pub-id pub-id-type="pmid">41002731</pub-id></mixed-citation></ref></ref-list></back></article>

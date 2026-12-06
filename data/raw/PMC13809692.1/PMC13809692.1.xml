@@ -1,0 +1,440 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vms371340" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Med Sci</journal-id><journal-id journal-id-type="iso-abbrev">Vet Med Sci</journal-id><journal-id journal-id-type="pmc-domain-id">3144</journal-id><journal-id journal-id-type="pmc-domain">vetmedsci</journal-id><journal-id journal-id-type="nlm-id">101678837</journal-id><journal-id journal-id-type="publisher-id">VMS3</journal-id><journal-title-group><journal-title>Veterinary Medicine and Science</journal-title></journal-title-group><issn pub-type="epub">2053-1095</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13809692</article-id><article-id pub-id-type="pmcid-ver">PMC13809692.1</article-id><article-id pub-id-type="pmcaid">13809692</article-id><article-id pub-id-type="pmcaiid">13809692</article-id><article-id pub-id-type="pmid">43094074</article-id><article-id pub-id-type="doi">10.1002/vms3.71340</article-id><article-id pub-id-type="publisher-id">VMS371340</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject><subj-group subj-group-type="heading"><subject>Dogs</subject></subj-group></subj-group></article-categories><title-group><article-title>Evaluation of Acute Phase Response, Oxidative Stress Biomarkers and Haematological Parameters in Early‐Stage Canine Pyoderma</article-title></title-group><contrib-group><contrib id="vms371340-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Kurtdede</surname><given-names initials="E">Efe</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8436-3332</contrib-id><xref rid="vms371340-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>efekurtdede@gmail.com</email></address></contrib><contrib id="vms371340-cr-0002" contrib-type="author"><name name-style="western"><surname>Altinok</surname><given-names initials="ÖF">Ömer Faruk</given-names></name><xref rid="vms371340-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="vms371340-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vms371340-cr-0003" contrib-type="author"><name name-style="western"><surname>Nur Çoban</surname><given-names initials="D">Damla</given-names></name><xref rid="vms371340-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vms371340-cr-0004" contrib-type="author"><name name-style="western"><surname>Turgut</surname><given-names initials="D">Doğu</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-1158-4921</contrib-id><xref rid="vms371340-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib></contrib-group><aff id="vms371340-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Biochemistry</named-content>
+<named-content content-type="organisation-division">Faculty of Veterinary Medicine</named-content>
+<institution>Ankara University</institution>
+<city>Ankara</city>
+<country country="TR">Türkiye</country>
+</aff><aff id="vms371340-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Veterinary Biochemistry</named-content>
+<named-content content-type="organisation-division">Institute of Health Sciences</named-content>
+<institution>Ankara University</institution>
+<city>Ankara</city>
+<country country="TR">Türkiye</country>
+</aff><pub-date pub-type="epub"><day>25</day><month>11</month><year>2026</year></pub-date><pub-date pub-type="collection"><month>11</month><year>2026</year></pub-date><volume>12</volume><issue seq="840">6</issue><issue-id pub-id-type="pmc-issue-id">522433</issue-id><issue-id pub-id-type="doi">10.1002/vms3.v12.6</issue-id><elocation-id>e71340</elocation-id><history><date date-type="rev-recd"><day>14</day><month>10</month><year>2026</year></date><date date-type="received"><day>09</day><month>2</month><year>2026</year></date><date date-type="accepted"><day>06</day><month>11</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>25</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>27</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-27 00:07:30.377"><day>27</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Medicine and Science</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VMS3-12-e71340.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VMS3-12-e71340.pdf"/><abstract><title>ABSTRACT</title><p>This study aimed to evaluate parameters related to cellular and immunological activity, inflammatory responses and oxidant–antioxidant balance in the blood serum of dogs diagnosed with early‐stage pyoderma caused by <italic toggle="yes">Staphylococcus aureus</italic>. The levels of monocytes and monocyte chemoattractant protein‐1 (MCP‐1), which play key roles in pro‐inflammatory and inflammatory processes, were assessed to determine immunohaematological responses to skin lesions and mechanisms involved in wound healing. The study population consisted of three groups: healthy dogs (control group), dogs diagnosed with pyoderma (patient group) and dogs that had recovered following treatment (post‐treatment group). Blood samples obtained from all groups were comparatively analysed for Caveolin‐1 (CAV‐1), MCP‐1, interleukin‐1β (IL‐1β), interleukin‐6 (IL‐6), neopterin, total antioxidant status (TAS), total oxidant status (TOS), total thiol, native thiol, white blood cell count (WBC), monocyte count and C‐reactive protein (CRP). Statistically significant differences were observed among the three groups in CAV‐1, MCP‐1, IL‐1β, IL‐6, neopterin, TAS (mmol/L), TOS (µmol/L), WBC, monocyte count and CRP levels (<italic toggle="yes">p</italic> &lt; 0.05). The results demonstrated that dogs with pyoderma exhibited significant alterations in oxidative stress parameters and several biochemical and immunological biomarkers (<italic toggle="yes">p</italic> &lt; 0.05). Following treatment, these parameters tended to return toward values observed in healthy dogs. These findings indicate that oxidative stress, systemic inflammation and increased immunological activity reach clinically significant levels in canine pyoderma. The study provides valuable insights for veterinarians regarding disease pathophysiology and treatment approaches, contributing to improved long‐term health and quality of life in affected dogs.</p></abstract><abstract id="vms371340-abs-0001" abstract-type="graphical"><p>The study found that in dogs with pyoderma and in the treatment group, oxidative stress, systemic inflammation and increased immunological activity reached clinically significant levels. 
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VMS3-12-e71340-g001.webp"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vms371340-kwd-0001">cellular and immunological activity</kwd><kwd id="vms371340-kwd-0002">dogs</kwd><kwd id="vms371340-kwd-0003">oxidant–antioxidant balance</kwd><kwd id="vms371340-kwd-0004">Oxidative stress</kwd><kwd id="vms371340-kwd-0005">pyoderma</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Ankara University Scientific Research Projects Coordination Office Foundation of Turkey</institution></institution-wrap>
+</funding-source><award-id>THD‐2025‐4091</award-id></award-group></funding-group><counts><fig-count count="1"/><table-count count="2"/><page-count count="8"/><word-count count="5523"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>November 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:26.11.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="vms371340-cit-0001">
+<string-name name-style="western">
+<surname>Kurtdede</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Ö. F.</given-names>
+<surname>Altinok</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Nur Çoban</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Turgut</surname>
+</string-name>. <year>2026</year>. “<article-title>Evaluation of Acute Phase Response, Oxidative Stress Biomarkers and Haematological Parameters in Early‐Stage Canine Pyoderma</article-title>.” <source>Veterinary Medicine and Science</source>
+<volume>12</volume>, no. <issue>6</issue>: <elocation-id>e71340</elocation-id>. <pub-id pub-id-type="doi">10.1002/vms3.71340</pub-id>
+<pub-id pub-id-type="pmcid">PMC13809692</pub-id><pub-id pub-id-type="pmid">43094074</pub-id></mixed-citation>
+</p><fn-group><fn id="vms371340-note-0001"><p>This study is Project No. THD‐2025‐4091, supported by the Ankara University Research and Development Unit.</p></fn></fn-group></notes></front><body><sec id="vms371340-sec-0010"><label>1</label><title>Introduction</title><p>Canine pyoderma is a common dermatological condition, and various predisposing factors significantly influence its onset, severity and the extent of cutaneous involvement. These factors include inadequate care and nutrition, metabolic disorders, local and systemic infections, immune‐mediated and allergic skin reactions (Bajwa <xref rid="vms371340-bib-0004" ref-type="bibr">2016</xref>; Malin and Witkowska‐Piłaszewicz <xref rid="vms371340-bib-0021" ref-type="bibr">2022</xref>; Nair and Nauriyal <xref rid="vms371340-bib-0024" ref-type="bibr">2007</xref>).</p><p>The predominant staphylococcal pathogen associated with canine pyoderma is <italic toggle="yes">Staphylococcus pseudintermedius</italic>. Although less frequently implicated, <italic toggle="yes">Staphylococcus aureus</italic> can also be isolated from canine skin infections, and its occurrence warrants consideration of potential human–animal transmission and antimicrobial resistance (Andrade et al. <xref rid="vms371340-bib-0001" ref-type="bibr">2022</xref>; Cheung et al. <xref rid="vms371340-bib-0007" ref-type="bibr">2021</xref>; Loeffler et al. <xref rid="vms371340-bib-0019" ref-type="bibr">2025</xref>; Saengsawang et al. <xref rid="vms371340-bib-0029" ref-type="bibr">2025</xref>).</p><p>
+<italic toggle="yes">S. aureus</italic> can colonize healthy dogs and acts as an opportunistic pathogen, causing clinical disease primarily when the skin barrier is disrupted or when metabolic or hormonal disorders compromise systemic immunity. The bacterium invades the skin by producing virulence factors, including adhesion molecules, toxins and enzymes, thereby initiating lesion development (Cheung et al. <xref rid="vms371340-bib-0007" ref-type="bibr">2021</xref>; Peton and Le Loir <xref rid="vms371340-bib-0027" ref-type="bibr">2014</xref>; Pidwill et al. <xref rid="vms371340-bib-0028" ref-type="bibr">2021</xref>).</p><p>Infections caused by <italic toggle="yes">Staphylococcus</italic> species typically manifest as erythema, papules, pustules, crusts, alopecia, loss of skin elasticity and scaling. However, the onset, severity and progression of these clinical signs vary depending on the <italic toggle="yes">Staphylococcus</italic> species involved and the host's local and systemic immune status. Early recognition and appropriate management of canine pyoderma may improve clinical outcomes, although treatment response depends on the depth of infection, underlying predisposing factors and the antimicrobial approach used (Loeffler and Lloyd <xref rid="vms371340-bib-0020" ref-type="bibr">2018</xref>).</p><p>Canine pyoderma is diagnosed by integrating clinical findings with cytological examination of lesional material. Bacterial culture and antimicrobial susceptibility testing are particularly valuable when systemic antimicrobial treatment is planned, when antimicrobial resistance is suspected or when infections are recurrent or poorly responsive to treatment. Culture results should be interpreted alongside cytological findings because Staphylococci may also be recovered from clinically normal skin (Loeffler et al. <xref rid="vms371340-bib-0019" ref-type="bibr">2025</xref>). Cytology typically reveals clusters of Gram‐positive cocci, while bacterial culture allows for the identification of the specific <italic toggle="yes">Staphylococcus</italic> species involved (Loeffler and Lloyd <xref rid="vms371340-bib-0020" ref-type="bibr">2018</xref>; Loeffler et al. <xref rid="vms371340-bib-0019" ref-type="bibr">2025</xref>). Bacterial culture is particularly important in recurrent or treatment‐resistant pyoderma and in detecting antibiotic‐resistant <italic toggle="yes">S. aureus</italic> strains (Beck et al. <xref rid="vms371340-bib-0006" ref-type="bibr">2012</xref>). Successful treatment depends on thorough investigation of predisposing factors, accurate identification of the causative agent and consistent application of an appropriate treatment protocol (Bajwa <xref rid="vms371340-bib-0004" ref-type="bibr">2016</xref>; Loeffler et al. <xref rid="vms371340-bib-0019" ref-type="bibr">2025</xref>). In dogs with early‐stage pyoderma, treatment goals include culturing lesional swabs to detect <italic toggle="yes">Staphylococcus</italic> spp., performing antibiograms to guide antibiotic selection, reducing microbial load using topical antimicrobials and evaluating haematological and biochemical parameters to identify underlying metabolic, endocrine or organ disorders (Summers et al. <xref rid="vms371340-bib-0032" ref-type="bibr">2012</xref>).</p><p>Acute phase proteins (APPs) are commonly evaluated biomarkers for identifying systemic inflammation in dogs. These proteins are synthesized in response to inflammatory stimuli, collectively referred to as the acute phase response. C‐reactive protein (CRP) is a major APP in dogs and is used to assess systemic inflammatory activity. Its diagnostic and monitoring value may vary according to the underlying disease and the extent of inflammation; therefore, CRP concentrations should be interpreted in conjunction with clinical findings and other diagnostic results (Malin and Witkowska‐Piłaszewicz <xref rid="vms371340-bib-0021" ref-type="bibr">2022</xref>; Severo et al. <xref rid="vms371340-bib-0030" ref-type="bibr">2018</xref>).</p><p>Cytokine‐mediated inflammatory responses have been investigated in canine pyoderma and other inflammatory skin conditions. However, findings from pyoderma gangrenosum should be interpreted cautiously because this condition differs from superficial bacterial pyoderma (Nagata et al. <xref rid="vms371340-bib-0023" ref-type="bibr">2016</xref>).</p><p>Caveolin‐1 (CAV‐1) and monocyte chemoattractant protein‐1 (MCP‐1) are involved in cellular signalling and inflammatory processes. CAV‐1 has been implicated in the regulation of epidermal cell behaviour, tissue repair and inflammatory signalling, whereas MCP‐1 contributes to monocyte recruitment to sites of inflammation (Egger et al. <xref rid="vms371340-bib-0008" ref-type="bibr">2020</xref>; Ishioka et al. <xref rid="vms371340-bib-0010" ref-type="bibr">2013</xref>; Jozic et al. <xref rid="vms371340-bib-0011" ref-type="bibr">2019</xref>; Singh et al. <xref rid="vms371340-bib-0031" ref-type="bibr">2021</xref>; Takamura and Yamaguchi <xref rid="vms371340-bib-0033" ref-type="bibr">2022</xref>). However, the clinical relevance of circulating CAV‐1 and MCP‐1 concentrations in canine bacterial pyoderma remains insufficiently characterized. CAV‐1 is a 22 kDa membrane protein involved in endocytosis and tissue repair. The caveolin scaffold domain, corresponding to amino acids 82–101, regulates multiple signalling molecules and receptors (Egger et al. <xref rid="vms371340-bib-0008" ref-type="bibr">2020</xref>; Lin et al. <xref rid="vms371340-bib-0017" ref-type="bibr">2018</xref>; Okamoto et al. <xref rid="vms371340-bib-0025" ref-type="bibr">1998</xref>). CAV‐1 interacts with Src family kinases, integrins, epidermal growth factor receptors and transforming growth factor receptors, thereby influencing cell proliferation and migration. Consequently, CAV‐1 is considered a multifunctional biomolecule involved in endocytosis, lipid homeostasis and signal transduction. Several studies have highlighted the role of CAV‐1–mediated cell migration in the healing of inflammatory, hyperproliferative skin diseases and wounds (Barman and Drolia <xref rid="vms371340-bib-0005" ref-type="bibr">2025</xref>; Egger et al. <xref rid="vms371340-bib-0008" ref-type="bibr">2020</xref>; Takamura and Yamaguchi <xref rid="vms371340-bib-0033" ref-type="bibr">2022</xref>). Furthermore, CAV‐1 influences cell viability, proliferation and inflammation grading in the skin (Asai et al. <xref rid="vms371340-bib-0002" ref-type="bibr">2024</xref>; Linz et al. <xref rid="vms371340-bib-0018" ref-type="bibr">2023</xref>).</p><p>Pyoderma has also been shown to disrupt the oxidant–antioxidant balance in dogs (Khinchi et al. <xref rid="vms371340-bib-0014" ref-type="bibr">2019</xref>). Oxidative stress has been investigated in dogs with pyoderma and other inflammatory skin conditions. Previous studies have reported alterations in oxidative stress‐related biomarkers, supporting further investigation of oxidant–antioxidant balance in canine skin disease (Ercan and Fidancı <xref rid="vms371340-bib-0009" ref-type="bibr">2012</xref>; Kubesy et al. <xref rid="vms371340-bib-0015" ref-type="bibr">2017</xref>; Okayama <xref rid="vms371340-bib-0026" ref-type="bibr">2005</xref>).</p><p>In addition, alterations in haematological and biochemical parameters observed in dogs with pyoderma are attributed to systemic inflammatory responses induced by the disease (Kamel et al. <xref rid="vms371340-bib-0012" ref-type="bibr">2021</xref>; Khinchi et al. <xref rid="vms371340-bib-0014" ref-type="bibr">2019</xref>; Nair and Nauriyal <xref rid="vms371340-bib-0024" ref-type="bibr">2007</xref>).</p><p>The present study aimed to evaluate post‐treatment changes in inflammatory biomarkers, oxidative–antioxidative balance and markers of cellular and immunological activity in the blood serum of dogs with naturally occurring early‐stage pyoderma caused by <italic toggle="yes">S. aureus</italic>.</p></sec><sec id="vms371340-sec-0020"><label>2</label><title>Materials and Methods</title><p>This study was approved by the Ankara University Ethics Committee (2025‐04‐42).</p><sec id="vms371340-sec-0030"><label>2.1</label><title>Animals</title><p>Twenty dogs were included in the study after obtaining informed consent from their owners: Patient group (<italic toggle="yes">n</italic> = 10): Dogs aged 3–6 years, of various breeds and both sexes, presenting with skin lesions. Control group (<italic toggle="yes">n</italic> = 10): Healthy dogs aged 3–6 years, of various breeds and both sexes, presented for routine check‐ups or vaccinations without any clinical signs of illness.</p></sec><sec id="vms371340-sec-0040"><label>2.2</label><title>Clinical Assessment</title><p>Dogs in the patient group were evaluated for pyoderma, characterized by hair thinning and lentil‐sized lesions with purulent centres, red edges, firmness, pain and mild pruritus. Owners were asked about the onset of lesions and any prior treatments. Lesions were classified as early‐stage pyoderma if 1–3 lesions were present, body temperature and heart rate were normal and there were no signs of general malaise or reduced appetite.</p></sec><sec id="vms371340-sec-0050"><label>2.3</label><title>Sample Collection</title><p>Blood samples were collected from all dogs as follows: 3 mL in anticoagulant‐free tubes for serum analysis of systemic inflammation and oxidative stress markers, and 1 mL in EDTA‐containing tubes for haematological analysis. Complete blood counts were performed immediately using an automated haematology analyser. Serum was separated from coagulated samples and stored at −80°C until analysis. Serum concentrations of interleukin‐1β (IL‐1β), interleukin‐6 (IL‐6), MCP‐1, CAV‐1, TAS, total oxidant status (TOS), total thiol and native thiol were measured using ELISA kits. CRP, ALT, AST, total protein and albumin were analysed using an automated biochemical analyser.</p></sec><sec id="vms371340-sec-0060"><label>2.4</label><title>Microbiological and Parasitological Examination</title><p>Sterile swabs from lesions were transported under cold conditions for bacterial culture and antibiotic susceptibility testing to detect <italic toggle="yes">Staphylococcus</italic> spp. Skin scrapings were collected from three different body areas to detect ectoparasites, and faecal samples were examined for adult parasites, larvae or eggs.</p></sec><sec id="vms371340-sec-0070"><label>2.5</label><title>Treatment Protocol</title><p>Lesions were treated using a 1% dilution of 10% povidone‐iodine in physiological saline. Based on antibiogram results, antibiotics to which the isolated bacteria were susceptible were administered intramuscularly at the recommended dosage and duration.</p></sec><sec id="vms371340-sec-0080"><label>2.6</label><title>Follow‐Up</title><p>Lesion healing was monitored daily. After complete recovery, blood samples were collected again to re‐evaluate pre‐treatment parameters. Recurrence was monitored for 15 days post‐treatment.</p></sec><sec id="vms371340-sec-0090"><label>2.7</label><title>Total Antioxidant Status</title><p>Total antioxidant status (TAS) levels were measured using a commercially available kit (Relassay, Turkey). This method is based on the reduction (bleaching) of the characteristic colour of a stable ABTS (2,2′‐Azino‐bis(3‐ethylbenzothiazoline‐6‐sulphonic acid)) radical cation by antioxidants. The assay exhibits excellent sensitivity, with values below 3%. Results are expressed as mmol Trolox equivalent/L.</p><sec id="vms371340-sec-0100"><label>2.7.1</label><title>Procedure</title><p>A volume of 200 µL of Reagent 1 (acetate buffer 0.4 mol/L, pH 5.8), 5 µL of sample and 20 µL of Reagent 2 (ABTS in acetate buffer, 30 mmol/L, pH 3.6) were added. Measurements were performed spectrophotometrically at 660 nm (alternative peak wavelengths: 420 and 740 nm). The initial absorbance of the test was recorded prior to starting the reaction.</p><p>The mixture of R1 and R2 without sample was used as a blank. The final absorbance was measured after 5 min of incubation following mixing.</p></sec></sec><sec id="vms371340-sec-0110"><label>2.8</label><title>Oxidative Stress Index (OSI)</title><p>OSI was calculated as the ratio of TOS to TAS, with TAS values converted to µmol/L. The OSI was calculated using the following formula:
+<disp-formula id="vms371340-disp-0001">
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-1" display="block"><mml:mrow><mml:mtable displaystyle="true"><mml:mtr><mml:mtd/><mml:mtd/><mml:mtd columnalign="left"><mml:mrow><mml:mi>OSI</mml:mi><mml:mo stretchy="false">(</mml:mo><mml:mi>arbitrary</mml:mi><mml:mi>units</mml:mi><mml:mo stretchy="false">)</mml:mo></mml:mrow></mml:mtd></mml:mtr><mml:mtr><mml:mtd/><mml:mtd/><mml:mtd columnalign="left"><mml:mrow><mml:mo linebreak="badbreak">=</mml:mo><mml:mrow><mml:mi>TOS</mml:mi><mml:mo stretchy="false">(</mml:mo></mml:mrow><mml:mi>μ</mml:mi><mml:mi>mol</mml:mi><mml:msub><mml:mi mathvariant="normal">H</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:msub><mml:mi mathvariant="normal">O</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mrow><mml:mi>equivalent</mml:mi><mml:mo>/</mml:mo><mml:mi mathvariant="normal">L</mml:mi><mml:mo stretchy="false">)</mml:mo><mml:mo>/</mml:mo><mml:mi>TAS</mml:mi><mml:mo stretchy="false">(</mml:mo></mml:mrow><mml:mi>μ</mml:mi><mml:mrow><mml:mi>mol</mml:mi><mml:mi>Trolox</mml:mi><mml:mi>equivalent</mml:mi><mml:mo>/</mml:mo><mml:mi mathvariant="normal">L</mml:mi><mml:mo stretchy="false">)</mml:mo></mml:mrow></mml:mrow></mml:mtd></mml:mtr></mml:mtable></mml:mrow></mml:math>
+</disp-formula>
+</p></sec><sec id="vms371340-sec-0120"><label>2.9</label><title>Thiol‐Disulfide Level Determination</title><p>Thiol (‐SH) and disulphide (‐S‐S) levels were measured separately. Sodium borohydride (NaBH4) was used to reduce disulphide bonds in serum samples, generating free functional thiol groups. Formaldehyde was applied to eliminate excess NaBH4. Total and native thiols were measured spectrophotometrically at 415 nm using DTNB. Disulphide levels (µmol/L) were calculated as:
+<disp-formula id="vms371340-disp-0002">
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-2" display="block"><mml:mrow><mml:mrow><mml:mi>Disulphide</mml:mi><mml:mo linebreak="badbreak">=</mml:mo><mml:mi>Total</mml:mi><mml:mi>thiol</mml:mi><mml:mo linebreak="goodbreak">−</mml:mo><mml:mi>Native</mml:mi><mml:mi>thiol</mml:mi><mml:mo>/</mml:mo><mml:mn>2</mml:mn></mml:mrow></mml:mrow></mml:math>
+</disp-formula>
+</p></sec><sec id="vms371340-sec-0130"><label>2.10</label><title>Canine Neopterin ELISA</title><p>Canine neopterin levels in serum were measured using a double‐antibody sandwich ELISA.</p><sec id="vms371340-sec-0140"><label>2.10.1</label><title>Test Procedure</title><p>Pre‐coated monoclonal antibodies were added to the wells to measure canine neopterin levels. After sample collection, the samples were centrifuged at 2000–3000 rpm for 20 min. The supernatant was collected and stored at −80°C until analysis.</p><p>Chromogen Solutions A and B were first applied to the blank wells, followed by the stop solution. For the standard wells, 50 µL of this mixture and 50 µL of Streptavidin‐HRP were added. For the test wells, 40 µL of sample, 10 µL of the specific detection antibody and 50 µL of Streptavidin‐HRP were added. The wells were covered with a membrane and incubated at 37°C for 60 min. After incubation, the wells were washed three times. Then, 50 µL of Chromogen Solution A and 50 µL of Chromogen Solution B were added to each well, and the plate was incubated at 37°C for 10 min. Finally, 50 µL of stop solution was added to terminate the reaction.</p><p>Optical density (OD) measurements were performed within 15 min of adding the stop solution at a wavelength of 450 nm. Sample concentrations were calculated using the standard curve generated from known standard concentrations and corresponding OD values.</p></sec></sec><sec id="vms371340-sec-0150"><label>2.11</label><title>Canine Monocyte Chemoattractant Protein‐1 ELISA Kit (Bioassay Technology Laboratory [BT LAB], Cat No: E0135Ca)</title><p>This kit is used to measure MCP‐1 levels in serum samples using a double‐antibody sandwich ELISA.</p><sec id="vms371340-sec-0160"><label>2.11.1</label><title>Procedure</title><p>Pre‐coated monoclonal antibodies were added to the wells. Samples were centrifuged at 2000–3000 rpm for 20 min, and the supernatant was stored at −80°C until analysis. Chromogen Solutions A and B were applied to blank wells, followed by the stop solution. For the standard wells, 50 µL of the mixture and 50 µL of Streptavidin‐HRP were added. Since the standards contain biotin, no additional biotin was needed. For the test wells, 40 µL of sample, 10 µL of the specific detection antibody and 50 µL of Streptavidin‐HRP were added. The wells were covered and incubated at 37°C for 60 min. After washing three times, 50 µL of Chromogen Solution A and 50 µL of Chromogen Solution B were added, followed by incubation at 37°C for 10 min. Finally, 50 µL of stop solution was added.</p></sec><sec id="vms371340-sec-0170"><label>2.11.2</label><title>Measurement</title><p>OD was measured at 450 nm within 15 min. Sample concentrations were determined using a standard curve and regression analysis.</p></sec></sec><sec id="vms371340-sec-0180"><label>2.12</label><title>Canine Interleukin‐1β ELISA Kit</title><sec id="vms371340-sec-0190"><label>2.12.1</label><title>BT LAB, Cat No: E0002Ca</title><p>This kit measures IL‐1β in serum using a double‐antibody sandwich ELISA. The procedure is identical to that of MCP‐1, with the following notes: Standards already contain biotin. Incubation is performed at 37°C for 60 min. OD measurement is performed at 450 nm within 15 min.</p></sec></sec><sec id="vms371340-sec-0200"><label>2.13</label><title>Canine Caveolin‐1 ELISA Kit</title><sec id="vms371340-sec-0210"><label>2.13.1</label><title>BT LAB, Cat No: E0012Ca</title><p>This kit measures CAV‐1 in serum using a double‐antibody sandwich ELISA. The procedure is the same as described above.</p></sec></sec><sec id="vms371340-sec-0220"><label>2.14</label><title>Canine Interleukin‐6 ELISA Kit</title><sec id="vms371340-sec-0230"><label>2.14.1</label><title>BT LAB, Cat No: E0004Ca</title><p>This kit measures IL‐6 levels in serum using a double‐antibody sandwich ELISA. The procedure is identical to that described above.</p></sec><sec id="vms371340-sec-0240"><label>2.14.2</label><title>Notes</title><p>All ELISA assays were performed according to the manufacturers’ standard protocols. The use of the same assay principles for different biomarkers ensures methodological consistency and increases the comparability of results.</p></sec></sec><sec id="vms371340-sec-0250"><label>2.15</label><title>Bacterial Culture Procedure in Skin Samples</title><sec id="vms371340-sec-0260"><label>2.15.1</label><title>Sample Collection</title><p>To prevent contamination of skin swab samples collected in the clinic, swabs were obtained carefully under sterile conditions. To collect a sample from skin lesions, a sterile swab in a tube was rotated over the lesion for 5 s, after which the swab was returned to the tube. The swabs were immediately transported to the laboratory under cold conditions, and culturing was initiated within one hour of collection.</p></sec><sec id="vms371340-sec-0270"><label>2.15.2</label><title>Bacterial Culture</title><p>For bacterial isolation, the swabs were inoculated onto 5% Sheep Blood Agar and MacConkey Agar. The plates were incubated at 37°C for 24–48 h. Following colony formation, Gram staining was performed to classify bacteria as Gram‐positive or Gram‐negative. <italic toggle="yes">Staphylococcus</italic> spp. were distinguished from other bacteria using oxidation‐fermentation and catalase tests, and further identified using coagulase, maltose and mannitol tests.</p></sec><sec id="vms371340-sec-0280"><label>2.15.3</label><title>Fungal Culture</title><p>Swabs from the lesions were inoculated onto Sabouraud dextrose agar (SDA) for fungal culture, and plates were incubated at 25°C for up to 4 weeks. During incubation, colonies were identified based on macroscopic and microscopic characteristics, including size, growth rate, structure and pigmentation. Microscopic examination was performed using Lactophenol Cotton Blue to evaluate dermatophytes at the genus level, with attention to hyphal structures, macroconidia and spore formation.</p></sec></sec><sec id="vms371340-sec-0290"><label>2.16</label><title>Antimicrobial Susceptibility Testing</title><p>The antimicrobial susceptibility of bacterial isolates was evaluated using the disk diffusion method on Mueller–Hinton agar (Merck, USA) according to the 2013 CLSI guidelines. The following antimicrobial agents were tested: amoxicillin (10 µg/disk), amoxicillin/clavulanic acid (30 µg/disk), ampicillin (10 µg/disk), clindamycin (10 µg/disk), ciprofloxacin (5 µg/disk), enrofloxacin (5 µg/disk), danofloxacin (5 µg/disk), erythromycin (15 µg/disk), gentamicin (10 µg/disk), imipenem (10 µg/disk), lincomycin (15 µg/disk), meropenem (10 µg/disk), mupirocin (200 µg/disk), novobiocin (30 µg/disk), oxytetracycline (30 µg/disk), penicillin (10 units/disk), streptomycin (10 µg/disk) and tetracycline (30 µg/disk), <italic toggle="yes">S. aureus</italic> reference strain ATCC 25923 was used as a quality control.</p></sec><sec id="vms371340-sec-0300"><label>2.17</label><title>Statistical Analysis</title><p>Descriptive statistics were calculated for all data. Normality of distribution was assessed using the Shapiro–Wilk test, and homogeneity of variances was tested using Levene's test. Comparisons between control and pre‐treatment pyoderma dogs were performed using independent sample tests, whereas pre‐treatment and post‐treatment values within the pyoderma group were analysed using paired tests. Student's <italic toggle="yes">t</italic>‐test was used for parametric data, while the Mann–Whitney <italic toggle="yes">U</italic> test was applied for non‐parametric data, depending on the suitability of the data. Statistical analyses were performed using SPSS version 30.</p></sec></sec><sec id="vms371340-sec-0310"><label>3</label><title>Results</title><p>The animal material used in this study consisted of 20 dogs (10 females and 10 males) of various breeds. The mean age of the control group was 4.9 ± 0.7 years, while that of the dogs with pyoderma was 5.1 ± 0.83 years.</p><p>In dogs diagnosed with early‐stage pyoderma, clinical signs included erythema, papules, pustules, alopecia, crusting and pruritus, observed in 1–3 foci on the skin of the back and abdomen. <italic toggle="yes">S. aureus</italic> was isolated from samples collected from the skin lesions. Antibiotic susceptibility testing indicated that this microorganism was sensitive to enrofloxacin. No fungal growth was observed in fungal cultures of the swab samples. In addition, no ectoparasites were detected in skin scrapings, and stool examinations revealed no helminth eggs, larvae or adult parasites.</p><p>Affected dogs were treated with enrofloxacin (Baytril‐K 5% injectable solution, BAYER) at a dose of 20 mg/kg body weight once daily via intramuscular injection for 14 days. In addition, iodinated water was applied topically to the lesion sites once daily for 14 days. Clinical signs associated with the skin lesions began to improve within 1 week of treatment initiation, with significant improvement observed at the end of the 14‐day treatment period. Complete healing of the lesions was observed 1 week after the completion of treatment. No recurrence was noted during a 15‐day follow‐up period in dogs that achieved complete lesion resolution.</p><p>Table <xref rid="vms371340-tbl-0001" ref-type="table">1</xref> presents the levels of biochemical, inflammatory and haematological parameters in healthy (control) dogs and in dogs with pyoderma before and after treatment. Statistically significant differences (<italic toggle="yes">p</italic> &lt; 0.05) were observed for the following parameters: TOS, TAS, CAV‐1, MCP‐1, IL‐1β, Neopterin, IL‐6, Monocytes and CRP.</p><table-wrap position="float" id="vms371340-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Levels of variables in healthy (control) and pyoderma dogs.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Variable</th><th align="center" rowspan="1" colspan="1">Control group (mean ± SD)</th><th align="center" rowspan="1" colspan="1">Pyoderma group (pre‐treatment) (mean ± SD)</th><th align="center" rowspan="1" colspan="1">Pyoderma Group (post‐treatment) (mean ± SD)</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">TOS (µmol/L)</td><td align="center" rowspan="1" colspan="1">13.22 ± 0.39<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">18.23 ± 1.06<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">13.84 ± 1.06<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">&lt; 0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">TAS (mmol/L)</td><td align="center" rowspan="1" colspan="1">6.27 ± 0.22<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">4.91 ± 0.39<sup>c</sup>
+</td><td align="center" rowspan="1" colspan="1">5.35 ± 0.39<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">&lt; 0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">Caveolin‐1</td><td align="center" rowspan="1" colspan="1">1583.14 ± 67.21<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">661.57 ± 69.08<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">1600.29 ± 67.21<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">&lt; 0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">MCP‐1</td><td align="center" rowspan="1" colspan="1">237.15 ± 12.45<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">114.06 ± 19.76<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">241.70 ± 12.45<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">&lt; 0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">IL‐1β</td><td align="center" rowspan="1" colspan="1">4.08 ± 0.58<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">18.03 ± 2.42<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">17.71 ± 2.42<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">&lt; 0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">Neopterin</td><td align="center" rowspan="1" colspan="1">16.12 ± 7.81<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">6.99 ± 0.78<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">16.81 ± 7.81<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">&lt; 0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">IL‐6</td><td align="center" rowspan="1" colspan="1">3.36 ± 0.43<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">5.73 ± 0.65<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">3.59 ± 0.43<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">&lt; 0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">WBC (×10<sup>3</sup>/µL)</td><td align="center" rowspan="1" colspan="1">10.64 ± 1.97</td><td align="center" rowspan="1" colspan="1">8.28 ± 1.96</td><td align="center" rowspan="1" colspan="1">8.90 ± 1.52</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1">Neutrophils (×10<sup>3</sup>/µL)</td><td align="center" rowspan="1" colspan="1">7.46 ± 1.14</td><td align="center" rowspan="1" colspan="1">7.38 ± 1.30</td><td align="center" rowspan="1" colspan="1">7.45 ± 0.76</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1">Lymphocytes (×10<sup>3</sup>/µL)</td><td align="center" rowspan="1" colspan="1">3.75 ± 0.89</td><td align="center" rowspan="1" colspan="1">3.95 ± 0.64</td><td align="center" rowspan="1" colspan="1">3.75 ± 0.67</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1">Monocytes (×10<sup>3</sup>/µL)</td><td align="center" rowspan="1" colspan="1">2.57 ± 0.08<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">2.61 ± 0.10<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">2.74 ± 0.15<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1">AST (U/L)</td><td align="center" rowspan="1" colspan="1">39.37 ± 6.58</td><td align="center" rowspan="1" colspan="1">40.63 ± 4.00</td><td align="center" rowspan="1" colspan="1">40.42 ± 7.79</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1">ALT (U/L)</td><td align="center" rowspan="1" colspan="1">56.99 ± 7.37</td><td align="center" rowspan="1" colspan="1">55.87 ± 12.30</td><td align="center" rowspan="1" colspan="1">60.69 ± 9.95</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1">TP (g/dL)</td><td align="center" rowspan="1" colspan="1">10.11 ± 1.12</td><td align="center" rowspan="1" colspan="1">10.26 ± 1.29</td><td align="center" rowspan="1" colspan="1">10.07 ± 1.64</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1">ALB (g/dL)</td><td align="center" rowspan="1" colspan="1">4.95 ± 0.39</td><td align="center" rowspan="1" colspan="1">4.92 ± 0.43</td><td align="center" rowspan="1" colspan="1">5.02 ± 0.54</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1">CRP (mg/L)</td><td align="center" rowspan="1" colspan="1">8.79 ± 2.67<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">15.38 ± 3.58<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">10.46 ± 2.61<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">&lt; 0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">Native thiol (µmol/L)</td><td align="center" rowspan="1" colspan="1">186.7 ± 15.17</td><td align="center" rowspan="1" colspan="1">181.1 ± 13.21</td><td align="center" rowspan="1" colspan="1">185.6 ± 11.57</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1">Total thiol (µmol/L)</td><td align="center" rowspan="1" colspan="1">223.7 ± 26.87</td><td align="center" rowspan="1" colspan="1">218.3 ± 7.38</td><td align="center" rowspan="1" colspan="1">216.8 ± 10.94</td><td align="center" rowspan="1" colspan="1">—</td></tr></tbody></table><table-wrap-foot><fn id="vms371340-tbl1-note-0001"><p>
+<italic toggle="yes">Note</italic>: Different superscript alphabetical letters (a, b, c) within the same row indicate statistically significant differences (<italic toggle="yes">p</italic> &lt; 0.05).</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>
+<italic toggle="yes">Oxidative stress markers</italic>: Before treatment, dogs with pyoderma showed significantly higher total oxidant status (TOS) and significantly lower TAS compared with healthy controls. After treatment, TOS levels decreased and approached those of the control group; however, TAS levels remained lower than in controls.</p><p>
+<italic toggle="yes">Inflammatory markers</italic>: CAV‐1, MCP‐1 and neopterin were significantly reduced in pyoderma dogs pre‐treatment and returned to control levels post‐treatment. IL‐1β and IL‐6 were elevated in pyoderma dogs before treatment; IL‐6 normalized after treatment, whereas IL‐1β remained elevated.</p><p>
+<italic toggle="yes">Haematological parameters</italic>: Most blood cell counts remained unchanged, except monocytes, which increased significantly after treatment.</p><p>
+<italic toggle="yes">Liver enzymes and proteins</italic>: No significant differences were observed in AST, ALT, TP or ALB.</p><p>CRP: Levels increased significantly in pyoderma dogs before treatment and decreased after treatment, approaching control values.</p><p>
+<italic toggle="yes">Thiol levels</italic>: Both native and total thiol concentrations showed no significant differences between groups.</p><p>In summary, pyoderma induces oxidative stress and inflammation, which are largely reversed following treatment, although some inflammatory markers, such as IL‐1β, may remain elevated.</p></sec><sec id="vms371340-sec-0320"><label>4</label><title>Discussion and Conclusion</title><p>Pyoderma is a pyogenic bacterial skin infection that develops in the presence of various predisposing factors. Lesions typically begin as papules, progress to pustules and later form pea‐sized lesions with erythematous edges and purulent centres. Redness, crusting, lichenification, pruritus and alopecia are common, with hyperpigmentation developing in advanced stages (Kumar and Rao <xref rid="vms371340-bib-0016" ref-type="bibr">2008</xref>; Loeffler et al. <xref rid="vms371340-bib-0019" ref-type="bibr">2025</xref>). In our study, dogs presented with 1–3 foci of papules and pustules on the back and abdomen, accompanied by pruritus and hair loss. <italic toggle="yes">S. aureus</italic> was isolated from bacterial cultures, leading to a diagnosis of early‐stage pyoderma, consistent with classical literature.</p><p>Recent studies indicate that <italic toggle="yes">S. aureus</italic>‐induced pyoderma has significant clinical importance in dogs. These studies further emphasize that pyoderma caused by <italic toggle="yes">S. aureus</italic> is less common than that caused by other staphylococcal species, is difficult to treat and frequently recurs. Limited research exists on the antibiotic resistance profiles of <italic toggle="yes">S. aureus</italic> isolates (Azzariti et al. <xref rid="vms371340-bib-0003" ref-type="bibr">2022</xref>; Saengsawang et al. <xref rid="vms371340-bib-0029" ref-type="bibr">2025</xref>), which can negatively affect treatment outcomes in clinical practice. In the present study, the isolates were susceptible to enrofloxacin, and clinical resolution was achieved within 1 week following culture‐guided systemic treatment combined with topical iodine application. No recurrence was observed during the 15‐day follow‐up period. Because the study evaluated this treatment regimen in a specific cohort, the findings should not be interpreted as evidence that enrofloxacin is the preferred treatment for canine pyoderma in general. Successful pyoderma management requires careful evaluation of predisposing factors, accurate identification of the causative agent and strict adherence to treatment protocols (Bajwa <xref rid="vms371340-bib-0004" ref-type="bibr">2016</xref>; Loeffler et al. <xref rid="vms371340-bib-0019" ref-type="bibr">2025</xref>; Summers et al. <xref rid="vms371340-bib-0032" ref-type="bibr">2012</xref>; Keskin Yılmaz and Baş <xref rid="vms371340-bib-0013" ref-type="bibr">2024</xref>). In early‐stage cases, as in our study, intramuscular administration of enrofloxacin based on culture and antibiogram results, combined with topical therapy, led to regression of purulent lesions within 1 week and complete healing by the end of the 14‐day treatment course. These findings are consistent with previous reports indicating that early‐stage pyoderma can be effectively treated with targeted therapy.</p><p>In dogs, CRP is a key marker of systemic inflammation and is useful for assessing disease severity and monitoring treatment efficacy (Malin and Witkowska‐Piłaszewicz <xref rid="vms371340-bib-0021" ref-type="bibr">2022</xref>; Severo et al. <xref rid="vms371340-bib-0030" ref-type="bibr">2018</xref>). In the present study, serum CRP concentrations were higher in dogs with pyoderma than in healthy controls and decreased following treatment. These findings suggest that CRP may reflect treatment‐associated changes in systemic inflammatory activity in dogs with early‐stage pyoderma. However, its sensitivity for detecting localized or mild disease may be limited, and its clinical value should be assessed alongside other diagnostic findings.</p><p>CAV‐1 is involved in cellular signalling and cutaneous wound repair, whereas MCP‐1 contributes to monocyte recruitment during inflammation. However, the clinical relevance of circulating CAV‐1 and MCP‐1 concentrations in canine bacterial pyoderma remains insufficiently characterized (Egger et al. <xref rid="vms371340-bib-0008" ref-type="bibr">2020</xref>; Ishioka et al. <xref rid="vms371340-bib-0010" ref-type="bibr">2013</xref>; Jozic et al. <xref rid="vms371340-bib-0011" ref-type="bibr">2019</xref>; Singh et al. <xref rid="vms371340-bib-0031" ref-type="bibr">2021</xref>; Takamura and Yamaguchi <xref rid="vms371340-bib-0033" ref-type="bibr">2022</xref>). In the present study, serum CAV‐1 and MCP‐1 concentrations were lower in dogs with early‐stage pyoderma than in healthy controls and increased towards control values following treatment. These changes suggest that circulating CAV‐1 and MCP‐1 may be associated with the inflammatory state accompanying canine pyoderma (Egger et al. <xref rid="vms371340-bib-0008" ref-type="bibr">2020</xref>; Ishioka et al. <xref rid="vms371340-bib-0010" ref-type="bibr">2013</xref>; Jozic et al. <xref rid="vms371340-bib-0011" ref-type="bibr">2019</xref>; Singh et al. <xref rid="vms371340-bib-0031" ref-type="bibr">2021</xref>; Takamura and Yamaguchi <xref rid="vms371340-bib-0033" ref-type="bibr">2022</xref>). Nevertheless, the present findings do not establish these biomarkers as independent indicators of lesion severity, prognosis or treatment response. Further studies incorporating clinical severity scores and correlation analyses are required to clarify their diagnostic and clinical relevance. Previous research has demonstrated that CAV‐1 regulates cell migration, viability and proliferation during wound healing and inflammatory responses (Asai et al. <xref rid="vms371340-bib-0002" ref-type="bibr">2024</xref>). MCP‐1 is a key chemokine involved in macrophage recruitment and pro‐inflammatory signalling (Singh et al. <xref rid="vms371340-bib-0031" ref-type="bibr">2021</xref>). These findings suggest that monitoring CAV‐1 and MCP‐1 may be useful for assessing lesion severity, prognosis and treatment response.</p><p>Pyoderma also affects oxidative balance in dogs. Serum total oxidative stress (TOS) was significantly elevated, while TAS was decreased in affected dogs compared to controls, confirming the presence of oxidative stress, consistent with previous reports (Ercan and Fidancı <xref rid="vms371340-bib-0009" ref-type="bibr">2012</xref>; Kubesy et al. <xref rid="vms371340-bib-0015" ref-type="bibr">2017</xref>). After treatment, TOS levels normalized, but TAS remained lower than in controls, suggesting a potential role for antioxidant supplementation in management.</p><p>The absence of significant differences in haematological and biochemical parameters between affected dogs and healthy controls may be related to the limited extent of disease in this cohort. However, this interpretation remains tentative, and differences in study populations, disease severity and underlying conditions may also contribute to the variation between studies (Kamel et al. <xref rid="vms371340-bib-0012" ref-type="bibr">2021</xref>; Khinchi et al. <xref rid="vms371340-bib-0014" ref-type="bibr">2019</xref>; Nair and Nauriyal <xref rid="vms371340-bib-0024" ref-type="bibr">2007</xref>).</p><p>Cytokines contribute to the immune response associated with canine inflammatory skin diseases, although their profiles may differ according to the underlying condition and the method of assessment. Previous research has investigated cytokine responses in dogs with skin diseases, including responses to <italic toggle="yes">S. pseudintermedius</italic> antigens; however, these findings do not necessarily establish corresponding changes in circulating cytokine concentrations in dogs with <italic toggle="yes">S. aureus</italic>‐associated pyoderma (Mazrier et al. <xref rid="vms371340-bib-0022" ref-type="bibr">2022</xref>; Varughese et al. <xref rid="vms371340-bib-0034" ref-type="bibr">2019</xref>). In the present study, serum IL‐1β and IL‐6 concentrations were higher in affected dogs than in healthy controls. IL‐6 decreased towards control values following treatment, whereas IL‐1β remained elevated at the final assessment. These findings suggest that the measured cytokines may exhibit different temporal patterns during clinical recovery. Further studies are needed to determine whether persistent IL‐1β elevation reflects ongoing inflammation or other biological variation.</p><p>In conclusion, dogs with early‐stage <italic toggle="yes">S. aureus</italic>‐associated pyoderma showed changes in serum biomarkers related to inflammation and oxidant–antioxidant balance. Following culture‐guided treatment, CRP, TOS, IL‐6, CAV‐1 and MCP‐1 changed towards control values, whereas TAS remained below control levels and IL‐1β remained elevated at the final assessment. These findings suggest that different inflammatory and oxidative stress‐related biomarkers may exhibit distinct patterns during clinical recovery. CAV‐1 and MCP‐1 warrant further investigation as potential markers associated with cutaneous inflammation, although their diagnostic, prognostic and treatment‐monitoring value has not yet been established. Further controlled studies involving larger populations, standardized clinical severity assessments and longer follow‐up periods are needed to validate these findings and determine whether adjunctive antioxidant supplementation provides additional clinical benefits.</p></sec><sec id="vms371340-sec-0330"><title>Author Contributions</title><p>
+<bold>Efe Kurtdede</bold>: conceptualization, investigation, formal analysis, writing – original draft, writing – review and editing. <bold>Ömer Faruk Altinok</bold>: conceptualization, writing – review and editing. <bold>Damla Nur Çoban</bold>: formal analysis, writing – original draft, writing – review and editing. <bold>Doğu Turgut</bold>: formal analysis, writing – original draft, writing – review and editing. All the authors participated in the research, wrote the discussion and commented on earlier drafts. All authors have read and approved the final manuscript.</p></sec><sec id="vms371340-sec-0350"><title>Funding</title><p>The present study was supported by the Ankara University Scientific Research Projects Coordination Office Foundation of Turkey (No. THD‐2025‐4091).</p></sec><sec id="vms371340-sec-0360"><title>Ethics Statement</title><p>The use of animals was approved by the Ethics Committee of Ankara University Laboratory Animals Local Ethics Committee. The approval code is 2025‐04‐42.</p></sec><sec sec-type="COI-statement" id="vms371340-sec-0370"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="vms371340-sec-0340"><title>Acknowledgements</title><p>The authors extend their appreciation to the Ankara University Veterinary Faculty Biochemistry Department for supporting this work.</p></ack><sec sec-type="data-availability" id="vms371340-sec-0390"><title>Data Availability Statement</title><p>The experimental data used to support the findings of this study are available at the corresponding author's request.</p></sec><ref-list id="vms371340-bibl-0001"><title>References</title><ref id="vms371340-bib-0001"><mixed-citation publication-type="journal" id="vms371340-cite-0001">
+<string-name name-style="western">
+<surname>Andrade</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Oliveira</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Morais</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Virulence Potential of Biofilm‐Producing <italic toggle="yes">Staphylococcus pseudintermedius</italic>, <italic toggle="yes">Staphylococcus aureus</italic> and <italic toggle="yes">Staphylococcus coagulans</italic> Causing Skin Infections in Companion Animals</article-title>.” <source>Antibiotics</source>
+<volume>30</volume>, no. <issue>10</issue>: <elocation-id>1339</elocation-id>. <pub-id pub-id-type="doi">10.3390/antibiotics11101339</pub-id>.<pub-id pub-id-type="pmcid">PMC9598800</pub-id><pub-id pub-id-type="pmid">36289997</pub-id></mixed-citation></ref><ref id="vms371340-bib-0002"><mixed-citation publication-type="journal" id="vms371340-cite-0002">
+<string-name name-style="western">
+<surname>Asai</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Takamura</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Watanabe</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>A Water‐Soluble Caveolin‐1 Peptide Inhibits Psoriasis‐Like Skin Inflammation by Suppressing Cytokine Production and Angiogenesis</article-title>.” <source>Scientific Reports</source>
+<volume>14</volume>, no. <issue>2</issue>: <elocation-id>20553</elocation-id>. <pub-id pub-id-type="doi">10.1038/s41598-024-71350-1</pub-id>.<pub-id pub-id-type="pmcid">PMC11375059</pub-id><pub-id pub-id-type="pmid">39232048</pub-id></mixed-citation></ref><ref id="vms371340-bib-0003"><mixed-citation publication-type="journal" id="vms371340-cite-0003">
+<string-name name-style="western">
+<surname>Azzariti</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Bond</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Loeffler</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Investigation of In Vitro Susceptibility and Resistance Mechanisms in Skin Pathogens: Perspectives for Fluoroquinolone Therapy in Canine Pyoderma</article-title>.” <source>Antibiotics</source>
+<volume>11</volume>, no. <issue>9</issue>: <elocation-id>1204</elocation-id>. <pub-id pub-id-type="doi">10.3390/antibiotics11091204</pub-id>.<pub-id pub-id-type="pmcid">PMC9494949</pub-id><pub-id pub-id-type="pmid">36139982</pub-id></mixed-citation></ref><ref id="vms371340-bib-0004"><mixed-citation publication-type="journal" id="vms371340-cite-0004">
+<string-name name-style="western">
+<surname>Bajwa</surname>, <given-names>J.</given-names>
+</string-name>
+<year>2016</year>. “<article-title>Canine Superficial Pyoderma and Therapeutic Considerations</article-title>.” <source>Canadian Veterinary Journal</source>
+<volume>57</volume>, no. <issue>2</issue>: <fpage>204</fpage>–<lpage>206</lpage>. PMID: 26834275; PMCID: PMC4713004.<pub-id pub-id-type="pmcid">PMC4713004</pub-id><pub-id pub-id-type="pmid">26834275</pub-id></mixed-citation></ref><ref id="vms371340-bib-0005"><mixed-citation publication-type="journal" id="vms371340-cite-0005">
+<string-name name-style="western">
+<surname>Barman</surname>, <given-names>D.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Drolia</surname>
+</string-name>. <year>2025</year>. “<article-title>Caveolin‐Mediated Endocytosis: Bacterial Pathogen Exploitation and Host–Pathogen Interaction</article-title>.” <source>Cells</source>
+<volume>14</volume>, no. <issue>1</issue>: <elocation-id>2</elocation-id>. <pub-id pub-id-type="doi">10.3390/cells14010002</pub-id>.<pub-id pub-id-type="pmcid">PMC11719516</pub-id><pub-id pub-id-type="pmid">39791703</pub-id></mixed-citation></ref><ref id="vms371340-bib-0006"><mixed-citation publication-type="journal" id="vms371340-cite-0006">
+<string-name name-style="western">
+<surname>Beck</surname>, <given-names>K. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. E.</given-names>
+<surname>Waisglass</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. L. N.</given-names>
+<surname>Dick</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Weese</surname>
+</string-name>. <year>2012</year>. “<article-title>Prevalence of Meticillin‐Resistant <italic toggle="yes">Staphylococcus pseudintermedius</italic> (MRSP) From Skin and Carriage Sites of Dogs After Treatment of Their Meticillin‐Resistant or Meticillin‐Sensitive Staphylococcal Pyoderma</article-title>.” <source>Veterinary Dermatology</source>
+<volume>23</volume>, no. <issue>4</issue>: <fpage>369</fpage>. <pub-id pub-id-type="doi">10.1111/j.1365-3164.2012.01035.x</pub-id>.<pub-id pub-id-type="pmid">22364707</pub-id></mixed-citation></ref><ref id="vms371340-bib-0007"><mixed-citation publication-type="journal" id="vms371340-cite-0007">
+<string-name name-style="western">
+<surname>Cheung</surname>, <given-names>G. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Bae</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Otto</surname>
+</string-name>. <year>2021</year>. “<article-title>Pathogenicity and Virulence of <italic toggle="yes">Staphylococcus aureus</italic>
+</article-title>.” <source>Virulence</source>
+<volume>12</volume>, no. <issue>1</issue>: <fpage>547</fpage>–<lpage>569</lpage>. <pub-id pub-id-type="doi">10.1080/21505594.202.1878688</pub-id>.<pub-id pub-id-type="pmcid">PMC7872022</pub-id><pub-id pub-id-type="pmid">33522395</pub-id></mixed-citation></ref><ref id="vms371340-bib-0008"><mixed-citation publication-type="journal" id="vms371340-cite-0008">
+<string-name name-style="western">
+<surname>Egger</surname>, <given-names>A. N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Rajabi‐Estarabadi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. M.</given-names>
+<surname>Williams</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>The Importance of Caveolins and Caveolae to Dermatology: Lessons From the Caves and Beyond</article-title>.” <source>Experimental Dermatology</source>
+<volume>29</volume>, no. <issue>2</issue>: <fpage>136</fpage>–<lpage>148</lpage>. <pub-id pub-id-type="doi">10.1111/exd.14068</pub-id>.<pub-id pub-id-type="pmcid">PMC7028117</pub-id><pub-id pub-id-type="pmid">31845391</pub-id></mixed-citation></ref><ref id="vms371340-bib-0009"><mixed-citation publication-type="journal" id="vms371340-cite-0009">
+<string-name name-style="western">
+<surname>Ercan</surname>, <given-names>N.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>U. R.</given-names>
+<surname>Fidancı</surname>
+</string-name>. <year>2012</year>. “<article-title>Urine 8‐Hydroxy‐2'‐Deoxyguanosine (8‐OHdG) Levels of Dogs in Pyoderma</article-title>.” <source>Ankara Üniversitesi Veteriner Fakültesi Dergisi</source>
+<volume>59</volume>, no. <issue>3</issue>: <fpage>163</fpage>–<lpage>168</lpage>. <pub-id pub-id-type="doi">10.1501/Vetfak_0000002520</pub-id>.</mixed-citation></ref><ref id="vms371340-bib-0010"><mixed-citation publication-type="journal" id="vms371340-cite-0010">
+<string-name name-style="western">
+<surname>Ishioka</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Suzuki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Tajima</surname>
+</string-name>, et al. <year>2013</year>. “<article-title>Monocyte Chemoattractant Protein‐1 in Dogs Affected With Neoplasia or Inflammation</article-title>.” <source>Journal of Veterinary Medical Science</source>
+<volume>75</volume>, no. <issue>2</issue>: <fpage>173</fpage>–<lpage>177</lpage>. <pub-id pub-id-type="doi">10.1292/jvms.12-0169</pub-id>.<pub-id pub-id-type="pmid">22986270</pub-id></mixed-citation></ref><ref id="vms371340-bib-0011"><mixed-citation publication-type="journal" id="vms371340-cite-0011">
+<string-name name-style="western">
+<surname>Jozic</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. P.</given-names>
+<surname>Sawaya</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Pastar</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>Pharmacological and Genetic Inhibition of Caveolin‐1 Promotes Epithelialization and Wound Closure</article-title>.” <source>Molecular Therapy</source>
+<volume>27</volume>, no. <issue>11</issue>: <fpage>1992</fpage>–<lpage>2004</lpage>. <pub-id pub-id-type="doi">10.1016/j.ymthe.2019.07.016</pub-id>.<pub-id pub-id-type="pmcid">PMC6838864</pub-id><pub-id pub-id-type="pmid">31409528</pub-id></mixed-citation></ref><ref id="vms371340-bib-0012"><mixed-citation publication-type="journal" id="vms371340-cite-0012">
+<string-name name-style="western">
+<surname>Kamel</surname>, <given-names>S. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>O. M.</given-names>
+<surname>Abdou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. A.</given-names>
+<surname>Ahmed</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H. S.</given-names>
+<surname>Farag</surname>
+</string-name>. <year>2021</year>. “<article-title>Hematological, Biochemical and Histopathological Studies on Selected Canine Skin Diseases</article-title>.” <source>Veterinary Medical Journal—Giza</source>
+<volume>67</volume>, no. <issue>1</issue>: <fpage>69</fpage>–<lpage>94</lpage>. <pub-id pub-id-type="doi">10.21608/vmjg.2021.196538</pub-id>.</mixed-citation></ref><ref id="vms371340-bib-0013"><mixed-citation publication-type="journal" id="vms371340-cite-0013">
+<string-name name-style="western">
+<surname>Keskin Yılmaz</surname>, <given-names>N.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Baş</surname>
+</string-name>. <year>2024</year>. “<article-title>Superficial Pyoderma in Cats and Dogs: A Retrospective Clinical Study</article-title>.” <source>Ankara Üniversitesi Veteriner Fakültesi Dergisi</source>
+<volume>71</volume>, no. <issue>2</issue>: <fpage>207</fpage>–<lpage>213</lpage>. <pub-id pub-id-type="doi">10.33988/auvfd.1239626</pub-id>.</mixed-citation></ref><ref id="vms371340-bib-0014"><mixed-citation publication-type="journal" id="vms371340-cite-0014">
+<string-name name-style="western">
+<surname>Khinchi</surname>, <given-names>R. K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. K.</given-names>
+<surname>Sharma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Goklaney</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Morwal</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ju</surname>
+</string-name>. <year>2019</year>. “<article-title>Haemato‐Biochemical Alterations in Dogs Affected With Superficial Pyoderma</article-title>.” <source>International Journal of Current Microbiology and Applied Sciences</source>
+<volume>8</volume>, no. <issue>5</issue>: <fpage>1759</fpage>–<lpage>1763</lpage>. <pub-id pub-id-type="doi">10.20546/ijcmas.2019.805.203</pub-id>.</mixed-citation></ref><ref id="vms371340-bib-0015"><mixed-citation publication-type="journal" id="vms371340-cite-0015">
+<string-name name-style="western">
+<surname>Kubesy</surname>, <given-names>A. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N. Y.</given-names>
+<surname>Salem</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. H.</given-names>
+<surname>Jaheen</surname>
+</string-name>. <year>2017</year>. “<article-title>Altered Blood Oxidative Stress Biomarkers in Association With Canine Pyoderma and Allergic Contact Dermatitis</article-title>.” <source>Comparative Clinical Pathology</source>
+<volume>26</volume>, no. <issue>3</issue>: <fpage>643</fpage>–<lpage>646</lpage>. <pub-id pub-id-type="doi">10.1007/s00580-017-2418-2</pub-id>.</mixed-citation></ref><ref id="vms371340-bib-0016"><mixed-citation publication-type="journal" id="vms371340-cite-0016">
+<string-name name-style="western">
+<surname>Kumar</surname>, <given-names>K. S.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>D. T.</given-names>
+<surname>Rao</surname>
+</string-name>. <year>2008</year>. “<article-title>Therapeutic Aspects of Pyoderma Associated With Demodicosis in Dogs</article-title>.” <source>Intas Polivet</source>
+<volume>9</volume>, no. <issue>1</issue>: <fpage>105</fpage>–<lpage>108</lpage>.</mixed-citation></ref><ref id="vms371340-bib-0017"><mixed-citation publication-type="journal" id="vms371340-cite-0017">
+<string-name name-style="western">
+<surname>Lin</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Pei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>Ox‐LDL Induces Endothelial Cell Apoptosis and Macrophage Migration by Regulating Caveolin‐1 Phosphorylation</article-title>.” <source>Journal of Cellular Physiology</source>
+<volume>233</volume>, no. <issue>10</issue>: <fpage>6683</fpage>–<lpage>6692</lpage>. <pub-id pub-id-type="doi">10.1002/jcp.26468</pub-id>.<pub-id pub-id-type="pmid">29323707</pub-id></mixed-citation></ref><ref id="vms371340-bib-0018"><mixed-citation publication-type="journal" id="vms371340-cite-0018">
+<string-name name-style="western">
+<surname>Linz</surname>, <given-names>M. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Mattappallil</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Finkel</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Parker</surname>
+</string-name>. <year>2023</year>. “<article-title>Clinical Impact of <italic toggle="yes">Staphylococcus aureus</italic> Skin and Soft Tissue Infections</article-title>.” <source>Antibiotics</source>
+<volume>12</volume>, no. <issue>3</issue>: <elocation-id>557</elocation-id>. <pub-id pub-id-type="doi">10.3390/antibiotics12030557</pub-id>.<pub-id pub-id-type="pmcid">PMC10044708</pub-id><pub-id pub-id-type="pmid">36978425</pub-id></mixed-citation></ref><ref id="vms371340-bib-0019"><mixed-citation publication-type="journal" id="vms371340-cite-0019">
+<string-name name-style="western">
+<surname>Loeffler</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C. L.</given-names>
+<surname>Cain</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Ferrer</surname>
+</string-name>, et al. <year>2025</year>. “<article-title>Antimicrobial Use Guidelines for Canine Pyoderma by the International Society for Companion Animal Infectious Diseases (ISCAID)</article-title>.” <source>Veterinary Dermatology</source>
+<volume>36</volume>, no. <issue>3</issue>: <fpage>234</fpage>–<lpage>282</lpage>. <pub-id pub-id-type="doi">10.1111/vde.13342</pub-id>.<pub-id pub-id-type="pmcid">PMC12058580</pub-id><pub-id pub-id-type="pmid">40338805</pub-id></mixed-citation></ref><ref id="vms371340-bib-0020"><mixed-citation publication-type="journal" id="vms371340-cite-0020">
+<string-name name-style="western">
+<surname>Loeffler</surname>, <given-names>A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>Lloyd</surname>
+</string-name>. <year>2018</year>. “<article-title>What Has Changed in Canine Pyoderma? A Narrative Review</article-title>.” <source>Veterinary Journal</source>
+<volume>235</volume>: <fpage>73</fpage>–<lpage>82</lpage>. <pub-id pub-id-type="doi">10.1016/j.tvjl.2018.04.002</pub-id>.<pub-id pub-id-type="pmid">29704943</pub-id></mixed-citation></ref><ref id="vms371340-bib-0021"><mixed-citation publication-type="journal" id="vms371340-cite-0021">
+<string-name name-style="western">
+<surname>Malin</surname>, <given-names>K.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Witkowska‐Piłaszewicz</surname>
+</string-name>. <year>2022</year>. “<article-title>C‐Reactive Protein as a Diagnostic Marker in Dogs: A Review</article-title>.” <source>Animals</source>
+<volume>12</volume>, no. <issue>20</issue>: <elocation-id>2888</elocation-id>. <pub-id pub-id-type="doi">10.3390/ani12202888</pub-id>.<pub-id pub-id-type="pmcid">PMC9598812</pub-id><pub-id pub-id-type="pmid">36290272</pub-id></mixed-citation></ref><ref id="vms371340-bib-0022"><mixed-citation publication-type="journal" id="vms371340-cite-0022">
+<string-name name-style="western">
+<surname>Mazrier</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L. J.</given-names>
+<surname>Vogelnest</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. M.</given-names>
+<surname>Taylor</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Williamson</surname>
+</string-name>. <year>2022</year>. “<article-title>Altered Plasma Cytokines in Dogs With Atopic Dermatitis</article-title>.” <source>Veterinary Dermatology</source>
+<volume>33</volume>, no. <issue>2</issue>: <fpage>131</fpage>. <pub-id pub-id-type="doi">10.1111/vde.13044</pub-id>.<pub-id pub-id-type="pmcid">PMC9299684</pub-id><pub-id pub-id-type="pmid">34817106</pub-id></mixed-citation></ref><ref id="vms371340-bib-0023"><mixed-citation publication-type="journal" id="vms371340-cite-0023">
+<string-name name-style="western">
+<surname>Nagata</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Yuki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Asahina</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Sakai</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Maeda</surname>
+</string-name>. <year>2016</year>. “<article-title>Pyoderma Gangrenosum After Trauma in a Dog</article-title>.” <source>Journal of Veterinary Medical Science</source>
+<volume>78</volume>, no. <issue>8</issue>: <fpage>1333</fpage>–<lpage>1337</lpage>. <pub-id pub-id-type="doi">10.1292/jvms.15-0724</pub-id>.<pub-id pub-id-type="pmcid">PMC5053937</pub-id><pub-id pub-id-type="pmid">27108868</pub-id></mixed-citation></ref><ref id="vms371340-bib-0024"><mixed-citation publication-type="journal" id="vms371340-cite-0024">
+<string-name name-style="western">
+<surname>Nair</surname>, <given-names>S. S.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>D. S.</given-names>
+<surname>Nauriyal</surname>
+</string-name>. <year>2007</year>. “<article-title>Diagnostic Significance of Haematological Changes Associated With Various Canine Dermatoses</article-title>.” <source>Intas Polivet</source>
+<volume>8</volume>, no. <issue>1</issue>: <fpage>68</fpage>–<lpage>72</lpage>.</mixed-citation></ref><ref id="vms371340-bib-0025"><mixed-citation publication-type="journal" id="vms371340-cite-0025">
+<string-name name-style="western">
+<surname>Okamoto</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Schlegel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. E.</given-names>
+<surname>Scherer</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. P.</given-names>
+<surname>Lisanti</surname>
+</string-name>. <year>1998</year>. “<article-title>Caveolins, a Family of Scaffolding Proteins for Organizing “Preassembled Signaling Complexes” at the Plasma Membrane</article-title>.” <source>Journal of Biological Chemistry</source>
+<volume>273</volume>, no. <issue>10</issue>: <fpage>5419</fpage>–<lpage>5422</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.273.10.5419</pub-id>.<pub-id pub-id-type="pmid">9488658</pub-id></mixed-citation></ref><ref id="vms371340-bib-0026"><mixed-citation publication-type="journal" id="vms371340-cite-0026">
+<string-name name-style="western">
+<surname>Okayama</surname>, <given-names>Y.</given-names>
+</string-name>
+<year>2005</year>. “<article-title>Oxidative Stress in Allergic and Inflammatory Skin Diseases</article-title>.” <source>Current Drug Target ‐Inflammation &amp; Allergy</source>
+<volume>4</volume>, no. <issue>4</issue>: <fpage>517</fpage>–<lpage>519</lpage>. <pub-id pub-id-type="doi">10.2174/1568010054526386</pub-id>.<pub-id pub-id-type="pmid">16127829</pub-id></mixed-citation></ref><ref id="vms371340-bib-0027"><mixed-citation publication-type="journal" id="vms371340-cite-0027">
+<string-name name-style="western">
+<surname>Peton</surname>, <given-names>V.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Le Loir</surname>
+</string-name>. <year>2014</year>. “<article-title>
+<italic toggle="yes">Staphylococcus aureus</italic> in Veterinary Medicine</article-title>.” <source>Infection, Genetics and Evolution</source>
+<volume>21</volume>: <fpage>602</fpage>–<lpage>615</lpage>. <pub-id pub-id-type="doi">10.1016/j.meegid.2013.08.011</pub-id>.<pub-id pub-id-type="pmid">23974078</pub-id></mixed-citation></ref><ref id="vms371340-bib-0028"><mixed-citation publication-type="journal" id="vms371340-cite-0028">
+<string-name name-style="western">
+<surname>Pidwill</surname>, <given-names>G. R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Gibson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Cole</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Renshaw</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Foster</surname>
+</string-name>. <year>2021</year>. “<article-title>The Role of Macrophages in <italic toggle="yes">Staphylococcus aureus</italic> Infection</article-title>.” <source>Frontiers in Immunology</source>
+<volume>11</volume>: <elocation-id>620339</elocation-id>. <pub-id pub-id-type="doi">10.3389/fimmu.2020.620339</pub-id>.<pub-id pub-id-type="pmcid">PMC7850989</pub-id><pub-id pub-id-type="pmid">33542723</pub-id></mixed-citation></ref><ref id="vms371340-bib-0029"><mixed-citation publication-type="journal" id="vms371340-cite-0029">
+<string-name name-style="western">
+<surname>Saengsawang</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Tanonkaew</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Kimseng</surname>
+</string-name>, et al. <year>2025</year>. “<article-title>Whole Genome Sequence Analysis of Multidrug‐Resistant <italic toggle="yes">Staphylococcus aureus</italic> and <italic toggle="yes">Staphylococcus pseudintermedius</italic> Isolated From Superficial Pyoderma in Dogs and Cats</article-title>.” <source>Antibiotics</source>
+<volume>14</volume>, no. <issue>7</issue>: <elocation-id>643</elocation-id>. <pub-id pub-id-type="doi">10.3390/antibiotics14070643</pub-id>.<pub-id pub-id-type="pmcid">PMC12291629</pub-id><pub-id pub-id-type="pmid">40723946</pub-id></mixed-citation></ref><ref id="vms371340-bib-0030"><mixed-citation publication-type="journal" id="vms371340-cite-0030">
+<string-name name-style="western">
+<surname>Severo</surname>, <given-names>J. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. E.</given-names>
+<surname>Santana</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Aoki</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>Evaluation of C‐Reactive Protein as an Inflammatory Marker of Pemphigus Foliaceus and Superficial Pyoderma in Dogs</article-title>.” <source>Veterinary Dermatology</source>
+<volume>29</volume>, no. <issue>2</issue>: <fpage>128</fpage>. <pub-id pub-id-type="doi">10.1111/vde.12510</pub-id>.<pub-id pub-id-type="pmid">29168248</pub-id></mixed-citation></ref><ref id="vms371340-bib-0031"><mixed-citation publication-type="journal" id="vms371340-cite-0031">
+<string-name name-style="western">
+<surname>Singh</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Anshita</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Ravichandiran</surname>
+</string-name>. <year>2021</year>. “<article-title>MCP‐1: Function, Regulation, and Involvement in Disease</article-title>.” <source>International Immunopharmacology</source>
+<volume>101</volume>: <elocation-id>107598</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.intimp.2021.107598</pub-id>.<pub-id pub-id-type="pmcid">PMC8135227</pub-id><pub-id pub-id-type="pmid">34233864</pub-id></mixed-citation></ref><ref id="vms371340-bib-0032"><mixed-citation publication-type="journal" id="vms371340-cite-0032">
+<string-name name-style="western">
+<surname>Summers</surname>, <given-names>J. F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D. C.</given-names>
+<surname>Brodbelt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Forsythe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Loeffler</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Hendricks</surname>
+</string-name>. <year>2012</year>. “<article-title>The Effectiveness of Systemic Antimicrobial Treatment in Canine Superficial and Deep Pyoderma: A Systematic Review</article-title>.” <source>Veterinary Dermatology</source>
+<volume>23</volume>, no. <issue>4</issue>: 305.<elocation-id>e61</elocation-id>. <pub-id pub-id-type="doi">10.1111/j.1365-3164.2012.01050.x</pub-id>.<pub-id pub-id-type="pmid">22734856</pub-id></mixed-citation></ref><ref id="vms371340-bib-0033"><mixed-citation publication-type="journal" id="vms371340-cite-0033">
+<string-name name-style="western">
+<surname>Takamura</surname>, <given-names>N.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yamaguchi</surname>
+</string-name>. <year>2022</year>. “<article-title>Involvement of Caveolin‐1 in Skin Diseases</article-title>.” <source>Frontiers in Immunology</source>
+<volume>13</volume>: <elocation-id>1035451</elocation-id>. <pub-id pub-id-type="doi">10.3389/fimmu.2022.1035451</pub-id>.<pub-id pub-id-type="pmcid">PMC9748611</pub-id><pub-id pub-id-type="pmid">36532050</pub-id></mixed-citation></ref><ref id="vms371340-bib-0034"><mixed-citation publication-type="journal" id="vms371340-cite-0034">
+<string-name name-style="western">
+<surname>Varughese</surname>, <given-names>H. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Chitra</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Rajasekaran</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>Cytokine Response to Killed <italic toggle="yes">Staphylococcus pseudintermedius</italic> Antigen in Dogs With Skin Diseases</article-title>.” <source>Indian Journal of Animal Research</source>
+<volume>53</volume>, no. <issue>11</issue>: <fpage>1509</fpage>–<lpage>1513</lpage>. <pub-id pub-id-type="doi">10.18805/ijar.B-3714</pub-id>.</mixed-citation></ref></ref-list></back></article>

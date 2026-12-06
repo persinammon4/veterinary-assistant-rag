@@ -1,0 +1,508 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vop70184" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Ophthalmol</journal-id><journal-id journal-id-type="iso-abbrev">Vet Ophthalmol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">100887377</journal-id><journal-id journal-id-type="publisher-id">VOP</journal-id><journal-title-group><journal-title>Veterinary Ophthalmology</journal-title></journal-title-group><issn pub-type="ppub">1463-5216</issn><issn pub-type="epub">1463-5224</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13791969</article-id><article-id pub-id-type="pmcid-ver">PMC13791969.1</article-id><article-id pub-id-type="pmcaid">13791969</article-id><article-id pub-id-type="pmcaiid">13791969</article-id><article-id pub-id-type="pmid">42050827</article-id><article-id pub-id-type="doi">10.1111/vop.70184</article-id><article-id pub-id-type="publisher-id">VOP70184</article-id><article-id pub-id-type="other">7957951</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Report</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Report</subject></subj-group></article-categories><title-group><article-title>Effect of Light Intensity on the Geometric Iridocorneal Angle and Ciliary Cleft Parameters Using Ultrasound Biomicroscopy in Normal Purpose‐Bred Beagle Dogs</article-title></title-group><contrib-group><contrib id="vop70184-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Cornman</surname><given-names initials="KE">Kelsey E.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0007-0086-4158</contrib-id><xref rid="vop70184-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>kcornman@utk.edu</email></address></contrib><contrib id="vop70184-cr-0002" contrib-type="author"><name name-style="western"><surname>Hendrix</surname><given-names initials="DVH">Diane Van Horn</given-names></name><xref rid="vop70184-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vop70184-cr-0003" contrib-type="author"><name name-style="western"><surname>Zhu</surname><given-names initials="X">Xiaojuan</given-names></name><xref rid="vop70184-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vop70184-cr-0004" contrib-type="author"><name name-style="western"><surname>Foote</surname><given-names initials="BC">Braidee C.</given-names></name><xref rid="vop70184-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="vop70184-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Small Animal Clinical Sciences, Department of Ophthalmology</named-content>
+<institution>University of Tennessee</institution>
+<city>Knoxville</city>
+<named-content content-type="country-part">Tennessee</named-content>
+<country country="US">USA</country>
+</aff><aff id="vop70184-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Office of Innovative Technologies</named-content>
+<institution>University of Tennessee</institution>
+<city>Knoxville</city>
+<named-content content-type="country-part">Tennessee</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Kelsey E. Cornman (<email>kcornman@utk.edu</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>28</day><month>4</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>5</month><year>2026</year></pub-date><volume>29</volume><issue seq="170">3</issue><issue-id pub-id-type="pmc-issue-id">525767</issue-id><issue-id pub-id-type="doi">10.1111/vop.v29.3</issue-id><elocation-id>e70184</elocation-id><history><date date-type="rev-recd"><day>01</day><month>4</month><year>2026</year></date><date date-type="received"><day>15</day><month>1</month><year>2026</year></date><date date-type="accepted"><day>17</day><month>4</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>23</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>24</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-30 04:34:33.727"><day>30</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Ophthalmology</italic> published by Wiley Periodicals LLC on behalf of American College of Veterinary Ophthalmologists.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made. All other rights reserved, including rights for text and data mining and training of artificial intelligence technologies or similar technologies.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VOP-29-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VOP-29-0.pdf"/><abstract><title>ABSTRACT</title><sec id="vop70184-sec-0001"><title>Objective</title><p>To evaluate the effect of varying light intensity on geometric iridocorneal angle (ICA) and ciliary cleft (CC) parameters using ultrasound biomicroscopy (UBM) in normal canines.</p></sec><sec id="vop70184-sec-0002"><title>Animals Studied</title><p>Twenty clinically normal adult purpose‐bred Beagles (40 eyes).</p></sec><sec id="vop70184-sec-0003"><title>Procedures</title><p>All dogs underwent UBM of the CC at two locations (dorsal and temporal) in each eye under dark (&lt; 1 lx), dim (~40 lx), and bright (&gt; 1500 lx) light conditions. The following parameters were measured: geometric ICA, width of CC entrance, width of mid‐CC, and length of CC. Digital color and infrared photographs were obtained to allow for pupil diameter measurement under each light condition.</p></sec><sec id="vop70184-sec-0004"><title>Results</title><p>Increasing light intensity resulted in significant decrease in the geometric ICA (dark: 47.27° ± 11.09°; dim: 40.48° ± 9.71°; bright: 26.72° ± 7.63°; <italic toggle="no">p</italic> = 0.0001) with marginal effect on the width of CC entrance (dark: 0.25 ± 0.04 mm; dim: 0.27 ± 0.06 mm; bright: 0.28 ± 0.08 mm; <italic toggle="no">p</italic> = 0.0548), and no effect on width of mid‐CC, or length of CC. Regardless of light intensity or laterality of eye, geometric ICA and width of CC entrance were significantly greater dorsally (ICA: 39.82° ± 12.67° dorsal vs. 36.5° ± 12.8° temporal; CC entrance: 0.28 ± 0.07 mm dorsal vs. 0.26 ± 0.06 mm temporal; <italic toggle="no">p</italic> = 0.0003 respectively) and CC length was significantly greater temporally (2.36 ± 0.28 mm temporal vs. 2.2 ± 0.27 mm dorsal; <italic toggle="no">p</italic> = 0.0028).</p></sec><sec id="vop70184-sec-0005"><title>Conclusions</title><p>Aside from the geometric ICA, varying light intensity does not significantly impact CC measurements. ICA and CC measurements varied by quadrant. The authors recommend performing UBM of the CC in dim light conditions as this is most applicable to clinical settings and subjectively provided the greatest image quality.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vop70184-kwd-0001">canine</kwd><kwd id="vop70184-kwd-0002">glaucoma</kwd><kwd id="vop70184-kwd-0003">iridocorneal angle</kwd><kwd id="vop70184-kwd-0004">lux</kwd><kwd id="vop70184-kwd-0005">miosis</kwd><kwd id="vop70184-kwd-0006">mydriasis</kwd><kwd id="vop70184-kwd-0007">UBM</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>University of Tennessee College of Veterinary Medicine Companion Animal Fund</institution><institution-id institution-id-type="doi">10.13039/100009260</institution-id></institution-wrap>
+</funding-source><award-id>#R181701045</award-id></award-group></funding-group><counts><fig-count count="4"/><table-count count="1"/><page-count count="10"/><word-count count="6500"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>May 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:23.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="vop70184-body-0001"><sec id="vop70184-sec-0006"><label>1</label><title>Introduction</title><p>The iridocorneal angle (ICA) and ciliary cleft (CC) morphology have important implications in conventional aqueous humor (AH) outflow dynamics and development of glaucoma [<xref rid="vop70184-bib-0001" ref-type="bibr">1</xref>]. Ultrasound biomicroscopy (UBM) has been used to describe changes in ICA and CC morphology associated with various ocular conditions [<xref rid="vop70184-bib-0002" ref-type="bibr">2</xref>, <xref rid="vop70184-bib-0003" ref-type="bibr">3</xref>, <xref rid="vop70184-bib-0004" ref-type="bibr">4</xref>], topical ocular medications [<xref rid="vop70184-bib-0003" ref-type="bibr">3</xref>, <xref rid="vop70184-bib-0005" ref-type="bibr">5</xref>, <xref rid="vop70184-bib-0006" ref-type="bibr">6</xref>, <xref rid="vop70184-bib-0007" ref-type="bibr">7</xref>], and intraocular procedures [<xref rid="vop70184-bib-0004" ref-type="bibr">4</xref>, <xref rid="vop70184-bib-0008" ref-type="bibr">8</xref>, <xref rid="vop70184-bib-0009" ref-type="bibr">9</xref>].</p><p>UBM provides high resolution cross‐sectional images of the ocular anterior segment [<xref rid="vop70184-bib-0010" ref-type="bibr">10</xref>] which allows for visualization and quantitative measurement of morphologic changes within the ICA and CC. Several studies have used UBM to evaluate the effect of pharmacologically‐induced mydriasis and miosis on various canine CC parameters. Dulaurent et al. [<xref rid="vop70184-bib-0005" ref-type="bibr">5</xref>]. found that mydriasis induced by instillation of topical ophthalmic tropicamide in dogs resulted in an increase in the ICA (in degrees) and a decrease in the CC entrance width (in mm). This decrease in CC entrance width may contribute to impaired AH outflow and the subsequent elevated intraocular pressure (IOP) observed following administration of mydriatic agents in humans [<xref rid="vop70184-bib-0011" ref-type="bibr">11</xref>, <xref rid="vop70184-bib-0012" ref-type="bibr">12</xref>, <xref rid="vop70184-bib-0013" ref-type="bibr">13</xref>], dogs [<xref rid="vop70184-bib-0014" ref-type="bibr">14</xref>, <xref rid="vop70184-bib-0015" ref-type="bibr">15</xref>, <xref rid="vop70184-bib-0016" ref-type="bibr">16</xref>], and cats [<xref rid="vop70184-bib-0017" ref-type="bibr">17</xref>, <xref rid="vop70184-bib-0018" ref-type="bibr">18</xref>]. Additionally, intraocular pressure elevation is further exacerbated after pharmacologic mydriasis in dogs with primary angle‐closure glaucoma confirmed to have narrow/closed CC via high‐resolution ultrasonography [<xref rid="vop70184-bib-0019" ref-type="bibr">19</xref>]. Another study evaluating the effect of miosis induced by instillation of latanoprost in dogs found that the ICA value and CC entrance width decreased but that the width of the mid‐CC increased; authors concluded that AH outflow was not functionally compromised due to the increased width of the mid‐CC [<xref rid="vop70184-bib-0006" ref-type="bibr">6</xref>]. The ambient light levels during these experiments are recorded as the same between all dogs, but never recorded in lumens or intensity.</p><p>UBM has also been used to evaluate morphologic changes in the ICA of humans following pharmacologically‐induced miosis [<xref rid="vop70184-bib-0020" ref-type="bibr">20</xref>], in addition to several studies evaluating the effect of light intensity on ICA morphology [<xref rid="vop70184-bib-0021" ref-type="bibr">21</xref>, <xref rid="vop70184-bib-0022" ref-type="bibr">22</xref>, <xref rid="vop70184-bib-0023" ref-type="bibr">23</xref>, <xref rid="vop70184-bib-0024" ref-type="bibr">24</xref>, <xref rid="vop70184-bib-0025" ref-type="bibr">25</xref>, <xref rid="vop70184-bib-0026" ref-type="bibr">26</xref>, <xref rid="vop70184-bib-0027" ref-type="bibr">27</xref>]. In short, humans with pre‐existing narrow angles experienced narrowing to complete closure in dark compared to bright light conditions. Despite anatomic differences between the human and canine ICAs and CCs, it is reasonable to expect that the canine CC also undergoes morphologic changes associated with varying light intensity which may impact AH outflow dynamics. Ultrasound is often performed in a dim environment to maximize visualization of the image on the screen to the examiner; however, it can also be performed in a darkened room or even a bright environment. To the authors' knowledge, there are no canine studies evaluating morphologic changes induced by varying light intensity. Changes associated with light intensity are more representative of the natural setting in which UBM is clinically performed and may better reflect true changes compared to pharmacologically‐induced mydriasis and miosis. The gap in our knowledge of how these different ambient light levels impact the CC may impede our ability to accurately assess glaucoma risk in individual canine patients. Thus, the objective of this study is to evaluate the effect of varying light intensity on the ciliary cleft parameters using UBM in normal canines. These results from normal canines will provide an objective reference and comparative baseline for future studies evaluating morphologic changes in dogs at risk of glaucoma under various light settings.</p></sec><sec sec-type="materials-and-methods" id="vop70184-sec-0007"><label>2</label><title>Materials and Methods</title><sec id="vop70184-sec-0008"><label>2.1</label><title>Patient Population</title><p>Forty eyes from 20 purpose‐bred Beagles (10 males, 10 females) with a mean age of 3.5 ± 1.7 years (mean ± standard deviation (SD)) and mean weight of 11.4 ± 1.9 kg (mean ± SD) were included in the study. Complete physical and ophthalmic examinations were performed by the same veterinary ophthalmology resident (KC) to ensure that all dogs were healthy and free of ocular disease. All dogs received an anxiolytic, trazodone (5‐8 mg/kg PO), between 2 to 4 h prior to facilitate ophthalmic examination and data collection. Ophthalmic examination included assessment of menace response and dazzle and pupillary light reflexes followed by rebound tonometry, slit lamp biomicroscopy, indirect ophthalmoscopy, and gonioscopy.</p><p>All dogs underwent pupil diameter measurement followed by imaging of the CC using UBM with a handheld 50‐MHz transducer (Sonomed Escalon, Vupad; Westbury, NY, USA). All measurements for each dog were repeated in 3 light intensities following 5 min of adaptation in each condition: dark (&lt; 1 lx), dim (~40 lx; range 38–43 lx), and bright (&gt; 1500 lx; range 4060–11 700 lx) light conditions. The bright light condition was achieved using an overhead procedure light directed towards the patient's face. Light intensity was confirmed via a lux meter before the start of data collection and at 5‐min intervals during data collection to ensure light levels remained constant.</p></sec><sec id="vop70184-sec-0009"><label>2.2</label><title>Pupil Diameter Measurements</title><p>Following 5 min of adaptation in each condition, photographs were taken to allow for pupil diameter measurement. Under dark and dim conditions, each eye was photographed using an infrared camera and lens (Converted Canon EF 100 mm F2.8; Life Pixel Infrared, Mukilteo, WI, USA) under infrared illumination (5× IR LED). Under bright light conditions, each eye was photographed using an iPhone 15 (Apple; Cupertino, CA, USA). For all photographs under each light condition, a Schirmer tear strip was placed just ventral to and in contact with the inferior eyelid. Imaging software (ImageJ) was used to measure the maximal horizontal pupil diameter.</p></sec><sec id="vop70184-sec-0010"><label>2.3</label><title>Ultrasound Biomicroscopy Measurements</title><p>Following acquisition of photographs, dogs were manually restrained in sternal recumbency or sitting position. Topical 0.5% proparacaine hydrochloride was applied, eyelids were manually retracted, coupling gel (Optixcare; Aventix, Ontario Canada) was applied to the UBM transducer, the UBM transducer was placed perpendicular to the corneoscleral limbus at the dorsal (12 o'clock) position, and a 5 s video was recorded. The image selected from the recording for analysis clearly depicted all relevant structures. This was repeated at the temporal (9 o'clock in the right eye, 3 o'clock in the left eye) position. For all dogs, UBM of the dorsal and temporal positions was performed in the right eye first and then repeated in the left eye. The contralateral eye was allowed to remain open so that the consensual pupillary light reflex would maintain a comparable pupil diameter bilaterally despite the UBM transducer blocking light from entering the pupil of the eye being imaged.</p><p>As outlined in a previous canine study [<xref rid="vop70184-bib-0005" ref-type="bibr">5</xref>], 4 parameters were evaluated for each eye: (a) the geometric ICA, (b) the width of the CC entrance, (c) the width of the mid‐CC, and (d) the length of the CC (Figure <xref rid="vop70184-fig-0001" ref-type="fig">1</xref>). The geometric ICA was the angle formed by the plane of the iris root on the anterior iris surface and inner corneoscleral limbus in the region of the CC entrance. The width of the CC entrance was the distance from the inner corneoscleral limbus to the iris root. The width of the mid‐CC was the distance from the inner sclera to the ciliary process in the central CC. The length of the CC was the distance from the pectinate ligament to the anterior ciliary body [<xref rid="vop70184-bib-0005" ref-type="bibr">5</xref>]. Measurements were made via UBM built‐in software by 2 raters (KC and BF).</p><fig position="float" fig-type="FIGURE" id="vop70184-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Ultrasound biomicroscopy of the dorsal quadrant under dim light conditions. Measurement of the geometric ICA (orange), width of CC entrance (pink), width of mid‐CC (green), and length of CC (blue). Additional key anatomic structures include the anterior iris surface (white arrow), inner corneoscleral limbus (yellow arrow), and ciliary processes (white star).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VOP-29-0-g004.webp"/></fig><p>While the term “ICA” can also be used to describe the portion of the conventional AH outflow system visible on gonioscopy, authors of the current study use the terms “geometric ICA” and “ICA” interchangeably to describe the angle formed by the plane of the iris root and inner corneoscleral limbus throughout this manuscript.</p></sec><sec id="vop70184-sec-0011"><label>2.4</label><title>Statistical Analysis</title><p>A statistician was consulted (XZ) to calculate sample size based on a previous study evaluating the effect of pharmacologically induced mydriasis on CC parameters in normal canines [<xref rid="vop70184-bib-0005" ref-type="bibr">5</xref>]. Sample size was estimated using a single‐factor repeated measures design, and a sample of 15 subjects, measured at 3 time points, achieved 81% power to detect differences among the means using a Geisser–Greenhouse Corrected F Test at a 0.05 significance level. The standard deviation across subjects at the same time point was assumed to be 0.15. Anticipating a 20% exclusion rate, a minimum of 20 subjects were enrolled to obtain a final sample size of at least 15 subjects.</p><p>All variables were tested for normality using the Shapiro–Wilk test. Because of the validity of the normality, the mean and SD were reported. Intraclass coefficient (ICC) was used to evaluate the agreement between two raters using SPSS (IBM Corp. Released 2021. IBM SPSS Statistics for Windows, Version 28.0. Armonk, NY). The effect of light condition (bright, dark, dim), laterality of eye (OD and OS), and location of the measurement (either dorsal or temporal) and their interactions were analyzed for the image data using a three‐way repeated measures ANOVA in the measurements (CCW, CCL, ICA, and mid‐CCW) with dog as a random blocking factor and its interactions with the within‐subject factors (dog, dog × light condition, dog × eye (OD/OS), dog × location, dog × light condition × eye, dog × light condition × location, and dog × eye × location) [<xref rid="vop70184-bib-0028" ref-type="bibr">28</xref>]. A two‐way repeated measures ANOVA was performed on the data to test the light condition (bright, dark, dim), laterality of eye (OD and OS) for pupil measurement and their interaction. Least square means were computed and separated with Fisher's least significant difference (LSD) correction method. A two‐way repeated measures ANOVA was performed to evaluate the effects of ophthalmic examination findings (normal vs. iris nevus, and normal vs. iris atrophy) and light condition on the outcome. A two‐sample <italic toggle="yes">t</italic>‐test was then performed to find the significant differences for dogs with iris atrophy under each light condition. A Shapiro–Wilk W and QQ normality plots were used to evaluate the normality of ANOVA residuals. A Levene's test is used to assess the equality of variances for the residuals. All statistical assumptions regarding normality and equality of variances were met. SAS, version 9.4, release TS1M8, was used for the ANOVA analyses (SAS Institute Inc., Cary, NC, USA.). The reference intervals under dim light conditions were computed using parametric reference limits methods (based on normal distribution) (MedCalc Statistical Software version 23.3.7, MedCalc Software Ltd., Ostend, Belgium; <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.medcalc.org" ext-link-type="uri">https://www.medcalc.org</ext-link>; 2025).</p></sec></sec><sec sec-type="results" id="vop70184-sec-0012"><label>3</label><title>Results</title><sec id="vop70184-sec-0013"><label>3.1</label><title>Ophthalmic Examination</title><p>The following abnormalities were identified on examination: bilateral mild conjunctival hyperemia (12 dogs), unilateral or bilateral distichiasis (3 dogs), bilateral mild iris atrophy (mild scalloping of the pupil margin without thinning of the iris stroma; 2 dogs), unilateral iris nevus (focal flat hyperpigmented region in the iris; 2 dogs), unilateral iris‐iris persistent pupillary membrane (1 dog), and unilateral focal narrowing of the ICA (7–8 o'clock; 1 dog). Aside from the single eye with focal narrowing of the ICA, gonioscopy was normal in all eyes.</p><p>There were no significant differences in pupil diameter between eyes with and without an iris nevus under dark, dim, and bright light conditions; eyes with an iris nevus were therefore included in further statistical analysis. There were no significant differences in pupil diameter between eyes with and without iris atrophy under bright and dim light conditions; however, a significant difference was observed under dark conditions in which eyes with iris atrophy had a smaller pupil diameter compared to eyes without iris atrophy (with iris atrophy: 11.25 ± 0.77 mm; without iris atrophy: 13.08 ± 0.95 mm; <italic toggle="yes">p</italic> = 0.0171). In other words, eyes with mild iris atrophy dilated slightly less in dark conditions but constricted the same as other eyes in bright and dim conditions. While a statistically significant difference in pupil diameter was found under dark conditions, the difference was considered clinically insignificant and deemed unlikely to interfere with results of the study. Eyes with mild iris atrophy were therefore included in further statistical analysis.</p></sec><sec id="vop70184-sec-0014"><label>3.2</label><title>Pupil Diameter Measurements</title><p>Increasing light intensity resulted in a significant decrease in pupil diameter (dark: 12.73 ± 1.26 mm; dim: 8.96 ± 1.75 mm; bright: 2.62 ± 0.5 mm; <italic toggle="yes">p</italic> &lt; 0.0001) (Figure <xref rid="vop70184-fig-0002" ref-type="fig">2</xref>). Under dim and bright light conditions, there was a statistically significant (<italic toggle="yes">p</italic> = 0.0131), but clinically insignificant, difference in pupil diameter between right and left eyes (dim: 8.77 ± 1.83 mm OD, 9.16 ± 1.69 mm OS, <italic toggle="yes">p</italic> = 0.0492; bright: 2.42 ± 0.46 mm OD, 2.81 ± 0.46 mm OS, <italic toggle="yes">p</italic> = 0.0454).</p><fig position="float" fig-type="FIGURE" id="vop70184-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Infrared photographs (a, b) and digital color photograph (c) of the right eye under dark, dim, and bright light conditions, respectively, following 5 min of adaptation in each condition. The photo's brightness and contrast in (c) were adjusted in Word formatting to better visualize the pupil. A Schirmer tear strip was placed just ventral to and in contact with the inferior eyelid to allow for measurement of the maximal horizontal pupil diameter. Increasing light intensity resulted in a significant decrease in pupil diameter.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VOP-29-0-g001.webp"/></fig></sec><sec id="vop70184-sec-0015"><label>3.3</label><title>Ultrasound Biomicroscopy Measurements</title><p>Intraclass coefficient confirmed good agreement between raters for width of CC entrance, width of mid‐CC, and CC length (0.822, 0.876, and 0.765, respectively), and excellent agreement between raters for ICA (0.993).</p><p>Increasing light intensity resulted in a significant decrease in the ICA (dark: 47.27°; dim: 40.48°; bright: 26.72°; <italic toggle="yes">p</italic> = 0.0001), a marginal increase in width of CC entrance (dark: 0.25 ± 0.04 mm; dim: 0.27 ± 0.06 mm; bright: 0.28 ± 0.08 mm; <italic toggle="yes">p</italic> = 0.0548), with no effect on the width of mid‐CC or length of CC (Figure <xref rid="vop70184-fig-0003" ref-type="fig">3</xref>). Regardless of light intensity or laterality of eye, ICA and width of CC entrance were significantly greater dorsally (ICA: 39.82° ± 12.67° dorsal vs. 36.5° ± 12.8° temporal; CC entrance: 0.28 ± 0.07 mm dorsal vs. 0.26 ± 0.06 mm temporal; <italic toggle="yes">p</italic> = 0.0003 each respectively) and CC length was significantly greater temporally (2.36 ± 0.28 mm temporal vs. 2.2 ± 0.27 mm dorsal; <italic toggle="yes">p</italic> = 0.0028) (Figure <xref rid="vop70184-fig-0004" ref-type="fig">4</xref>).</p><fig position="float" fig-type="FIGURE" id="vop70184-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Ultrasound biomicroscopy of the dorsal quadrant under dark (a), dim (b), and bright (c) light conditions. Increasing light intensity resulted in a significant decrease in the ICA (blue) with no effect on the width of CC entrance, width of mid‐CC, or length of CC. Subjectively, dim light conditions provided the greatest image quality to allow for accurate assessment and measurement of CC parameters.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VOP-29-0-g003.webp"/></fig><fig position="float" fig-type="FIGURE" id="vop70184-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Differences in ICA and CC parameters by quadrant. Regardless of light intensity or laterality of eye, geometric ICA and width of CC entrance were significantly greater dorsally (ICA: 39.82° ± 12.67° dorsal vs. 36.5° ± 12.8° temporal; CC entrance: 0.28 ± 0.07 mm dorsal vs. 0.26 ± 0.06 mm temporal; <italic toggle="yes">p</italic> = 0.0003 respectively) and CC length was significantly greater temporally (2.36 ± 0.28 mm temporal vs. 2.2 ± 0.27 mm dorsal; <italic toggle="yes">p</italic> = 0.0028). Graphs display box plots with individual data points (black dots).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="VOP-29-0-g002.webp"/></fig><p>Subjectively, dim light conditions provided the greatest image quality to allow for accurate assessment and measurement of CC parameters (Figure <xref rid="vop70184-fig-0003" ref-type="fig">3</xref>). Under bright conditions, pupil constriction and resultant narrowing of the ICA may make it more difficult to identify the corneoscleral internal limbus and accurately measure width of CC entrance. Furthermore, pupil constriction under bright light conditions was so extreme that the pupil margin was no longer visualized on the selected image, and iris architecture became less defined as the pupil margin was approached. Meanwhile, pupil dilation resulted in prominent curvature of the anterior iris surface. These changes to iris morphology made ICA measurement more difficult to obtain under bright and dark light conditions, respectively. Based on these findings, objective reference intervals for each parameter under dim light conditions are summarized in Table <xref rid="vop70184-tbl-0001" ref-type="table">1</xref>.</p><table-wrap position="float" id="vop70184-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Mean value and proposed reference intervals of ICA and CC parameters under dim light conditions. Reference intervals were computed using parametric reference limits methods (based on normal distribution) with MedCalc Statistical Software version 23.3.7 (MedCalc Software Ltd., Ostend, Belgium; <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.medcalc.org" ext-link-type="uri">https://www.medcalc.org</ext-link>; 2025).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">Quadrant</th><th align="center" valign="bottom" rowspan="1" colspan="1">Mean</th><th align="center" valign="bottom" rowspan="1" colspan="1">Reference Interval</th></tr></thead><tbody valign="top"><tr><td align="left" rowspan="2" valign="top" colspan="1">ICA</td><td align="center" valign="top" rowspan="1" colspan="1">dorsal</td><td align="center" valign="top" rowspan="1" colspan="1">42.23°</td><td align="center" valign="top" rowspan="1" colspan="1">24.61°‐59.84°</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">temporal</td><td align="center" valign="top" rowspan="1" colspan="1">38.74°</td><td align="center" valign="top" rowspan="1" colspan="1">18.76°‐58.71°</td></tr><tr><td align="left" rowspan="2" valign="top" colspan="1">CC entrance</td><td align="center" valign="top" rowspan="1" colspan="1">dorsal</td><td align="center" valign="top" rowspan="1" colspan="1">0.28 mm</td><td align="center" valign="top" rowspan="1" colspan="1">0.15 mm‐0.40 mm</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">temporal</td><td align="center" valign="top" rowspan="1" colspan="1">0.26 mm</td><td align="center" valign="top" rowspan="1" colspan="1">0.17 mm‐0.36 mm</td></tr><tr><td align="left" rowspan="2" valign="top" colspan="1">Mid‐CC</td><td align="center" valign="top" rowspan="1" colspan="1">dorsal</td><td align="center" valign="top" rowspan="1" colspan="1">0.26 mm</td><td align="center" valign="top" rowspan="1" colspan="1">0.18 mm‐0.34 mm</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">temporal</td><td align="center" valign="top" rowspan="1" colspan="1">0.26 mm</td><td align="center" valign="top" rowspan="1" colspan="1">0.20 mm‐0.33 mm</td></tr><tr><td align="left" rowspan="2" valign="top" colspan="1">CC length</td><td align="center" valign="top" rowspan="1" colspan="1">dorsal</td><td align="center" valign="top" rowspan="1" colspan="1">2.15 mm</td><td align="center" valign="top" rowspan="1" colspan="1">1.60 mm‐2.69 mm</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">temporal</td><td align="center" valign="top" rowspan="1" colspan="1">2.34 mm</td><td align="center" valign="top" rowspan="1" colspan="1">1.86 mm‐2.82 mm</td></tr></tbody></table></table-wrap></sec></sec><sec sec-type="discussion" id="vop70184-sec-0016"><label>4</label><title>Discussion</title><p>The results of this study identified that varying light intensity had a statistically significant impact on the ICA, with increasing light intensity resulting in a statistically significant decrease in ICA. This is consistent with previous studies which revealed an increase in ICA following pharmacologically‐induced mydriasis and a decrease in ICA following pharmacologically‐induced miosis in dogs [<xref rid="vop70184-bib-0005" ref-type="bibr">5</xref>, <xref rid="vop70184-bib-0006" ref-type="bibr">6</xref>] and humans [<xref rid="vop70184-bib-0020" ref-type="bibr">20</xref>]. Additionally, these studies revealed that pharmacologically‐induced mydriasis also resulted in a decrease in CC entrance width while miosis induced a decrease in CC entrance width and an increase in mid‐CC width. While increasing light intensity resulted in a marginal increase in CC entrance width in the present study, the CC remained statistically unchanged in different light settings, and thus with different pupil measurements.</p><p>There are several explanations for the differences in CC parameters seen between this study and those of the previously referenced studies. In the study by Dulaurent et al. [<xref rid="vop70184-bib-0005" ref-type="bibr">5</xref>]., mydriasis was induced by application of topical tropicamide. It is possible that tropicamide causes more complete mydriasis and subsequent narrowing of the CC entrance width than dark conditions alone. Following that reasoning, one may expect similar outcomes following application of topical atropine. Since atropine has greater cycloplegic effects than tropicamide [<xref rid="vop70184-bib-0029" ref-type="bibr">29</xref>], it is theoretically possible that pharmacologically induced mydriasis with atropine may lead to greater peripheral movement of a relaxed ciliary body, narrowing of the trabecular meshwork, and a decrease in mid‐CC width not seen with tropicamide or dark conditions alone [<xref rid="vop70184-bib-0004" ref-type="bibr">4</xref>, <xref rid="vop70184-bib-0030" ref-type="bibr">30</xref>]. In agreement with this theory, it has been previously reported that pre‐phacoemulsification atropine use and a decreased zonular tension from decreased lens volume was likely the underlying cause of a decrease in the mid‐CC [<xref rid="vop70184-bib-0004" ref-type="bibr">4</xref>, <xref rid="vop70184-bib-0030" ref-type="bibr">30</xref>]. Pharmacologic changes to pupil size and ciliary body position appear to have a greater impact on CC measurements than light intensity alone, implying that pharmacologic dilation may have a greater clinical significance than changes in light intensity.</p><p>In the study by Park et al. [<xref rid="vop70184-bib-0006" ref-type="bibr">6</xref>]., miosis was induced by application of topical latanoprost. The authors found a significant reduction in ciliary body thickness 2 h following instillation compared to baseline. Both humans and dogs have prostaglandin receptors in the ciliary body, and relaxation of the ciliary body can be induced following application of topical prostaglandin analogs, such as latanoprost [<xref rid="vop70184-bib-0031" ref-type="bibr">31</xref>]. It is therefore possible that pharmacologically‐induced miosis, compared to light‐induced miosis, may lead to greater centripetal movement of a relaxed ciliary body and an increase in mid‐CC width. While both atropine and prostaglandins can lead to ciliary body relaxation, they have different effects on the mid‐CC width likely due to their opposite effects on the iris, where mydriasis narrows the mid‐CC and miosis widens the mid‐CC. Furthermore, while ciliary body thickness was not evaluated in the current study, it can be speculated that miosis induced by bright light conditions in the dog would not induce the same changes to ciliary body relaxation or thickness as latanoprost and would therefore explain the lack of significant changes seen in mid‐CC width in the current study. Previous human studies evaluating light intensity effects on the ICA and CC also did not measure ciliary body thickness [<xref rid="vop70184-bib-0021" ref-type="bibr">21</xref>, <xref rid="vop70184-bib-0022" ref-type="bibr">22</xref>, <xref rid="vop70184-bib-0023" ref-type="bibr">23</xref>, <xref rid="vop70184-bib-0024" ref-type="bibr">24</xref>, <xref rid="vop70184-bib-0025" ref-type="bibr">25</xref>, <xref rid="vop70184-bib-0026" ref-type="bibr">26</xref>, <xref rid="vop70184-bib-0027" ref-type="bibr">27</xref>].</p><p>An unexpected finding in the present study was that ICA and CC measurements varied by quadrant. Regardless of light intensity or laterality of eye, ICA and width of CC entrance were significantly greater dorsally: ICA 39.82° dorsal vs. 36.5° temporal; CC entrance 0.28 mm dorsal vs. 0.26 mm temporal (<italic toggle="yes">p</italic> = 0.0003) each respectively. Additionally, CC length was significantly greater temporally: 2.36 mm temporal vs. 2.2 mm dorsal (<italic toggle="yes">p</italic> = 0.0028) (Figure <xref rid="vop70184-fig-0004" ref-type="fig">4</xref>). One possible explanation for this finding could be technique of the observer. While UBM is not technically challenging, even minor alterations in positioning of the probe over the limbus can result in changes to the appearance of the CC. Additionally, UBM requires contact with the globe which may alter CC morphology and cause erroneous differences between quadrants. For example, when positioning the probe over the dorsal quadrant, the observer can more easily stabilize their hand on the patient's muzzle to avoid excessive pressure on the limbus. On the contrary, the temporal quadrant may be particularly susceptible to improper positioning of the probe as the observer may have more difficulty stabilizing their hand resulting in inadvertent excessive pressure on the limbus and subsequent alteration in CC morphology. These technical explanations are considered less likely as only high‐quality images that accurately depicted the CC were used for measurements, and all measurements were obtained by 2 raters with excellent to good inter‐observer agreement. Furthermore, while the statistical differences between the quadrants were consistent in all light settings, the numerical differences between the dorsal and temporal quadrants are small and thus unlikely to be clinically relevant.</p><p>Another explanation for the variable ICA and CC measurements is the presence of true anatomic differences between quadrants. In human studies utilizing UBM, no differences were found between quadrants of the same globe for various CC measurements [<xref rid="vop70184-bib-0032" ref-type="bibr">32</xref>]. On the contrary, a study evaluating the feasibility of performing UBM in healthy adult horses identified anatomic differences between quadrants of the same globe. The authors found that the nasal and temporal ICA differed slightly from the superior and inferior ICA resulting from further axial extension of the sclera, due to the oval shape of the horse's globe and cornea [<xref rid="vop70184-bib-0033" ref-type="bibr">33</xref>]. Nonetheless, the shape of the dog's globe is less ovoid than that of the horse, but not as symmetrical in all quadrants as a human eye, so the difference would be expected to lie somewhere in between. Due to globe positioning and interference from the orbital rim, the authors of the current study were unable to measure CC parameters ventrally and nasally in non‐sedated patients. Future studies can consider measurement of each quadrant in sedated patients to determine if this difference between quadrants is repeatable; however, the effect of pharmacologically altered pupil diameter secondary to sedation may confound results.</p><p>Subjectively, dim light conditions provided the greatest image quality to allow for accurate assessment and measurement of CC parameters. The authors therefore recommend performing UBM of the CC in dim light conditions as this is most applicable to clinical settings; see Table <xref rid="vop70184-tbl-0001" ref-type="table">1</xref> for proposed reference intervals. If UBM is performed in bright light conditions, the ICA decreases significantly (dark: 47.27°; bright: 26.72°). While no other significant changes were identified, narrowing of the ICA, in a bright light setting, may make it more difficult to identify the corneoscleral internal limbus and subsequently measure the width of CC entrance. Performing the ultrasound under bright light conditions may impede clinicians' ability to accurately assess an individual dog's risk for developing glaucoma. At this time, however, the authors are not aware of any studies that have clearly defined which UBM measurements in the ICA or CC are most relevant for predicting glaucoma risk. Furthermore, the measurement of interest may vary among breeds, particularly depending on whether a breed is more predisposed to narrowing or closure of the ICA versus the CC.</p><p>This study has several limitations. Firstly, this population of clinically normal purpose‐bred Beagle dogs is not representative of each clinical scenario for which UBM is performed. Therefore, results obtained in this study do not show a high clinical significance at this time. Instead, the study's results do shed light on the dynamics of the ICA and CC in different light conditions, further providing foundational understanding of the complexities of these structures. The results also provide a foundation to evaluate dogs with clinical abnormalities. Future studies should evaluate the impact of light intensity on CC parameters in canine populations with variable ocular conditions, such as advanced cataracts, primary open angle glaucoma, and primary angle closure glaucoma. Several studies in humans have evaluated the effect of light intensity on ICA morphology in patients with different forms of primary glaucoma and angle narrowing. The use of UBM demonstrated that humans with pre‐existing narrow angles experienced variable narrowing to complete angle closure in dark conditions compared to bright light conditions [<xref rid="vop70184-bib-0021" ref-type="bibr">21</xref>, <xref rid="vop70184-bib-0022" ref-type="bibr">22</xref>, <xref rid="vop70184-bib-0023" ref-type="bibr">23</xref>, <xref rid="vop70184-bib-0024" ref-type="bibr">24</xref>, <xref rid="vop70184-bib-0025" ref-type="bibr">25</xref>, <xref rid="vop70184-bib-0026" ref-type="bibr">26</xref>, <xref rid="vop70184-bib-0027" ref-type="bibr">27</xref>]. These findings highlight the effect of light intensity on angle morphology in humans predisposed to glaucoma, which may enhance the ability to appropriately diagnose and treat glaucoma risk in the clinical setting. The same may be true for canine patients where UBM could be evaluated in future studies to assess risk for glaucoma development.</p><p>Secondly, dogs of variable size or skull conformation may have inherent differences in CC parameters; however, there is no evidence yet in the literature to support this to date. Therefore, the reference ranges provided in this study should ideally be applied to dogs of similar size or skull conformation as Beagles until further studies evaluate CC parameters in dogs of various breeds.</p><p>Furthermore, it is well known that accommodation alters the morphology of various structures within the anterior segment [<xref rid="vop70184-bib-0034" ref-type="bibr">34</xref>]. Studies in the human literature evaluating the effect of light intensity on ICA morphology minimize accommodative changes by maintaining subjects in the supine position and having them fixate the contralateral eye on a target on the ceiling during imaging [<xref rid="vop70184-bib-0027" ref-type="bibr">27</xref>]. This is not feasible in veterinary patients; however, controlling for patient positioning and light intensity, allowing subjects to acclimate to the change in light intensity before data collection, and implementing trazodone as needed to minimize anxiety standardized data collection in hopes of reducing the impact of accommodation on CC morphology. Additionally, the accommodative ability of the dog's eye is significantly lower than that of a human eye [<xref rid="vop70184-bib-0034" ref-type="bibr">34</xref>]; thus, any accommodation likely had less of an impact on the morphology than is seen in humans.</p><p>Interestingly, trazodone has been shown to result in statistically significant, albeit minimal, pupillary constriction in humans and horses, with a mean decrease in pupil diameter of &lt; 1 mm in humans and 1.19 mm in horses [<xref rid="vop70184-bib-0035" ref-type="bibr">35</xref>, <xref rid="vop70184-bib-0036" ref-type="bibr">36</xref>]. While trazodone may influence pupil size, accommodation, or ciliary body tone which may potentially interact with light‐induced changes, the effect of trazodone on pupil diameter has not yet been evaluated in dogs. The authors suspect severe miosis seen under bright light conditions was primarily the result of intense illumination achieved using an overhead procedure light, which provides much greater illumination compared to typical ambient light. Additionally, dogs achieved excellent mydriasis in dark conditions. Therefore, while the effect of trazodone on pupil diameter cannot be definitively ruled out, trazodone was considered unlikely to have a clinically significant impact on pupil diameter in the current study.</p><p>Lastly, compared with other cross‐sectional imaging techniques, such as optical coherence tomography (OCT), UBM requires contact with the globe which may impact CC morphology. While not interchangeable for all parameters, UBM and OCT were found to have good agreement when measuring the ICA. Additionally, the same study found that UBM had excellent intra‐observer reproducibility and good inter‐observer reproducibility [<xref rid="vop70184-bib-0037" ref-type="bibr">37</xref>]. Likewise, in the current study, all imaging was performed by the same ophthalmology resident (KC) under the direct supervision of a single ophthalmologist (BF) and all parameters were measured by both observers (KC and BF) with excellent to good inter‐observer agreement, which allowed for standardized data collection. Thus, although OCT is another imaging modality that could be used, it is not as easily accessible as UBM and UBM still appears to be very reliable.</p></sec><sec sec-type="conclusions" id="vop70184-sec-0017"><label>5</label><title>Conclusion</title><p>Increasing light intensity resulted in a significant decrease in the ICA with no effect on the width of CC entrance, width of mid‐CC, or length of CC in normal purpose‐bred Beagles. Regardless of light intensity or laterality of eye, ICA and width of CC entrance were significantly greater dorsally, and CC length was significantly greater temporally. The authors recommend performing UBM of the CC in dim light conditions as this is most applicable to clinical settings and subjectively provided the best quality images.</p></sec><sec id="vop70184-sec-0025"><title>Author Contributions</title><p>
+<bold>Braidee C. Foote:</bold> conceptualization, investigation, funding acquisition, methodology, formal analysis, supervision, data curation, writing – review and editing, project administration. <bold>Kelsey E. Cornman:</bold> conceptualization, investigation, funding acquisition, writing – original draft, methodology, data curation, formal analysis, visualization. <bold>Diane Van Horn Hendrix:</bold> conceptualization, funding acquisition, writing – review and editing, supervision, methodology. <bold>Xiaojuan Zhu:</bold> software, formal analysis.</p></sec><sec id="vop70184-sec-0019"><title>Funding</title><p>This work was supported by the University of Tennessee College of Veterinary Medicine Companion Animal Fund, #R181701045.</p></sec><sec sec-type="COI-statement" id="vop70184-sec-0020"><title>Disclosure</title><p>The authors have not used AI to generate any part of the manuscript.</p></sec><sec id="vop70184-sec-0021"><title>Ethics Statement</title><p>This study complies with the ARVO Statement for Use of Animals in Ophthalmic and Vision Research and was approved by the University of Tennessee College of Veterinary Medicine Institutional Animal Care and Use Committee (Protocol Number 3049–0624).</p></sec><sec sec-type="COI-statement" id="vop70184-sec-0022"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="vop70184-sec-0018"><title>Acknowledgments</title><p>Funding was provided by the University of Tennessee College of Veterinary Medicine Companion Animal Fund.</p></ack><sec sec-type="data-availability" id="vop70184-sec-0024"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list content-type="cited-references" id="vop70184-bibl-0001"><title>References</title><ref id="vop70184-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vop70184-cit-0001">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Pizzirani</surname>
+</string-name> and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Gong</surname>
+</string-name>, “<article-title>Functional Anatomy of the Outflow Facilities</article-title>,” <source>Veterinary Clinics of North America: Small Animal Practice</source>
+<volume>45</volume>, no. <issue>6</issue> (<year>2015</year>): <fpage>1101</fpage>–<lpage>1126</lpage>, <pub-id pub-id-type="doi">10.1016/j.cvsm.2015.06.005</pub-id>.<pub-id pub-id-type="pmcid">PMC4787989</pub-id><pub-id pub-id-type="pmid">26337760</pub-id></mixed-citation></ref><ref id="vop70184-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vop70184-cit-0002">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hasegawa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kawata</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ota</surname>
+</string-name>, “<article-title>Ultrasound Biomicroscopic Findings of the Iridocorneal Angle in Live Healthy and Glaucomatous Dogs</article-title>,” <source>Journal of Veterinary Medical Science</source>
+<volume>77</volume>, no. <issue>12</issue> (<year>2015</year>): <fpage>1625</fpage>–<lpage>1631</lpage>, <pub-id pub-id-type="doi">10.1292/jvms.15-0311</pub-id>.<pub-id pub-id-type="pmcid">PMC4710719</pub-id><pub-id pub-id-type="pmid">26212256</pub-id></mixed-citation></ref><ref id="vop70184-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vop70184-cit-0003">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Park</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lim</surname>
+</string-name>, et al., “<article-title>Effects of Prostaglandin‐Mediated and Cholinergic‐Mediated Miosis on Morphology of the Ciliary Cleft Region in Dogs</article-title>,” <source>American Journal of Veterinary Research</source>
+<volume>79</volume>, no. <issue>9</issue> (<year>2018</year>): <fpage>980</fpage>–<lpage>985</lpage>, <pub-id pub-id-type="doi">10.2460/ajvr.79.9.980</pub-id>.<pub-id pub-id-type="pmid">30153051</pub-id></mixed-citation></ref><ref id="vop70184-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vop70184-cit-0004">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. S.</given-names>
+<surname>Goh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kim</surname>
+</string-name>, et al., “<article-title>Evaluation of Ciliary Cleft Changes After Phacoemulsification Using Ultrasound Biomicroscopy in Dogs With Cataracts</article-title>,” <source>Frontiers in Veterinary Science</source>
+<volume>10</volume> (<year>2023</year>): <fpage>1</fpage>–<lpage>10</lpage>, <pub-id pub-id-type="doi">10.3389/fvets.2023.1247127</pub-id>.<pub-id pub-id-type="pmcid">PMC10684783</pub-id><pub-id pub-id-type="pmid">38033645</pub-id></mixed-citation></ref><ref id="vop70184-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vop70184-cit-0005">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Dulaurent</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Goulle</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Dulaurent</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Mentek</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. L.</given-names>
+<surname>Peiffer</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. F.</given-names>
+<surname>Isard</surname>
+</string-name>, “<article-title>Effect of Mydriasis Induced by Topical Instillations of 0.5% Tropicamide on the Anterior Segment in Normotensive Dogs Using Ultrasound Biomicroscopy</article-title>,” <source>Veterinary Ophthalmology</source>
+<volume>15</volume>, no. <issue>s1</issue> (<year>2012</year>): <fpage>8</fpage>–<lpage>13</lpage>, <pub-id pub-id-type="doi">10.1111/j.1463-5224.2011.00898.x</pub-id>.<pub-id pub-id-type="pmid">22050918</pub-id></mixed-citation></ref><ref id="vop70184-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vop70184-cit-0006">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Park</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Lee</surname>
+</string-name>, et al., “<article-title>Ultrasound Biomicroscopic Study of the Effects of Topical Latanoprost on the Anterior Segment and Ciliary Body Thickness in Dogs</article-title>,” <source>Veterinary Ophthalmology</source>
+<volume>19</volume>, no. <issue>6</issue> (<year>2016</year>): <fpage>498</fpage>–<lpage>503</lpage>, <pub-id pub-id-type="doi">10.1111/vop.12339</pub-id>.<pub-id pub-id-type="pmid">26709198</pub-id></mixed-citation></ref><ref id="vop70184-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vop70184-cit-0007">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Her</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Jung</surname>
+</string-name>, et al., “<article-title>Ultrasound Biomicroscopic Study of the Effects of 1% Tropicamide on the Anterior Segment and Ciliary Body in Cats</article-title>,” <source>Veterinary Ophthalmology. Published Online</source>
+<volume>29</volume> (<year>2025</year>): <elocation-id>e70083</elocation-id>, <pub-id pub-id-type="doi">10.1111/vop.70083</pub-id>.<pub-id pub-id-type="pmid">41047838</pub-id></mixed-citation></ref><ref id="vop70184-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vop70184-cit-0008">
+<string-name name-style="western">
+<given-names>M. D.</given-names>
+<surname>Rose</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Mattoon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Gemensky‐Metzler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. A.</given-names>
+<surname>Wilkie</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Rajala‐Schultz</surname>
+</string-name>, “<article-title>Ultrasound Biomicroscopy of the Iridocorneal Angle of the Eye Before and After Phacoemulsification and Intraocular Lens Implantation in Dogs</article-title>,” <source>American Journal of Veterinary Research</source>
+<volume>6</volume>, no. <issue>2</issue> (<year>2008</year>): <fpage>279</fpage>–<lpage>288</lpage>, <pub-id pub-id-type="doi">10.2460/ajvr.69.2.279</pub-id>.<pub-id pub-id-type="pmid">18241027</pub-id></mixed-citation></ref><ref id="vop70184-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vop70184-cit-0009">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kwon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Hwang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Jung</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>Park</surname>
+</string-name>, “<article-title>An In‐Depth Review on Utilizing Ultrasound Biomicroscopy for Assessing the Iridocorneal Angle and Ciliary Body in Canines</article-title>,” <source>Frontiers in Veterinary Science</source>
+<volume>12</volume> (<year>2025</year>): <fpage>1</fpage>–<lpage>16</lpage>, <pub-id pub-id-type="doi">10.3389/fvets.2025.1501405</pub-id>.<pub-id pub-id-type="pmcid">PMC11897051</pub-id><pub-id pub-id-type="pmid">40078210</pub-id></mixed-citation></ref><ref id="vop70184-bib-0010"><label>10</label><mixed-citation publication-type="book" id="vop70184-cit-0010">
+<string-name name-style="western">
+<given-names>K. N.</given-names>
+<surname>Gelatt</surname>
+</string-name>, “<part-title>Ophthalmic Examination and Diagnostics Part 3: Diagnostic Ophthalmic Ultrasound</part-title>,” in <source>Veterinary Ophthalmology, 2021</source>, <edition designator="6">6th ed.</edition> (<publisher-name>Blackwell Publishing</publisher-name>, <year>2021</year>), <fpage>745</fpage>.</mixed-citation></ref><ref id="vop70184-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vop70184-cit-0011">
+<string-name name-style="western">
+<given-names>K. H.</given-names>
+<surname>Patel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Javitt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Tielsch</surname>
+</string-name>, et al., “<article-title>Incidence of Acute Angle‐Closure Glaucoma After Pharmacologic Mydriasis</article-title>,” <source>American Journal of Ophthalmology</source>
+<volume>120</volume>, no. <issue>6</issue> (<year>1995</year>): <fpage>709</fpage>–<lpage>717</lpage>, <pub-id pub-id-type="doi">10.1016/S0002-9394(14)72724-2</pub-id>.<pub-id pub-id-type="pmid">8540544</pub-id></mixed-citation></ref><ref id="vop70184-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vop70184-cit-0012">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Lachkar</surname>
+</string-name> and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Bouassida</surname>
+</string-name>, “<article-title>Drug‐Induced Acute Angle Closure Glaucoma</article-title>,” <source>Current Opinion in Ophthalmology</source>
+<volume>18</volume>, no. <issue>2</issue> (<year>2007</year>): <fpage>129</fpage>–<lpage>133</lpage>, <pub-id pub-id-type="doi">10.1097/ICU.0b013e32808738d5</pub-id>.<pub-id pub-id-type="pmid">17301614</pub-id></mixed-citation></ref><ref id="vop70184-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vop70184-cit-0013">
+<string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Yang</surname>
+</string-name> and <string-name name-style="western">
+<given-names>K. Y.</given-names>
+<surname>Lin</surname>
+</string-name>, “<article-title>Drug‐induced acute angle‐closure glaucoma: a review</article-title>,” <source>Journal of Current Glaucoma Practice</source>
+<volume>13</volume>, no. <issue>3</issue> (<year>2019</year>): <fpage>104</fpage>–<lpage>109</lpage>, <pub-id pub-id-type="doi">10.5005/jp-journals-10078-1261</pub-id>.<pub-id pub-id-type="pmcid">PMC7221246</pub-id><pub-id pub-id-type="pmid">32435123</pub-id></mixed-citation></ref><ref id="vop70184-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vop70184-cit-0014">
+<string-name name-style="western">
+<given-names>N. R.</given-names>
+<surname>Taylor</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Zele</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Vingrys</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. G.</given-names>
+<surname>Stanley</surname>
+</string-name>, “<article-title>Variation in Intraocular Pressure Following Application of Tropicamide in Three Different Dog Breeds</article-title>,” <source>Veterinary Ophthalmology</source>
+<volume>10</volume>, no. <issue>s1</issue> (<year>2007</year>): <fpage>8</fpage>–<lpage>11</lpage>, <pub-id pub-id-type="doi">10.1111/j.1463-5224.2007.00485.x</pub-id>.<pub-id pub-id-type="pmid">17973829</pub-id></mixed-citation></ref><ref id="vop70184-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vop70184-cit-0015">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Kovalcuka</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Birgele</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Bandere</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. L.</given-names>
+<surname>Williams</surname>
+</string-name>, “<article-title>Comparison of the Effects of Topical and Systemic Atropine Sulfate on Intraocular Pressure and Pupil Diameter in the Normal Canine Eye</article-title>,” <source>Veterinary Ophthalmology</source>
+<volume>18</volume>, no. <issue>1</issue> (<year>2015</year>): <fpage>43</fpage>–<lpage>49</lpage>, <pub-id pub-id-type="doi">10.1111/vop.12138</pub-id>.<pub-id pub-id-type="pmid">24428364</pub-id></mixed-citation></ref><ref id="vop70184-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vop70184-cit-0016">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Kovalcuka</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ilgazs</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Bandere</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. L.</given-names>
+<surname>Williams</surname>
+</string-name>, “<article-title>Changes in Intraocular Pressure and Horizontal Pupil Diameter During Use of Topical Mydriatics in the Canine Eye</article-title>,” <source>Open Veterinary Journal</source>
+<volume>7</volume>, no. <issue>1</issue> (<year>2017</year>): <fpage>16</fpage>–<lpage>22</lpage>, <pub-id pub-id-type="doi">10.4314/ovj.v7i1.3</pub-id>.<pub-id pub-id-type="pmcid">PMC5301057</pub-id><pub-id pub-id-type="pmid">28210543</pub-id></mixed-citation></ref><ref id="vop70184-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vop70184-cit-0017">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Stadtbäumer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. G.</given-names>
+<surname>Köstlin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. J.</given-names>
+<surname>Zahn</surname>
+</string-name>, “<article-title>Effects of Topical 0.5% Tropicamide on Intraocular Pressure in Normal Cats</article-title>,” <source>Veterinary Ophthalmology</source>
+<volume>5</volume>, no. <issue>2</issue> (<year>2002</year>): <fpage>107</fpage>–<lpage>112</lpage>, <pub-id pub-id-type="doi">10.1046/j.1463-5224.2002.00226.x</pub-id>.<pub-id pub-id-type="pmid">12071868</pub-id></mixed-citation></ref><ref id="vop70184-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="vop70184-cit-0018">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Stadtbäumer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Frommlet</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Nell</surname>
+</string-name>, “<article-title>Effects of Mydriatics on Intraocular Pressure and Pupil Size in the Normal Feline Eye</article-title>,” <source>Veterinary Ophthalmology</source>
+<volume>9</volume>, no. <issue>4</issue> (<year>2006</year>): <fpage>233</fpage>–<lpage>237</lpage>, <pub-id pub-id-type="doi">10.1111/j.1463-5224.2006.00474.x</pub-id>.<pub-id pub-id-type="pmid">16771758</pub-id></mixed-citation></ref><ref id="vop70184-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vop70184-cit-0019">
+<string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Grozdanic</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kecova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. M.</given-names>
+<surname>Harper</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Nilaweera</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. H.</given-names>
+<surname>Kuehn</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. H.</given-names>
+<surname>Kardon</surname>
+</string-name>, “<article-title>Functional and Structural Changes in a Canine Model of Hereditary Primary Angle‐Closure Glaucoma</article-title>,” <source>Investigative Ophthalmology &amp; Visual Science</source>
+<volume>51</volume>, no. <issue>1</issue> (<year>2010</year>): <fpage>255</fpage>–<lpage>263</lpage>, <pub-id pub-id-type="doi">10.1167/iovs.09-4081</pub-id>.<pub-id pub-id-type="pmcid">PMC3258664</pub-id><pub-id pub-id-type="pmid">19661222</pub-id></mixed-citation></ref><ref id="vop70184-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vop70184-cit-0020">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kobayashi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Kobayashi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Kiryu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kondo</surname>
+</string-name>, “<article-title>Pilocarpine Induces an Increase in the Anterior Chamber Angular Width in Eyes With Narrow Angles</article-title>,” <source>British Journal of Ophthalmology</source>
+<volume>83</volume>, no. <issue>5</issue> (<year>1999</year>): <fpage>553</fpage>–<lpage>558</lpage>, <pub-id pub-id-type="doi">10.1136/bjo.83.5.553</pub-id>.<pub-id pub-id-type="pmcid">PMC1723055</pub-id><pub-id pub-id-type="pmid">10216053</pub-id></mixed-citation></ref><ref id="vop70184-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vop70184-cit-0021">
+<string-name name-style="western">
+<given-names>C. J.</given-names>
+<surname>Pavlin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Harasiewicz</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F. S.</given-names>
+<surname>Foster</surname>
+</string-name>, “<article-title>An Ultrasound Biomicroscopic Dark‐Room Provocative Test</article-title>,” <source>Ophthalmic Surgery</source>
+<volume>26</volume>, no. <issue>3</issue> (<year>1995</year>): <fpage>253</fpage>–<lpage>255</lpage>.<pub-id pub-id-type="pmid">7651695</pub-id></mixed-citation></ref><ref id="vop70184-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vop70184-cit-0022">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Sakuma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Sawada</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Yamamoto</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Kitazawa</surname>
+</string-name>, “<article-title>Appositional Angle Closure in Eyes With Narrow Angles: An Ultrasound Biomicroscopic Study</article-title>,” <source>Journal of Glaucoma</source>
+<volume>6</volume>, no. <issue>3</issue> (<year>1997</year>): <fpage>165</fpage>–<lpage>169</lpage>.<pub-id pub-id-type="pmid">9211139</pub-id></mixed-citation></ref><ref id="vop70184-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="vop70184-cit-0023">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ishikawa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Esaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Liebmann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Uji</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Ritch</surname>
+</string-name>, “<article-title>Ultrasound Biomicroscopy Dark Room Provocative Testing: A Quantitative Method for Estimating Anterior Chamber Angle Width</article-title>,” <source>Japanese Journal of Ophthalmology</source>
+<volume>43</volume>, no. <issue>6</issue> (<year>1999</year>): <fpage>526</fpage>–<lpage>534</lpage>, <pub-id pub-id-type="doi">10.1016/s0021-5155(99)00139-2</pub-id>.<pub-id pub-id-type="pmid">10672884</pub-id></mixed-citation></ref><ref id="vop70184-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vop70184-cit-0024">
+<string-name name-style="western">
+<given-names>E. K.</given-names>
+<surname>Woo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. J.</given-names>
+<surname>Pavlin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Slomovic</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Taback</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y. M.</given-names>
+<surname>Buys</surname>
+</string-name>, “<article-title>Ultrasound Biomicroscopic Quantitative Analysis of Light‐Dark Changes Associated With Pupillary Block</article-title>,” <source>American Journal of Ophthalmology</source>
+<volume>127</volume>, no. <issue>1</issue> (<year>1999</year>): <fpage>43</fpage>–<lpage>47</lpage>, <pub-id pub-id-type="doi">10.1016/S0002-9394(98)00283-9</pub-id>.<pub-id pub-id-type="pmid">9932997</pub-id></mixed-citation></ref><ref id="vop70184-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="vop70184-cit-0025">
+<string-name name-style="western">
+<given-names>C. J.</given-names>
+<surname>Pavlin</surname>
+</string-name> and <string-name name-style="western">
+<given-names>F. S.</given-names>
+<surname>Foster</surname>
+</string-name>, “<article-title>Plateau Iris Syndrome: Changes in Angle Opening Associated With Dark, Light, and Pilocarpine Administration</article-title>,” <source>American Journal of Ophthalmology</source>
+<volume>128</volume>, no. <issue>3</issue> (<year>1999</year>): <fpage>288</fpage>–<lpage>291</lpage>, <pub-id pub-id-type="doi">10.1016/S0002-9394(99)00149-X</pub-id>.<pub-id pub-id-type="pmid">10511021</pub-id></mixed-citation></ref><ref id="vop70184-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="vop70184-cit-0026">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Gazzard</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. S.</given-names>
+<surname>Friedman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. G.</given-names>
+<surname>Devereux</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Chew</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. K. L.</given-names>
+<surname>Seah</surname>
+</string-name>, “<article-title>A Prospective Ultrasound Biomicroscopy Evaluation of Changes in Anterior Segment Morphology After Laser Iridotomy in Asian Eyes</article-title>,” <source>Ophthalmology</source>
+<volume>110</volume>, no. <issue>3</issue> (<year>2003</year>): <fpage>630</fpage>–<lpage>638</lpage>, <pub-id pub-id-type="doi">10.1016/S0161-6420(02)01893-6</pub-id>.<pub-id pub-id-type="pmid">12623834</pub-id></mixed-citation></ref><ref id="vop70184-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="vop70184-cit-0027">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Barkana</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Dorairaj</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Gerber</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Liebmann</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Ritch</surname>
+</string-name>, “<article-title>Agreement Between Gonioscopy and Ultrasound Biomicroscopy in Detecting Iridotrabecular Apposition</article-title>,” <source>Archives of Ophthalmology</source>
+<volume>125</volume>, no. <issue>10</issue> (<year>2007</year>): <fpage>1331</fpage>–<lpage>1335</lpage>, <pub-id pub-id-type="doi">10.1001/archopht.125.10.1331</pub-id>.<pub-id pub-id-type="pmid">17923539</pub-id></mixed-citation></ref><ref id="vop70184-bib-0028"><label>28</label><mixed-citation publication-type="book" id="vop70184-cit-0028">
+<string-name name-style="western">
+<given-names>E. B.</given-names>
+<surname>Moser</surname>
+</string-name>, “<part-title>Repeated Measures Modeling With PROC MIXED</part-title>,” in <source>Proceedings of the 29th SAS Users Group International Conference, 2004</source> (<publisher-name>SAS Institute</publisher-name>, <year>2004</year>), <fpage>9</fpage>–<lpage>12</lpage>.</mixed-citation></ref><ref id="vop70184-bib-0029"><label>29</label><mixed-citation publication-type="book" id="vop70184-cit-0029">
+<string-name name-style="western">
+<given-names>K. N.</given-names>
+<surname>Gelatt</surname>
+</string-name>, “<part-title>Clinical Pharmacology and Therapeutics Part 4: Mydriatics/Cycloplegics, Anesthetics, and Tear Substitutes and Stimulators</part-title>,” in <source>Veterinary Ophthalmology, 2021</source>, <edition designator="6">6th ed.</edition> (<publisher-name>Blackwell Publishing</publisher-name>, <year>2021</year>), <fpage>436</fpage>.</mixed-citation></ref><ref id="vop70184-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="vop70184-cit-0030">
+<string-name name-style="western">
+<given-names>P. E.</given-names>
+<surname>Miller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>Stanz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. R.</given-names>
+<surname>Dubielzig</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. J.</given-names>
+<surname>Murphy</surname>
+</string-name>, “<article-title>Mechanisms of Acute Intraocular Pressure Increases After Phacoemulsification Lens Extraction in Dogs</article-title>,” <source>American Journal of Veterinary Research</source>
+<volume>58</volume>, no. <issue>10</issue> (<year>1997</year>): <fpage>1159</fpage>–<lpage>1165</lpage>, <pub-id pub-id-type="doi">10.2460/ajvr.1997.58.10.1159</pub-id>.<pub-id pub-id-type="pmid">9328671</pub-id></mixed-citation></ref><ref id="vop70184-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="vop70184-cit-0031">
+<string-name name-style="western">
+<given-names>H. K.</given-names>
+<surname>Mishima</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Shoge</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Takamatsu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Kiuchi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Tanaka</surname>
+</string-name>, “<article-title>Ultrasound Biomicroscopic Study of Ciliary Body Thickness After Topical Application of Pharmacologic Agents</article-title>,” <source>American Journal of Ophthalmology</source>
+<volume>121</volume>, no. <issue>3</issue> (<year>1996</year>): <fpage>319</fpage>–<lpage>321</lpage>, <pub-id pub-id-type="doi">10.1016/S0002-9394(14)70282-X</pub-id>.<pub-id pub-id-type="pmid">8597277</pub-id></mixed-citation></ref><ref id="vop70184-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="vop70184-cit-0032">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Yoo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. H.</given-names>
+<surname>Oh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. Y.</given-names>
+<surname>Kim</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H. R.</given-names>
+<surname>Jung</surname>
+</string-name>, “<article-title>Peripheral Anterior Synechiae and Ultrasound Biomicroscopic Parameters in Angle‐Closure Glaucoma Suspects</article-title>,” <source>Korean Journal of Ophthalmology</source>
+<volume>21</volume>, no. <issue>2</issue> (<year>2007</year>): <fpage>106</fpage>–<lpage>110</lpage>, <pub-id pub-id-type="doi">10.3341/kjo.2007.21.2.106</pub-id>.<pub-id pub-id-type="pmcid">PMC2629701</pub-id><pub-id pub-id-type="pmid">17592242</pub-id></mixed-citation></ref><ref id="vop70184-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="vop70184-cit-0033">
+<string-name name-style="western">
+<given-names>K. E.</given-names>
+<surname>Knickelbein</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. E.</given-names>
+<surname>Lassaline</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kim</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Thomasy</surname>
+</string-name>, “<article-title>Ultrasound Biomicroscopy of the Equine Iridocorneal Angle</article-title>,” <source>Equine Veterinary Journal</source>
+<volume>54</volume>, no. <issue>6</issue> (<year>2022</year>): <fpage>1153</fpage>–<lpage>1158</lpage>, <pub-id pub-id-type="doi">10.1111/evj.13585</pub-id>.<pub-id pub-id-type="pmcid">PMC9547819</pub-id><pub-id pub-id-type="pmid">35568989</pub-id></mixed-citation></ref><ref id="vop70184-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="vop70184-cit-0034">
+<string-name name-style="western">
+<given-names>P. E.</given-names>
+<surname>Miller</surname>
+</string-name> and <string-name name-style="western">
+<given-names>C. J.</given-names>
+<surname>Murphy</surname>
+</string-name>, “<article-title>Vision in Dogs</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>207</volume>, no. <issue>12</issue> (<year>1995</year>): <fpage>1623</fpage>–<lpage>1634</lpage>, <pub-id pub-id-type="doi">10.2460/javma</pub-id>.<pub-id pub-id-type="pmid">7493905</pub-id></mixed-citation></ref><ref id="vop70184-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="vop70184-cit-0035">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Longmore</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Banjar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Bradshaw</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Szabadi</surname>
+</string-name>, “<article-title>Effects of a Controlled‐Release Formulation of Trazodone on Psychomotor and Autonomic Functions in Healthy Volunteers: Comparison With Trazodone (Conventional Formulation), amitriptyline and Placebo</article-title>,” <source>European Journal of Clinical Pharmacology</source>
+<volume>34</volume>, no. <issue>1</issue> (<year>1988</year>): <fpage>97</fpage>–<lpage>99</lpage>, <pub-id pub-id-type="doi">10.1007/BF01061427</pub-id>.<pub-id pub-id-type="pmid">3360055</pub-id></mixed-citation></ref><ref id="vop70184-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="vop70184-cit-0036">
+<string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Moss</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. L.</given-names>
+<surname>Hritz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. C.</given-names>
+<surname>Hector</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. L.</given-names>
+<surname>Wotman</surname>
+</string-name>, “<article-title>Investigation of the Effects of Orally Administered Trazodone on Intraocular Pressure, Pupil Diameter, Physical Examination Variables, and Sedation Level in Healthy Equids</article-title>,” <source>American Journal of Veterinary Research</source>
+<volume>82</volume>, no. <issue>2</issue> (<year>2021</year>): <fpage>138</fpage>–<lpage>143</lpage>, <pub-id pub-id-type="doi">10.2460/ajvr.82.2.138</pub-id>.<pub-id pub-id-type="pmid">33480276</pub-id></mixed-citation></ref><ref id="vop70184-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="vop70184-cit-0037">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Shim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Jeong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Jeong</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Seo</surname>
+</string-name>, “<article-title>Comparison of Iridocorneal Angle Parameters Measured by Spectral Domain Optical Coherence Tomography and Ultrasound Biomicroscopy in Dogs</article-title>,” <source>Veterinary Ophthalmology</source>
+<volume>25</volume>, no. <issue>s1</issue> (<year>2022</year>): <fpage>103</fpage>–<lpage>110</lpage>, <pub-id pub-id-type="doi">10.1111/vop.12950</pub-id>.<pub-id pub-id-type="pmid">34784106</pub-id></mixed-citation></ref></ref-list></back></article>

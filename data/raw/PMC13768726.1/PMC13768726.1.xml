@@ -1,0 +1,1291 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vetr70737" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Rec</journal-id><journal-id journal-id-type="iso-abbrev">Vet Rec</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">0031164</journal-id><journal-id journal-id-type="publisher-id">VETR</journal-id><journal-title-group><journal-title>The Veterinary Record</journal-title></journal-title-group><issn pub-type="ppub">0042-4900</issn><issn pub-type="epub">2042-7670</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13768726</article-id><article-id pub-id-type="pmcid-ver">PMC13768726.1</article-id><article-id pub-id-type="pmcaid">13768726</article-id><article-id pub-id-type="pmcaiid">13768726</article-id><article-id pub-id-type="pmid">42104916</article-id><article-id pub-id-type="doi">10.1002/vetr.70737</article-id><article-id pub-id-type="publisher-id">VETR70737</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research</subject></subj-group><subj-group subj-group-type="heading"><subject>Research</subject><subj-group subj-group-type="heading"><subject>Original Research</subject></subj-group></subj-group></article-categories><title-group><article-title>Epidemiological distribution of MRI‐based presumptive imaging diagnoses in a large general population of cats with suspected epileptic seizures</article-title></title-group><contrib-group><contrib id="vetr70737-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Knebel</surname><given-names initials="A">Anna</given-names></name><xref rid="vetr70737-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>knebel.anna@web.de</email></address></contrib><contrib id="vetr70737-cr-0002" contrib-type="author"><name name-style="western"><surname>Meller</surname><given-names initials="S">Sebastian</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2786-8454</contrib-id><xref rid="vetr70737-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="vetr70737-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vetr70737-cr-0003" contrib-type="author"><name name-style="western"><surname>Labruyère</surname><given-names initials="J">Julien</given-names></name><xref rid="vetr70737-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="vetr70737-cr-0004" contrib-type="author"><name name-style="western"><surname>Volk</surname><given-names initials="HA">Holger A.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7312-638X</contrib-id><xref rid="vetr70737-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="vetr70737-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib></contrib-group><aff id="vetr70737-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Small Animal Medicine &amp; Surgery</named-content>
+<institution>University of Veterinary Medicine Hannover</institution>
+<city>Hannover</city>
+<country country="DE">Germany</country>
+</aff><aff id="vetr70737-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>Center for Systems Neuroscience Hannover (ZSN)</institution>
+<city>Hannover</city>
+<country country="DE">Germany</country>
+</aff><aff id="vetr70737-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>VetCT</institution>
+<city>Cambridge</city>
+<country country="GB">UK</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>Anna Knebel, Department of Small Animal Medicine &amp; Surgery, University of Veterinary Medicine Hannover, Hannover, Germany.<break/> Email: <email>knebel.anna@web.de</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>09</day><month>5</month><year>2026</year></pub-date><pub-date pub-type="ppub"><day>14</day><month>11</month><year>2026</year></pub-date><volume>199</volume><issue seq="300">10</issue><issue-id pub-id-type="pmc-issue-id">525344</issue-id><issue-id pub-id-type="doi">10.1002/vetr.v199.10</issue-id><fpage>e445</fpage><lpage>e452</lpage><history><date date-type="rev-recd"><day>01</day><month>3</month><year>2026</year></date><date date-type="received"><day>14</day><month>1</month><year>2026</year></date><date date-type="accepted"><day>31</day><month>3</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>14</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>15</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-15 00:06:23.163"><day>15</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Record</italic> published by John Wiley &amp; Sons Ltd on behalf of British Veterinary Association.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VETR-199-.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VETR-199-.pdf"/><abstract><title>Abstract</title><sec id="vetr70737-sec-0010"><title>Background</title><p>The reported prevalence of feline idiopathic epilepsy (IE) and presumptive imaging diagnoses based on magnetic resonance imaging (MRI) varies depending on factors such as differences between primary care versus referral study populations.</p></sec><sec id="vetr70737-sec-0020"><title>Methods</title><p>This retrospective, imaging‐based study reviewed MRI data from cats with suspected epileptic seizures. Cases were categorised as follows: no lesions detected (IE, referring to cats aged 6 months‒7 years with recurrent epileptic seizures, and epilepsy or epileptic seizure of unknown aetiology [EuA] [i.e., cats not fulfilling IE criteria]) and structural lesion(s) detected (SL). Presumptive imaging diagnoses were classified according to the following aetiologies: presumptive intra‐axial/extra‐axial neoplasia, inflammatory, vascular, congenital, traumatic, metabolic/toxic and degenerative.</p></sec><sec id="vetr70737-sec-0030"><title>Results</title><p>Of 432 MRIs, 39% revealed SL, whereas 61% showed no structural lesions (of which 47% of cases were classified as IE and 53% were classified as EuA). Among cats with SL, presumptive imaging‐based diagnoses included inflammatory diseases (25%), extra‐axial neoplasia (19%), metabolic/toxic aetiologies (12%), congenital disorders (10%), lesions of unknown relevance (9%), intra‐axial neoplasia (7%), trauma (5%), suspected hippocampal necrosis (5%), vascular events (4%), thiamine deficiency (2%) and degenerative diseases (2%).</p></sec><sec id="vetr70737-sec-0040"><title>Limitations</title><p>This imaging‐based study lacked histopathological confirmation and comprehensive clinical information.</p></sec><sec id="vetr70737-sec-0050"><title>Conclusion</title><p>Nearly two‐thirds of MRIs involving cats with suspected epileptic seizures showed no structural brain abnormalities.</p></sec></abstract><counts><fig-count count="1"/><table-count count="1"/><page-count count="9"/><word-count count="6265"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>14/21 November 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:14.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="vetr70737-sec-0060"><title>INTRODUCTION</title><p>Approximately 2%‒3.5% of the feline population experiences recurrent epileptic seizures,<xref rid="vetr70737-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="vetr70737-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70737-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="vetr70737-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> which results from an imbalance between inhibitory and excitatory neurotransmitters, leading to paroxysmal, hypersynchronous and generally self‐limiting neuronal activity.<xref rid="vetr70737-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70737-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="vetr70737-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="vetr70737-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="vetr70737-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> Emergency situations such as status epilepticus (epileptic seizure lasting &gt;5 minutes or multiple discrete epileptic seizures without recovery of consciousness) and cluster seizures (≥2 epileptic seizures within 24 hours) can occur when seizure activity persists unabated.<xref rid="vetr70737-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+</p><p>Various causes can lead to reactive seizures, including intoxications, metabolic disturbances and underlying medical conditions.<xref rid="vetr70737-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70737-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="vetr70737-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> Epilepsy is characterised by at least two unprovoked epileptic seizures more than 24 hours apart and is broadly classified aetiologically as idiopathic epilepsy (IE) or structural epilepsy (SE).<xref rid="vetr70737-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="vetr70737-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> SE results from detectable brain abnormalities, such as ischaemic or haemorrhagic infarcts, inflammatory lesions (infectious or immune mediated), neoplasia, traumatic injuries, congenital malformations or degenerative changes.<xref rid="vetr70737-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70737-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> IE remains a diagnosis of exclusion, defined by a normal clinical and neurological examination during the interictal period and diagnostics including blood analysis (complete blood count and biochemistry profile), urinalysis, liver function tests (pre‐ and post‐prandial serum bile acids or ammonia tolerance test), T4, infectious disease screening (e.g., <italic toggle="yes">Toxoplasma gondii</italic>), magnetic resonance imaging (MRI) and cerebrospinal fluid (CSF) analysis being within normal limits.<xref rid="vetr70737-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="vetr70737-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70737-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="vetr70737-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="vetr70737-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="vetr70737-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="vetr70737-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Approximately 25%‒54% of cats with epilepsy are reported to have IE.<xref rid="vetr70737-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="vetr70737-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70737-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="vetr70737-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="vetr70737-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="vetr70737-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="vetr70737-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="vetr70737-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="vetr70737-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="vetr70737-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> A greater suspicion of SE is associated with epileptic seizures developing in cats over 7 years of age, especially where the neurological deficits are asymmetrical.<xref rid="vetr70737-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="vetr70737-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="vetr70737-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> In cases of epilepsy of unknown aetiology (EuA), the underlying cause remains undetermined. However, considering factors such as advanced age, IE is deemed less likely.<xref rid="vetr70737-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="vetr70737-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="vetr70737-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>
+</p><p>Unfortunately, epileptic seizure recognition in cats can be challenging due to subtle and variable manifestations, such as orofacial twitching, excessive salivation and psychomotor activity (hyperactivity, mydriasis and aggression).<xref rid="vetr70737-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="vetr70737-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> Distinguishing between IE and SE often requires advanced diagnostic modalities, such as MRI of the brain and comprehensive CSF analysis.<xref rid="vetr70737-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> However, there are circumstances where such advanced diagnostic tests cannot be performed due to logistical, financial or technical constraints. Consequently, the reported prevalence of suspected IE and SE in the veterinary literature demonstrates considerable variability, reflecting differences in study design, sample size and the characteristics of study population sourced from primary care versus referral centres.<xref rid="vetr70737-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="vetr70737-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70737-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="vetr70737-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="vetr70737-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+</p><p>Similar to a prior MRI‐based retrospective study involving dogs with epileptic seizures,<xref rid="vetr70737-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> this retrospective imaging‐based study aimed to analyse the epidemiological distribution of MRI‐based presumptive imaging diagnoses in cats with structural brain lesions and to provide prevalence estimates of IE in a large referral cohort of cats undergoing MRI for suspected epileptic seizures.</p></sec><sec id="vetr70737-sec-0070"><title>MATERIALS AND METHODS</title><sec id="vetr70737-sec-0080"><title>Case identification</title><p>A large database of feline brain MRI images and corresponding reports written by board certified veterinary radiologists, provided by the teleradiology company VetCT, was reviewed. This approach was chosen to increase case numbers and ensure inclusion of non‐referral cases, thereby reflecting the typical clinical caseload encountered in daily veterinary practice. This database comprised feline brain MRI studies performed between 1 January 2010 and 27 December 2019. Cats were selected according to the following search terms within the case history: ‘cat’, ‘seizure(s)’, ‘convulsion(s)’, ‘fit(s)’, ‘fitting’, ‘fitted’, ‘epilepsy’, ‘focal epilepsy’, ‘(facial) twitching’, ‘episode(s)’, ‘status’, ‘cluster’, ‘drooling’, ‘mydriasis’, ‘licking fit(s)’, ‘running (fits)’, ‘fly‐biting’, ‘tick(s)’, ‘shaking’, ‘absence’ and ‘seizuring’. Cases in which terms such as ‘convulsion’, ‘seizuring’ or ‘fit’ were mentioned without further clarification regarding epileptic seizure recurrence (potentially representing a single witnessed epileptic event) were also included in this study.</p><p>For inclusion in the study, MRI protocols of the brain required a minimum of T1‐weighted (T1w) and T2‐weighted (T2w) sagittal and transverse sequences, with additional sequences (e.g., T1w pre‐ and postcontrast dorsal, sagittal and transverse sequences, transverse and/or dorsal or sagittal fluid‐attenuated inversion recovery [FLAIR] sequence, gradient and spin echo sequence, and susceptibility‐weighted image and diffusion‐weighted image sequence) included when available.</p><p>MRI studies and the corresponding reports from VetCT's database were reviewed in addition to the following information, if available: age, breed, sex, neuter status, clinical history, general and neurological examination findings, blood analysis (complete blood cell count), biochemical profile (liver biochemistry profile ± pre‐ and post‐prandial serum bile acids or ammonia, kidney biochemistry profile and electrolytes), urinalysis, infectious disease testing (feline leukaemia virus [FeLV], feline immunodeficiency virus [FIV] and <italic toggle="yes">T. gondii</italic>) and CSF analysis.</p><p>Using the information available from this database, including imaging studies, descriptions and diagnostic results, cats were further categorised according to the criteria outlined in Table <xref rid="vetr70737-tbl-0001" ref-type="table">1</xref> (presumptive imaging diagnosis based on imaging characteristics). Cases were excluded if further details suggested another type of episode such as vestibular disease.</p><table-wrap position="float" id="vetr70737-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Definitions of the groups cases were categorised into.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Main group</th><th align="left" rowspan="1" colspan="1">Definition of main group</th><th align="left" rowspan="1" colspan="1">Subgroup</th><th align="left" rowspan="1" colspan="1">Definition of subgroup</th></tr></thead><tbody><tr><td rowspan="2" align="left" colspan="1">No structural lesion(s)</td><td rowspan="2" align="left" colspan="1">No significant structural brain lesion(s) detected on MRI or a structural brain lesion(s) detected but determined by radiologists to be highly unlikely to cause epileptic seizures</td><td align="left" rowspan="1" colspan="1">IE—idiopathic epilepsy</td><td align="left" rowspan="1" colspan="1">No relevant lesion(s) on MRI detected as well as at least two epileptic seizures at least 24 hours apart. Cats 6 months‒7 years of age.<xref rid="vetr70737-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="vetr70737-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="vetr70737-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">EuA—epilepsy or epileptic seizure of unknown aetiology</td><td align="left" rowspan="1" colspan="1">No relevant lesion(s) on MRI detected but IE is less likely due to recurrent epileptic seizures occurring outside the defined age range for IE, or cases with unconfirmed seizure recurrence.</td></tr><tr><td rowspan="11" align="left" colspan="1">Structural lesion(s)</td><td rowspan="11" align="left" colspan="1">Structural brain lesion(s) detected on MRI, which are determined to be the likely cause of epileptic seizures and categorised according to the top differential diagnosis by the reporting radiologist (based on MRI findings and characteristics)</td><td align="left" rowspan="1" colspan="1">V—vascular disease</td><td align="left" rowspan="1" colspan="1">Presumptive imaging diagnosis of vascular accident considered most likely by reporting radiologist.<xref rid="vetr70737-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="vetr70737-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="vetr70737-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="vetr70737-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="vetr70737-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">IA—intra‐axial neoplasia (intra‐axial lesion with characteristics most consistent with IA)</td><td align="left" rowspan="1" colspan="1">Presumptive intra‐axial mass lesions compatible with an imaging diagnosis of IA considered most likely by reporting radiologist (inflammatory lesions cannot be completely excluded due to lack of histopathology).<xref rid="vetr70737-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="vetr70737-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="vetr70737-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="vetr70737-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">EA—extra‐axial neoplasia (extra‐axial lesion with characteristics most consistent with EA)</td><td align="left" rowspan="1" colspan="1">Presumptive extra‐axial mass lesions compatible with an imaging diagnosis of EA considered most likely by reporting radiologist (inflammatory lesions cannot be completely excluded due to lack of histopathology).<xref rid="vetr70737-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="vetr70737-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="vetr70737-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="vetr70737-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">I—inflammatory disease (intra‐ and/or extra‐axial lesions most consistent with inflammatory disease)</td><td align="left" rowspan="1" colspan="1">
+<p>Presumptive inflammatory disease considered most likely by reporting radiologist (neoplastic lesions cannot be completely excluded due to lack of histopathology).<xref rid="vetr70737-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="vetr70737-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="vetr70737-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>, <xref rid="vetr70737-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>, <xref rid="vetr70737-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> Suspected HN was evaluated separately on account of specific imaging characteristics.</p>
+<p>Cats with imaging findings compatible with the presumptive pyogranulomatous form of feline infectious peritonitis were included within this group (based on imaging findings, histopathological confirmation not available).<xref rid="vetr70737-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="vetr70737-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>
+</p>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">HN—hippocampal necrosis</td><td align="left" rowspan="1" colspan="1">Imaging findings compatible with presumptive HN considered most likely by reporting radiologist (based on imaging findings, histopathological confirmation not available).<xref rid="vetr70737-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="vetr70737-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="vetr70737-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">C—congenital malformation</td><td align="left" rowspan="1" colspan="1">Imaging diagnosis of presumptive C considered most likely by reporting radiologist (histopathological confirmation not available).<xref rid="vetr70737-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="vetr70737-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>, <xref rid="vetr70737-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">D—degenerative disease</td><td align="left" rowspan="1" colspan="1">Imaging diagnosis of a presumptive D is considered most likely by reporting radiologist (histopathological confirmation not available).<xref rid="vetr70737-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="vetr70737-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>, <xref rid="vetr70737-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>, <xref rid="vetr70737-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>, <xref rid="vetr70737-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>, <xref rid="vetr70737-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref>, <xref rid="vetr70737-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref>, <xref rid="vetr70737-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">MT—metabolic/toxic cause</td><td align="left" rowspan="1" colspan="1">Imaging findings compatible with suspected toxic or metabolic aetiology (other causes such as D cannot be excluded due to lack of histopathology).<xref rid="vetr70737-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="vetr70737-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>, <xref rid="vetr70737-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">TD—thiamine deficiency</td><td align="left" rowspan="1" colspan="1">Imaging diagnosis of presumptive TD is considered most likely by the reporting radiologist, based on MRI description/findings (histopathology and blood thiamine concentrations not available).<xref rid="vetr70737-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="vetr70737-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref>, <xref rid="vetr70737-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref>, <xref rid="vetr70737-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">T—trauma</td><td align="left" rowspan="1" colspan="1">Evidence of traumatic injury on MRI (no histopathology).<xref rid="vetr70737-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="vetr70737-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">U—unknown relevance</td><td align="left" rowspan="1" colspan="1">Structural brain lesion(s) detected on MRI but with uncertain clinical significance as a cause/reason for epileptic seizures (e.g., signal changes within the frontal sinus or masses in this region but unclear connection to the brain/suspected intact cribriform plate or mild ventriculomegaly of unknown aetiology).</td></tr></tbody></table><table-wrap-foot><fn id="vetr70737-tbl1-note-0001"><p>Abbreviation: MRI, magnetic resonance imaging.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>For the purposes of this study, the term ‘structural lesion(s)’ (SL) was used in place of SE to encompass a broader spectrum of cases, including those with presumed metabolic or nutritional (thiamine deficiency) aetiologies.</p><p>Age‐based stratification of cases was performed as follows<xref rid="vetr70737-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="vetr70737-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>—group 1: less than 1 year; group 2: 1‒7 years; group 3: greater than 7 years.</p></sec><sec id="vetr70737-sec-0090"><title>Data analysis</title><p>Microsoft Excel 2022 (Microsoft Corporation) was used for data collection, data analysis (descriptive data) and creation of figures. Prism 10 software (GraphPad) was used for further statistical analysis. A chi‐squared test was used to investigate the association between age (groups 1–3) and MRI changes (unremarkable MRI or MRI with structural abnormalities). A Fisher's exact test and multiple logistic regression analyses were used to investigate associations between neurological examination findings and the likelihood of pathological changes being detected on MRI. The logistic regression model included the MRI studies as binary dependent variables (remarkable vs. unremarkable), neurological examinations as independent binary variables (remarkable vs. unremarkable) and age groups as independent categorical variables (groups 1–3).</p></sec></sec><sec id="vetr70737-sec-0100"><title>RESULTS</title><sec id="vetr70737-sec-0110"><title>Study population</title><p>A total of 1465 imaging studies of feline brain MRIs (some also including parts of the cervical spinal column) were available in the VetCT database for review. MRIs of cats with presenting complaints involving vestibular/ear disease, ataxia/tetraparesis, cranial nerve deficits, respiratory/upper airway problems, blindness, swellings, collapse and trauma were excluded. Using the aforementioned search terms, 432 cats were included in this study.</p><p>The study population consisted of the following breeds: Domestic Shorthair (<italic toggle="yes">n</italic> = 275), Domestic Longhair (<italic toggle="yes">n</italic> = 31), British Shorthair (<italic toggle="yes">n</italic> = 21), Crossbreed (<italic toggle="yes">n</italic> = 16), Maine Coon (<italic toggle="yes">n</italic> = 10), Siamese (<italic toggle="yes">n</italic> = 9), Birman (<italic toggle="yes">n</italic> = 8), other (<italic toggle="yes">n</italic> = 8), Norwegian Forest (<italic toggle="yes">n</italic> = 7), Ragdoll (<italic toggle="yes">n</italic> = 6), Persian (<italic toggle="yes">n</italic> = 6), Exotic Shorthair (<italic toggle="yes">n</italic> = 4), Siberian (<italic toggle="yes">n</italic> = 3), Burmese (<italic toggle="yes">n</italic> = 3), Bengal (<italic toggle="yes">n</italic> = 3) and two of each of the following breeds: Egyptian Mau, Chinchilla (British Chinchilla), Russian Blue, Sphynx and Abyssinian. One cat of each of the following breeds was also included in the study population: Scottish Shorthair, Ocicat, Scottish Fold, American Shorthair, LaPerm, Turkish Van, Devon Rex, Toyger, Cornish Rex, Manx, Turkish Angora and Oriental Shorthair. Of all the cats, approximately 40% were male neutered (<italic toggle="yes">n</italic> = 173), 32.6% were female neutered (<italic toggle="yes">n</italic> = 141), 13.9% were female entire (<italic toggle="yes">n</italic> = 60), 11.6% were male entire (<italic toggle="yes">n</italic> = 50) and for eight cats, the sex was not available (1.9%). The mean age of the whole study population was 85 months (1‒222 months), with 46% (<italic toggle="yes">n</italic> = 198) aged 1–7 years and 45% (<italic toggle="yes">n</italic> = 194) aged over 7 years. Only 9% (<italic toggle="yes">n</italic> = 40) were younger than 1 year.</p><p>General clinical and neurological examination data were available for 35% and 53% of cases, respectively. Haematology and biochemistry results (liver and kidney biochemistry profile and electrolytes) were available for 40% of cases. Results of urinalysis and infectious disease testing (FIV, FeLV and <italic toggle="yes">Toxoplasmosis</italic>) were available for 4% and 11% of the cats, respectively. Specific details on the types of assays performed for screening for FeLV/FIV and <italic toggle="yes">T. gondii</italic> were not included in the clinical history submitted, with only reporting of results as positive/negative available for review. CSF analysis was reported in 3%, with all results reported as being unremarkable (<xref rid="vetr70737-supinfo-0001" ref-type="">Supporting</xref> Information).</p><p>Of the cats that had complete neurological examination findings available for review (<italic toggle="yes">n</italic> = 229), 87 (38%) had an SL visible on the MRI. Reviewing neurological examination findings for these cats with visible SLs on MRI identified 58 of 87 (67%) with neurological deficits. However, 43 of 142 (30%) cats with epileptic seizures demonstrated neurological deficits, despite an unremarkable MRI study. The likelihood of finding structural changes on the feline brain MRIs in this study was 4.5 times higher in cats with epileptic seizures and concurrent neurological deficits, as long as all other factors in the regression model remained constant. A correlation was found between the age groups (groups 1–3) and MRI results (either unremarkable MRI or MRI with structural changes), showing that cats in group 1 (&lt;1 year) had a higher incidence of structural changes visible on MRI (54%) compared to cats in groups 2 (28%) and 3 (46%). When compared with age group 1, the likelihood of a cat having a structural brain lesion decreased by 72% if it was within age group 2 (1‒7 years of age) and by 24% if it was within age group 3 (&gt;7 years of age); as long as all other factors in the regression model remained constant.</p></sec><sec id="vetr70737-sec-0120"><title>Magnetic resonance imaging</title><p>The study population of 432 cats consisted of 265 cats without detectable structural abnormalities on the MRI (no detectable structural lesion [NL], 61.4%) and 167 cats with detectable structural brain lesion(s) as a possible cause for epileptic seizures (SL, 38.6%). The distribution of presumptive diagnoses in the overall study population is summarised in Figure.<xref rid="vetr70737-fig-0001" ref-type="fig">1</xref>
+</p><fig position="float" fig-type="FIGURE" id="vetr70737-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Distribution of presumptive imaging diagnoses/aetiologies for epileptic seizures within the study population (<italic toggle="yes">n</italic> = 432).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VETR-199--g001.webp"/></fig><p>IE was suspected in 125 of 265 (47%) cats with an unremarkable MRI scan, and 140 of 265 (53%) cats with unremarkable MRI scans were classified as having epilepsy or epileptic seizure of unknown aetiology (EuA). This latter group included cats with recurrent epileptic seizures, which did not meet the age criteria for IE, in addition to cats within the IE age range but without clearly stated epileptic seizure recurrence.</p><p>Focusing on cats with SLs on MRI, presumptive inflammatory lesions and presumptive extra‐axial neoplasia comprised the two largest groups (41/167, 25% and 31/167, 19%, respectively), followed by presumptive metabolic/toxic aetiologies (19/167, 12%) and presumptive congenital aetiologies (16/167, 10%). The remaining cases were characterised as presumptive intra‐axial neoplasia (12/167, 7%), trauma‐related lesions (9/167, 5%), cerebrovascular accidents (7/167, 4%) and neurodegenerative disease (4/167, 2%). In 5% of the cases (9/167), the MRI changes were highly suspicious for feline hippocampal necrosis (HN), and in four cats, the MRI changes were compatible with presumptive thiamine deficiency (4/167, 2%).</p><p>In seven of 167 (4%) cats with SL, the MRI findings were consistent with the pyogranulomatous form of feline infectious peritonitis (FIP).<xref rid="vetr70737-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="vetr70737-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> Among cats presenting with MRI abnormalities suggestive of extra‐axial mass lesions/presumptive extra‐axial neoplasia, 58% (18/31) exhibited imaging features most consistent with a presumptive diagnosis of meningioma.<xref rid="vetr70737-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="vetr70737-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="vetr70737-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="vetr70737-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref> In 15 of 167 cats (9%), the clinical relevance of the detected MRI changes as a cause of epileptic seizures was unclear.</p></sec></sec><sec id="vetr70737-sec-0130"><title>DISCUSSION</title><p>This retrospective imaging‐based study analysed MRI findings in a large population of cats with suspected epileptic seizures, revealing that nearly two‐thirds of cats had NLs. IE was suspected in approximately 29% of the overall population of cats, which is consistent with the previously estimated prevalence of IE of 25%‒54%.<xref rid="vetr70737-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="vetr70737-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70737-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="vetr70737-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="vetr70737-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="vetr70737-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="vetr70737-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="vetr70737-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="vetr70737-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="vetr70737-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> Cats in age group 2 (1‒7 years) demonstrated the lowest prevalence of MRI abnormalities, with approximately 28% of cats in this category exhibiting structural brain changes. In contrast, MRI abnormalities were observed in 54% of cats in age group 1 (&lt;1 year) and 46% of those in age group 3 (&gt;7 years).</p><p>The results of this study generally align closely with those of Riegler et al. and Marsh et al., who reported that approximately 50% and 75% of epileptic feline patients exhibited unremarkable MRI findings, respectively.<xref rid="vetr70737-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref>, <xref rid="vetr70737-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref> Riegler et al. described structural (extrahippocampal) changes, such as neoplasia, in 18% of cats, but found more cats with hippocampal alterations (33%).<xref rid="vetr70737-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref> The predominant aetiologies within the SE cohort in the Marsh et al. study included traumatic causes (6.5%), degenerative disease (5%), vascular accidents (5%), infectious/inflammatory conditions (3.9%), congenital malformations (2.6%) and neoplastic lesions (1.3%).<xref rid="vetr70737-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref> Marsh et al.’s study involved a population of cats originating from two referral centres, where comprehensive patient examination and diagnostics could be performed, and therefore data regarding CSF analysis were available in 83% of the cases, FIV/FeLV testing in 66%, <italic toggle="yes">T. gondii</italic> serology in 45% and <italic toggle="yes">T. gondii</italic> CSF PCR in 46%.<xref rid="vetr70737-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref> However, histopathological confirmation was not available in this study either. By contrast, the current study identified a lower proportion of presumptive degenerative diseases (2%) and a higher prevalence of presumptive inflammatory (25%), congenital (10%) and neoplastic (26%) abnormalities. Traumatic and vascular aetiologies were comparably represented, accounting for 5% and 4% of cases, respectively.</p><p>Raimondi et al. reported an even lower prevalence of SE, at approximately 12%, with the authors of this study specifically including cats with epileptic seizures that exhibited no interictal neurological deficits; thereby potentially excluding cases that could have SE.<xref rid="vetr70737-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> Recently, a retrospective observational study was published that focused on seizure type and demographic factors. In this study, MRI was not performed in 25.4% of cases, but among cats that did undergo MRI, relatively few animals were found to have structural brain lesions (SE, 15.7%).<xref rid="vetr70737-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref> Neoplastic disease (not differentiated between presumptive intra‐ and extra‐axial lesions) and inflammatory aetiologies were more frequently suspected.<xref rid="vetr70737-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref> No vascular, traumatic or degenerative causes were reported,<xref rid="vetr70737-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref> which aligns with the low numbers in the present study. The generally higher percentages in the current study are likely attributable to the substantially larger sample size. In contrast, one study published in 2010, involving 125 cats with recurrent epileptic seizures, reported that 38% were diagnosed with primary epilepsy (comparable to IE), while the remaining 62% were classified as having secondary epilepsy (comparable to SE).<xref rid="vetr70737-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>
+</p><p>Focusing on inflammatory disease, a previous study investigating inflammatory aetiologies in feline SE cases identified inflammatory disease in 51.43% of cats (36/70).<xref rid="vetr70737-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref> FIP was suspected in 5.71% (4/70) of cases, and feline limbic encephalitis was suspected in 12.86% (9/70).<xref rid="vetr70737-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref> In contrast, the present study found a lower prevalence of presumptive FIP and HN based on imaging findings (1.6% [7/432] and 2% [9/432], respectively). As the presumptive diagnosis relied solely on imaging findings, this prevalence may be underestimated, which could explain the difference in reported numbers.</p><p>The prevalence of imaging‐based presumptive HN was also reported to be higher in other studies (6% in Stançiu et al.<xref rid="vetr70737-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> and 11% in Pakozdy et al.<xref rid="vetr70737-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>). Presumptive HN is typically diagnosed based on bilateral symmetrical T2w and FLAIR hyperintensity, T1 hypointensity and moderate to marked contrast enhancement of the piriform lobe and hippocampus (without mass effect), although definitive diagnosis requires histopathological confirmation.<xref rid="vetr70737-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="vetr70737-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="vetr70737-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref> Moreover, difficulties in interpretation can arise. For example, the piriform lobe may show T2w and FLAIR hyperintensities secondary to severe epileptic seizure activity, potentially explaining the variation in reported presumptive diagnoses.<xref rid="vetr70737-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> Additionally, feline hippocampal and piriform lobe necrosis may occur secondary to severe epileptic activity, resulting in eosinophilic neuronal necrosis, astrogliosis and microglial reaction.<xref rid="vetr70737-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref> A study by Wagner et al. reported that 83% of cats with hippocampal sclerosis had a history of epileptic seizures.<xref rid="vetr70737-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref> Some cases of HN have been associated with autoantibodies against voltage‐gated potassium channel complex proteins and/or leucine‐rich glioma‐inactivated 1.<xref rid="vetr70737-bib-0053" ref-type="bibr">
+<sup>53</sup>
+</xref>, <xref rid="vetr70737-bib-0054" ref-type="bibr">
+<sup>54</sup>
+</xref> However, antibody status was not assessed in the present study.</p><p>In the current study, meningioma was highly suspected in approximately 58% (18/31) of cats with presumptive extra‐axial lesions, representing 11% (18/167) of cats with SL and approximately 4% (18/432) of the entire study population. This prevalence in cats with SL is slightly higher than the 7% (5/70) of cats with SE reported by Wagner et al.<xref rid="vetr70737-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref> but lower than the 38% (17/45) described by Schrifl et al. in cats with presumptive neoplasia.<xref rid="vetr70737-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> Another study found that meningioma was responsible for SE in two of 15 (13%) cats.<xref rid="vetr70737-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> While meningiomas have historically been considered the most common intracranial neoplasm in cats, comprising approximately 33%‒58% of reported cases,<xref rid="vetr70737-bib-0055" ref-type="bibr">
+<sup>55</sup>
+</xref>, <xref rid="vetr70737-bib-0056" ref-type="bibr">
+<sup>56</sup>
+</xref> our findings suggest a lower prevalence. Although this study did not include histopathological confirmation, MRI remains a highly effective modality for detecting brain tumours in feline patients, with meningiomas being the most common differential diagnosis for extra‐axial masses with contrast enhancement and dural tail<xref rid="vetr70737-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>.</p><p>One limitation of this study is that histopathological confirmation was unavailable, primarily because imaging studies were submitted to the teleradiology company VetCT prior to any biopsy procedures. As such, the reported findings represent imaging‐based presumptive aetiologies only. This limitation reflects real‐world clinical practice, and in such cases, additional diagnostic procedures, including CSF analysis or tissue sampling, are recommended to support or refine the diagnosis. The lack of CSF analysis in the majority of cases represents a noteworthy limitation, particularly given its diagnostic utility, alongside histopathology, in distinguishing infectious and immune‐mediated diseases from neoplastic processes, or in instances where subtle inflammatory changes may not be detectable on MRI.<xref rid="vetr70737-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref> In this study, CSF analysis was available in only 15 cases, all of which yielded unremarkable results. This is likely to reflect common clinical practice, in which advanced imaging is often performed prior to CSF collection. Therefore, the true prevalence of presumed inflammatory encephalopathies may have been underestimated. MRI findings alone cannot always reliably distinguish neoplastic from inflammatory lesions, although they provide valuable diagnostic insight.<xref rid="vetr70737-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="vetr70737-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>, <xref rid="vetr70737-bib-0057" ref-type="bibr">
+<sup>57</sup>
+</xref> However, prior research has shown that CSF analysis in cats with unremarkable MRI or with hippocampal signal changes are frequently within normal limits.<xref rid="vetr70737-bib-0058" ref-type="bibr">
+<sup>58</sup>
+</xref> Cats with MRI abnormalities, including lesions within the frontal sinus with a presumed intact cribriform plate and/or mild ventriculomegaly, for which an underlying cause could not be definitively identified were not excluded from this study. This was because they were not normal, and an intra‐axial component could not be entirely ruled out without histopathology. However, as these changes were considered unlikely to be the primary cause of epileptic seizures, these cases were categorised as ‘unknown relevance’ rather than being classified as IE or EuA.</p><p>For the purposes of this study, cats with imaging findings suggestive of a presumed metabolic, nutritional (thiamine deficiency) or toxic aetiology, were included as well. Such an approach was chosen as MRI findings in feline patients may reveal structural brain changes suggestive of these conditions. This classification more accurately reflects real‐world clinical scenarios, in which MRI findings may raise suspicion for metabolic or nutritional disorders and prompt further diagnostic testing. Furthermore, in the absence of histopathological confirmation, certain degenerative conditions can mimic metabolic disorders due to their characteristic bilateral and symmetrical MRI distribution patterns.<xref rid="vetr70737-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>
+</p><p>Inclusion of cats with potentially isolated epileptic events reflects clinical practice, where advanced imaging is pursued without awaiting epileptic seizure recurrence, particularly when reactive seizures are deemed less likely. Patient signalment (e.g., age) and specific abnormalities identified following a neurological examination are important factors influencing the decision to perform an MRI after a single seizure and inclusion of these cases is reflective of routine diagnostic decision making in both primary care and referral settings. It is possible that some cases categorised as EuA or IE may have experienced epileptic seizures secondary to metabolic or toxic disorders that were neither identified nor documented. This could potentially contribute to an overrepresentation of these groups, given that cats in both categories show no visible changes on MRI. On the other hand, some cats classified as EuA based on non‐specific seizure descriptions may have belonged to the IE cohort. This challenge was exacerbated by the retrospective nature of the study, which relied on keyword‐based searches of MRI submissions to VetCT. Often, these submissions were accompanied by only brief or incomplete histories, lacking detailed epileptic seizure descriptions or containing only keywords (e.g., ‘seizure(s)’, ‘convulsion(s)’, etc.). Consequently, some cases labelled simply as ‘seizure(s)’, may have encompassed non‐epileptic paroxysmal events that were misclassified. Cats were excluded when additional clinical details suggested that the observed episodes were more consistent with vestibular dysfunction rather than epilepsy. This exclusion process reduced the initial dataset from 1465 brain MRI studies to 432 cases. However, given the potential for misinterpretation of seizure‐like episodes by both owners and primary practitioners, it is possible that some reported ‘seizures’ in the VetCT database were initially misclassified. A larger population was established to account for the inherent risk of misinterpreting epileptic seizures, a general challenge that extends not only to owners and general practitioners but also to experienced board‐certified specialists.</p><p>Furthermore, the study did not differentiate between cases referred by primary care veterinarians and those submitted by neurology specialists. While the recognition of generalised epileptic seizures is generally comparable between specialists and first‐opinion practitioners, the same cannot be said for focal epileptic seizures or other paroxysmal episodes/events.<xref rid="vetr70737-bib-0059" ref-type="bibr">
+<sup>59</sup>
+</xref> Even experienced specialists may encounter difficulties in accurately classifying such episodes, underscoring the inherent complexity of epilepsy diagnosis. Electroencephalography (EEG), while valuable in seizure classification, is not routinely used in veterinary medicine due to technical, accessibility and interpretation challenges. EEG data were not available for this study. Last, seizure type descriptions, treatment outcomes, response to therapy and follow‐up data were not analysed, as these factors fell outside the primary scope of this study.</p><p>In conclusion, this retrospective imaging‐based study demonstrates that two‐thirds of cats with suspected epileptic seizures have NLs on MRI. These results suggest that in cases where advanced diagnostics such as MRI are not feasible due to financial or logistical constraints, empirical medical management may still be a reasonable option, given the likelihood of an unremarkable MRI in a substantial proportion of affected cats.</p></sec><sec id="vetr70737-sec-0140"><title>AUTHOR CONTRIBUTIONS</title><p>
+<italic toggle="yes">Study idea</italic>: Holger A. Volk and Julien Labruyère. <italic toggle="yes">Data collection</italic>: Julien Labruyère. <italic toggle="yes">Data analysis and data interpretation</italic>: Anna Knebel and Sebastian Meller. <italic toggle="yes">Preparation of the first draft</italic>: Anna Knebel, Sebastian Meller and Holger A. Volk. All the authors have read and approved the final draft of the manuscript.</p></sec><sec sec-type="COI-statement" id="vetr70737-sec-0160"><title>CONFLICT OF INTEREST STATEMENT</title><p>None of the authors of this paper have a financial or personal relationship with other people or organisations that could inappropriately influence or bias the content of the paper.</p></sec><sec id="vetr70737-sec-0170"><title>FUNDING INFORMATION</title><p>The authors received no specific funding for this study.</p></sec><sec id="vetr70737-sec-0200"><title>ETHICS STATEMENT</title><p>Owners provided informed consent for the clinical data of their cats to be used for research purposes. No further ethical requirement was needed under the local rules and regulations of the University.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="vetr70737-supinfo-0001" position="float" content-type="local-data" orientation="portrait"/><supplementary-material id="vetr70737-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Supporting Information: vetr70737‐sup‐0001‐SupMat‐Table‐2.docx</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VETR-199--s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="vetr70737-sec-0150"><title>ACKNOWLEDGEMENTS</title><p>Some of the results were presented as a poster presentation at the 34th ECVN/ESVN Annual Symposium, Mallorca, Spain, 22–24 September 2022. Artificial intelligence has been used throughout the manuscript to improve the English language (spelling and grammar): DeepL Write (retrieved from <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://deepl.com/en/write" ext-link-type="uri">https://deepl.com/en/write</ext-link>); Grammarly, San Francisco, CA, USA (retrieved from <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://app.grammarly.com/" ext-link-type="uri">https://app.grammarly.com/</ext-link>); and OpenAI's ChatGPT (versions 3.5 and 4), San Francisco, CA, USA (retrieved from <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://chat.openai.com/" ext-link-type="uri">https://chat.openai.com/</ext-link>).</p><p>Open access funding enabled and organized by Projekt DEAL.</p></ack><sec sec-type="data-availability" id="vetr70737-sec-0190"><title>DATA AVAILABILITY STATEMENT</title><p>Data are available from the corresponding author upon reasonable request.</p></sec><ref-list id="vetr70737-bibl-0001"><title>REFERENCES</title><ref id="vetr70737-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vetr70737-cite-0001">
+<string-name name-style="western">
+<surname>Schriefl</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steinberg</surname>
+<given-names>TA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Matiasek</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ossig</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fenske</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fischer</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Etiologic classification of seizures, signalment, clinical signs, and outcome in cats with seizure disorders: 91 cases (2000‒2004)</article-title>. <source>J Am Vet Med Assoc</source>. <year>2008</year>;<volume>233</volume>(<issue>10</issue>):<fpage>1591</fpage>‒<lpage>1597</lpage>. <pub-id pub-id-type="doi">10.2460/javma.233.10.1591</pub-id>
+<pub-id pub-id-type="pmid">19014293</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vetr70737-cite-0002">
+<string-name name-style="western">
+<surname>Hazenfratz</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Taylor</surname>
+<given-names>SM</given-names>
+</string-name>. <article-title>Recurrent seizures in cats: diagnostic approach—when is it idiopathic epilepsy?</article-title>
+<source>J Feline Med Surg</source>. <year>2018</year>;<volume>20</volume>(<issue>9</issue>):<fpage>811</fpage>‒<lpage>823</lpage>. <pub-id pub-id-type="doi">10.1177/1098612X18791873</pub-id>
+<pub-id pub-id-type="pmcid">PMC10816265</pub-id><pub-id pub-id-type="pmid">30139320</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vetr70737-cite-0003">
+<string-name name-style="western">
+<surname>Stanciu</surname>
+<given-names>GD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Packer</surname>
+<given-names>RMA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pakozdy</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Solcan</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Volk</surname>
+<given-names>HA</given-names>
+</string-name>. <article-title>Clinical reasoning in feline epilepsy: which combination of clinical information is useful?</article-title>
+<source>Vet J</source>. <year>2017</year>;<volume>225</volume>:<fpage>9</fpage>‒<lpage>12</lpage>. <pub-id pub-id-type="doi">10.1016/j.tvjl.2017.04.001</pub-id>
+<pub-id pub-id-type="pmid">28720302</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vetr70737-cite-0004">
+<string-name name-style="western">
+<surname>Pákozdy</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leschnik</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sarchahi</surname>
+<given-names>AA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tichy</surname>
+<given-names>AG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thalhammer</surname>
+<given-names>JG</given-names>
+</string-name>. <article-title>Clinical comparison of primary versus secondary epilepsy in 125 cats</article-title>. <source>J Feline Med Surg</source>. <year>2010</year>;<volume>12</volume>(<issue>12</issue>):<fpage>910</fpage>‒<lpage>916</lpage>. <pub-id pub-id-type="doi">10.1016/j.jfms.2010.07.001</pub-id>
+<pub-id pub-id-type="pmcid">PMC11135544</pub-id><pub-id pub-id-type="pmid">20822944</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vetr70737-cite-0005">
+<string-name name-style="western">
+<surname>Berendt</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Farquhar</surname>
+<given-names>RG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mandigers</surname>
+<given-names>PJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pakozdy</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bhatti</surname>
+<given-names>SF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Risio</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>International veterinary epilepsy task force consensus report on epilepsy definition, classification and terminology in companion animals</article-title>. <source>BMC Vet Res</source>. <year>2015</year>;<volume>11</volume>:<fpage>182</fpage>. <pub-id pub-id-type="doi">10.1186/s12917-015-0461-2</pub-id>
+<pub-id pub-id-type="pmcid">PMC4552272</pub-id><pub-id pub-id-type="pmid">26316133</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vetr70737-cite-0006">
+<string-name name-style="western">
+<surname>Muñana</surname>
+<given-names>KR</given-names>
+</string-name>. <article-title>Update: seizure management in small animal practice</article-title>. <source>Vet Clin North Am Small Anim Pract</source>. <year>2013</year>;<volume>43</volume>(<issue>5</issue>):<fpage>1127</fpage>‒<lpage>1147</lpage>. <pub-id pub-id-type="doi">10.1016/j.cvsm.2013.04.008</pub-id>
+<pub-id pub-id-type="pmid">23890243</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vetr70737-cite-0007">
+<string-name name-style="western">
+<surname>Raimondi</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shihab</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gutierrez‐Quintana</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Trevail</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sanchez‐Masian</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>Magnetic resonance imaging findings in epileptic cats with a normal interictal neurological examination: 188 cases</article-title>. <source>Vet Rec</source>. <year>2017</year>;<volume>180</volume>(<issue>25</issue>):<fpage>610</fpage>. <pub-id pub-id-type="doi">10.1136/vr.104142</pub-id>
+<pub-id pub-id-type="pmid">28386032</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vetr70737-cite-0008">
+<string-name name-style="western">
+<surname>Pakozdy</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Halasz</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Klang</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Epilepsy in cats: theory and practice</article-title>. <source>J Vet Intern Med</source>. <year>2014</year>;<volume>28</volume>(<issue>2</issue>):<fpage>255</fpage>‒<lpage>263</lpage>. <pub-id pub-id-type="doi">10.1111/jvim.12297</pub-id>. Erratum in: J Vet Intern Med. 2015;29(1):485.<pub-id pub-id-type="pmcid">PMC4857998</pub-id><pub-id pub-id-type="pmid">24438024</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vetr70737-cite-0009">
+<string-name name-style="western">
+<surname>Rusbridge</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Diagnosis and control of epilepsy in the cat</article-title>. <source>In Practice</source>. <year>2005</year>;<volume>27</volume>(<issue>4</issue>):<fpage>208</fpage>‒<lpage>214</lpage>. <pub-id pub-id-type="doi">10.1136/inpract.27.4.208</pub-id>
+</mixed-citation></ref><ref id="vetr70737-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vetr70737-cite-0010">
+<string-name name-style="western">
+<surname>De Risio</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bhatti</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Muñana</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Penderis</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stein</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tipold</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>International veterinary epilepsy task force consensus proposal: diagnostic approach to epilepsy in dogs</article-title>. <source>BMC Vet Res</source>. <year>2015</year>;<volume>11</volume>:<fpage>148</fpage>. <pub-id pub-id-type="doi">10.1186/s12917-015-0462-1</pub-id>
+<pub-id pub-id-type="pmcid">PMC4552251</pub-id><pub-id pub-id-type="pmid">26316175</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vetr70737-cite-0011">
+<string-name name-style="western">
+<surname>Hasegawa</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pakozdy</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Volk</surname>
+<given-names>HA</given-names>
+</string-name>. <article-title>Differentiating structural from idiopathic epilepsy in cats</article-title>. <source>Vet Rec</source>. <year>2017</year>;<volume>180</volume>(<issue>25</issue>):<fpage>608</fpage>‒<lpage>609</lpage>. <pub-id pub-id-type="doi">10.1136/vr.j2896</pub-id>
+<pub-id pub-id-type="pmid">28646057</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vetr70737-cite-0012">
+<string-name name-style="western">
+<surname>Smith Bailey</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dewey</surname>
+<given-names>CW</given-names>
+</string-name>. <article-title>The seizuring cat. Diagnostic work‐up and therapy</article-title>. <source>J Feline Med Surg</source>. <year>2009</year>;<volume>11</volume>(<issue>5</issue>):<fpage>385</fpage>‒<lpage>394</lpage>. <pub-id pub-id-type="doi">10.1016/j.jfms.2009.03.006</pub-id>
+<pub-id pub-id-type="pmcid">PMC11132542</pub-id><pub-id pub-id-type="pmid">19389638</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vetr70737-cite-0013">
+<string-name name-style="western">
+<surname>Barnes</surname>
+<given-names>HL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chrisman</surname>
+<given-names>CL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mariani</surname>
+<given-names>CL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sims</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alleman</surname>
+<given-names>AR</given-names>
+</string-name>. <article-title>Clinical signs, underlying cause, and outcome in cats with seizures: 17 cases (1997‒2002)</article-title>. <source>J Am Vet Med Assoc</source>. <year>2004</year>;<volume>225</volume>(<issue>11</issue>):<fpage>1723</fpage>‒<lpage>1726</lpage>. <pub-id pub-id-type="doi">10.2460/javma.2004.225.1723</pub-id>
+<pub-id pub-id-type="pmid">15626223</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vetr70737-cite-0014">
+<string-name name-style="western">
+<surname>Wahle</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brühschwein</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Matiasek</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Putschbach</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wagner</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mueller</surname>
+<given-names>RS</given-names>
+</string-name>, et al. <article-title>Clinical characterization of epilepsy of unknown cause in cats</article-title>. <source>J Vet Intern Med</source>. <year>2014</year>;<volume>28</volume>(<issue>1</issue>):<fpage>182</fpage>‒<lpage>188</lpage>. <pub-id pub-id-type="doi">10.1111/jvim.12250</pub-id>
+<pub-id pub-id-type="pmcid">PMC4895554</pub-id><pub-id pub-id-type="pmid">24237601</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vetr70737-cite-0015">
+<string-name name-style="western">
+<surname>Pakozdy</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gruber</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kneissl</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leschnik</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Halasz</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thalhammer</surname>
+<given-names>JG</given-names>
+</string-name>. <article-title>Complex partial cluster seizures in cats with orofacial involvement</article-title>. <source>J Feline Med Surg</source>. <year>2011</year>;<volume>13</volume>(<issue>10</issue>):<fpage>687</fpage>‒<lpage>693</lpage>. <pub-id pub-id-type="doi">10.1016/j.jfms.2011.05.014</pub-id>
+<pub-id pub-id-type="pmcid">PMC10832753</pub-id><pub-id pub-id-type="pmid">21795088</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vetr70737-cite-0016">
+<string-name name-style="western">
+<surname>O'Neill</surname>
+<given-names>DG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Phillipps</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Egan</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brodbelt</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Church</surname>
+<given-names>DB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Volk</surname>
+<given-names>HA</given-names>
+</string-name>. <article-title>Epidemiology of recurrent seizure disorders and epilepsy in cats under primary veterinary care in the United Kingdom</article-title>. <source>J Vet Intern Med</source>. <year>2020</year>;<volume>34</volume>(<issue>6</issue>):<fpage>2582</fpage>‒<lpage>2594</lpage>. <pub-id pub-id-type="doi">10.1111/jvim.15881</pub-id>
+<pub-id pub-id-type="pmcid">PMC7694832</pub-id><pub-id pub-id-type="pmid">32974979</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vetr70737-cite-0017">
+<string-name name-style="western">
+<surname>Bartlett</surname>
+<given-names>PC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Van Buren</surname>
+<given-names>JW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neterer</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Disease surveillance and referral bias in the veterinary medical database</article-title>. <source>Prev Vet Med</source>. <year>2010</year>;<volume>94</volume>(<issue>3‒4</issue>):<fpage>264</fpage>‒<lpage>271</lpage>. <pub-id pub-id-type="doi">10.1016/j.prevetmed.2010.01.007</pub-id>
+<pub-id pub-id-type="pmid">20129684</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="vetr70737-cite-0018">
+<string-name name-style="western">
+<surname>Hall</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Labruyere</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Volk</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cardy</surname>
+<given-names>TJ</given-names>
+</string-name>. <article-title>Estimation of the prevalence of idiopathic epilepsy and structural epilepsy in a general population of 900 dogs undergoing MRI for epileptic seizures</article-title>. <source>Vet Rec</source>. <year>2020</year>;<volume>187</volume>(<issue>10</issue>):<elocation-id>e89</elocation-id>. <pub-id pub-id-type="doi">10.1136/vr.105647</pub-id>
+<pub-id pub-id-type="pmid">32303666</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0019"><label>19</label><mixed-citation publication-type="miscellaneous" id="vetr70737-cite-0019">
+<article-title>Mai W. Diagnostic MRI in dogs and cats. 1st ed. CRC Press; 2018</article-title>.</mixed-citation></ref><ref id="vetr70737-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vetr70737-cite-0020">
+<string-name name-style="western">
+<surname>Whittaker</surname>
+<given-names>DE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Drees</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beltran</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>MRI and clinical characteristics of suspected cerebrovascular accident in nine cats</article-title>. <source>J Feline Med Surg</source>. <year>2018</year>;<volume>20</volume>(<issue>8</issue>):<fpage>674</fpage>‒<lpage>684</lpage>. <pub-id pub-id-type="doi">10.1177/1098612X17723775</pub-id>
+<pub-id pub-id-type="pmcid">PMC11104133</pub-id><pub-id pub-id-type="pmid">28820279</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vetr70737-cite-0021">
+<string-name name-style="western">
+<surname>Moretto</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beckmann</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Günther</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Herzig</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rampazzo</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suter</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Manifestations of hypertensive encephalopathy in cats</article-title>. <source>J Feline Med Surg</source>. <year>2023</year>;<volume>25</volume>(<issue>2</issue>):<elocation-id>1098612X231153357</elocation-id>. <pub-id pub-id-type="doi">10.1177/1098612X231153357</pub-id>
+<pub-id pub-id-type="pmcid">PMC10812077</pub-id><pub-id pub-id-type="pmid">36802953</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vetr70737-cite-0022">
+<string-name name-style="western">
+<surname>Crawford</surname>
+<given-names>AH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beltran</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Danciu</surname>
+<given-names>CG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yaffy</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Clinical presentation, diagnosis, treatment, and outcome in 8 dogs and 2 cats with global hypoxic‒ischemic brain injury (2010‒2022)</article-title>. <source>J Vet Intern Med</source>. <year>2023</year>;<volume>37</volume>(<issue>4</issue>):<fpage>1428</fpage>‒<lpage>1437</lpage>. <pub-id pub-id-type="doi">10.1111/jvim.16790</pub-id>
+<pub-id pub-id-type="pmcid">PMC10365066</pub-id><pub-id pub-id-type="pmid">37316975</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="vetr70737-cite-0023">
+<string-name name-style="western">
+<surname>O'Neill</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kent</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glass</surname>
+<given-names>EN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Platt</surname>
+<given-names>SR</given-names>
+</string-name>. <article-title>Clinicopathologic and MRI characteristics of presumptive hypertensive encephalopathy in two cats and two dogs</article-title>. <source>J Am Anim Hosp Assoc</source>. <year>2013</year>;<volume>49</volume>(<issue>6</issue>):<fpage>412</fpage>‒<lpage>420</lpage>. <pub-id pub-id-type="doi">10.5326/JAAHA-MS-5942</pub-id>
+<pub-id pub-id-type="pmid">24051253</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vetr70737-cite-0024">
+<string-name name-style="western">
+<surname>Troxel</surname>
+<given-names>MT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vite</surname>
+<given-names>CH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Massicotte</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McLear</surname>
+<given-names>RC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Van Winkle</surname>
+<given-names>TJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glass</surname>
+<given-names>EN</given-names>
+</string-name>, et al. <article-title>Magnetic resonance imaging features of feline intracranial neoplasia: retrospective analysis of 46 cats</article-title>. <source>J Vet Intern Med</source>. <year>2004</year>;<volume>18</volume>(<issue>2</issue>):<fpage>176</fpage>‒<lpage>189</lpage>. <pub-id pub-id-type="doi">10.1892/0891-6640(2004)18&lt;176:mrifof&gt;2.0.co;2</pub-id>
+<pub-id pub-id-type="pmid">15058768</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="vetr70737-cite-0025">
+<string-name name-style="western">
+<surname>Rissi</surname>
+<given-names>DR</given-names>
+</string-name>. <article-title>A review of primary central nervous system neoplasms of cats</article-title>. <source>Vet Pathol</source>. <year>2023</year>;<volume>60</volume>(<issue>3</issue>):<fpage>294</fpage>‒<lpage>307</lpage>. <pub-id pub-id-type="doi">10.1177/03009858231155400</pub-id>. Epub 2023 Feb 20.<pub-id pub-id-type="pmid">36803009</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="vetr70737-cite-0026">
+<string-name name-style="western">
+<surname>Carloni</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bernardini</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mattei</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Magistris</surname>
+<given-names>AV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Llabres‐Diaz</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williams</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Can MRI differentiate between ring‐enhancing gliomas and intra‐axial abscesses?</article-title>
+<source>Vet Radiol Ultrasound</source>. <year>2022</year>;<volume>63</volume>(<issue>5</issue>):<fpage>563</fpage>‒<lpage>572</lpage>. <pub-id pub-id-type="doi">10.1111/vru.13098</pub-id>
+<pub-id pub-id-type="pmid">35509117</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="vetr70737-cite-0027">
+<string-name name-style="western">
+<surname>Motta</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mandara</surname>
+<given-names>MT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Skerritt</surname>
+<given-names>GC</given-names>
+</string-name>. <article-title>Canine and feline intracranial meningiomas: an updated review</article-title>. <source>Vet J</source>. <year>2012</year>;<volume>192</volume>(<issue>2</issue>):<fpage>153</fpage>‒<lpage>165</lpage>. <pub-id pub-id-type="doi">10.1016/j.tvjl.2011.10.008</pub-id>
+<pub-id pub-id-type="pmid">22104505</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="vetr70737-cite-0028">
+<string-name name-style="western">
+<surname>Negrin</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lamb</surname>
+<given-names>CR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cappello</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cherubini</surname>
+<given-names>GB</given-names>
+</string-name>. <article-title>Results of magnetic resonance imaging in 14 cats with meningoencephalitis</article-title>. <source>J Feline Med Surg</source>. <year>2007</year>;<volume>9</volume>(<issue>2</issue>):<fpage>109</fpage>‒<lpage>116</lpage>. <pub-id pub-id-type="doi">10.1016/j.jfms.2006.09.001</pub-id>
+<pub-id pub-id-type="pmcid">PMC7129172</pub-id><pub-id pub-id-type="pmid">17052935</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="vetr70737-cite-0029">
+<string-name name-style="western">
+<surname>Crawford</surname>
+<given-names>AH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stoll</surname>
+<given-names>AL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sanchez‐Masian</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shea</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Michaels</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fraser</surname>
+<given-names>AR</given-names>
+</string-name>, et al. <article-title>Clinicopathologic features and magnetic resonance imaging findings in 24 cats with histopathologically confirmed neurologic feline infectious peritonitis</article-title>. <source>J Vet Intern Med</source>. <year>2017</year>;<volume>31</volume>(<issue>5</issue>):<fpage>1477</fpage>‒<lpage>1486</lpage>. <pub-id pub-id-type="doi">10.1111/jvim.14791</pub-id>
+<pub-id pub-id-type="pmcid">PMC5598904</pub-id><pub-id pub-id-type="pmid">28833469</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="vetr70737-cite-0030">
+<string-name name-style="western">
+<surname>Crawford</surname>
+<given-names>AH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Drees</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beltran</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>MRI and clinical resolution of a suspected intracranial toxoplasma granuloma with medical treatment in a domestic short hair cat</article-title>. <source>Vet Rec Case Rep</source>. <year>2017</year>;<volume>5</volume>(<issue>2</issue>):<elocation-id>e000480</elocation-id>. <pub-id pub-id-type="doi">10.1136/vetreccr-2017-000480</pub-id>
+</mixed-citation></ref><ref id="vetr70737-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="vetr70737-cite-0031">
+<string-name name-style="western">
+<surname>Schmied</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scharf</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hilbe</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Michal</surname>
+<given-names>U</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tomsa</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steffen</surname>
+<given-names>F</given-names>
+</string-name>. <article-title>Magnetic resonance imaging of feline hippocampal necrosis</article-title>. <source>Vet Radiol Ultrasound.</source>
+<year>2008</year>;<volume>49</volume>(<issue>4</issue>):<fpage>343</fpage>‒<lpage>349</lpage>. <pub-id pub-id-type="doi">10.1111/j.1740-8261.2008.00377.x</pub-id>. Erratum in: Vet Radiol Ultrasound. 2008;49(5):497.<pub-id pub-id-type="pmid">18720764</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="vetr70737-cite-0032">
+<string-name name-style="western">
+<surname>Fors</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Van Meervenne</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jeserevics</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rakauskas</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cizinauskas</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Feline hippocampal and piriform lobe necrosis as a consequence of severe cluster seizures in two cats in Finland</article-title>. <source>Acta Vet Scand</source>. <year>2015</year>;<volume>57</volume>(<issue>1</issue>):<fpage>41</fpage>. <pub-id pub-id-type="doi">10.1186/s13028-015-0127-x</pub-id>
+<pub-id pub-id-type="pmcid">PMC4515920</pub-id><pub-id pub-id-type="pmid">26215252</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="vetr70737-cite-0033">
+<string-name name-style="western">
+<surname>MacKillop</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>Magnetic resonance imaging of intracranial malformations in dogs and cats</article-title>. <source>Vet Radiol Ultrasound</source>. <year>2011</year>;<volume>52</volume>(1 Suppl <issue>1</issue>):<fpage>S42</fpage>‒<lpage>S51</lpage>. <pub-id pub-id-type="doi">10.1111/j.1740-8261.2010.01784.x</pub-id>
+<pub-id pub-id-type="pmid">21392155</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="vetr70737-cite-0034">
+<string-name name-style="western">
+<surname>Boccanera</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stabile</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Corvi</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mariscoli</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mandara</surname>
+<given-names>MT</given-names>
+</string-name>. <article-title>Hydrocephalus, supratentorial diverticulum and agenesis of the interthalamic adhesion and corpus callosum in a cat: MRI findings, treatment and follow‐up</article-title>. <source>Vet Rec Case Rep</source>. <year>2018</year>;<volume>6</volume>(<issue>1</issue>):<elocation-id>e000416</elocation-id>. <pub-id pub-id-type="doi">10.1136/vetreccr-2016-000416</pub-id>
+</mixed-citation></ref><ref id="vetr70737-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="vetr70737-cite-0035">
+<string-name name-style="western">
+<surname>Katz</surname>
+<given-names>ML</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buckley</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Biegen</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O'Brien</surname>
+<given-names>DP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>GC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Warren</surname>
+<given-names>WC</given-names>
+</string-name>, et al. <article-title>Neuronal ceroid lipofuscinosis in a domestic cat associated with a DNA sequence variant that creates a premature stop codon in <italic toggle="yes">CLN6</italic>
+</article-title>. <source>G3 (Bethesda)</source>. <year>2020</year>;<volume>10</volume>(<issue>8</issue>):<fpage>2741</fpage>‒<lpage>2751</lpage>. <pub-id pub-id-type="doi">10.1534/g3.120.401407</pub-id>
+<pub-id pub-id-type="pmcid">PMC7407459</pub-id><pub-id pub-id-type="pmid">32518081</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="vetr70737-cite-0036">
+<string-name name-style="western">
+<surname>Vite</surname>
+<given-names>CH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McGowan</surname>
+<given-names>JC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Braund</surname>
+<given-names>KG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Drobatz</surname>
+<given-names>KJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glickson</surname>
+<given-names>JD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wolfe</surname>
+<given-names>JH</given-names>
+</string-name>, et al. <article-title>Histopathology, electrodiagnostic testing, and magnetic resonance imaging show significant peripheral and central nervous system myelin abnormalities in the cat model of alpha‐mannosidosis</article-title>. <source>J Neuropathol Exp Neurol</source>. <year>2001</year>;<volume>60</volume>(<issue>8</issue>):<fpage>817</fpage>‒<lpage>828</lpage>. <pub-id pub-id-type="doi">10.1093/jnen/60.8.817</pub-id>
+<pub-id pub-id-type="pmid">11487056</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="vetr70737-cite-0037">
+<string-name name-style="western">
+<surname>Vite</surname>
+<given-names>CH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Magnitsky</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aleman</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O'Donnell</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cullen</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ding</surname>
+<given-names>W</given-names>
+</string-name>, et al. <article-title>Apparent diffusion coefficient reveals gray and white matter disease, and T2 mapping detects white matter disease in the brain in feline alpha‐mannosidosis</article-title>. <source>AJNR Am J Neuroradiol</source>. <year>2008</year>;<volume>29</volume>(<issue>2</issue>):<fpage>308</fpage>‒<lpage>313</lpage>. <pub-id pub-id-type="doi">10.3174/ajnr.A0791</pub-id>
+<pub-id pub-id-type="pmcid">PMC8118998</pub-id><pub-id pub-id-type="pmid">17974615</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="vetr70737-cite-0038">
+<string-name name-style="western">
+<surname>Fernandes</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cherubini</surname>
+<given-names>GB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caine</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Palus</surname>
+<given-names>V</given-names>
+</string-name>. <article-title>Magnetic resonance findings in a domestic short‐hair cat with presumptive mucopolysaccharidosis</article-title>. <source>Vet Rec Case Rep</source>. <year>2013</year>;<volume>1</volume>:<elocation-id>e000013</elocation-id>. <pub-id pub-id-type="doi">10.1136/vetreccr-2013-000013</pub-id>
+</mixed-citation></ref><ref id="vetr70737-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="vetr70737-cite-0039">
+<string-name name-style="western">
+<surname>Colverde</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gagliardo</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Falzone</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gandini</surname>
+<given-names>G</given-names>
+</string-name>. <article-title>Clinical and MRI findings in two unrelated cats with globoid cell leucodystrophy</article-title>. <source>Vet Rec Case Rep</source>. <year>2020</year>;<volume>8</volume>(<issue>2</issue>):<elocation-id>e001129</elocation-id>. <pub-id pub-id-type="doi">10.1136/vetreccr-2020-001129</pub-id>
+</mixed-citation></ref><ref id="vetr70737-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="vetr70737-cite-0040">
+<string-name name-style="western">
+<surname>Arrol</surname>
+<given-names>LP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kerrins</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yamakawa</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>
+<given-names>PM</given-names>
+</string-name>. <article-title>Fucosidosis in a domestic shorthair cat</article-title>. <source>J Feline Med Surg</source>. <year>2011</year>;<volume>13</volume>(<issue>2</issue>):<fpage>120</fpage>‒<lpage>124</lpage>. <pub-id pub-id-type="doi">10.1016/j.jfms.2010.09.001</pub-id>
+<pub-id pub-id-type="pmcid">PMC10822325</pub-id><pub-id pub-id-type="pmid">21115380</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="vetr70737-cite-0041">
+<string-name name-style="western">
+<surname>Hasegawa</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tamura</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nakamoto</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Matsuki</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Takahashi</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fujita</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Magnetic resonance findings of the corpus callosum in canine and feline lysosomal storage diseases</article-title>. <source>PLoS One</source>. <year>2013</year>;<volume>8</volume>(<issue>12</issue>):<elocation-id>e83455</elocation-id>. <pub-id pub-id-type="doi">10.1371/journal.pone.0083455</pub-id>
+<pub-id pub-id-type="pmcid">PMC3873931</pub-id><pub-id pub-id-type="pmid">24386203</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="vetr70737-cite-0042">
+<string-name name-style="western">
+<surname>Torisu</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Washizu</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hasegawa</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Orima</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>Brain magnetic resonance imaging characteristics in dogs and cats with congenital portosystemic shunts</article-title>. <source>Vet Radiol Ultrasound</source>. <year>2005</year>;<volume>46</volume>(<issue>6</issue>):<fpage>447</fpage>‒<lpage>451</lpage>. <pub-id pub-id-type="doi">10.1111/j.1740-8261.2005.00082.x</pub-id>
+<pub-id pub-id-type="pmid">16396258</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="vetr70737-cite-0043">
+<string-name name-style="western">
+<surname>Espadas</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ricci</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McConnell</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sanchez‐Masian</surname>
+<given-names>D</given-names>
+</string-name>. MRI, <article-title>CT and histopathological findings in a cat with hypovitaminosis A</article-title>. <source>Vet Rec Case Rep</source>. <year>2017</year>;<volume>5</volume>:<elocation-id>e000467</elocation-id>. <pub-id pub-id-type="doi">10.1136/vetreccr-2017-000467</pub-id>
+</mixed-citation></ref><ref id="vetr70737-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="vetr70737-cite-0044">
+<string-name name-style="western">
+<surname>Palus</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Penderis</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jakovljevic</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cherubini</surname>
+<given-names>GB</given-names>
+</string-name>. <article-title>Thiamine deficiency in a cat: resolution of MRI abnormalities following thiamine supplementation</article-title>. <source>J Feline Med Surg</source>. <year>2010</year>;<volume>12</volume>(<issue>10</issue>):<fpage>807</fpage>‒<lpage>810</lpage>. <pub-id pub-id-type="doi">10.1016/j.jfms.2010.04.005</pub-id>
+<pub-id pub-id-type="pmcid">PMC7128264</pub-id><pub-id pub-id-type="pmid">20674425</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="vetr70737-cite-0045">
+<string-name name-style="western">
+<surname>Penderis</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McConnell</surname>
+<given-names>JF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Calvin</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Magnetic resonance imaging features of thiamine deficiency in a cat</article-title>. <source>Vet Rec</source>. <year>2007</year>;<volume>160</volume>(<issue>8</issue>):<fpage>270</fpage>‒<lpage>272</lpage>. <pub-id pub-id-type="doi">10.1136/vr.160.8.270</pub-id>
+<pub-id pub-id-type="pmid">17322361</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="vetr70737-cite-0046">
+<string-name name-style="western">
+<surname>Chang</surname>
+<given-names>YP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chiu</surname>
+<given-names>PY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lin</surname>
+<given-names>CT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>IH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>CH</given-names>
+</string-name>. <article-title>Outbreak of thiamine deficiency in cats associated with the feeding of defective dry food</article-title>. <source>J Feline Med Surg</source>. <year>2017</year>;<volume>19</volume>(<issue>4</issue>):<fpage>336</fpage>‒<lpage>343</lpage>. <pub-id pub-id-type="doi">10.1177/1098612X15625353</pub-id>
+<pub-id pub-id-type="pmcid">PMC11119653</pub-id><pub-id pub-id-type="pmid">26783020</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="vetr70737-cite-0047">
+<string-name name-style="western">
+<surname>Caine</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brash</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Risio</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Van Dijk</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cherubini</surname>
+<given-names>GB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dennis</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>MRI in 30 cats with traumatic brain injury</article-title>. <source>J Feline Med Surg</source>. <year>2019</year>;<volume>21</volume>(<issue>12</issue>):<fpage>1111</fpage>‒<lpage>1119</lpage>. <pub-id pub-id-type="doi">10.1177/1098612X18819162</pub-id>
+<pub-id pub-id-type="pmcid">PMC10814270</pub-id><pub-id pub-id-type="pmid">30565962</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="vetr70737-cite-0048">
+<string-name name-style="western">
+<surname>Edwards</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Garcia Mora</surname>
+<given-names>JK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fowler</surname>
+<given-names>KM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vezza</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robertson</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Daniel</surname>
+<given-names>GB</given-names>
+</string-name>, et al. <article-title>Magnetic resonance and computed tomographic imaging characteristics and potential molecular mechanisms of feline meningioma associated calvarial hyperostosis</article-title>. <source>Vet Comp Oncol</source>. <year>2024</year>;<volume>22</volume>(<issue>2</issue>):<fpage>174</fpage>‒<lpage>185</lpage>. <pub-id pub-id-type="doi">10.1111/vco.12964</pub-id>
+<pub-id pub-id-type="pmid">38332673</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="vetr70737-cite-0049">
+<string-name name-style="western">
+<surname>Riegler</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pákozdy</surname>
+<given-names>Á</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Klang</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tichy</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Braunöder</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Prüllage</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Magnetresonanztomographische Befunde bei 143 Katzen mit Epilepsie [Magnetic resonance imaging findings in 143 epileptic cats]</article-title>. <source>Tierarztl Prax Ausg K Kleintiere Heimtiere</source>. <year>2022</year>;<volume>50</volume>(<issue>1</issue>):<fpage>13</fpage>‒<lpage>22</lpage>. German. <pub-id pub-id-type="doi">10.1055/a-1697-4729</pub-id>. Epub 2022 Mar 2. PMID: 35235959.<pub-id pub-id-type="pmid">35235959</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="vetr70737-cite-0050">
+<string-name name-style="western">
+<surname>Marsh</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Corsini</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Van Dijk</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gutierrez‐Quintana</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Risio</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Prevalence and clinical characteristics of phenobarbitone‐associated adverse effects in epileptic cats</article-title>. <source>J Feline Med Surg</source>. <year>2021</year>;<volume>23</volume>(<issue>2</issue>):<fpage>59</fpage>‒<lpage>66</lpage>. <pub-id pub-id-type="doi">10.1177/1098612X20924925</pub-id>
+<pub-id pub-id-type="pmcid">PMC10741352</pub-id><pub-id pub-id-type="pmid">32484071</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="vetr70737-cite-0051">
+<string-name name-style="western">
+<surname>Jankauskas</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tamosauskaite</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gradeckienė</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Čižinauskas</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kvitka</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Riškevičienė</surname>
+<given-names>V</given-names>
+</string-name>. <article-title>Clinical and diagnostic features of feline epilepsy: distribution of seizure types and associated factors</article-title>. <source>Animals (Basel)</source>. <year>2025</year>;<volume>15</volume>(<issue>23</issue>):<elocation-id>3497</elocation-id>. <pub-id pub-id-type="doi">10.3390/ani15233497</pub-id>
+<pub-id pub-id-type="pmcid">PMC12691115</pub-id><pub-id pub-id-type="pmid">41375554</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="vetr70737-cite-0052">
+<string-name name-style="western">
+<surname>Wagner</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosati</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Molin</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Foitzik</surname>
+<given-names>U</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wahle</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fischer</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Hippocampal sclerosis in feline epilepsy</article-title>. <source>Brain Pathol</source>. <year>2014</year>;<volume>24</volume>(<issue>6</issue>):<fpage>607</fpage>‒<lpage>619</lpage>. <pub-id pub-id-type="doi">10.1111/bpa.12147</pub-id>
+<pub-id pub-id-type="pmcid">PMC8029488</pub-id><pub-id pub-id-type="pmid">24698012</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="vetr70737-cite-0053">
+<string-name name-style="western">
+<surname>Pakozdy</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Halasz</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Klang</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bauer</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leschnik</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tichy</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Suspected limbic encephalitis and seizure in cats associated with voltage‐gated potassium channel (VGKC) complex antibody</article-title>. <source>J Vet Intern Med</source>. <year>2013</year>;<volume>27</volume>(<issue>1</issue>):<fpage>212</fpage>‒<lpage>214</lpage>. <pub-id pub-id-type="doi">10.1111/jvim.12026</pub-id>
+<pub-id pub-id-type="pmid">23278981</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="vetr70737-cite-0054">
+<string-name name-style="western">
+<surname>Glantschnigg‐Eisl</surname>
+<given-names>U</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Klang</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kneissl</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lang</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Waters</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Irani</surname>
+<given-names>SR</given-names>
+</string-name>, et al. <article-title>A feline model of spontaneously occurring autoimmune limbic encephalitis</article-title>. <source>Vet J</source>. <year>2023</year>;<volume>296‒297</volume>:<elocation-id>105974</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.tvjl.2023.105974</pub-id>
+<pub-id pub-id-type="pmid">36958405</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0055"><label>55</label><mixed-citation publication-type="journal" id="vetr70737-cite-0055">
+<string-name name-style="western">
+<surname>Troxel</surname>
+<given-names>MT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vite</surname>
+<given-names>CH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Van Winkle</surname>
+<given-names>TJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Newton</surname>
+<given-names>AL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tiches</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dayrell‐Hart</surname>
+<given-names>B</given-names>
+</string-name>, et al. <article-title>Feline intracranial neoplasia: retrospective review of 160 cases (1985‒2001)</article-title>. <source>J Vet Intern Med</source>. <year>2003</year>;<volume>17</volume>(<issue>6</issue>):<fpage>850</fpage>‒<lpage>859</lpage>. <pub-id pub-id-type="doi">10.1111/j.1939-1676.2003.tb02525.x</pub-id>
+<pub-id pub-id-type="pmid">14658723</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0056"><label>56</label><mixed-citation publication-type="journal" id="vetr70737-cite-0056">
+<string-name name-style="western">
+<surname>Tomek</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cizinauskas</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Doherr</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gandini</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jaggy</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Intracranial neoplasia in 61 cats: localisation, tumour types and seizure patterns</article-title>. <source>J Feline Med Surg</source>. <year>2006</year>;<volume>8</volume>(<issue>4</issue>):<fpage>243</fpage>‒<lpage>253</lpage>. <pub-id pub-id-type="doi">10.1016/j.jfms.2006.01.005</pub-id>
+<pub-id pub-id-type="pmcid">PMC10822545</pub-id><pub-id pub-id-type="pmid">16600653</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0057"><label>57</label><mixed-citation publication-type="journal" id="vetr70737-cite-0057">
+<string-name name-style="western">
+<surname>Wolff</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Holmes</surname>
+<given-names>SP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Young</surname>
+<given-names>BD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>AV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kent</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Platt</surname>
+<given-names>SR</given-names>
+</string-name>, et al. <article-title>Magnetic resonance imaging for the differentiation of neoplastic, inflammatory, and cerebrovascular brain disease in dogs</article-title>. <source>J Vet Intern Med</source>. <year>2012</year>;<volume>26</volume>(<issue>3</issue>):<fpage>589</fpage>‒<lpage>597</lpage>. <pub-id pub-id-type="doi">10.1111/j.1939-1676.2012.00899.x</pub-id>
+<pub-id pub-id-type="pmid">22404482</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0058"><label>58</label><mixed-citation publication-type="journal" id="vetr70737-cite-0058">
+<string-name name-style="western">
+<surname>Majercikova</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rütgen</surname>
+<given-names>BC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Luckschander‐Zeller</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lörincz</surname>
+<given-names>BA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pakozdy</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Diagnostic value of cerebrospinal fluid analysis in epileptic cats with unremarkable brain MRI or hippocampal signal changes only</article-title>. <source>J Feline Med Surg</source>. <year>2023</year>;<volume>25</volume>(<issue>3</issue>):<elocation-id>1098612X231158573</elocation-id>. <pub-id pub-id-type="doi">10.1177/1098612X231158573</pub-id>
+<pub-id pub-id-type="pmcid">PMC10812015</pub-id><pub-id pub-id-type="pmid">36995228</pub-id></mixed-citation></ref><ref id="vetr70737-bib-0059"><label>59</label><mixed-citation publication-type="journal" id="vetr70737-cite-0059">
+<string-name name-style="western">
+<surname>Packer</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berendt</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bhatti</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Charalambous</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cizinauskas</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Risio</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>Inter‐observer agreement of canine and feline paroxysmal event semiology and classification by veterinary neurology specialists and non‐specialists</article-title>. <source>BMC Vet Res</source>. <year>2015</year>;<volume>11</volume>:<fpage>39</fpage>. <pub-id pub-id-type="doi">10.1186/s12917-015-0356-2</pub-id>
+<pub-id pub-id-type="pmcid">PMC4337258</pub-id><pub-id pub-id-type="pmid">25881213</pub-id></mixed-citation></ref></ref-list></back></article>

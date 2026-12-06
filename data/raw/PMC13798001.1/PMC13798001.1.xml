@@ -1,0 +1,1297 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vms371352" xml:lang="en" article-type="review-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Med Sci</journal-id><journal-id journal-id-type="iso-abbrev">Vet Med Sci</journal-id><journal-id journal-id-type="pmc-domain-id">3144</journal-id><journal-id journal-id-type="pmc-domain">vetmedsci</journal-id><journal-id journal-id-type="nlm-id">101678837</journal-id><journal-id journal-id-type="publisher-id">VMS3</journal-id><journal-title-group><journal-title>Veterinary Medicine and Science</journal-title></journal-title-group><issn pub-type="epub">2053-1095</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13798001</article-id><article-id pub-id-type="pmcid-ver">PMC13798001.1</article-id><article-id pub-id-type="pmcaid">13798001</article-id><article-id pub-id-type="pmcaiid">13798001</article-id><article-id pub-id-type="pmid">43080204</article-id><article-id pub-id-type="doi">10.1002/vms3.71352</article-id><article-id pub-id-type="publisher-id">VMS371352</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Review</subject></subj-group><subj-group subj-group-type="heading"><subject>Review</subject><subj-group subj-group-type="heading"><subject>Ruminants</subject></subj-group></subj-group></article-categories><title-group><article-title>Serosurveillance of Peste Des Petits Ruminants Virus in Sheep and Goats in South Asia: A Systematic Review and Meta‐Analysis</article-title></title-group><contrib-group><contrib id="vms371352-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Ahmed</surname><given-names initials="MJ">Md Jisan</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5113-520X</contrib-id><xref rid="vms371352-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="vms371352-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>jisan.path1506605@sau.edu.bd</email></address></contrib><contrib id="vms371352-cr-0002" contrib-type="author"><name name-style="western"><surname>Hossain</surname><given-names initials="MI">Md Imran</given-names></name><xref rid="vms371352-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="vms371352-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vms371352-cr-0003" contrib-type="author"><name name-style="western"><surname>Chalise</surname><given-names initials="R">Ritu</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0001-9231-1994</contrib-id><xref rid="vms371352-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="vms371352-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="vms371352-cr-0004" contrib-type="author"><name name-style="western"><surname>Rahman</surname><given-names initials="MA">Md Arifur</given-names></name><xref rid="vms371352-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="vms371352-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="vms371352-cr-0005" contrib-type="author"><name name-style="western"><surname>Bhandari</surname><given-names initials="P">Prajwal</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0004-0673-0255</contrib-id><xref rid="vms371352-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="vms371352-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="vms371352-cr-0006" contrib-type="author"><name name-style="western"><surname>Bhuiyan</surname><given-names initials="MIH">Md Ismile Hossain</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0006-8325-3813</contrib-id><xref rid="vms371352-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="vms371352-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="vms371352-cr-0007" contrib-type="author"><name name-style="western"><surname>Sikder</surname><given-names initials="T">Tahmina</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3144-2739</contrib-id><xref rid="vms371352-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vms371352-cr-0008" contrib-type="author"><name name-style="western"><surname>Khatun</surname><given-names initials="A">Amina</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8384-1854</contrib-id><xref rid="vms371352-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vms371352-cr-0009" contrib-type="author"><name name-style="western"><surname>Hossain</surname><given-names initials="D">Delower</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9269-5353</contrib-id><xref rid="vms371352-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="vms371352-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib></contrib-group><aff id="vms371352-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>Association of Coding, Technology, and Genomics (ACTG)</institution>
+<city>Dhaka</city>
+<country country="BD">Bangladesh</country>
+</aff><aff id="vms371352-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pathology</named-content>
+<named-content content-type="organisation-division">Faculty of Animal Science and Veterinary Medicine</named-content>
+<institution>Sher‐e‐Bangla Agricultural University (SAU)</institution>
+<city>Dhaka</city>
+<country country="BD">Bangladesh</country>
+</aff><aff id="vms371352-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Microbiology and Parasitology</named-content>
+<named-content content-type="organisation-division">Faculty of Animal Science and Veterinary Medicine</named-content>
+<institution>Sher‐e‐Bangla Agricultural University (SAU)</institution>
+<city>Dhaka</city>
+<country country="BD">Bangladesh</country>
+</aff><aff id="vms371352-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Surgery and Theriogenology</named-content>
+<named-content content-type="organisation-division">Faculty of Animal Science and Veterinary Medicine</named-content>
+<institution>Sher‐e‐Bangla Agricultural University (SAU)</institution>
+<city>Dhaka</city>
+<country country="BD">Bangladesh</country>
+</aff><aff id="vms371352-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Department of Animal Production and Management</named-content>
+<named-content content-type="organisation-division">Faculty of Animal Science and Veterinary Medicine</named-content>
+<institution>Sher‐e‐Bangla Agricultural University (SAU)</institution>
+<city>Dhaka</city>
+<country country="BD">Bangladesh</country>
+</aff><aff id="vms371352-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">Department of Medicine and Public Health</named-content>
+<named-content content-type="organisation-division">Faculty of Animal Science and Veterinary Medicine</named-content>
+<institution>Sher‐e‐Bangla Agricultural University (SAU)</institution>
+<city>Dhaka</city>
+<country country="BD">Bangladesh</country>
+</aff><pub-date pub-type="epub"><day>25</day><month>11</month><year>2026</year></pub-date><pub-date pub-type="collection"><month>11</month><year>2026</year></pub-date><volume>12</volume><issue seq="910">6</issue><issue-id pub-id-type="pmc-issue-id">522433</issue-id><issue-id pub-id-type="doi">10.1002/vms3.v12.6</issue-id><elocation-id>e71352</elocation-id><history><date date-type="rev-recd"><day>01</day><month>10</month><year>2026</year></date><date date-type="received"><day>19</day><month>1</month><year>2026</year></date><date date-type="accepted"><day>06</day><month>11</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>25</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>26</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-30 10:39:22.173"><day>30</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Medicine and Science</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VMS3-12-e71352.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VMS3-12-e71352.pdf"/><abstract><title>ABSTRACT</title><sec id="vms371352-sec-0010"><title>Background</title><p>Peste des petits ruminants (PPR), also known as the goat plague, is a highly contagious, economically important disease affecting small ruminants and significantly impacting the global livestock industry and international animal traffic.</p></sec><sec id="vms371352-sec-0020"><title>Objective</title><p>The present study aimed to use a systematic approach to assess the pooled seroprevalence of PPR virus (PPRV) in sheep and goats in South Asia.</p></sec><sec id="vms371352-sec-0030"><title>Methods</title><p>A thorough search of various databases was conducted to identify published research articles reporting seroprevalence of PPRV in small ruminants in South Asia between January 2000 and June 2025. The articles were selected according to specific inclusion and exclusion criteria. As heterogeneity among the studies was significant, the pooled seroprevalence was estimated using a random‐effects meta‐analysis model.</p></sec><sec id="vms371352-sec-0040"><title>Results</title><p>In sheep and goats, the estimated pooled seroprevalence of PPR was 44.97% (95% confidence interval (CI): 38.63–51.40), whereas it was 45.72% (95% CI: 39.01–52.51) in goats and 41.94% (95% CI: 35.35–48.67) in sheep. Subgroup analysis by country and vaccination status revealed that, overall, the pooled seroprevalence of PPRV in sheep and goats was higher in Nepal (63.24%, 95% CI: 29.33–91.06) and in vaccinated animals (53.38%, 95% CI: 42.09–64.50).</p></sec><sec id="vms371352-sec-0050"><title>Conclusion</title><p>This study highlights the need for coordinated actions, including surveillance and strict biosecurity measures, to effectively control and eradicate the disease. Moreover, authorities should adopt evidence‐based strategies to support the global goal of eradicating PPR by 2030.</p></sec></abstract><abstract id="vms371352-abs-0001" abstract-type="graphical"><p>The pooled seroprevalence of PPRV among small ruminants in South Asia was high at 44.97% (95% CI: 38.63–51.40), indicating widespread exposure across the region. Species‐wise analysis revealed a slightly higher prevalence in goats (45.72%, 95% CI: 39.01–52.51) compared to sheep (41.94%, 95% CI: 35.35–48.67). Subgroup findings highlighted notable heterogeneity, with the highest seroprevalence observed in Nepal (63.24%) and among vaccinated animals (53.38%), suggesting ongoing virus circulation despite vaccination efforts. 
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VMS3-12-e71352-g002.webp"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vms371352-kwd-0001">meta‐analysis</kwd><kwd id="vms371352-kwd-0002">peste des petits ruminants virus (PPRV)</kwd><kwd id="vms371352-kwd-0003">seroprevalence</kwd><kwd id="vms371352-kwd-0004">small ruminants</kwd><kwd id="vms371352-kwd-0005">South Asia</kwd></kwd-group><counts><fig-count count="5"/><table-count count="4"/><page-count count="15"/><word-count count="10072"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>November 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:25.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><def-list list-content="abbreviations" id="vms371352-dl-0001"><title>Abbreviations</title><def-item><term>CI</term><def><p>confidence interval</p></def></def-item><def-item><term>ELISA</term><def><p>enzyme‐linked immunosorbent assay</p></def></def-item><def-item><term>HI</term><def><p>haemagglutination inhibition</p></def></def-item><def-item><term>JBI</term><def><p>Joanna Briggs Institute</p></def></def-item><def-item><term>OIE</term><def><p>Office International des Epizooties</p></def></def-item><def-item><term>PPR</term><def><p>peste des petits ruminants</p></def></def-item><def-item><term>PPRV</term><def><p>peste des petits ruminants virus</p></def></def-item><def-item><term>PRISMA</term><def><p>Preferred Reporting Items for Systematic Reviews and Meta‐Analyses</p></def></def-item><def-item><term>WOAH</term><def><p>World Organization for Animal Health</p></def></def-item></def-list><sec id="vms371352-sec-0060"><label>1</label><title>Introduction</title><p>
+<italic toggle="yes">Peste des petits ruminants</italic> (PPR) is a highly contagious and economically important viral transboundary animal disease (TAD) that affects small ruminants predominantly in sheep and goats and poses a significant threat to the health and productivity of these animals. The disease is also known by several other names, such as ‘goat plague’, ‘ovine rinderpest’, ‘kata’ and ‘stomatitis–pneumonitis syndrome’ (Zafar et al. <xref rid="vms371352-bib-0104" ref-type="bibr">2024</xref>). The World Organization for Animal Health (WOAH, formerly OIE) has categorized PPR as a list‐A disease because of its highly infectious characteristics (Clemmons et al. <xref rid="vms371352-bib-0033" ref-type="bibr">2021</xref>). PPR is caused by the PPR virus (PPRV), which is classified under the <italic toggle="yes">Morbillivirus</italic> genus and belongs to the Paramyxoviridae virus family (Kalhoro et al. <xref rid="vms371352-bib-0061" ref-type="bibr">2019</xref>). PPR was first identified in the 1940s in the Ivory Coast, West Africa and has since spread worldwide, now affecting more than 70 countries (according to WOAH), with more than 20 considered at risk on the basis of epidemiological data (Jones et al. <xref rid="vms371352-bib-0058" ref-type="bibr">2016</xref>; Mondal et al. <xref rid="vms371352-bib-0072" ref-type="bibr">2024</xref>). Over 90% of the world's small ruminants, including sheep and goats, are in developing countries, where they support food security, trade and the livelihoods of small‐scale farmers (Herrero et al. <xref rid="vms371352-bib-0052" ref-type="bibr">2013</xref>). However, sustainable small‐ruminant farming, especially sheep and goat farming, is always challenging in developing regions, particularly in Asia, due to the PPR. In South Asia, PPR was first detected in southern India (1987), Bangladesh (1993), Pakistan (1994) and Nepal (1995) (Munibullah et al. <xref rid="vms371352-bib-0074" ref-type="bibr">2022</xref>; Clarke et al. <xref rid="vms371352-bib-0032" ref-type="bibr">2018</xref>). PPR causes huge economic losses estimated at approximately $3012.6 million annually in South Asian countries (Munibullah et al. <xref rid="vms371352-bib-0074" ref-type="bibr">2022</xref>).</p><p>The variation in PPR seroprevalence may be attributed to several factors, including the occurrence of PPRV outbreaks in specific regions, differences in diagnostic methods, the source and selection of samples, sampling techniques, the time period and the particular animal species examined (Yizengaw et al. <xref rid="vms371352-bib-0100" ref-type="bibr">2021</xref>). In many studies, the seroprevalence of PPRV has been reported to range from 30.91% to 54.2% in India (Balamurugan et al. <xref rid="vms371352-bib-0023" ref-type="bibr">2020</xref>), whereas in Bangladesh, it typically ranges between 20% and 30% (Clarke et al. <xref rid="vms371352-bib-0032" ref-type="bibr">2018</xref>). Despite the variations in epidemiological, diagnostic and vaccine production capacities across South Asian countries, Bangladesh, India, Nepal and Pakistan have demonstrated a strong commitment to implement national action plans aligned with the global PPR eradication campaign (Samad et al. <xref rid="vms371352-bib-0087" ref-type="bibr">2019</xref>).</p><p>PPRV transmission occurs primarily through aerosols and direct contact between infected and susceptible animals (Fournié et al. <xref rid="vms371352-bib-0045" ref-type="bibr">2018</xref>). The incubation period of PPR typically ranges from 4 to 6 days but can last up to 14 days. Clinical signs include fever, ocular‐nasal discharge, eroded oral mucosal lesions, diarrhoea and pneumonia (Naznin et al. <xref rid="vms371352-bib-0076" ref-type="bibr">2014</xref>). PPRV usually causes high morbidity and mortality, sometimes reaching up to 100% among susceptible non‐vaccinated hosts (Parida et al. <xref rid="vms371352-bib-0081" ref-type="bibr">2016</xref>). Disease severity is influenced by various factors, including host species, age, sex, breed, immune status and previous exposure (Abubakar et al. <xref rid="vms371352-bib-0006" ref-type="bibr">2016</xref>). Small ruminants, especially sheep and goats in endemic regions, often develop lifelong immunity after infection, whereas naïve populations contribute to the continued circulation of the virus (Mariner et al. <xref rid="vms371352-bib-0068" ref-type="bibr">2016</xref>). PPR diagnosis in sheep and goats ranges from identifying clinical symptoms to virus isolation, whereas virus isolation is considered the gold standard (Banyard et al. <xref rid="vms371352-bib-0029" ref-type="bibr">2010</xref>). Effective PPR control depends largely on early detection of infected animals, whereas serological tests play a key role in identifying subclinical cases (Abubakar et al. <xref rid="vms371352-bib-0003" ref-type="bibr">2009</xref>).</p><p>PPRV is antigenically similar to the viruses that cause rinderpest in cattle, measles in humans and distemper in dogs; however, it can be serologically identified and differentiated using commercially available enzyme‐linked immunosorbent assay (ELISA) kits (Anderson and McKay <xref rid="vms371352-bib-0013" ref-type="bibr">1994</xref>). Serological surveys can identify immunological gaps by highlighting regions with low immunity levels, enabling targeted vaccination efforts to address these vulnerable populations effectively (Cutts and Hanson <xref rid="vms371352-bib-0034" ref-type="bibr">2016</xref>). As a result, mass vaccination has become a key strategy for controlling PPR and preventing further spread of the disease in the locality. In endemic countries, live attenuated PPRV vaccines are commonly used and offer long‐term immunity in sheep and goats (Khan et al. <xref rid="vms371352-bib-0064" ref-type="bibr">2018</xref>). These vaccines generate maternal antibodies in colostrum that are detectable in offspring until 3–6 months of age and pose no risk to pregnant sheep or goats at any gestational phase (Waret‐Szkuta et al. <xref rid="vms371352-bib-0096" ref-type="bibr">2008</xref>). However, ineffective vaccine allocation could contribute to supply shortages. Inadequate data‐gathering and analytical capabilities hinder evidence‐based vaccine distribution and strategic deployment in response to epidemiological needs (Zhao et al. <xref rid="vms371352-bib-0107" ref-type="bibr">2021</xref>).</p><p>Although a previous systematic review and meta‐analysis evaluated the prevalence of PPR in sheep and goats across Africa and Asia between 1969 and 2018 (Ahaduzzaman <xref rid="vms371352-bib-0008" ref-type="bibr">2020</xref>), that review incorporated studies on the basis of multiple diagnostic approaches, including serological, molecular and clinical diagnosis. These diagnostic approaches address different epidemiological aspects of PPR; in particular, serological positivity reflects previous exposure to PPRV or vaccine‐induced immunity, whereas molecular and clinical diagnostic approaches are primarily used to identify active infection or clinical disease. Therefore, a focused synthesis of serological evidence is needed to provide a more specific estimate of population‐level exposure and immunity. Moreover, the previous review covered a broad geographical area across two continents, whereas a region‐specific analysis is important because PPR epidemiology, vaccination practices, diagnostic approaches and control programmes vary considerably among South Asian countries. Accordingly, the present systematic review and meta‐analysis specifically evaluated PPR seroprevalence in sheep and goats in South Asia using serological studies published between 2000 and 2025. This updated and focused synthesis extends the evidence beyond the period covered by the previous review and is intended to identify current seroepidemiological patterns and immunity gaps that may support evidence‐based vaccination strategies and the ongoing PPR eradication programme in South Asia.</p></sec><sec id="vms371352-sec-0070"><label>2</label><title>Materials and Methods</title><sec id="vms371352-sec-0080"><label>2.1</label><title>Guidelines and Protocol</title><p>Our research question, framed using the PECO framework (population, exposure, control and outcome), focused on small ruminants (sheep and goats) as the population, the presence of PPRV in South Asia as the exposure and the seroprevalence of pathogens as the outcome (Dekkers et al. <xref rid="vms371352-bib-0035" ref-type="bibr">2019</xref>). The study adhered to the Preferred Reporting Items for Systematic Reviews and Meta‐Analyses (PRISMA) guidelines for conducting a systematic review and meta‐analysis (Supporting Information <xref rid="vms371352-supinfo-0001" ref-type="">S1</xref>) (Page et al. <xref rid="vms371352-bib-0079" ref-type="bibr">2021</xref>).</p></sec><sec id="vms371352-sec-0090"><label>2.2</label><title>Systematic Literature Search Strategy</title><p>A comprehensive literature review was conducted for this systematic review and meta‐analysis to identify peer‐reviewed studies reporting seroprevalence data on PPR in small ruminants (sheep and goats) from South Asian countries. Four authors (R.C., M.I.H., M.A.R. and P.B.) rigorously investigated PubMed, Google Scholar and OpenAlex for relevant peer‐reviewed articles reporting primary research conducted from 1 January 2000 to 1 June 2025. A Boolean search strategy was employed, utilizing terms associated with PPR, seroprevalence, sheep, goats, small ruminants and South Asian countries (Supporting Information <xref rid="vms371352-supinfo-0001" ref-type="">S2</xref>). The database search was conducted with filters on the basis of the inclusion and exclusion criteria to ensure relevance.</p></sec><sec id="vms371352-sec-0100"><label>2.3</label><title>Inclusion and Exclusion Criteria</title><p>For this systematic review and meta‐analysis, specific inclusion and exclusion criteria were established to select relevant, high‐quality studies on the seroprevalence of PPR in sheep and goats across South Asian countries. Studies were included if they met the following criteria: (i) were peer‐reviewed and published in English; (ii) reported primary research conducted between 1 January 2000 and 1 June 2025; (iii) were retrieved from recognized databases such as PubMed, Google Scholar and OpenAlex; and (iv) focused specifically on the seroprevalence of PPR. The studies were excluded if they (i) did not report seroprevalence data, (ii) were conducted outside South Asian regions or (iii) involved blood samples collected from host species other than sheep and goats.</p></sec><sec id="vms371352-sec-0110"><label>2.4</label><title>Data Collection and Extraction</title><p>We conducted each stage of the review process independently and meticulously, including title and abstract screening by M.J.A., R.C. and M.A.R.; retrieval of full texts by M.J.A. and D.H., which M.J.A., R.C. and M.A.R. reviewed; data extraction by M.J.A., R.C., M.I.H. and M.A.R.; and quality assessment. The screening process commenced with the review of titles and abstracts to identify potentially eligible studies, followed by a detailed evaluation of the full texts. Discrepancies in study selection or data extraction were resolved through discussion between the authors, and when necessary, a third senior author (D.H.) was consulted to reach a final decision. Studies were included if they met all predefined inclusion criteria (Table <xref rid="vms371352-tbl-0001" ref-type="table">1</xref>). The following data were extracted from each included study: country, author, vaccination, publication year, sample size and positive samples (Supporting Information <xref rid="vms371352-supinfo-0001" ref-type="">S2</xref>). Publication year was used as the temporal variable for subgroup analyses and meta‐regression because the year(s) of sample collection were inconsistently reported across the included studies. Therefore, publication year was considered the most consistently available surrogate measure for temporal assessment.</p><table-wrap position="float" id="vms371352-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Extracted data from sheep and goats.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Country</th><th align="center" rowspan="1" colspan="1">Year</th><th align="center" rowspan="1" colspan="1">Positive cases</th><th align="center" rowspan="1" colspan="1">Total cases</th><th align="center" rowspan="1" colspan="1">Diagnosis</th><th align="center" rowspan="1" colspan="1">Vaccination</th><th align="center" rowspan="1" colspan="1">References</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Bangladesh</td><td align="center" rowspan="1" colspan="1">2008</td><td align="center" rowspan="1" colspan="1">52</td><td align="center" rowspan="1" colspan="1">200</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Banik et al. (<xref rid="vms371352-bib-0028" ref-type="bibr">2008</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Bangladesh</td><td align="center" rowspan="1" colspan="1">2016</td><td align="center" rowspan="1" colspan="1">182</td><td align="center" rowspan="1" colspan="1">606</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">Yes</td><td align="center" rowspan="1" colspan="1">Islam et al. (<xref rid="vms371352-bib-0056" ref-type="bibr">2016</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Bangladesh</td><td align="center" rowspan="1" colspan="1">2017</td><td align="center" rowspan="1" colspan="1">54</td><td align="center" rowspan="1" colspan="1">200</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">Yes</td><td align="center" rowspan="1" colspan="1">Yousuf et al. (<xref rid="vms371352-bib-0103" ref-type="bibr">2017</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Bangladesh</td><td align="center" rowspan="1" colspan="1">2019</td><td align="center" rowspan="1" colspan="1">22</td><td align="center" rowspan="1" colspan="1">50</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Ahamed et al. (<xref rid="vms371352-bib-0009" ref-type="bibr">2019</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Bangladesh</td><td align="center" rowspan="1" colspan="1">2019</td><td align="center" rowspan="1" colspan="1">41</td><td align="center" rowspan="1" colspan="1">59</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Yousuf et al. (<xref rid="vms371352-bib-0102" ref-type="bibr">2019</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Bangladesh</td><td align="center" rowspan="1" colspan="1">2019</td><td align="center" rowspan="1" colspan="1">100</td><td align="center" rowspan="1" colspan="1">124</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Yousuf et al. (<xref rid="vms371352-bib-0101" ref-type="bibr">2019</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Bangladesh</td><td align="center" rowspan="1" colspan="1">2021</td><td align="center" rowspan="1" colspan="1">16</td><td align="center" rowspan="1" colspan="1">100</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Chowdhury et al. (<xref rid="vms371352-bib-0031" ref-type="bibr">2022</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Bangladesh</td><td align="center" rowspan="1" colspan="1">2023</td><td align="center" rowspan="1" colspan="1">26</td><td align="center" rowspan="1" colspan="1">80</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Siddiqui et al. (<xref rid="vms371352-bib-0091" ref-type="bibr">2023</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Bangladesh</td><td align="center" rowspan="1" colspan="1">2023</td><td align="center" rowspan="1" colspan="1">1074</td><td align="center" rowspan="1" colspan="1">2420</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Rahman et al. (<xref rid="vms371352-bib-0083" ref-type="bibr">2023</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">India</td><td align="center" rowspan="1" colspan="1">2008</td><td align="center" rowspan="1" colspan="1">1339</td><td align="center" rowspan="1" colspan="1">3560</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Raghavendra et al. (<xref rid="vms371352-bib-0082" ref-type="bibr">2008</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">India</td><td align="center" rowspan="1" colspan="1">2009</td><td align="center" rowspan="1" colspan="1">393</td><td align="center" rowspan="1" colspan="1">854</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Chavan et al. (<xref rid="vms371352-bib-0030" ref-type="bibr">2009</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">India</td><td align="center" rowspan="1" colspan="1">2011</td><td align="center" rowspan="1" colspan="1">2140</td><td align="center" rowspan="1" colspan="1">4884</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Balamurugan et al. (<xref rid="vms371352-bib-0019" ref-type="bibr">2011</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">India</td><td align="center" rowspan="1" colspan="1">2012</td><td align="center" rowspan="1" colspan="1">77</td><td align="center" rowspan="1" colspan="1">389</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Balamurugan et al. (<xref rid="vms371352-bib-0016" ref-type="bibr">2012</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">India</td><td align="center" rowspan="1" colspan="1">2014</td><td align="center" rowspan="1" colspan="1">70</td><td align="center" rowspan="1" colspan="1">391</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Balamurugan et al. (<xref rid="vms371352-bib-0014" ref-type="bibr">2014</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">India</td><td align="center" rowspan="1" colspan="1">2014</td><td align="center" rowspan="1" colspan="1">545</td><td align="center" rowspan="1" colspan="1">803</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Saritha et al. (<xref rid="vms371352-bib-0088" ref-type="bibr">2014</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">India</td><td align="center" rowspan="1" colspan="1">2014</td><td align="center" rowspan="1" colspan="1">190</td><td align="center" rowspan="1" colspan="1">461</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Balamurugan et al. (<xref rid="vms371352-bib-0015" ref-type="bibr">2014</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">India</td><td align="center" rowspan="1" colspan="1">2016</td><td align="center" rowspan="1" colspan="1">37</td><td align="center" rowspan="1" colspan="1">56</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Devi et al. (<xref rid="vms371352-bib-0038" ref-type="bibr">2016</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">India</td><td align="center" rowspan="1" colspan="1">2018</td><td align="center" rowspan="1" colspan="1">148</td><td align="center" rowspan="1" colspan="1">269</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Balamurugan et al. (<xref rid="vms371352-bib-0017" ref-type="bibr">2018</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">India</td><td align="center" rowspan="1" colspan="1">2018</td><td align="center" rowspan="1" colspan="1">245</td><td align="center" rowspan="1" colspan="1">506</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Hota et al. (<xref rid="vms371352-bib-0054" ref-type="bibr">2018</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">India</td><td align="center" rowspan="1" colspan="1">2018</td><td align="center" rowspan="1" colspan="1">43</td><td align="center" rowspan="1" colspan="1">598</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Karam et al. (<xref rid="vms371352-bib-0062" ref-type="bibr">2018</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">India</td><td align="center" rowspan="1" colspan="1">2018</td><td align="center" rowspan="1" colspan="1">468</td><td align="center" rowspan="1" colspan="1">750</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Sakhare et al. (<xref rid="vms371352-bib-0086" ref-type="bibr">2019</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">India</td><td align="center" rowspan="1" colspan="1">2019</td><td align="center" rowspan="1" colspan="1">5</td><td align="center" rowspan="1" colspan="1">392</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Balamurugan et al. (<xref rid="vms371352-bib-0021" ref-type="bibr">2019</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">India</td><td align="center" rowspan="1" colspan="1">2020</td><td align="center" rowspan="1" colspan="1">9</td><td align="center" rowspan="1" colspan="1">776</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Balamurugan et al. (<xref rid="vms371352-bib-0024" ref-type="bibr">2020</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">India</td><td align="center" rowspan="1" colspan="1">2020</td><td align="center" rowspan="1" colspan="1">844</td><td align="center" rowspan="1" colspan="1">1836</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Balamurugan et al. (<xref rid="vms371352-bib-0022" ref-type="bibr">2020</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">India</td><td align="center" rowspan="1" colspan="1">2020</td><td align="center" rowspan="1" colspan="1">3917</td><td align="center" rowspan="1" colspan="1">6643</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">Yes</td><td align="center" rowspan="1" colspan="1">Balamurugan et al. (<xref rid="vms371352-bib-0025" ref-type="bibr">2020</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">India</td><td align="center" rowspan="1" colspan="1">2020</td><td align="center" rowspan="1" colspan="1">2574</td><td align="center" rowspan="1" colspan="1">5843</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">Yes</td><td align="center" rowspan="1" colspan="1">Balamurugan et al. (<xref rid="vms371352-bib-0020" ref-type="bibr">2020</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">India</td><td align="center" rowspan="1" colspan="1">2022</td><td align="center" rowspan="1" colspan="1">2717</td><td align="center" rowspan="1" colspan="1">4687</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">Yes</td><td align="center" rowspan="1" colspan="1">Balamurugan et al. (<xref rid="vms371352-bib-0026" ref-type="bibr">2022</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">India</td><td align="center" rowspan="1" colspan="1">2022</td><td align="center" rowspan="1" colspan="1">106</td><td align="center" rowspan="1" colspan="1">209</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Sowjanyakumari et al. (<xref rid="vms371352-bib-0092" ref-type="bibr">2022</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">India</td><td align="center" rowspan="1" colspan="1">2022</td><td align="center" rowspan="1" colspan="1">752</td><td align="center" rowspan="1" colspan="1">1251</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">Yes</td><td align="center" rowspan="1" colspan="1">Tajpara et al. (<xref rid="vms371352-bib-0093" ref-type="bibr">2022</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">India</td><td align="center" rowspan="1" colspan="1">2024</td><td align="center" rowspan="1" colspan="1">809</td><td align="center" rowspan="1" colspan="1">1102</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">Yes</td><td align="center" rowspan="1" colspan="1">Balamurugan et al. (<xref rid="vms371352-bib-0018" ref-type="bibr">2024</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Nepal</td><td align="center" rowspan="1" colspan="1">2018</td><td align="center" rowspan="1" colspan="1">380</td><td align="center" rowspan="1" colspan="1">460</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Acharya et al. (<xref rid="vms371352-bib-0007" ref-type="bibr">2018</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Nepal</td><td align="center" rowspan="1" colspan="1">2018</td><td align="center" rowspan="1" colspan="1">207</td><td align="center" rowspan="1" colspan="1">276</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">Yes</td><td align="center" rowspan="1" colspan="1">Regmi et al. (<xref rid="vms371352-bib-0085" ref-type="bibr">2019</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Nepal</td><td align="center" rowspan="1" colspan="1">2024</td><td align="center" rowspan="1" colspan="1">64</td><td align="center" rowspan="1" colspan="1">221</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Shrestha et al. (<xref rid="vms371352-bib-0090" ref-type="bibr">2024</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Pakistan</td><td align="center" rowspan="1" colspan="1">2004</td><td align="center" rowspan="1" colspan="1">68</td><td align="center" rowspan="1" colspan="1">100</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Mal et al. (<xref rid="vms371352-bib-0067" ref-type="bibr">2024</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Pakistan</td><td align="center" rowspan="1" colspan="1">2008</td><td align="center" rowspan="1" colspan="1">84</td><td align="center" rowspan="1" colspan="1">110</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Abubakar et al. (<xref rid="vms371352-bib-0002" ref-type="bibr">2008</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Pakistan</td><td align="center" rowspan="1" colspan="1">2008</td><td align="center" rowspan="1" colspan="1">286</td><td align="center" rowspan="1" colspan="1">660</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Khan et al. (<xref rid="vms371352-bib-0065" ref-type="bibr">2008</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Pakistan</td><td align="center" rowspan="1" colspan="1">2008</td><td align="center" rowspan="1" colspan="1">1096</td><td align="center" rowspan="1" colspan="1">1463</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Zahur et al. (<xref rid="vms371352-bib-0105" ref-type="bibr">2008</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Pakistan</td><td align="center" rowspan="1" colspan="1">2009</td><td align="center" rowspan="1" colspan="1">510</td><td align="center" rowspan="1" colspan="1">1056</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Abubakar et al. (<xref rid="vms371352-bib-0003" ref-type="bibr">2009</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Pakistan</td><td align="center" rowspan="1" colspan="1">2009</td><td align="center" rowspan="1" colspan="1">828</td><td align="center" rowspan="1" colspan="1">4548</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Mehmood et al. (<xref rid="vms371352-bib-0069" ref-type="bibr">2009</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Pakistan</td><td align="center" rowspan="1" colspan="1">2010</td><td align="center" rowspan="1" colspan="1">344</td><td align="center" rowspan="1" colspan="1">623</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Abubakar et al. (<xref rid="vms371352-bib-0004" ref-type="bibr">2011</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Pakistan</td><td align="center" rowspan="1" colspan="1">2011</td><td align="center" rowspan="1" colspan="1">1273</td><td align="center" rowspan="1" colspan="1">2798</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Zahur et al. (<xref rid="vms371352-bib-0106" ref-type="bibr">2011</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Pakistan</td><td align="center" rowspan="1" colspan="1">2012</td><td align="center" rowspan="1" colspan="1">24</td><td align="center" rowspan="1" colspan="1">70</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Munir et al. (<xref rid="vms371352-bib-0075" ref-type="bibr">2015</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Pakistan</td><td align="center" rowspan="1" colspan="1">2015</td><td align="center" rowspan="1" colspan="1">2500</td><td align="center" rowspan="1" colspan="1">7096</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Nizamani et al. (<xref rid="vms371352-bib-0077" ref-type="bibr">2015</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Pakistan</td><td align="center" rowspan="1" colspan="1">2016</td><td align="center" rowspan="1" colspan="1">420</td><td align="center" rowspan="1" colspan="1">800</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">Yes</td><td align="center" rowspan="1" colspan="1">Jalees et al. (<xref rid="vms371352-bib-0057" ref-type="bibr">2016</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Pakistan</td><td align="center" rowspan="1" colspan="1">2016</td><td align="center" rowspan="1" colspan="1">53</td><td align="center" rowspan="1" colspan="1">238</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Abubakar et al. (<xref rid="vms371352-bib-0005" ref-type="bibr">2016</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Pakistan</td><td align="center" rowspan="1" colspan="1">2017</td><td align="center" rowspan="1" colspan="1">59</td><td align="center" rowspan="1" colspan="1">92</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Maitlo et al. (<xref rid="vms371352-bib-0066" ref-type="bibr">2017</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Pakistan</td><td align="center" rowspan="1" colspan="1">2020</td><td align="center" rowspan="1" colspan="1">450</td><td align="center" rowspan="1" colspan="1">1000</td><td align="center" rowspan="1" colspan="1">HI</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Rasheed et al. (<xref rid="vms371352-bib-0084" ref-type="bibr">2020</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Pakistan</td><td align="center" rowspan="1" colspan="1">2020</td><td align="center" rowspan="1" colspan="1">144</td><td align="center" rowspan="1" colspan="1">246</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Kabir et al. (<xref rid="vms371352-bib-0060" ref-type="bibr">2020</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Pakistan</td><td align="center" rowspan="1" colspan="1">2021</td><td align="center" rowspan="1" colspan="1">1587</td><td align="center" rowspan="1" colspan="1">5700</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Baloch et al. (<xref rid="vms371352-bib-0027" ref-type="bibr">2021</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Pakistan</td><td align="center" rowspan="1" colspan="1">2024</td><td align="center" rowspan="1" colspan="1">339</td><td align="center" rowspan="1" colspan="1">652</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Munibullah et al. (<xref rid="vms371352-bib-0073" ref-type="bibr">2024</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Pakistan</td><td align="center" rowspan="1" colspan="1">2024</td><td align="center" rowspan="1" colspan="1">64</td><td align="center" rowspan="1" colspan="1">100</td><td align="center" rowspan="1" colspan="1">ELISA</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Unar et al. (<xref rid="vms371352-bib-0095" ref-type="bibr">2024</xref>)</td></tr></tbody></table><table-wrap-foot><fn id="vms371352-tbl1-note-0001"><p>Abbreviations: ELISA, enzyme‐linked immunosorbent assay; HI, haemagglutination inhibition.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms371352-sec-0120"><label>2.5</label><title>Bias Assessment and Quality Assessment</title><p>In this systematic review, the methodological quality and risk of bias of the included studies on PPR seroprevalence were assessed using the Joanna Briggs Institute (JBI) critical appraisal tool. These tools are specifically designed for different study types and focus on evaluating internal validity by identifying potential sources of bias related to study design, conduct and analysis (Grammatopoulos et al. <xref rid="vms371352-bib-0051" ref-type="bibr">2023</xref>). The assessment covered eight key domains: appropriateness of the research design, clarity in describing the study setting, adequacy of population demographics, quality and representativeness of the sample data, procedures for sample transfer and storage, diagnostic methods used (e.g., ELISA or other serological assays), clarity in reporting seropositive results and transparency in data sources. Each criterion was evaluated using a binary scoring system, with a score of ‘1’ assigned for a ‘yes’ response (indicating compliance with the criterion) and ‘0’ for a ‘no’ response (indicating noncompliance). The total score for each study ranged from 0 to 8 (Supporting Information <xref rid="vms371352-supinfo-0001" ref-type="">S2</xref>). On the basis of these scores, the studies were categorized into three levels of bias risk: low risk of bias (total score &gt;70%), moderate risk of bias (score between 50% and 69%) and high risk of bias (score &lt;50%). To ensure the robustness and reliability of the meta‐analysis, leave‐one‐out sensitivity analyses were performed by sequentially excluding individual studies and recalculating the pooled prevalence estimate to assess the influence of each study on the overall pooled estimates. This structured, transparent approach to bias assessment enhances the methodological rigour of the review by systematically identifying and mitigating potential biases in the included studies.</p></sec><sec id="vms371352-sec-0130"><label>2.6</label><title>Statistical Analysis</title><p>The data was retrieved and then entered into an Excel spreadsheet. As part of this comprehensive meta‐analysis, the authors meticulously reviewed and assessed each article that met the inclusion criteria to ensure the integrity and reliability of the synthesized findings. Using a random‐effects meta‐analysis, the pooled seroprevalence of PPR with 95% confidence interval (CI) was determined (Abebaw <xref rid="vms371352-bib-0001" ref-type="bibr">2024</xref>; DerSimonian and Laird <xref rid="vms371352-bib-0037" ref-type="bibr">1986</xref>). Heterogeneity is classified as low, moderate or high at <italic toggle="yes">I</italic>
+<sup>2</sup> values of 25%, 50% and 75%, respectively, with 0% indicating its absence (Higgins and Thompson <xref rid="vms371352-bib-0053" ref-type="bibr">2002</xref>). A random‐effects meta‐analysis was chosen for summary statistics due to substantial heterogeneity across studies. A subgroup analysis was conducted by species, country, vaccination and year. Moreover, univariate meta‐regression was conducted to explore potential sources of heterogeneity. Each categorical variable was dummy‐coded (with <italic toggle="yes">k</italic> levels, we created <italic toggle="yes">k</italic> − 1 binary indicators) to allow proper inclusion in meta‐regression models (Alkharusi <xref rid="vms371352-bib-0011" ref-type="bibr">2012</xref>). Funnel plots and sensitivity analyses were used to visually inspect distribution, quality and bias across articles. Small‐study effects were assessed using Egger's regression test and Begg's rank correlation test. Eggers and Begg's tests provided a statistical evaluation of potential small‐study effects (Michael <xref rid="vms371352-bib-0070" ref-type="bibr">2025</xref>). The significance threshold was set at <italic toggle="yes">p</italic> &lt; 0.05. A meta‐analysis of the data, including meta‐regression, subgroup analysis, forest plots, funnel plots and sensitivity analysis, was conducted using Stata v19.0 (College Station, TX, USA). This systematic review and meta‐analysis were conducted in accordance with the PRISMA statement (Moher et al. <xref rid="vms371352-bib-0071" ref-type="bibr">2009</xref>).</p></sec></sec><sec id="vms371352-sec-0140"><label>3</label><title>Results</title><sec id="vms371352-sec-0150"><label>3.1</label><title>Search Results and Eligible Studies</title><p>The PRISMA flow diagram illustrates the study selection process for the systematic review and meta‐analysis of PPR seroprevalence in sheep and goats across South Asia (Figure <xref rid="vms371352-fig-0001" ref-type="fig">1</xref>). A total of 153 reports (<italic toggle="yes">n</italic> = 153) were identified through database searches (PubMed, Google Scholar and OpenAlex). After removing duplications (<italic toggle="yes">n</italic> = 47), 106 (<italic toggle="yes">n</italic> = 106) reports were screened on the basis of their titles and abstracts. Among these, 19 (<italic toggle="yes">n</italic> = 19) reports were excluded because they did not meet the eligibility criteria. The full texts of 72 (<italic toggle="yes">n</italic> = 72) articles were assessed, whereas 21 (<italic toggle="yes">n</italic> = 21) were excluded for not reporting seroprevalence data, missing sampling years or studies conducted outside South Asia. Ultimately, 51 (<italic toggle="yes">n</italic> = 51) studies met the inclusion criteria and were included in the final analysis.</p><fig position="float" fig-type="FIGURE" id="vms371352-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>PRISMA flow diagram for the selection of studies.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VMS3-12-e71352-g001.webp"/></fig></sec><sec id="vms371352-sec-0160"><label>3.2</label><title>Descriptive Characteristics of the Included Studies</title><p>The study included 51 (<italic toggle="yes">n</italic> = 51) studies that met the eligibility criteria for inclusion in this systematic review and meta‐analysis from four southern Asian countries: Bangladesh (<italic toggle="yes">n</italic> = 9), India (<italic toggle="yes">n</italic> = 21), Pakistan (<italic toggle="yes">n</italic> = 18) and Nepal (<italic toggle="yes">n</italic> = 3).</p></sec><sec id="vms371352-sec-0170"><label>3.3</label><title>Pooled Seroprevalence of PPR</title><p>The meta‐analysis included 51 published studies with a total of 68,408 samples, of which 29,775 were positive for PPR in sheep and goats. The forest plot shows the pooled prevalence of PPR in South Asia (Figure <xref rid="vms371352-fig-0002" ref-type="fig">2</xref>). The forest plot of individual studies shows the prevalence estimates with 95% confidence intervals, along with the overall pooled prevalence. Although there are differences across studies, heterogeneity is significant; therefore, the random effects model was selected. The random‐effects meta‐analysis showed that the overall pooled prevalence of PPR in sheep and goats was 44.97% (95% CI: 38.63–51.40), with considerable heterogeneity (<italic toggle="yes">I</italic>
+<sup>2</sup> = 99.64%, <italic toggle="yes">τ</italic>
+<sup>2</sup> = 0.21 and <italic toggle="yes">p</italic> &lt; 0.001).</p><fig position="float" fig-type="FIGURE" id="vms371352-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Forest plots for random‐effects meta‐analysis of PPR in sheep and goats.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VMS3-12-e71352-g004.webp"/></fig></sec><sec id="vms371352-sec-0180"><label>3.4</label><title>Subgroup Pooled Prevalence of PPR</title><p>Subgroup analyses were conducted to explore potential sources of heterogeneity across species, countries and study years (Table <xref rid="vms371352-tbl-0002" ref-type="table">2</xref>). The pooled prevalence of PPR in goats was estimated at 45.72% (95% CI: 39.01–52.51), comparable to that in sheep (41.94%; 95% CI: 35.35–48.67); however, both subgroups exhibited substantial heterogeneity (<italic toggle="yes">I</italic>
+<sup>2</sup> &gt; 98% and <italic toggle="yes">p</italic> &lt; 0.001). There was significant variation among South Asian countries in prevalence estimates, with the highest pooled prevalence reported in Nepal (63.24%; 95% CI: 29.33–91.06), followed by Pakistan (48.84%; 95% CI: 40.65–57.06), India (40.87%; 95% CI: 30.02–52.19) and Bangladesh (40.57%; 95% CI: 26.71–55.24). Regarding vaccination, the pooled prevalence of PPR in vaccinated animals was 53.38% (95% CI: 42.09–64.50), followed by non‐vaccinated animals at 43.16% (95% CI: 35.97–50.51). Country subgroups showed high heterogeneity (<italic toggle="yes">I</italic>
+<sup>2</sup> &gt; 98% and <italic toggle="yes">p</italic> &lt; 0.001), indicating substantial variability across studies within the same country. Temporal subgroup analysis showed significant temporal variation in prevalence. Higher prevalence estimates were observed in earlier years, particularly in 2004 (68.00%; 95% CI: 58.49–76.82) and 2010 (55.22%; 95% CI: 51.30–59.11). More recent years showed moderate‐to‐high prevalence, with estimates of 57.24% (95% CI: 52.88–61.55) in 2022 and 54.73% (95% CI: 35.43–73.32) in 2024, accompanied by substantial heterogeneity. The pooled prevalence estimates were associated with substantial between‐study heterogeneity (<italic toggle="yes">I</italic>
+<sup>2</sup> &gt; 99% in several analyses). Although random‐effects models were used to account for this variability, the pooled estimates should be interpreted cautiously, as considerable heterogeneity remained unexplained despite subgroup analyses and meta‐regression.</p><table-wrap position="float" id="vms371352-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Subgroup meta‐analysis of peste des petits ruminants (PPR).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Subgroup</th><th align="center" rowspan="1" colspan="1">Name/Variables</th><th align="center" rowspan="1" colspan="1">% (95% CI)</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">τ</italic>
+<sup>2</sup>
+</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">I</italic>
+<sup>2</sup>
+</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> value</th></tr></thead><tbody><tr><td rowspan="2" align="left" colspan="1">Species</td><td align="center" rowspan="1" colspan="1">Goat</td><td align="center" rowspan="1" colspan="1">45.72 (39.01, 52.51)</td><td align="center" rowspan="1" colspan="1">0.23</td><td align="center" rowspan="1" colspan="1">99.51</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="center" rowspan="1" colspan="1">Sheep</td><td align="center" rowspan="1" colspan="1">41.94 (35.35, 48.67)</td><td align="center" rowspan="1" colspan="1">0.15</td><td align="center" rowspan="1" colspan="1">99.01</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td rowspan="4" align="left" colspan="1">Country</td><td align="center" rowspan="1" colspan="1">Bangladesh</td><td align="center" rowspan="1" colspan="1">40.57 (26.71, 55.24)</td><td align="center" rowspan="1" colspan="1">0.19</td><td align="center" rowspan="1" colspan="1">98.13</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="center" rowspan="1" colspan="1">India</td><td align="center" rowspan="1" colspan="1">40.87 (30.02, 52.19)</td><td align="center" rowspan="1" colspan="1">0.28</td><td align="center" rowspan="1" colspan="1">99.78</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="center" rowspan="1" colspan="1">Nepal</td><td align="center" rowspan="1" colspan="1">63.24 (29.33, 91.06)</td><td align="center" rowspan="1" colspan="1">0.37</td><td align="center" rowspan="1" colspan="1">99.12</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="center" rowspan="1" colspan="1">Pakistan</td><td align="center" rowspan="1" colspan="1">48.84 (40.65, 57.06)</td><td align="center" rowspan="1" colspan="1">0.12</td><td align="center" rowspan="1" colspan="1">99.61</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td rowspan="2" align="left" colspan="1">Vaccination</td><td align="center" rowspan="1" colspan="1">Yes</td><td align="center" rowspan="1" colspan="1">53.38 (42.09, 64.50)</td><td align="center" rowspan="1" colspan="1">0.12</td><td align="center" rowspan="1" colspan="1">99.59</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">43.16 (35.97, 50.51)</td><td align="center" rowspan="1" colspan="1">0.23</td><td align="center" rowspan="1" colspan="1">99.59</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td rowspan="17" align="left" colspan="1">Year</td><td align="center" rowspan="1" colspan="1">2004</td><td align="center" rowspan="1" colspan="1">68.00 (58.49, 76.82)</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="center" rowspan="1" colspan="1">2008</td><td align="center" rowspan="1" colspan="1">51.81 (31.56, 71.76)</td><td align="center" rowspan="1" colspan="1">0.22</td><td align="center" rowspan="1" colspan="1">99.47</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="center" rowspan="1" colspan="1">2009</td><td align="center" rowspan="1" colspan="1">36.73 (18.42, 57.29)</td><td align="center" rowspan="1" colspan="1">0.13</td><td align="center" rowspan="1" colspan="1">99.50</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="center" rowspan="1" colspan="1">2010</td><td align="center" rowspan="1" colspan="1">55.22 (51.30, 59.11)</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="center" rowspan="1" colspan="1">2011</td><td align="center" rowspan="1" colspan="1">44.54 (42.91, 46.18)</td><td align="center" rowspan="1" colspan="1">0.00</td><td align="center" rowspan="1" colspan="1">50.82</td><td align="center" rowspan="1" colspan="1">0.15</td></tr><tr><td align="center" rowspan="1" colspan="1">2012</td><td align="center" rowspan="1" colspan="1">25.90 (13.08, 41.21)</td><td align="center" rowspan="1" colspan="1">0.05</td><td align="center" rowspan="1" colspan="1">84.77</td><td align="center" rowspan="1" colspan="1">0.01</td></tr><tr><td align="center" rowspan="1" colspan="1">2014</td><td align="center" rowspan="1" colspan="1">41.63 (15.20, 70.98)</td><td align="center" rowspan="1" colspan="1">0.28</td><td align="center" rowspan="1" colspan="1">99.32</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="center" rowspan="1" colspan="1">2015</td><td align="center" rowspan="1" colspan="1">35.23 (34.12, 36.35)</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="center" rowspan="1" colspan="1">2016</td><td align="center" rowspan="1" colspan="1">41.73 (23.07, 61.69)</td><td align="center" rowspan="1" colspan="1">0.16</td><td align="center" rowspan="1" colspan="1">98.29</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="center" rowspan="1" colspan="1">2017</td><td align="center" rowspan="1" colspan="1">44.98 (12.36, 80.24)</td><td align="center" rowspan="1" colspan="1">0.28</td><td align="center" rowspan="1" colspan="1">97.26</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="center" rowspan="1" colspan="1">2018</td><td align="center" rowspan="1" colspan="1">54.35 (30.44, 77.24)</td><td align="center" rowspan="1" colspan="1">0.37</td><td align="center" rowspan="1" colspan="1">99.42</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="center" rowspan="1" colspan="1">2019</td><td align="center" rowspan="1" colspan="1">44.71 (8.10, 85.10)</td><td align="center" rowspan="1" colspan="1">0.78</td><td align="center" rowspan="1" colspan="1">98.90</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="center" rowspan="1" colspan="1">2020</td><td align="center" rowspan="1" colspan="1">39.24 (18.78, 61.91)</td><td align="center" rowspan="1" colspan="1">0.32</td><td align="center" rowspan="1" colspan="1">98.86</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="center" rowspan="1" colspan="1">2021</td><td align="center" rowspan="1" colspan="1">22.40 (12.14, 34.70)</td><td align="center" rowspan="1" colspan="1">0.03</td><td align="center" rowspan="1" colspan="1">87.05</td><td align="center" rowspan="1" colspan="1">0.01</td></tr><tr><td align="center" rowspan="1" colspan="1">2022</td><td align="center" rowspan="1" colspan="1">57.24 (52.88, 61.55)</td><td align="center" rowspan="1" colspan="1">0.00</td><td align="center" rowspan="1" colspan="1">84.15</td><td align="center" rowspan="1" colspan="1">0.03</td></tr><tr><td align="center" rowspan="1" colspan="1">2023</td><td align="center" rowspan="1" colspan="1">39.62 (28.65, 51.14)</td><td align="center" rowspan="1" colspan="1">0.02</td><td align="center" rowspan="1" colspan="1">77.79</td><td align="center" rowspan="1" colspan="1">0.03</td></tr><tr><td align="center" rowspan="1" colspan="1">2024</td><td align="center" rowspan="1" colspan="1">54.73 (35.43, 73.32)</td><td align="center" rowspan="1" colspan="1">0.15</td><td align="center" rowspan="1" colspan="1">98.47</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr></tbody></table><table-wrap-foot><fn id="vms371352-tbl2-note-0001"><p>
+<italic toggle="yes">Note</italic>: ‘—‘ denotes single study.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms371352-sec-0190"><label>3.5</label><title>Meta‐Regression</title><p>Univariate meta‐regression was performed to investigate the potential influence of selected covariates on the pooled prevalence estimates (Table <xref rid="vms371352-tbl-0003" ref-type="table">3</xref>). Vaccination status was not significantly associated with prevalence (<italic toggle="yes">β</italic> = 0.2038; <italic toggle="yes">p</italic> = 0.23). Study year demonstrated a negligible and non‐significant effect (<italic toggle="yes">β</italic> = −0.0014; <italic toggle="yes">p</italic> = 0.91). Similarly, the number of positive cases had no impact on prevalence estimates (<italic toggle="yes">β</italic> = 0.00007; <italic toggle="yes">p</italic> = 0.38). The country of study exhibited a positive but non‐significant association (<italic toggle="yes">β</italic> = 0.0716; <italic toggle="yes">p</italic> = 0.21). Moreover, sample size was also not significantly associated with prevalence (<italic toggle="yes">β</italic> = −0.00002; <italic toggle="yes">p</italic> = 0.65). The results should therefore be viewed carefully, because the non‐significant associations may reflect constraints in the available study‐level information, heterogeneity in methodological approaches or inadequate subgrouping, rather than indicating a true lack of effect.</p><table-wrap position="float" id="vms371352-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Univariate meta‐regression of covariates.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Covariates</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">β</italic>
+</th><th align="center" rowspan="1" colspan="1">95% CI</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> value</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">R</italic>
+<sup>2</sup> (%)</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Study year</td><td align="center" rowspan="1" colspan="1">−0.0014</td><td align="center" rowspan="1" colspan="1">−0.0261 to 0.0233</td><td align="center" rowspan="1" colspan="1">0.91</td><td align="center" rowspan="1" colspan="1">Nil</td></tr><tr><td align="left" rowspan="1" colspan="1">Positive cases</td><td align="center" rowspan="1" colspan="1">0.00007</td><td align="center" rowspan="1" colspan="1">−0.00008 to 0.0002</td><td align="center" rowspan="1" colspan="1">0.38</td><td align="center" rowspan="1" colspan="1">Nil</td></tr><tr><td align="left" rowspan="1" colspan="1">Country</td><td align="center" rowspan="1" colspan="1">0.0716</td><td align="center" rowspan="1" colspan="1">−0.0405 to 0.1836</td><td align="center" rowspan="1" colspan="1">0.21</td><td align="center" rowspan="1" colspan="1">1.15</td></tr><tr><td align="left" rowspan="1" colspan="1">Sample size</td><td align="center" rowspan="1" colspan="1">−0.00002</td><td align="center" rowspan="1" colspan="1">−0.00009 to 0.00005</td><td align="center" rowspan="1" colspan="1">0.65</td><td align="center" rowspan="1" colspan="1">Nil</td></tr><tr><td align="left" rowspan="1" colspan="1">Vaccination</td><td align="center" rowspan="1" colspan="1">0.2038</td><td align="center" rowspan="1" colspan="1">−0.1292 to 0.5368</td><td align="center" rowspan="1" colspan="1">0.23</td><td align="center" rowspan="1" colspan="1">0.99</td></tr></tbody></table><table-wrap-foot><fn id="vms371352-tbl3-note-0001"><p>Abbreviation: CI, confidence interval.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms371352-sec-0200"><label>3.6</label><title>Publication Bias</title><p>The funnel plot generated using the Freeman–Tukey double arcsine transformation showed asymmetry, suggesting potential publication bias among the included studies (Figure <xref rid="vms371352-fig-0003" ref-type="fig">3</xref>). Although most studies were distributed symmetrically around the pooled effect estimate, several studies with larger standard errors deviated from this pattern. This asymmetry may reflect the selective publication of studies reporting higher prevalence estimates. The funnel plot provides substantial heterogeneity and possible small‐study effects across the included studies. However, Egger's regression test indicates no statistically significant small‐study effects (<italic toggle="yes">z</italic> = 1.88 and <italic toggle="yes">p</italic> = 0.32), suggesting no strong evidence of publication bias. Similarly, Begg's rank correlation test also failed to detect substantial asymmetry (<italic toggle="yes">z</italic> = −0.31 and <italic toggle="yes">p</italic> = 0.77). Although the funnel plot suggested potential asymmetry, interpretation of funnel plot asymmetry should be made cautiously because the substantial between‐study heterogeneity observed in this meta‐analysis may itself contribute to asymmetrical patterns. Therefore, the observed asymmetry is more likely attributable to heterogeneity among studies than to selective publication.</p><fig position="float" fig-type="FIGURE" id="vms371352-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Funnel plot to assess publication bias in studies evaluating PPR in sheep and goats. CI, confidence interval.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="VMS3-12-e71352-g003.webp"/></fig></sec><sec id="vms371352-sec-0210"><label>3.7</label><title>Sensitivity Analysis</title><p>To assess the robustness and stability of the pooled prevalence estimate, a leave‐one‐out sensitivity analysis was conducted by sequentially excluding each study (Figure <xref rid="vms371352-fig-0004" ref-type="fig">4</xref>). This approach was used to evaluate the influence of individual studies on the pooled estimate of PPR prevalence among sheep and goats. The pooled prevalence remained stable, ranging from 0.44 (95% CI: 0.38–0.51) to 0.46 (95% CI: 0.39–0.52) across sheep and goats, indicating that no single study exerted a disproportionate effect on the overall estimate. The stability of prevalence estimates across iterations indicates that the meta‐analytic results are robust and that no individual study drives the observed heterogeneity.</p><fig position="float" fig-type="FIGURE" id="vms371352-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Leave‐one‐out sensitivity analysis of the pooled prevalence estimate through the random‐effects model.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="VMS3-12-e71352-g005.webp"/></fig></sec></sec><sec id="vms371352-sec-0220"><label>4</label><title>Discussion</title><p>PPR remains a major cause of mortality among millions of sheep and goats each year and poses a continuous threat to the livelihoods of small‐scale farmers in South Asian countries. In South Asia, numerous cross‐sectional studies and outbreak investigations have been conducted over the years. However, the reported seroprevalence of PPR varies across multiple factors, including study region, sample size and host species. Meta‐analysis provides a useful approach to assess the impact of these variables by synthesizing data from diverse studies that differ in design, ecological context and geographical setting. A well‐conducted meta‐analysis offers insights into disease dynamics that individual studies may fail to capture, thereby supporting more effective disease control strategies (Dohoo et al. <xref rid="vms371352-bib-0039" ref-type="bibr">2009</xref>). To our knowledge, this is the first quantitative meta‐analysis of PPR seroprevalence in sheep and goats in South Asia. The analysis incorporates 51 (<italic toggle="yes">n</italic> = 51) series of seroprevalence data collected between 2000 and 2025.</p><p>This study revealed a pooled seroprevalence of approximately 44.97% for PPR in sheep and goats across South Asia, suggesting a comparatively low level of herd immunity. According to the previous meta‐analysis, the pooled seroprevalence of PPR in small ruminants was 39.2% (Mondal et al. <xref rid="vms371352-bib-0072" ref-type="bibr">2024</xref>), 40.1% (Ahaduzzaman <xref rid="vms371352-bib-0008" ref-type="bibr">2020</xref>) globally and 27.7% in Ethiopia (Yizengaw et al. <xref rid="vms371352-bib-0100" ref-type="bibr">2021</xref>). The main reason for the low seroprevalence is low vaccination coverage. PPRV antibodies detected in host animals may have been produced either through earlier vaccination or previous infection, as these antibodies are known to remain in the system for as long as 12 months (Amanova et al. <xref rid="vms371352-bib-0012" ref-type="bibr">2021</xref>). Studies included in this meta‐analysis underscore the success of vaccination programmes in reducing PPR outbreaks. Nevertheless, it is crucial to expand and standardize immunization efforts, particularly in regions highly susceptible to the disease. The provision of high‐quality vaccines and the reinforcement of veterinary healthcare systems are fundamental to implementing effective PPR control strategies (Irshad et al. <xref rid="vms371352-bib-0055" ref-type="bibr">2019</xref>). Moreover, this variability can be attributed to several factors, including the geographical distribution of PPRV, the diagnostic techniques used, the type and source of the samples, the sampling strategies, the infection stage, the length of the study period, the host species and the number of samples analysed. Differences in seroprevalence may also be influenced by regional ecological characteristics, such as climatic conditions, patterns of human settlement, hygiene standards and socioeconomic practices (Yizengaw et al. <xref rid="vms371352-bib-0100" ref-type="bibr">2021</xref>).</p><p>Importantly, differences observed in seroprevalence between vaccinated and non‐vaccinated populations should be interpreted with caution. Serological positivity in vaccinated animals reflects the presence of detectable antibodies induced by vaccination, which may also be influenced by prior natural infection, particularly in endemic settings where field virus circulation is common. However, the presence of antibodies alone does not necessarily indicate protective immunity or that herd immunity has been achieved, as herd immunity depends on population‐level protection that reduces transmission, not just individual seropositivity (Fine et al. <xref rid="vms371352-bib-0044" ref-type="bibr">2011</xref>). Moreover, variability in vaccine‐induced immune responses has been widely documented and can be affected by host factors (species, age, maternal antibodies), vaccine handling and cold‐chain integrity, timing of vaccination relative to sampling and heterogeneity in field exposure pressure (Gowane et al. <xref rid="vms371352-bib-0049" ref-type="bibr">2016</xref>; Gowane et al. <xref rid="vms371352-bib-0050" ref-type="bibr">2016</xref>). In addition, commonly used serological assays, such as competitive ELISA, detect total antibody response but do not differentiate between vaccine‐induced and infection‐induced antibodies, limiting their use as a standalone proxy for protective population immunity (Karam et al. <xref rid="vms371352-bib-0063" ref-type="bibr">2025</xref>). Therefore, interpreting seroprevalence data in the context of vaccination should integrate epidemiological context, vaccination history and evidence of virus circulation, rather than equating it directly with herd immunity status.</p><p>The estimated overall seroprevalence showed significant variation across species, with goats (45.72%) exhibiting a higher rate than sheep (41.94%). These findings align with previous studies reported elsewhere (Delil et al. <xref rid="vms371352-bib-0036" ref-type="bibr">2012</xref>; Fentie et al. <xref rid="vms371352-bib-0043" ref-type="bibr">2018</xref>; Faris et al. <xref rid="vms371352-bib-0042" ref-type="bibr">2012</xref>). In contrast, few studies have reported higher seroprevalence in sheep than in goats (Abubakar et al. <xref rid="vms371352-bib-0003" ref-type="bibr">2009</xref>; El‐Yuguda et al. <xref rid="vms371352-bib-0040" ref-type="bibr">2009</xref>; Enan et al. <xref rid="vms371352-bib-0041" ref-type="bibr">2013</xref>; Gelana et al. <xref rid="vms371352-bib-0046" ref-type="bibr">2020</xref>). Despite the biological differences between sheep and goats, a greater seroprevalence in one species than in the other may be influenced by factors such as the sampling strategy, population density or geographical distribution, husbandry practices, circulating virus strains and/or other related variables (Yizengaw et al. <xref rid="vms371352-bib-0100" ref-type="bibr">2021</xref>). PPRV may also exhibit a preference for infecting either sheep or goats based on environmental conditions, and the severity of the disease can vary between the two host species (Truong et al. <xref rid="vms371352-bib-0094" ref-type="bibr">2014</xref>).</p><p>The pooled analysis indicated that among South Asian countries, Nepal (63.24%) had the highest seroprevalence of PPR in small ruminants. This might be due to the limited availability of published papers, particularly on sheep, as well as farmers’ tendency to prefer goats over sheep. In Nepal, PPR outbreaks are often linked to the introduction of newly acquired animals from neighbouring countries or foreign sources (Pandey and Shrestha <xref rid="vms371352-bib-0080" ref-type="bibr">2018</xref>). However, the high seroprevalence of PPR in sheep and goats in Pakistan, India and Bangladesh can be attributed to multiple factors. These factors include the cross‐border movement of infected animals without adequate quarantine protocols, a hot and humid climate that favours the spread of PPRV, grazing practice in open pastures, insufficient vaccination coverage and surveillance data, low awareness of PPR among smallholder farmers and limited financial support for disease control initiatives in developing or underdeveloped countries (Zafar et al. <xref rid="vms371352-bib-0104" ref-type="bibr">2024</xref>; Ahaduzzaman <xref rid="vms371352-bib-0008" ref-type="bibr">2020</xref>). The state of Karnataka, India, implemented the PPR control programme (PPRCP) with a mass vaccination strategy in 2010–2011, which markedly reduced outbreaks; however, PPR continues to be reported annually due to multiple contributing factors (Govindaraj et al. <xref rid="vms371352-bib-0048" ref-type="bibr">2023</xref>). Despite mass vaccination, the annual occurrence of PPR reflects gaps in vaccination coverage, surveillance and animal movement control, underscoring the need for sustained vaccination, improved monitoring and coordinated disease management strategies to ensure long‐term disease control and eventual eradication.</p><p>The seroprevalence of PPR in non‐vaccinated sheep and goats was 43.16%, indicating substantial natural exposure and active circulation of PPRV in the population. This high seroprevalence suggests that PPRV is actively circulating in the small ruminant population and that a large proportion of animals have been exposed to the virus in the absence of vaccination. Such a finding highlights the endemic nature of PPR in the study region and underscores the need for strengthened disease surveillance and control measures. A seroprevalence of 41.9% was reported in the Tigray region of Ethiopia (Weldegebriel et al. <xref rid="vms371352-bib-0097" ref-type="bibr">2025</xref>) and 42.62% in the northern Ivory Coast (Goli et al. <xref rid="vms371352-bib-0047" ref-type="bibr">2025</xref>), which is similar to the present estimate. In contrast, markedly higher seroprevalence rates (88.6%–90.7%) have been documented in parts of Sudan (Ali et al. <xref rid="vms371352-bib-0010" ref-type="bibr">2023</xref>). In contrast, a lower seropositivity (13%) has been observed in the Mediterranean region of Turkey (Şevik <xref rid="vms371352-bib-0089" ref-type="bibr">2024</xref>). These variations may likely arise from differences in epidemiological settings, animal movement, ecological factors and the historical implementation of control strategies.</p><p>Regarding regional epidemiology, PPR continues to pose a serious threat to small ruminants in Bangladesh, as the high prevalence reported in neighbouring countries and porous international borders with India sustain a persistent risk of cross‐border transmission (WOAH‐Asia <xref rid="vms371352-bib-0099" ref-type="bibr">2024</xref>). Although Bangladesh launched a nationwide vaccination campaign in 2021 following WOAH recommendations, the programme aims to achieve PPR eradication by 2026 (WOAH‐Asia <xref rid="vms371352-bib-0098" ref-type="bibr">2023</xref>). Supporting these national efforts, Pakistan's regional strategy emphasizes coordination and collaboration with neighbouring countries and regions, such as Afghanistan, Iran, India and China, where PPR is endemic or epidemic, with the goal of harmonizing surveillance, diagnosis and control measures across borders (Kabir et al. <xref rid="vms371352-bib-0059" ref-type="bibr">2025</xref>). Furthermore, the Food and Agriculture Organization (FAO) and the World Organization for Animal Health (OIE) initiated the PPR Global Control and Eradication Strategy (PPRGCES) in 2015, aiming to achieve worldwide eradication of the disease by 2030 (Njeumi et al. <xref rid="vms371352-bib-0078" ref-type="bibr">2020</xref>). Therefore, the pooled estimated seroprevalence of PPR in these countries is expected to be comparatively low in the upcoming year, reflecting the impact and success of these coordinated control measures.</p><sec id="vms371352-sec-0230"><label>4.1</label><title>Implications</title><p>The findings of this review and meta‐analysis have significant implications for the eradication and management of PPR in South Asian countries, as recommended by the WOAH. The reliance on c‐ELISA has led to an underestimation of the actual seroprevalence in these regions, because it has limited sensitivity. Additionally, the lack of vital information on host factors such as age, sex and breed limits the identification of risk groups and the tailoring of targeted interventions. The lack of published data further limits the understanding of the disease epidemiology. These findings demonstrate the urgent need for large‐scale, well‐designed, recent cross‐sectional studies, as well as the integration of novel techniques to improve disease monitoring and detection. Advanced data quality and the assimilation of unpublished data into future meta‐analyses and reviews will enhance the development of effective, evidence‐based policies to eradicate and prevent PPR in South Asia and similar endemic regions worldwide.</p></sec><sec id="vms371352-sec-0240"><label>4.2</label><title>Limitations</title><p>This study has several limitations. This study has several limitations that should be acknowledged. First, although this systematic review and meta‐analysis followed the PRISMA 2020 guidelines, the study protocol was not prospectively registered in PROSPERO or any similar registry. The absence of pre‐registration may limit methodological transparency and introduce potential reporting bias. Second, many studies lacked comprehensive data on key variables, such as the animals’ breed, age and sex. In addition, many studies do not address the risk factors associated with PPR infection, including herd size, herd composition, vaccination status, contact with other animals and animal movement patterns. Most countries lacked up‐to‐date, detailed information on PPR outbreaks, vaccination coverage and surveillance outcomes. The exclusion of unpublished data from the meta‐analysis further restricts its ability to accurately represent the true seroepidemiological situation of PPR in the region. Third, substantial heterogeneity was observed across the included studies, with <italic toggle="yes">I</italic>
+<sup>2</sup> values exceeding 99% in several analyses. Although random‐effects models, subgroup analyses and meta‐regression were applied to explore sources of variability, a large proportion of the heterogeneity remained unexplained. This heterogeneity likely reflects differences in study design, geographic location, sampling strategies, diagnostic methods, host populations and study periods. Although most studies employed ELISA‐based assays, at least one study used the haemagglutination inhibition (HI) test; therefore, differences in diagnostic test performance may have contributed to measurement heterogeneity and potential bias in the pooled prevalence estimates. Therefore, the pooled prevalence estimates should be interpreted with caution, as they represent overall summary measures and may not accurately reflect the true prevalence within specific countries, regions or production systems. Additionally, temporal subgroup analyses and meta‐regression were based on publication year rather than sample collection year because sampling dates were not consistently reported across all included studies. As publication may occur months or years after sample collection, the observed temporal patterns may not precisely reflect the timing of disease occurrence and should therefore be interpreted with caution. Finally, many of the included reports were outbreak‐based, and due to the limited availability of cross‐sectional studies, the analysis spans a lengthy timeframe from 2000 to 2025. Therefore, the findings may not fully capture the current situation of the disease, the PPR, in South Asia.</p></sec></sec><sec id="vms371352-sec-0250"><label>5</label><title>Conclusion</title><p>This study revealed that the pooled seroprevalence estimate of the disease, the PPR, is high in Nepal and low in Bangladesh, even though greater variability was observed across studies, regions and associated risk factors. Although higher seroprevalence estimates were observed among vaccinated sheep and goats in the subgroup analysis, vaccination status was not significantly associated with seroprevalence in the meta‐regression analysis. Therefore, this finding should be interpreted cautiously and not as evidence of a direct effect of vaccination on seroprevalence. These findings suggest that screening tests for PPR and effective preventive and eradication measures should be routinely carried out in sheep and goat flocks in regions with high disease prevalence to control outbreaks and improve animal productivity. This meta‐analysis highlights the need to enhance surveillance, improve vaccination coverage and address risk factors associated with disease transmission. Moreover, factors contributing to heterogeneity in prevalence estimates should be carefully accounted for in survey studies to obtain accurate assessments of PPR burden. The results further emphasize the vulnerability of South Asian countries to PPRV incursions and the critical need for enhanced surveillance, rapid diagnosis and coordinated control strategies. The emergence of PPRV in the region poses a serious challenge to the global goal of eradication by 2030, underscoring the urgency of cross‐border collaboration, veterinary capacity‐building and targeted awareness programmes in high‐risk areas. Effective control and eradication of PPR will require close coordination among government agencies, veterinary authorities and international organizations, along with future research that prioritizes specific regions, improves data quality and evaluates the impact of vaccination programs on disease incidence.</p></sec><sec id="vms371352-sec-0260"><title>Author Contributions</title><p>
+<bold>Md. Jisan Ahmed</bold>: conceptualization (lead), investigation (lead), data curation (lead), methodology (lead), software (lead), validation (equal), formal analysis and interpretation of data (lead), data visualization (lead), writing – original draft (lead), writing – review and editing (supporting) and project administration (lead). <bold>Md. Imran Hossain</bold>: data extraction and curation (supporting), writing – original draft (supporting) and validation (equal). <bold>Md. Arifur Rahman</bold>: data extraction and data curation (supporting), data validation (supporting), writing – original draft (supporting). <bold>Md. Ismile Hossain Bhuiyan</bold>: conceptualization (supporting), data extraction and curation (lead), writing – review and editing (supporting) validation (equal). <bold>Ritu Chalise</bold>: conceptualization (supporting), data extraction and curation (lead), writing – review and editing (supporting) validation (equal). <bold>Prajwal Bhandari</bold>: conceptualization (supporting), data extraction and curation (lead), writing – review and editing (supporting) validation (equal). <bold>Tahmina Sikder</bold>: writing – review and editing (lead) and validation (supporting). <bold>Amina Khatun</bold>: writing – review and editing (lead) and validation (supporting). <bold>Delower Hossain</bold>: writing – review and editing (lead) and validation (supporting). All the authors read the full manuscript and agreed to its publication.</p></sec><sec id="vms371352-sec-0280"><title>Funding</title><p>The authors have nothing to report.</p></sec><sec id="vms371352-sec-0290"><title>Ethics Statement</title><p>The authors have nothing to report.</p></sec><sec id="vms371352-sec-0300"><title>Consent</title><p>The authors have nothing to report.</p></sec><sec sec-type="COI-statement" id="vms371352-sec-0310"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="vms371352-supinfo-0001" position="float" content-type="local-data" orientation="portrait"/><supplementary-material id="vms371352-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Supplementary file 1: vms371352‐sup‐0001‐SuppMat.docx</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VMS3-12-e71352-s001.docx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="vms371352-supitem-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting Information S1</bold>. PRISMA 2020 checklist.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VMS3-12-e71352-s002.xlsx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="vms371352-supitem-0003" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting Information S2</bold>. Quality assessment of selected articles, extracted data and search strings.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VMS3-12-e71352-s003.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="vms371352-sec-0270"><title>Acknowledgements</title><p>The author would like to acknowledge the technical support of the Association of Coding, Technology and Genomics (ACTG) members. The authors express their appreciation to Dr. Md. Mahabbat Ali for his support.</p></ack><sec sec-type="data-availability" id="vms371352-sec-0330"><title>Data Availability Statement</title><p>The datasets used and/or analysed during the current study are available in the <xref rid="vms371352-supinfo-0001" ref-type="">Supporting</xref> Information.</p></sec><ref-list id="vms371352-bibl-0001"><title>References</title><ref id="vms371352-bib-0001"><mixed-citation publication-type="journal" id="vms371352-cite-0001">
+<string-name name-style="western">
+<surname>Abebaw</surname>, <given-names>B.</given-names>
+</string-name>
+<year>2024</year>. “<article-title>Prevalence of Lumpy Skin Disease in Africa: A Systematic Review and Meta‐Analysis From 2007 to 2023</article-title>.” <source>Veterinary Medicine International</source>
+<volume>2024</volume>, no. <issue>1</issue>: <elocation-id>9991106</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1155/2024/9991106</pub-id><pub-id pub-id-type="pmcid">PMC11168804</pub-id><pub-id pub-id-type="pmid">38868352</pub-id></mixed-citation></ref><ref id="vms371352-bib-0002"><mixed-citation publication-type="journal" id="vms371352-cite-0002">
+<string-name name-style="western">
+<surname>Abubakar</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Ali</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H. A.</given-names>
+<surname>Khan</surname>
+</string-name>. <year>2008</year>. “<article-title>Prevalence and Mortality Rate of Peste Des Petitis Ruminant (ppr): Possible Association With Abortion in Goat</article-title>.” <source>Tropical Animal Health and Production</source>
+<volume>40</volume>, no. <issue>5</issue>: <fpage>317</fpage>–<lpage>321</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11250-007-9105-2</pub-id><pub-id pub-id-type="pmid">18509938</pub-id></mixed-citation></ref><ref id="vms371352-bib-0003"><mixed-citation publication-type="journal" id="vms371352-cite-0003">
+<string-name name-style="western">
+<surname>Abubakar</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Jamal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Arshed</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hussain</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Ali</surname>
+</string-name>. <year>2009</year>. “<article-title>Peste Des Petits Ruminants Virus (pprv) Infection; Its Association With Species, Seasonal Variations and Geography</article-title>.” <source>Tropical Animal Health and Production</source>
+<volume>41</volume>, no. <issue>7</issue>: <fpage>1197</fpage>–<lpage>1202</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11250-008-9300-9</pub-id><pub-id pub-id-type="pmid">19130284</pub-id></mixed-citation></ref><ref id="vms371352-bib-0004"><mixed-citation publication-type="journal" id="vms371352-cite-0004">
+<string-name name-style="western">
+<surname>Abubakar</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Javed Arshed</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hussain</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Ali</surname>
+</string-name>. <year>2011</year>. “<article-title>Evidence of Peste Des Petits Ruminants in Serology of Sheep and Goats From Sindh, Pakistan</article-title>.” <source>Transboundary and Emerging Diseases</source>
+<volume>58</volume>, no. <issue>2</issue>: <fpage>152</fpage>–<lpage>156</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1865-1682.2010.01193.x</pub-id><pub-id pub-id-type="pmid">21167015</pub-id></mixed-citation></ref><ref id="vms371352-bib-0005"><mixed-citation publication-type="journal" id="vms371352-cite-0005">
+<string-name name-style="western">
+<surname>Abubakar</surname>, <given-names>M. A. U. R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. H.</given-names>
+<surname>Rasool</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Manzoor</surname>
+</string-name>, et al. <year>2016</year>. “<article-title>Evaluation of Risk Factors for Peste Des Petits Ruminants Virus in Sheep and Goats at the Wildlife‐Livestock Interface in Punjab Province, Pakistan</article-title>.” <source>BioMed Research International</source>
+<volume>2016</volume>, no. <issue>1</issue>: <elocation-id>7826245</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1155/2016/7826245</pub-id><pub-id pub-id-type="pmcid">PMC4884585</pub-id><pub-id pub-id-type="pmid">27294134</pub-id></mixed-citation></ref><ref id="vms371352-bib-0006"><mixed-citation publication-type="journal" id="vms371352-cite-0006">
+<string-name name-style="western">
+<surname>Abubakar</surname>, <given-names>M. A. U. R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. H.</given-names>
+<surname>Rasool</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Manzoor</surname>
+</string-name>, et al. <year>2016</year>. “<article-title>Evaluation of Risk Factors for Peste Des Petits Ruminants Virus in Sheep and Goats at the Wildlife‐Livestock Interface in Punjab Province, Pakistan</article-title>.” <source>BioMed Research International</source>
+<volume>2016</volume>, no. <issue>1</issue>: <elocation-id>7826245</elocation-id>. <pub-id pub-id-type="doi">10.1155/2016/7826245</pub-id>.<pub-id pub-id-type="pmcid">PMC4884585</pub-id><pub-id pub-id-type="pmid">27294134</pub-id></mixed-citation></ref><ref id="vms371352-bib-0007"><mixed-citation publication-type="journal" id="vms371352-cite-0007">
+<string-name name-style="western">
+<surname>Acharya</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. P.</given-names>
+<surname>Poudel</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. P.</given-names>
+<surname>Acharya</surname>
+</string-name>. <year>2018</year>. “<article-title>Cross‐Sectional Sero‐Prevalence Study of Peste Des Petits Ruminants (PPR) in Goats of Syangja and Kaski Districts of Nepal</article-title>.” <source>VirusDisease</source>
+<volume>29</volume>, no. <issue>2</issue>: <fpage>173</fpage>–<lpage>179</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s13337-018-0449-1</pub-id><pub-id pub-id-type="pmcid">PMC6003051</pub-id><pub-id pub-id-type="pmid">29911150</pub-id></mixed-citation></ref><ref id="vms371352-bib-0008"><mixed-citation publication-type="journal" id="vms371352-cite-0008">
+<string-name name-style="western">
+<surname>Ahaduzzaman</surname>, <given-names>M.</given-names>
+</string-name>
+<year>2020</year>. “<article-title>Peste Des Petits Ruminants (ppr) in Africa and Asia: A Systematic Review and Meta‐Analysis of the Prevalence in Sheep and Goats Between 1969 and 2018</article-title>.” <source>Veterinary Medicine and Science</source>
+<volume>6</volume>, no. <issue>4</issue>: <fpage>813</fpage>–<lpage>833</lpage>. <pub-id pub-id-type="doi">10.1002/vms3.300</pub-id>.<pub-id pub-id-type="pmcid">PMC7738735</pub-id><pub-id pub-id-type="pmid">32529792</pub-id></mixed-citation></ref><ref id="vms371352-bib-0009"><mixed-citation publication-type="journal" id="vms371352-cite-0009">
+<string-name name-style="western">
+<surname>Ahamed</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K. N. H.</given-names>
+<surname>Nazir</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Yousuf</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>Seromonitoring of Peste Des Petits Ruminants in Goats and Molecular Characterization of PPR Virus From Field Cases</article-title>.” <source>Journal of Advanced Veterinary and Animal Research</source>
+<volume>6</volume>, no. <issue>3</issue>: <fpage>416</fpage>–<lpage>424</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.5455/javar.2019.f362</pub-id><pub-id pub-id-type="pmcid">PMC6760515</pub-id><pub-id pub-id-type="pmid">31583240</pub-id></mixed-citation></ref><ref id="vms371352-bib-0010"><mixed-citation publication-type="journal" id="vms371352-cite-0010">
+<string-name name-style="western">
+<surname>Ali</surname>, <given-names>S. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y. A.</given-names>
+<surname>Ahmed</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Osman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O. A.</given-names>
+<surname>Gamal Eldin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N. A.</given-names>
+<surname>Osman</surname>
+</string-name>. <year>2023</year>. “<article-title>Prevalence of Peste Des Petits Ruminants Virus Antibodies in Sheep and Goats Sera From Central‐Western Sudan</article-title>.” <source>Onderstepoort Journal of Veterinary Research</source>
+<volume>90</volume>, no. <issue>1</issue>: <fpage>e1</fpage>–<lpage>e8</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.4102/ojvr.v90i1.2074</pub-id><pub-id pub-id-type="pmcid">PMC9982513</pub-id><pub-id pub-id-type="pmid">36861926</pub-id></mixed-citation></ref><ref id="vms371352-bib-0011"><mixed-citation publication-type="journal" id="vms371352-cite-0011">
+<string-name name-style="western">
+<surname>Alkharusi</surname>, <given-names>H.</given-names>
+</string-name>
+<year>2012</year>. “<article-title>Categorical Variables in Regression Analysis: A Comparison of Dummy and Effect Coding</article-title>.” <source>International Journal of Education</source>
+<volume>4</volume>, no. <issue>2</issue>: <fpage>202</fpage>–<lpage>210</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0012"><mixed-citation publication-type="journal" id="vms371352-cite-0012">
+<string-name name-style="western">
+<surname>Amanova</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Zhugunissov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Barakbayev</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Duration of Protective Immunity in Sheep Vaccinated With a Combined Vaccine Against Peste Des Petits Ruminants and Sheep Pox</article-title>.” <source>Vaccines</source>
+<volume>9</volume>, no. <issue>8</issue>: <elocation-id>912</elocation-id>. <pub-id pub-id-type="doi">10.3390/vaccines9080912</pub-id>.<pub-id pub-id-type="pmcid">PMC8402523</pub-id><pub-id pub-id-type="pmid">34452037</pub-id></mixed-citation></ref><ref id="vms371352-bib-0013"><mixed-citation publication-type="journal" id="vms371352-cite-0013">
+<string-name name-style="western">
+<surname>Anderson</surname>, <given-names>J.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>McKay</surname>
+</string-name>. <year>1994</year>. “<article-title>The Detection of Antibodies Against Peste Des Petits Ruminants Virus in Cattle, Sheep and Goats and the Possible Implications to Rinderpest Control Programmes</article-title>.” <source>Epidemiology and Infection</source>
+<volume>112</volume>, no. <issue>1</issue>: <fpage>225</fpage>–<lpage>231</lpage>. <pub-id pub-id-type="doi">10.1017/S0950268800057599</pub-id>.<pub-id pub-id-type="pmcid">PMC2271469</pub-id><pub-id pub-id-type="pmid">8119361</pub-id></mixed-citation></ref><ref id="vms371352-bib-0014"><mixed-citation publication-type="journal" id="vms371352-cite-0014">
+<string-name name-style="western">
+<surname>Balamurugan</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Das</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Raju</surname>
+</string-name>, et al. <year>2014</year>. “<article-title>Prevalence of Peste Des Petits Ruminants in Goats in North‐East India</article-title>.” <source>VirusDisease</source>
+<volume>25</volume>, no. <issue>4</issue>: <fpage>488</fpage>–<lpage>492</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s13337-014-0237-5</pub-id><pub-id pub-id-type="pmcid">PMC4262313</pub-id><pub-id pub-id-type="pmid">25674627</pub-id></mixed-citation></ref><ref id="vms371352-bib-0015"><mixed-citation publication-type="journal" id="vms371352-cite-0015">
+<string-name name-style="western">
+<surname>Balamurugan</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Krishnamoorthy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Raju</surname>
+</string-name>, et al. <year>2014</year>. “<article-title>Prevalence of Peste‐Des‐Petits‐Ruminant Virus Antibodies in Cattle, Buffaloes, Sheep and Goats in India</article-title>.” <source>VirusDisease</source>
+<volume>25</volume>, no. <issue>1</issue>: <fpage>85</fpage>–<lpage>90</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s13337-013-0177-5</pub-id><pub-id pub-id-type="pmcid">PMC3889243</pub-id><pub-id pub-id-type="pmid">24426314</pub-id></mixed-citation></ref><ref id="vms371352-bib-0016"><mixed-citation publication-type="journal" id="vms371352-cite-0016">
+<string-name name-style="western">
+<surname>Balamurugan</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Krishnamoorthy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. M.</given-names>
+<surname>Veeregowda</surname>
+</string-name>, et al. <year>2012</year>. “<article-title>Seroprevalence of Peste Des Petits Ruminants in Cattle and Buffaloes From Southern Peninsular India</article-title>.” <source>Tropical Animal Health and Production</source>
+<volume>44</volume>, no. <issue>2</issue>: <fpage>301</fpage>–<lpage>306</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11250-011-0020-1</pub-id><pub-id pub-id-type="pmid">22105906</pub-id></mixed-citation></ref><ref id="vms371352-bib-0017"><mixed-citation publication-type="journal" id="vms371352-cite-0017">
+<string-name name-style="western">
+<surname>Balamurugan</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Muthuchelvan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Govindaraj</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>Serosurvey for Assessing PPR Vaccination Status in Rural System of Chhattisgarh State of India</article-title>.” <source>Small Ruminant Research</source>
+<volume>165</volume>: <fpage>87</fpage>–<lpage>92</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0018"><mixed-citation publication-type="journal" id="vms371352-cite-0018">
+<string-name name-style="western">
+<surname>Balamurugan</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Ojha</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. V.</given-names>
+<surname>Kumar</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Post‐Vaccination Sero‐Monitoring of Peste Des Petits Ruminants in Sheep and Goats in Karnataka: Progress Towards PPR Eradication in India</article-title>.” <source>Viruses</source>
+<volume>16</volume>, no. <issue>3</issue>: <fpage>333</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/v16030333</pub-id><pub-id pub-id-type="pmcid">PMC10974862</pub-id><pub-id pub-id-type="pmid">38543699</pub-id></mixed-citation></ref><ref id="vms371352-bib-0019"><mixed-citation publication-type="journal" id="vms371352-cite-0019">
+<string-name name-style="western">
+<surname>Balamurugan</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Saravanan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Sen</surname>
+</string-name>, et al. <year>2011</year>. “<article-title>Sero‐Epidemiological Study of Peste Des Petits Ruminants in Sheep and Goats in India Between 2003 and 2009</article-title>.” <source>Revue Scientifique et Technique‐OIE</source>
+<volume>30</volume>, no. <issue>3</issue>: <fpage>889</fpage>–<lpage>896</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.20506/rst.30.3.2087</pub-id><pub-id pub-id-type="pmid">22435199</pub-id></mixed-citation></ref><ref id="vms371352-bib-0020"><mixed-citation publication-type="journal" id="vms371352-cite-0020">
+<string-name name-style="western">
+<surname>Balamurugan</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Varghese</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. V.</given-names>
+<surname>Kumar</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Seroprevalence Study of Peste Des Petits Ruminants in Sheep and Goats in the Northern Region of India</article-title>.” <source>Veterinary World</source>
+<volume>13</volume>, no. <issue>8</issue>: <fpage>1573</fpage>–<lpage>1580</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.14202/vetworld.2020.1573-1580</pub-id><pub-id pub-id-type="pmcid">PMC7522954</pub-id><pub-id pub-id-type="pmid">33061229</pub-id></mixed-citation></ref><ref id="vms371352-bib-0021"><mixed-citation publication-type="journal" id="vms371352-cite-0021">
+<string-name name-style="western">
+<surname>Balamurugan</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Varghese</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Muthuchelvan</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>Cross‐Sectional Seroprevalence Study of Peste Des Petits Ruminants in Goats in Andaman and Nicobar Islands, India</article-title>.” <source>Small Ruminant Research</source>
+<volume>178</volume>: <fpage>111</fpage>–<lpage>116</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0022"><mixed-citation publication-type="journal" id="vms371352-cite-0022">
+<string-name name-style="western">
+<surname>Balamurugan</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Varghese</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Muthuchelvan</surname>
+</string-name>, et al. <year>2020a</year>. “<article-title>Seroprevalence of Peste Des Petits Ruminants in Sheep and Goats in Eastern India</article-title>.” <source>VirusDisease</source>
+<volume>31</volume>, no. <issue>3</issue>: <fpage>383</fpage>–<lpage>387</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s13337-020-00574-2</pub-id><pub-id pub-id-type="pmcid">PMC7458951</pub-id><pub-id pub-id-type="pmid">32904768</pub-id></mixed-citation></ref><ref id="vms371352-bib-0023"><mixed-citation publication-type="journal" id="vms371352-cite-0023">
+<string-name name-style="western">
+<surname>Balamurugan</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Varghese</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Muthuchelvan</surname>
+</string-name>, et al. <year>2020a</year>. “<article-title>Seroprevalence of Peste Des Petits Ruminants in Sheep and Goats in Eastern India</article-title>.” <source>VirusDisease</source>
+<volume>31</volume>, no. <issue>3</issue>: <fpage>383</fpage>–<lpage>387</lpage>. <pub-id pub-id-type="doi">10.1007/s13337-020-00574-2</pub-id>.<pub-id pub-id-type="pmcid">PMC7458951</pub-id><pub-id pub-id-type="pmid">32904768</pub-id></mixed-citation></ref><ref id="vms371352-bib-0024"><mixed-citation publication-type="journal" id="vms371352-cite-0024">
+<string-name name-style="western">
+<surname>Balamurugan</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Varghese</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Muthuchelvan</surname>
+</string-name>, et al. <year>2020b</year>. “<article-title>Serosurvey of Peste Des Petits Ruminants in Small Ruminants in the Hilly Terrain North‐Eastern State of Sikkim in India</article-title>.” <source>Advances in Animal and Veterinary Sciences</source>
+<volume>8</volume>, no. <issue>12</issue>: <fpage>1421</fpage>–<lpage>1426</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0025"><mixed-citation publication-type="journal" id="vms371352-cite-0025">
+<string-name name-style="western">
+<surname>Balamurugan</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Varghese</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Muthuchelvan</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Towards Eradication of Peste Des Petits Ruminants: Post‐Vaccination Evaluation in Sheep and Goats in Southern Peninsular India</article-title>.” <source>VirusDisease</source>
+<volume>31</volume>, no. <issue>4</issue>: <fpage>539</fpage>–<lpage>548</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s13337-020-00630-x</pub-id><pub-id pub-id-type="pmcid">PMC7749011</pub-id><pub-id pub-id-type="pmid">33381627</pub-id></mixed-citation></ref><ref id="vms371352-bib-0026"><mixed-citation publication-type="journal" id="vms371352-cite-0026">
+<string-name name-style="western">
+<surname>Balamurugan</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Varghese</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>SowjanyaKumari</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Assessment of Post‐Vaccination Immune Response to Peste Des Petits Ruminants Virus in Small Ruminants in the Central and Western Regions of India</article-title>.” <source>VirusDisease</source>
+<volume>33</volume>, no. <issue>4</issue>: <fpage>413</fpage>–<lpage>421</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s13337-022-00796-6</pub-id><pub-id pub-id-type="pmcid">PMC9701301</pub-id><pub-id pub-id-type="pmid">36447813</pub-id></mixed-citation></ref><ref id="vms371352-bib-0027"><mixed-citation publication-type="journal" id="vms371352-cite-0027">
+<string-name name-style="western">
+<surname>Baloch</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Yousaf</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Shaheen</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Study on the Prevalence of Peste Des Petits Virus Antibodies in Caprine and Ovine Through the Contrast of Serological Assessments in Sindh, Pakistan</article-title>.” <source>American Journal of Bioscience and Bioengineering</source>
+<volume>9</volume>, no. <issue>5</issue>: <fpage>131</fpage>–<lpage>135</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0028"><mixed-citation publication-type="journal" id="vms371352-cite-0028">
+<string-name name-style="western">
+<surname>Banik</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Podder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Samad</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Islam</surname>
+</string-name>. <year>2008</year>. “<article-title>Sero‐Surveillance and Immunization in Sheep and Goats Against Peste Des Petits Ruminants in Bangladesh</article-title>.” <source>Bangladesh Journal of Veterinary Medicine</source>
+<volume>6</volume>, no. <issue>2</issue>: <fpage>185</fpage>–<lpage>190</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0029"><mixed-citation publication-type="journal" id="vms371352-cite-0029">
+<string-name name-style="western">
+<surname>Banyard</surname>, <given-names>A. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Parida</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Batten</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Oura</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Kwiatek</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Libeau</surname>
+</string-name>. <year>2010</year>. “<article-title>Global Distribution of Peste Des Petits Ruminants Virus and Prospects for Improved Diagnosis and Control</article-title>.” <source>Journal of General Virology</source>
+<volume>91</volume>, no. <issue>12</issue>: <fpage>2885</fpage>–<lpage>2897</lpage>. <pub-id pub-id-type="doi">10.1099/vir.0.025841-0</pub-id>.<pub-id pub-id-type="pmid">20844089</pub-id></mixed-citation></ref><ref id="vms371352-bib-0030"><mixed-citation publication-type="journal" id="vms371352-cite-0030">
+<string-name name-style="western">
+<surname>Chavan</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Digraskar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Dhonde</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Bedarkar</surname>
+</string-name>. <year>2009</year>. “<article-title>Seromonitoring of Peste Des Petits Ruminants (PPR) in Goats (<italic toggle="yes">Capra hircus</italic>) of Parbhani Region of Maharashtra</article-title>.” <source>Veterinary World</source>
+<volume>2</volume>, no. <issue>8</issue>: <fpage>299</fpage>–<lpage>300</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0031"><mixed-citation publication-type="journal" id="vms371352-cite-0031">
+<string-name name-style="western">
+<surname>Chowdhury</surname>, <given-names>E. H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Kundu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Begum</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Peste Des Petits Ruminants Virus Antibodies in Domestic Large Ruminants in Bangladesh</article-title>.” <source>Journal of Infection in Developing Countries</source>
+<volume>16</volume>, no. <issue>2</issue>: <fpage>369</fpage>–<lpage>373</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3855/jidc.15189</pub-id><pub-id pub-id-type="pmid">35298434</pub-id></mixed-citation></ref><ref id="vms371352-bib-0032"><mixed-citation publication-type="journal" id="vms371352-cite-0032">
+<string-name name-style="western">
+<surname>Clarke</surname>, <given-names>B. D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Islam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Yusuf</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Mahapatra</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Parida</surname>
+</string-name>. <year>2018</year>. “<article-title>Molecular Detection, Isolation and Characterization of Peste‐Des‐Petits Ruminants Virus From Goat Milk From Outbreaks in Bangladesh and Its Implication for Eradication Strategy</article-title>.” <source>Transboundary and Emerging Diseases</source>
+<volume>65</volume>, no. <issue>6</issue>: <fpage>1597</fpage>–<lpage>1604</lpage>. <pub-id pub-id-type="doi">10.1111/tbed.12911</pub-id>.<pub-id pub-id-type="pmcid">PMC6282541</pub-id><pub-id pub-id-type="pmid">29806118</pub-id></mixed-citation></ref><ref id="vms371352-bib-0033"><mixed-citation publication-type="journal" id="vms371352-cite-0033">
+<string-name name-style="western">
+<surname>Clemmons</surname>, <given-names>E. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K. J.</given-names>
+<surname>Alfson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. W.</given-names>
+<surname>Dutton</surname>
+</string-name>. <year>2021</year>. “<article-title>Transboundary Animal Diseases, an Overview of 17 Diseases With Potential for Global Spread and Serious Consequences</article-title>.” <source>Animals</source>
+<volume>11</volume>, no. <issue>7</issue>: <elocation-id>2039</elocation-id>. <pub-id pub-id-type="doi">10.3390/ani11072039</pub-id>.<pub-id pub-id-type="pmcid">PMC8300273</pub-id><pub-id pub-id-type="pmid">34359167</pub-id></mixed-citation></ref><ref id="vms371352-bib-0034"><mixed-citation publication-type="journal" id="vms371352-cite-0034">
+<string-name name-style="western">
+<surname>Cutts</surname>, <given-names>F. T.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hanson</surname>
+</string-name>. <year>2016</year>. “<article-title>Seroepidemiology: An Underused Tool for Designing and Monitoring Vaccination Programmes in Low‐ and Middle‐Income Countries</article-title>.” <source>Tropical Medicine &amp; International Health</source>
+<volume>21</volume>, no. <issue>9</issue>: <fpage>1086</fpage>–<lpage>1098</lpage>. <pub-id pub-id-type="doi">10.1111/tmi.12737</pub-id>.<pub-id pub-id-type="pmid">27300255</pub-id></mixed-citation></ref><ref id="vms371352-bib-0035"><mixed-citation publication-type="journal" id="vms371352-cite-0035">
+<string-name name-style="western">
+<surname>Dekkers</surname>, <given-names>O. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Vandenbroucke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Cevallos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. G.</given-names>
+<surname>Renehan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. G.</given-names>
+<surname>Altman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Egger</surname>
+</string-name>. <year>2019</year>. “<article-title>Cosmos‐E: Guidance on Conducting Systematic Reviews and Meta‐Analyses of Observational Studies of Etiology</article-title>.” <source>PLoS Medicine</source>
+<volume>16</volume>, no. <issue>2</issue>: <elocation-id>e1002742</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pmed.1002742</pub-id><pub-id pub-id-type="pmcid">PMC6383865</pub-id><pub-id pub-id-type="pmid">30789892</pub-id></mixed-citation></ref><ref id="vms371352-bib-0036"><mixed-citation publication-type="journal" id="vms371352-cite-0036">
+<string-name name-style="western">
+<surname>Delil</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Asfaw</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Gebreegziabher</surname>
+</string-name>. <year>2012</year>. “<article-title>Prevalence of Antibodies to Peste Des Petits Ruminants Virus Before and During Outbreaks of the Disease in Awash Fentale District, Afar, Ethiopia</article-title>.” <source>Tropical Animal Health and Production</source>
+<volume>44</volume>, no. <issue>7</issue>: <fpage>1329</fpage>–<lpage>1330</lpage>. <pub-id pub-id-type="doi">10.1007/s11250-012-0110-8</pub-id>.<pub-id pub-id-type="pmid">22359089</pub-id></mixed-citation></ref><ref id="vms371352-bib-0037"><mixed-citation publication-type="journal" id="vms371352-cite-0037">
+<string-name name-style="western">
+<surname>DerSimonian</surname>, <given-names>R.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Laird</surname>
+</string-name>. <year>1986</year>. “<article-title>Meta‐Analysis in Clinical Trials</article-title>.” <source>Controlled Clinical Trials</source>
+<volume>7</volume>, no. <issue>3</issue>: <fpage>177</fpage>–<lpage>188</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0197-2456(86)90046-2</pub-id><pub-id pub-id-type="pmid">3802833</pub-id></mixed-citation></ref><ref id="vms371352-bib-0038"><mixed-citation publication-type="journal" id="vms371352-cite-0038">
+<string-name name-style="western">
+<surname>Devi</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Das</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Sharma</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Dutta</surname>
+</string-name>. <year>2016</year>. “<article-title>Seroprevelance and Molecular Detection of Peste Des Petits Ruminants in Goats of Assam</article-title>.” <source>VirusDisease</source>
+<volume>27</volume>, no. <issue>1</issue>: <fpage>91</fpage>–<lpage>97</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s13337-015-0291-7</pub-id><pub-id pub-id-type="pmcid">PMC4758308</pub-id><pub-id pub-id-type="pmid">26925449</pub-id></mixed-citation></ref><ref id="vms371352-bib-0039"><mixed-citation publication-type="book" id="vms371352-cite-0039">
+<string-name name-style="western">
+<surname>Dohoo</surname>, <given-names>I. R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Martin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Stryhn</surname>
+</string-name>. <year>2009</year>. <source>Veterinary Epidemiologic Research</source>. <publisher-name>VER, Incorporated</publisher-name>.</mixed-citation></ref><ref id="vms371352-bib-0040"><mixed-citation publication-type="journal" id="vms371352-cite-0040">
+<string-name name-style="western">
+<surname>El‐Yuguda</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Chabiri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Adamu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Baba</surname>
+</string-name>. <year>2009</year>. “<article-title>Peste Des Petits Ruminants Virus (PPRV) Infection Among Small Ruminants Slaughtered at the Central Abattoir, Maiduguri, Nigeria</article-title>.” <source>Sahel Journal of Veterinary Sciences</source>
+<volume>8</volume>, no. <issue>2</issue>: <fpage>93</fpage>–<lpage>96</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0041"><mixed-citation publication-type="journal" id="vms371352-cite-0041">
+<string-name name-style="western">
+<surname>Enan</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Intisar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Haj</surname>
+</string-name>, et al. <year>2013</year>. “<article-title>Seroprevalence of Two Important Viral Diseases in Small Ruminants in Marawi Province Northern State, Sudan</article-title>.” <source>International Journal of Livestock Production</source>
+<volume>4</volume>, no. <issue>2</issue>: <fpage>18</fpage>–<lpage>21</lpage>. <pub-id pub-id-type="doi">10.5897/IJLP11.048</pub-id>.</mixed-citation></ref><ref id="vms371352-bib-0042"><mixed-citation publication-type="journal" id="vms371352-cite-0042">
+<string-name name-style="western">
+<surname>Faris</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Yilkal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Berhe</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Kelay</surname>
+</string-name>. <year>2012</year>. “<article-title>Seroprevalence and Sero‐Conversion After Vaccination Against Peste Des Petits Ruminants in Sheep and Goats From Awash Fentale District, Afar, Ethiopia</article-title>.” <source>Preventive Veterinary Medicine</source>
+<volume>103</volume>, no. <issue>2</issue>: <fpage>157</fpage>–<lpage>162</lpage>. <pub-id pub-id-type="doi">10.1016/j.prevetmed.2011.10.007</pub-id>.<pub-id pub-id-type="pmid">22088269</pub-id></mixed-citation></ref><ref id="vms371352-bib-0043"><mixed-citation publication-type="journal" id="vms371352-cite-0043">
+<string-name name-style="western">
+<surname>Fentie</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Teshome</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Ayele</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>Sero‐Epidemiological Study of Peste Des Petits Ruminants in Small Ruminants in Amahara Region, Ethiopia</article-title>.” <source>Comparative Clinical Pathology</source>
+<volume>27</volume>, no. <issue>4</issue>: <fpage>1029</fpage>–<lpage>1036</lpage>. <pub-id pub-id-type="doi">10.1007/s00580-018-2697-2</pub-id>.</mixed-citation></ref><ref id="vms371352-bib-0044"><mixed-citation publication-type="journal" id="vms371352-cite-0044">
+<string-name name-style="western">
+<surname>Fine</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Eames</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. L.</given-names>
+<surname>Heymann</surname>
+</string-name>. <year>2011</year>. “<article-title>“Herd Immunity”: A Rough Guide</article-title>.” <source>Clinical Infectious Diseases</source>
+<volume>52</volume>, no. <issue>7</issue>: <fpage>911</fpage>–<lpage>916</lpage>. <pub-id pub-id-type="doi">10.1093/cid/cir007</pub-id>.<pub-id pub-id-type="pmid">21427399</pub-id></mixed-citation></ref><ref id="vms371352-bib-0045"><mixed-citation publication-type="journal" id="vms371352-cite-0045">
+<string-name name-style="western">
+<surname>Fournié</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Waret‐Szkuta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Camacho</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. M.</given-names>
+<surname>Yigezu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. U.</given-names>
+<surname>Pfeiffer</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Roger</surname>
+</string-name>. <year>2018</year>. “<article-title>A Dynamic Model of Transmission and Elimination of Peste Des Petits Ruminants in Ethiopia</article-title>.” <source>Proceedings of the National Academy of Sciences</source>
+<volume>115</volume>, no. <issue>33</issue>: <fpage>8454</fpage>–<lpage>8459</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.1711646115</pub-id>.<pub-id pub-id-type="pmcid">PMC6099864</pub-id><pub-id pub-id-type="pmid">30054316</pub-id></mixed-citation></ref><ref id="vms371352-bib-0046"><mixed-citation publication-type="journal" id="vms371352-cite-0046">
+<string-name name-style="western">
+<surname>Gelana</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E. Z.</given-names>
+<surname>Gebremedhin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Gizaw</surname>
+</string-name>. <year>2020</year>. “<article-title>Seroepidemiology of Peste Des Petits Ruminants in Sheep and Goats in the Selected District of Horu Guduru Zone, Western Ethiopia</article-title>.” <source>Research in Veterinary Science</source>
+<volume>132</volume>: <fpage>527</fpage>–<lpage>534</lpage>. <pub-id pub-id-type="doi">10.1016/j.rvsc.2020.07.019</pub-id>.<pub-id pub-id-type="pmid">32810832</pub-id></mixed-citation></ref><ref id="vms371352-bib-0047"><mixed-citation publication-type="journal" id="vms371352-cite-0047">
+<string-name name-style="western">
+<surname>Goli</surname>, <given-names>K. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. N.</given-names>
+<surname>Hakizimana</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. K.</given-names>
+<surname>M'Bari</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Chengula</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Zobo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Misinzo</surname>
+</string-name>. <year>2025</year>. “<article-title>Seroprevalence and Risk Factors of Peste Des Petits Ruminants in Sheep and Goats in the Savannah District, Northern Ivory Coast</article-title>.” <source>Journal of Veterinary Science</source>
+<volume>26</volume>, no. <issue>4</issue>: <elocation-id>e53</elocation-id>. <pub-id pub-id-type="doi">10.4142/jvs.24312</pub-id>.<pub-id pub-id-type="pmcid">PMC12329064</pub-id><pub-id pub-id-type="pmid">40765233</pub-id></mixed-citation></ref><ref id="vms371352-bib-0048"><mixed-citation publication-type="journal" id="vms371352-cite-0048">
+<string-name name-style="western">
+<surname>Govindaraj</surname>, <given-names>G. N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Balamurugan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. B. M.</given-names>
+<surname>Reddy</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Towards Eradication of PPR: Disease Status, Economic Cost and Perception of Veterinarians in Karnataka, India</article-title>.” <source>Animals</source>
+<volume>13</volume>, no. <issue>5</issue>: <elocation-id>778</elocation-id>. <pub-id pub-id-type="doi">10.3390/ani13050778</pub-id>.<pub-id pub-id-type="pmcid">PMC10000058</pub-id><pub-id pub-id-type="pmid">36899635</pub-id></mixed-citation></ref><ref id="vms371352-bib-0049"><mixed-citation publication-type="journal" id="vms371352-cite-0049">
+<string-name name-style="western">
+<surname>Gowane</surname>, <given-names>G. R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Akram</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. S.</given-names>
+<surname>Misra</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Prakash</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kumar</surname>
+</string-name>. <year>2016</year>. “<article-title>Assessment of the Antibody Response to Peste Des Petits Ruminants (PPR) Disease Vaccination in a Flock of Sirohi Goat Kids</article-title>.” <source>Small Ruminant Research</source>
+<volume>138</volume>: <fpage>20</fpage>–<lpage>24</lpage>. <pub-id pub-id-type="doi">10.1016/j.smallrumres.2016.03.031</pub-id>.</mixed-citation></ref><ref id="vms371352-bib-0050"><mixed-citation publication-type="journal" id="vms371352-cite-0050">
+<string-name name-style="western">
+<surname>Gowane</surname>, <given-names>G. R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Akram</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. L. L.</given-names>
+<surname>Prince</surname>
+</string-name>, et al. <year>2016</year>. “<article-title>Evaluation of Variability in Antibody Response Induced by Vaccination Against Peste Des Petits Ruminants (PPR) in Malpura and Avikalin Sheep</article-title>.” <source>Small Ruminant Research</source>
+<volume>144</volume>: <fpage>104</fpage>–<lpage>108</lpage>. <pub-id pub-id-type="doi">10.1016/j.smallrumres.2016.08.007</pub-id>.</mixed-citation></ref><ref id="vms371352-bib-0051"><mixed-citation publication-type="journal" id="vms371352-cite-0051">
+<string-name name-style="western">
+<surname>Grammatopoulos</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. W.</given-names>
+<surname>Hunter</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Munn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Stone</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T. H.</given-names>
+<surname>Barker</surname>
+</string-name>. <year>2023</year>. “<article-title>Reporting Quality and Risk of Bias in JBI Systematic Reviews Evaluating the Effectiveness of Interventions: A Methodological Review Protocol</article-title>.” <source>JBI Evidence Synthesis</source>
+<volume>21</volume>, no. <issue>3</issue>: <fpage>584</fpage>–<lpage>591</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.11124/JBIES-22-00317</pub-id><pub-id pub-id-type="pmid">36632760</pub-id></mixed-citation></ref><ref id="vms371352-bib-0052"><mixed-citation publication-type="journal" id="vms371352-cite-0052">
+<string-name name-style="western">
+<surname>Herrero</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Grace</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Njuki</surname>
+</string-name>, et al. <year>2013</year>. “<article-title>The Roles of Livestock in Developing Countries</article-title>.” <source>Animal</source>
+<volume>7</volume>, no. <issue>S1</issue>: <fpage>3</fpage>–<lpage>18</lpage>. <pub-id pub-id-type="doi">10.1017/S1751731112001954</pub-id>.<pub-id pub-id-type="pmid">23121696</pub-id></mixed-citation></ref><ref id="vms371352-bib-0053"><mixed-citation publication-type="journal" id="vms371352-cite-0053">
+<string-name name-style="western">
+<surname>Higgins</surname>, <given-names>J. P.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>S. G.</given-names>
+<surname>Thompson</surname>
+</string-name>. <year>2002</year>. “<article-title>Quantifying Heterogeneity in a Meta‐Analysis</article-title>.” <source>Statistics in Medicine</source>
+<volume>21</volume>, no. <issue>11</issue>: <fpage>1539</fpage>–<lpage>1558</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/sim.1186</pub-id><pub-id pub-id-type="pmid">12111919</pub-id></mixed-citation></ref><ref id="vms371352-bib-0054"><mixed-citation publication-type="journal" id="vms371352-cite-0054">
+<string-name name-style="western">
+<surname>Hota</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Biswal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Sahoo</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>Seroprevalence of PPR Among Sheep and Goats of Different Agroclimatic Zones of Odisha</article-title>.” <source>International Journal of Livestock Research</source>
+<volume>8</volume>, no. <issue>4</issue>: <fpage>296</fpage>–<lpage>302</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0055"><mixed-citation publication-type="journal" id="vms371352-cite-0055">
+<string-name name-style="western">
+<surname>Irshad</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ullah</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ahsan</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>Efficacy of Three Different Peste Des Petits Ruminants (PPR) Vaccines and Determination of Appropriate Age of PPR Vaccination in Lambs</article-title>.” <source>Pakistan Veterinary Journal</source>
+<volume>39</volume>: <fpage>606</fpage>–<lpage>608</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0056"><mixed-citation publication-type="journal" id="vms371352-cite-0056">
+<string-name name-style="western">
+<surname>Islam</surname>, <given-names>M. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Hasan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Yousuf</surname>
+</string-name>, <string-name name-style="western">
+<given-names>U. K.</given-names>
+<surname>Islam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. M. A. K.</given-names>
+<surname>Shawan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Islam</surname>
+</string-name>. <year>2016</year>. “<article-title>Seroprevalence of Peste Des Petits Ruminant Virus Specific Antibody in Goats in Different Regions of Bangladesh</article-title>.” <source>Journal of Advanced Veterinary and Animal Research</source>
+<volume>3</volume>, no. <issue>2</issue>: <fpage>127</fpage>–<lpage>133</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0057"><mixed-citation publication-type="journal" id="vms371352-cite-0057">
+<string-name name-style="western">
+<surname>Jalees</surname>, <given-names>M. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Hussain</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Arshad</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Mohammad</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Q. M.</given-names>
+<surname>Khan</surname>
+</string-name>. <year>2016</year>. “<article-title>Seroprevalence and Molecular Detection of Peste Des Petits Ruminants Virus (PPRV) in Different Breeds of Sheep and Goat of Punjab (Pakistan) and Its Status in Gravid Animals</article-title>.” <source>Pakistan Journal of Life and Social Sciences</source>
+<volume>14</volume>: <fpage>12</fpage>–<lpage>17</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0058"><mixed-citation publication-type="journal" id="vms371352-cite-0058">
+<string-name name-style="western">
+<surname>Jones</surname>, <given-names>B. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>Rich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Mariner</surname>
+</string-name>, et al. <year>2016</year>. “<article-title>The Economic Impact of Eradicating Peste Des Petits Ruminants: A Benefit‐Cost Analysis</article-title>.” <source>PLoS ONE</source>
+<volume>11</volume>, no. <issue>2</issue>: <elocation-id>e0149982</elocation-id>. <pub-id pub-id-type="doi">10.1371/journal.pone.0149982</pub-id>.<pub-id pub-id-type="pmcid">PMC4764769</pub-id><pub-id pub-id-type="pmid">26900944</pub-id></mixed-citation></ref><ref id="vms371352-bib-0059"><mixed-citation publication-type="journal" id="vms371352-cite-0059">
+<string-name name-style="western">
+<surname>Kabir</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Kamboh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Abubakar</surname>
+</string-name>, et al. <year>2025</year>. “<article-title>Peste Des Petits Ruminants in Pakistan: Current Status, Challenges and Prospects for Vaccine Development</article-title>.” <source>Vaccines</source>
+<volume>13</volume>, no. <issue>11</issue>: <fpage>1101</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/vaccines13111101</pub-id><pub-id pub-id-type="pmcid">PMC12656194</pub-id><pub-id pub-id-type="pmid">41295473</pub-id></mixed-citation></ref><ref id="vms371352-bib-0060"><mixed-citation publication-type="journal" id="vms371352-cite-0060">
+<string-name name-style="western">
+<surname>Kabir</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. H.</given-names>
+<surname>Mirani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Kashif</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Serological Detection and Confirmation of PPR Among Sheep and Goat Kept Under Different Production Systems</article-title>.” <source>Pakistan Journal of Zoology</source>
+<volume>52</volume>, no. <issue>3</issue>: <fpage>1137</fpage>.</mixed-citation></ref><ref id="vms371352-bib-0061"><mixed-citation publication-type="journal" id="vms371352-cite-0061">
+<string-name name-style="western">
+<surname>Kalhoro</surname>, <given-names>H. A. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kabir</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. H. K. S.</given-names>
+<surname>Hussain Abro</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>Peste Des Petits Ruminants: A Review</article-title>.” <source>Pure and Applied Biology (PAB)</source>
+<volume>8</volume>, no. <issue>2</issue>: <fpage>1214</fpage>–<lpage>1222</lpage>. <pub-id pub-id-type="doi">10.19045/bspab.2019.80063</pub-id>.</mixed-citation></ref><ref id="vms371352-bib-0062"><mixed-citation publication-type="journal" id="vms371352-cite-0062">
+<string-name name-style="western">
+<surname>Karam</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Puro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Das</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>Seroprevalence of Peste Des Petits Ruminants and Bluetongue in Goat Population of Meghalaya, India</article-title>.” <source>Veterinary World</source>
+<volume>11</volume>, no. <issue>12</issue>: <fpage>1689</fpage>–<lpage>1691</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.14202/vetworld.2018.1689-1691</pub-id><pub-id pub-id-type="pmcid">PMC6362336</pub-id><pub-id pub-id-type="pmid">30774259</pub-id></mixed-citation></ref><ref id="vms371352-bib-0063"><mixed-citation publication-type="journal" id="vms371352-cite-0063">
+<string-name name-style="western">
+<surname>Karam</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Aljasem</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Alrashedi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Alhafufi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Abuhaimed</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Albaqshi</surname>
+</string-name>. <year>2025</year>. “<article-title>Diagnostic and Vaccination Challenges in the PPR Pre‐Eradication Era: Identifying Gaps and Potential Unintended Consequences</article-title>.” <source>Journal of Advanced Veterinary and Animal Research</source>
+<volume>12</volume>, no. <issue>4</issue>: <fpage>1259</fpage>–<lpage>1274</lpage>. <pub-id pub-id-type="doi">10.5455/javar.2025.l987</pub-id>.<pub-id pub-id-type="pmcid">PMC13037606</pub-id><pub-id pub-id-type="pmid">41923840</pub-id></mixed-citation></ref><ref id="vms371352-bib-0064"><mixed-citation publication-type="journal" id="vms371352-cite-0064">
+<string-name name-style="western">
+<surname>Khan</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. K.</given-names>
+<surname>Saleemi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Ali</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>Pathophysiology of Peste Des Petits Ruminants in Sheep (Dorper &amp; Kajli) and Goats (Boer &amp; Beetal)</article-title>.” <source>Microbial Pathogenesis</source>
+<volume>117</volume>: <fpage>139</fpage>–<lpage>147</lpage>. <pub-id pub-id-type="doi">10.1016/j.micpath.2018.02.009</pub-id>.<pub-id pub-id-type="pmid">29427710</pub-id></mixed-citation></ref><ref id="vms371352-bib-0065"><mixed-citation publication-type="journal" id="vms371352-cite-0065">
+<string-name name-style="western">
+<surname>Khan</surname>, <given-names>H. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Siddique</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Abubakar</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ashraf</surname>
+</string-name>. <year>2008</year>. “<article-title>The Detection of Antibody Against Peste Des Petits Ruminants Virus in Sheep, Goats, Cattle and Buffaloes</article-title>.” <source>Tropical Animal Health and Production</source>
+<volume>40</volume>, no. <issue>7</issue>: <fpage>521</fpage>–<lpage>527</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11250-008-9129-2</pub-id><pub-id pub-id-type="pmid">18716909</pub-id></mixed-citation></ref><ref id="vms371352-bib-0066"><mixed-citation publication-type="journal" id="vms371352-cite-0066">
+<string-name name-style="western">
+<surname>Maitlo</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Ujan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ujjan</surname>
+</string-name>, et al. <year>2017</year>. “<article-title>Screening of Peste Des Petits Ruminants Virus in a Population of District Khairpur, Pakistan</article-title>.” <source>Genetics and Molecular Research</source>
+<volume>16</volume>, no. <issue>3</issue>: 10.<elocation-id>4238</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.4238/gmr16039679</pub-id><pub-id pub-id-type="pmid">28973722</pub-id></mixed-citation></ref><ref id="vms371352-bib-0067"><mixed-citation publication-type="journal" id="vms371352-cite-0067">
+<string-name name-style="western">
+<surname>Mal</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>Kalhoro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Baloch</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Sero‐Prevalence of Peste Des Petits Ruminants Among Goats of Different Zones of District Thatta, Sindh</article-title>.” <source>BioSight</source>
+<volume>5</volume>, no. <issue>1</issue>: <fpage>76</fpage>–<lpage>83</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0068"><mixed-citation publication-type="journal" id="vms371352-cite-0068">
+<string-name name-style="western">
+<surname>Mariner</surname>, <given-names>J. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B. A.</given-names>
+<surname>Jones</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>Rich</surname>
+</string-name>, et al. <year>2016</year>. “<article-title>The Opportunity to Eradicate Peste Des Petits Ruminants</article-title>.” <source>Journal of Immunology</source>
+<volume>196</volume>, no. <issue>9</issue>: <fpage>3499</fpage>–<lpage>3506</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.4049/jimmunol.1502625</pub-id><pub-id pub-id-type="pmid">27183645</pub-id></mixed-citation></ref><ref id="vms371352-bib-0069"><mixed-citation publication-type="journal" id="vms371352-cite-0069">
+<string-name name-style="western">
+<surname>Mehmood</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Ali</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Gadahi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Malik</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. I.</given-names>
+<surname>Shah</surname>
+</string-name>. <year>2009</year>. “<article-title>Detection of Peste Des Petits Ruminants (PPR) Virus Antibodies in Sheep and Goat Populations of the North West Frontier Province (NWFP) of Pakistan by Competitive Elisa (Celisa)</article-title>.” <source>Veterinary World</source>
+<volume>2</volume>, no. <issue>9</issue>: <fpage>333</fpage>–<lpage>336</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0070"><mixed-citation publication-type="journal" id="vms371352-cite-0070">
+<string-name name-style="western">
+<surname>Michael</surname>, <given-names>H.</given-names>
+</string-name>
+<year>2025</year>. “<article-title>The Power Functions of Begg's and Egger's Tests for Publication Bias</article-title>.” <source>Statistica Neerlandica</source>
+<volume>79</volume>, no. <issue>1</issue>: <elocation-id>e12364</elocation-id>.</mixed-citation></ref><ref id="vms371352-bib-0071"><mixed-citation publication-type="journal" id="vms371352-cite-0071">
+<string-name name-style="western">
+<surname>Moher</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Liberati</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Tetzlaff</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. G.</given-names>
+<surname>Altman</surname>
+</string-name>. <year>2009</year>. “<article-title>Preferred Reporting Items for Systematic Reviews and Meta‐Analyses: The PRISMA Statement</article-title>.” <source>BMJ</source>
+<volume>339</volume>: <elocation-id>b2535</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/bmj.b2535</pub-id><pub-id pub-id-type="pmcid">PMC2714657</pub-id><pub-id pub-id-type="pmid">19622551</pub-id></mixed-citation></ref><ref id="vms371352-bib-0072"><mixed-citation publication-type="journal" id="vms371352-cite-0072">
+<string-name name-style="western">
+<surname>Mondal</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Auwul</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hossen</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Global Prevalence and Associated Risk Factors of Peste Des Petits Ruminants (PPR) Virus in Sheep and Goats: A Meta‐Analysis</article-title>.” <source>Veterinary Sciences: Research and Reviews</source>
+<volume>10</volume>, no. <issue>1</issue>: <fpage>1</fpage>–<lpage>14</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0073"><mixed-citation publication-type="journal" id="vms371352-cite-0073">
+<string-name name-style="western">
+<surname>Munibullah</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Munib</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Zhang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Zhang</surname>
+</string-name>. <year>2024</year>. “<article-title>Prevalence and Associated Risk Factors of Peste Des Petits Ruminants in Selected Districts of the Northern Border Region of Pakistan</article-title>.” <source>BMC Veterinary Research</source>
+<volume>20</volume>, no. <issue>1</issue>: <fpage>225</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12917-024-04033-8</pub-id><pub-id pub-id-type="pmcid">PMC11118733</pub-id><pub-id pub-id-type="pmid">38790010</pub-id></mixed-citation></ref><ref id="vms371352-bib-0074"><mixed-citation publication-type="journal" id="vms371352-cite-0074">
+<string-name name-style="western">
+<surname>Munibullah</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Munib</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Zhang</surname>
+</string-name>. <year>2022</year>. “<article-title>Regional Epidemiology and Associated Risk Fators of Peste Des Petits Ruminants in Asia—A Review</article-title>.” <source>Slovenian Veterinary Research</source>
+<volume>59</volume>, no. <issue>2</issue>: <fpage>75</fpage>–<lpage>87</lpage>. <pub-id pub-id-type="doi">10.26873/SVR-1464-2022</pub-id>.</mixed-citation></ref><ref id="vms371352-bib-0075"><mixed-citation publication-type="journal" id="vms371352-cite-0075">
+<string-name name-style="western">
+<surname>Munir</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Saeed</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Abubakar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kanwal</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Berg</surname>
+</string-name>. <year>2015</year>. “<article-title>Molecular Characterization of Peste Des Petits Ruminants Viruses from Outbreaks Caused by Unrestricted Movements of Small Ruminants in Pakistan</article-title>.” <source>Transboundary and Emerging Diseases</source>
+<volume>62</volume>, no. <issue>1</issue>: <fpage>108</fpage>–<lpage>114</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/tbed.12089</pub-id><pub-id pub-id-type="pmid">23590481</pub-id></mixed-citation></ref><ref id="vms371352-bib-0076"><mixed-citation publication-type="journal" id="vms371352-cite-0076">
+<string-name name-style="western">
+<surname>Naznin</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ahaduzzaman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Chowdhury</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Biswas</surname>
+</string-name>. <year>2014</year>. “<article-title>Prevalence and Clinico‐Pathological Parameters of PPR Infected Goats and Their Response to Antibiotic Treatment at Panchlaish, Chittagong, Bangladesh</article-title>.” <source>International Journal of Natural Sciences</source>
+<volume>4</volume>, no. <issue>2</issue>: <fpage>1</fpage>–<lpage>7</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0077"><mixed-citation publication-type="journal" id="vms371352-cite-0077">
+<string-name name-style="western">
+<surname>Nizamani</surname>, <given-names>A. R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Z. A.</given-names>
+<surname>Nizamani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. P.</given-names>
+<surname>Umrani</surname>
+</string-name>, et al. <year>2015</year>. “<article-title>Prevalence of Peste Des Petits Ruminants Virus Antibodies in Small Ruminants in Sindh, Pakistan</article-title>.” <source>Journal of Animal and Plant Sciences</source>
+<volume>6</volume>, no. <issue>25</issue>: <fpage>1515</fpage>–<lpage>1519</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0078"><mixed-citation publication-type="journal" id="vms371352-cite-0078">
+<string-name name-style="western">
+<surname>Njeumi</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Bailey</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Soula</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Diop</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B. G.</given-names>
+<surname>Tekola</surname>
+</string-name>. <year>2020</year>. “<article-title>Eradicating the Scourge of Peste Des Petits Ruminants From the World</article-title>.” <source>Viruses</source>
+<volume>12</volume>, no. <issue>3</issue>: <fpage>313</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/v12030313</pub-id><pub-id pub-id-type="pmcid">PMC7150808</pub-id><pub-id pub-id-type="pmid">32183412</pub-id></mixed-citation></ref><ref id="vms371352-bib-0079"><mixed-citation publication-type="journal" id="vms371352-cite-0079">
+<string-name name-style="western">
+<surname>Page</surname>, <given-names>M. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>McKenzie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. M.</given-names>
+<surname>Bossuyt</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>The Prisma 2020 Statement: An Updated Guideline for Reporting Systematic Reviews</article-title>.” <source>BMJ</source>
+<volume>372</volume>: <fpage>n71</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/bmj.n71</pub-id><pub-id pub-id-type="pmcid">PMC8005924</pub-id><pub-id pub-id-type="pmid">33782057</pub-id></mixed-citation></ref><ref id="vms371352-bib-0080"><mixed-citation publication-type="journal" id="vms371352-cite-0080">
+<string-name name-style="western">
+<surname>Pandey</surname>, <given-names>K.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Shrestha</surname>
+</string-name>. <year>2018</year>. “<article-title>Status of PPR and Sero‐Conversion of PPR Vaccines in Goats and Sheep of Midwestern Region of Nepal</article-title>.” <source>Nepalese Veterinary Journal</source>
+<volume>35</volume>: <fpage>41</fpage>–<lpage>46</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0081"><mixed-citation publication-type="journal" id="vms371352-cite-0081">
+<string-name name-style="western">
+<surname>Parida</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Muniraju</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Altan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Baazizi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. D.</given-names>
+<surname>Raj</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Mahapatra</surname>
+</string-name>. <year>2016</year>. “<article-title>Emergence of PPR and Its Threat to Europe</article-title>.” <source>Small Ruminant Research</source>
+<volume>142</volume>: <fpage>16</fpage>–<lpage>21</lpage>. <pub-id pub-id-type="doi">10.1016/j.smallrumres.2016.02.018</pub-id>.<pub-id pub-id-type="pmcid">PMC5035059</pub-id><pub-id pub-id-type="pmid">27695194</pub-id></mixed-citation></ref><ref id="vms371352-bib-0082"><mixed-citation publication-type="journal" id="vms371352-cite-0082">
+<string-name name-style="western">
+<surname>Raghavendra</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Gajendragad</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Sengupta</surname>
+</string-name>, et al. <year>2008</year>. “<article-title>Seroepidemiology of Peste Des Petits Ruminants in Sheep and Goats of Southern Peninsular India</article-title>.” <source>Revue Scientifique et Technique</source>
+<volume>27</volume>, no. <issue>3</issue>: <fpage>861</fpage>–<lpage>867</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.20506/rst.27.3.1838</pub-id><pub-id pub-id-type="pmid">19284053</pub-id></mixed-citation></ref><ref id="vms371352-bib-0083"><mixed-citation publication-type="journal" id="vms371352-cite-0083">
+<string-name name-style="western">
+<surname>Rahman</surname>, <given-names>M. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. A. M.</given-names>
+<surname>Sabuj</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Islam</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Serological Study and Risk Factor Analysis on Peste Des Petits Ruminants in Sheep in Bangladesh</article-title>.” <source>Saudi Journal of Biological Sciences</source>
+<volume>30</volume>, no. <issue>3</issue>: <elocation-id>103565</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.sjbs.2023.103565</pub-id><pub-id pub-id-type="pmcid">PMC9923225</pub-id><pub-id pub-id-type="pmid">36794045</pub-id></mixed-citation></ref><ref id="vms371352-bib-0084"><mixed-citation publication-type="journal" id="vms371352-cite-0084">
+<string-name name-style="western">
+<surname>Rasheed</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Akhtar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Mukhtar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. F.</given-names>
+<surname>Shahid</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Imran</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Yaqub</surname>
+</string-name>. <year>2020</year>. “<article-title>Sero‐Prevalence of Peste Des Petits Ruminant (PPR) Virus in Sheep and Goat Population of Gilgit Baltistan Province of Pakistan</article-title>.” <source>Punjab University Journal of Zoology</source>
+<volume>35</volume>: <fpage>123</fpage>–<lpage>127</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0085"><mixed-citation publication-type="journal" id="vms371352-cite-0085">
+<string-name name-style="western">
+<surname>Regmi</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Dhakal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Shah</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Pande</surname>
+</string-name>. <year>2019</year>. “<article-title>Monitoring of Serological Status in Response to PPR Vaccination in the Goat Population of Parbat, Baglung and Myagdi District of Nepal</article-title>.” <source>Nepalese Veterinary Journal</source>
+<volume>36</volume>: <fpage>157</fpage>–<lpage>162</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0086"><mixed-citation publication-type="journal" id="vms371352-cite-0086">
+<string-name name-style="western">
+<surname>Sakhare</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Kalyani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Vihol</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>Seroepidemiology of Peste Des Petits Ruminants (PPR) in Sheep and Goats of Southern Districts of Gujarat, India</article-title>.” <source>International Journal of Current Microbiology and Applied Science</source>
+<volume>8</volume>, no. <issue>11</issue>: <fpage>1552</fpage>–<lpage>1565</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0087"><mixed-citation publication-type="book" id="vms371352-cite-0087">
+<string-name name-style="western">
+<surname>Samad</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Yousuf</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. N. A.</given-names>
+<surname>Siddiky</surname>
+</string-name>, et al. <year>2019</year>. <source>SAARC Regional Training on Molecular Diagnosis and Laboratory Surveillance of PPR</source>. <publisher-name>Bangladesh Livestock Research Institute</publisher-name>.</mixed-citation></ref><ref id="vms371352-bib-0088"><mixed-citation publication-type="journal" id="vms371352-cite-0088">
+<string-name name-style="western">
+<surname>Saritha</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Shobhamani</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Sreedevi</surname>
+</string-name>. <year>2014</year>. “<article-title>Sero‐Prevalence of Peste Des Petits Ruminants in Pastoral Small Ruminants With Special Reference on Sensitivity to Age and Agro‐Climatic Zone</article-title>.” <source>Animal Science</source>
+<volume>8</volume>, no. <issue>3</issue>: <fpage>103</fpage>–<lpage>107</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0089"><mixed-citation publication-type="journal" id="vms371352-cite-0089">
+<string-name name-style="western">
+<surname>Şevik</surname>, <given-names>M.</given-names>
+</string-name>
+<year>2024</year>. “<article-title>Survey of Antibodies to Peste Des Petits Ruminants Virus in Small Ruminants in the Mediterranean Region of Turkey</article-title>.” <source>Journal of the Hellenic Veterinary Medical Society</source>
+<volume>74</volume>, no. <issue>4</issue>: <fpage>6393</fpage>–<lpage>6398</lpage>. <pub-id pub-id-type="doi">10.12681/jhvms.30549</pub-id>.</mixed-citation></ref><ref id="vms371352-bib-0090"><mixed-citation publication-type="journal" id="vms371352-cite-0090">
+<string-name name-style="western">
+<surname>Shrestha</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Shrestha</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Chapagai</surname>
+</string-name>. <year>2024</year>. “<article-title>Seroprevalence of PPR in Goats of Buffer Zone of Chitwan National Park</article-title>.” <source>NPI Journal of Science and Technology</source>
+<volume>1</volume>: <fpage>78</fpage>–<lpage>89</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0091"><mixed-citation publication-type="journal" id="vms371352-cite-0091">
+<string-name name-style="western">
+<surname>Siddiqui</surname>, <given-names>M. S. I.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. T.</given-names>
+<surname>Mussa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Talukder</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Seroprevalence of Peste Des Petits Ruminants in Small and Large Ruminants in Selected Bordered Areas of Bangladesh</article-title>.” <source>Research Journal of Microbiology</source>
+<volume>18</volume>, no. <issue>1</issue>: <fpage>57</fpage>–<lpage>62</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0092"><mixed-citation publication-type="journal" id="vms371352-cite-0092">
+<string-name name-style="western">
+<surname>Sowjanyakumari</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Govindaraj</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Bal</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Serosurvey for Assessment of Peste Des Petits Ruminants Virus Antibodies Status in Sheep and Goats in the Rural System of Odisha state, India</article-title>.” <source>Advances in Animal and Veterinary Sciences</source>
+<volume>10</volume>, no. <issue>1</issue>: <fpage>1</fpage>–<lpage>7</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0093"><mixed-citation publication-type="journal" id="vms371352-cite-0093">
+<string-name name-style="western">
+<surname>Tajpara</surname>, <given-names>M. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. B.</given-names>
+<surname>Kathiriya</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. H.</given-names>
+<surname>Savsani</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Seroprevalence of PPR Virus in Pre‐ and Post‐Vaccinated Sheep and Goats of Saurashtra Region of Gujarat</article-title>.” <source>International Journal of Current Microbiology and Applied Sciences</source>
+<volume>11</volume>, no. <issue>2</issue>: <fpage>275</fpage>–<lpage>283</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0094"><mixed-citation publication-type="journal" id="vms371352-cite-0094">
+<string-name name-style="western">
+<surname>Truong</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Boshra</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Embury‐Hyatt</surname>
+</string-name>, et al. <year>2014</year>. “<article-title>Peste Des Petits Ruminants Virus Tissue Tropism and Pathogenesis in Sheep and Goats Following Experimental Infection</article-title>.” <source>PLoS ONE</source>
+<volume>9</volume>, no. <issue>1</issue>: <elocation-id>e87145</elocation-id>. <pub-id pub-id-type="doi">10.1371/journal.pone.0087145</pub-id>.<pub-id pub-id-type="pmcid">PMC3907444</pub-id><pub-id pub-id-type="pmid">24498032</pub-id></mixed-citation></ref><ref id="vms371352-bib-0095"><mixed-citation publication-type="journal" id="vms371352-cite-0095">
+<string-name name-style="western">
+<surname>Unar</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>Kalhoro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. H.</given-names>
+<surname>Abro</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Seroprevalence and Risk Factors Assessment of Pest Des Petits Ruminants in Goats in District Shaheed Benazirabad, Pakistan</article-title>.” <source>International Journal of Agriculture and Biology</source>
+<volume>31</volume>, no. <issue>2</issue>: <fpage>111</fpage>–<lpage>115</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0096"><mixed-citation publication-type="journal" id="vms371352-cite-0096">
+<string-name name-style="western">
+<surname>Waret‐Szkuta</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Roger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Chavernac</surname>
+</string-name>, et al. <year>2008</year>. “<article-title>Peste Des Petits Ruminants (PPR) in Ethiopia: Analysis of a National Serological Survey</article-title>.” <source>BMC Veterinary Research</source>
+<volume>4</volume>, no. <issue>1</issue>: <elocation-id>34</elocation-id>. <pub-id pub-id-type="doi">10.1186/1746-6148-4-34</pub-id>.<pub-id pub-id-type="pmcid">PMC2561016</pub-id><pub-id pub-id-type="pmid">18786275</pub-id></mixed-citation></ref><ref id="vms371352-bib-0097"><mixed-citation publication-type="journal" id="vms371352-cite-0097">
+<string-name name-style="western">
+<surname>Weldegebriel</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Gebreslassie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Mekonnen</surname>
+</string-name>, et al. <year>2025</year>. “<article-title>Seroprevalence, and Molecular Detection of Peste Des Petits Ruminants in Selected Districts of Tigray Region, Ethiopia</article-title>.” <source>Virology Journal</source>
+<volume>22</volume>, no. <issue>1</issue>: <fpage>167</fpage>. <pub-id pub-id-type="doi">10.1186/s12985-025-02776-w</pub-id>.<pub-id pub-id-type="pmcid">PMC12121266</pub-id><pub-id pub-id-type="pmid">40437587</pub-id></mixed-citation></ref><ref id="vms371352-bib-0098"><mixed-citation publication-type="book" id="vms371352-cite-0098">
+<string-name name-style="western">
+<surname>Sufian</surname>, <given-names>A.</given-names>
+</string-name>
+<year>2023</year>. <source>Update on the PPR Prevention and Control in Bangladesh</source>. <publisher-name>WOAH‐Asia</publisher-name>.</mixed-citation></ref><ref id="vms371352-bib-0099"><mixed-citation publication-type="book" id="vms371352-cite-0099">
+<string-name name-style="western">
+<surname>Haque</surname>, <given-names>R.</given-names>
+</string-name>
+<year>2024</year>. <source>Epidemiology, Surveillance, Diagnosis, Control and Prevention of PPR: Bangladesh Perspective</source>. <publisher-name>WOAH‐Asia</publisher-name>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://rr-asia.woah.org/app/uploads/2024/07/02.Member-update_Bangladesh.pdf" ext-link-type="uri">https://rr‐asia.woah.org/app/uploads/2024/07/02.Member‐update_Bangladesh.pdf</ext-link>.</mixed-citation></ref><ref id="vms371352-bib-0100"><mixed-citation publication-type="miscellaneous" id="vms371352-cite-0100">
+<string-name name-style="western">
+<surname>Yizengaw</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Molla</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Temesgen</surname>
+</string-name>. <year>2021</year>. “<article-title>Sero‐Prevalence and Risk Factor of Peste Des Petits Ruminants in Sheep and Goats of Ethiopia: Systematic Review and Meta‐Analysis</article-title>.” Preprint, bioRxiv, April 23. <pub-id pub-id-type="doi">10.1101/2021.04.23.441083</pub-id>.</mixed-citation></ref><ref id="vms371352-bib-0101"><mixed-citation publication-type="journal" id="vms371352-cite-0101">
+<string-name name-style="western">
+<surname>Yousuf</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ershaduzzaman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Alauddin</surname>
+</string-name>, et al. <year>2019a</year>. “<article-title>Clinical Investigation of PPR Outbreak and Sero‐Prevalence of PPR Viral Antibody in Different Areas of Bangladesh</article-title>.” <source>Asian‐Australasian Journal of Bioscience and Biotechnology</source>
+<volume>4</volume>, no. <issue>2</issue>: <fpage>109</fpage>–<lpage>115</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0102"><mixed-citation publication-type="journal" id="vms371352-cite-0102">
+<string-name name-style="western">
+<surname>Yousuf</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ershaduzzaman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Alauddin</surname>
+</string-name>, et al. <year>2019b</year>. “<article-title>Sero‐Surveillance of Circulating PPR Virus and Its Molecular Analysis in Selected Areas of Bangladesh</article-title>.” <source>Asian‐Australasian Journal of Bioscience and Biotechnology</source>
+<volume>4</volume>, no. <issue>2</issue>: <fpage>88</fpage>–<lpage>96</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0103"><mixed-citation publication-type="journal" id="vms371352-cite-0103">
+<string-name name-style="western">
+<surname>Yousuf</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. M.</given-names>
+<surname>Rahman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Alauddin</surname>
+</string-name>, et al. <year>2017</year>. “<article-title>Sero‐Surveillance of Peste Des Petits Ruminant Viral Antibody in Goats at Different Areas of Bangladesh</article-title>.” <source>Asian Journal of Medical and Biological Research</source>
+<volume>3</volume>, no. <issue>3</issue>: <fpage>347</fpage>–<lpage>351</lpage>.</mixed-citation></ref><ref id="vms371352-bib-0104"><mixed-citation publication-type="journal" id="vms371352-cite-0104">
+<string-name name-style="western">
+<surname>Zafar</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Sarfraz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ali</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Recapitulation of Peste Des Petits Ruminants (PPR) Prevalence in Small Ruminant Populations of Pakistan From 2004 to 2023: A Systematic Review and Meta‐Analysis</article-title>.” <source>Veterinary Sciences</source>
+<volume>11</volume>, no. <issue>6</issue>: <fpage>280</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/vetsci11060280</pub-id><pub-id pub-id-type="pmcid">PMC11209094</pub-id><pub-id pub-id-type="pmid">38922027</pub-id></mixed-citation></ref><ref id="vms371352-bib-0105"><mixed-citation publication-type="journal" id="vms371352-cite-0105">
+<string-name name-style="western">
+<surname>Zahur</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Irshad</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hussain</surname>
+</string-name>, et al. <year>2008</year>. “<article-title>The Epidemiology of Peste Des Petits Ruminants in Pakistan</article-title>.” <source>Revue Scientifique et Technique (International Office of Epizootics)</source>
+<volume>27</volume>, no. <issue>3</issue>: <fpage>877</fpage>–<lpage>884</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.20506/rst.27.3.1848</pub-id><pub-id pub-id-type="pmid">19284055</pub-id></mixed-citation></ref><ref id="vms371352-bib-0106"><mixed-citation publication-type="journal" id="vms371352-cite-0106">
+<string-name name-style="western">
+<surname>Zahur</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ullah</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hussain</surname>
+</string-name>, et al. <year>2011</year>. “<article-title>Sero‐Epidemiology of Peste Des Petits Ruminants (PPR) in Pakistan</article-title>.” <source>Preventive Veterinary Medicine</source>
+<volume>102</volume>, no. <issue>1</issue>: <fpage>87</fpage>–<lpage>92</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.prevetmed.2011.06.011</pub-id><pub-id pub-id-type="pmid">21788090</pub-id></mixed-citation></ref><ref id="vms371352-bib-0107"><mixed-citation publication-type="journal" id="vms371352-cite-0107">
+<string-name name-style="western">
+<surname>Zhao</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Njeumi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Parida</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. T. O.</given-names>
+<surname>Benfield</surname>
+</string-name>. <year>2021</year>. “<article-title>Progress Towards Eradication of Peste Des Petits Ruminants Through Vaccination</article-title>.” <source>Viruses</source>
+<volume>13</volume>, no. <issue>1</issue>: <elocation-id>59</elocation-id>. <pub-id pub-id-type="doi">10.3390/v13010059</pub-id>.<pub-id pub-id-type="pmcid">PMC7824732</pub-id><pub-id pub-id-type="pmid">33466238</pub-id></mixed-citation></ref></ref-list></back></article>

@@ -1,0 +1,323 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vms371307" xml:lang="en" article-type="case-study" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Med Sci</journal-id><journal-id journal-id-type="iso-abbrev">Vet Med Sci</journal-id><journal-id journal-id-type="pmc-domain-id">3144</journal-id><journal-id journal-id-type="pmc-domain">vetmedsci</journal-id><journal-id journal-id-type="nlm-id">101678837</journal-id><journal-id journal-id-type="publisher-id">VMS3</journal-id><journal-title-group><journal-title>Veterinary Medicine and Science</journal-title></journal-title-group><issn pub-type="epub">2053-1095</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13759008</article-id><article-id pub-id-type="pmcid-ver">PMC13759008.1</article-id><article-id pub-id-type="pmcaid">13759008</article-id><article-id pub-id-type="pmcaiid">13759008</article-id><article-id pub-id-type="pmid">43019038</article-id><article-id pub-id-type="doi">10.1002/vms3.71307</article-id><article-id pub-id-type="publisher-id">VMS371307</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Case Report</subject></subj-group><subj-group subj-group-type="heading"><subject>Case Report</subject><subj-group subj-group-type="heading"><subject>Dogs</subject></subj-group></subj-group></article-categories><title-group><article-title>Acute Levothyroxine Overdose Followed by Serial Monitoring of Total Thyroxine and Thyroid‐Stimulating Hormone in a Hypothyroid Dog</article-title></title-group><contrib-group><contrib id="vms371307-cr-0001" contrib-type="author" equal-contrib="yes"><name name-style="western"><surname>Park</surname><given-names initials="S">Soomin</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0009-0860-2624</contrib-id><xref rid="vms371307-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="vms371307-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vms371307-cr-0002" contrib-type="author" equal-contrib="yes"><name name-style="western"><surname>Seo</surname><given-names initials="J">Jiyeon</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0003-9964-1907</contrib-id><xref rid="vms371307-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms371307-cr-0003" contrib-type="author"><name name-style="western"><surname>Lee</surname><given-names initials="T">Taeho</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0005-4274-0028</contrib-id><xref rid="vms371307-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vms371307-cr-0004" contrib-type="author"><name name-style="western"><surname>Ahn</surname><given-names initials="W">Woonchan</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0004-9075-7900</contrib-id><xref rid="vms371307-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vms371307-cr-0005" contrib-type="author"><name name-style="western"><surname>Song</surname><given-names initials="W">Woojin</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9195-551X</contrib-id><xref rid="vms371307-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vms371307-cr-0006" contrib-type="author" corresp="yes"><name name-style="western"><surname>Nam</surname><given-names initials="A">Aryung</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3783-8590</contrib-id><xref rid="vms371307-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>aryung@konkuk.ac.kr</email></address></contrib></contrib-group><aff id="vms371307-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Veterinary Internal Medicine</named-content>
+<institution>College of Veterinary Medicine, Konkuk University</institution>
+<city>Seoul</city>
+<country country="KR">South Korea</country>
+</aff><aff id="vms371307-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>Signature Animal Medical Center</institution>
+<city>Seoul</city>
+<country country="KR">South Korea</country>
+</aff><pub-date pub-type="epub"><day>12</day><month>11</month><year>2026</year></pub-date><pub-date pub-type="collection"><month>11</month><year>2026</year></pub-date><volume>12</volume><issue seq="730">6</issue><issue-id pub-id-type="pmc-issue-id">522433</issue-id><issue-id pub-id-type="doi">10.1002/vms3.v12.6</issue-id><elocation-id>e71307</elocation-id><history><date date-type="rev-recd"><day>10</day><month>9</month><year>2026</year></date><date date-type="received"><day>07</day><month>4</month><year>2026</year></date><date date-type="accepted"><day>24</day><month>10</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>12</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>13</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-13 18:29:01.923"><day>13</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Medicine and Science</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VMS3-12-e71307.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VMS3-12-e71307.pdf"/><abstract><title>ABSTRACT</title><p>Reports of acute levothyroxine overdose in dogs are rare with limited monitoring data. An 8‐year‐old spayed female Pomeranian receiving long‐term hypothyroidism treatment presented 9 h after ingesting a one‐month supply of levothyroxine (3 mg; 1.13 mg/kg). Except for transient tachycardia, the physical examination revealed unremarkable findings. The total thyroxine (T4) level exceeded the upper limit of quantification. Levothyroxine was discontinued, and activated charcoal and intravenous fluid were administered. The dog showed normal vital signs and no further clinical abnormalities during the 5‐day hospitalisation. The total T4 concentration decreased and normalised by 73 h after the overdose. The canine thyroid‐stimulating hormone (cTSH) concentrations were initially normal but exceeded the upper reference limit at 98 h. The patient was discharged on Day 5. Two days later, levothyroxine was resumed because the dog exhibited signs of recurrent hypothyroidism with persistently elevated cTSH levels. Hypothyroidism was well‐controlled for 6 months. To our knowledge, this is the first report to document a levothyroxine overdose in a hypothyroid dog using daily total T4 and cTSH monitoring. These findings suggest that acute overdose is less severe than chronic levothyroxine exposure.</p></abstract><abstract id="vms371307-abs-0001" abstract-type="graphical"><p>An 8‐year‐old hypothyroid dog presented following acute ingestion of a 1‐month supply of levothyroxine, with transient tachycardia. Serial monitoring of total T4 and cTSH was performed during the 5‐day hospitalisation; total T4, which initially exceeded the upper limit of quantification, normalised by 73 h after the overdose, followed by an increase in cTSH at 98 h. Hypothyroidism remained well controlled during 6 months of follow‐up.
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VMS3-12-e71307-g001.webp"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vms371307-kwd-0001">canine</kwd><kwd id="vms371307-kwd-0003">hypothyroidism</kwd><kwd id="vms371307-kwd-0004">levothyroxine overdose</kwd><kwd id="vms371307-kwd-0005">thyroid‐stimulating hormone</kwd></kwd-group><counts><fig-count count="1"/><table-count count="2"/><page-count count="4"/><word-count count="3079"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>November 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:12.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="vms371307-sec-0010"><label>1</label><title>Introduction</title><p>Hypothyroidism, a common endocrine disorder in dogs, generally results from thyroid gland destruction, leading to insufficient thyroid hormone production (Chaker et al. <xref rid="vms371307-bib-0004" ref-type="bibr">2022</xref>; Mooney <xref rid="vms371307-bib-0015" ref-type="bibr">2023</xref>). Affected dogs present with nonspecific clinical signs, including lethargy, weakness and dermatological abnormalities (Bugbee et al. <xref rid="vms371307-bib-0003" ref-type="bibr">2023</xref>). The diagnosis of hypothyroidism relies on decreased total thyroxine (T4) and increased canine thyroid‐stimulating hormone (cTSH) levels (Mooney <xref rid="vms371307-bib-0015" ref-type="bibr">2023</xref>). Levothyroxine, a synthetic form of T4, remains the standard therapy for canine hypothyroidism (starting dose of 0.01–0.02 mg/kg once or twice daily) (Budde and McCluskey <xref rid="vms371307-bib-0002" ref-type="bibr">2023</xref>; Nelson and Della MaggioreCouto <xref rid="vms371307-bib-0016" ref-type="bibr">2019</xref>).</p><p>Thyrotoxicosis occurs when excessive circulating thyroid hormones accelerate multiple metabolic processes, causing weight loss, polyuria, polydipsia, polyphagia, tachycardia and tachypnoea (Nelson and Della MaggioreCouto <xref rid="vms371307-bib-0016" ref-type="bibr">2019</xref>). In dogs, thyrotoxicosis secondary to functional thyroid tumours (Scharf et al. <xref rid="vms371307-bib-0019" ref-type="bibr">2020</xref>), ingestion of meat or dietary products contaminated with thyroid tissue (Broome et al. <xref rid="vms371307-bib-0001" ref-type="bibr">2015</xref>) or excessive or accidental levothyroxine administration (Fine et al. <xref rid="vms371307-bib-0006" ref-type="bibr">2010</xref>; Hansen et al. <xref rid="vms371307-bib-0007" ref-type="bibr">1992</xref>; Shadwick et al. <xref rid="vms371307-bib-0020" ref-type="bibr">2013</xref>) has been reported.</p><p>This report describes the clinical course and outcome of acute levothyroxine overdose, along with subsequent findings during serial monitoring of total T4 and cTSH concentrations in a hypothyroid dog.</p></sec><sec id="vms371307-sec-0020"><label>2</label><title>Case History</title><p>An 8‐year‐old spayed female Pomeranian (weighing 2.66 kg) was presented 9 h after accidental ingestion of an excessive dose of levothyroxine. The dog had been diagnosed with hypothyroidism 3 years earlier and was receiving oral levothyroxine (0.011 mg/kg once daily). Forty‐five days before presentation, a thyroid function test had shown decreased serum total T4 (&lt; 0.5 µg/dL; reference interval [RI], 1–4 µg/dL; Vcheck V200, Bionote, Hwaseong‐si, Korea) and free T4 (&lt;0.3 ng/dL; RI, 0.6–3.7 ng/dL; Greenvet Diagnostic Laboratory, Yongin‐si, Korea) concentrations, with elevated cTSH levels (1.99 ng/mL; RI, 0.05–0.42 ng/mL; Greenvet Diagnostic Laboratory). Consequently, the levothyroxine dose was increased to 50 µg (0.019 mg/kg, Synthyroxine; Dalim BioTec, Seoul, Korea) twice daily. At a recheck 18 days later, this regimen was maintained as the total T4 concentration increased to 4.34 µg/dL. However, the dog accidentally ingested a 1‐month supply of levothyroxine (total 3 mg; 1.13 mg/kg) encased in approximately 60 pill pockets (Greenies, The Nutro Company, TN, USA); the time of ingestion was designated as 0 h.</p><p>On physical examination, the dog appeared bright, alert and responsive. The respiratory rate, body temperature and systolic blood pressure were within the normal ranges, although tachycardia (180 beats/min) was noted. The results of the complete blood count and serum biochemistry were unremarkable, except for a mild increase in the aspartate aminotransferase level (64 U/L; RI, 0–50 U/L) and a triglyceride concentration exceeding the upper limit of quantification (ULOQ, &gt; 375 mg/dL; RI, 10–100 mg/dL). Electrolyte analysis showed hypokalaemia (3.48 mmol/L; RI, 3.9–5.3 mmol/L), whereas sodium concentrations were within the RI (142 mmol/L; RI, 140–154 mmol/L). The total T4 concentration exceeded the ULOQ (&gt; 10 µg/dL; Catalyst Dx, IDEXX, ME, USA). The dog was hospitalised for evaluation of possible thyrotoxicosis secondary to levothyroxine overdose.</p><p>To prevent further gastrointestinal absorption of the ingested levothyroxine and interrupt its enterohepatic circulation, activated charcoal (Kremezin, Kureha Chemical Industry Co., Tokyo, Japan) was administered orally at a dose of 250 mg twice daily. Concurrently, 0.9% normal saline supplemented with potassium was intravenously infused at a rate of 2.5 mL/kg/h for potassium correction. The dog maintained a good appetite and activity level with no further clinical signs of thyrotoxicosis. The initial tachycardia decreased to 127 beats/min within 1.5 h of rest, while other vital signs remained normal. Abnormalities in serum biochemistry and electrolytes were resolved by 25 h after the overdose.</p><p>The total T4 concentrations declined into the RI by 73 h, whereas cTSH concentrations (IDEXX Laboratories Inc., Seoul, Korea) remained near the lower reference limit until that time and subsequently exceeded the upper reference limit at 98 h (Table <xref rid="vms371307-tbl-0001" ref-type="table">1</xref>). At the owner's request for close monitoring, the dog remained hospitalised until Day 5 and was discharged without an immediate levothyroxine prescription because the total T4 concentration at 98 h was within the RI (2.4 µg/dL). At 2 days post‐discharge, the dog exhibited a recurrence of decreased appetite and activity, closely mirroring its initial hypothyroid presentation. Based on the clinical findings, decreased total T4 levels compared with those at discharge and persistently elevated cTSH levels (Table <xref rid="vms371307-tbl-0001" ref-type="table">1</xref>), recurrence of hypothyroidism was strongly suspected, and levothyroxine therapy was resumed. After 50 days, the total T4 (2.3 µg/dL; RI, 1–4 µg/dL; Vcheck V200), free T4 (0.9 ng/dL; RI, 0.6–3.7 ng/dL) and cTSH (0.06 ng/mL; RI, 0.05–0.42 ng/mL) concentrations (analysed by Greenvet Diagnostic Laboratory) were within the RI. The patient remained clinically stable with well‐controlled hypothyroidism during the 6‐month follow‐up.</p><table-wrap position="float" id="vms371307-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Serum thyroxine and thyroid‐stimulating hormone concentrations.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Variables</th><th colspan="8" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Time from levothyroxine overdose</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">9 h<xref rid="vms371307-tbl1-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">25 h</td><td align="center" rowspan="1" colspan="1">34 h</td><td align="center" rowspan="1" colspan="1">49 h</td><td align="center" rowspan="1" colspan="1">73 h</td><td align="center" rowspan="1" colspan="1">98 h</td><td align="center" rowspan="1" colspan="1">149 h<xref rid="vms371307-tbl1-note-0004" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">RI</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Total T4</bold>
+<xref rid="vms371307-tbl1-note-0005" ref-type="table-fn">
+<sup>c</sup>
+</xref>
+<bold>(µg/dL)</bold>
+</td><td align="center" rowspan="1" colspan="1">&gt; 10</td><td align="center" rowspan="1" colspan="1">&gt; 10</td><td align="center" rowspan="1" colspan="1">&gt; 10</td><td align="center" rowspan="1" colspan="1">9.1</td><td align="center" rowspan="1" colspan="1">3.8</td><td align="center" rowspan="1" colspan="1">2.4</td><td align="center" rowspan="1" colspan="1">1.6</td><td align="center" rowspan="1" colspan="1">1–4 µg/dL</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>cTSH</bold>
+<xref rid="vms371307-tbl1-note-0006" ref-type="table-fn">
+<sup>d</sup>
+</xref>
+<bold>(ng/mL)</bold>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">0.10</td><td align="center" rowspan="1" colspan="1">0.07</td><td align="center" rowspan="1" colspan="1">0.09</td><td align="center" rowspan="1" colspan="1">0.09</td><td align="center" rowspan="1" colspan="1">1.46</td><td align="center" rowspan="1" colspan="1">1.41</td><td align="center" rowspan="1" colspan="1">0.05–0.42 ng/mL</td></tr></tbody></table><table-wrap-foot><fn id="vms371307-tbl1-note-0001"><p>
+<italic toggle="yes">Note</italic>: — indicates not measured.</p></fn><fn id="vms371307-tbl1-note-0002"><p>Abbreviations: cTSH, canine thyroid‐stimulating hormone; RI, reference interval; T4, thyroxine.</p></fn><fn id="vms371307-tbl1-note-0003"><label>
+<sup>a</sup>
+</label><p>At presentation to our hospital.</p></fn><fn id="vms371307-tbl1-note-0004"><label>
+<sup>b</sup>
+</label><p>2 days post‐discharge.</p></fn><fn id="vms371307-tbl1-note-0005"><label>
+<sup>c</sup>
+</label><p>Measured using Catalyst Dx (IDEXX, ME, USA).</p></fn><fn id="vms371307-tbl1-note-0006"><label>
+<sup>d</sup>
+</label><p>Measured by IDEXX Laboratories Inc. (Seoul, Korea).</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms371307-sec-0030"><label>3</label><title>Discussion</title><p>Levothyroxine overdose has been reported in both healthy dogs and dogs with hypothyroidism (Fine et al. <xref rid="vms371307-bib-0006" ref-type="bibr">2010</xref>; Hansen et al. <xref rid="vms371307-bib-0007" ref-type="bibr">1992</xref>; Shadwick et al. <xref rid="vms371307-bib-0020" ref-type="bibr">2013</xref>). A previous case report described two dogs that developed iatrogenic thyrotoxicosis while receiving treatment for hypothyroidism, exhibiting tachyarrhythmia, tachypnoea and agitation (Fine et al. <xref rid="vms371307-bib-0006" ref-type="bibr">2010</xref>). One dog had been prescribed an excessive dose of levothyroxine for several years, and the total T4 concentration was 11.4 µg/dL (RI, 1–4 µg/dL). Another dog received double doses for 3 weeks because of caregiver miscommunication; the total T4 concentration was 75 nmol/L (RI, 15–50 nmol/L). Neither case included an assessment of the cTSH levels. In the present case, we implemented daily monitoring of total T4 and cTSH levels after a levothyroxine overdose in a hypothyroid dog.</p><p>Sequential temporal changes in serum TSH concentrations provide insights into the hypothalamic–pituitary–thyroid axis feedback during hypothyroidism, acute levothyroxine overdose and recovery. In the present case, high cTSH and low total T4 concentrations were observed during levothyroxine administration (0.011 mg/kg once daily), suggesting insufficient hypothyroidism control. The lack of profound cTSH suppression until 49 h after levothyroxine overdose might be explained by the underlying feedback mechanisms of the hypothalamic–pituitary–thyroid axis (Mendoza and Hollenberg <xref rid="vms371307-bib-0014" ref-type="bibr">2017</xref>; Mooney <xref rid="vms371307-bib-0015" ref-type="bibr">2023</xref>). Pituitary TSH suppression is primarily driven by intracellular T3 concentrations within the pituitary gland, which requires local deiodination of free T4–T3 rather than the circulating total T4 concentration (Mendoza and Hollenberg <xref rid="vms371307-bib-0014" ref-type="bibr">2017</xref>). Consequently, this conversion process is thought to contribute to a temporal delay between the achievement of peak circulating thyroid hormone concentrations and maximal pituitary feedback. Consistent with this concept, a human patient with acute levothyroxine overdose presented with markedly elevated free T4 but normal free T3 concentrations, which resulted in TSH concentrations remaining within the lower normal limit for up to 36 h post‐ingestion (Kiran Kumar et al. <xref rid="vms371307-bib-0009" ref-type="bibr">2020</xref>). Although T3 concentration was not measured in this case, these findings suggest a temporal dissociation between circulating thyroid hormone concentrations and pituitary TSH suppression. Furthermore, immediate or absolute TSH suppression is not always clinically achieved in dogs receiving levothyroxine therapy, as observed in a previous report in which two hypothyroid dogs maintained elevated cTSH concentrations (Van Dijl et al. <xref rid="vms371307-bib-0021" ref-type="bibr">2014</xref>).</p><p>At presentation, the clinical findings in our case were unremarkable, despite the total T4 concentration exceeding the ULOQ (&gt; 10 µg/dL). Transient tachycardia was considered to be associated with admission‐related stress, as it reduced within 1.5 h. Furthermore, the hypokalaemia observed at admission was likely caused by an intracellular shift in potassium. Excess circulating thyroid hormones directly stimulate Na<sup>+</sup>/K<sup>+</sup>‐ATPase pump activity on cell membranes, promoting the influx of extracellular potassium into the intracellular space (Qing et al. <xref rid="vms371307-bib-0018" ref-type="bibr">2025</xref>). In humans, this mechanism is primarily associated with thyrotoxic hypokalaemic periodic paralysis; however, thyrotoxicosis‐induced hypokalaemia has not been reported in dogs. In the present case, the potassium level normalised with supplementation on the second day of hospitalisation. Clinical outcomes may differ between acute and chronic levothyroxine‐induced toxicosis. One report described a healthy dog that ingested a single 170‐mg dose of levothyroxine and vomited shortly thereafter; although total T4 concentrations were approximately 180 times the upper reference limit, no clinical signs of thyrotoxicosis were observed (Hansen et al. <xref rid="vms371307-bib-0007" ref-type="bibr">1992</xref>). Conversely, another dog that developed chronic thyrotoxicosis after ingesting the faeces of a housemate dog receiving levothyroxine exhibited weight loss, polyuria, polydipsia and tachycardia despite mildly elevated total T4 concentrations (Shadwick et al. <xref rid="vms371307-bib-0020" ref-type="bibr">2013</xref>). Moreover, chronic exposure to excessive thyroid hormones resulted in overt thyrotoxicosis in two hypothyroid dogs (Fine et al. <xref rid="vms371307-bib-0006" ref-type="bibr">2010</xref>) and in 10 of 14 dogs that ingested thyroid hormone‐containing food (Broome et al. <xref rid="vms371307-bib-0001" ref-type="bibr">2015</xref>).</p><p>Acute levothyroxine overdose is often asymptomatic or causes mild symptoms in humans (Litovitz and White <xref rid="vms371307-bib-0012" ref-type="bibr">1985</xref>; Nygaard et al. <xref rid="vms371307-bib-0017" ref-type="bibr">2015</xref>). Adults are more likely to develop clinical manifestations than children, reflecting differences in exposure patterns. Paediatric cases of thyrotoxicosis typically involve unintentional single‐agent overdoses during play, whereas adults often intentionally ingest excessive exogenous thyroid hormones with other medications (Nygaard et al. <xref rid="vms371307-bib-0017" ref-type="bibr">2015</xref>). The human body responds to high levothyroxine doses by generating biologically inactive reverse triiodothyronine (rT3), which may mitigate toxicity through competitive receptor binding. In addition, levothyroxine binds strongly to certain plasma proteins, potentially limiting the development of thyrotoxicosis (Matthews <xref rid="vms371307-bib-0013" ref-type="bibr">1993</xref>). Although increased rT3 secretion in canine thyroid tissues has been observed following exogenous T4 administration (Laurberg <xref rid="vms371307-bib-0010" ref-type="bibr">1986</xref>), no in vivo study has demonstrated a compensatory inactivation response in dogs.</p><p>The oral bioavailability of levothyroxine is approximately 10%–20% in dogs and 80% in humans (Budde and McCluskey <xref rid="vms371307-bib-0002" ref-type="bibr">2023</xref>; Wenzel and Kirschsieper <xref rid="vms371307-bib-0022" ref-type="bibr">1977</xref>). The serum half‐life in dogs is correspondingly shorter, averaging 10–14 h compared with approximately 6.2 and 7.5 days in humans with euthyroidism and hypothyroidism, respectively (Budde and McCluskey <xref rid="vms371307-bib-0002" ref-type="bibr">2023</xref>; Colucci et al. <xref rid="vms371307-bib-0005" ref-type="bibr">2013</xref>). In humans, the absorption of levothyroxine tablets is reduced when they are taken with food (Wenzel and Kirschsieper <xref rid="vms371307-bib-0022" ref-type="bibr">1977</xref>). Similarly, in dogs, the administration of an oral levothyroxine solution with food increased the time to achieve maximum concentrations, reduced the maximum concentration and area under the curve, and decreased the bioavailability of levothyroxine by approximately 55 ± 29% (Le Traon et al. <xref rid="vms371307-bib-0011" ref-type="bibr">2008</xref>). Although our patient was administered levothyroxine tablets rather than an oral solution, co‐administration with pill pockets may have decreased their bioavailability.</p><p>The limitations of this case report include the unavailability of precise total T4 concentrations before 49 h and the absence of a comprehensive thyroid panel, including free T4 and T3 concentrations. As our patient was a small dog, collecting additional serum to remeasure T4 concentrations exceeding the ULOQ was challenging. However, total T4 was monitored as a surrogate marker for thyroid status, given its correlation with free T4 (Hare et al. <xref rid="vms371307-bib-0008" ref-type="bibr">2018</xref>).</p><p>To the best of our knowledge, this is the first report to document a levothyroxine overdose in a hypothyroid dog by daily monitoring of total T4 and cTSH concentrations. The dog remained asymptomatic, and the serum total T4 concentration returned to the RI within several days of supportive therapy. These findings suggest that acute levothyroxine overdose is less severe than chronic exposure. Nevertheless, careful monitoring and appropriate preventive measures are required.</p></sec><sec id="vms371307-sec-0040"><title>Author Contributions</title><p>
+<bold>Soomin Park</bold>: data curation, formal analysis, writing – original draft. <bold>Jiyeon Seo</bold>: methodology, validation, writing – original draft. <bold>Taeho Lee</bold>: conceptualisation, data curation, resources, writing – review and editing. <bold>Woonchan Ahn</bold>: resources, writing – review and editing. <bold>Woojin Song</bold>: investigation, writing – review and editing. <bold>Aryung Nam</bold>: conceptualisation, project administration, supervision, writing – review and editing.</p></sec><sec id="vms371307-sec-0060"><title>Funding</title><p>The authors have nothing to report.</p></sec><sec id="vms371307-sec-0070"><title>Ethics Statement</title><p>Informed written consent was obtained from the owner for the publication of this case report and any accompanying clinical data.</p></sec><sec sec-type="COI-statement" id="vms371307-sec-0080"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="vms371307-sec-0050"><title>Acknowledgements</title><p>The authors thank Hanbom Choi of Smart Animal Hospital for providing the previous medical records of this patient. No funding was received for this study. The authors did not use the assistance of any artificial intelligence generated content (AIGC) tools to develop any portion of the manuscript.</p></ack><sec sec-type="data-availability" id="vms371307-sec-0100"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list id="vms371307-bibl-0001"><title>References</title><ref id="vms371307-bib-0001"><mixed-citation publication-type="journal" id="vms371307-cite-0001">
+<string-name name-style="western">
+<surname>Broome</surname>, <given-names>M. R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. E.</given-names>
+<surname>Peterson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Kemppainen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. J.</given-names>
+<surname>Parker</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. P.</given-names>
+<surname>Richter</surname>
+</string-name>. <year>2015</year>. “<article-title>Exogenous Thyrotoxicosis in Dogs Attributable to Consumption of All‐Meat Commercial Dog Food or Treats Containing Excessive Thyroid Hormone: 14 Cases (2008–2013)</article-title>.” <source>Journal of the American Veterinary Medical Association</source>
+<volume>246</volume>, no. <issue>1</issue>: <fpage>105</fpage>–<lpage>111</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.246.1.105</pub-id><pub-id pub-id-type="pmid">25517332</pub-id></mixed-citation></ref><ref id="vms371307-bib-0002"><mixed-citation publication-type="book" id="vms371307-cite-0002">
+<string-name name-style="western">
+<surname>Budde</surname>, <given-names>J. A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>D. M.</given-names>
+<surname>McCluskey</surname>
+</string-name>. <year>2023</year>. <source>Plumb's Veterinary Drug Handbook</source>. <edition>10th ed.</edition>, <fpage>749</fpage>–<lpage>752</lpage>. <publisher-name>Wiley</publisher-name>.</mixed-citation></ref><ref id="vms371307-bib-0003"><mixed-citation publication-type="journal" id="vms371307-cite-0003">
+<string-name name-style="western">
+<surname>Bugbee</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Rucinsky</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Cazabon</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>2023 AAHA Selected Endocrinopathies of Dogs and Cats Guidelines</article-title>.” <source>Journal of the American Animal Hospital Association</source>
+<volume>59</volume>, no. <issue>3</issue>: <fpage>113</fpage>–<lpage>135</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.5326/JAAHA-MS-7368</pub-id><pub-id pub-id-type="pmid">37167252</pub-id></mixed-citation></ref><ref id="vms371307-bib-0004"><mixed-citation publication-type="journal" id="vms371307-cite-0004">
+<string-name name-style="western">
+<surname>Chaker</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Razvi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. M.</given-names>
+<surname>Bensenor</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Azizi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. N.</given-names>
+<surname>Pearce</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. P.</given-names>
+<surname>Peeters</surname>
+</string-name>. <year>2022</year>. “<article-title>Hypothyroidism</article-title>.” <source>Nature Reviews Disease Primers</source>
+<volume>8</volume>, no. <issue>1</issue>: <fpage>30</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41572-022-00357-7</pub-id><pub-id pub-id-type="pmid">35589725</pub-id></mixed-citation></ref><ref id="vms371307-bib-0005"><mixed-citation publication-type="journal" id="vms371307-cite-0005">
+<string-name name-style="western">
+<surname>Colucci</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C. S.</given-names>
+<surname>Yue</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ducharme</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Benvenga</surname>
+</string-name>. <year>2013</year>. “<article-title>A Review of the Pharmacokinetics of Levothyroxine for the Treatment of Hypothyroidism</article-title>.” <source>European Endocrinology</source>
+<volume>9</volume>, no. <issue>1</issue>: <fpage>40</fpage>–<lpage>47</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.17925/EE.2013.09.01.40</pub-id><pub-id pub-id-type="pmcid">PMC6193522</pub-id><pub-id pub-id-type="pmid">30349610</pub-id></mixed-citation></ref><ref id="vms371307-bib-0006"><mixed-citation publication-type="journal" id="vms371307-cite-0006">
+<string-name name-style="western">
+<surname>Fine</surname>, <given-names>D. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. H.</given-names>
+<surname>Tobias</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Bonagura</surname>
+</string-name>. <year>2010</year>. “<article-title>Cardiovascular Manifestations of Iatrogenic Hyperthyroidism in Two Dogs</article-title>.” <source>Journal of Veterinary Cardiology</source>
+<volume>12</volume>, no. <issue>2</issue>: <fpage>141</fpage>–<lpage>146</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jvc.2010.03.001</pub-id><pub-id pub-id-type="pmid">20587373</pub-id></mixed-citation></ref><ref id="vms371307-bib-0007"><mixed-citation publication-type="journal" id="vms371307-cite-0007">
+<string-name name-style="western">
+<surname>Hansen</surname>, <given-names>S. R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. P.</given-names>
+<surname>Timmons</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. C.</given-names>
+<surname>Dorman</surname>
+</string-name>. <year>1992</year>. “<article-title>Acute Overdose of Levothyroxine in a Dog</article-title>.” <source>Journal of the American Veterinary Medical Association</source>
+<volume>200</volume>, no. <issue>10</issue>: <fpage>1512</fpage>–<lpage>1514</lpage>.<pub-id pub-id-type="pmid">1612989</pub-id></mixed-citation></ref><ref id="vms371307-bib-0008"><mixed-citation publication-type="journal" id="vms371307-cite-0008">
+<string-name name-style="western">
+<surname>Hare</surname>, <given-names>J. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C. M. K.</given-names>
+<surname>Morrow</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Caldwell</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W. E.</given-names>
+<surname>Lloyd</surname>
+</string-name>. <year>2018</year>. “<article-title>Safety of Orally Administered, USP‐Compliant Levothyroxine Sodium Tablets in Dogs</article-title>.” <source>Journal of Veterinary Pharmacology and Therapeutics</source>
+<volume>41</volume>, no. <issue>2</issue>: <fpage>254</fpage>–<lpage>265</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvp.12457</pub-id><pub-id pub-id-type="pmid">29139142</pub-id></mixed-citation></ref><ref id="vms371307-bib-0009"><mixed-citation publication-type="journal" id="vms371307-cite-0009">
+<string-name name-style="western">
+<surname>Kiran Kumar</surname>, <given-names>K. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Ghimire</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Limbu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Khapung</surname>
+</string-name>. <year>2020</year>. “<article-title>Levothyroxine Overdose in a Hypothyroid Patient With Adjustment Disorder: A Case Report</article-title>.” <source>Annals of Medicine and Surgery</source>
+<volume>59</volume>: <fpage>234</fpage>–<lpage>236</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.amsu.2020.09.045</pub-id><pub-id pub-id-type="pmcid">PMC7566947</pub-id><pub-id pub-id-type="pmid">33088498</pub-id></mixed-citation></ref><ref id="vms371307-bib-0010"><mixed-citation publication-type="journal" id="vms371307-cite-0010">
+<string-name name-style="western">
+<surname>Laurberg</surname>, <given-names>P.</given-names>
+</string-name>
+<year>1986</year>. “<article-title>Thyroxine Entering the Thyroid Gland via the Vascular Bed May Leave the Gland as Triiodothyronines. Studies With Perfused Dog Thyroid Lobes</article-title>.” <source>Endocrinology</source>
+<volume>118</volume>, no. <issue>3</issue>: <fpage>895</fpage>–<lpage>900</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1210/endo-118-3-895</pub-id><pub-id pub-id-type="pmid">3948778</pub-id></mixed-citation></ref><ref id="vms371307-bib-0011"><mixed-citation publication-type="journal" id="vms371307-cite-0011">
+<string-name name-style="western">
+<surname>Le Traon</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Burgaud</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L. J. I.</given-names>
+<surname>Horspool</surname>
+</string-name>. <year>2008</year>. “<article-title>Pharmacokinetics of Total Thyroxine in Dogs After Administration of an Oral Solution of Levothyroxine Sodium</article-title>.” <source>Journal of Veterinary Pharmacology and Therapeutics</source>
+<volume>31</volume>, no. <issue>2</issue>: <fpage>95</fpage>–<lpage>101</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1365-2885.2007.00935.x</pub-id><pub-id pub-id-type="pmid">18307500</pub-id></mixed-citation></ref><ref id="vms371307-bib-0012"><mixed-citation publication-type="journal" id="vms371307-cite-0012">
+<string-name name-style="western">
+<surname>Litovitz</surname>, <given-names>T. L.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>White</surname>
+</string-name>. <year>1985</year>. “<article-title>Levothyroxine Ingestions in Children: An Analysis of 78 Cases</article-title>.” <source>American Journal of Emergency Medicine</source>
+<volume>3</volume>, no. <issue>4</issue>: <fpage>297</fpage>–<lpage>300</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0735-6757(85)90050-6</pub-id><pub-id pub-id-type="pmid">2860910</pub-id></mixed-citation></ref><ref id="vms371307-bib-0013"><mixed-citation publication-type="journal" id="vms371307-cite-0013">
+<string-name name-style="western">
+<surname>Matthews</surname>, <given-names>S. J.</given-names>
+</string-name>
+<year>1993</year>. “<article-title>Acute Thyroxine Overdosage: Two Cases of Parasuicide</article-title>.” <source>Ulster Medical Journal</source>
+<volume>62</volume>, no. <issue>2</issue>: <fpage>170</fpage>–<lpage>173</lpage>.<pub-id pub-id-type="pmcid">PMC2449048</pub-id><pub-id pub-id-type="pmid">7905687</pub-id></mixed-citation></ref><ref id="vms371307-bib-0014"><mixed-citation publication-type="journal" id="vms371307-cite-0014">
+<string-name name-style="western">
+<surname>Mendoza</surname>, <given-names>A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>A. N.</given-names>
+<surname>Hollenberg</surname>
+</string-name>. <year>2017</year>. “<article-title>New Insights Into Thyroid Hormone Action</article-title>.” <source>Pharmacology &amp; Therapeutics</source>
+<volume>173</volume>: <fpage>135</fpage>–<lpage>145</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.pharmthera.2017.02.012</pub-id><pub-id pub-id-type="pmcid">PMC5407910</pub-id><pub-id pub-id-type="pmid">28174093</pub-id></mixed-citation></ref><ref id="vms371307-bib-0015"><mixed-citation publication-type="book" id="vms371307-cite-0015">
+<string-name name-style="western">
+<surname>Mooney</surname>, <given-names>C. T.</given-names>
+</string-name>
+<year>2023</year>. "<part-title>Canine Hypothyroidism</part-title>." In <source>BSAVA Manual of Canine and Feline Endocrinology</source>, edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>C. T.</given-names>
+<surname>Mooney</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>M. E.</given-names>
+<surname>Peterson</surname>
+</string-name>
+</person-group>, and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>R. E.</given-names>
+<surname>Shiel</surname>
+</string-name>
+</person-group>, <fpage>128</fpage>–<lpage>150</lpage>. <publisher-name>BSAVA Library</publisher-name>.</mixed-citation></ref><ref id="vms371307-bib-0016"><mixed-citation publication-type="book" id="vms371307-cite-0016">
+<string-name name-style="western">
+<surname>Nelson</surname>, <given-names>R. W.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Della Maggiore</surname>
+</string-name>. <year>2019</year>. <part-title>Disorders of the Thyroid Gland</part-title> In <source>Small Animal Internal Medicine</source>. <edition>6th ed.</edition>, edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>R. W.</given-names>
+<surname>Nelson</surname>
+</string-name>
+</person-group> and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>C. G.</given-names>
+<surname>Couto</surname>
+</string-name>
+</person-group>, <fpage>767</fpage>–<lpage>805</lpage>. <publisher-name>Elsevier Health Sciences</publisher-name>.</mixed-citation></ref><ref id="vms371307-bib-0017"><mixed-citation publication-type="journal" id="vms371307-cite-0017">
+<string-name name-style="western">
+<surname>Nygaard</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E. A.</given-names>
+<surname>Saedder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Dalhoff</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Wikkelsoe</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Jürgens</surname>
+</string-name>. <year>2015</year>. “<article-title>Levothyroxine Poisoning—Symptoms and Clinical Outcome</article-title>.” <source>Basic &amp; Clinical Pharmacology &amp; Toxicology</source>
+<volume>117</volume>, no. <issue>4</issue>: <fpage>280</fpage>–<lpage>285</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/bcpt.12401</pub-id><pub-id pub-id-type="pmid">25816846</pub-id></mixed-citation></ref><ref id="vms371307-bib-0018"><mixed-citation publication-type="journal" id="vms371307-cite-0018">
+<string-name name-style="western">
+<surname>Qing</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>W. N. A.</given-names>
+<surname>Zakaria</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. Z. M.</given-names>
+<surname>Rom</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. N. F. H. W.</given-names>
+<surname>Nik</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. A.</given-names>
+<surname>Zulkeflee</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. N. Ab</given-names>
+<surname>Rahim</surname>
+</string-name>. <year>2025</year>. “<article-title>Thyrotoxic Hypokalemic Periodic Paralysis: Pathophysiological Mechanisms</article-title>.” <source>Endocrinology and Metabolism</source>
+<volume>40</volume>, no. <issue>6</issue>: <fpage>821</fpage>–<lpage>829</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3803/EnM.2025.2554</pub-id><pub-id pub-id-type="pmcid">PMC12765881</pub-id><pub-id pub-id-type="pmid">41376301</pub-id></mixed-citation></ref><ref id="vms371307-bib-0019"><mixed-citation publication-type="journal" id="vms371307-cite-0019">
+<string-name name-style="western">
+<surname>Scharf</surname>, <given-names>V. F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. L.</given-names>
+<surname>Oblak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hoffman</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Clinical Features and Outcome of Functional Thyroid Tumours in 70 Dogs</article-title>.” <source>Journal of Small Animal Practice</source>
+<volume>61</volume>, no. <issue>8</issue>: <fpage>504</fpage>–<lpage>511</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jsap.13183</pub-id><pub-id pub-id-type="pmid">32692404</pub-id></mixed-citation></ref><ref id="vms371307-bib-0020"><mixed-citation publication-type="journal" id="vms371307-cite-0020">
+<string-name name-style="western">
+<surname>Shadwick</surname>, <given-names>S. R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. D.</given-names>
+<surname>Ridgway</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kubier</surname>
+</string-name>. <year>2013</year>. “<article-title>Thyrotoxicosis in a Dog Induced by the Consumption of Feces From a Levothyroxine‐Supplemented Housemate</article-title>.” <source>Canadian Veterinary Journal</source>
+<volume>54</volume>, no. <issue>10</issue>: <fpage>987</fpage>–<lpage>989</lpage>.<pub-id pub-id-type="pmcid">PMC3781434</pub-id><pub-id pub-id-type="pmid">24155422</pub-id></mixed-citation></ref><ref id="vms371307-bib-0021"><mixed-citation publication-type="journal" id="vms371307-cite-0021">
+<string-name name-style="western">
+<surname>Van Dijl</surname>, <given-names>I. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Le Traon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. D. A. M.</given-names>
+<surname>van De Meulengraaf</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Burgaud</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. J. I.</given-names>
+<surname>Horspool</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H. S.</given-names>
+<surname>Kooistra</surname>
+</string-name>. <year>2014</year>. “<article-title>Pharmacokinetics of Total Thyroxine After Repeated Oral Administration of Levothyroxine Solution and Its Clinical Efficacy in Hypothyroid Dogs</article-title>.” <source>Journal of Veterinary Internal Medicine</source>
+<volume>28</volume>, no. <issue>4</issue>: <fpage>1229</fpage>–<lpage>1234</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.12363</pub-id><pub-id pub-id-type="pmcid">PMC4857956</pub-id><pub-id pub-id-type="pmid">24773132</pub-id></mixed-citation></ref><ref id="vms371307-bib-0022"><mixed-citation publication-type="journal" id="vms371307-cite-0022">
+<string-name name-style="western">
+<surname>Wenzel</surname>, <given-names>K. W.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>H. E.</given-names>
+<surname>Kirschsieper</surname>
+</string-name>. <year>1977</year>. “<article-title>Aspects of the Absorption of Oral L‐Thyroxine in Normal Man</article-title>.” <source>Metabolism</source>
+<volume>26</volume>, no. <issue>1</issue>: <fpage>1</fpage>–<lpage>8</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0026-0495(77)90121-4</pub-id><pub-id pub-id-type="pmid">834138</pub-id></mixed-citation></ref></ref-list></back></article>

@@ -1,0 +1,644 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="asj70267" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Anim Sci J</journal-id><journal-id journal-id-type="iso-abbrev">Anim Sci J</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">100956805</journal-id><journal-id journal-id-type="publisher-id">ASJ</journal-id><journal-title-group><journal-title>Animal Science Journal = Nihon Chikusan Gakkaiho</journal-title></journal-title-group><issn pub-type="ppub">1344-3941</issn><issn pub-type="epub">1740-0929</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13797184</article-id><article-id pub-id-type="pmcid-ver">PMC13797184.1</article-id><article-id pub-id-type="pmcaid">13797184</article-id><article-id pub-id-type="pmcaiid">13797184</article-id><article-id pub-id-type="pmid">43079913</article-id><article-id pub-id-type="doi">10.1111/asj.70267</article-id><article-id pub-id-type="publisher-id">ASJ70267</article-id><article-id pub-id-type="other">6546639</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Improvement of In Vitro Fertilization and Development of Vitrified Immature Porcine Oocytes by Using 3,3‐Dimethylglutaric Anhydride Poly‐L‐Lysine as a Cryoprotective Agent and Optimizing Equilibration and Maturation Culture Periods</article-title></title-group><contrib-group><contrib id="asj70267-cr-0001" contrib-type="author"><name name-style="western"><surname>Jin</surname><given-names initials="H">Hansol</given-names></name><xref rid="asj70267-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="asj70267-cr-0002" contrib-type="author"><name name-style="western"><surname>Togo</surname><given-names initials="T">Tetta</given-names></name><xref rid="asj70267-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="asj70267-cr-0003" contrib-type="author"><name name-style="western"><surname>Matsumura</surname><given-names initials="K">Kazuaki</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9484-3073</contrib-id><xref rid="asj70267-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="asj70267-cr-0004" contrib-type="author"><name name-style="western"><surname>Hyon</surname><given-names initials="SH">Suong‐hyu</given-names></name><xref rid="asj70267-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="asj70267-cr-0005" contrib-type="author"><name name-style="western"><surname>Gen</surname><given-names initials="Y">Yuki</given-names></name><xref rid="asj70267-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="asj70267-cr-0006" contrib-type="author"><name name-style="western"><surname>Hayashi</surname><given-names initials="M">Masakazu</given-names></name><xref rid="asj70267-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="asj70267-cr-0007" contrib-type="author"><name name-style="western"><surname>Kawabata</surname><given-names initials="T">Tadahiro</given-names></name><xref rid="asj70267-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="asj70267-cr-0008" contrib-type="author" corresp="yes"><name name-style="western"><surname>Miyoshi</surname><given-names initials="K">Kazuchika</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8837-1882</contrib-id><xref rid="asj70267-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="asj70267-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="asj70267-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref><address><email>kmiyoshi@agri.kagoshima-u.ac.jp</email></address></contrib></contrib-group><aff id="asj70267-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">The United Graduate School of Agricultural Sciences</named-content>
+<institution>Kagoshima University</institution>
+<city>Kagoshima</city>
+<country country="JP">Japan</country>
+</aff><aff id="asj70267-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Graduate School of Agriculture, Forestry and Fisheries</named-content>
+<institution>Kagoshima University</institution>
+<city>Kagoshima</city>
+<country country="JP">Japan</country>
+</aff><aff id="asj70267-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">School of Materials Science</named-content>
+<institution>Japan Advanced Institute of Science and Technology</institution>
+<city>Ishikawa</city>
+<country country="JP">Japan</country>
+</aff><aff content-type="private-address" id="asj70267-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<institution>BMG Incorporated</institution>
+<city>Kyoto</city>
+<country country="JP">Japan</country>
+</aff><aff id="asj70267-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Section of Swine</named-content>
+<institution>Kagoshima Prefectural Economics Federation of Agricultural Cooperatives</institution>
+<city>Kagoshima</city>
+<country country="JP">Japan</country>
+</aff><aff id="asj70267-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">Laboratory of Animal Reproduction, Joint Faculty of Veterinary Medicine</named-content>
+<institution>Kagoshima University</institution>
+<city>Kagoshima</city>
+<country country="JP">Japan</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Kazuchika Miyoshi (<email>kmiyoshi@agri.kagoshima-u.ac.jp</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>24</day><month>11</month><year>2026</year></pub-date><pub-date pub-type="ppub"><season>Jan-Dec</season><year>2026</year></pub-date><volume>97</volume><issue seq="1290">1</issue><issue-id pub-id-type="pmc-issue-id">525886</issue-id><issue-id pub-id-type="doi">10.1111/asj.v97.1</issue-id><elocation-id>e70267</elocation-id><history><date date-type="rev-recd"><day>30</day><month>10</month><year>2026</year></date><date date-type="received"><day>01</day><month>8</month><year>2026</year></date><date date-type="accepted"><day>02</day><month>11</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>25</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>26</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-26 00:16:44.480"><day>26</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Animal Science Journal</italic> published by John Wiley &amp; Sons Australia, Ltd on behalf of Japanese Society of Animal Science.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="ASJ-97-e70267.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:ASJ-97-e70267.pdf"/><abstract><title>ABSTRACT</title><p>Herein, we aimed to evaluate the efficacy of 3,3‐dimethylglutaric anhydride poly‐L‐lysine (DMGA‐PLL) as a cryoprotective agent (CPA) for the vitrification of immature porcine oocytes using the Cryotop method. Furthermore, the effects of equilibration and maturation culture periods on the in vitro fertilization and development of oocytes vitrified with DMGA‐PLL were investigated. We observed that the highest blastocyst formation rate following parthenogenetic activation was obtained when oocytes were equilibrated for 16 min and vitrified with 10% (v/v) DMGA‐PLL. Vitrification reduced the maturation rate of oocytes and the normal fertilization rate of mature oocytes after their in vitro fertilization by increasing polyspermy and inhibiting pronuclear formation. The addition of 10% DMGA‐PLL improved the normal fertilization rate of vitrified oocytes by preventing polyspermy and also promoted blastocyst formation after the in vitro fertilization of vitrified oocytes; however, their blastocyst formation rate was lower than that of nonvitrified oocytes. Extending the maturation culture period from 36 to 48 h increased the normal fertilization rate of oocytes vitrified with 10% DMGA‐PLL by promoting sperm penetration and preventing polyspermy, thereby improving the cleavage and blastocyst formation rates. Based on these results, we established a novel vitrification protocol for immature pig oocytes.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="asj70267-kwd-0001">3,3‐dimethylglutaric anhydride poly‐L‐lysine</kwd><kwd id="asj70267-kwd-0002">cryoprotective agent</kwd><kwd id="asj70267-kwd-0003">immature oocyte</kwd><kwd id="asj70267-kwd-0004">pig</kwd><kwd id="asj70267-kwd-0005">vitrification</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Grants‐in‐Aid for Scientific Research from the Japan Society for the Promotion of Science</institution></institution-wrap>
+</funding-source><award-id>24H00793</award-id></award-group></funding-group><counts><fig-count count="0"/><table-count count="7"/><page-count count="10"/><word-count count="7600"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>January/December 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:25.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="asj70267-body-0001"><sec id="asj70267-sec-0001"><label>1</label><title>Introduction</title><p>Although oocyte cryopreservation is useful for the long‐term storage and low‐cost transportation of female genetic resources with valuable genotypes, porcine oocytes are more sensitive to cryopreservation procedures than those of other livestock (Mullen and Fahy <xref rid="asj70267-bib-0022" ref-type="bibr">2012</xref>). As conventional slow‐freezing methods are not suitable for porcine oocytes (Didion et al. <xref rid="asj70267-bib-0006" ref-type="bibr">1990</xref>), vitrification is generally used for cryopreservation. Initial studies have used mature oocytes for vitrification and reported acceptable survival rates but drastically reduced developmental rates of mature oocytes following their in vitro fertilization, with no blastocysts obtained (Somfai et al. <xref rid="asj70267-bib-0030" ref-type="bibr">2007</xref>). In contrast, although low survival rates have been reported when immature oocytes are vitrified using the same method, the surviving oocytes can develop into high‐quality blastocysts (Somfai et al. <xref rid="asj70267-bib-0029" ref-type="bibr">2010</xref>). Therefore, it appears that the vitrification of immature oocytes is more advantageous than that of mature oocytes in pigs (Egerszegi et al. <xref rid="asj70267-bib-0007" ref-type="bibr">2013</xref>). However, studies have shown that the rate of development of vitrified immature oocytes to the blastocyst stage remains lower than that of nonvitrified oocytes (Somfai et al. <xref rid="asj70267-bib-0028" ref-type="bibr">2023</xref>), suggesting that further improvements are required.</p><p>Cryoprotective agents (CPAs) are a key factor determining the success or failure of the vitrification process. In nearly all studies hitherto, permeating CPAs, such as ethylene glycol, propylene glycol, and dimethyl sulfoxide, have been used in combination with non‐permeating sugars, such as trehalose and sucrose, for the vitrification of immature porcine oocytes (Somfai <xref rid="asj70267-bib-0027" ref-type="bibr">2024</xref>). Recently, we evaluated the efficacy of 3,3‐dimethylglutaric anhydride poly‐L‐lysine (DMGA‐PLL), an ampholytic polymer compound synthesized by reacting an aqueous solution of ε‐PLL with DMGA and converting 65 mol% of its amino groups to carboxyl groups (Matsumura et al. <xref rid="asj70267-bib-0017" ref-type="bibr">2020</xref>), as a CPA. In our previous study, we demonstrated that adding DMGA‐PLL to a freezing extender containing glycerol, a conventional CPA, improves the motility of frozen–thawed porcine spermatozoa and the in vitro development of embryos produced by in vitro fertilization (Jin et al. <xref rid="asj70267-bib-0011" ref-type="bibr">2023</xref>). Furthermore, the addition of DMGA‐PLL to a vitrification solution in combination with ethylene glycol and polyethylene glycol improves the viability and in vitro development of vitrified–warmed porcine blastocysts and pronuclear‐stage embryos, respectively (Jin et al. <xref rid="asj70267-bib-0013" ref-type="bibr">2025</xref>). These findings suggest that adding DMGA‐PLL to a vitrification solution in combination with conventional CPAs improves the cryotolerance of porcine oocytes. Therefore, in this study, we aimed to determine the efficacy of DMGA‐PLL as a CPA in the vitrification of immature porcine oocytes.</p><p>Generally, embryos and oocytes are equilibrated in a solution containing low concentrations of a CPA before vitrification. This procedure is critical for determining success in the vitrification process (Somfai <xref rid="asj70267-bib-0027" ref-type="bibr">2024</xref>). In addition, vitrified immature porcine oocytes can repair some of the damage caused by vitrification and warming during subsequent in vitro maturation (Appeltant et al. <xref rid="asj70267-bib-0002" ref-type="bibr">2017</xref>; Ito et al. <xref rid="asj70267-bib-0010" ref-type="bibr">2020</xref>). Therefore, we also examined the effects of the equilibration and maturation culture periods on the in vitro fertilization and development of immature porcine oocytes vitrified using DMGA‐PLL.</p></sec><sec sec-type="materials-and-methods" id="asj70267-sec-0002"><label>2</label><title>Materials and Methods</title><sec id="asj70267-sec-0003"><label>2.1</label><title>Ethics Statement</title><p>Ethical approval was not required for this study because the animal materials, pig ovaries and semen, were obtained from commercial facilities, and no live animals were used.</p></sec><sec id="asj70267-sec-0004"><label>2.2</label><title>Solutions for Equilibration, Vitrification, and Warming</title><p>The solutions used for equilibration, vitrification, and warming were the same as those used to vitrify pig embryos at their pronuclear and blastocyst stages (Jin et al. <xref rid="asj70267-bib-0013" ref-type="bibr">2025</xref>). Modified porcine zygote medium‐3 (mPZM‐3) (Sato et al. <xref rid="asj70267-bib-0026" ref-type="bibr">2005</xref>), wherein 0.3% (w/v) bovine serum albumin (BSA) was replaced with 20 mM 4‐(2‐hydroxyethyl)‐1‐piperazineethanesulfonic acid (HEPES) (Nacalai Tesque, Kyoto, Japan), was used as a basic solution. Equilibration Solution 1 was prepared by adding 20% (v/v) fetal bovine serum (FBS) and 10% (v/v) ethylene glycol (Nacalai Tesque) to the basic solution, and Equilibration Solution 2 was prepared by adding 20% FBS, 10% ethylene glycol, 1% (w/v) polyethylene glycol (FUJIFILM Wako Pure Chemical Corporation, Osaka, Japan), and 0.3 M anhydrous trehalose (Hayashibara Co. Ltd., Okayama, Japan) to the basic solution. The vitrification solution was prepared by adding 20% FBS, 33% ethylene glycol, 2% polyethylene glycol, and 0.6 M anhydrous trehalose to the basic solution, and the warming solution was prepared by adding 20% FBS, 10% ethylene glycol, and 0.3 M anhydrous trehalose to the basic solution. Different concentrations (0%–20% (v/v)) of DMGA‐PLL were added to the vitrification solution. For Equilibration Solutions 1 and 2, DMGA‐PLL was added at concentrations one‐quarter and one‐half, respectively, of those in the vitrification solution.</p></sec><sec id="asj70267-sec-0005"><label>2.3</label><title>Vitrification, Warming, and In Vitro Maturation of Oocytes</title><p>Ovaries were collected from prepubertal gilts at a local slaughterhouse and transported to the laboratory in saline at 35°C–38°C. Cumulus–oocyte complexes (COCs) were aspirated from follicles (2–6 mm in diameter) using an 18‐gauge needle and a 5‐mL disposable syringe and washed twice with HEPES‐buffered Tyrode solution containing lactate, pyruvate, and polyvinyl alcohol (HEPES‐TLP‐PVA) (Sato et al. <xref rid="asj70267-bib-0026" ref-type="bibr">2005</xref>). Only the COCs with a compact cumulus mass and an evenly granulated ooplasm were equilibrated in the Equilibration Solution 1 for different periods (3–11 min) in groups of 10–15. The COCs were then transferred to the Equilibration Solution 2 and equilibrated for the same period as in the Equilibration Solution 1. After equilibration, the COCs were transferred to the vitrification solution, placed on the tip of a Cryotop (Kitazato BioPharma Co. Ltd., Shizuoka, Japan), and immersed in liquid nitrogen within 1 min. The equilibration and vitrification solutions were used at 38.5°C. The vitrified COCs were preserved in liquid nitrogen for at least 3 days.</p><p>During warming, the Cryotop with the vitrified COCs was removed from liquid nitrogen, and its tip was immersed directly into the warming solution at 40°C. The COCs dislodged from the Cryotop were incubated in the same solution for 3 min at 38.5°C. The COCs were further incubated in a maturation medium composed of 90% (v/v) TCM‐199 with Earle's salts (Gibco BRL, Grand Island, NY, United States) supplemented with 0.91 mM sodium pyruvate (Sigma‐Aldrich, St. Louis, MO, United States), 3.05 mM D‐glucose (FUJIFILM Wako), 0.57 mM cysteine hydrochloride hydrate (Sigma‐Aldrich), 10 ng/mL epidermal growth factor (Sigma‐Aldrich), 10 IU/mL eCG (Aska Pharmaceutical Co. Ltd., Tokyo, Japan), 10 IU/mL hCG (Aska), 100 μg/mL amikacin sulfate (Meiji Seika Pharma Co. Ltd., Tokyo, Japan), 0.1% (w/v) PVA (Sigma‐Aldrich), and 10% (v/v) pig follicular fluid (Miyoshi et al. <xref rid="asj70267-bib-0020" ref-type="bibr">2007</xref>, <xref rid="asj70267-bib-0019" ref-type="bibr">2008</xref>, <xref rid="asj70267-bib-0021" ref-type="bibr">2016</xref>) for 3 min at 38.5°C. The COCs were then transferred to the droplets (200 μL) of the maturation medium in groups of 20–35 under paraffin oil (Nacalai Tesque) in a 35‐mm polystyrene dish (Becton, Dickinson and Company, Franklin Lakes, NJ, United States) and cultured for different periods (36–54 h) at 38.5°C in an atmosphere with 5% CO<sub>2</sub>. Following the in vitro maturation of the oocytes, the cumulus cells were removed from the oocytes by vortexing with HEPES‐TLP‐PVA supplemented with 0.1% (w/v) hyaluronidase (Sigma‐Aldrich) for 90 s at 38.5°C. The oocytes with the first polar body, indicating successful nuclear maturation, were selected for parthenogenetic activation or in vitro fertilization.</p></sec><sec id="asj70267-sec-0006"><label>2.4</label><title>Parthenogenetic Activation of Oocytes</title><p>The denuded oocytes with the first polar body were washed twice in an activation medium composed of 250.3 mM D‐sorbitol (Sigma‐Aldrich), 0.5 mM Ca (CH<sub>3</sub>COO)<sub>2</sub> (Nacalai Tesque), 0.5 mM Mg (CH<sub>3</sub>COO)<sub>2</sub> (Nacalai Tesque), and 0.1% (w/v) BSA (fatty acid free; Nacalai Tesque) (Miyoshi et al. <xref rid="asj70267-bib-0019" ref-type="bibr">2008</xref>) and then placed between two wire electrodes (1 mm apart) of the chamber slide with 15 mL of the activation medium. A single direct‐current pulse of 100 V/mm for a duration of 50 μs was applied to the oocytes using an LF 101 Fusion Machine (Nepa Gene Co., Chiba, Japan). Following the pulse, the oocytes were incubated for 2 h at 38.5°C in an atmosphere of 5% CO<sub>2</sub>, 5% O<sub>2</sub>, and 90% N<sub>2</sub> in 50 μL droplets of mPZM‐3 supplemented with 2.2 μg/mL cytochalasin B in groups of 5–20 to prevent the extrusion of a second polar body.</p></sec><sec id="asj70267-sec-0007"><label>2.5</label><title>In Vitro Fertilization of Oocytes</title><p>The denuded oocytes with the first polar body were transferred to the droplets (80 μL) of a fertilization medium in groups of 10–20 under paraffin oil in a 35‐mm polystyrene dish. The fertilization medium was composed of 114.0 mM NaCl (Nacalai Tesque), 3.2 mM KCl (Nacalai Tesque), 6.76 mM CaCl<sub>2</sub>·2H<sub>2</sub>O (Nacalai Tesque), 0.5 mM MgCl<sub>2</sub>·6H<sub>2</sub>O (Nacalai Tesque), 0.1 mM sodium pyruvate, 10.0 mM sodium lactate (Sigma‐Aldrich), 0.35 mM NaH<sub>2</sub>PO<sub>4</sub>·2H<sub>2</sub>O (Nacalai Tesque), 5.0 mM D‐glucose, 25.0 mM NaHCO<sub>3</sub> (Nacalai Tesque), 0.3% BSA (fraction V; FUJIFILM Wako), 100 μg/mL amikacin sulfate, and 2.0 mM caffeine (Sigma‐Aldrich) (Jin et al. <xref rid="asj70267-bib-0012" ref-type="bibr">2022</xref>, <xref rid="asj70267-bib-0011" ref-type="bibr">2023</xref>). Immediately before insemination, frozen spermatozoa were thawed and suspended in the fertilization medium at a concentration of 3.5 × 10<sup>7</sup> spermatozoa/mL, and 20 μL of the sperm suspension was introduced into an 80‐μL droplet containing the oocytes at a final concentration of 7.0 × 10<sup>6</sup> spermatozoa/mL. The oocytes and spermatozoa were then incubated for 12 h at 38.5°C in an atmosphere with 5% CO<sub>2</sub>.</p></sec><sec id="asj70267-sec-0008"><label>2.6</label><title>Examination of Sperm Penetration and Pronuclear Formation</title><p>After incubation with spermatozoa for 12 h, the oocytes were mounted, fixed, stained (Sato et al. <xref rid="asj70267-bib-0026" ref-type="bibr">2005</xref>), and examined for sperm penetration and pronucleus formation using a Nomarski differential interference microscope. Oocytes with one or more swollen sperm heads and/or male pronuclei and the corresponding sperm tails were considered penetrated. Polyspermic oocytes containing at least one male pronucleus were classified as oocytes penetrated with male pronuclei. Oocytes with one male pronucleus and one female pronucleus formed after monospermic penetration were considered normally fertilized.</p></sec><sec id="asj70267-sec-0009"><label>2.7</label><title>In Vitro Culture of Activated or In Vitro‐Fertilized Oocytes</title><p>The parthenogenetically activated or in vitro‐fertilized oocytes were transferred to 50‐μL droplets of mPZM‐3 in groups of 5–20 and cultured at 38.5°C in an atmosphere of 5% CO<sub>2</sub>, 5% O<sub>2</sub>, and 90% N<sub>2</sub>. The oocytes were assessed for cleavage and blastocyst formation after 2 and 7 days, respectively. At the end of the culture period, nuclei in the blastocysts were stained with Hoechst 33342 (Sigma‐Aldrich) and quantified (Miyoshi et al. <xref rid="asj70267-bib-0020" ref-type="bibr">2007</xref>, <xref rid="asj70267-bib-0021" ref-type="bibr">2016</xref>; Sato et al. <xref rid="asj70267-bib-0026" ref-type="bibr">2005</xref>).</p></sec><sec id="asj70267-sec-0010"><label>2.8</label><title>Experimental Design</title><sec id="asj70267-sec-0011"><label>2.8.1</label><title>Experiment 1</title><p>COCs were equilibrated in the two equilibration solutions for 5 min each (a total of 10 min) and then vitrified in the vitrification solutions supplemented with 0%, 5%, 10%, or 20% DMGA‐PLL. After culturing warmed COCs for 48 h, which is the standard maturation culture period for inducing parthenogenesis in our system (Sato et al. <xref rid="asj70267-bib-0026" ref-type="bibr">2005</xref>), the matured oocytes were activated and examined for development.</p></sec><sec id="asj70267-sec-0012"><label>2.8.2</label><title>Experiment 2</title><p>COCs were equilibrated in the two equilibration solutions for 3, 5, 8, or 11 min each (a total of 6, 10, 16, or 22 min, respectively) and then vitrified in the vitrification solution supplemented with 10% DMGA‐PLL. After culturing warmed COCs for 48 h, the matured oocytes were activated and examined for development.</p></sec><sec id="asj70267-sec-0013"><label>2.8.3</label><title>Experiment 3</title><p>COCs were equilibrated in the two equilibration solutions for 5 or 8 min each (a total of 10 or 16 min, respectively) and then vitrified in the vitrification solutions supplemented with 0% or 10% DMGA‐PLL. After culturing warmed COCs for 48 h, the matured oocytes were activated and examined for development.</p></sec><sec id="asj70267-sec-0014"><label>2.8.4</label><title>Experiment 4</title><p>COCs were equilibrated in the two equilibration solutions for 8 min each (a total of 16 min) and then vitrified in the vitrification solutions supplemented with 0% or 10% DMGA‐PLL. After culturing warmed COCs for 36 h, which is the standard maturation culture period for in vitro fertilization in our system (Jin et al. <xref rid="asj70267-bib-0012" ref-type="bibr">2022</xref>, <xref rid="asj70267-bib-0011" ref-type="bibr">2023</xref>, <xref rid="asj70267-bib-0013" ref-type="bibr">2025</xref>), matured oocytes were inseminated and examined for sperm penetration and pronuclear formation. Some COCs were cultured for 36 h without vitrification, and then the matured oocytes were inseminated to observe sperm penetration and pronuclear formation.</p></sec><sec id="asj70267-sec-0015"><label>2.8.5</label><title>Experiment 5</title><p>COCs were equilibrated and vitrified under the same conditions as in Experiment 4. After culturing both warmed COCs and nonvitrified COCs for 36 h, the matured oocytes were inseminated and examined for development.</p></sec><sec id="asj70267-sec-0016"><label>2.8.6</label><title>Experiment 6</title><p>COCs were equilibrated in the two equilibration solutions for 8 min each (a total of 16 min) and then vitrified in the vitrification solution supplemented with 10% DMGA‐PLL. After culturing warmed COCs for 36, 42, 48, or 54 h, the matured oocytes were inseminated and examined for development.</p></sec><sec id="asj70267-sec-0017"><label>2.8.7</label><title>Experiment 7</title><p>COCs were equilibrated and vitrified under the same conditions as in Experiment 6. After culturing warmed COCs for 36 or 48 h, the matured oocytes were inseminated and examined for sperm penetration and pronuclear formation.</p></sec></sec><sec id="asj70267-sec-0018"><label>2.9</label><title>Statistical Analyses</title><p>Data were analyzed using a one‐way (Experiments 1, 2, and 4–7) or two‐way (Experiment 3) analysis of variance (ANOVA), followed by Fisher's protected least significant difference test. The percentage data were subjected to arcsine transformation before performing ANOVA. Differences with <italic toggle="yes">p</italic> values &lt; 0.05 were considered statistically significant.</p></sec></sec><sec sec-type="results" id="asj70267-sec-0019"><label>3</label><title>Results</title><sec id="asj70267-sec-0020"><label>3.1</label><title>Experiment 1: Effects of DMGA‐PLL Concentration on In Vitro Maturation and Parthenogenetic Development of Vitrified Immature Oocytes</title><p>No significant differences were observed in the proportions of matured oocytes (37.1%–57.1%) between the treatments with different concentrations of DMGA‐PLL (Table <xref rid="asj70267-tbl-0001" ref-type="table">1</xref>). The addition of 0%–20% DMGA‐PLL to the vitrification solution did not affect the cleavage rates of matured oocytes (45.0%–64.9%) after activation. However, the blastocyst formation rates of oocytes vitrified with 0% (9.0%, <italic toggle="yes">p</italic> &lt; 0.05), 5% (14.0%, <italic toggle="yes">p</italic> &lt; 0.01), and 10% (19.7%, <italic toggle="yes">p</italic> &lt; 0.01) DMGA‐PLL were significantly higher than those of oocytes vitrified with 20% (1.0%) DMGA‐PLL. In addition, the blastocyst formation rate of oocytes vitrified with 10% DMGA‐PLL (19.7%) was significantly (<italic toggle="yes">p</italic> &lt; 0.05) higher than that of oocytes vitrified with 0% DMGA‐PLL (9.0%). No significant differences were observed in the mean number of cells in the blastocysts (52.0–72.3) among the different concentrations of DMGA‐PLL.</p><table-wrap position="float" id="asj70267-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>In vitro maturation and parthenogenetic development of immature porcine oocytes vitrified using different concentrations of 3,3‐dimethylglutaric anhydride poly‐L‐lysine (DMGA‐PLL).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th rowspan="2" style="border-bottom:solid 1px #000000" align="left" valign="bottom" colspan="1">Concentration of DMGA‐PLL (%)</th><th align="center" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">No. of oocytes vitrified–warmed</th><th align="center" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">No. (mean % ± SEM)<xref rid="asj70267-note-0002" ref-type="table-fn">
+<sup>1</sup>
+</xref> of oocytes matured and activated</th><th align="center" colspan="2" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">No. (mean % ± SEM)<xref rid="asj70267-note-0003" ref-type="table-fn">
+<sup>2</sup>
+</xref> of oocytes developed</th><th align="center" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">Mean no. ± SEM of cells in blastocysts</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">≥ 2‐cell stage (2)<xref rid="asj70267-note-0004" ref-type="table-fn">
+<sup>3</sup>
+</xref>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">Blastocyst stage (7)<xref rid="asj70267-note-0004" ref-type="table-fn">
+<sup>3</sup>
+</xref>
+</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">200</td><td align="center" valign="top" rowspan="1" colspan="1">113 (57.1 ± 7.1)</td><td align="center" valign="top" rowspan="1" colspan="1">68 (58.8 ± 4.7)</td><td align="center" valign="top" rowspan="1" colspan="1">11 (9.0 ± 2.1)<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">52.0 ± 7.4</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">5</td><td align="center" valign="top" rowspan="1" colspan="1">200</td><td align="center" valign="top" rowspan="1" colspan="1">98 (50.2 ± 9.0)</td><td align="center" valign="top" rowspan="1" colspan="1">67 (64.9 ± 8.0)</td><td align="center" valign="top" rowspan="1" colspan="1">15 (14.0 ± 3.9)<sup>Aab</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">58.0 ± 6.6</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">10</td><td align="center" valign="top" rowspan="1" colspan="1">195</td><td align="center" valign="top" rowspan="1" colspan="1">106 (54.3 ± 6.5)</td><td align="center" valign="top" rowspan="1" colspan="1">67 (63.6 ± 5.7)</td><td align="center" valign="top" rowspan="1" colspan="1">20 (19.7 ± 1.8)<sup>Ab</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">52.8 ± 3.9</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">20</td><td align="center" valign="top" rowspan="1" colspan="1">200</td><td align="center" valign="top" rowspan="1" colspan="1">74 (37.1 ± 4.5)</td><td align="center" valign="top" rowspan="1" colspan="1">33 (45.0 ± 4.2)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (1.0 ± 1.0)<sup>Bc</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">72.3</td></tr></tbody></table><table-wrap-foot id="asj70267-ntgp-0001"><fn id="asj70267-note-0001"><p>
+<italic toggle="yes">Note:</italic> The equilibration and maturation culture periods for the oocytes were 10 min and 48 h, respectively. Experiments were repeated six times. Values with different superscripts are significantly different (A, B: <italic toggle="yes">p</italic> &lt; 0.01; a–c: <italic toggle="yes">p</italic> &lt; 0.05).</p></fn><fn id="asj70267-note-0002"><label>
+<sup>1</sup>
+</label><p>Percentage per oocytes vitrified–warmed.</p></fn><fn id="asj70267-note-0003"><label>
+<sup>2</sup>
+</label><p>Percentage per oocytes matured and activated.</p></fn><fn id="asj70267-note-0004"><label>
+<sup>3</sup>
+</label><p>Numbers in parentheses indicate the time of examination (days of culture).</p></fn></table-wrap-foot></table-wrap></sec><sec id="asj70267-sec-0021"><label>3.2</label><title>Experiment 2: Effects of Equilibration Period on In Vitro Maturation and Parthenogenetic Development of Immature Oocytes Vitrified With DMGA‐PLL</title><p>The maturation rates of oocytes equilibrated for 10 or 16 min (42.7%–47.1%) were significantly (<italic toggle="yes">p</italic> &lt; 0.01) higher than those of oocytes equilibrated for 22 min (20.2%; Table <xref rid="asj70267-tbl-0002" ref-type="table">2</xref>). No significant differences were observed in the cleavage rates of oocytes (42.6%–62.7%) between the different equilibration periods. However, the blastocyst formation rates of oocytes equilibrated for 10 min (18.8%, <italic toggle="yes">p</italic> &lt; 0.05) and 16 min (30.2%, <italic toggle="yes">p</italic> &lt; 0.01) were significantly higher than those of oocytes equilibrated for 6 or 22 min (5.4%–6.8%). In addition, the blastocyst formation rate of oocytes equilibrated for 16 min (30.2%) was significantly (<italic toggle="yes">p</italic> &lt; 0.05) higher than that of oocytes equilibrated for 10 min (18.8%). The mean number of cells in the blastocysts (43.5–66.8) was unaffected by the period of equilibration.</p><table-wrap position="float" id="asj70267-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>In vitro maturation and parthenogenetic development of immature porcine oocytes equilibrated for different periods and vitrified using 10% 3,3‐dimethylglutaric anhydride poly‐L‐lysine.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th rowspan="2" style="border-bottom:solid 1px #000000" align="left" valign="bottom" colspan="1">Period of equilibration (min)</th><th align="center" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">No. of oocytes vitrified–warmed</th><th align="center" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">No. (mean % ± SEM)<xref rid="asj70267-note-0006" ref-type="table-fn">
+<sup>1</sup>
+</xref> of oocytes matured and activated</th><th align="center" colspan="2" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">No. (mean % ± SEM)<xref rid="asj70267-note-0007" ref-type="table-fn">
+<sup>2</sup>
+</xref> of oocytes developed</th><th align="center" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">Mean no. ± SEM of cells in blastocysts</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">≥ 2‐cell stage (2)<xref rid="asj70267-note-0008" ref-type="table-fn">
+<sup>3</sup>
+</xref>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">Blastocyst stage (7)<xref rid="asj70267-note-0008" ref-type="table-fn">
+<sup>3</sup>
+</xref>
+</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">6</td><td align="center" valign="top" rowspan="1" colspan="1">172</td><td align="center" valign="top" rowspan="1" colspan="1">60 (35.0 ± 5.8)<sup>AB</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">32 (45.2 ± 9.4)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (6.8 ± 2.2)<sup>Aa</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">46.3 ± 6.7</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">10</td><td align="center" valign="top" rowspan="1" colspan="1">175</td><td align="center" valign="top" rowspan="1" colspan="1">84 (47.1 ± 5.1)<sup>A</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">46 (50.7 ± 7.7)</td><td align="center" valign="top" rowspan="1" colspan="1">16 (18.8 ± 1.2)<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">43.5 ± 4.0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">16</td><td align="center" valign="top" rowspan="1" colspan="1">175</td><td align="center" valign="top" rowspan="1" colspan="1">76 (42.7 ± 4.7)<sup>A</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">47 (62.7 ± 2.8)</td><td align="center" valign="top" rowspan="1" colspan="1">21 (30.2 ± 5.5)<sup>Bc</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">53.7 ± 5.0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">22</td><td align="center" valign="top" rowspan="1" colspan="1">176</td><td align="center" valign="top" rowspan="1" colspan="1">35 (20.2 ± 2.9)<sup>B</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">15 (42.6 ± 6.1)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (5.4 ± 3.6)<sup>Aa</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">66.8 ± 36.2</td></tr></tbody></table><table-wrap-foot id="asj70267-ntgp-0002"><fn id="asj70267-note-0005"><p>
+<italic toggle="yes">Note:</italic> The maturation culture period for the oocytes was 48 h. Experiments were repeated six times. Values with different superscripts within each column are significantly different (A, B: <italic toggle="yes">p</italic> &lt; 0.01; a, b: <italic toggle="yes">p</italic> &lt; 0.05).</p></fn><fn id="asj70267-note-0006"><label>
+<sup>1</sup>
+</label><p>Percentage per oocytes vitrified–warmed.</p></fn><fn id="asj70267-note-0007"><label>
+<sup>2</sup>
+</label><p>Percentage per oocytes matured and activated.</p></fn><fn id="asj70267-note-0008"><label>
+<sup>3</sup>
+</label><p>Numbers in parentheses indicate the time of examination (days of culture).</p></fn></table-wrap-foot></table-wrap></sec><sec id="asj70267-sec-0022"><label>3.3</label><title>Experiment 3: Effects of Equilibration Period and DMGA‐PLL Concentration on In Vitro Maturation and Parthenogenetic Development of Vitrified Immature Oocytes</title><p>The percentage of matured oocytes (48.7%–58.0%) remained unaffected by the equilibration period and DMGA‐PLL concentration (Table <xref rid="asj70267-tbl-0003" ref-type="table">3</xref>). Similarly, no significant differences were observed in the cleavage rates of oocytes (50.4%–56.7%) among the different equilibration periods and DMGA‐PLL concentrations. However, the blastocyst formation rate of oocytes equilibrated for 16 min and vitrified with DMGA‐PLL (27.4%) was significantly (<italic toggle="yes">p</italic> &lt; 0.01) higher than that of oocytes equilibrated for 10 min and vitrified with or without DMGA‐PLL, or equilibrated for 16 min and vitrified without DMGA‐PLL (8.1%–15.7%). Moreover, the addition of 10% DMGA‐PLL to the vitrification solution significantly (<italic toggle="yes">p</italic> &lt; 0.01) increased the blastocyst formation rate even in oocytes equilibrated for 10 min (8.1% vs. 15.7%). Extension of the equilibration period significantly (<italic toggle="yes">p</italic> &lt; 0.05) increased the rate of blastocyst formation in oocytes vitrified without DMGA‐PLL (8.1% vs. 13.6%). The mean number of cells in the blastocysts (44.5–48.7) was unaffected by the equilibration period and DMGA‐PLL concentration.</p><table-wrap position="float" id="asj70267-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>In vitro maturation and parthenogenetic development of immature porcine oocytes equilibrated for 10 or 16 min and vitrified with or without 10% 3,3‐dimethylglutaric anhydride poly‐L‐lysine (DMGA‐PLL).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th rowspan="2" style="border-bottom:solid 1px #000000" align="left" valign="bottom" colspan="1">Period of equilibration (min)</th><th align="center" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">Concentration of DMGA‐PLL (%)</th><th align="center" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">No. of oocytes vitrified–warmed</th><th align="center" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">No. (mean % ± SEM)<xref rid="asj70267-note-0010" ref-type="table-fn">
+<sup>1</sup>
+</xref> of oocytes matured and activated</th><th align="center" colspan="2" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">No. (mean % ± SEM)<xref rid="asj70267-note-0011" ref-type="table-fn">
+<sup>2</sup>
+</xref> of oocytes developed</th><th align="center" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">Mean no. ± SEM of cells in blastocysts</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">≥ 2‐cell stage (2)<xref rid="asj70267-note-0012" ref-type="table-fn">
+<sup>3</sup>
+</xref>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">Blastocyst stage (7)<xref rid="asj70267-note-0012" ref-type="table-fn">
+<sup>3</sup>
+</xref>
+</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">10</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">178</td><td align="center" valign="top" rowspan="1" colspan="1">102 (58.0 ± 4.9)</td><td align="center" valign="top" rowspan="1" colspan="1">50 (50.4 ± 2.1)</td><td align="center" valign="top" rowspan="1" colspan="1">9 (8.1 ± 1.8)<sup>Aa</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">44.5 ± 2.8</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">10</td><td align="center" valign="top" rowspan="1" colspan="1">177</td><td align="center" valign="top" rowspan="1" colspan="1">85 (48.7 ± 3.8)</td><td align="center" valign="top" rowspan="1" colspan="1">45 (51.9 ± 3.1)</td><td align="center" valign="top" rowspan="1" colspan="1">13 (15.7 ± 1.9)<sup>B</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">45.5 ± 2.4</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">16</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">177</td><td align="center" valign="top" rowspan="1" colspan="1">89 (50.8 ± 5.4)</td><td align="center" valign="top" rowspan="1" colspan="1">46 (51.5 ± 3.5)</td><td align="center" valign="top" rowspan="1" colspan="1">12 (13.6 ± 1.2)<sup>ABb</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">47.2 ± 3.2</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">10</td><td align="center" valign="top" rowspan="1" colspan="1">175</td><td align="center" valign="top" rowspan="1" colspan="1">88 (50.8 ± 2.5)</td><td align="center" valign="top" rowspan="1" colspan="1">50 (56.7 ± 3.3)</td><td align="center" valign="top" rowspan="1" colspan="1">24 (27.4 ± 2.3)<sup>C</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">48.7 ± 3.3</td></tr></tbody></table><table-wrap-foot id="asj70267-ntgp-0003"><fn id="asj70267-note-0009"><p>
+<italic toggle="yes">Note:</italic> The maturation culture period for the oocytes was 48 h. Experiments were repeated eight times. Values with different superscripts are significantly different (A–C: <italic toggle="yes">p</italic> &lt; 0.01; a, b: <italic toggle="yes">p</italic> &lt; 0.05).</p></fn><fn id="asj70267-note-0010"><label>
+<sup>1</sup>
+</label><p>Percentage per oocytes vitrified–warmed.</p></fn><fn id="asj70267-note-0011"><label>
+<sup>2</sup>
+</label><p>Percentage per oocytes matured and activated.</p></fn><fn id="asj70267-note-0012"><label>
+<sup>3</sup>
+</label><p>Numbers in parentheses indicate the time of examination (days of culture).</p></fn></table-wrap-foot></table-wrap></sec><sec id="asj70267-sec-0023"><label>3.4</label><title>Experiment 4: Effects of Vitrification With or Without DMGA‐PLL on In Vitro Maturation and Sperm Penetration of Immature Oocytes</title><p>Regardless of the presence or absence of DMGA‐PLL in the solution, vitrification significantly (<italic toggle="yes">p</italic> &lt; 0.01) decreased the maturation rate of oocytes (93.0% vs. 69.0%–74.0%; Table <xref rid="asj70267-tbl-0004" ref-type="table">4</xref>). The rate of penetrated oocytes (89.8%–97.9%) was unaffected by vitrification with or without DMGA‐PLL. However, the rate of oocytes with male and female pronuclei was significantly (<italic toggle="yes">p</italic> &lt; 0.01) decreased by vitrification with or without DMGA‐PLL (98.9% vs. 69.7%–75.0%). Vitrification with or without DMGA‐PLL significantly (<italic toggle="yes">p</italic> &lt; 0.01) increased the rate of polyspermic penetration (11.0% vs. 39.3%–62.8%). The polyspermic penetration rate of oocytes vitrified with DMGA‐PLL (39.3%) was significantly (<italic toggle="yes">p</italic> &lt; 0.01) lower than that of oocytes vitrified without DMGA‐PLL (62.8%). Consequently, the rate of normally fertilized oocytes, in which one male pronucleus and one female pronucleus were found after monospermic penetration, was significantly (<italic toggle="yes">p</italic> &lt; 0.01) decreased by vitrification with or without DMGA‐PLL (87.9% vs. 23.7%–40.2%). The normal fertilization rate of oocytes vitrified with DMGA‐PLL (40.2%) was significantly (<italic toggle="yes">p</italic> &lt; 0.05) higher than that of oocytes vitrified without DMGA‐PLL (23.7%). Regardless of the presence or absence of DMGA‐PLL in the solution, vitrification significantly (<italic toggle="yes">p</italic> &lt; 0.01) increased the mean number of spermatozoa in the penetrated oocytes (1.11 vs. 1.45–1.76). The addition of DMGA‐PLL to the vitrification solution significantly (<italic toggle="yes">p</italic> &lt; 0.01) decreased the number (1.45 vs. 1.76).</p><table-wrap position="float" id="asj70267-tbl-0004" content-type="TABLE" orientation="portrait"><label>TABLE 4</label><caption><p>In vitro maturation and sperm penetration of immature porcine oocytes vitrified with or without 10% 3,3‐dimethylglutaric anhydride poly‐L‐lysine (DMGA‐PLL).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th rowspan="2" style="border-bottom:solid 1px #000000" align="left" valign="bottom" colspan="1">Vitrification</th><th align="center" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">Concentration of DMGA‐PLL (%)</th><th align="center" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">No. of oocytes used</th><th align="center" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">No. (mean % ± SEM)<xref rid="asj70267-note-0014" ref-type="table-fn">
+<sup>1</sup>
+</xref> of oocytes matured and inseminated</th><th align="center" colspan="4" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">No. of oocytes</th><th align="center" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">Mean no. ± SEM of spermatozoa in penetrated oocytes</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">Penetrated (mean % ± SEM)<xref rid="asj70267-note-0015" ref-type="table-fn">
+<sup>2</sup>
+</xref>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">With male and female pronuclei (mean % ± SEM)<xref rid="asj70267-note-0016" ref-type="table-fn">
+<sup>3</sup>
+</xref>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">Polyspermic penetrated (mean % ± SEM)<xref rid="asj70267-note-0016" ref-type="table-fn">
+<sup>3</sup>
+</xref>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">Monospermic with one male and one female pronucleus (mean % ± SEM)<xref rid="asj70267-note-0016" ref-type="table-fn">
+<sup>3</sup>
+</xref>
+</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="center" valign="top" rowspan="1" colspan="1">—</td><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">93 (93.0 ± 2.5)<sup>A</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">91 (97.9 ± 1.3)</td><td align="center" valign="top" rowspan="1" colspan="1">90 (98.9 ± 1.1)<sup>A</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">10 (11.0 ± 2.4)<sup>A</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">80 (87.9 ± 2.7)<sup>A</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1.11 ± 0.03<sup>A</sup>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">74 (74.0 ± 1.9)<sup>B</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">68 (92.0 ± 2.4)</td><td align="center" valign="top" rowspan="1" colspan="1">51 (75.0 ± 3.7)<sup>B</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">43 (62.8 ± 7.4)<sup>B</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">16 (23.7 ± 4.3)<sup>Ba</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1.76 ± 0.08<sup>B</sup>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">10</td><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">69 (69.0 ± 2.9)<sup>B</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">62 (89.8 ± 3.5)</td><td align="center" valign="top" rowspan="1" colspan="1">43 (69.7 ± 2.5)<sup>B</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">24 (39.3 ± 4.2)<sup>C</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">25 (40.2 ± 5.0)<sup>Bb</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1.45 ± 0.08<sup>C</sup>
+</td></tr></tbody></table><table-wrap-foot id="asj70267-ntgp-0004"><fn id="asj70267-note-0013"><p>
+<italic toggle="yes">Note:</italic> The equilibration and maturation culture periods for the oocytes were 16 min and 36 h, respectively. Experiments were repeated five times. Values with different superscripts within each column are significantly different (A–C: <italic toggle="yes">p</italic> &lt; 0.01; a, b: <italic toggle="yes">p</italic> &lt; 0.05).</p></fn><fn id="asj70267-note-0014"><label>
+<sup>1</sup>
+</label><p>Percentage per oocytes used.</p></fn><fn id="asj70267-note-0015"><label>
+<sup>2</sup>
+</label><p>Percentage per oocytes matured and inseminated.</p></fn><fn id="asj70267-note-0016"><label>
+<sup>3</sup>
+</label><p>Percentage per oocytes penetrated.</p></fn></table-wrap-foot></table-wrap></sec><sec id="asj70267-sec-0024"><label>3.5</label><title>Experiment 5: Effects of Vitrification With or Without DMGA‐PLL on In Vitro Maturation and Development After Insemination of Immature Oocytes</title><p>Vitrification with or without DMGA‐PLL significantly (<italic toggle="yes">p</italic> &lt; 0.01) decreased the maturation rate of oocytes (92.6% vs. 58.4%–68.0%; Table <xref rid="asj70267-tbl-0005" ref-type="table">5</xref>). Similarly, the cleavage (76.2% vs. 40.3%–47.7%) and blastocyst formation (37.3 vs. 2.2%–7.9%) rates of oocytes decreased significantly (<italic toggle="yes">p</italic> &lt; 0.01) following their vitrification with or without DMGA‐PLL. In addition, the blastocyst formation rate of oocytes vitrified with DMGA‐PLL (7.9%) was significantly (<italic toggle="yes">p</italic> &lt; 0.05) higher than that of oocytes vitrified without DMGA‐PLL (2.2%). The mean number of cells in the blastocysts (37.2–44.1) was unaffected by vitrification with or without DMGA‐PLL.</p><table-wrap position="float" id="asj70267-tbl-0005" content-type="TABLE" orientation="portrait"><label>TABLE 5</label><caption><p>In vitro maturation and development after the insemination of immature porcine oocytes vitrified with or without 10% 3,3‐dimethylglutaric anhydride poly‐L‐lysine (DMGA‐PLL).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th rowspan="2" style="border-bottom:solid 1px #000000" align="left" valign="bottom" colspan="1">Vitrification</th><th align="center" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">Concentration of DMGA‐PLL (%)</th><th align="center" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">No. of oocytes used</th><th align="center" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">No. (mean % ± SEM)<xref rid="asj70267-note-0018" ref-type="table-fn">
+<sup>1</sup>
+</xref> of oocytes matured and inseminated</th><th align="center" colspan="2" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">No. (mean % ± SEM)<xref rid="asj70267-note-0019" ref-type="table-fn">
+<sup>2</sup>
+</xref> of oocytes developed</th><th align="center" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">Mean no. ± SEM of cells in blastocysts</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">≥ 2‐cell stage (2)<xref rid="asj70267-note-0020" ref-type="table-fn">
+<sup>3</sup>
+</xref>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">Blastocyst stage (7)<xref rid="asj70267-note-0020" ref-type="table-fn">
+<sup>3</sup>
+</xref>
+</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="center" valign="top" rowspan="1" colspan="1">—</td><td align="center" valign="top" rowspan="1" colspan="1">136</td><td align="center" valign="top" rowspan="1" colspan="1">126 (92.6 ± 1.7)<sup>A</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">96 (76.2 ± 4.2)<sup>A</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">47 (37.3 ± 1.7)<sup>A</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">44.1 ± 2.2</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">125</td><td align="center" valign="top" rowspan="1" colspan="1">85 (68.0 ± 3.8)<sup>B</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">34 (40.3 ± 2.7)<sup>B</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">2 (2.2 ± 1.4)<sup>Ba</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">41.1 ± 8.4</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">10</td><td align="center" valign="top" rowspan="1" colspan="1">125</td><td align="center" valign="top" rowspan="1" colspan="1">73 (58.4 ± 3.5)<sup>B</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">35 (47.7 ± 2.1)<sup>B</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">6 (7.9 ± 2.2)<sup>Bb</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">37.2 ± 4.1</td></tr></tbody></table><table-wrap-foot id="asj70267-ntgp-0005"><fn id="asj70267-note-0017"><p>
+<italic toggle="yes">Note:</italic> The equilibration and maturation culture periods for the oocytes were 16 min and 36 h, respectively. Experiments were repeated five times. Values with different superscripts within each column are significantly different (A, B: <italic toggle="yes">p</italic> &lt; 0.01; a, b: <italic toggle="yes">p</italic> &lt; 0.05).</p></fn><fn id="asj70267-note-0018"><label>
+<sup>1</sup>
+</label><p>Percentage per oocytes used.</p></fn><fn id="asj70267-note-0019"><label>
+<sup>2</sup>
+</label><p>Percentage per oocytes matured and inseminated.</p></fn><fn id="asj70267-note-0020"><label>
+<sup>3</sup>
+</label><p>Numbers in parentheses indicate the time of examination (days of culture).</p></fn></table-wrap-foot></table-wrap></sec><sec id="asj70267-sec-0025"><label>3.6</label><title>Experiment 6: Effects of In Vitro Maturation Culture Period on In Vitro Development After Insemination of Immature Oocytes Vitrified With DMGA‐PLL</title><p>The maturation culture period did not affect the percentage of matured oocytes (51.3%–55.9%; Table <xref rid="asj70267-tbl-0006" ref-type="table">6</xref>). However, the cleavage rates of oocytes cultured for 48 h (62.6%) were significantly (<italic toggle="yes">p</italic> &lt; 0.01) higher than those of oocytes cultured for 36–42 h (39.6%–41.8%). The blastocyst formation rate of oocytes cultured for 48 h (20.2%) was significantly higher than that of oocytes cultured for 36 h (6.6%; <italic toggle="yes">p</italic> &lt; 0.01), 42 h (10.0%; <italic toggle="yes">p</italic> &lt; 0.05), and 54 h (3.5%; <italic toggle="yes">p</italic> &lt; 0.01). No significant differences were observed in the mean number of cells in the blastocysts (39.8–47.7) among the different culture periods.</p><table-wrap position="float" id="asj70267-tbl-0006" content-type="TABLE" orientation="portrait"><label>TABLE 6</label><caption><p>In vitro maturation and development after the insemination of immature porcine oocytes vitrified with 10% 3,3‐dimethylglutaric anhydride poly‐L‐lysine and cultured for different periods after warming.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th rowspan="2" style="border-bottom:solid 1px #000000" align="left" valign="bottom" colspan="1">Period of culture (h)</th><th align="center" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">No. of oocytes vitrified–warmed</th><th align="center" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">No. (mean % ± SEM)<xref rid="asj70267-note-0022" ref-type="table-fn">
+<sup>1</sup>
+</xref> of oocytes matured and inseminated</th><th align="center" colspan="2" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">No. (mean % ± SEM)<xref rid="asj70267-note-0023" ref-type="table-fn">
+<sup>2</sup>
+</xref> of oocytes developed</th><th align="center" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">Mean no. ± SEM of cells in blastocysts</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">≥ 2‐cell stage (2)<xref rid="asj70267-note-0024" ref-type="table-fn">
+<sup>3</sup>
+</xref>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">Blastocyst stage (7)<xref rid="asj70267-note-0024" ref-type="table-fn">
+<sup>3</sup>
+</xref>
+</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">36</td><td align="center" valign="top" rowspan="1" colspan="1">135</td><td align="center" valign="top" rowspan="1" colspan="1">70 (51.3 ± 3.6)</td><td align="center" valign="top" rowspan="1" colspan="1">29 (39.6 ± 4.6)<sup>A</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">5 (6.6 ± 2.3)<sup>A</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">41.5 ± 4.5</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">42</td><td align="center" valign="top" rowspan="1" colspan="1">135</td><td align="center" valign="top" rowspan="1" colspan="1">71 (52.4 ± 2.2)</td><td align="center" valign="top" rowspan="1" colspan="1">30 (41.8 ± 3.2)<sup>A</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">7 (10.0 ± 3.4)<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">47.7 ± 5.9</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">48</td><td align="center" valign="top" rowspan="1" colspan="1">135</td><td align="center" valign="top" rowspan="1" colspan="1">74 (54.2 ± 3.1)</td><td align="center" valign="top" rowspan="1" colspan="1">47 (62.6 ± 4.2)<sup>B</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">16 (20.2 ± 3.5)<sup>Bb</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">39.8 ± 2.7</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">54</td><td align="center" valign="top" rowspan="1" colspan="1">135</td><td align="center" valign="top" rowspan="1" colspan="1">76 (55.9 ± 3.7)</td><td align="center" valign="top" rowspan="1" colspan="1">39 (49.8 ± 6.1)<sup>AB</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">3 (3.5 ± 2.4)<sup>A</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">43.7 ± 10.4</td></tr></tbody></table><table-wrap-foot id="asj70267-ntgp-0006"><fn id="asj70267-note-0021"><p>
+<italic toggle="yes">Note:</italic> The equilibration period for the oocytes was 16 min. Experiments were repeated five times. Values with different superscripts within each column are significantly different (A, B: <italic toggle="yes">p</italic> &lt; 0.01; a, b: <italic toggle="yes">p</italic> &lt; 0.05).</p></fn><fn id="asj70267-note-0022"><label>
+<sup>1</sup>
+</label><p>Percentage per oocytes vitrified–warmed.</p></fn><fn id="asj70267-note-0023"><label>
+<sup>2</sup>
+</label><p>Percentage per oocytes matured and inseminated.</p></fn><fn id="asj70267-note-0024"><label>
+<sup>3</sup>
+</label><p>Numbers in parentheses indicate the time of examination (days of culture).</p></fn></table-wrap-foot></table-wrap></sec><sec id="asj70267-sec-0026"><label>3.7</label><title>Experiment 7: Effects of In Vitro Maturation Culture Period on Sperm Penetration of Immature Oocytes Vitrified With DMGA‐PLL</title><p>The proportions of matured oocytes (57.1%–67.7%) remained unaffected by the different culture periods (Table <xref rid="asj70267-tbl-0007" ref-type="table">7</xref>). However, the proportions of penetrated oocytes cultured for 48 h (89.6%) were significantly (<italic toggle="yes">p</italic> &lt; 0.01) higher than those of oocytes cultured for 36 h (76.6%). In addition, extending the culture period from 36 to 48 h significantly (<italic toggle="yes">p</italic> &lt; 0.01) decreased the rate of polyspermic penetration (38.2% vs. 52.7%). No significant differences were observed in the proportions of oocytes with male and female pronuclei (83.1%–98.6%). Consequently, the normal fertilization rate of oocytes cultured for 48 h (60.4%) was significantly (<italic toggle="yes">p</italic> &lt; 0.01) higher than that of oocytes cultured for 36 h (39.3%). The mean number of spermatozoa in the penetrated oocytes (1.41–1.54) was unaffected by the different culture periods.</p><table-wrap position="float" id="asj70267-tbl-0007" content-type="TABLE" orientation="portrait"><label>TABLE 7</label><caption><p>In vitro maturation and sperm penetration of immature porcine oocytes vitrified with 10% 3,3‐dimethylglutaric anhydride poly‐L‐lysine and cultured for 36 or 48 h after warming.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th rowspan="2" style="border-bottom:solid 1px #000000" align="left" valign="bottom" colspan="1">Period of culture (h)</th><th align="center" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">No. of oocytes vitrified–warmed</th><th align="center" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">No. (mean % ± SEM)<xref rid="asj70267-note-0026" ref-type="table-fn">
+<sup>1</sup>
+</xref> of oocytes matured and inseminated</th><th align="center" colspan="4" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">No. of oocytes</th><th align="center" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">Mean no. ± SEM of spermatozoa in penetrated oocytes</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">Penetrated (mean % ± SEM)<xref rid="asj70267-note-0027" ref-type="table-fn">
+<sup>2</sup>
+</xref>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">With male and female pronuclei (mean % ± SEM)<xref rid="asj70267-note-0028" ref-type="table-fn">
+<sup>3</sup>
+</xref>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">Polyspermic penetrated (mean % ± SEM)<xref rid="asj70267-note-0028" ref-type="table-fn">
+<sup>3</sup>
+</xref>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">Monospermic with one male and one female pronucleus (mean % ± SEM)<xref rid="asj70267-note-0028" ref-type="table-fn">
+<sup>3</sup>
+</xref>
+</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">36</td><td align="center" valign="top" rowspan="1" colspan="1">130</td><td align="center" valign="top" rowspan="1" colspan="1">75 (57.1 ± 4.5)</td><td align="center" valign="top" rowspan="1" colspan="1">57 (76.6 ± 1.9)<sup>A</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">48 (83.1 ± 4.1)</td><td align="center" valign="top" rowspan="1" colspan="1">30 (52.7 ± 4.2)<sup>A</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">23 (39.3 ± 3.2)<sup>A</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1.54 ± 0.07</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">48</td><td align="center" valign="top" rowspan="1" colspan="1">130</td><td align="center" valign="top" rowspan="1" colspan="1">89 (67.7 ± 6.1)</td><td align="center" valign="top" rowspan="1" colspan="1">79 (89.6 ± 2.1)<sup>B</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">78 (98.6 ± 1.4)</td><td align="center" valign="top" rowspan="1" colspan="1">31 (38.2 ± 5.3)<sup>B</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">47 (60.4 ± 4.2)<sup>B</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1.41 ± 0.06</td></tr></tbody></table><table-wrap-foot id="asj70267-ntgp-0007"><fn id="asj70267-note-0025"><p>
+<italic toggle="yes">Note:</italic> The equilibration period for the oocytes was 16 min. Experiments were repeated five times. Values with different superscripts within each column are significantly different (A, B: <italic toggle="yes">p</italic> &lt; 0.01).</p></fn><fn id="asj70267-note-0026"><label>
+<sup>1</sup>
+</label><p>Percentage per oocytes vitrified–warmed.</p></fn><fn id="asj70267-note-0027"><label>
+<sup>2</sup>
+</label><p>Percentage per oocytes matured and inseminated.</p></fn><fn id="asj70267-note-0028"><label>
+<sup>3</sup>
+</label><p>Percentage per oocytes penetrated.</p></fn></table-wrap-foot></table-wrap></sec></sec><sec sec-type="discussion" id="asj70267-sec-0027"><label>4</label><title>Discussion</title><p>In porcine oocytes matured and fertilized in vitro using conventional systems, defective formation of the male pronucleus (Nagai et al. <xref rid="asj70267-bib-0023" ref-type="bibr">1984</xref>) and polyspermy (Cran and Cheng <xref rid="asj70267-bib-0003" ref-type="bibr">1986</xref>) frequently occur, resulting in a decrease in the normal fertilization rate. Consequently, their developmental capacity is lower than that of in vivo‐matured and fertilized oocytes (Niwa <xref rid="asj70267-bib-0024" ref-type="bibr">1993</xref>). These defects are believed to result from abnormalities in the cytoplasmic maturation of porcine oocytes matured in vitro, although no apparent abnormalities were observed during nuclear maturation (Hunter <xref rid="asj70267-bib-0009" ref-type="bibr">2000</xref>). In the present study, we selected oocytes containing the first polar body—an indicator that the oocytes had reached metaphase of the second meiotic division, signifying the completion of nuclear maturation—and inseminated them with spermatozoa. Nevertheless, vitrification reduced the number of oocytes containing both male and female pronuclei and increased the proportions of polyspermy, resulting in a decrease in the normal fertilization rate. The cleavage and blastocyst formation rates of oocytes following in vitro fertilization are also reduced by vitrification. Therefore, porcine oocytes matured in vitro from vitrified immature oocytes may exhibit abnormalities in cytoplasmic maturation.</p><p>The results of this study revealed that adding DMGA‐PLL to the vitrification solution improved the cryotolerance of immature porcine oocytes. To the best of our knowledge, this is the first report demonstrating the utility of DMGA‐PLL as a CPA for mammalian oocyte vitrification. Currently, the mechanism by which DMGA‐PLL confers cryoprotective effects on immature porcine oocytes remains unclear. Matsumura et al. (<xref rid="asj70267-bib-0017" ref-type="bibr">2020</xref>) reported that DMGA‐PLL suppresses crystallization during the cooling and warming processes when using a –150°C freezer for the slow vitrification of human bone marrow mesenchymal stromal cells. They also concluded that among the various ampholytic polymer compounds, DMGA‐PLL is the most suitable CPA for slow vitrification owing to its low cytotoxicity (Matsumura et al. <xref rid="asj70267-bib-0017" ref-type="bibr">2020</xref>). Therefore, DMGA‐PLL is likely to improve the cryotolerance of immature porcine oocytes by stabilizing the vitrification state while suppressing the damage caused by its toxicity. As a result, the cytoplasmic maturation of vitrified oocytes may be improved because the addition of 10% DMGA‐PLL to the vitrification solution increased the proportion of normally fertilized oocytes by reducing polyspermy, and consequently, enhanced blastocyst formation following in vitro fertilization. However, when 20% DMGA‐PLL was added, although there was no effect on the maturation rate of vitrified oocytes, the blastocyst formation rate following parthenogenetic activation decreased. Therefore, excessive levels of DMGA‐PLL may, conversely, inhibit the cytoplasmic maturation of vitrified oocytes. It would be interesting to determine whether DMGA‐PLL improves the development of vitrified mature porcine oocytes into blastocysts following in vitro fertilization. Future research should focus on determining whether DMGA‐PLL is effective for vitrifying oocytes and embryos from other animal species.</p><p>In our previous study (Jin et al. <xref rid="asj70267-bib-0013" ref-type="bibr">2025</xref>), we had equilibrated pronuclear‐stage porcine embryos in Equilibration solutions 1 and 2 for 5 min each (a total of 10 min) and vitrified them using 10% DMGA‐PLL, resulting in vitrified embryos with their in vitro developmental potential comparable to that of nonvitrified embryos. However, the results of the present study indicate that for immature porcine oocytes, the total equilibration period must be extended to 16 min. Unlike the embryos, immature oocytes are tightly surrounded by cumulus cells. Furthermore, in cattle and goats, the membranes of immature oocytes appear to be less permeable to CPAs than those of mature oocytes, which form pronuclear‐stage embryos following sperm penetration (Agca et al. <xref rid="asj70267-bib-0001" ref-type="bibr">1998</xref>; Le Gal et al. <xref rid="asj70267-bib-0015" ref-type="bibr">1994</xref>). Although the ability of DMGA‐PLL to penetrate immature porcine oocytes remains unclear, carboxylated PLL, another ampholytic polymer compound, cannot penetrate the cytoplasm of pronuclear‐stage porcine embryos (Kamoshita et al. <xref rid="asj70267-bib-0014" ref-type="bibr">2017</xref>). Therefore, it is believed that the improved cryotolerance of immature porcine oocytes following extension of the equilibration period in the present study was due to the enhanced penetration of ethylene glycol, a permeable CPA (Massip <xref rid="asj70267-bib-0016" ref-type="bibr">2001</xref>), into the cytoplasm. This hypothesis was supported by the finding that the cryotolerance of immature porcine oocytes improved with a longer equilibration period, even when the equilibration solutions did not contain DMGA‐PLL. Increasing the permeability of ethylene glycol into the cytoplasm may improve the cytoplasmic maturation of vitrified oocytes. This is because extending the equilibration period from 10 to 16 min did not affect the maturation rate of vitrified oocytes but increased the blastocyst formation rate following parthenogenetic activation.</p><p>The results of the present study demonstrate that extending the maturation culture period following warming improves the in vitro fertilization and development of immature porcine oocytes vitrified with 10% DMGA‐PLL. As the extension of the maturation culture period did not affect the rate of oocytes with the first polar body, these improvements can be attributed to the extended period following the attainment of metaphase of the second meiotic division. In most mammals, including pigs, oocytes ovulate during metaphase of the second meiotic division and fertilize immediately after ovulation. If oocytes are not fertilized in a timely manner, they undergo time‐dependent degradation both in vivo and in vitro (Yanagimachi and Chang <xref rid="asj70267-bib-0034" ref-type="bibr">1961</xref>). This is referred to as “oocyte aging.” Oocyte aging leads to a decrease in NAD<sup>+</sup> levels, resulting in the reduced activity of maturation‐promoting factors, abnormalities in the cytoskeleton, generation of reactive oxygen species, mitochondrial dysfunction, and changes in epigenetic modifications (Miao et al. <xref rid="asj70267-bib-0018" ref-type="bibr">2009</xref>; Wang, Gao, et al. <xref rid="asj70267-bib-0033" ref-type="bibr">2017</xref>; Wang, Jo, et al. <xref rid="asj70267-bib-0032" ref-type="bibr">2017</xref>; Zhang et al. <xref rid="asj70267-bib-0035" ref-type="bibr">2016</xref>). These changes ultimately cause abnormalities in the spindle apparatus and chromosomes of oocytes, leading to reduced fertility and developmental abnormalities in the embryo and fetus (Díaz and Esponda <xref rid="asj70267-bib-0004" ref-type="bibr">2004a</xref>, <xref rid="asj70267-bib-0005" ref-type="bibr">2004b</xref>; Goud et al. <xref rid="asj70267-bib-0008" ref-type="bibr">1999</xref>; Saito et al. <xref rid="asj70267-bib-0025" ref-type="bibr">1993</xref>; Tarín et al. <xref rid="asj70267-bib-0031" ref-type="bibr">1999</xref>). Our findings—that extending the period following the attainment of metaphase of the second meiotic division is necessary for the in vitro fertilization and development of vitrified immature oocytes—contradict this phenomenon.</p><p>Appeltant et al. (<xref rid="asj70267-bib-0002" ref-type="bibr">2017</xref>) reported that although CPA treatment during vitrification causes fragmentation of nucleolus precursor bodies within the germinal vesicle in approximately 50% of surviving immature oocytes, the proportion of oocytes with fragmented nucleolus precursor bodies decreased significantly after 20 h of in vitro maturation. They also confirmed that vitrification, rather than CPA, causes the deformation of cortical microfilaments in surviving oocytes (Appeltant et al. <xref rid="asj70267-bib-0002" ref-type="bibr">2017</xref>). This morphological change manifests as the formation of actin clusters beneath the oolemma immediately after warming; however, these clusters completely disappear within 20 h of subsequent in vitro maturation culture. Ito et al. (<xref rid="asj70267-bib-0010" ref-type="bibr">2020</xref>) demonstrated that vitrification induces mitochondria removal in immature porcine oocytes, whereas in vitro maturation culture in media supplemented with resveratrol, a known antioxidant, promotes mitochondrial synthesis and enhances the recovery of vitrified oocytes. These findings indicate that immature porcine oocytes can recover from specific nonlethal damage caused by vitrification during in vitro maturation culture following warming. Therefore, extending the maturation culture period is thought not only to cause oocyte aging but also to increase the likelihood of recovery from damage. When the maturation culture period was extended from 36 to 48 h, recovery from vitrification‐induced damage likely outweighed the degeneration caused by oocyte aging, leading to improved cytoplasmic maturation. However, extending the maturation culture period to 54 h may cause oocytes to age to the point where they can no longer recover from damage.</p><p>In conclusion, we established a novel vitrification protocol using DMGA‐PLL as a CPA and optimizing the equilibration and maturation culture periods for immature porcine oocytes. When oocytes vitrified using this protocol were inseminated, 20.2% developed into the blastocyst stage. Most previous studies on the vitrification of immature porcine oocytes have shown that less than 15% of in vitro‐fertilized oocytes develop to the blastocyst stage (Somfai <xref rid="asj70267-bib-0027" ref-type="bibr">2024</xref>). Therefore, our protocol can be effectively used to preserve and transport genetic resources from sows with superior genotypes. However, as the rates of normal fertilization and blastocyst formation in vitrified immature oocytes following in vitro fertilization remain lower than those in nonvitrified oocytes, further improvements are required.</p></sec><sec id="asj70267-sec-0029"><title>Funding</title><p>This study was supported by Grants‐in‐Aid for Scientific Research from the Japan Society for the Promotion of Science (No. 24H00793 to Kazuaki Matsumura).</p></sec><sec sec-type="COI-statement" id="asj70267-sec-0030"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="asj70267-sec-0028"><title>Acknowledgments</title><p>The authors express their gratitude to the staff at the Kagoshima City Meat Inspection Office and Meat Center Kagoshima (Kagoshima, Japan) for supplying porcine ovaries and the staff at the Chiran Piglet Supply Center (Kagoshima, Japan) for supplying pig semen. We also thank Editage (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.editage.com" ext-link-type="uri">www.editage.com</ext-link>) for English language editing.</p></ack><sec sec-type="data-availability" id="asj70267-sec-0032"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list content-type="cited-references" id="asj70267-bibl-0001"><title>References</title><ref id="asj70267-bib-0001"><mixed-citation publication-type="journal" id="asj70267-cit-0001">
+<string-name name-style="western">
+<surname>Agca</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. T.</given-names>
+<surname>Peter</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. S.</given-names>
+<surname>Critser</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Critser</surname>
+</string-name>. <year>1998</year>. “<article-title>Effect of Developmental Stage on Bovine Oocyte Plasma Membrane Water and Cryoprotectant Permeability Characteristics</article-title>.” <source>Molecular Reproduction and Development</source>
+<volume>49</volume>: <fpage>408</fpage>–<lpage>415</lpage>. <pub-id pub-id-type="doi">10.1002/(SICI)1098-2795(199804)49:4&lt;408::AID-MRD8&gt;3.0.CO;2-R</pub-id>.<pub-id pub-id-type="pmid">9508092</pub-id></mixed-citation></ref><ref id="asj70267-bib-0002"><mixed-citation publication-type="journal" id="asj70267-cit-0002">
+<string-name name-style="western">
+<surname>Appeltant</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Somfai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. C. S.</given-names>
+<surname>Santos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. Q.</given-names>
+<surname>Dang‐Nguyen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Nagai</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Kikuchi</surname>
+</string-name>. <year>2017</year>. “<article-title>Effects of Vitrification of Cumulus‐Enclosed Porcine Oocytes at the Germinal Vesicle Stage on Cumulus Expansion, Nuclear Progression and Cytoplasmic Maturation</article-title>.” <source>Reproduction, Fertility, and Development</source>
+<volume>29</volume>: <fpage>2419</fpage>–<lpage>2429</lpage>. <pub-id pub-id-type="doi">10.1071/RD16386</pub-id>.<pub-id pub-id-type="pmid">28502309</pub-id></mixed-citation></ref><ref id="asj70267-bib-0003"><mixed-citation publication-type="journal" id="asj70267-cit-0003">
+<string-name name-style="western">
+<surname>Cran</surname>, <given-names>D. G.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>W. T. K.</given-names>
+<surname>Cheng</surname>
+</string-name>. <year>1986</year>. “<article-title>The Cortical Reaction in Pig Oocytes During In Vivo and In Vitro Fertilization</article-title>.” <source>Gamete Research</source>
+<volume>13</volume>: <fpage>241</fpage>–<lpage>251</lpage>. <pub-id pub-id-type="doi">10.1002/mrd.1120130307</pub-id>.</mixed-citation></ref><ref id="asj70267-bib-0004"><mixed-citation publication-type="journal" id="asj70267-cit-0004">
+<string-name name-style="western">
+<surname>Díaz</surname>, <given-names>H.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Esponda</surname>
+</string-name>. <year>2004a</year>. “<article-title>Postovulatory Ageing Induces Structural Changes in the Mouse Zona Pellucida</article-title>.” <source>Journal of Submicroscopic Cytology and Pathology</source>
+<volume>36</volume>: <fpage>211</fpage>–<lpage>217</lpage>.<pub-id pub-id-type="pmid">15554506</pub-id></mixed-citation></ref><ref id="asj70267-bib-0005"><mixed-citation publication-type="journal" id="asj70267-cit-0005">
+<string-name name-style="western">
+<surname>Díaz</surname>, <given-names>H.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Esponda</surname>
+</string-name>. <year>2004b</year>. “<article-title>Ageing‐Induced Changes in the Cortical Granules of Mouse Eggs</article-title>.” <source>Zygote</source>
+<volume>12</volume>: <fpage>95</fpage>–<lpage>103</lpage>. <pub-id pub-id-type="doi">10.1017/s0967199404002680</pub-id>.<pub-id pub-id-type="pmid">15460103</pub-id></mixed-citation></ref><ref id="asj70267-bib-0006"><mixed-citation publication-type="journal" id="asj70267-cit-0006">
+<string-name name-style="western">
+<surname>Didion</surname>, <given-names>B. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Pomp</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Martin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. E.</given-names>
+<surname>Homanics</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. L.</given-names>
+<surname>Markert</surname>
+</string-name>. <year>1990</year>. “<article-title>Observations on the Cooling and Cryopreservation of Pig Oocytes at the Germinal Vesicle Stage</article-title>.” <source>Journal of Animal Science</source>
+<volume>68</volume>: <fpage>2803</fpage>–<lpage>2810</lpage>. <pub-id pub-id-type="doi">10.2527/1990.6892803x</pub-id>.<pub-id pub-id-type="pmid">2211410</pub-id></mixed-citation></ref><ref id="asj70267-bib-0007"><mixed-citation publication-type="journal" id="asj70267-cit-0007">
+<string-name name-style="western">
+<surname>Egerszegi</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Somfai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Nakai</surname>
+</string-name>, et al. <year>2013</year>. “<article-title>Comparison of Cytoskeletal Integrity, Fertilization and Developmental Competence of Oocytes Vitrified Before or After In Vitro Maturation in a Porcine Model</article-title>.” <source>Cryobiology</source>
+<volume>67</volume>: <fpage>287</fpage>–<lpage>292</lpage>. <pub-id pub-id-type="doi">10.1016/j.cryobiol.2013.08.009</pub-id>.<pub-id pub-id-type="pmid">23993921</pub-id></mixed-citation></ref><ref id="asj70267-bib-0008"><mixed-citation publication-type="journal" id="asj70267-cit-0008">
+<string-name name-style="western">
+<surname>Goud</surname>, <given-names>P. T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. P.</given-names>
+<surname>Goud</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Laverge</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>De Sutter</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Dhont</surname>
+</string-name>. <year>1999</year>. “<article-title>Effect of Post‐Ovulatory Age and Calcium in the Injection Medium on the Male Pronucleus Formation and Metaphase Entry Following Injection of Human Spermatozoa Into Golden Hamster Oocytes</article-title>.” <source>Molecular Human Reproduction</source>
+<volume>5</volume>: <fpage>227</fpage>–<lpage>233</lpage>. <pub-id pub-id-type="doi">10.1093/molehr/5.3.227</pub-id>.<pub-id pub-id-type="pmid">10333356</pub-id></mixed-citation></ref><ref id="asj70267-bib-0009"><mixed-citation publication-type="journal" id="asj70267-cit-0009">
+<string-name name-style="western">
+<surname>Hunter</surname>, <given-names>M. G.</given-names>
+</string-name>
+<year>2000</year>. “<article-title>Oocyte Maturation and Ovum Quality in Pigs</article-title>.” <source>Reviews of Reproduction</source>
+<volume>5</volume>: <fpage>122</fpage>–<lpage>130</lpage>. <pub-id pub-id-type="doi">10.1530/ror.0.0050122</pub-id>.<pub-id pub-id-type="pmid">10864857</pub-id></mixed-citation></ref><ref id="asj70267-bib-0010"><mixed-citation publication-type="journal" id="asj70267-cit-0010">
+<string-name name-style="western">
+<surname>Ito</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Shirasuna</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kuwayama</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Iwata</surname>
+</string-name>. <year>2020</year>. “<article-title>Resveratrol Treatment Increases Mitochondrial Biogenesis and Improves Viability of Porcine Germinal‐Vesicle Stage Vitrified‐Warmed Oocytes</article-title>.” <source>Cryobiology</source>
+<volume>93</volume>: <fpage>37</fpage>–<lpage>43</lpage>. <pub-id pub-id-type="doi">10.1016/j.cryobiol.2020.02.014</pub-id>.<pub-id pub-id-type="pmid">32171796</pub-id></mixed-citation></ref><ref id="asj70267-bib-0012"><mixed-citation publication-type="journal" id="asj70267-cit-0012">
+<string-name name-style="western">
+<surname>Jin</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Choi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Matsumura</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Cryopreservation of Pig Spermatozoa Using Carboxylated Poly‐L‐Lysine as Cryoprotectant</article-title>.” <source>Journal of Reproduction and Development</source>
+<volume>68</volume>: <fpage>312</fpage>–<lpage>317</lpage>. <pub-id pub-id-type="doi">10.1262/jrd.2022-058</pub-id>.<pub-id pub-id-type="pmcid">PMC9558810</pub-id><pub-id pub-id-type="pmid">35908977</pub-id></mixed-citation></ref><ref id="asj70267-bib-0011"><mixed-citation publication-type="journal" id="asj70267-cit-0011">
+<string-name name-style="western">
+<surname>Jin</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Choi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Matsumura</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Improved Fertility of Frozen‐Thawed Porcine Spermatozoa With 3,3‐Dimethylglutaric Anhydride Poly‐L‐Lysine as a Novel Cryoprotectant</article-title>.” <source>Animal Science Journal</source>
+<volume>94</volume>: <elocation-id>e13821</elocation-id>. <pub-id pub-id-type="doi">10.1111/asj.13821</pub-id>.<pub-id pub-id-type="pmid">36866922</pub-id></mixed-citation></ref><ref id="asj70267-bib-0013"><mixed-citation publication-type="journal" id="asj70267-cit-0013">
+<string-name name-style="western">
+<surname>Jin</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Matsumura</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. H.</given-names>
+<surname>Hyon</surname>
+</string-name>, et al. <year>2025</year>. “<article-title>Vitrification of Porcine In Vitro‐Produced Embryos at the Pronuclear and Blastocyst Stages Using Ampholytic Polymer Compounds as Cryoprotective Agents</article-title>.” <source>Animal Science Journal</source>
+<volume>96</volume>: <elocation-id>e70113</elocation-id>. <pub-id pub-id-type="doi">10.1111/asj.70113</pub-id>.<pub-id pub-id-type="pmcid">PMC12514748</pub-id><pub-id pub-id-type="pmid">41054207</pub-id></mixed-citation></ref><ref id="asj70267-bib-0014"><mixed-citation publication-type="journal" id="asj70267-cit-0014">
+<string-name name-style="western">
+<surname>Kamoshita</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Fujiwara</surname>
+</string-name>, et al. <year>2017</year>. “<article-title>Successful Vitrification of Pronuclear‐Stage Pig Embryos With a Novel Cryoprotective Agent, Carboxylated ε‐Poly‐L‐Lysine</article-title>.” <source>PLoS ONE</source>
+<volume>12</volume>: <elocation-id>e0176711</elocation-id>. <pub-id pub-id-type="doi">10.1371/journal.pone.0176711</pub-id>.<pub-id pub-id-type="pmcid">PMC5407792</pub-id><pub-id pub-id-type="pmid">28448636</pub-id></mixed-citation></ref><ref id="asj70267-bib-0015"><mixed-citation publication-type="journal" id="asj70267-cit-0015">
+<string-name name-style="western">
+<surname>Le Gal</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Gasqui</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Renard</surname>
+</string-name>. <year>1994</year>. “<article-title>Differential Osmotic Behavior of Mammalian Oocytes Before and After Maturation: A Quantitative Analysis Using Goat Oocytes as a Model</article-title>.” <source>Cryobiology</source>
+<volume>31</volume>: <fpage>154</fpage>–<lpage>170</lpage>. <pub-id pub-id-type="doi">10.1006/cryo.1994.1019</pub-id>.<pub-id pub-id-type="pmid">8004996</pub-id></mixed-citation></ref><ref id="asj70267-bib-0016"><mixed-citation publication-type="journal" id="asj70267-cit-0016">
+<string-name name-style="western">
+<surname>Massip</surname>, <given-names>A.</given-names>
+</string-name>
+<year>2001</year>. “<article-title>Cryopreservation of Embryos of Farm Animals</article-title>.” <source>Reproduction in Domestic Animals</source>
+<volume>36</volume>: <fpage>40</fpage>–<lpage>55</lpage>. <pub-id pub-id-type="doi">10.1046/j.1439-0531.2001.00248.x</pub-id>.<pub-id pub-id-type="pmid">11328556</pub-id></mixed-citation></ref><ref id="asj70267-bib-0017"><mixed-citation publication-type="journal" id="asj70267-cit-0017">
+<string-name name-style="western">
+<surname>Matsumura</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Hatakeyama</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Naka</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Molecular Design of Polyampholytes for Vitrification‐Induced Preservation of Three‐Dimensional Cell Constructs Without Using Liquid Nitrogen</article-title>.” <source>Biomacromolecules</source>
+<volume>21</volume>: <fpage>3017</fpage>–<lpage>3025</lpage>. <pub-id pub-id-type="doi">10.1021/acs.biomac.0c00293</pub-id>.<pub-id pub-id-type="pmid">32659086</pub-id></mixed-citation></ref><ref id="asj70267-bib-0018"><mixed-citation publication-type="journal" id="asj70267-cit-0018">
+<string-name name-style="western">
+<surname>Miao</surname>, <given-names>Y. L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Kikuchi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q. Y.</given-names>
+<surname>Sun</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Schatten</surname>
+</string-name>. <year>2009</year>. “<article-title>Oocyte Aging: Cellular and Molecular Changes, Developmental Potential and Reversal Possibility</article-title>.” <source>Human Reproduction Update</source>
+<volume>15</volume>: <fpage>573</fpage>–<lpage>585</lpage>. <pub-id pub-id-type="doi">10.1093/humupd/dmp014</pub-id>.<pub-id pub-id-type="pmid">19429634</pub-id></mixed-citation></ref><ref id="asj70267-bib-0019"><mixed-citation publication-type="journal" id="asj70267-cit-0019">
+<string-name name-style="western">
+<surname>Miyoshi</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Fujimoto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Mori</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Yoshida</surname>
+</string-name>. <year>2008</year>. “<article-title>Activation and Parthenogenetic Development of Pig Oocytes Exposed to Ultrasound in Media Containing Different Concentrations of Ca<sup>2+</sup>
+</article-title>.” <source>Journal of Reproduction and Development</source>
+<volume>54</volume>: <fpage>42</fpage>–<lpage>45</lpage>. <pub-id pub-id-type="doi">10.1262/jrd.19034</pub-id>.<pub-id pub-id-type="pmid">17984575</pub-id></mixed-citation></ref><ref id="asj70267-bib-0020"><mixed-citation publication-type="journal" id="asj70267-cit-0020">
+<string-name name-style="western">
+<surname>Miyoshi</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Inoue</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Himaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Mikawa</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Yoshida</surname>
+</string-name>. <year>2007</year>. “<article-title>Birth of Cloned Miniature Pigs Derived From Somatic Cell Nuclear Transferred Embryos Activated by Ultrasound Treatment</article-title>.” <source>Molecular Reproduction and Development</source>
+<volume>74</volume>: <fpage>1568</fpage>–<lpage>1574</lpage>. <pub-id pub-id-type="doi">10.1002/mrd.20730</pub-id>.<pub-id pub-id-type="pmid">17427963</pub-id></mixed-citation></ref><ref id="asj70267-bib-0021"><mixed-citation publication-type="journal" id="asj70267-cit-0021">
+<string-name name-style="western">
+<surname>Miyoshi</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kawaguchi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Maeda</surname>
+</string-name>, et al. <year>2016</year>. “<article-title>Birth of Cloned Microminipigs Derived From Somatic Cell Nuclear Transfer Embryos That Have Been Transiently Treated With Valproic Acid</article-title>.” <source>Cellular Reprogramming</source>
+<volume>18</volume>: <fpage>390</fpage>–<lpage>400</lpage>. <pub-id pub-id-type="doi">10.1089/cell.2016.0025</pub-id>.<pub-id pub-id-type="pmid">27906585</pub-id></mixed-citation></ref><ref id="asj70267-bib-0022"><mixed-citation publication-type="journal" id="asj70267-cit-0022">
+<string-name name-style="western">
+<surname>Mullen</surname>, <given-names>S. F.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>G. M.</given-names>
+<surname>Fahy</surname>
+</string-name>. <year>2012</year>. “<article-title>A Chronologic Review of Mature Oocyte Vitrification Research in Cattle, Pigs, and Sheep</article-title>.” <source>Theriogenology</source>
+<volume>78</volume>: <fpage>1709</fpage>–<lpage>1719</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2012.06.008</pub-id>.<pub-id pub-id-type="pmid">22968034</pub-id></mixed-citation></ref><ref id="asj70267-bib-0023"><mixed-citation publication-type="journal" id="asj70267-cit-0023">
+<string-name name-style="western">
+<surname>Nagai</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Niwa</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Iritani</surname>
+</string-name>. <year>1984</year>. “<article-title>Effect of Sperm Concentration During Preincubation in a Defined Medium on Fertilization In Vitro of Pig Follicular Oocytes</article-title>.” <source>Journal of Reproduction and Fertility</source>
+<volume>70</volume>: <fpage>271</fpage>–<lpage>275</lpage>. <pub-id pub-id-type="doi">10.1530/jrf.0.0700271</pub-id>.<pub-id pub-id-type="pmid">6694145</pub-id></mixed-citation></ref><ref id="asj70267-bib-0024"><mixed-citation publication-type="journal" id="asj70267-cit-0024">
+<string-name name-style="western">
+<surname>Niwa</surname>, <given-names>K.</given-names>
+</string-name>
+<year>1993</year>. “<article-title>Effectiveness of In Vitro Maturation and In Vitro Fertilization Techniques in Pigs</article-title>.” <source>Journal of Reproduction and Fertility. Supplement</source>
+<volume>48</volume>: <fpage>49</fpage>–<lpage>59</lpage>.<pub-id pub-id-type="pmid">8145214</pub-id></mixed-citation></ref><ref id="asj70267-bib-0025"><mixed-citation publication-type="journal" id="asj70267-cit-0025">
+<string-name name-style="western">
+<surname>Saito</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Koike</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Saito</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Nohara</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kawagoe</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>M. Hiroi</surname>
+</string-name>. <year>1993</year>. “<article-title>Aging Changes in the Alignment of Chromosomes After Human Chorionic Gonadotropin Stimulation May Be a Possible Cause of Decreased Fertility in Mice</article-title>.” <source>Hormone Research</source>
+<volume>39</volume>, no. <issue>Suppl. 1</issue>: <fpage>28</fpage>–<lpage>31</lpage>. <pub-id pub-id-type="doi">10.1159/000182754</pub-id>.<pub-id pub-id-type="pmid">8365706</pub-id></mixed-citation></ref><ref id="asj70267-bib-0026"><mixed-citation publication-type="journal" id="asj70267-cit-0026">
+<string-name name-style="western">
+<surname>Sato</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Yoshida</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Miyoshi</surname>
+</string-name>. <year>2005</year>. “<article-title>Utility of Ultrasound Stimulation for Activation of Pig Oocytes Matured In Vitro</article-title>.” <source>Molecular Reproduction and Development</source>
+<volume>72</volume>: <fpage>396</fpage>–<lpage>403</lpage>. <pub-id pub-id-type="doi">10.1002/mrd.20352</pub-id>.<pub-id pub-id-type="pmid">16094647</pub-id></mixed-citation></ref><ref id="asj70267-bib-0027"><mixed-citation publication-type="journal" id="asj70267-cit-0027">
+<string-name name-style="western">
+<surname>Somfai</surname>, <given-names>T.</given-names>
+</string-name>
+<year>2024</year>. “<article-title>Vitrification of Immature Oocytes in Pigs</article-title>.” <source>Animal Science Journal</source>
+<volume>95</volume>: <elocation-id>e13943</elocation-id>. <pub-id pub-id-type="doi">10.1111/asj.13943</pub-id>.<pub-id pub-id-type="pmid">38578008</pub-id></mixed-citation></ref><ref id="asj70267-bib-0028"><mixed-citation publication-type="journal" id="asj70267-cit-0028">
+<string-name name-style="western">
+<surname>Somfai</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Haraguchi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. Q.</given-names>
+<surname>Dang‐Nguyen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kaneko</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Kikuchi</surname>
+</string-name>. <year>2023</year>. “<article-title>Vitrification of Porcine Immature Oocytes and Zygotes Results in Different Levels of DNA Damage Which Reflects Developmental Competence to the Blastocyst Stage</article-title>.” <source>PLoS ONE</source>
+<volume>18</volume>: <elocation-id>e0282959</elocation-id>. <pub-id pub-id-type="doi">10.1371/journal.pone.0282959</pub-id>.<pub-id pub-id-type="pmcid">PMC10022796</pub-id><pub-id pub-id-type="pmid">36930621</pub-id></mixed-citation></ref><ref id="asj70267-bib-0029"><mixed-citation publication-type="journal" id="asj70267-cit-0029">
+<string-name name-style="western">
+<surname>Somfai</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Noguchi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kaneko</surname>
+</string-name>, et al. <year>2010</year>. “<article-title>Production of Good‐Quality Porcine Blastocysts by In Vitro Fertilization of Follicular Oocytes Vitrified at the Germinal Vesicle Stage</article-title>.” <source>Theriogenology</source>
+<volume>73</volume>: <fpage>147</fpage>–<lpage>156</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2009.08.008</pub-id>.<pub-id pub-id-type="pmid">19864014</pub-id></mixed-citation></ref><ref id="asj70267-bib-0030"><mixed-citation publication-type="journal" id="asj70267-cit-0030">
+<string-name name-style="western">
+<surname>Somfai</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ozawa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Noguchi</surname>
+</string-name>, et al. <year>2007</year>. “<article-title>Developmental Competence of In Vitro‐Fertilized Porcine Oocytes After In Vitro Maturation and Solid Surface Vitrification: Effect of Cryopreservation on Oocyte Antioxidative System and Cell Cycle Stage</article-title>.” <source>Cryobiology</source>
+<volume>55</volume>: <fpage>115</fpage>–<lpage>126</lpage>. <pub-id pub-id-type="doi">10.1016/j.cryobiol.2007.06.008</pub-id>.<pub-id pub-id-type="pmid">17681290</pub-id></mixed-citation></ref><ref id="asj70267-bib-0031"><mixed-citation publication-type="journal" id="asj70267-cit-0031">
+<string-name name-style="western">
+<surname>Tarín</surname>, <given-names>J. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Pérez‐Albalá</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Aguilar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Miñarro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Hermenegildo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Cano</surname>
+</string-name>. <year>1999</year>. “<article-title>Long‐Term Effects of Postovulatory Aging of Mouse Oocytes on Offspring: A Two‐Generational Study</article-title>.” <source>Biology of Reproduction</source>
+<volume>61</volume>: <fpage>1347</fpage>–<lpage>1355</lpage>. <pub-id pub-id-type="doi">10.1095/biolreprod61.5.1347</pub-id>.<pub-id pub-id-type="pmid">10529284</pub-id></mixed-citation></ref><ref id="asj70267-bib-0032"><mixed-citation publication-type="journal" id="asj70267-cit-0032">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y. J.</given-names>
+<surname>Jo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Oh</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N. H.</given-names>
+<surname>Kim</surname>
+</string-name>. <year>2017</year>. “<article-title>Quercetin Delays Postovulatory Aging of Mouse Oocytes by Regulating SIRT Expression and MPF Activity</article-title>.” <source>Oncotarget</source>
+<volume>8</volume>: <fpage>38631</fpage>–<lpage>38641</lpage>. <pub-id pub-id-type="doi">10.18632/oncotarget.16219</pub-id>.<pub-id pub-id-type="pmcid">PMC5503559</pub-id><pub-id pub-id-type="pmid">28418847</pub-id></mixed-citation></ref><ref id="asj70267-bib-0033"><mixed-citation publication-type="journal" id="asj70267-cit-0033">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y. Y.</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Chen</surname>
+</string-name>, et al. <year>2017</year>. “<article-title>Melatonin Prevents Postovulatory Oocyte Aging and Promotes Subsequent Embryonic Development in the Pig</article-title>.” <source>Aging (Albany NY)</source>
+<volume>9</volume>: <fpage>1552</fpage>–<lpage>1564</lpage>. <pub-id pub-id-type="doi">10.18632/aging.101252</pub-id>.<pub-id pub-id-type="pmcid">PMC5509455</pub-id><pub-id pub-id-type="pmid">28657543</pub-id></mixed-citation></ref><ref id="asj70267-bib-0034"><mixed-citation publication-type="journal" id="asj70267-cit-0034">
+<string-name name-style="western">
+<surname>Yanagimachi</surname>, <given-names>R.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Chang</surname>
+</string-name>. <year>1961</year>. “<article-title>Fertilizable Life of Golden Hamster Ova and Their Morphological Changes at the Time of Losing Fertilizability</article-title>.” <source>Journal of Experimental Zoology</source>
+<volume>148</volume>: <fpage>185</fpage>–<lpage>203</lpage>. <pub-id pub-id-type="doi">10.1002/jez.1401480303</pub-id>.<pub-id pub-id-type="pmid">14008938</pub-id></mixed-citation></ref><ref id="asj70267-bib-0035"><mixed-citation publication-type="journal" id="asj70267-cit-0035">
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Li</surname>
+</string-name>, et al. <year>2016</year>. “<article-title>SIRT1, 2, 3 Protect Mouse Oocytes From Postovulatory Aging</article-title>.” <source>Aging (Albany NY)</source>
+<volume>8</volume>: <fpage>685</fpage>–<lpage>694</lpage>. <pub-id pub-id-type="doi">10.18632/aging.100911</pub-id>.<pub-id pub-id-type="pmcid">PMC4925822</pub-id><pub-id pub-id-type="pmid">26974211</pub-id></mixed-citation></ref></ref-list></back></article>

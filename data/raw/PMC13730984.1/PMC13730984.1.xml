@@ -1,0 +1,509 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vcp70134" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Clin Pathol</journal-id><journal-id journal-id-type="iso-abbrev">Vet Clin Pathol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">9880575</journal-id><journal-id journal-id-type="publisher-id">VCP</journal-id><journal-title-group><journal-title>Veterinary Clinical Pathology</journal-title></journal-title-group><issn pub-type="ppub">0275-6382</issn><issn pub-type="epub">1939-165X</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13730984</article-id><article-id pub-id-type="pmcid-ver">PMC13730984.1</article-id><article-id pub-id-type="pmcaid">13730984</article-id><article-id pub-id-type="pmcaiid">13730984</article-id><article-id pub-id-type="pmid">42487290</article-id><article-id pub-id-type="doi">10.1111/vcp.70134</article-id><article-id pub-id-type="publisher-id">VCP70134</article-id><article-id pub-id-type="other">7898476</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Hematology</subject></subj-group></article-categories><title-group><article-title>Analysis of <styled-content style="fixed-case" toggle="no">ADVIA</styled-content> Myeloperoxidase Cytogram <styled-content style="fixed-case" toggle="no">LUC</styled-content> Angle Does Not Distinguish Acute Myeloid Leukemia From Acute Lymphoblastic Leukemia or Lymphoblastic Lymphoma in Dogs</article-title></title-group><contrib-group><contrib id="vcp70134-cr-0001" contrib-type="author"><name name-style="western"><surname>Miller</surname><given-names initials="M">Mayzie</given-names></name><xref rid="vcp70134-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vcp70134-cr-0002" contrib-type="author" corresp="yes"><name name-style="western"><surname>Springer</surname><given-names initials="NL">Nora L.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-4543-7313</contrib-id><xref rid="vcp70134-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>nspringer@utk.edu</email></address></contrib><contrib id="vcp70134-cr-0003" contrib-type="author"><name name-style="western"><surname>Bienzle</surname><given-names initials="D">Dorothee</given-names></name><xref rid="vcp70134-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vcp70134-cr-0004" contrib-type="author"><name name-style="western"><surname>Meichner</surname><given-names initials="K">Kristina</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8982-2697</contrib-id><xref rid="vcp70134-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="vcp70134-cr-0005" contrib-type="author"><name name-style="western"><surname>Stokol</surname><given-names initials="T">Tracy</given-names></name><xref rid="vcp70134-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib></contrib-group><aff id="vcp70134-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Biomedical and Diagnostic Sciences</named-content>
+<institution>University of Tennessee</institution>
+<city>Knoxville</city>
+<named-content content-type="country-part">Tennessee</named-content>
+<country country="US">USA</country>
+</aff><aff id="vcp70134-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pathobiology</named-content>
+<institution>University of Guelph</institution>
+<city>Guelph</city>
+<named-content content-type="country-part">Ontario</named-content>
+<country country="CA">Canada</country>
+</aff><aff id="vcp70134-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pathology</named-content>
+<institution>University of Georgia</institution>
+<city>Athens</city>
+<named-content content-type="country-part">Georgia</named-content>
+<country country="US">USA</country>
+</aff><aff id="vcp70134-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Population Medicine and Diagnostic Sciences</named-content>
+<institution>Cornell University</institution>
+<city>Ithaca</city>
+<named-content content-type="country-part">New York</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Nora L. Springer (<email>nspringer@utk.edu</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>22</day><month>7</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>9</month><year>2026</year></pub-date><volume>55</volume><issue seq="70">3</issue><issue-id pub-id-type="pmc-issue-id">524713</issue-id><issue-id pub-id-type="doi">10.1111/vcp.v55.3</issue-id><fpage>311</fpage><lpage>317</lpage><history><date date-type="rev-recd"><day>13</day><month>5</month><year>2026</year></date><date date-type="received"><day>11</day><month>3</month><year>2026</year></date><date date-type="accepted"><day>22</day><month>6</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>04</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>05</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-27 16:34:09.720"><day>27</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Clinical Pathology</italic> published by Wiley Periodicals LLC on behalf of American Society for Veterinary Clinical Pathology.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbynclicense">https://creativecommons.org/licenses/by-nc/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc/4.0/">http://creativecommons.org/licenses/by-nc/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited and is not used for commercial purposes.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VCP-55-311.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VCP-55-311.pdf"/><abstract><title>ABSTRACT</title><sec id="vcp70134-sec-0501"><title>Background</title><p>Acute myeloid leukemia (AML) is difficult to distinguish from lymphoblastic leukemia or lymphoma (LL) on morphologic features alone. Therapeutic approaches for AML versus LL differ, and immediate therapy is often needed due to patient illness and rapid disease progression. Immunophenotyping is required for the distinction of AML from LL but is often not rapidly available. Hence, a routinely available method for distinguishing AML from LL at the time of diagnosis, such as myeloperoxidase (MPX) activity in tumor cells, is desirable.</p></sec><sec id="vcp70134-sec-0502"><title>Objectives</title><p>To determine whether MPX activity on the ADVIA peroxidase cytogram differentiates AML vs LL, as judged by a lower angle of a line intersecting the large unstained cell (LUC) cluster and the x‐axis on the ADVIA 2120 MPX cytogram (MPX LUC angle).</p></sec><sec id="vcp70134-sec-0503"><title>Methods</title><p>Dogs with suspect acute leukemia were prospectively enrolled, and ADVIA‐based hematology, flow cytometry, and cytochemical staining were performed in a multi‐institutional study. An observer blinded to sample identity determined the MPX LUC angle with Fiji software.</p></sec><sec id="vcp70134-sec-0504"><title>Results</title><p>Forty‐four cases met the inclusion criteria and were grouped as AML (<italic toggle="yes">n</italic> = 30) or LL (<italic toggle="yes">n</italic> = 14). No significant difference in the mean MPX LUC angle was identified between AML and LL (<italic toggle="yes">p</italic> = 0.9). MPX cytochemical staining did not correlate with MPX LUC angle (Rsp = 0.004, <italic toggle="yes">p</italic> &gt; 0.9).</p></sec><sec id="vcp70134-sec-0505"><title>Conclusions</title><p>The angle of the LUC population on the ADVIA MPX cytogram cannot be used as a rapid test to differentiate AML from LL.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vcp70134-kwd-0001">blast</kwd><kwd id="vcp70134-kwd-0002">canine</kwd><kwd id="vcp70134-kwd-0003">flow cytometry</kwd><kwd id="vcp70134-kwd-0004">hematology analyzer</kwd><kwd id="vcp70134-kwd-0005">lymphocyte</kwd><kwd id="vcp70134-kwd-0006">myelogenous</kwd><kwd id="vcp70134-kwd-0007">neutrophil</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>American Kennel Club Canine Health Foundation</institution><institution-id institution-id-type="doi">10.13039/100001458</institution-id></institution-wrap>
+</funding-source><award-id>02987</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>Cornell Riney Canine Health Center</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="3"/><table-count count="3"/><page-count count="7"/><word-count count="5100"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>September 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:03.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="vcp70134-body-0001"><sec id="vcp70134-sec-0001"><label>1</label><title>Introduction</title><p>Acute leukemia (AL) is a rare, rapidly progressive disease characterized by proliferation of one or more neoplastic hematopoietic cell lines (myeloid or lymphoid) within the bone marrow. The short median survival times (reportedly 6–58 days, depending on immunophenotype and interventions) and client desire for treatment have spurred research into rapid and effective diagnostic and therapeutic options for acute leukemia in dogs [<xref rid="vcp70134-bib-0001" ref-type="bibr">1</xref>, <xref rid="vcp70134-bib-0002" ref-type="bibr">2</xref>]. The World Health Organization (WHO) divides acute leukemias in humans into multiple subtypes, allowing for tailored treatment plans and refined prognostication according to the patient's specific diagnosis [<xref rid="vcp70134-bib-0003" ref-type="bibr">3</xref>]. The WHO classification system relies extensively on genetic analysis, unfortunately limiting its current application in veterinary species for which this information is not widely available or obtainable. Therefore, terminology and classification of acute leukemia in dogs is not as detailed as the WHO criteria. Regardless, veterinary pathologists have historically broadly assigned either myeloid (acute myeloid leukemia, AML) or lymphoid (lymphoblastic leukemia or Stage V lymphoma, LL) lineage to leukemia for prognosis and treatment [<xref rid="vcp70134-bib-0004" ref-type="bibr">4</xref>, <xref rid="vcp70134-bib-0005" ref-type="bibr">5</xref>, <xref rid="vcp70134-bib-0006" ref-type="bibr">6</xref>].</p><p>Dogs with AL are typically presented to their primary care veterinarians with nonspecific complaints such as lethargy and inappetence. A subsequent diagnosis of AL is made from a CBC, including blood film examination, when there are identifiable circulating immature cells (blasts) and concurrent cytopenias [<xref rid="vcp70134-bib-0001" ref-type="bibr">1</xref>, <xref rid="vcp70134-bib-0007" ref-type="bibr">7</xref>, <xref rid="vcp70134-bib-0008" ref-type="bibr">8</xref>]. Importantly, AML cannot be reliably differentiated from LL by morphologic criteria in blood films alone, and differentiation between these two entities requires immunophenotyping by flow cytometry [<xref rid="vcp70134-bib-0001" ref-type="bibr">1</xref>, <xref rid="vcp70134-bib-0008" ref-type="bibr">8</xref>, <xref rid="vcp70134-bib-0009" ref-type="bibr">9</xref>]. Veterinary flow cytometry is currently limited to a few diagnostic facilities, and results may only be available after 2–3 business days. Because dogs with AL are usually ill at the time of diagnosis, immediate treatment is often necessary [<xref rid="vcp70134-bib-0004" ref-type="bibr">4</xref>, <xref rid="vcp70134-bib-0010" ref-type="bibr">10</xref>]. Although most studies in dogs with treatment outcomes are limited by low numbers of cases, an informal consensus suggests different chemotherapeutic protocols for AML and LL [<xref rid="vcp70134-bib-0004" ref-type="bibr">4</xref>, <xref rid="vcp70134-bib-0005" ref-type="bibr">5</xref>, <xref rid="vcp70134-bib-0006" ref-type="bibr">6</xref>]. Thus, treatment delays due to the turnaround time associated with flow cytometric analysis are undesirable, and a diagnostic test for differentiation of AML from LL at the time of diagnosis would facilitate appropriate therapy for immediate intervention [<xref rid="vcp70134-bib-0001" ref-type="bibr">1</xref>, <xref rid="vcp70134-bib-0011" ref-type="bibr">11</xref>, <xref rid="vcp70134-bib-0012" ref-type="bibr">12</xref>].</p><p>A CBC is commonly performed during the initial assessment of clinically ill dogs. The ADVIA hematology analyzer (Siemens Healthcare Diagnostics Inc., Tarrytown, NY) uses a combination of forward light scatter and myeloperoxidase (MPX) staining to differentiate white blood cells. MPX is an enzyme present in canine neutrophils, eosinophils, and monocytes with a role in microbial defense [<xref rid="vcp70134-bib-0013" ref-type="bibr">13</xref>]. In the ADVIA analyzer, erythrocytes are lysed by a combination of surfactant and thermal stress, and the remaining intact leukocytes are fixed with formaldehyde. Leukocytes are then stained for MPX activity by a reaction between 4‐chloro‐1‐naphthol, hydrogen peroxide, and cellular peroxidase, which forms a dark precipitate [<xref rid="vcp70134-bib-0014" ref-type="bibr">14</xref>]. Manufacturer‐set software gates are used to classify cells as neutrophils, eosinophils, monocytes, lymphocytes, or large unstained cells (LUC) (Figure <xref rid="vcp70134-fig-0001" ref-type="fig">1a</xref>) [<xref rid="vcp70134-bib-0014" ref-type="bibr">14</xref>]. Cells in the LUC gate exceed the size threshold for normal lymphocytes while having less MPX stain intensity than normal monocytes. Blasts in acute leukemia cells largely fall within the LUC gate, with cells often partially extending into the lymphocyte or monocyte gates or both (Figure <xref rid="vcp70134-fig-0001" ref-type="fig">1b,c</xref>) [<xref rid="vcp70134-bib-0014" ref-type="bibr">14</xref>, <xref rid="vcp70134-bib-0015" ref-type="bibr">15</xref>, <xref rid="vcp70134-bib-0016" ref-type="bibr">16</xref>]. Because MPX activity is typical of myeloid but not lymphoid cells [<xref rid="vcp70134-bib-0017" ref-type="bibr">17</xref>, <xref rid="vcp70134-bib-0018" ref-type="bibr">18</xref>], clinical pathologists have anecdotally assessed the degree to which the LUC population extends toward the monocyte gate as a clue to blast cell lineage, with a lower angle (larger “lean” toward or into the monocyte gate) posited to reflect higher MPX stain intensity. However, to the authors' knowledge, whether ADVIA MPX stain intensity can differentiate myeloid from lymphoid blasts has not been systematically investigated in dogs.</p><fig position="float" fig-type="FIGURE" id="vcp70134-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>(A) ADVIA 2120 myeloperoxidase cytogram from a healthy dog illustrating the distinct cell clusters of leukocytes and minimal events in the large unstained cell (LUC) gate based on light scatter (<italic toggle="yes">y</italic>‐axis) and myeloperoxidase (MPX) staining (<italic toggle="yes">x</italic>‐axis); (B, C) ADVIA 2120 MPX cytograms from dogs with AML (B) and LL (C) based on flow cytometric immunophenotyping. Blasts extend from the pre‐set lymphocyte gate (dark blue) through the LUC gate (light blue) and into the monocyte gate (green). The line of best fit was manually drawn through the LUC events, and the angle between the line of best fit and the <italic toggle="yes">x</italic>‐axis of the cytogram was measured by the angle function in Fiji (red arrow). Created in BioRender. Miller, M. A. (2026) <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://biorender.com/bp8tksk" ext-link-type="uri">https://BioRender.com/bp8tksk</ext-link>.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VCP-55-311-g001.webp"/></fig><p>We hypothesized that a line of best fit drawn within the LUC cluster on the ADVIA MPX cytogram would create a lower angle with the <italic toggle="yes">x</italic>‐axis in AML compared to LL due to the presence of MPX in myeloid and not lymphoid blasts. Lineage differentiation via CBC at the time of diagnosis could expedite administration of appropriate treatment protocols, possibly improving patient outcomes.</p></sec><sec sec-type="materials-and-methods" id="vcp70134-sec-0002"><label>2</label><title>Materials and Methods</title><p>This study constitutes one component of a prospective multi‐institutional study on AL in dogs. Dogs with a diagnosis of AL were enrolled from veterinary teaching hospitals and primary and tertiary care hospitals from August 2021 through July 2024. Client consent for study participation was obtained, and demographic data (age, sex, breed) were collected. The diagnosis of AL was established by a combination of clinical information, CBC results, and finding ≥ 20% blasts on blood film or bone marrow aspirate smears or both after review by a clinical pathologist. Blasts were defined as medium to large round cells with a high nuclear‐to‐cytoplasmic ratio and fine chromatin, with or without visible nucleoli. Promonocytes were included in the blast count for monocytic variants of AML [<xref rid="vcp70134-bib-0003" ref-type="bibr">3</xref>, <xref rid="vcp70134-bib-0019" ref-type="bibr">19</xref>, <xref rid="vcp70134-bib-0020" ref-type="bibr">20</xref>]. Dogs with &lt; 5% blasts in peripheral blood films usually lacked an identifiable LUC population on the MPX cytogram and were therefore excluded from analysis. Blast lineage (AML or LL) was determined by consensus opinion of four clinical pathologists based on flow cytometric and cytochemical staining results (Figure <xref rid="vcp70134-supitem-0001" ref-type="supplementary-material">S1</xref>). Briefly, samples were categorized as AML (flow cytometric analysis positive for myeloid markers or positive for MPX on cytochemical staining of smears, and negative for lymphoid markers on flow cytometry) or LL (positive for lymphoid but negative for myeloid markers on flow cytometry, and negative for MPX on cytochemical staining). Recent publications have used the term LL to encompass dogs with either lymphoblastic leukemia or stage V lymphoma, acknowledging the difficulty in distinguishing between these two entities [<xref rid="vcp70134-bib-0020" ref-type="bibr">20</xref>]. Samples were excluded if they did not meet the diagnostic criteria for either AML or LL, such as those expressing flow cytometric markers of lymphoid and myeloid lineages (acute leukemia of ambiguous lineage, ALAL) or negative for lineage‐differentiating markers (acute leukemia of undetermined lineage, ALUL) (Figure <xref rid="vcp70134-supitem-0001" ref-type="supplementary-material">S1</xref>).</p><p>Flow cytometric analysis was performed on venous blood, bone marrow, or lymph node samples using institution‐specific flow cytometric panels (Table <xref rid="vcp70134-tbl-0001" ref-type="table">1</xref>). Analysis was focused on the suspected neoplastic population based on forward and side scatter characteristics. Cytochemical staining for MPX was performed on unstained blood films or bone marrow smears at a single institution using an established protocol as previously described [<xref rid="vcp70134-bib-0021" ref-type="bibr">21</xref>]. The percentage of MPX‐positive blasts was enumerated only in specimens with positively stained neutrophils (internal positive control). Those cases with MPX‐negative neutrophils were considered inconclusive. Neutrophils in blood films from a dog without hematopoietic neoplasia served as a method positive control. One board‐certified clinical pathologist (TS) with experience evaluating cytochemical staining for research and clinical purposes classified 100 blasts as MPX‐positive or negative. Samples were considered to have MPX activity if ≥ 3% of blasts contained red cytoplasmic granules, corresponding to MPX activity, in accordance with WHO guidelines [<xref rid="vcp70134-bib-0003" ref-type="bibr">3</xref>].</p><table-wrap position="float" id="vcp70134-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Flow cytometric panels used to immunophenotype samples from dogs with acute leukemia.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="2" valign="bottom" colspan="1">Marker</th><th align="center" rowspan="2" valign="bottom" colspan="1">Clone</th><th align="center" colspan="4" valign="bottom" rowspan="1">Institution</th><th align="center" rowspan="2" valign="bottom" colspan="1">Labeled cells</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">1</th><th align="center" valign="bottom" rowspan="1" colspan="1">2</th><th align="center" valign="bottom" rowspan="1" colspan="1">3</th><th align="center" valign="bottom" rowspan="1" colspan="1">4</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">CD45</td><td align="center" valign="top" rowspan="1" colspan="1">YKIX716.13</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">All leukocytes</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CD3</td><td align="center" valign="top" rowspan="1" colspan="1">CA17.2A12</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">T cells</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CD5</td><td align="center" valign="top" rowspan="1" colspan="1">YKIX322.2</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">T cells</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CD4</td><td align="center" valign="top" rowspan="1" colspan="1">YKIX302.9</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">T cells, neutrophils</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CD8</td><td align="center" valign="top" rowspan="1" colspan="1">YCATE55.9</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">T cells</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CD21</td><td align="center" valign="top" rowspan="1" colspan="1">B‐Ly4</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">B cells</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CD21</td><td align="center" valign="top" rowspan="1" colspan="1">CA2.1D6</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">B cells</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CD22</td><td align="center" valign="top" rowspan="1" colspan="1">RFB4</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">B cells</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CD14</td><td align="center" valign="top" rowspan="1" colspan="1">Tük4</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">Monocytes</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CD11b</td><td align="center" valign="top" rowspan="1" colspan="1">M1/70</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">Neutrophils, monocytes</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CD11c</td><td align="center" valign="top" rowspan="1" colspan="1">N418</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Neutrophils, monocytes</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CD18</td><td align="center" valign="top" rowspan="1" colspan="1">YFC118.3</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Neutrophils, monocytes</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">MHCII</td><td align="center" valign="top" rowspan="1" colspan="1">YKIX334.2</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">Lymphocytes, monocytes</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CD34</td><td align="center" valign="top" rowspan="1" colspan="1">1H6</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1">Hematopoietic precursor cells</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CD61</td><td align="center" valign="top" rowspan="1" colspan="1">SZ21</td><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Platelets</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CD61</td><td align="center" valign="top" rowspan="1" colspan="1">VI‐PL2</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">X</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Platelets</td></tr></tbody></table><table-wrap-foot id="vcp70134-ntgp-0001"><fn id="vcp70134-note-0001"><p>
+<italic toggle="yes">Note:</italic> Flow cytometers used in the study: Accuri C6, Novocyte Advanteon, Novocyte Quanteon, Attune NxT.</p></fn></table-wrap-foot></table-wrap><p>Complete blood counts were performed on either an ADVIA 2120i or an ADVIA 120. ADVIA MPX cytograms (Figure <xref rid="vcp70134-fig-0001" ref-type="fig">1</xref>, Figure <xref rid="vcp70134-supitem-0001" ref-type="supplementary-material">S2</xref>) were digitized and imported into image analysis software (Fiji distribution of ImageJ version 1.54f, National Institutes of Health, USA) [<xref rid="vcp70134-bib-0022" ref-type="bibr">22</xref>]. A line of best fit that approximately bisected the LUC population along the <italic toggle="yes">y</italic>‐axis was manually estimated in Fiji using the angle tool (Figure <xref rid="vcp70134-fig-0001" ref-type="fig">1b,c</xref>) by an observer blinded to the category of AL. The angle between the line of best fit and the <italic toggle="yes">x</italic>‐axis of the cytogram was recorded. The entire dataset was analyzed in triplicate. The mean angle and standard deviation of triplicate results were calculated for each case. The observer was then unblinded, and samples were grouped by diagnosis for statistical analysis. Normality of distribution of datasets was determined by Shapiro–Wilk test. Groups were compared by a Welch's <italic toggle="yes">t</italic>‐test for normally distributed data and a Mann–Whitney <italic toggle="yes">U</italic> test for non‐Gaussian data (GraphPad Prism 10). Association between the mean LUC angle of AML cases and the MPX cytochemical staining results (% positive cells) was determined by Spearman Rank Correlation.</p></sec><sec sec-type="results" id="vcp70134-sec-0003"><label>3</label><title>Results</title><p>A total of 112 dogs were enrolled in the study. A subset of dogs was selected based on availability of ADVIA MPX cytograms from an ADVIA 2120i (<italic toggle="yes">n</italic> = 63) or ADVIA 120 (<italic toggle="yes">n</italic> = 4). Cases without ADVIA MPX cytograms included referral cases with CBCs performed on in‐clinic analyzers or at other diagnostic laboratories (<italic toggle="yes">n</italic> = 45). Flow cytometric analysis was performed on venous blood (<italic toggle="yes">n</italic> = 53), bone marrow (<italic toggle="yes">n</italic> = 10), or lymph node (<italic toggle="yes">n</italic> = 4) samples. Fifteen dogs were classified as having ALUL (<italic toggle="yes">n</italic> = 10) or ALAL (<italic toggle="yes">n</italic> = 5) and excluded from further analysis. Eight dogs with fewer than 5% blasts in peripheral blood were excluded. The final study population consisted of 44 samples classified as AML (<italic toggle="yes">n</italic> = 30) or LL (<italic toggle="yes">n</italic> = 14). Twenty‐two breeds were represented (Table <xref rid="vcp70134-tbl-0002" ref-type="table">2</xref>). Seventeen dogs were female (16 spayed; 1 intact) and 27 were male (18 castrated; 9 intact). The median age was 5.5 years (range 0.8–13.0 years). Median results for selected hematology analytes were not significantly different comparing AML to LL, with the exception of the absolute concentration of blasts, which was lower in dogs with AML (<italic toggle="yes">p</italic> = 0.03, Table <xref rid="vcp70134-tbl-0003" ref-type="table">3</xref>). Additional demographic and laboratory data (hemogram, flow cytometric and cytochemical staining results) for this cohort of dogs are available as supplemental data (Tables <xref rid="vcp70134-supitem-0002" ref-type="supplementary-material">S1</xref> and <xref rid="vcp70134-supitem-0002" ref-type="supplementary-material">S2</xref>).</p><table-wrap position="float" id="vcp70134-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Breed of dogs with acute leukemia.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Number</th><th align="center" valign="bottom" rowspan="1" colspan="1">Breed</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">12</td><td align="center" valign="top" rowspan="1" colspan="1">Golden Retriever</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">6</td><td align="center" valign="top" rowspan="1" colspan="1">Mixed breed (&lt; 10 kg [<italic toggle="yes">n</italic> = 1], 10‐20 kg [<italic toggle="yes">n</italic> = 1], ≥ 21 kg [<italic toggle="yes">n</italic> = 4])</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">3</td><td align="center" valign="top" rowspan="1" colspan="1">Goldendoodle, Labrador Retriever</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">German Shepherd Dog, Rhodesian Ridgeback</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">Alaskan Malamute, Australian Shepherd mix, Bernese Mountain Dog mix, Boxer, Catahoula Leopard Dog, Cockapoo, Corgi, Doberman, French Bulldog, German Shorthair Pointer, Giant Schnauzer, Great Pyrenees, Poodle mix, Shepherd mix, Swiss Mountain Dog, Yorkshire Terrier</td></tr></tbody></table></table-wrap><table-wrap position="float" id="vcp70134-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Summary statistics of selected hematologic analytes for dogs with AML and LL.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="2" valign="bottom" colspan="1"/><th align="center" colspan="2" valign="bottom" rowspan="1">AML</th><th align="center" colspan="2" valign="bottom" rowspan="1">LL</th><th align="center" rowspan="2" valign="bottom" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">Median</th><th align="center" valign="bottom" rowspan="1" colspan="1">Range</th><th align="center" valign="bottom" rowspan="1" colspan="1">Median</th><th align="center" valign="bottom" rowspan="1" colspan="1">Range</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">HCT (L/L)</td><td align="center" valign="top" rowspan="1" colspan="1">0.30</td><td align="center" valign="top" rowspan="1" colspan="1">0.08–0.45</td><td align="center" valign="top" rowspan="1" colspan="1">0.33</td><td align="center" valign="top" rowspan="1" colspan="1">0.12–0.55</td><td align="center" valign="top" rowspan="1" colspan="1">0.13</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Reticulocyte (×10<sup>9</sup>/L)</td><td align="center" valign="top" rowspan="1" colspan="1">34.5 (<italic toggle="yes">n</italic> = 18)</td><td align="center" valign="top" rowspan="1" colspan="1">9.0–134.0</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>38.5</p>
+<p>(<italic toggle="yes">n</italic> = 8)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">8.0–89.0</td><td align="center" valign="top" rowspan="1" colspan="1">0.63</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">WBC (×10<sup>9</sup>/L)</td><td align="center" valign="top" rowspan="1" colspan="1">54.2</td><td align="center" valign="top" rowspan="1" colspan="1">2.7–356.4</td><td align="center" valign="top" rowspan="1" colspan="1">85.3</td><td align="center" valign="top" rowspan="1" colspan="1">8.5–540.5</td><td align="center" valign="top" rowspan="1" colspan="1">0.18</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Neutrophil (×10<sup>9</sup>/L)</td><td align="center" valign="top" rowspan="1" colspan="1">2.2</td><td align="center" valign="top" rowspan="1" colspan="1">0.0–79.0</td><td align="center" valign="top" rowspan="1" colspan="1">11.1</td><td align="center" valign="top" rowspan="1" colspan="1">0.0–29.9</td><td align="center" valign="top" rowspan="1" colspan="1">0.59</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Band neutrophil (×10<sup>9</sup>/L)</td><td align="center" valign="top" rowspan="1" colspan="1">0.9 (<italic toggle="yes">n</italic> = 29)</td><td align="center" valign="top" rowspan="1" colspan="1">0.0–6.4</td><td align="center" valign="top" rowspan="1" colspan="1">0.5</td><td align="center" valign="top" rowspan="1" colspan="1">0.0–23.3</td><td align="center" valign="top" rowspan="1" colspan="1">0.67</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Lymphocyte (×10<sup>9</sup>/L)</td><td align="center" valign="top" rowspan="1" colspan="1">1.3</td><td align="center" valign="top" rowspan="1" colspan="1">0.0–6.4</td><td align="center" valign="top" rowspan="1" colspan="1">0.5</td><td align="center" valign="top" rowspan="1" colspan="1">0.0–23.3</td><td align="center" valign="top" rowspan="1" colspan="1">0.67</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Monocyte (×10<sup>9</sup>/L)</td><td align="center" valign="top" rowspan="1" colspan="1">9.8</td><td align="center" valign="top" rowspan="1" colspan="1">0.0–125.7</td><td align="center" valign="top" rowspan="1" colspan="1">2.9</td><td align="center" valign="top" rowspan="1" colspan="1">0.0–53.2</td><td align="center" valign="top" rowspan="1" colspan="1">0.21</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Platelet (×10<sup>9</sup>/L)</td><td align="center" valign="top" rowspan="1" colspan="1">81.5</td><td align="center" valign="top" rowspan="1" colspan="1">21.0–443.0</td><td align="center" valign="top" rowspan="1" colspan="1">57.5</td><td align="center" valign="top" rowspan="1" colspan="1">24.0–267.0</td><td align="center" valign="top" rowspan="1" colspan="1">0.30</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Blast (×10<sup>9</sup>/L)</td><td align="center" valign="top" rowspan="1" colspan="1">15.6</td><td align="center" valign="top" rowspan="1" colspan="1">1.8–288.6</td><td align="center" valign="top" rowspan="1" colspan="1">54.5</td><td align="center" valign="top" rowspan="1" colspan="1">5.9–540.5</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.03</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Blast (%)</td><td align="center" valign="top" rowspan="1" colspan="1">39.5</td><td align="center" valign="top" rowspan="1" colspan="1">8–98</td><td align="center" valign="top" rowspan="1" colspan="1">70.0</td><td align="center" valign="top" rowspan="1" colspan="1">15–100</td><td align="center" valign="top" rowspan="1" colspan="1">0.19</td></tr></tbody></table><table-wrap-foot id="vcp70134-ntgp-0002"><fn id="vcp70134-note-0002"><p>
+<italic toggle="yes">Note:</italic> Measurands had a non‐Gaussian distribution with the exception of hematocrit, but all data are presented as median and range and are compared by Mann–Whitney <italic toggle="yes">U</italic> test for consistency. Sample numbers are AML (<italic toggle="yes">n</italic> = 30) and LL (<italic toggle="yes">n</italic> = 14) except where indicated. The bold value indicates the statistical significance of <italic toggle="yes">p</italic> value (<italic toggle="yes">p</italic> &lt; 0.05).</p></fn><fn id="vcp70134-note-0003"><p>Abbreviations: HCT, hematocrit; WBC, white blood cell count.</p></fn></table-wrap-foot></table-wrap><p>Measurement of the LUC angle had an intra‐observer standard deviation of ≤ 1° for each case. The mean LUC angle in cases of AML (mean 78.9°, 95% CI 78.4°–79.3°) and LL (mean 78.9°, 95% CI 78.3°–79.5°) was not significantly different (<italic toggle="yes">p</italic> = 0.9, Figure <xref rid="vcp70134-fig-0002" ref-type="fig">2</xref>). MPX cytochemical staining was inconclusive in two dogs with AML. For the remaining 28 cases of AML, MPX cytochemical staining was positive in 8 (29%) cases with the proportion of positive blasts ranging from 3% to 54% (Table <xref rid="vcp70134-supitem-0002" ref-type="supplementary-material">S2</xref>). There was no significant correlation between LUC angle and percentage of positive cells by MPX cytochemical staining (<italic toggle="yes">p</italic> &gt; 0.9, Figure <xref rid="vcp70134-fig-0003" ref-type="fig">3a</xref>). When only the eight cases positive for MPX activity were assessed, a fair, but not statistically significant, positive correlation with LUC angle was noted (<italic toggle="yes">p</italic> = 0.5, Figure <xref rid="vcp70134-fig-0003" ref-type="fig">3b</xref>).</p><fig position="float" fig-type="FIGURE" id="vcp70134-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Dot plots of ADVIA LUC angle measurements on the myeloperoxidase cytogram for individual cases of AML (<italic toggle="yes">n</italic> = 30) and LL (<italic toggle="yes">n</italic> = 14). Bars = mean with 95% confidence limits.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VCP-55-311-g002.webp"/></fig><fig position="float" fig-type="FIGURE" id="vcp70134-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Spearman Rank correlation between MPX cytochemical staining (<italic toggle="yes">y</italic>‐axis) and ADVIA LUC angle measurements on the myeloperoxidase cytogram (<italic toggle="yes">x</italic>‐axis) for (A) all cases of AML (<italic toggle="yes">n</italic> = 30) and (B) MPX‐positive AML cases as determined by cytochemical staining (<italic toggle="yes">n</italic> = 8). Regression lines are the best‐fit values of the slope and intercept, and dotted curved lines represent the 95% confidence intervals.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VCP-55-311-g003.webp"/></fig></sec><sec sec-type="discussion" id="vcp70134-sec-0004"><label>4</label><title>Discussion</title><p>Acute myeloid leukemia could not be differentiated from LL by comparing LUC angles on the ADVIA MPX cytograms in this study. This is in contrast to a scheme developed to categorize human leukemias using distinct patterns observed on peroxidase and basophil cytograms (peroxidase activity and nuclear density analysis, “PANDA”) [<xref rid="vcp70134-bib-0023" ref-type="bibr">23</xref>, <xref rid="vcp70134-bib-0024" ref-type="bibr">24</xref>]. The ‘PANDA’ scheme has since been successfully applied to ADVIA peroxidase cytograms of bone marrow aspirates from dogs with acute leukemia [<xref rid="vcp70134-bib-0025" ref-type="bibr">25</xref>]. However, these distinct patterns were not apparent on the canine MPX cytograms for this study, as evidenced by the lack of LUC angle.</p><p>The WHO guidelines consider detection of MPX activity by cytochemistry, flow cytometry, or histochemistry as diagnostic for a myeloid lineage component in humans with AL [<xref rid="vcp70134-bib-0003" ref-type="bibr">3</xref>, <xref rid="vcp70134-bib-0020" ref-type="bibr">20</xref>]. However, detection of MPX activity is not required for a diagnosis of AML in humans, provided other defined criteria are met (e.g., specific genetic mutations, immunophenotype) [<xref rid="vcp70134-bib-0003" ref-type="bibr">3</xref>]. Most cases in this study that were ultimately diagnosed as AML by detection of myeloid antigens on flow cytometric analysis did not have detectable MPX activity in blasts on cytochemical staining. As such, cytochemical staining‐based MPX activity does not appear to be a sensitive indicator of myeloid lineage in dogs with AL. The somewhat subjective nature of cytochemical stain interpretation may contribute to limited utility. Two cases were determined to have inconclusive MPX cytochemical staining, highlighting the necessity of internal positive controls for accurate interpretation of cytochemical stains. Storage time‐related decreases in cytochemical stain‐based MPX reactivity may also occur [<xref rid="vcp70134-bib-0018" ref-type="bibr">18</xref>]. However, positive blast cells were only enumerated after verification of positive internal control neutrophils, reducing the impact of variable storage time on cytochemical staining interpretation in this study.</p><p>Cytochemical staining for MPX activity also did not correlate with ADVIA MPX LUC angles. The lack of correlation between LUC angle and the percentage of MPX‐positive cells on cytochemical staining may be attributable to inherent differences in these tests, including variation in sensitivity to staining intensity by optical density versus light microscopy, staining techniques (e.g., substrate used for detection of activity), and the number of evaluated cells (higher with the ADVIA). Complete blood count analysis was performed within 24 h of sample collection for most samples (Table <xref rid="vcp70134-supitem-0002" ref-type="supplementary-material">S1</xref>), and sample storage time appears to have minimal effect on the ADVIA MPX cytogram results and is unlikely to have contributed to the lack of correlation between MPX detection methods [<xref rid="vcp70134-bib-0026" ref-type="bibr">26</xref>]. Flow cytometric detection of MPX based on anti‐MPX antibodies may be more sensitive than cytochemical methods; however, consensus cutoffs for percent‐positive cells by flow cytometry have not yet been solidified in humans. In addition, only one study has used flow cytometric antibody‐based testing for MPX in seven dogs with AML and found four positive reactions. The lack of routine use of flow cytometric‐based detection of MPX on immunophenotyping panels is likely due to the additional requirement for cell permeabilization [<xref rid="vcp70134-bib-0017" ref-type="bibr">17</xref>].</p><p>The future diagnosis and treatment of acute leukemia in dogs may be improved by the application of the latest diagnostic tools in human medicine. Artificial intelligence models show promise in human medicine for diagnosing and subtyping acute leukemia by analysis of flow cytometric data or images of immature hemic cells in peripheral blood or bone marrow [<xref rid="vcp70134-bib-0027" ref-type="bibr">27</xref>, <xref rid="vcp70134-bib-0028" ref-type="bibr">28</xref>, <xref rid="vcp70134-bib-0029" ref-type="bibr">29</xref>]. To the authors' knowledge, artificial intelligence has not yet been widely explored for this application in dogs. As molecular diagnostic testing becomes more widely accessible and cost‐effective in veterinary medicine, genomics‐based techniques are being investigated as stand‐alone diagnostics or to complement current methodology, paralleling WHO guidelines for diagnosis of human hematopoietic malignancies [<xref rid="vcp70134-bib-0003" ref-type="bibr">3</xref>, <xref rid="vcp70134-bib-0030" ref-type="bibr">30</xref>, <xref rid="vcp70134-bib-0031" ref-type="bibr">31</xref>, <xref rid="vcp70134-bib-0032" ref-type="bibr">32</xref>, <xref rid="vcp70134-bib-0033" ref-type="bibr">33</xref>]. For example, in 2022 Harris et al. used differential gene expression to propose a diagnostic algorithm for subclassifying canine ALs by flow cytometry [<xref rid="vcp70134-bib-0030" ref-type="bibr">30</xref>]. For now, advanced molecular diagnostics are largely limited to research settings.</p><p>Study limitations include the small sample size, use of a single observer to estimate lines of best fit, and evaluation of a single type of hematology analyzer. Availability of ADVIA cytograms was an inclusion criterion for this study, which limited case recruitment from a larger sample of dogs with AL. Considering the significant overlap in angle measurement for AML and LL, the risk for a Type II error is considered low. Differences in absolute blast number and quality of scanned cytograms could influence lines of best fit, although intra‐observer variability was low in this study regardless of these factors. Evaluation of inter‐observer variability in LUC angle measurement was deemed unnecessary due to the lack of appreciable data trends and low intra‐observer variability. Finally, there is reportedly good correlation between the ADVIA 2120 and the ADVIA 120 white blood cell differential, although the authors suggested that the ADVIA 2120 may be more sensitive for blast enumeration in human patients [<xref rid="vcp70134-bib-0034" ref-type="bibr">34</xref>]. Any potential difference arising through the use of two ADVIA analyzers in this study was likely minimized by exclusion of cases without a visible LUC cloud. In addition, only 6% (4/67) cases were run on the ADVIA 120. ADVIA cytograms were used due to the historical popularity of this analyzer and straightforward leukocyte differentiation methodology by forward scatter and MPX stain intensity. However, as alternative hematology analyzers increase market share in veterinary laboratories, other parameters, such as the white blood cell differential (WDF) channel on the Sysmex XN‐1000V, could be evaluated for ability to differentiate subtypes of leukemic cells [<xref rid="vcp70134-bib-0035" ref-type="bibr">35</xref>]. In conclusion, MPX detection by both the ADVIA (2120i or 120) and cytochemical staining was an insensitive indicator of canine AML in our study population and AML could not be differentiated from LL by measuring LUC angle on the ADVIA MPX cytogram. Thus, immunophenotyping by flow cytometry remains the diagnostic test of choice for differentiating AML from LL in dogs.</p></sec><sec id="vcp70134-sec-0006"><title>Funding</title><p>This work was supported by the American Kennel Club Canine Health Foundation (Grant 02987) and Cornell Riney Canine Health Center.</p></sec><sec sec-type="COI-statement" id="vcp70134-sec-0007"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="vcp70134-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Figure S1:</bold> Diagnostic decision tree for canine AL blast lineage assessment using flow cytometric and cytochemical staining results. *CD4 was considered indicative of myeloid lineage if cells were negative for both CD3 and CD5. Created in BioRender. Miller, M. A. (2026) <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://biorender.com/tohjdum" ext-link-type="uri">https://BioRender.com/tohjdum</ext-link>.</p><p>
+<bold>Figure S2:</bold> ADVIA 2120 myeloperoxidase cytograms from 44 dogs with AL. Dog number and final diagnosis of either AML (<italic toggle="yes">n</italic> = 30) or LL (<italic toggle="yes">n</italic> = 14) is noted below each cytogram.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VCP-55-311-s002.pdf" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="vcp70134-supitem-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S1:</bold> Signalment and selected hematologic results for 44 dogs with a diagnosis of either acute myeloid leukemia or lymphoblastic leukemia/lymphoma and an available ADVIA 2120 myeloperoxidase cytogram. Bolded values indicate abnormal results. Reference intervals from a single participating institution (institution 1) were used to define abnormal results and were established using American Society of Veterinary Clinical Pathology guidelines (Friedrichs et al. 2012, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.1111/vcp.12006" ext-link-type="uri">10.1111/vcp.12006</ext-link>). Differential cell counts were done manually on 100 cells by one author (TS).</p><p>
+<bold>Table S2:</bold> Flow cytometric and MPX cytochemical staining results of 44 dogs with acute myeloid leukemia or lymphoblastic leukemia/lymphoma and an available ADVIA 2120 myeloperoxidase cytogram. Bolded values represent positive results; on flow cytometric analysis, the cut‐off was ≥ 20% positive cells in the tumor gate on blood and bone marrow (excluding CD34), ≥ 5% CD34‐positive cells in blood, bone marrow or lymph node, and ≥ 5% positive reactions for myeloid‐associated antigens in lymph nodes. A lowercase “w” after the numerical result indicates a weak positive reaction. For myeloperoxidase (MPX) cytochemical staining, the cut‐off was ≥ 3% positive blasts.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VCP-55-311-s001.xlsx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="vcp70134-sec-0005"><title>Acknowledgments</title><p>We thank the owners and attending veterinarians of dogs with AL for their generous participation.</p></ack><sec sec-type="data-availability" id="vcp70134-sec-0009"><title>Data Availability Statement</title><p>The data that supports the findings of this study are available in the <xref rid="vcp70134-supitem-0001" ref-type="supplementary-material">Supporting Information</xref> of this article.</p></sec><ref-list content-type="cited-references" id="vcp70134-bibl-0001"><title>References</title><ref id="vcp70134-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vcp70134-cit-0001">
+<string-name name-style="western">
+<given-names>L. L.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. R.</given-names>
+<surname>Hume</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Stokol</surname>
+</string-name>, “<article-title>A Retrospective Review of Acute Myeloid Leukaemia in 35 Dogs Diagnosed by a Combination of Morphologic Findings, Flow Cytometric Immunophenotyping and Cytochemical Staining Results (2007–2015)</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>16</volume>, no. <issue>2</issue> (<year>2018</year>): <fpage>268</fpage>–<lpage>275</lpage>, <pub-id pub-id-type="doi">10.1111/vco.12377</pub-id>.<pub-id pub-id-type="pmid">29239119</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vcp70134-cit-0002">
+<string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Meredith</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Beeler‐Marfisi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Berke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Mutsaers</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Bienzle</surname>
+</string-name>, “<article-title>Standardized Bone Marrow Assessment, Risk Variables, and Survival in Dogs With Myelodysplastic Syndrome and Acute Myeloid Leukemia</article-title>,” <source>Veterinary Pathology</source>
+<volume>62</volume>, no. <issue>1</issue> (<year>2025</year>): <fpage>64</fpage>–<lpage>73</lpage>, <pub-id pub-id-type="doi">10.1177/03009858241277982</pub-id>.<pub-id pub-id-type="pmcid">PMC11697499</pub-id><pub-id pub-id-type="pmid">39291964</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0003"><label>3</label><mixed-citation publication-type="book" id="vcp70134-cit-0003">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Khoury</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Solary</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Abla</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Akkari</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Alaggio</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Apperley</surname>
+</string-name>, <source>WHO Classification of Tumours: Haematolymphoid Tumours, Part A</source> (<publisher-name>IARC Press</publisher-name>, <year>2024</year>).</mixed-citation></ref><ref id="vcp70134-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vcp70134-cit-0004">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Dobson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Villiers</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Morris</surname>
+</string-name>, “<article-title>Diagnosis and Management of Leukaemia in Dogs and Cats</article-title>,” <source>In Practice</source>
+<volume>28</volume>, no. <issue>1</issue> (<year>2006</year>): <fpage>22</fpage>–<lpage>31</lpage>, <pub-id pub-id-type="doi">10.1136/inpract.28.1.22</pub-id>.</mixed-citation></ref><ref id="vcp70134-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vcp70134-cit-0005">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Matsuyama</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Beeler‐Marfisi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. D.</given-names>
+<surname>Wood</surname>
+</string-name>, et al., “<article-title>Treatment of Myeloid Neoplasia With Doxorubicin and Cytarabine in 11 Dogs</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>21</volume>, no. <issue>1</issue> (<year>2023</year>): <fpage>54</fpage>–<lpage>61</lpage>, <pub-id pub-id-type="doi">10.1111/vco.12860</pub-id>.<pub-id pub-id-type="pmid">36153810</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vcp70134-cit-0006">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Willmann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Müllauer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Schwendenwein</surname>
+</string-name>, et al., “<article-title>Chemotherapy in Canine Acute Megakaryoblastic Leukemia: A Case Report and Review of the Literature</article-title>,” <source>In Vivo</source>
+<volume>23</volume>, no. <issue>6</issue> (<year>2009</year>): <fpage>911</fpage>–<lpage>918</lpage>.<pub-id pub-id-type="pmid">20023232</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vcp70134-cit-0007">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Stokol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Nickerson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Shuman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Belcher</surname>
+</string-name>, “<article-title>Dogs With Acute Myeloid Leukemia Have Clonal Rearrangements in T and B Cell Receptors</article-title>,” <source>Frontiers in Veterinary Science</source>
+<volume>4</volume> (<year>2017</year>), <pub-id pub-id-type="doi">10.3389/fvets.2017.00076</pub-id>.<pub-id pub-id-type="pmcid">PMC5449502</pub-id><pub-id pub-id-type="pmid">28620611</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vcp70134-cit-0008">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Adam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Villiers</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Watson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Coyne</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Blackwood</surname>
+</string-name>, “<article-title>Clinical Pathological and Epidemiological Assessment of Morphologically and Immunologically Confirmed Canine Leukaemia</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>7</volume>, no. <issue>3</issue> (<year>2009</year>): <fpage>181</fpage>–<lpage>195</lpage>, <pub-id pub-id-type="doi">10.1111/j.1476-5829.2009.00189.x</pub-id>.<pub-id pub-id-type="pmid">19691647</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vcp70134-cit-0009">
+<string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Avery</surname>
+</string-name>, “<article-title>The Genetic and Molecular Basis for Canine Models of Human Leukemia and Lymphoma</article-title>,” <source>Frontiers in Oncology</source>
+<volume>10</volume> (<year>2020</year>): <elocation-id>23</elocation-id>, <pub-id pub-id-type="doi">10.3389/fonc.2020.00023</pub-id>.<pub-id pub-id-type="pmcid">PMC6992561</pub-id><pub-id pub-id-type="pmid">32038991</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vcp70134-cit-0010">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Novacco</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Comazzi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Marconato</surname>
+</string-name>, et al., “<article-title>Prognostic Factors in Canine Acute Leukaemias: A Retrospective Study</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>14</volume>, no. <issue>4</issue> (<year>2016</year>): <fpage>409</fpage>–<lpage>416</lpage>, <pub-id pub-id-type="doi">10.1111/vco.12136</pub-id>.<pub-id pub-id-type="pmid">25623886</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vcp70134-cit-0011">
+<string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Bennett</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. E.</given-names>
+<surname>Williams</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Ferguson</surname>
+</string-name>, et al., “<article-title>Canine Acute Leukaemia: 50 Cases (1989–2014)</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>15</volume>, no. <issue>3</issue> (<year>2017</year>): <fpage>1101</fpage>–<lpage>1114</lpage>, <pub-id pub-id-type="doi">10.1111/vco.12251</pub-id>.<pub-id pub-id-type="pmcid">PMC5233675</pub-id><pub-id pub-id-type="pmid">27402031</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vcp70134-cit-0012">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Stokol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. I.</given-names>
+<surname>Thomas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hoffman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zhao</surname>
+</string-name>, “<article-title>Flow Cytometric‐Based Detection of CD80 Is a Useful Diagnostic Marker of Acute Myeloid Leukemia in Dogs</article-title>,” <source>Frontiers in Veterinary Science</source>
+<volume>11</volume> (<year>2024</year>): <elocation-id>1405297</elocation-id>, <pub-id pub-id-type="doi">10.3389/fvets.2024.1405297</pub-id>.<pub-id pub-id-type="pmcid">PMC11366633</pub-id><pub-id pub-id-type="pmid">39224452</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vcp70134-cit-0013">
+<string-name name-style="western">
+<given-names>A. G.</given-names>
+<surname>Siraki</surname>
+</string-name>, “<article-title>The Many Roles of Myeloperoxidase: From Inflammation and Immunity to Biomarkers, Drug Metabolism and Drug Discovery</article-title>,” <source>Redox Biology</source>
+<volume>46</volume> (<year>2021</year>): <elocation-id>102109</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.redox.2021.102109</pub-id>.<pub-id pub-id-type="pmcid">PMC8403760</pub-id><pub-id pub-id-type="pmid">34455146</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0014"><label>14</label><mixed-citation publication-type="book" id="vcp70134-cit-0014">
+<collab collab-type="authors">Siemens Healthcare Diagnostics</collab>
+, <source>ADVIA 2120 Hematology Systems Operator's Guide</source>. 10708774 Rev. 03, 2019‐03 (<publisher-name>Siemens Healthineers</publisher-name>, <year>2019</year>).</mixed-citation></ref><ref id="vcp70134-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vcp70134-cit-0015">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Harris</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Kunicka</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kratz</surname>
+</string-name>, “<article-title>The ADVIA 2120 Hematology System: Flow Cytometry‐Based Analysis of Blood and Body Fluids in the Routine Hematology Laboratory</article-title>,” <source>Laboratory Hematology</source>
+<volume>11</volume>, no. <issue>1</issue> (<year>2005</year>): <fpage>47</fpage>–<lpage>61</lpage>, <pub-id pub-id-type="doi">10.1532/LH96.04075</pub-id>.<pub-id pub-id-type="pmid">15790553</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vcp70134-cit-0016">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Jerez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Sanchez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Flores</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Guajardo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Briones</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Selman</surname>
+</string-name>, “<article-title>Early Detection and Diagnostic Approach Through Automated Hematological Analysis for Plasma Cell Leukemia</article-title>,” <source>Journal of Medical Cases</source>
+<volume>15</volume>, no. <issue>1</issue> (<year>2024</year>): <fpage>31</fpage>–<lpage>36</lpage>, <pub-id pub-id-type="doi">10.14740/jmc4188</pub-id>.<pub-id pub-id-type="pmcid">PMC10846498</pub-id><pub-id pub-id-type="pmid">38328809</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vcp70134-cit-0017">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Villiers</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Baines</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Law</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Mallows</surname>
+</string-name>, “<article-title>Identification of Acute Myeloid Leukemia in Dogs Using Flow Cytometry With Myeloperoxidase, MAC387, and a Canine Neutrophil‐Specific Antibody</article-title>,” <source>Veterinary Clinical Pathology</source>
+<volume>35</volume>, no. <issue>1</issue> (<year>2006</year>): <fpage>55</fpage>–<lpage>71</lpage>, <pub-id pub-id-type="doi">10.1111/j.1939-165x.2006.tb00089.x</pub-id>.<pub-id pub-id-type="pmid">16511792</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0018"><label>18</label><mixed-citation publication-type="book" id="vcp70134-cit-0018">
+<string-name name-style="western">
+<given-names>M. B.</given-names>
+<surname>Brooks</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. E.</given-names>
+<surname>Harr</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Seelig</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. J.</given-names>
+<surname>Wardrop</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Weiss</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>O. W.</given-names>
+<surname>Schalm</surname>
+</string-name>, <source>Schalm's Veterinary Hematology</source>, <edition designator="7">7th ed.</edition> (<publisher-name>Wiley Blackwell</publisher-name>, <year>2022</year>).</mixed-citation></ref><ref id="vcp70134-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vcp70134-cit-0019">
+<string-name name-style="western">
+<given-names>D. A.</given-names>
+<surname>Arber</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Orazi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hasserjian</surname>
+</string-name>, et al., “<article-title>The 2016 Revision to the World Health Organization Classification of Myeloid Neoplasms and Acute Leukemia</article-title>,” <source>Blood</source>
+<volume>127</volume>, no. <issue>20</issue> (<year>2016</year>): <fpage>2391</fpage>–<lpage>2405</lpage>, <pub-id pub-id-type="doi">10.1182/blood-2016-03-643544</pub-id>.<pub-id pub-id-type="pmid">27069254</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vcp70134-cit-0020">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Stokol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Kosko</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Bienzle</surname>
+</string-name>, et al., “<article-title>Comparison of Three Procedures for Cytochemical Detection of Leukocyte Alkaline Phosphatase Activity in Dogs With Leukemia</article-title>,” <source>Veterinary Clinical Pathology</source>
+<volume>55</volume> (<year>2026</year>): <fpage>81</fpage>–<lpage>89</lpage>, <pub-id pub-id-type="doi">10.1111/vcp.70090</pub-id>.<pub-id pub-id-type="pmid">41546140</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vcp70134-cit-0021">
+<string-name name-style="western">
+<given-names>L. A.</given-names>
+<surname>Cagle</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. I.</given-names>
+<surname>Stacy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. W.</given-names>
+<surname>Harvey</surname>
+</string-name>, et al., “<article-title>Cytochemical Staining of Leukocytes and Platelets in the Florida Manatee (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Trichechus manatus latirostris</italic>
+</styled-content>): Identification of a Bilobed Monocyte Similar to Other Members of the Paenungulata</article-title>,” <source>Frontiers in Veterinary Science</source>
+<volume>10</volume> (<year>2023</year>): <elocation-id>1149000</elocation-id>, <pub-id pub-id-type="doi">10.3389/fvets.2023.1149000</pub-id>.<pub-id pub-id-type="pmcid">PMC10326046</pub-id><pub-id pub-id-type="pmid">37426076</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vcp70134-cit-0022">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Schindelin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Arganda‐Carreras</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Frise</surname>
+</string-name>, et al., “<article-title>Fiji: An Open‐Source Platform for Biological‐Image Analysis</article-title>,” <source>Nature Methods</source>
+<volume>9</volume>, no. <issue>7</issue> (<year>2012</year>): <fpage>676</fpage>–<lpage>682</lpage>, <pub-id pub-id-type="doi">10.1038/nmeth.2019</pub-id>.<pub-id pub-id-type="pmcid">PMC3855844</pub-id><pub-id pub-id-type="pmid">22743772</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="vcp70134-cit-0023">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>d'Onofrio</surname>
+</string-name>, “<article-title>PANDA‐Innovative Classification of Hematopoietic Malignancies</article-title>,” <source>Bloodline Reviews</source>
+<volume>1</volume>, no. <issue>2‐R</issue> (<year>2001</year>): <fpage>3</fpage>–<lpage>6</lpage>.</mixed-citation></ref><ref id="vcp70134-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vcp70134-cit-0024">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Gibbs</surname>
+</string-name>, “<article-title>Peroxidase Activity and Nuclear Density Analysis in the Diagnosis of Acute Myeloid Leukemia</article-title>,” <source>Blood</source>
+<volume>106</volume>, no. <issue>11</issue> (<year>2005</year>): <elocation-id>4533</elocation-id>, <pub-id pub-id-type="doi">10.1182/blood.V106.11.4533.4533</pub-id>.</mixed-citation></ref><ref id="vcp70134-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="vcp70134-cit-0025">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. C. G.</given-names>
+<surname>Abrams‐Ogg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Defarges</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Bienzle</surname>
+</string-name>, “<article-title>Automated Analysis of Bone Marrow Aspirates From Dogs With Haematological Disorders</article-title>,” <source>Journal of Comparative Pathology</source>
+<volume>151</volume>, no. <issue>1</issue> (<year>2014</year>): <fpage>67</fpage>–<lpage>79</lpage>, <pub-id pub-id-type="doi">10.1016/j.jcpa.2014.02.005</pub-id>.<pub-id pub-id-type="pmid">24726417</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="vcp70134-cit-0026">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Furlanello</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Tasca</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Caldin</surname>
+</string-name>, et al., “<article-title>Artifactual Changes in Canine Blood Following Storage, Detected Using the ADVIA 120 Hematology Analyzer</article-title>,” <source>Veterinary Clinical Pathology</source>
+<volume>35</volume>, no. <issue>1</issue> (<year>2006</year>): <fpage>42</fpage>–<lpage>46</lpage>, <pub-id pub-id-type="doi">10.1111/j.1939-165X.2006.tb00087.x</pub-id>.<pub-id pub-id-type="pmid">16511790</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="vcp70134-cit-0027">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Boldú</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Merino</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Acevedo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Molina</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Rodellar</surname>
+</string-name>, “<article-title>A Deep Learning Model (ALNet) for the Diagnosis of Acute Leukaemia Lineage Using Peripheral Blood Cell Images</article-title>,” <source>Computer Methods and Programs in Biomedicine</source>
+<volume>202</volume> (<year>2021</year>): <elocation-id>105999</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.cmpb.2021.105999</pub-id>.<pub-id pub-id-type="pmid">33618145</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="vcp70134-cit-0028">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zhao</surname>
+</string-name>, et al., “<article-title>Cross‐Platform Deep Learning Enables Automated Cytomorphologic Subtyping of Acute Leukemia From Bone Marrow Smears</article-title>,” <source>Virchows Archiv</source> (<year>2026</year>), <pub-id pub-id-type="doi">10.1007/s00428-026-04492-4</pub-id>.<pub-id pub-id-type="pmid">41906037</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="vcp70134-cit-0029">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Zhong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>He</surname>
+</string-name>, et al., “<article-title>Diagnosis of Acute Leukemia by Multiparameter Flow Cytometry With the Assistance of Artificial Intelligence</article-title>,” <source>Diagnostics</source>
+<volume>12</volume>, no. <issue>4</issue> (<year>2022</year>): <elocation-id>827</elocation-id>, <pub-id pub-id-type="doi">10.3390/diagnostics12040827</pub-id>.<pub-id pub-id-type="pmcid">PMC9029950</pub-id><pub-id pub-id-type="pmid">35453875</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="vcp70134-cit-0030">
+<string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Harris</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. D.</given-names>
+<surname>Rout</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Yoshimoto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. R.</given-names>
+<surname>Avery</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Avery</surname>
+</string-name>, “<article-title>Using Digital RNA Counting to Establish Flow Cytometry Diagnostic Criteria for Subtypes of CD34+ Canine Acute Leukaemia</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>20</volume>, no. <issue>3</issue> (<year>2022</year>): <fpage>710</fpage>–<lpage>719</lpage>, <pub-id pub-id-type="doi">10.1111/vco.12825</pub-id>.<pub-id pub-id-type="pmcid">PMC9544023</pub-id><pub-id pub-id-type="pmid">35491468</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="vcp70134-cit-0031">
+<string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Harris</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Nolan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Ammons</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Beeson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Thamm</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Avery</surname>
+</string-name>, “<article-title>Advancements in Genetic Analysis: Insights From a Case Study and Review of Next‐Generation Sequencing Techniques for Veterinary Oncology Applications</article-title>,” <source>Veterinary Clinical Pathology</source> (<year>2025</year>), <pub-id pub-id-type="doi">10.1111/vcp.13388</pub-id>.<pub-id pub-id-type="pmcid">PMC12852973</pub-id><pub-id pub-id-type="pmid">39367609</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="vcp70134-cit-0032">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Harris</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Conaway</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Avery</surname>
+</string-name>, “<article-title>Abstract 1760: Mutational Landscape of the Canine Acute Myeloid Leukemia Exome</article-title>,” <source>Cancer Research</source>
+<volume>84</volume>, no. <issue>6_Supplement</issue> (<year>2024</year>): <elocation-id>1760</elocation-id>, <pub-id pub-id-type="doi">10.1158/1538-7445.AM2024-1760</pub-id>.</mixed-citation></ref><ref id="vcp70134-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="vcp70134-cit-0033">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Harris</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Bienzle</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Meichner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Springer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Glaubitz</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Stokol</surname>
+</string-name>, “<article-title>Dogs With Acute Leukemia Have Shared and Unique Genetic Mutations Compared to Human Acute Leukemia</article-title>,” <source>Blood</source>
+<volume>146</volume>, no. <issue>Supplement 1</issue> (<year>2025</year>): <elocation-id>3500</elocation-id>, <pub-id pub-id-type="doi">10.1182/blood-2025-3500</pub-id>.</mixed-citation></ref><ref id="vcp70134-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="vcp70134-cit-0034">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Harris</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Jou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Devoto</surname>
+</string-name>, et al., “<article-title>Performance Evaluation of the ADVIA 2120 Hematology Analyzer: An International Multicenter Clinical Trial</article-title>,” <source>Laboratory Hematology</source>
+<volume>11</volume>, no. <issue>1</issue> (<year>2005</year>): <fpage>62</fpage>–<lpage>70</lpage>.<pub-id pub-id-type="pmid">15790554</pub-id></mixed-citation></ref><ref id="vcp70134-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="vcp70134-cit-0035">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Martínez‐Caro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Lemos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Agulla</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Amarillo‐Gómez</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Pastor</surname>
+</string-name>, “<article-title>Diagnostic Evaluation of the Sysmex XN‐1000V Lymphocyte Fluorescence for Differentiating Canine Nodal Large B‐Cell and T‐Cell Lymphoma</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>24</volume>, no. <issue>1</issue> (<year>2026</year>): <fpage>121</fpage>–<lpage>127</lpage>, <pub-id pub-id-type="doi">10.1111/vco.70032</pub-id>.<pub-id pub-id-type="pmcid">PMC12875747</pub-id><pub-id pub-id-type="pmid">41436088</pub-id></mixed-citation></ref></ref-list></back></article>

@@ -1,0 +1,298 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Vet Med Sci</journal-id><journal-id journal-id-type="iso-abbrev">J Vet Med Sci</journal-id><journal-id journal-id-type="pmc-domain-id">2350</journal-id><journal-id journal-id-type="pmc-domain">jvms</journal-id><journal-id journal-id-type="nlm-id">9105360</journal-id><journal-id journal-id-type="publisher-id">JVMS</journal-id><journal-title-group><journal-title>The Journal of Veterinary Medical Science</journal-title></journal-title-group><issn pub-type="ppub">0916-7250</issn><issn pub-type="epub">1347-7439</issn><publisher><publisher-name>Japanese Society of Veterinary Science</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13785914</article-id><article-id pub-id-type="pmcid-ver">PMC13785914.1</article-id><article-id pub-id-type="pmcaid">13785914</article-id><article-id pub-id-type="pmcaiid">13785914</article-id><article-id pub-id-type="pmid">42749678</article-id><article-id pub-id-type="doi">10.1292/jvms.26-0276</article-id><article-id pub-id-type="publisher-id">26-0276</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Internal Medicine</subject><subj-group><subject>Full Paper</subject></subj-group></subj-group></article-categories><title-group><article-title>Clinical course of early-onset muscle weakness syndrome in 24 Holstein calves
+in Japan</article-title></title-group><contrib-group><contrib contrib-type="author"><name name-style="western"><surname>CHIBA</surname><given-names initials="E">Ena</given-names></name><xref rid="aff1" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff2" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>TSUCHIYA</surname><given-names initials="Y">Yoshiyuki</given-names></name><xref rid="aff3" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="aff4" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>FUJIE</surname><given-names initials="D">Daigo</given-names></name><xref rid="aff5" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>TAKAHASHI</surname><given-names initials="H">Hinako</given-names></name><xref rid="aff5" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>ITOH</surname><given-names initials="M">Megumi</given-names></name><xref rid="aff5" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>YOSHIDA</surname><given-names initials="K">Kio</given-names></name><xref rid="aff5" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>WATANABE</surname><given-names initials="KI">Ken-ichi</given-names></name><xref rid="aff5" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>YAMADA</surname><given-names initials="M">Manabu</given-names></name><xref rid="aff5" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>KOBAYASHI</surname><given-names initials="Y">Yoshiyasu</given-names></name><xref rid="aff5" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>NAKAMURA</surname><given-names initials="M">Mitsuki</given-names></name><xref rid="aff6" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>ISHIKAWA</surname><given-names initials="R">Ryo</given-names></name><xref rid="aff6" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>MAEZAWA</surname><given-names initials="M">Masaki</given-names></name><xref rid="aff6" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>NAKAYAMA</surname><given-names initials="Y">Yutaro</given-names></name><xref rid="aff6" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>CHAMBERS</surname><given-names initials="JK">James K</given-names></name><xref rid="aff6" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>UCHIDA</surname><given-names initials="K">Kazuyuki</given-names></name><xref rid="aff6" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>MIYAZAKI</surname><given-names initials="Y">Yoshiyuki</given-names></name><xref rid="aff7" ref-type="aff">
+<sup>7</sup>
+</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>OGINO</surname><given-names initials="A">Atsushi</given-names></name><xref rid="aff7" ref-type="aff">
+<sup>7</sup>
+</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>INOKUMA</surname><given-names initials="H">Hisashi</given-names></name><xref rid="aff6" ref-type="aff">
+<sup>6</sup>
+</xref><xref rid="cor1" ref-type="corresp">
+<sup>*</sup>
+</xref></contrib><aff id="aff1"><label>1)</label>Graduate School of Veterinary Sciences, Iwate University,
+Iwate, Japan</aff><aff id="aff2"><label>2)</label>Iwate Prefectural Agricultural Mutual Aid Association,
+Iwate, Japan</aff><aff id="aff3"><label>3)</label>Farm Animal Clinical Skills and Disease Control Center,
+Iwate University, Iwate, Japan</aff><aff id="aff4"><label>4)</label>Teaching Hospital of Iwate University, Iwate, Japan</aff><aff id="aff5"><label>5)</label>Department of Veterinary Science, Obihiro University of
+Agriculture and Veterinary Medicine, Hokkaido, Japan</aff><aff id="aff6"><label>6)</label>Graduate School of Agricultural and Life Sciences, The
+University of Tokyo, Tokyo, Japan</aff><aff id="aff7"><label>7)</label>Maebashi Institute of Animal Science, Livestock Improvement
+Association of Japan, Gunma, Japan</aff></contrib-group><author-notes><corresp id="cor1"><label>*</label>Correspondence to: Inokuma H: <email xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ainokuma@g.ecc.u-tokyo.ac.jp">ainokuma@g.ecc.u-tokyo.ac.jp</email>, Graduate
+School of Agricultural and Life Sciences, The University of Tokyo, Yayoi 1-1-1, Tokyo
+113-8657, Japan</corresp></author-notes><pub-date pub-type="epub"><day>16</day><month>9</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>11</month><year>2026</year></pub-date><volume>88</volume><issue>11</issue><issue-id pub-id-type="pmc-issue-id">525691</issue-id><fpage>1736</fpage><lpage>1741</lpage><history><date date-type="received"><day>26</day><month>5</month><year>2026</year></date><date date-type="accepted"><day>06</day><month>9</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>16</day><month>09</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>21</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-29 23:09:34.750"><day>29</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement>©2026 The Japanese Society of Veterinary Science</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open-access article distributed under the terms of the Creative
+Commons Attribution Non-Commercial No Derivatives (by-nc-nd) License. (CC-BY-NC-ND 4.0:
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">
+https://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link>)</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="jvms-88-11-1736.pdf"/><abstract><p>This study investigated the clinical course, clinical examination findings, and gross
+necropsy findings in 24 calves diagnosed with early-onset muscle weakness syndrome (MW) in
+Japan. Seven (29.2%) of the 24 calves remained unable to stand, whereas 17 (70.8%) were
+able to stand at least once either with or without assistance. One calf is still alive and
+under observation. Although some calves developed normally with resolved clinical signs,
+many were slow to stand and had an abnormal gait, suggesting reduced productivity.
+Neurological examinations revealed decreased patellar tendon reflex and flexion reflexes
+in both the forelimbs and hind limbs in calves with astasia. Necropsy revealed limb
+skeletal muscle atrophy in 53.8% calves with astasia and 33.3% calves without astasia.
+Pneumonia was also frequently observed in both groups. The clinical course varied among
+the 24 cases, but factors underlying this variability remain unclear. This study provides
+the first detailed description of MW in Holstein calves in Japan.</p></abstract><kwd-group><kwd><italic toggle="yes">CACNA1S</italic></kwd><kwd>clinical course</kwd><kwd>genetic defect</kwd><kwd>holstein</kwd><kwd>muscle weakness</kwd></kwd-group><funding-group><award-group><funding-source>
+Livestock Promotional Subsidy from the Japan Racing Association
+</funding-source></award-group><funding-statement>
+This work was supported by the Livestock Promotional Subsidy from the Japan Racing Association.
+</funding-statement></funding-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec sec-type="intro" id="s1"><title>INTRODUCTION</title><p>Early-onset muscle weakness syndrome (MW) is a recessive genetic disorder characterized by
+recumbency or an inability to stand in newborn Holstein calves [<xref rid="r1" ref-type="bibr">1</xref>, <xref rid="r4" ref-type="bibr">4</xref>, <xref rid="r5" ref-type="bibr">5</xref>, <xref rid="r8" ref-type="bibr">8</xref>]. Subsequent research identified a
+missense mutation in the calcium voltage-gated channel subunit alpha 1S gene
+(<italic toggle="yes">CACNA1S</italic>) as a causal variant for MW [<xref rid="r1" ref-type="bibr">1</xref>]. <italic toggle="yes">CACNA1S</italic> encodes Cav1.1, the α1S subunit of the
+dihydropyridine receptor located in skeletal muscle T-tubules [<xref rid="r6" ref-type="bibr">6</xref>, <xref rid="r10" ref-type="bibr">10</xref>]. The MW-associated variant
+rs3423414874 (c.3853G &gt;A, p.G1285S) reportedly impairs excitation–contraction coupling,
+resulting in difficulty standing immediately after birth [<xref rid="r1" ref-type="bibr">1</xref>]. This condition occurs despite the absence of detectable neurological,
+infectious, or metabolic abnormalities [<xref rid="r5" ref-type="bibr">5</xref>]. In
+addition, clinical presentations range from severe recumbency immediately after birth to
+gradually progressive weakness, with affected calves typically developing recumbency within
+six weeks after birth [<xref rid="r5" ref-type="bibr">5</xref>]. MW has been reported to
+present with diverse clinical manifestations, and some calves gradually regain the ability
+to stand [<xref rid="r4" ref-type="bibr">4</xref>, <xref rid="r5" ref-type="bibr">5</xref>].
+Sires affected with MW have also been reported [<xref rid="r1" ref-type="bibr">1</xref>].
+These findings suggest that MW is not a lethal hereditary disease, and that affected cattle
+may remain in the herd without being diagnosed [<xref rid="r1" ref-type="bibr">1</xref>].</p><p>The genetic background and general clinical features of MW have been described, but with
+limited detailed clinical examination findings [<xref rid="r5" ref-type="bibr">5</xref>,
+<xref rid="r8" ref-type="bibr">8</xref>]. Moreover, no studies have compared clinical and
+pathological findings among cases with different clinical presentations. Therefore, this
+study aimed to characterize the clinical course of MW in 24 diagnosed calves and compare
+clinical and necropsy findings between calves that remained recumbent and those that were
+able to stand.</p></sec><sec sec-type="materials|methods" id="s2"><title>MATERIALS AND METHODS</title><sec><title>Animals</title><p>Between January 2024 and November 2025, Holstein calves presenting with astasia or
+difficulty standing were referred by local clinical veterinarians to Obihiro University of
+Agriculture and Veterinary Medicine (OUAVM) or The University of Tokyo (UT). Twenty-four
+calves were diagnosed with MW by DNA examination (supplemental data). After arrival at
+either university, physical examination, complete blood count and blood chemistry tests,
+neurological examinations, and necropsy were performed under approval numbers 25-219 and
+PK-250617007 of the Experimental Animal Committees of OUAVM and UT, respectively.</p></sec><sec><title>DNA extraction and genotyping</title><p>DNA extraction from blood and genotyping were performed at Maebashi Institute of Animal
+Science, Livestock Improvement Association of Japan, following the method described by
+Inokuma <italic toggle="yes">et al</italic>. [<xref rid="r8" ref-type="bibr">8</xref>]. Genotyping was
+based on polymerase chain reactions using sequence-specific fluorescent-labeled primers
+for nucleotide substitutions [<xref rid="r7" ref-type="bibr">7</xref>].</p></sec><sec><title>Blood biochemistry tests</title><p>Blood samples were collected when animals were brought to the universities. For blood
+biochemical analysis, creatine kinase (CK; n=22), aspartate aminotransferase (AST; n=23),
+lactate dehydrogenase (LDH; n=19), and potassium (K<sup>+</sup>; n=21) were measured using
+an automated biochemistry analyzer. The calves were classified as unable or able to stand
+at admission to the university (recumbent and standing at presentation), and the results
+were compared between the two groups.</p></sec><sec><title>Neurological examinations</title><p>Flexor reflexes in both the forelimbs and hind limbs and patellar tendon reflex were
+evaluated when animals were brought to the universities. Neurological examinations were
+performed according to the <italic toggle="yes">Handbook of Veterinary Neurology</italic> [<xref rid="r11" ref-type="bibr">11</xref>]. The calves were classified as unable or able to
+stand at admission to the university (recumbent and standing at presentation), and the
+results were compared between the two groups.</p></sec><sec><title>Necropsy findings</title><p>Macroscopic findings were tabulated and compared between calves that were unable or able
+to stand at necropsy (recumbent and standing at necropsy).</p></sec><sec><title>Statistical analysis</title><p>The Mann–Whitney <italic toggle="yes">U</italic> test was used to compare continuous variables between
+calves with and without astasia. Statistical analyses were performed using the EZR
+software (version 1.68, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.jichi.ac.jp/usr/hema/EZR/statmed.html" ext-link-type="uri">https://www.jichi.ac.jp/usr/hema/EZR/statmed.html</ext-link>) [<xref rid="r9" ref-type="bibr">9</xref>]. <italic toggle="yes">P</italic>&lt;0.05 was considered statistically significant,
+and <italic toggle="yes">P</italic>&lt;0.1 as a tendency.</p></sec></sec><sec sec-type="results" id="s3"><title>RESULTS</title><p>All the 24 calves were diagnosed with MW based on homozygosity for the
+<italic toggle="yes">CACNA1S</italic> c.3853G &gt;A variant. One (Case 3) died prior to necropsy, and
+one (Case 24) is still alive and under observation. Seven calves (Cases 1–7) were unable to
+stand at any time after birth, whereas seventeen calves (Cases 8–24) had stood at least once
+during the observation period. Seven calves (Cases 8–14) were able to stand with assistance
+before eventually developing astasia. One calf (Case 15) had remained able to stand with
+assistance since birth. Nine calves (Cases 16–24) were able to stand with assistance during
+certain periods. Case 16 was introduced to the calf-rearing center at 30 days of age, and
+detailed clinical and treatment records before introduction were unavailable. After entering
+the center, the calf was able to stand without assistance approximately once a day, except
+from 42 to 44 days of age, when it stood with assistance. At 74 days of age, the calf became
+unable to stand. Eight of these calves (Cases 17–24) eventually achieved unassisted standing
+(<xref rid="fig_001" ref-type="fig">Fig. 1</xref><fig position="float" fig-type="figure" id="fig_001" orientation="portrait"><label>Fig. 1.</label><caption><p>Clinical course of 24 calves diagnosed with early-onset muscle weakness syndrome
+(MW). The clinical course of each calf from birth to necropsy is shown using color
+coding: red indicates astasia, yellow indicates standing with assistance, and blue
+indicates standing without assistance. The horizontal axis indicates age in days. Case
+3 died prior to necropsy, and Case 24 was still alive and under observation at 16
+months of age. Case 16 entered the calf-rearing center at 30 days of age, and its
+clinical course before entry was unknown.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="jvms-88-11-1736-g001.webp"/></fig>). The duration of astasia ranged from 7 to 41 days (median: 14 days) in the seven
+calves that never achieved standing (Cases1–7), and from 0 to 32 days (median: 5.5 days) in
+the eight calves that eventually became able to stand unassisted (Cases17–24). The median
+duration of recumbency was shorter (<italic toggle="yes">P</italic>=0.08) in calves that achieved
+unassisted standing than in calves that remained recumbent throughout the observation
+period. Age at first unassisted standing in the eight calves that achieved unassisted
+standing ranged from 4 to 46 days (median: 12 days).</p><p>Suckling behavior was observed in most calves, with the ability to raise their heads in a
+sternal recumbent position; however, weakness of the limbs was present (<xref rid="fig_002" ref-type="fig">Fig. 2A</xref><fig position="float" fig-type="figure" id="fig_002" orientation="portrait"><label>Fig. 2.</label><caption><p>Appearance of representative cases with three different clinical courses. (A) Case 7
+was completely astatic. (B) Case 22 was able to stand without assistance but required
+a long time to rise and exhibited a kyphotic posture and abnormal gait. (C) Case 24
+previously exhibited a mildly abnormal gait and remains alive and under observation.
+At 16 months of age, the calf remained alive under observation, with mild kyphosis
+while standing and bands applied to both hindlimbs.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="jvms-88-11-1736-g002.webp"/></fig>), and rising movements were not smooth even in calves that were able to stand,
+requiring a lot of time to stand while supporting themselves with the head. Moreover,
+kyphotic posture and abnormal gait were observed (<xref rid="fig_002" ref-type="fig">Fig.
+2B</xref>), including standing with the tips of the hooves contacting the ground. In Case
+24, which is still alive, mild gait abnormality was observed. Although the standing posture
+and movements were almost comparable to those of normal cattle by 12 months of age, the calf
+showed mild kyphosis while standing and wore bands on both hindlimbs at 16 months of age
+(<xref rid="fig_002" ref-type="fig">Fig. 2C</xref>).</p><p>Neurological examinations were performed in 22 calves, excluding Cases 2 and 3. These
+calves were classified into groups of “recumbent at presentation” or “standing at
+presentation” based on the presence or absence of astasia at the time of admission. Calves
+with recumbent at presentation showed absent to decreased patellar tendon reflex and flexor
+reflexes in both the forelimbs and hind limbs. By contrast, the majority of calves
+classified standing at presentation had normal findings, except for some cases with
+decreased reflexes (<xref rid="tbl_001" ref-type="table">Table 1</xref><table-wrap position="float" id="tbl_001" orientation="portrait"><label>Table 1.</label><caption><title>Neurological examination findings of cases with early-onset muscle weakness
+syndrome (MW) in this study</title></caption><table frame="hsides" rules="groups"><thead><tr><th colspan="3" align="left" rowspan="1"/><th align="center" rowspan="1" colspan="1">Recumbent at presentation<sup>a</sup> (n=13)</th><th align="center" rowspan="1" colspan="1">Standing at presentation<sup>a</sup> (n=9)</th></tr></thead><tbody><tr><td align="left" valign="top" rowspan="7" colspan="1">Hind limb</td><td align="left" valign="top" rowspan="3" colspan="1">Patella</td><td align="left" valign="top" rowspan="1" colspan="1">Absent</td><td align="center" valign="top" rowspan="1" colspan="1">4</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Depressed</td><td align="center" valign="top" rowspan="1" colspan="1">6</td><td align="center" valign="top" rowspan="1" colspan="1">2</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Normal</td><td align="center" valign="top" rowspan="1" colspan="1">3</td><td align="center" valign="top" rowspan="1" colspan="1">7</td></tr><tr><td align="left" valign="top" colspan="4" rowspan="1"><hr/></td></tr><tr><td align="left" valign="top" rowspan="3" colspan="1">Flexor reflex</td><td align="left" valign="top" rowspan="1" colspan="1">Absent</td><td align="center" valign="top" rowspan="1" colspan="1">6</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Depressed</td><td align="center" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">4</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Normal</td><td align="center" valign="top" rowspan="1" colspan="1">5</td><td align="center" valign="top" rowspan="1" colspan="1">5</td></tr><tr><td align="left" valign="top" colspan="5" rowspan="1"><hr/></td></tr><tr><td align="left" valign="top" rowspan="3" colspan="1">Forelimb</td><td align="left" valign="top" rowspan="3" colspan="1">Flexor reflex</td><td align="left" valign="top" rowspan="1" colspan="1">Absent</td><td align="center" valign="top" rowspan="1" colspan="1">3</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Depressed</td><td align="center" valign="top" rowspan="1" colspan="1">3</td><td align="center" valign="top" rowspan="1" colspan="1">2</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Normal</td><td align="center" valign="top" rowspan="1" colspan="1">7</td><td align="center" valign="top" rowspan="1" colspan="1">7</td></tr></tbody></table><table-wrap-foot><p><sup>a</sup> MW calves were classified into “recumbent at presentation” and “standing
+at presentation” groups based on whether or not signs of astasia were observed upon
+arrival at the veterinary clinic.</p></table-wrap-foot></table-wrap>).</p><p>Blood biochemistry tests included CK, AST and LDH, elevated levels of which related to
+muscle damage, and K<sup>+</sup>, decreased levels of which have been reported to cause
+recumbency in cattle. These calves were classified into groups of “recumbent at
+presentation” or “standing at presentation” based on the presence or absence of astasia at
+the time of admission. The mean CK values were 211.5 ± 147.7 (Mean ± SD) and 336.6 ± 317.9
+IU/L, AST activities were 66.5 ± 28.2 and 66.8 ± 17.9 IU/L, LDH activities were 770.9 ±
+147.7 and 851.1 ± 300.3 IU/L, and K<sup>+</sup> concentrations were 5.4 ± 0.6 and 5.1 ± 0.5
+mEq/L in the recumbent at presentation and standing at presentation groups, respectively.
+Although the mean CK values in the standing at presentation group were numerically higher
+than those in the recumbent at presentation group, no significant differences were observed
+between the groups in these four parameters (<xref rid="fig_003" ref-type="fig">Fig.
+3</xref><fig position="float" fig-type="figure" id="fig_003" orientation="portrait"><label>Fig. 3.</label><caption><p>Blood biochemistry findings of patients with early-onset muscle weakness syndrome
+(MW). Creatine kinase (CK), aspartate aminotransferase (AST), and lactate
+dehydrogenase (LDH) values and potassium (K+) concentrations were measured for the MW
+calves with or without astasia at presentation (recumbent at presentation and standing
+at presentation, respectively). The horizontal line within each box represents the
+median, and the lower and upper boundaries of the box represent the 25th and 75th
+percentiles, respectively. The number of calves analyzed was as follows: CK, recumbent
+at presentation n=13 and standing at presentation n=9; AST, recumbent at presentation
+n=13 and standing at presentation n=10; LDH, recumbent at presentation n=10 and
+standing at presentation n=9; K<sup>+</sup>, recumbent at presentation n=11 and
+standing at presentation n=10.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="jvms-88-11-1736-g003.webp"/></fig>).</p><p>Necropsies were performed on 22 calves, excluding Cases 3 and 24. These calves were
+classified into groups of “recumbent at necropsy” or “standing at necropsy” based on the
+presence or absence of astasia at the time of necropsy. The necropsy findings are summarized
+in <xref rid="tbl_002" ref-type="table">Table 2</xref><table-wrap position="float" id="tbl_002" orientation="portrait"><label>Table 2.</label><caption><title>Necropsy findings of patients with early-onset muscle weakness syndrome (MW) in
+this study</title></caption><table frame="hsides" rules="groups"><thead><tr><th rowspan="2" align="center" colspan="1">Necropsy findings</th><th colspan="2" align="center" rowspan="1">Recumbent at necropsy<sup>a</sup> (n=13)</th><th colspan="2" align="center" rowspan="1">Standing at necropsy<sup>a</sup> (n=9)</th></tr><tr><th align="center" rowspan="1" colspan="1">n</th><th align="center" rowspan="1" colspan="1">%</th><th align="center" rowspan="1" colspan="1">n</th><th align="center" rowspan="1" colspan="1">%</th></tr></thead><tbody><tr><td align="left" valign="top" rowspan="1" colspan="1">Muscle atrophy</td><td align="center" valign="top" rowspan="1" colspan="1">7</td><td align="center" valign="top" rowspan="1" colspan="1">53.8</td><td align="center" valign="top" rowspan="1" colspan="1">3</td><td align="center" valign="top" rowspan="1" colspan="1">33.3</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cardiac malformations</td><td align="center" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">15.4</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">11.1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cerebral malformations</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">7.7</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">0.0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Pneumonia</td><td align="center" valign="top" rowspan="1" colspan="1">5</td><td align="center" valign="top" rowspan="1" colspan="1">38.5</td><td align="center" valign="top" rowspan="1" colspan="1">7</td><td align="center" valign="top" rowspan="1" colspan="1">77.8</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Gastrointestinal lesions</td><td align="center" valign="top" rowspan="1" colspan="1">3</td><td align="center" valign="top" rowspan="1" colspan="1">23.1</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">11.1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Joint lesions</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">7.7</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">11.1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Ligament lesions</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">7.7</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">0.0</td></tr></tbody></table><table-wrap-foot><p><sup>a</sup> MW calves were classified into groups of “recumbent at necropsy” or
+“standing at necropsy” based on the presence or absence of astasia at the time of
+necropsy.</p></table-wrap-foot></table-wrap>. Necropsy revealed that limb skeletal muscle atrophy was observed in 53.8%
+calves classified as recumbent at necropsy and 33.3% calves classified as standing at
+necropsy. Pneumonia was also frequently observed (recumbent at necropsy: 38.5%, standing at
+necropsy: 77.8%). Furthermore, cardiac malformations such as ventricular septal defect and
+patent ductus arteriosus (recumbent at necropsy: 15.4%, standing at necropsy: 11.1%),
+cerebral malformations including ventricular dilation (recumbent at necropsy: 7.7%, standing
+at necropsy: 0.0%), gastrointestinal lesions including abomasal ulcer (recumbent at
+necropsy: 23.1%, standing at necropsy: 11.1%), joint lesions such as articular ulceration of
+the stifle joints (recumbent at necropsy: 7.7%, standing at necropsy: 11.1%), and ligamentum
+teres injury (recumbent at necropsy: 7.7%, standing at necropsy: 0.0%) were observed. No
+obvious macroscopic abnormalities were detected in the diaphragm or axial muscles (striated
+muscles).</p></sec><sec sec-type="discussion" id="s4"><title>DISCUSSION</title><p>In this study, more than half of MW cases were able to stand, either independently or with
+assistance, at some point during the clinical course. Calves that achieved unassisted
+standing had a shorter median duration of recumbency than those that remained recumbent, and
+the median age at first unassisted standing was 12 days. These findings may help guide the
+duration of observation needed to assess whether MW calves are likely to achieve unassisted
+standing.</p><p>It is possible that calves that were able to stand received more intensive nursing and
+management; however, quantitative evaluation was difficult. Even calves that achieved
+standing were slow to stand, exhibiting abnormal posture and ataxia. Case 24 was kept in a
+group pen without obvious growth retardation but the calf still showed mild kyphosis when
+standing and wore a band on both hindlimbs at 16 months of age. In a previous case report, a
+calf became able to stand unassisted but showed hindlimb paresis until 3 months of age and
+was easily pushed down by other animals in the group, resulting in poor growth and
+euthanasia at 4.4 months of age [<xref rid="r4" ref-type="bibr">4</xref>]. Therefore,
+careful observation of Case 24 is necessary.</p><p>Neurological examinations revealed decreased patellar tendon reflex and flexor reflexes in
+both the forelimbs and hindlimbs in calves with astasia. These findings are likely
+attributable to impaired muscle contraction, resulting in a weakened muscle response.
+Moreover, the possibility of secondary neuropathy associated with prolonged recumbency
+should also be considered.</p><p>Differential diagnoses for recumbency in calves include muscle disorders such as myositis
+and white muscle disease, as well as electrolyte abnormalities such as hypokalemia. White
+muscle disease, a common cause of recumbency in calves, is associated with marked elevations
+in CK values [<xref rid="r12" ref-type="bibr">12</xref>], and pallor of the skeletal muscles
+and myocardium is a typical macroscopic finding [<xref rid="r14" ref-type="bibr">14</xref>].
+In the present study, no pallor of the skeletal muscles or myocardium and no marked
+elevation in CK values was observed; therefore, white muscle disease was considered
+unlikely. Although severe hypokalemia (K ≤2.1 mEq/L) has been reported to cause recumbency
+in cattle [<xref rid="r13" ref-type="bibr">13</xref>], none of the calves in the present
+study were hypokalemic.</p><p>In most cases, suckling behavior was observed, and the calves were able to elevate their
+heads, consistent with the absence of remarkable macroscopic abnormalities in striated
+muscles, including the diaphragm, other than the limb skeletal muscles. These findings
+suggest that MW does not cause general hypotonia. However, the reason for this apparent
+regional difference remains unclear. Further investigation, including electron microscopy
+and special histochemical staining, will be necessary to clarify this aspect.</p><p>In the present study, various findings in addition to muscle atrophy were observed, with
+pneumonia occurring in both groups, particularly in calves without astasia. In previous
+reports, some calves with MW were euthanized due to secondary diseases including pneumonia
+[<xref rid="r5" ref-type="bibr">5</xref>]. The reason for this finding remains unclear, as
+the development of pneumonia may have been influenced by various factors, including age at
+necropsy, housing and management conditions, and differences in exposure to infectious
+agents. Further studies with a larger number of cases are required.</p><p>This is the first report describing the clinical course and clinicopathological findings of
+24 Holstein calves diagnosed with MW in Japan. MW has diverse clinical manifestations, and
+it is difficult to diagnose based solely on clinical findings, requiring genotyping.
+<italic toggle="yes">CACNA1S</italic> variants are also associated with a wide spectrum of phenotypes
+in humans and mice, including congenital myopathy [<xref rid="r15" ref-type="bibr">15</xref>], hypokalemic periodic paralysis [<xref rid="r2" ref-type="bibr">2</xref>], and
+the lethal phenotype observed in mdg/mdg mice [<xref rid="r3" ref-type="bibr">3</xref>].
+These findings highlight the phenotypic diversity associated with <italic toggle="yes">CACNA1S</italic>
+variants and the need for further accumulation of clinical, pathological, and genetic data
+to clarify the factors underlying the clinical variability of MW in cattle. The clinical
+data obtained in this study will provide a valuable foundation for future
+investigations.</p></sec><sec sec-type="COI-statement" id="s5"><title>CONFLICT OF INTEREST</title><p>The authors declare no conflicts of interest related to this study.</p></sec></body><back><ack><p>We sincerely thank Dr. Hiromichi Ohtsuka, Dr. Eiji Takahashi, Dr. Hirofumi
+Kuramoto, and all staff of the Section of Large Animal Clinical Sciences at OUAVM, and all
+clinical veterinarians for introducing the clinical cases and providing valuable support. We
+also appreciate the technical assistance of all staff members of the Laboratory of
+Veterinary Pathology at OUAVM and UT. This work was supported by the Livestock Promotional
+Subsidy from the Japan Racing Association.</p></ack><ref-list><title>REFERENCES</title><ref id="r1"><label>1</label><mixed-citation publication-type="journal"><person-group><name name-style="western"><surname>Al-Khudhair</surname><given-names>A</given-names></name><name name-style="western"><surname>VanRaden</surname><given-names>PM</given-names></name><name name-style="western"><surname>Null</surname><given-names>DJ</given-names></name><name name-style="western"><surname>Neupane</surname><given-names>M</given-names></name><name name-style="western"><surname>McClure</surname><given-names>MC</given-names></name><name name-style="western"><surname>Dechow</surname><given-names>CD</given-names></name></person-group>. <year>2024</year>. <article-title>New mutation within a common haplotype
+is associated with calf muscle weakness in Holsteins</article-title>. <source><italic toggle="yes">J
+Dairy Sci</italic></source><volume>107</volume>:
+<fpage>3768</fpage>–<lpage>3779</lpage>. doi: <pub-id pub-id-type="doi">10.3168/jds.2023-24121</pub-id><pub-id pub-id-type="pmid">38246543</pub-id></mixed-citation></ref><ref id="r2"><label>2</label><mixed-citation publication-type="journal"><person-group><name name-style="western"><surname>Brugnoni</surname><given-names>R</given-names></name><name name-style="western"><surname>Canioni</surname><given-names>E</given-names></name><name name-style="western"><surname>Filosto</surname><given-names>M</given-names></name><name name-style="western"><surname>Pini</surname><given-names>A</given-names></name><name name-style="western"><surname>Tonin</surname><given-names>P</given-names></name><name name-style="western"><surname>Rossi</surname><given-names>T</given-names></name><name name-style="western"><surname>Canavese</surname><given-names>C</given-names></name><name name-style="western"><surname>Eoli</surname><given-names>M</given-names></name><name name-style="western"><surname>Siciliano</surname><given-names>G</given-names></name><name name-style="western"><surname>Lauria</surname><given-names>G</given-names></name><name name-style="western"><surname>Mantegazza</surname><given-names>R</given-names></name><name name-style="western"><surname>Maggi</surname><given-names>L</given-names></name></person-group>. <year>2022</year>. <article-title>Mutations associated with hypokalemic
+periodic paralysis: from hotspot regions to complete analysis of CACNA1S and SCN4A
+genes</article-title>.
+<source><italic toggle="yes">Neurogenetics</italic></source><volume>23</volume>:
+<fpage>19</fpage>–<lpage>25</lpage>. doi: <pub-id pub-id-type="doi">10.1007/s10048-021-00673-2</pub-id><pub-id pub-id-type="pmid">34608571</pub-id></mixed-citation></ref><ref id="r3"><label>3</label><mixed-citation publication-type="journal"><person-group><name name-style="western"><surname>Chaudhari</surname><given-names>N</given-names></name></person-group>. <year>1992</year>. <article-title>A single nucleotide deletion in the
+skeletal muscle-specific calcium channel transcript of muscular dysgenesis
+(<italic toggle="yes">mdg</italic>) mice</article-title>. <source><italic toggle="yes">J Biol
+Chem</italic></source><volume>267</volume>: <fpage>25636</fpage>–<lpage>25639</lpage>.
+doi: <pub-id pub-id-type="doi">10.1016/S0021-9258(18)35650-3</pub-id><pub-id pub-id-type="pmid">1281468</pub-id></mixed-citation></ref><ref id="r4"><label>4</label><mixed-citation publication-type="journal"><person-group><name name-style="western"><surname>Ciacia</surname><given-names>MG</given-names></name><name name-style="western"><surname>Phipps</surname><given-names>AJ</given-names></name></person-group>. <year>2025</year>. <article-title>Early-onset muscle weakness syndrome
+(MW) in an Australian Holstein calf</article-title>. <source><italic toggle="yes">Aust Vet
+J</italic></source><volume>103</volume>: <fpage>298</fpage>–<lpage>303</lpage>. <pub-id pub-id-type="pmid">40033903</pub-id>doi: <pub-id pub-id-type="doi">10.1111/avj.13431</pub-id><pub-id pub-id-type="pmcid">PMC12050139</pub-id></mixed-citation></ref><ref id="r5"><label>5</label><mixed-citation publication-type="journal"><person-group><name name-style="western"><surname>Dechow</surname><given-names>CD</given-names></name><name name-style="western"><surname>Frye</surname><given-names>E</given-names></name><name name-style="western"><surname>Maunsell</surname><given-names>FP</given-names></name></person-group>. <year>2022</year>. <article-title>Identification of a putative haplotype
+associated with recumbency in Holstein calves</article-title>. <source><italic toggle="yes">JDS
+Commun</italic></source><volume>3</volume>: <fpage>412</fpage>–<lpage>415</lpage>.
+doi: <pub-id pub-id-type="doi">10.3168/jdsc.2022-0224</pub-id><pub-id pub-id-type="pmid">36465504</pub-id><pub-id pub-id-type="pmcid">PMC9709600</pub-id></mixed-citation></ref><ref id="r6"><label>6</label><mixed-citation publication-type="journal"><person-group><name name-style="western"><surname>Flucher</surname><given-names>BE</given-names></name></person-group>. <year>2020</year>. <article-title>Skeletal muscle Ca<sub>V</sub>1.1
+channelopathies</article-title>. <source><italic toggle="yes">Pflugers
+Arch</italic></source><volume>472</volume>: <fpage>739</fpage>–<lpage>754</lpage>. doi:
+<pub-id pub-id-type="doi">10.1007/s00424-020-02368-3</pub-id><pub-id pub-id-type="pmid">32222817</pub-id><pub-id pub-id-type="pmcid">PMC7351834</pub-id></mixed-citation></ref><ref id="r7"><label>7</label><mixed-citation publication-type="journal"><person-group><name name-style="western"><surname>Hori</surname><given-names>K</given-names></name><name name-style="western"><surname>Shin</surname><given-names>WS</given-names></name><name name-style="western"><surname>Hemmi</surname><given-names>C</given-names></name><name name-style="western"><surname>Toyo-oka</surname><given-names>T</given-names></name><name name-style="western"><surname>Makino</surname><given-names>T</given-names></name></person-group>. <year>2003</year>. <article-title>High fidelity SNP genotyping using
+sequence-specific primer elongation and fluorescence correlation
+spectroscopy</article-title>. <source><italic toggle="yes">Curr Pharm
+Biotechnol</italic></source><volume>4</volume>: <fpage>477</fpage>–<lpage>484</lpage>.
+doi: <pub-id pub-id-type="doi">10.2174/1389201033377391</pub-id><pub-id pub-id-type="pmid">14683439</pub-id></mixed-citation></ref><ref id="r8"><label>8</label><mixed-citation publication-type="journal"><person-group><name name-style="western"><surname>Inokuma</surname><given-names>H</given-names></name><name name-style="western"><surname>Maezawa</surname><given-names>M</given-names></name><name name-style="western"><surname>Miyazaki</surname><given-names>Y</given-names></name><name name-style="western"><surname>Ogino</surname><given-names>A</given-names></name><name name-style="western"><surname>Watanabe</surname><given-names>KI</given-names></name><name name-style="western"><surname>Kobayashi</surname><given-names>Y</given-names></name></person-group>. <year>2025</year>. <article-title>A clinical case of CACNA1S-related
+muscle weakness in a Holstein calf with congenital astasia diagnosed by a genotyping
+test of stored blood</article-title>. <source><italic toggle="yes">J Vet Med
+Sci</italic></source><volume>87</volume>: <fpage>28</fpage>–<lpage>31</lpage>. doi:
+<pub-id pub-id-type="doi">10.1292/jvms.24-0308</pub-id><pub-id pub-id-type="pmid">39551494</pub-id><pub-id pub-id-type="pmcid">PMC11735212</pub-id></mixed-citation></ref><ref id="r9"><label>9</label><mixed-citation publication-type="journal"><person-group><name name-style="western"><surname>Kanda</surname><given-names>Y</given-names></name></person-group>. <year>2013</year>. <article-title>Investigation of the freely available
+easy-to-use software ‘EZR’ for medical statistics</article-title>. <source><italic toggle="yes">Bone
+Marrow Transplant</italic></source><volume>48</volume>:
+<fpage>452</fpage>–<lpage>458</lpage>. doi: <pub-id pub-id-type="doi">10.1038/bmt.2012.244</pub-id><pub-id pub-id-type="pmid">23208313</pub-id><pub-id pub-id-type="pmcid">PMC3590441</pub-id></mixed-citation></ref><ref id="r10"><label>10</label><mixed-citation publication-type="journal"><person-group><name name-style="western"><surname>Khoeini</surname><given-names>T</given-names></name><name name-style="western"><surname>Kariminejad</surname><given-names>A</given-names></name><name name-style="western"><surname>Nilipour</surname><given-names>Y</given-names></name><name name-style="western"><surname>Ariaei</surname><given-names>A</given-names></name><name name-style="western"><surname>Najmabadi</surname><given-names>H</given-names></name><name name-style="western"><surname>Arabshahi</surname><given-names>M</given-names></name><name name-style="western"><surname>Faraji Zonooz</surname><given-names>M</given-names></name><name name-style="western"><surname>Haghi Ashtiani</surname><given-names>B</given-names></name></person-group>. <year>2024</year>. <article-title>Core myopathy in two siblings with a
+biallelic variant in the CACNA1S gene-a case series study</article-title>.
+<source><italic toggle="yes">Clin Case Rep</italic></source><volume>12</volume>:
+<fpage>e9251</fpage>. doi: <pub-id pub-id-type="doi">10.1002/ccr3.9251</pub-id><pub-id pub-id-type="pmid">39104734</pub-id><pub-id pub-id-type="pmcid">PMC11299071</pub-id></mixed-citation></ref><ref id="r11"><label>11</label><mixed-citation publication-type="book"><person-group><name name-style="western"><surname>Lorenz</surname><given-names>MD</given-names></name><name name-style="western"><surname>Coates</surname><given-names>JR</given-names></name><name name-style="western"><surname>Kent</surname><given-names>M</given-names></name></person-group>. <year>2011</year>. Neurological examination. pp. 15–35. In: Handbook of
+Veterinary Neurology 5th ed., Elsevier Saunders, St. Louis.</mixed-citation></ref><ref id="r12"><label>12</label><mixed-citation publication-type="journal"><person-group><name name-style="western"><surname>Pavlata</surname><given-names>L</given-names></name><name name-style="western"><surname>Pechová</surname><given-names>A</given-names></name><name name-style="western"><surname>Illek</surname><given-names>J</given-names></name></person-group>. <year>2001</year>. <article-title>Muscular dystrophy in dairy cows
+following a change in housing technology</article-title>. <source><italic toggle="yes">Acta Vet
+Brno</italic></source><volume>70</volume>: <fpage>269</fpage>–<lpage>275</lpage>. doi:
+<pub-id pub-id-type="doi">10.2754/avb200170030269</pub-id></mixed-citation></ref><ref id="r13"><label>13</label><mixed-citation publication-type="journal"><person-group><name name-style="western"><surname>Peek</surname><given-names>SF</given-names></name><name name-style="western"><surname>Divers</surname><given-names>TJ</given-names></name><name name-style="western"><surname>Guard</surname><given-names>C</given-names></name><name name-style="western"><surname>Rath</surname><given-names>A</given-names></name><name name-style="western"><surname>Rebhun</surname><given-names>WC</given-names></name></person-group>. <year>2000</year>. <article-title>Hypokalemia, muscle weakness, and
+recumbency in dairy cattle</article-title>. <source><italic toggle="yes">Vet
+Ther</italic></source><volume>1</volume>: <fpage>235</fpage>–<lpage>244</lpage>. <pub-id pub-id-type="pmid">19757570</pub-id></mixed-citation></ref><ref id="r14"><label>14</label><mixed-citation publication-type="journal"><person-group><name name-style="western"><surname>Rodriguez</surname><given-names>AM</given-names></name><name name-style="western"><surname>Schild</surname><given-names>CO</given-names></name><name name-style="western"><surname>Cantón</surname><given-names>GJ</given-names></name><name name-style="western"><surname>Riet-Correa</surname><given-names>F</given-names></name><name name-style="western"><surname>Armendano</surname><given-names>JI</given-names></name><name name-style="western"><surname>Caffarena</surname><given-names>RD</given-names></name><name name-style="western"><surname>Brambilla</surname><given-names>EC</given-names></name><name name-style="western"><surname>García</surname><given-names>JA</given-names></name><name name-style="western"><surname>Morrell</surname><given-names>EL</given-names></name><name name-style="western"><surname>Poppenga</surname><given-names>R</given-names></name><name name-style="western"><surname>Giannitti</surname><given-names>F</given-names></name></person-group>. <year>2018</year>. <article-title>White muscle disease in three selenium
+deficient beef and dairy calves in Argentina and Uruguay</article-title>.
+<source><italic toggle="yes">Cienc Rural</italic></source><volume>48</volume>:
+<fpage>e20170733</fpage>. doi: <pub-id pub-id-type="doi">10.1590/0103-8478cr20170733</pub-id></mixed-citation></ref><ref id="r15"><label>15</label><mixed-citation publication-type="journal"><person-group><name name-style="western"><surname>Schartner</surname><given-names>V</given-names></name><name name-style="western"><surname>Romero</surname><given-names>NB</given-names></name><name name-style="western"><surname>Donkervoort</surname><given-names>S</given-names></name><name name-style="western"><surname>Treves</surname><given-names>S</given-names></name><name name-style="western"><surname>Munot</surname><given-names>P</given-names></name><name name-style="western"><surname>Pierson</surname><given-names>TM</given-names></name><name name-style="western"><surname>Dabaj</surname><given-names>I</given-names></name><name name-style="western"><surname>Malfatti</surname><given-names>E</given-names></name><name name-style="western"><surname>Zaharieva</surname><given-names>IT</given-names></name><name name-style="western"><surname>Zorzato</surname><given-names>F</given-names></name><name name-style="western"><surname>Abath Neto</surname><given-names>O</given-names></name><name name-style="western"><surname>Brochier</surname><given-names>G</given-names></name><name name-style="western"><surname>Lornage</surname><given-names>X</given-names></name><name name-style="western"><surname>Eymard</surname><given-names>B</given-names></name><name name-style="western"><surname>Taratuto</surname><given-names>AL</given-names></name><name name-style="western"><surname>Böhm</surname><given-names>J</given-names></name><name name-style="western"><surname>Gonorazky</surname><given-names>H</given-names></name><name name-style="western"><surname>Ramos-Platt</surname><given-names>L</given-names></name><name name-style="western"><surname>Feng</surname><given-names>L</given-names></name><name name-style="western"><surname>Phadke</surname><given-names>R</given-names></name><name name-style="western"><surname>Bharucha-Goebel</surname><given-names>DX</given-names></name><name name-style="western"><surname>Sumner</surname><given-names>CJ</given-names></name><name name-style="western"><surname>Bui</surname><given-names>MT</given-names></name><name name-style="western"><surname>Lacene</surname><given-names>E</given-names></name><name name-style="western"><surname>Beuvin</surname><given-names>M</given-names></name><name name-style="western"><surname>Labasse</surname><given-names>C</given-names></name><name name-style="western"><surname>Dondaine</surname><given-names>N</given-names></name><name name-style="western"><surname>Schneider</surname><given-names>R</given-names></name><name name-style="western"><surname>Thompson</surname><given-names>J</given-names></name><name name-style="western"><surname>Boland</surname><given-names>A</given-names></name><name name-style="western"><surname>Deleuze</surname><given-names>JF</given-names></name><name name-style="western"><surname>Matthews</surname><given-names>E</given-names></name><name name-style="western"><surname>Pakleza</surname><given-names>AN</given-names></name><name name-style="western"><surname>Sewry</surname><given-names>CA</given-names></name><name name-style="western"><surname>Biancalana</surname><given-names>V</given-names></name><name name-style="western"><surname>Quijano-Roy</surname><given-names>S</given-names></name><name name-style="western"><surname>Muntoni</surname><given-names>F</given-names></name><name name-style="western"><surname>Fardeau</surname><given-names>M</given-names></name><name name-style="western"><surname>Bönnemann</surname><given-names>CG</given-names></name><name name-style="western"><surname>Laporte</surname><given-names>J</given-names></name></person-group>. <year>2017</year>. <article-title>Dihydropyridine receptor (DHPR,
+<italic toggle="yes">CACNA1S</italic>) congenital myopathy</article-title>. <source><italic toggle="yes">Acta
+Neuropathol</italic></source><volume>133</volume>:
+<fpage>517</fpage>–<lpage>533</lpage>. doi: <pub-id pub-id-type="doi">10.1007/s00401-016-1656-8</pub-id><pub-id pub-id-type="pmid">28012042</pub-id></mixed-citation></ref></ref-list></back></article>

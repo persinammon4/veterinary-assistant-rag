@@ -1,0 +1,273 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vsu70123" xml:lang="en" article-type="case-study" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Surg</journal-id><journal-id journal-id-type="iso-abbrev">Vet Surg</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8113214</journal-id><journal-id journal-id-type="publisher-id">VSU</journal-id><journal-title-group><journal-title>Veterinary Surgery</journal-title></journal-title-group><issn pub-type="ppub">0161-3499</issn><issn pub-type="epub">1532-950X</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13736214</article-id><article-id pub-id-type="pmcid-ver">PMC13736214.1</article-id><article-id pub-id-type="pmcaid">13736214</article-id><article-id pub-id-type="pmcaiid">13736214</article-id><article-id pub-id-type="pmid">42272089</article-id><article-id pub-id-type="doi">10.1111/vsu.70123</article-id><article-id pub-id-type="publisher-id">VSU70123</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Case Report</subject></subj-group><subj-group subj-group-type="heading"><subject>Case Report</subject></subj-group></article-categories><title-group><article-title>Novel dorsal occipito‐cervical fixation using a patient‐specific implant and drill guide for a complex craniocervical junction anomaly in a dog</article-title><alt-title alt-title-type="left-running-head">Kwon et al.</alt-title></title-group><contrib-group><contrib id="vsu70123-cr-0001" contrib-type="author"><name name-style="western"><surname>Kwon</surname><given-names initials="TW">Tae‐Wan</given-names></name><degrees>DVM</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0005-1704-0054</contrib-id><xref rid="vsu70123-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vsu70123-cr-0002" contrib-type="author"><name name-style="western"><surname>Kang</surname><given-names initials="KW">Kyu‐Won</given-names></name><degrees>DVM</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-4136-4201</contrib-id><xref rid="vsu70123-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vsu70123-cr-0003" contrib-type="author"><name name-style="western"><surname>Lim</surname><given-names initials="JH">Ji‐Hey</given-names></name><degrees>DVM, PhD, DACVIM</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-6922-3155</contrib-id><xref rid="vsu70123-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vsu70123-cr-0004" contrib-type="author"><name name-style="western"><surname>Cho</surname><given-names initials="C">Cheongwoon</given-names></name><degrees>DVM</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0003-8578-718X</contrib-id><xref rid="vsu70123-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="vsu70123-cr-0005" contrib-type="author" corresp="yes"><name name-style="western"><surname>Kang</surname><given-names initials="BJ">Byung‐Jae</given-names></name><degrees>DVM, PhD, DAiCVS, DKCVS</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2419-1775</contrib-id><xref rid="vsu70123-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="vsu70123-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><address><email>bjkang81@snu.ac.kr</email></address></contrib></contrib-group><aff id="vsu70123-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Veterinary Clinical Sciences, College of Veterinary Medicine and Research Institute for Veterinary Science</named-content>
+<institution>Seoul National University</institution>
+<city>Seoul</city>
+<country country="KR">South Korea</country>
+</aff><aff id="vsu70123-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Surgical and Radiological Science, School of Veterinary Medicine</named-content>
+<institution>University of California</institution>
+<city>Davis</city>
+<named-content content-type="country-part">California</named-content>
+<country country="US">USA</country>
+</aff><aff id="vsu70123-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Veterinary Surgery, College of Veterinary Medicine</named-content>
+<institution>Chungnam National University</institution>
+<city>Daejeon</city>
+<country country="KR">South Korea</country>
+</aff><aff id="vsu70123-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">BK21 FOUR Future Veterinary Medicine Leading Education and Research Center</named-content>
+<institution>Seoul National University</institution>
+<city>Seoul</city>
+<country country="KR">South Korea</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Byung‐Jae Kang, Department of Veterinary Clinical Sciences, College of Veterinary Medicine and Research Institute for Veterinary Science, Seoul National University, 1 Gwanak‐ro, Gwanak‐gu, Seoul 08826, South Korea.<break/>
+Email: <email>bjkang81@snu.ac.kr</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>10</day><month>6</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>11</month><year>2026</year></pub-date><volume>55</volume><issue seq="140">8</issue><issue-id pub-id-type="pmc-issue-id">524811</issue-id><issue-id pub-id-type="doi">10.1111/vsu.v55.8</issue-id><fpage>1431</fpage><lpage>1439</lpage><history><date date-type="rev-recd"><day>17</day><month>5</month><year>2026</year></date><date date-type="received"><day>23</day><month>9</month><year>2025</year></date><date date-type="accepted"><day>27</day><month>5</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>05</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>06</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-27 21:35:50.190"><day>27</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Surgery</italic> published by Wiley Periodicals LLC on behalf of American College of Veterinary Surgeons.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VSU-55-1431.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VSU-55-1431.pdf"/><abstract><title>Abstract</title><sec id="vsu70123-sec-0001"><title>Objective</title><p>To describe a novel dorsal occipito‐cervical fixation technique utilizing a patient‐specific implant to stabilize complex craniocervical junction anomalies (CCJAs) in a small‐breed dog.</p></sec><sec id="vsu70123-sec-0002"><title>Study design</title><p>Case report.</p></sec><sec id="vsu70123-sec-0003"><title>Animal</title><p>A 7‐month‐old male Pomeranian dog.</p></sec><sec id="vsu70123-sec-0004"><title>Methods</title><p>The dog presented with ambulatory tetraparesis and cervical pain. Advanced imaging revealed fusion of the C2–C4 vertebrae, occipital condyle hypoplasia, and atlas ventral arch hypoplasia, resulting in atlanto‐occipital dislocation and atlantoaxial instability. A patient‐specific dorsal occipito‐cervical implant and implant‐specific drill guide were designed from computed tomography (CT)‐based three‐dimensional models to incorporate predefined geometric constraints and planned screw trajectories, enabling controlled intraoperative realignment and dorsal stabilization.</p></sec><sec id="vsu70123-sec-0005"><title>Results</title><p>Postoperative CT confirmed satisfactory alignment with no evidence of implant migration. Neurologic function improved gradually, with ambulation achieved by two months, and stability was maintained through 33 months of follow‐up.</p></sec><sec id="vsu70123-sec-0006"><title>Conclusion</title><p>This case demonstrated the feasibility of patient‐specific dorsal occipito‐cervical fixation in a small‐breed dog with complex CCJAs.</p></sec></abstract><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>National Research Foundation of Korea</institution><institution-id institution-id-type="doi">10.13039/501100003725</institution-id></institution-wrap>
+</funding-source><award-id>2023R1A2C1003001</award-id></award-group></funding-group><counts><fig-count count="6"/><table-count count="0"/><page-count count="9"/><word-count count="3900"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>November 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:04.11.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="vsu70123-cit-9001">
+<string-name name-style="western">
+<surname>Kwon</surname>
+<given-names>T‐W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kang</surname>
+<given-names>K‐W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lim</surname>
+<given-names>J‐H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cho</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kang</surname>
+<given-names>B‐J</given-names>
+</string-name>. <article-title>Novel dorsal occipito‐cervical fixation using a patient‐specific implant and drill guide for a complex craniocervical junction anomaly in a dog</article-title>. <source>Veterinary Surgery</source>. <year>2026</year>;<volume>55</volume>(<issue>8</issue>):<fpage>1431</fpage>‐<lpage>1439</lpage>. doi:<pub-id pub-id-type="doi">10.1111/vsu.70123</pub-id>
+<pub-id pub-id-type="pmcid">PMC13736214</pub-id><pub-id pub-id-type="pmid">42272089</pub-id></mixed-citation>
+</p><fn-group id="vsu70123-ntgp-0001"><fn id="vsu70123-note-0001"><p>Meeting Presentation: This manuscript has not been published or presented elsewhere in part or in its entirety, and is not under consideration by another journal.</p></fn></fn-group></notes></front><body id="vsu70123-body-0001"><sec id="vsu70123-sec-0008"><label>1</label><title>INTRODUCTION</title><p>The craniocervical junction is a complex anatomical region comprising the occiput, atlas (C1), and axis (C2), and is essential for the stability and mobility of the cervical spine.<xref rid="vsu70123-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> This region is prone to various malformations collectively referred to as craniocervical junction anomalies (CCJAs), including atlanto‐occipital overlapping, atlantoaxial instability (AAI), occipitoatlantoaxial malformation, ligamentous anomalies, congenital vertebral fusion, and dens abnormalities.<xref rid="vsu70123-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> Small and toy‐breed dogs are predisposed to these anomalies, which may occur in isolation or in combination. Diagnosis and treatment are challenging when multiple structural abnormalities coexist.<xref rid="vsu70123-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>
+</p><p>Isolated AAI is relatively well characterized and is typically treated successfully with ventral stabilization.<xref rid="vsu70123-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> However, cases involving concurrent malformations, such as occipital condyle hypoplasia, congenital vertebral fusion, and hypoplasia of the atlas ventral arch, pose significant surgical challenges. These abnormalities can lead to marked craniocervical instability, including atlanto‐occipital dislocation (AOD), which may cause spinal cord compression and progressive neurologic decline.<xref rid="vsu70123-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+</p><p>Several surgical stabilization strategies have been described for CCJAs, including dorsal constructs using wires or cement, and ventral stabilization using pins, screws, or plates combined with polymethylmethacrylate.<xref rid="vsu70123-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> These techniques can provide satisfactory outcomes in selected cases of isolated atlantoaxial instability.</p><p>However, their application may be limited in patients with severe anatomical constraints. In the present dog, marked occipital condyle hypoplasia, hypoplasia of the atlas ventral arch, and cranio‐dorsal displacement of a fused C2–C4 segment restricted safe screw purchase and made controlled atlanto‐occipital and atlantoaxial reduction using conventional dorsal or ventral techniques technically challenging.</p><p>Three‐dimensional (3D) modeling and additive manufacturing have created new opportunities for customizing surgical implants to match patient‐specific anatomies. Patient‐specific implants and drill guides can facilitate accurate alignment, allow controlled intraoperative reduction, and improve implant placement even in anatomically constrained cases.<xref rid="vsu70123-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>
+</p><p>This case report describes the use of a novel dorsal occipito‐cervical fixation technique employing a patient‐specific titanium implant and drill guide in a small‐breed dog with complex CCJAs, including occipital malformations, AOD, AAI, and C2–C4 vertebral fusion. This study aimed to achieve anatomical realignment and long‐term stabilization in the patient.</p></sec><sec sec-type="materials-and-methods" id="vsu70123-sec-0009"><label>2</label><title>MATERIALS AND METHODS</title><sec id="vsu70123-sec-0010"><label>2.1</label><title>Clinical report and imaging observations</title><p>A 7‐month‐old male Pomeranian dog weighing 0.94 kg was presented with ambulatory tetraparesis and cervical pain. Radiography revealed block fusion of C2–C4, increased distance between the C1 and C2 spinous processes, a shortened C1, and occipital condyle hypoplasia. Subsequent computed tomography (CT) and magnetic resonance imaging (MRI) were performed. CT confirmed AAI, with marked cranio‐dorsal displacement of the fused C2–C4 segment and hypoplasia of the occipital condyles and atlas (Figure <xref rid="vsu70123-fig-0001" ref-type="fig">1A,C,D</xref>). MRI revealed ventral and dorsal deformation of the spinal cord at the C1–C2 level, with focal attenuation of cerebrospinal fluid and fat signals and loss of the intervertebral disc signal at C2–C4 (Figure <xref rid="vsu70123-fig-0001" ref-type="fig">1B</xref>).</p><fig position="float" fig-type="FIGURE" id="vsu70123-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Preoperative computed tomography (CT) and magnetic resonance imaging (MRI) scans. (A, B) Sagittal CT and MRI views of the occipital and cervical regions at 7 months of age. The spinal cord at the C1–C2 level is deformed ventrally and dorsally with focal attenuation of the cerebrospinal fluid and fat signal (arrowhead). Loss of intervertebral disc signal is also observed at C2–C4 (yellow star). (C) Occipital condyle hypoplasia with an abnormal occipitoatlantal joint is shown. (D) Sagittal and (E) transverse CT views of the occipital and cervical regions at 12 months of age. Progressive worsening of atlanto‐occipital dislocation (yellow arrows) and basilar invagination observed.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VSU-55-1431-g001.webp"/></fig><p>Because the clinical signs were mild and skeletal growth was incomplete, surgical intervention was deferred and the patient was closely monitored. Follow‐up CT performed at 12 months of age revealed progression to craniodorsal dislocation of C1 (Figure <xref rid="vsu70123-fig-0001" ref-type="fig">1D,E</xref>). Despite radiographic progression, the clinical signs remained stable. Given the small body size (approximately 1 kg) and the surgical challenges associated with severe hypoplasia of the C1 ventral arch in the presence of AOD, conservative management was continued.</p><p>Three months later, the patient returned with worsening symptoms and presented with non‐ambulatory tetraparesis and cervical pain. Considering rapid neurological decline, surgical cervical stabilization was deemed imperative to prevent further deterioration.</p></sec><sec id="vsu70123-sec-0011"><label>2.2</label><title>Fabrication of the patient‐specific titanium implant and implant‐specific drill guide</title><p>The CT data were extracted in DICOM format. The skull and cervical vertebrae (C1, C2–4) were segmented using medical imaging software (3D Slicer; 3D Slicer Foundation, USA), followed by optimization of their relative orientation using computer‐aided design software (3ds Max; Autodesk, USA) (Figure <xref rid="vsu70123-fig-0002" ref-type="fig">2</xref>). The relative orientations of the virtual skull and cervical vertebral models were optimized in the computer‐aided design (CAD) software using the occipital midline axis, vertebral canal axis, and continuity of the dorsal cortical contour as anatomical references. Excessive cranio‐ventral rotation of C1 was avoided to limit the risk of cerebellar compression; instead, ventral translation was prioritized to reduce spinal cord compression while maintaining feasibility of implant application.</p><fig position="float" fig-type="FIGURE" id="vsu70123-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Occipital‐cervical alignments and implant with guide. (A) Original anatomical alignment. (B) Alignment after reduction of the axis (C2). (C) Alignment after reduction of the atlas (C1) and axis (C2). (D) Placement of the patient‐specific occipito‐cervical fixation implant along with the implant‐specific drill guide.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VSU-55-1431-g004.webp"/></fig><p>Based on this alignment, a patient‐specific occipital‐cervical dorsal fixation implant was designed. The implant–bone contact surface was derived using Boolean‐based subtraction from a smoothed cortical bone model, rather than intended as an exact negative of the cortical surface, to preserve principal curvatures while avoiding artifacts that could interfere with implant seating.</p><p>The implant geometry incorporated region‐specific contact features, including a wrap‐around contour at the C2 dorsal spinous process and widened cranial double‐arm extensions bridging the occiput and C1, to increase the effective implant width and expand the available area for screw placement while defining intended implant–bone relationships without requiring exact cortical matching. At the C1 level, implant orientation was further constrained by the bilateral double‐arm geometry supporting the dorsal arch, which substantially limited rotational and translational freedom and allowed reproducible positioning without reliance on exact cortical matching. The implant was designed to permit controlled ventral pressure application to facilitate reduction prior to guide‐assisted drilling.</p><p>Occipital screw positions were selected using CT‐based bone thickness mapping to maximize cortical purchase while avoiding the hypoplastic external occipital protuberance and intracranial penetration. Screw lengths were determined on the preoperative 3D bone model. Screws in the C1, C3, and C4 pedicles were planned as unicortical pedicle screws, with lengths selected to remain within the pedicle while maximizing cortical engagement.</p><p>The implant was manufactured from grade 23 titanium (Ti‐6Al‐4V) using a four‐axis computer‐numerical‐control (CNC) milling process. Toolpaths were generated using dedicated computer‐aided manufacturing (CAM) software, and machining strategies were selected to accommodate complex curved surfaces and screw holes. Dimensional fidelity of the finished implant was confirmed by trial fitting on the preoperative 3D bone model prior to sterilization (Figure <xref rid="vsu70123-fig-0003" ref-type="fig">3A,B</xref>).</p><fig position="float" fig-type="FIGURE" id="vsu70123-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Patient‐specific implant and its application on a bone model with the implant‐specific drill guide. (A, B) Patient‐specific implant, and (C) application of the implant with the implant‐specific drill guide.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VSU-55-1431-g003.webp"/></fig><p>The implant had a uniform thickness of 1.3 mm and was designed to accommodate six 1.2‐mm cortical screws for the pedicles of C1, C3, and C4, as well as 1.4‐mm self‐drilling screws for occipital and C1 fixation. Screw holes and countersinks were dimensioned according to the engineering specifications of a commercially available veterinary fixation system (ARIX Vet).</p><p>An implant‐specific drill guide was designed to standardize screw trajectory and depth relative to the implant (Figure <xref rid="vsu70123-fig-0003" ref-type="fig">3C</xref>). The guide was fabricated from biocompatible urethane acrylate resin (SG‐Clear; Dentis, South Korea) using a 3D‐printing process (Pixel One; Zerone, South Korea). The completed drill guide was washed thrice in 99% ethanol, followed by ultrasonic cleaning and UV curing (LC‐3Dprint Box; 3D Systems, USA).</p></sec><sec id="vsu70123-sec-0012"><label>2.3</label><title>Surgical technique</title><p>The dog was positioned in ventral recumbency, with the head extended and supported by gauze under the neck and towels on both sides. A dorsal midline approach was taken, extending from 2 cm rostral to the external occipital protuberance to the level of C4. The subcutaneous tissue and paraspinal muscles were bluntly dissected to expose the occiput, dorsal arch of C1, and dorsal aspects of C2–C4. The nuchal ligament was incised, and the surgical field was prepared for implant placement (Figure <xref rid="vsu70123-fig-0004" ref-type="fig">4A</xref>).</p><fig position="float" fig-type="FIGURE" id="vsu70123-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Intraoperative images of the surgical procedure. (A) Exposure of the surgical field following skin incision and blunt dissection. (B) Placement of the implant on the occipital bone and cervical vertebra. (C) Positioning of the implant‐specific drill guide over the implant using a K‐wire premarked with surgical tape. (D) Oblique screw insertion into the spinous process of the axis (C2) to secure the implant by applying downward pressure.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="VSU-55-1431-g002.webp"/></fig><p>The patient‐specific implant was positioned on the dorsal aspect of the occipital bone and C1, as well as the fused segments from C2 to C4. Optimal implant positioning was determined using different criteria depending on the anatomical region.</p><p>At the C2–C4 level, implant positioning did not rely on exact cortical matching. Instead, a wrap‐around geometry around the C2 spinous process constrained mediolateral translation, while a concave cranial interface limited craniocaudal displacement, enabling reproducible positioning without requiring precise surface conformity.</p><p>Gentle pressure was applied to facilitate the ventral reduction of C1 and C2 (Figure <xref rid="vsu70123-fig-0004" ref-type="fig">4B</xref>). Given the fusion from C2 to C4, cranial pressure was applied to these vertebrae to prevent dorsal displacement of the dens. Final implant positioning at the occipital interface was determined based on congruence between the double‐arm implant geometry and prominent occipital anatomical features, together with overall implant–bone apposition.</p><p>After reduction had been achieved using the implant itself, the implant was secured to the occiput using five 1.4 mm self‐drilling screws (ARIX Vet; Jeil Medical Corp., South Korea), with screw lengths of 4, 4, 3, 4, and 5 mm from left to right.</p><p>The implant‐specific drill guide was then applied onto the implant to facilitate pedicle screw drilling without disturbing the achieved reduction or requiring implant repositioning. Pilot holes for the pedicle screws were created using a 1.0 mm Kirschner wire premarked with surgical tape to control insertion depth. After all pilot holes were created, C‐arm fluoroscopy was performed to confirm spinal alignment, and the Kirschner wires and drill guide were removed.</p><p>Six 1.2 mm cortical screws (ARIX Vet) were then applied to predetermined lengths (C1 pedicles: 9 mm on the left and 8 mm on the right; C3 pedicles: 9 mm on the left and 8 mm on the right; C4 pedicles: 7 mm bilaterally). However, three 1.4 mm self‐drilling screws intended for the C1 dorsal arch were not applied owing to a noted gap. For additional fixation, predrilling was performed from the lateral aspect of the C2 spinous process in a medioventral direction at approximately 50° relative to its longitudinal axis, and three 1.2 mm cortical screws (ARIX Vet) were inserted. (Figure <xref rid="vsu70123-fig-0004" ref-type="fig">4C,D</xref>).</p><p>On intraoperative CT imaging, mild dorsal compression caused by the distal portion of the C1 dorsal arch and a slight cranial vault penetration by one occipital screw were identified. The penetrating screw was removed during the same anesthetic episode, after which the transected nuchal ligament was reattached and the surgical site was irrigated and closed in layers using standard techniques. The transected nuchal ligament was reattached to the adjacent musculature using horizontal mattress sutures with absorbable monofilament material (3‐0 polydioxanone).</p></sec></sec><sec sec-type="results" id="vsu70123-sec-0013"><label>3</label><title>RESULTS</title><p>Postoperative CT demonstrated resolution of ventral compression of the spinal cord at the craniocervical junction, consistent with effective ventral reduction (Figure <xref rid="vsu70123-fig-0005" ref-type="fig">5A–C</xref>). The screws were securely placed within the pedicles as planned, with no evidence of spinal canal penetration (Figure <xref rid="vsu70123-fig-0005" ref-type="fig">5D–F</xref>).</p><fig position="float" fig-type="FIGURE" id="vsu70123-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>(A) Preoperative computed tomography (CT) scan and (B) postoperative CT scan demonstrating relief of ventral spinal cord compression at the craniocervical junction (arrowhead). (C) Three‐dimensional reconstruction of the postoperative CT scan illustrates the comparison between the preoperative surgical plan (pink) and the actual postoperative outcome (white), demonstrating a slight cranioventral rotation of C2–4 and subsequent ventral reduction of C1. Postoperatively placed screws in (D) C1, (E) C3, and (F) C4 are properly positioned within the pedicles without breaching the spinal canal.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="VSU-55-1431-g006.webp"/></fig><p>Clinical reassessments were performed at 2 weeks and at 2, 3, 12, and 33 months postoperatively. The dog regained the ability to stand by 2 weeks and to walk by 2 months. By 3 months, postural reactions had nearly returned to normal and remained stable through the 33‐month follow‐up. At that time, the dog was ambulatory with mild ataxia, and cervical pain had nearly resolved.</p><p>At the 33‐month follow‐up, the owner reported increased activity, appetite, and bodyweight compared with the preoperative period. The Helsinki Chronic Pain Index score improved from 40/44 preoperatively to 24/44, consistent with reduced pain and improved quality of life. No obvious cervical pain was detected on palpation at that time, and the residual HCPI score was considered largely attributable to concurrent congenital shoulder luxation, scapular anomaly, and severe medial patellar luxation rather than persistent spinal pain.</p><p>Serial radiographic evaluations demonstrated that the implant remained stable, with no evidence of loosening or displacement immediately after surgery or at 12, and 33 months postoperatively (Figure <xref rid="vsu70123-fig-0006" ref-type="fig">6</xref>).</p><fig position="float" fig-type="FIGURE" id="vsu70123-fig-0006" orientation="portrait"><label>FIGURE 6</label><caption><p>Representative lateral and dorsoventral radiographs of the craniocervical junction. (A–D) Lateral radiographs obtained preoperatively (A), immediately after surgery (B), and at 12 (C) and 33 months (D) postoperatively. (E–H) Corresponding dorsoventral radiographs obtained at the same time points. Implant positioning and construct stability were maintained throughout follow‐up without evidence of loosening or displacement.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="VSU-55-1431-g005.webp"/></fig></sec><sec sec-type="discussion" id="vsu70123-sec-0014"><label>4</label><title>DISCUSSION</title><p>This case report describes the application of dorsal occipito‐cervical fixation using a patient‐specific implant in a small‐breed dog with multiple congenital CCJAs. The patient initially showed mild neurologic deficits that progressed to non‐ambulatory tetraparesis. Advanced imaging revealed a combination of AAI, occipital condylar hypoplasia, hypoplasia of the ventral arch of the atlas, and congenital C2–C4 vertebral fusion.</p><p>Congenital cervical vertebral fusion, as observed in this patient, has been reported in both veterinary and human medicine to alter the normal biomechanical loading at adjacent segments.<xref rid="vsu70123-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="vsu70123-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="vsu70123-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="vsu70123-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="vsu70123-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> In human patients with Klippel–Feil syndrome (KFS), fused cervical segments are thought to act as significant lever arms, increasing mobility and stress at adjacent non‐fused joints, thereby predisposing these areas to instability and neurologic deterioration.<xref rid="vsu70123-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="vsu70123-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="vsu70123-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> Although this case did not fulfill the diagnostic criteria for KFS, the biomechanical principle may be similar, where congenital fusion, combined with other malformations, shifts abnormal forces to the occipitoatlantoaxial complex.</p><p>Such altered force distribution may result in progressive ligamentous strain and eventual structural failure, as observed in this case culminating in AOD. A similar mechanism has been proposed in dogs with cervical block vertebrae,<xref rid="vsu70123-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> although reports directly linking these changes to the AOD are rare. Further studies are warranted to determine whether fusion‐related biomechanical stresses in dogs are parallel to those described in human KFS and whether early recognition of such patterns could inform preventative stabilization strategies.</p><p>Surgical stabilization is generally indicated in cases of progressive instability accompanied by neurologic deficits. Ventral fixation is typically preferred for atlantoaxial instability; however, in this patient, severe hypoplasia of the C1 ventral arch and occipital condyles provided insufficient and unfavorably oriented bone stock for safe ventral screw purchase, rendering ventral bridging stabilization between C2 and the occipital condyles impracticable. A dorsal approach was therefore selected, allowing cranial extension of fixation points and potentially more favorable distribution of biomechanical forces.<xref rid="vsu70123-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+</p><p>In this case, the use of a patient‐specific dorsal occipito‐cervical implant enabled controlled realignment and stabilization in the presence of multiple CCJAs and severe anatomical constraints. Rather than relying on exact cortical matching, the implant design incorporated predefined region‐specific geometric constraints, which restricted orientation freedom along the cervical spine (C1–C4) and enabled reproducible implant positioning despite unavoidable intraoperative variability.</p><p>Occipital implant positioning required partial reliance on visual assessment, which represents a potential limitation of the current technique and may affect reproducibility across surgeons. However, this dependency was mitigated by predefined safety margins incorporated into the implant geometry, conservative screw length selection based on CT‐derived bone thickness, and verification of hole–bone alignment prior to guide‐assisted drilling.</p><p>Notably, the implant‐specific drill guide was not used to achieve reduction or to determine implant positioning. Instead, reduction and initial fixation were first achieved using the implant itself, after which the drill guide was selectively applied to standardize pedicle screw drilling relative to the established implant position. This implant‐first sequencing reduced surgeon‐dependent variability during the most technically demanding step of fixation, without requiring implant removal or repositioning. Future refinements focusing on further integration of implant‐based guiding systems may help improve procedural reproducibility while preserving the implant‐first reduction strategy.</p><p>Postoperative imaging confirmed accurate realignment and secure screw placement without compromising the spinal canal (Figure <xref rid="vsu70123-fig-0005" ref-type="fig">5D–F</xref>). Long‐term follow‐up over 33 months showed sustained neurologic improvement and implant stability. These results suggest that patient‐specific implants can provide an effective solution in cases in which conventional fixation methods are limited by anatomical variations or size constraints. Although bone fusion was not performed in this case, it may further enhance long‐term durability in future applications.</p><p>The primary limitation of this report is that it describes a single case, and the findings may not be generalizable to other patients or breeds. The proposed biomechanical explanation for instability is based on imaging interpretation and clinical progression, rather than direct biomechanical testing or histopathologic analysis. Potential failure modes include loosening of non‐locking screws under cyclic loading and fatigue failure of the implant in the absence of bone fusion. In the present 0.94‐kg patient, the low bodyweight and implant geometry, which minimized unfavorable pull‐out vectors, may have contributed to the absence of radiographic evidence of screw loosening or implant failure over 33 months, but similar durability cannot be assumed in larger patients. Although the follow‐up period was extended to 33 months, only radiography and neurologic examination were repeated at the final recheck, without advanced imaging such as CT or MRI, which may have limited the detection of subtle changes. Comparative studies involving multiple surgeons, institutions, and larger case series are required to further evaluate the reproducibility and broader applicability of this technique, particularly given the partial reliance on intraoperative visual assessment during implant positioning.</p><p>In summary, dorsal occipito‐cervical stabilization using a patient‐specific implant and drill guide provided precise realignment and fixation in a small‐breed dog with complex CCJAs. This technique addresses anatomical constraints that limit conventional approaches and results in sustained functional improvement. Early recognition of progressive cervical instability and timely surgical intervention may improve the long‐term outcomes in similar cases.</p></sec><sec id="vsu70123-sec-0015"><title>AUTHOR CONTRIBUTIONS</title><p>Kwon T, DVM: Conception and design of the study, management of the patient, acquisition and interpretation of the data, and drafting of the manuscript. Kang K, DVM: Interpretation of data and critically revised the manuscript. Lim J, DVM, PhD, DACVIM: Interpretation of data and critically revised the manuscript. Cho C, DVM: Interpretation of data and critically revised the manuscript. Kang B, DVM, PhD, DAiCVS, DKCVS: Conception and design of the study, contribution to patient diagnosis and management, surgery, and critically revised the manuscript. All authors contributed to the manuscript editing and approved the final submitted version.</p></sec><sec id="vsu70123-sec-0017"><title>FUNDING INFORMATION</title><p>This work was supported by the National Research Foundation of Korea (NRF) grant funded by the Korea government (MSIT) (no. 2023R1A2C1003001).</p></sec><sec sec-type="COI-statement" id="vsu70123-sec-0018"><title>CONFLICT OF INTEREST STATEMENT</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="vsu70123-sec-0016"><title>ACKNOWLEDGMENTS</title><p>ChatGPT (OpenAI, GPT‐5, August 2025) was used for English language editing.</p></ack><sec sec-type="data-availability" id="vsu70123-sec-0020"><title>DATA AVAILABILITY STATEMENT</title><p>All data generated during this study are included in this manuscript.</p></sec><ref-list id="vsu70123-bibl-0001" content-type="cited-references"><title>REFERENCES</title><ref id="vsu70123-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vsu70123-cit-0001">
+<string-name name-style="western">
+<surname>Cerda‐Gonzalez</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dewey</surname>
+<given-names>CW</given-names>
+</string-name>. <article-title>Congenital diseases of the craniocervical junction in the dog</article-title>. <source>Vet Clin North Am Small Anim Pract</source>. <year>2010</year>;<volume>40</volume>:<fpage>121</fpage>‐<lpage>141</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2009.10.001</pub-id><pub-id pub-id-type="pmid">19942060</pub-id></mixed-citation></ref><ref id="vsu70123-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vsu70123-cit-0002">
+<string-name name-style="western">
+<surname>Loughin</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marino</surname>
+<given-names>DJ</given-names>
+</string-name>. <article-title>Atlantooccipital overlap and other craniocervical junction abnormalities in dogs</article-title>. <source>Vet Clin North Am Small Anim Pract</source>. <year>2016</year>;<volume>46</volume>:<fpage>243</fpage>‐<lpage>251</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2015.10.008</pub-id><pub-id pub-id-type="pmid">26631588</pub-id></mixed-citation></ref><ref id="vsu70123-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vsu70123-cit-0003">
+<string-name name-style="western">
+<surname>Waschk</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vidondo</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carrera</surname>
+<given-names>I</given-names>
+</string-name>, et al. <article-title>Craniovertebral junction anomalies in small breed dogs with atlantoaxial instability: a multicentre case‐control study</article-title>. <source>Vet Comp Orthop Traumatol</source>. <year>2019</year>;<volume>32</volume>:<fpage>33</fpage>‐<lpage>40</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1055/s-0038-1675797</pub-id><pub-id pub-id-type="pmid">30485878</pub-id></mixed-citation></ref><ref id="vsu70123-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vsu70123-cit-0004">
+<string-name name-style="western">
+<surname>Plessas</surname>
+<given-names>IN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Volk</surname>
+<given-names>HA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rusbridge</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vanhaesebrouck</surname>
+<given-names>AE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jeffery</surname>
+<given-names>ND</given-names>
+</string-name>. <article-title>Comparison of gabapentin versus topiramate on clinically affected dogs with Chiari‐like malformation and syringomyelia</article-title>. <source>Vet Rec</source>. <year>2015</year>;<volume>177</volume>:<fpage>288</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.103234</pub-id><pub-id pub-id-type="pmid">26269418</pub-id></mixed-citation></ref><ref id="vsu70123-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vsu70123-cit-0005">
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>K‐B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jeong</surname>
+<given-names>J‐M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jeon</surname>
+<given-names>Y‐J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jeong</surname>
+<given-names>SM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>DH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>HB</given-names>
+</string-name>. <article-title>C1 facetectomy and ventral fixation of occipitoatlantoaxial complex for concurrent congenital atlanto‐occipital dislocation and atlantoaxial instability in a toy poodle</article-title>. <source>Animals</source>. <year>2024</year>;<volume>14</volume>:<fpage>1886</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ani14131886</pub-id><pub-id pub-id-type="pmcid">PMC11240570</pub-id><pub-id pub-id-type="pmid">38997998</pub-id></mixed-citation></ref><ref id="vsu70123-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vsu70123-cit-0006">
+<string-name name-style="western">
+<surname>Tabanez</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gutierrez‐Quintana</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaczmarska</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Evaluation of a novel dorsal‐cemented technique for atlantoaxial stabilization in 12 dogs</article-title>. <source>Life (Basel)</source>. <year>2021</year>;<volume>11</volume>:<elocation-id>1039</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/life11101039</pub-id><pub-id pub-id-type="pmcid">PMC8539997</pub-id><pub-id pub-id-type="pmid">34685410</pub-id></mixed-citation></ref><ref id="vsu70123-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vsu70123-cit-0007">
+<string-name name-style="western">
+<surname>Yu</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kang</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heo</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Accuracy of a patient‐specific 3D‐printed drill guide for placement of bicortical screws in atlantoaxial ventral stabilization in dogs</article-title>. <source>PLoS One</source>. <year>2022</year>;<volume>17</volume>:<elocation-id>e0272336</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0272336</pub-id><pub-id pub-id-type="pmcid">PMC9342780</pub-id><pub-id pub-id-type="pmid">35913954</pub-id></mixed-citation></ref><ref id="vsu70123-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vsu70123-cit-0008">
+<string-name name-style="western">
+<surname>Bailey</surname>
+<given-names>CS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morgan</surname>
+<given-names>JP</given-names>
+</string-name>. <article-title>Congenital spinal malformations</article-title>. <source>Vet Clin North Am: Small Anim Pract</source>. <year>1992</year>;<volume>22</volume>:<fpage>985</fpage>‐<lpage>1015</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0195-5616(92)50089-4</pub-id><pub-id pub-id-type="pmid">1641930</pub-id></mixed-citation></ref><ref id="vsu70123-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vsu70123-cit-0009">
+<string-name name-style="western">
+<surname>Electricwala</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harsule</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chavan</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Electricwala</surname>
+<given-names>JT</given-names>
+</string-name>. <article-title>Complete atlantooccipital assimilation with basilar invagination and atlantoaxial subluxation treated non‐surgically: a case report</article-title>. <source>Cureus</source>. <year>2017</year>;<volume>9</volume>:<elocation-id>e1327</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.7759/cureus.1327</pub-id><pub-id pub-id-type="pmcid">PMC5501708</pub-id><pub-id pub-id-type="pmid">28690960</pub-id></mixed-citation></ref><ref id="vsu70123-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vsu70123-cit-0010">
+<string-name name-style="western">
+<surname>Shen</surname>
+<given-names>FH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Samartzis</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Herman</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lubicky</surname>
+<given-names>JP</given-names>
+</string-name>. <article-title>Radiographic assessment of segmental motion at the atlantoaxial junction in the Klippel‐Feil patient</article-title>. <source>Spine (Phila Pa 1976)</source>. <year>2006</year>;<volume>31</volume>:<fpage>171</fpage>‐<lpage>177</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/01.brs.0000195347.35380.68</pub-id><pub-id pub-id-type="pmid">16418636</pub-id></mixed-citation></ref><ref id="vsu70123-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vsu70123-cit-0011">
+<string-name name-style="western">
+<surname>Tracy</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dormans</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kusumi</surname>
+<given-names>K</given-names>
+</string-name>. <article-title>Klippel‐Feil syndrome: clinical features and current understanding of etiology</article-title>. <source>Clin Orthop Relat Res</source>. <year>2004</year>;<volume>424</volume>:<fpage>183</fpage>‐<lpage>190</lpage>.<pub-id pub-id-type="pmid">15241163</pub-id></mixed-citation></ref><ref id="vsu70123-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vsu70123-cit-0012">
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coolman</surname>
+<given-names>BR</given-names>
+</string-name>. <article-title>Atlantoaxial subluxation in two dogs with cervical block vertebrae</article-title>. <source>J Am Anim Hosp Assoc</source>. <year>2009</year>;<volume>45</volume>:<fpage>305</fpage>‐<lpage>310</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.5326/0450305</pub-id><pub-id pub-id-type="pmid">19887390</pub-id></mixed-citation></ref><ref id="vsu70123-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vsu70123-cit-0013">
+<string-name name-style="western">
+<surname>Fullbier</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tanner</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Henkes</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>Omovertebral bone associated with Sprengel deformity and Klippel‐Feil syndrome leading to cervical myelopathy</article-title>. <source>J Neurosurg Spine</source>. <year>2010</year>;<volume>13</volume>:<fpage>224</fpage>‐<lpage>228</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3171/2010.3.SPINE09665</pub-id><pub-id pub-id-type="pmid">20672958</pub-id></mixed-citation></ref><ref id="vsu70123-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vsu70123-cit-0014">
+<string-name name-style="western">
+<surname>Vaidyanathan</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hughes</surname>
+<given-names>PL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Soni</surname>
+<given-names>BM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Singh</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sett</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Klippel‐Feil syndrome ‐ the risk of cervical spinal cord injury: a case report</article-title>. <source>BMC Fam Pract</source>. <year>2002</year>;<volume>3</volume>:<fpage>6</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/1471-2296-3-6</pub-id><pub-id pub-id-type="pmcid">PMC107839</pub-id><pub-id pub-id-type="pmid">11985781</pub-id></mixed-citation></ref></ref-list></back></article>

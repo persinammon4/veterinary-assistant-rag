@@ -1,0 +1,651 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="tbed1523780" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Transbound Emerg Dis</journal-id><journal-id journal-id-type="iso-abbrev">Transbound Emerg Dis</journal-id><journal-id journal-id-type="pmc-domain-id">4732</journal-id><journal-id journal-id-type="pmc-domain">tbed</journal-id><journal-id journal-id-type="nlm-id">101319538</journal-id><journal-id journal-id-type="publisher-id">TBED</journal-id><journal-title-group><journal-title>Transboundary and Emerging Diseases</journal-title></journal-title-group><issn pub-type="ppub">1865-1674</issn><issn pub-type="epub">1865-1682</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13782623</article-id><article-id pub-id-type="pmcid-ver">PMC13782623.1</article-id><article-id pub-id-type="pmcaid">13782623</article-id><article-id pub-id-type="pmcaiid">13782623</article-id><article-id pub-id-type="pmid">43053465</article-id><article-id pub-id-type="doi">10.1155/tbed/1523780</article-id><article-id pub-id-type="publisher-id">TBED1523780</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>The Antiviral Effect of Soyasaponin‐II Against Porcine Reproductive and Respiratory Syndrome Virus In Vitro and In Vivo</article-title></title-group><contrib-group><contrib id="cr-0001" contrib-type="author"><name name-style="western"><surname>Gao</surname><given-names initials="K">Kexin</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0002" contrib-type="author"><name name-style="western"><surname>Tang</surname><given-names initials="YD">Yan-Dong</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-7025-1364</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0003" contrib-type="author"><name name-style="western"><surname>Pan</surname><given-names initials="S">Siyu</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0004" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="Y">Yanhe</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0005" contrib-type="author"><name name-style="western"><surname>Bai</surname><given-names initials="Y">Yuanzhe</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0006" contrib-type="author"><name name-style="western"><surname>Su</surname><given-names initials="S">Shibo</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0007" contrib-type="author"><name name-style="western"><surname>Zhou</surname><given-names initials="B">Bingqian</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0008" contrib-type="author"><name name-style="western"><surname>Shi</surname><given-names initials="X">Xinqi</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0009" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="H">Haiwei</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-0588-2511</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0010" contrib-type="author"><name name-style="western"><surname>Yu</surname><given-names initials="C">Changqing</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9548-7151</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0011" contrib-type="author"><name name-style="western"><surname>Yang</surname><given-names initials="YB">Yong-Bo</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-4131-0526</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0012" contrib-type="author"><name name-style="western"><surname>An</surname><given-names initials="TQ">Tong-Qing</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-4619-4587</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0013" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="Y">Yanhua</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3645-7024</contrib-id><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0014" contrib-type="author" corresp="yes"><name name-style="western"><surname>Cai</surname><given-names initials="X">Xuehui</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9098-7782</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><address><email>caixuehui@caas.cn</email></address></contrib><contrib id="cr-0015" contrib-type="author" corresp="yes"><name name-style="western"><surname>Wang</surname><given-names initials="S">Shujie</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7020-5410</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>wangshujie@caas.cn</email></address></contrib></contrib-group><contrib-group><contrib id="cr-0016" contrib-type="editor"><name name-style="western"><surname>Samrat</surname><given-names initials="S">Subodh</given-names></name><address><email>sksamrat@pharmacy.arizona.edu</email></address></contrib></contrib-group><aff id="aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">State Key Laboratory of Animal Disease Control and Prevention</named-content>
+<institution>Harbin Veterinary Research Institute</institution>
+<institution>Chinese Academy of Agricultural Sciences</institution>
+<city>Harbin</city>
+<named-content content-type="country-part">Heilongjiang</named-content>
+<country country="CN">China</country>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://caas.cn" ext-link-type="uri">caas.cn</ext-link>
+</aff><aff id="aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Heilongjiang Provincial Key Laboratory of Veterinary Immunology</named-content>
+<city>Harbin</city>
+<country country="CN">China</country>
+</aff><aff id="aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>College of Veterinary Medicine</institution>
+<institution>Northeast Agricultural University</institution>
+<city>Harbin</city>
+<named-content content-type="country-part">Heilongjiang</named-content>
+<country country="CN">China</country>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://neau.edu.cn" ext-link-type="uri">neau.edu.cn</ext-link>
+</aff><aff id="aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<institution>Heilongjiang Research Center for Veterinary Biopharmaceutical Technology</institution>
+<city>Harbin</city>
+<named-content content-type="country-part">Heilongjiang</named-content>
+<country country="CN">China</country>
+</aff><pub-date pub-type="epub"><day>18</day><month>11</month><year>2026</year></pub-date><pub-date pub-type="collection"><year>2026</year></pub-date><volume>2026</volume><issue-id pub-id-type="pmc-issue-id">503610</issue-id><elocation-id>1523780</elocation-id><history><date date-type="rev-recd"><day>08</day><month>10</month><year>2026</year></date><date date-type="received"><day>20</day><month>3</month><year>2026</year></date><date date-type="accepted"><day>11</day><month>10</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>18</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>20</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-20 00:07:41.107"><day>20</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">Copyright © 2026 Kexin Gao et al. Transboundary and Emerging Diseases published by John Wiley &amp; Sons Ltd.</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="TBED-2026-1523780.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:TBED-2026-1523780.pdf"/><abstract><p>Porcine reproductive and respiratory syndrome virus (PRRSV) poses a significant threat to the global swine industry. Currently, there are limited effective antiviral interventions available for PRRSV‐infected farms, underscoring the urgent need for novel antiviral strategies. This study evaluates the antiviral efficacy of soyasaponin‐II (SS‐II) against PRRSV both in vitro and in vivo. The results showed that SS‐II significantly inhibits PRRSV replication in Marc‐145 cells and primary porcine alveolar macrophages (PAMs). In vivo, the SS‐II treatment group exhibited marked alleviation of clinical symptoms and pathological lesions associated with PRRSV infection. Complete blood count (CBC) analysis revealed that oral administration of SS‐II did not significantly alter white blood cell (WBC) or platelet (PLT) counts, nor did it induce additional hematological toxicity. Subsequently, time‐of‐addition and viral life cycle assays indicated that SS‐II exerted its inhibitory effects primarily at the stages of viral RNA transcription and replication, rather than at the earlier stages of viral binding, internalization, and membrane fusion. The direct interaction between SS‐II and 3CLpro was confirmed by biolayer interferometry (BLI) and fluorescence resonance energy transfer (FRET) assays, which demonstrated that 3CLpro is a promising candidate target of SS‐II. Taken together, these findings indicate that SS‐II holds promise as a potential antiviral agent and represents a viable strategy for combating PRRSV infection.</p></abstract><kwd-group><title>Keywords</title><kwd id="kwd-0001">3C-like protease</kwd><kwd id="kwd-0002">antiviral drug</kwd><kwd id="kwd-0003">porcine reproductive and respiratory syndrome virus</kwd><kwd id="kwd-0004">soyasaponin-II</kwd><kwd id="kwd-0005">virus–host interactions</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Natural Science Foundation of Heilongjiang Province</institution><institution-id institution-id-type="doi">10.13039/501100005046</institution-id></institution-wrap>
+</funding-source><award-id>ZD2024C004</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>National Natural Science Foundation of China</institution><institution-id institution-id-type="doi">10.13039/501100001809</institution-id></institution-wrap>
+</funding-source><award-id>32273018</award-id></award-group></funding-group><counts><fig-count count="14"/><table-count count="2"/><ref-count count="38"/><page-count count="21"/><word-count count="8572"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:19.11.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="tbed1523780-cit-2001">
+<string-name name-style="western">
+<surname>Gao</surname>, <given-names>Kexin</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tang</surname>, <given-names>Yan‐Dong</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pan</surname>, <given-names>Siyu</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>Yanhe</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bai</surname>, <given-names>Yuanzhe</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Su</surname>, <given-names>Shibo</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhou</surname>, <given-names>Bingqian</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shi</surname>, <given-names>Xinqi</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>Haiwei</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yu</surname>, <given-names>Changqing</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yang</surname>, <given-names>Yong‐Bo</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>An</surname>, <given-names>Tong‐Qing</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>Yanhua</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cai</surname>, <given-names>Xuehui</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>Shujie</given-names>
+</string-name>, 
+<article-title>The Antiviral Effect of Soyasaponin‐II Against Porcine Reproductive and Respiratory Syndrome Virus In Vitro and In Vivo</article-title>, 
+<source>Transboundary and Emerging Diseases</source>, <volume>2026</volume>, <elocation-id>1523780</elocation-id>, 21 pages, <year>2026</year>. 
+<pub-id pub-id-type="doi">10.1155/tbed/1523780</pub-id>
+<pub-id pub-id-type="pmcid">PMC13782623</pub-id><pub-id pub-id-type="pmid">43053465</pub-id></mixed-citation>
+</p><fn-group id="tbed1523780-ntgp-0001"><fn id="tbed1523780-note-0002"><p>
+<bold>Academic Editor:</bold> Subodh Samrat</p></fn></fn-group></notes></front><body><sec id="sec-0001"><title>1. Introduction</title><p>Porcine reproductive and respiratory syndrome virus (PRRSV) causes reproductive failure in pregnant sows and respiratory disease in pigs across all age groups and is one of the most important pathogens affecting the swine industry [<xref rid="bib-0001" ref-type="bibr">1</xref>, <xref rid="bib-0002" ref-type="bibr">2</xref>]. PRRSV infection can also induce immunosuppression and prime secondary bacterial agent infections [<xref rid="bib-0003" ref-type="bibr">3</xref>–<xref rid="bib-0005" ref-type="bibr">5</xref>]. PRRSV is a small enveloped RNA virus with a linear, single‐stranded, and positive‐sense genome, belonging to the order Nidovirales, family Arteriviridae [<xref rid="bib-0006" ref-type="bibr">6</xref>].</p><p>PRRSV control strategies are mainly based on vaccination, with live‐attenuated and inactivated vaccines commercially available, of which live vaccines are more effective [<xref rid="bib-0007" ref-type="bibr">7</xref>–<xref rid="bib-0010" ref-type="bibr">10</xref>]. Although PRRSV vaccines can offer some level of protection, the genetic diversity of PRRSV resulting from frequent recombination and deletion events enables it to evade neutralization, which poses a significant challenge for PRRSV prevention and control [<xref rid="bib-0011" ref-type="bibr">11</xref>, <xref rid="bib-0012" ref-type="bibr">12</xref>]. Therefore, the clinical development and application of effective anti‐PRRSV drugs are particularly important. Soyasaponin (SS) is a type of saponin widely present in soybeans and their derivatives with different activities and effects on the respiratory, cardiovascular, nervous systems, and immune systems [<xref rid="bib-0013" ref-type="bibr">13</xref>, <xref rid="bib-0014" ref-type="bibr">14</xref>]. Both in vivo and in vitro studies have demonstrated that SS possesses anti‐cancer, anti‐mutagenic, hypoglycemic, cholesterol‐lowering, immunomodulatory, neuroprotective, anti‐inflammatory, antioxidant, and anti‐tumor biological activities [<xref rid="bib-0014" ref-type="bibr">14</xref>, <xref rid="bib-0015" ref-type="bibr">15</xref>]. Some studies have shown that SS‐II directly inhibits the replication of herpes simplex virus 1 (HSV‐1), influenza virus (IV), and human immunodeficiency virus (HIV) by inactivating viral particles [<xref rid="bib-0016" ref-type="bibr">16</xref>, <xref rid="bib-0017" ref-type="bibr">17</xref>]. However, the antiviral activity and mechanism of SS‐II against PRRSV have not been reported.</p><p>The 3‐chymotrypsin‐like proteinase (3CLpro) of PRRSV is a nonstructural protein that plays a crucial role in the life cycle of the virus [<xref rid="bib-0018" ref-type="bibr">18</xref>]. Specifically, PRRSV 3CLpro is encoded by the nonstructural protein 4 (Nsp4) and is involved in the processing of the viral polyprotein, which is essential for viral replication and transcription [<xref rid="bib-0019" ref-type="bibr">19</xref>]. PRRSV 3CLpro is responsible for cleaving the large polyprotein encoded by the viral genome into smaller nonstructural proteins [<xref rid="bib-0020" ref-type="bibr">20</xref>]. This cleavage is necessary for the proper functioning of the virus as it allows for the release of proteins that are essential for viral replication, transcription, and assembly.</p><p>In this study, we confirmed the antiviral activity of SS‐II against PRRSV in vitro and in vivo, showing that it targets the post‐entry steps of RNA transcription and replication. We preliminarily proved that SS‐II directly interacts with viral 3CLpro and inhibits its activity, thereby preventing viral replication. Our results highlight the potential utility of SS‐II as a novel strategy to alleviate PRRSV disease.</p></sec><sec id="sec-0002"><title>2. Materials and Methods</title><sec id="sec-0003"><title>2.1. Cell Lines and Viruses</title><p>Marc‐145 cells, an African green monkey embryonic kidney epithelial cell line, were stored in our lab and cultured in Dulbecco’s modified Eagle’s medium (DMEM) (Sigma‐Aldrich, MA, USA) supplemented with 10% fetal bovine serum (FBS) (Procell, Wuhan, China). Porcine alveolar macrophages (PAMs) were isolated from the lungs of 4‐week‐old specific‐pathogen‐free (SPF) piglets. Briefly, lungs were aseptically excised and subjected to bronchoalveolar lavage (BAL) using ice‐cold sterile phosphate‐buffered saline (PBS) supplemented with antibiotics, instilled via the trachea. The BAL fluid was collected and centrifuged at 500 × <italic toggle="yes">g</italic> for 10 min at 4°C, and the resulting cell pellet was washed twice with cold PBS. Cells were then resuspended in RPMI‐1640 medium (Sigma‐Aldrich, MA, USA) supplemented with 8% FBS, seeded into culture dishes, and incubated at 37°C under 5% CO<sub>2</sub> for 4 h to facilitate adherence. Nonadherent cells were discarded, and the adherent population was confirmed as PAMs. RK‐13 cells (ATCC CCL‐37), a stable cell line of rabbit kidney, were stored in the equine disease research team of our institute and cultured in Eagle’s minimum essential medium (EMEM) (Capricorn Scientific, Ebsdorfergrund, Germany) supplemented with 10% FBS.</p><p>Four strains of type 2 PRRSV, including VR‐2332 (prototype strain of PRRSV‐2 isolated from USA), classical CH‐1a (the first strain isolated in China), the highly pathogenic HuN4 (HP‐PRRSV representative strain in China), and NADC30‐like (current predominant strain in China) strains, were stored in our lab and propagated in Marc‐145 cells in DMEM supplemented with 2% FBS (basal medium) [<xref rid="bib-0010" ref-type="bibr">10</xref>, <xref rid="bib-0021" ref-type="bibr">21</xref>]. Equine arteritis virus (EAV), a highly cell culture‐adapted laboratory variant of the original Bucyrus, strain of EAV (ATCC VR‐796; Manassas, VA). The virus titers were determined by 50% tissue culture infective dose (TCID<sub>50</sub>).</p></sec><sec id="sec-0004"><title>2.2. Preparation and Cytotoxicity of SS‐II</title><p>SS‐II with purity ≥ 98% was purchased from Beijing beiterenkang Biotech Co., Ltd. (Beijing, China) and dissolved to 1 mg/mL stock concentration in methanol (Tianjin Fuyu Fine Chemical Co., Ltd., Tianjin, China) prior to storage at −20°C. SS‐II was diluted using basal medium before the experiment, and the final concentration of methanol in the culture medium was less than 2%.</p></sec><sec id="sec-0005"><title>2.3. The 50% Cytotoxic Concentration (CC50) and 50% Inhibition Concentration (IC50) Assays</title><p>The CC50 and IC50 values of SS‐II were determined using the Cell Counting Kit‐8 (CCK‐8) (Dojindo, Japan) according to the manufacturer’s instructions. For CC50 evaluation, twofold dilutions of SS‐II starting from 80 to 160 μg/mL were applied to Marc‐145 cells or PAMs in 96‐well plates, incubated for 48 or 24 h at 37°C, respectively, and optical density at 450 nm (OD 450 nm) was measured after the addition of CCK‐8 solution. For IC50 determination, SS‐II (0, 2, 4, 6, 8, 10, 12.5, 15, and 20 μg/mL) was mixed with PRRSV at a multiplicity of infection (MOI) of 0.05 and added to Marc‐145 cell‐coated plates, followed by incubation under the same conditions. Both CC50 and IC50 values were calculated using GraphPad Prism 9.0 software, and the selectivity index (SI) was determined as the ratio of CC50–IC50.</p></sec><sec id="sec-0006"><title>2.4. Indirect Immunofluorescence Assay (IFA)</title><p>Cells were cultured in 12‐well plates and infected with PRRSV for 2 h and then treated with various concentrations of SS‐II. After incubating for 48, 24, or 12 h, cells were fixed with 4% paraformaldehyde for 15 min and permeabilized with 0.01% Triton X‐100 for 15 min at 4°C [<xref rid="bib-0022" ref-type="bibr">22</xref>]. After washing three times with PBS, cells were blocked with 1% bovine serum albumin (BSA) for 50 min at 37°C, followed by incubation for 2 h at 37°C with mouse monoclonal antibody against PRRSV N‐protein, Nsp2 (from our lab), and dsRNA (J2; Cell Signaling Technology, USA). Next, cells were incubated with the indicated secondary antibodies at 37°C for 1 h and 4′,6‐diamidino‐2‐phenylindole dihydrochloride (DAPI) (Beyotime, Shanghai, China) for another 15 min. Immunofluorescence was captured using a Leica DMI 4000B fluorescence microscope (Leica, Wetzlar, Germany). The number of total cells and infected cells was determined by counting the blue and red/green fluorescent spots on each IFA image. The infection rate was calculated as the percentage number of infected cells relative to the total number of cells. The relative percentage of infected cells was the ratio of the infection rate in the SS‐II‐treated group to the methanol‐treated control group.</p></sec><sec id="sec-0007"><title>2.5. RNA Extraction and Quantitative Real‐Time PCR (RT‐qPCR)</title><p>PRRSV RNA was extracted using the SimplyP total RNA extraction kit (Bioer, Hangzhou, China) according to the manufacturer’s instructions. For the TaqMan probe PCR method, reverse transcription and qPCR were performed using the One‐Step PrimeScript RT‐qPCR Kit (TaKaRa, Beijing, China), and quantification of PRRSV ORF7 gene copy number was performed using the procedure described in a previous report [<xref rid="bib-0023" ref-type="bibr">23</xref>]. Table <xref rid="tbl-0001" ref-type="table">1</xref> displays probes and the specific primer sequences for the ORF7 gene. For the SYBR Green PCR method, RNA was reverse‐transcribed into first‐strand cDNA using a PrimeScript RT Master Mix (Perfect Real Time) (TaKaRa, Beijing, China), and qPCR was performed using a ChamQ Universal SYBR qPCR Master Mix (Vazyme, Nanjing, China) to test cytokines. GAPDH served as an endogenous control for the normalization of total RNA input, and relative gene expression levels were determined using the 2<sup>−ΔΔCt</sup> method. The primer sequences employed in the qPCR are detailed in Table <xref rid="tbl-0001" ref-type="table">1</xref>.</p><table-wrap position="float" id="tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Real‐time PCR primer sequences.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Gene</th><th align="center" rowspan="1" colspan="1">Forward primer(5′–3′)</th><th align="center" rowspan="1" colspan="1">Reverse primer(5′–3′)</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">PRRSV‐ORF7</td><td align="center" rowspan="1" colspan="1">TTGTGCTTGCTAGGCCGC</td><td align="center" rowspan="1" colspan="1">ACGACAAATGCGTGGTTATCA</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p>PRRSV‐probe</p></list-item><list-item><p>IFN‐β</p></list-item><list-item><p>IFN‐γ</p></list-item><list-item><p>IL‐1β</p></list-item><list-item><p>IL‐6</p></list-item><list-item><p>CXCL8</p></list-item><list-item><p>IL‐10</p></list-item><list-item><p>IL‐18</p></list-item><list-item><p>TNF‐α</p></list-item><list-item><p>GAPDH</p></list-item><list-item><p>gRNA</p></list-item><list-item><p>sgRNA2</p></list-item><list-item><p>sgRNA3</p></list-item><list-item><p>sgRNA4</p></list-item><list-item><p>sgRNA5</p></list-item><list-item><p>sgRNA6</p></list-item><list-item><p>sgRNA7</p></list-item></list>
+</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p>FAM‐TCTGGCCCCTGCCCA‐MGB</p></list-item><list-item><p>GCACTGGCTGGAATGAAAC</p></list-item><list-item><p>GCTCTGGGAAACTGAATGAC</p></list-item><list-item><p>GACCCCAAAAGATACCCAAA</p></list-item><list-item><p>ATGAGAAGTGTGAAAACAG</p></list-item><list-item><p>GGGTCTCTGCTGGAGGACT</p></list-item><list-item><p>ACCAGATGGGCGACTTGTTG</p></list-item><list-item><p>ACATAAGCCGTGTTTGAGG</p></list-item><list-item><p>CCAATGGCAGAGTGGGTATG</p></list-item><list-item><p>CTTCACGACCATGGAGAAGG</p></list-item><list-item><p>CACCTTGCTTCCGGAGTTG</p></list-item><list-item><p>CACCTTGCTTCCGGAGTTG</p></list-item><list-item><p>CACCTTGCTTCCGGAGTTG</p></list-item><list-item><p>CACCTTGCTTCCGGAGTTG</p></list-item><list-item><p>CACCTTGCTTCCGGAGTTG</p></list-item><list-item><p>CACCTTGCTTCCGGAGTTG</p></list-item><list-item><p>CACCTTGCTTCCGGAGTTG</p></list-item></list>
+</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p>AGGCACAGCTTCTGTACTC</p></list-item><list-item><p>TCTCTGGCCTTGGAACATAG</p></list-item><list-item><p>TCTGCTTGAGAGGTGCTGATG</p></list-item><list-item><p>CATTTGTGGTGGGGTTAGGG</p></list-item><list-item><p>CCCCATCACTCTCTGCCTTC</p></list-item><list-item><p>TCTCTGCCTTCGGCATTACG</p></list-item><list-item><p>CACTGCACAGAGATGGTTAC</p></list-item><list-item><p>TGAAGAGGACCTGGGAGTAG</p></list-item><list-item><p>CCAAGCAGTTGGTGGTACAG</p></list-item><list-item><p>GAGAGACCGTGCACTGAGACATC</p></list-item><list-item><p>CAGCCAACCGGCGATTGTGAA</p></list-item><list-item><p>GCAAAGCGGGCATACCGTGT</p></list-item><list-item><p>ACGAAGTCTGATGCTGCGGTG</p></list-item><list-item><p>CTGGCGTTGACGAGCACAGCA</p></list-item><list-item><p>CATCACTGGCGTGTAGGTAATGGA</p></list-item><list-item><p>GGCTTCTCCGGGTTTTTCTTCCTA</p></list-item></list>
+</td></tr></tbody></table><table-wrap-foot><fn id="tbed1523780-note-0003"><p>Abbreviations: gRNA, genomic RNA; sgRNA, subgenomic RNA [<xref rid="bib-0024" ref-type="bibr">24</xref>].</p></fn></table-wrap-foot></table-wrap></sec><sec id="sec-0008"><title>2.6. Antiviral Activity Assay In Vitro</title><p>For the antiviral activity assay, PRRSV (MOI = 0.05) was diluted in the basal medium of 24‐well plates and incubated at 37°C for 2 h, after which the supernatants were removed and replaced with the basal medium containing different concentrations of SS‐II. Cells and supernatants were collected at 48 h post infection (hpi) for Marc‐145 cells or 24 hpi for PAMs. To determine the timing of SS‐II inhibition during the PRRSV infection cycle, time‐of‐addition experiments were conducted with three treatment approaches: pretreatment, cotreatment, and post‐treatment. Marc‐145 cells in 24‐well plates were infected with PRRSV HuN4 (MOI = 0.05) for 2 h at 37°C. For pretreatment, cells were incubated with SS‐II for 2 h prior to infection. For cotreatment, SS‐II was added to the PRRSV inoculum and coincubated for 2 h. For post‐treatment, SS‐II was added at 2, 4, 6, and 8 hpi. Methanol was used as the vehicle control. Infectious virus titers were determined by end‐point dilution, viral mRNA levels were quantified by RT‐qPCR, and PRRSV‐infected cells were counted using IFA.</p></sec><sec id="sec-0009"><title>2.7. Viricidal Assay</title><p>In order to investigate the direct interaction between SS‐II and the virus, PRRSV (MOI = 0.1) was mixed with different concentrations of SS‐II in a basal medium and incubated for 2 h at 37°C. Then, the virus and the drug were separated by ultrafiltration centrifugation. Briefly, the mixture of virus and drug was transferred to a 2 mL ultrafiltration tube with a molecular weight 30 kDa cut‐off (Amicon, Merck, Germany) centrifuged at 7500 × <italic toggle="yes">g</italic> for 10 min at 4°C. PRRSV particles captured in the ultrafiltration tube were rinsed twice with basal medium to eliminate residual drug, resuspended in basal medium, and used to infect Marc‐145 cells in 24‐well plates for 2 h at 37°C. Subsequently, the cells were washed three times with PBS and cultured in basal medium for another 48 h at 37°C. Thereafter, samples were collected for virus titration by endpoint dilution assay, and PRRSV‐infected cells count by IFA.</p></sec><sec id="sec-0010"><title>2.8. Adsorption Assay</title><p>Marc‐145 cells were seeded to 80% confluence in 24‐well plates and cultured with basal medium containing SS‐II (20 μg/mL) or methanol for 2 h at 37°C and then placed at 4°C for 30 min. The supernatant was discarded and cells were washed twice with pre‐cooled PBS, followed by addition of PRRSV HuN4 (MOI = 1), PRRSV HuN4 (MOI = 1) diluted in basal medium containing 20 μg/mL SS‐II (or 2% methanol as control), and incubated for 2 h at 4°C to allow virus–cell binding. Thereafter, the cells were washed three times with precooled PBS to remove the unbound virus, and PRRSV ORF7 RNA levels were quantified by RT‐PCR to assess viral attachment.</p></sec><sec id="sec-0011"><title>2.9. Virus Internalization Assay</title><p>Marc‐145 cells were cultured in 24‐well plates to 80% confluence, then inoculated with PRRSV HuN4 (MOI = 1) and incubated at 4°C for 1 h. The cells were washed three times with precooled PBS to remove free virus particles, then basal medium containing SS‐II (or methanol as control) was added, and the mixture was incubated at 37°C for 2 h. Cells were subsequently washed three times with citrate buffer (pH = 3) to remove uninternalized virus, and intracellular levels of PRRSV ORF7 mRNA were measured by RT‐qPCR.</p></sec><sec id="sec-0012"><title>2.10. Membrane Fusion Assay</title><p>Purified PRRSV HuN4 was first labeled with the lipophilic dye 1,1′‐dioctadecyl‐3,3,3′,3′‐tetramethylindodicarbocyanine, 4‐chlorobenzenesulfonate salt (DiD) according to the manufacturer’s instructions using the Cell Plasma Membrane Staining Kit with DiD (Beyotime, China) [<xref rid="bib-0010" ref-type="bibr">10</xref>]. PRRSV stocks were concentrated via ultracentrifugation at 40,000 rpm for 3 h at 4°C. The precipitate was resuspended in dye buffer and incubated with DiD for 2 h with gentle vortexing in the dark at room temperature. Free DiD was removed by ultracentrifugation at 30,000 rpm for 16 h through a 50% (wt/vol) CsCl gradient. The visible virus band was collected, then concentrated through ultracentrifugation at 28,800 rpm for 4 h at 4°C, filtered through a 0.22 µm syringe filter, and stored at −80°C. Marc‐145 cells were seeded on coverslips in 24‐well plates and pretreated with SS‐II (or 2% methanol) for 2 h and prechilled for 15 min at 4°C. The cells were then infected with DiD‐labeled PRRSV particles (MOI = 10) on ice for 30 min. Unbound virus was washed three times with cold PBS, and SS‐II was added to the cells. Virus membrane fusion was initiated by incubating the cells at 37°C. After 1.5 h of incubation period, cells were fixed with 4% paraformaldehyde for 10 min followed by three washes with PBS at room temperature. Nuclear DNA was then stained with DAPI. Image fields were randomly selected, and 10 snapshots were taken in the DiD channel using a Leica confocal microscope. The fluorescence intensity of the red signals was quantified and analyzed using ImageJ software by applying uniform background subtraction and consistent thresholding parameters across all the snapshots.</p></sec><sec id="sec-0013"><title>2.11. Virus Replication and Release Assay</title><p>Marc‐145 cells were inoculated with PRRSV HuN4 (MOI = 1), incubated for 2 h at 37°C, and then the supernatant was discarded and replaced with DMEM containing 2% FBS. For virus replication assays conducted at 6 hpi, the cells were washed three times with PBS to remove residual virus and then incubated in fresh basal medium containing 20 μg/mL SS‐II or vehicle control at 37°C. At 7, 8, and 9 hpi, PRRSV genomes were quantified in cells by qRT‐PCR. For virus release assays conducted at 18 hpi, the culture medium was replaced with a fresh basal medium supplemented with either 20 μg/mL SS‐II or vehicle control, followed by a 60‐min incubation at 37°C. Subsequently, cells and corresponding supernatants were harvested separately, and viral titers in both fractions were quantified independently via the TCID<sub>50</sub> assay.</p></sec><sec id="sec-0014"><title>2.12. Molecular Docking</title><p>Initially, we selected PRRSV proteins that have been structurally resolved and are publicly available in the Protein Data Bank (PDB). Specifically, the following three‐dimensional (3D) structures were retrieved from the RCSB PDB and used as docking targets: N protein (PDB ID: 1p65), Nsp1 (PDB ID: 3mtv, 3ifu), Nsp4 (PDB ID: 5y4l), Nsp7 (PDB ID: 5i65), Nsp10 PP1b protein (PDB ID: 6jdu), Nsp11 (PDB ID: 5da1), and helicase PGQ (PDB ID: 6lkx). Due to the critical role of PRRSV RdRp in viral RNA synthesis, its 3D structure was not available in the PDB. Therefore, we predicted its structure using the AlphaFold Server, based on the HuN4 RdRp sequence (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="ABR26249.1">ABR26249.1</ext-link>) from NCBI, and included it as an additional docking target. In addition, in order to analyze the binding situation of SS‐II with other arteriviruses proteinase, we selected the 3CLpro (PDB ID: 1MBM) of equine arthritic virus to assess the cross‐reactivity. For all docking experiments, AutoDockTools 1.5.2 was employed. The docking box was defined to fully encompass the binding pocket of each receptor, typically centered on the catalytic or functionally important residues, with dimensions set to 60 × 60 × 60 Å<sup>3</sup> to ensure adequate sampling of the conformational space. Receptor proteins were preprocessed to assign protonation states at physiological pH (7.4) using the “simple docking” module, which considers standard protonation states for ionizable residues based on empirical rules and the local environment. The ligand, SS‐II, was obtained as a 2D structure from PubChem and converted into a 3D conformation using the Chem3D software. The resulting 3D structure was then prepared for docking by adding hydrogens, assigning partial charges, and generating torsional degrees of freedom. Finally, PyMOL was used to visualize the 3D structure of the SS‐II domain and analyze the docking poses for key interactions.</p></sec><sec id="sec-0015"><title>2.13. Plasmid Construction, Recombinant Protein Expression, and Purification</title><p>The coding sequence of 3CLpro from PRRSV HuN4 was reverse transcribed, amplified by PCR, and subsequently cloned into a pET‐30a vector with His‐tag. Recombinant plasmids harboring PRRSV 3CLpro were confirmed by sequencing and transformed into <italic toggle="yes">Escherichia coli</italic> BL<sub>21</sub> (DE3) cells. Recombinant protein expression was induced using 0.6 mM isopropyl β‐D‐thiogalactoside (IPTG) for 20 h at 16°C and evaluated using 12.5% SDS–PAGE. His‐tagged recombinant PRRSV 3CLpro protein was purified utilizing BeyoGold His‐tag purification resin (Beyotime, Shanghai, China) and eluted with an elution buffer consisting of 100 mM imidazole in 50 mM Tris‐HCl at pH 8.0.</p></sec><sec id="sec-0016"><title>2.14. Biolayer Interferometry (BLI) Assay</title><p>BLI was employed to investigate intermolecular interactions between PRRSV Nsp4 and SS‐II by the Octet Red system (Octet RED96e, Sartorius, Germany). The reaction mixture underwent desalting via regenerated cellulose dialysis membranes (Beyotime, Shanghai, China). PRRSV Nsp4 was immobilized onto Ni‐NTA biosensors (18‐5101, Sartorius, Germany), and these captured biosensors were individually immersed in wells containing varying concentrations of SS‐II (31.25, 62.5, 125, 250, and 500 μM). Control sensors containing PRRSV Nsp4 without SS‐II served as a baseline correction for drift compensation. Reference responses were obtained from wells containing various ligand concentrations devoid of loading proteins. Association and dissociation responses were analyzed using Octet Data Acquisition software (Sartorius). Langmuir’s one‐to‐one binding model was applied to fit the interferometric data appropriately. Diagrams were generated utilizing GraphPad Prism version 9.0.</p></sec><sec id="sec-0017"><title>2.15. Fluorescence Resonance Energy Transfer (FRET) Assay</title><p>To evaluate the inhibitory effect of SS‐II on PRRSV‐3CLpro, a peptide substrate, Dabcyl‐ KTAYFQLE↓GRHFE‐Edans, was designed based on the cleavage site of PRRSV 3CLpro. This substrate incorporates two fluorophores that form a quenching pair and exhibit FRET. The enzyme activity assay system (200 μL) comprised a 20 µM FRET substrate and varying concentrations of 3CLpro. Reactions were conducted in a black 96‐well plate, with fluorescence monitored at an excitation wavelength of 340 nm and an emission wavelength of 490 nm. After incubation at 25°C for 30 min, fluorescence readings were obtained using a Multiscan Spectrum microplate reader (Enspire, PerkinElmer, USA). For the inhibition assay, the reaction system (200 μL) included 10 µg/mL 3CLpro, 20 µM FRET substrates, and SS‐II at various concentrations. A control group without SS‐II (containing only methanol) was also established. The inhibition percentage was calculated using the following formula: Inhibition rate (%) = 100 × [1 − RFU SS‐II (20 min − 0 min) / RFU methanol (20 min − 0 min)].</p></sec><sec id="sec-0018"><title>2.16. Ethical Statement</title><p>The animal experiments (Approval Number 250625‐02‐GR) were carried out in accordance with recommendations from the Guide for the Care and Use of Laboratory Animals of the Ministry of Science and Technology of China. The protocols were reviewed and approved by the Committee on the Ethics of Animal Experiments of the Harbin Veterinary Research Institute of the Chinese Academy of Agricultural Sciences (CAAS). Pigs were housed in animal biosafety level 2 facilities and cared for by professional veterinarians in the Harbin Veterinary Research Institute of the CAAS.</p></sec><sec id="sec-0019"><title>2.17. Antiviral Effect In Vivo</title><p>To evaluate the antiviral efficacy of SS‐II in vivo, 30‐day‐old pigs (4–6 kg) were obtained from a farm in Harbin and tested negative for ASFV and PRRSV. Pigs were randomly divided into three groups (<italic toggle="yes">n</italic> = 5) and housed in three separate rooms. In the SS‐II treatment group, pigs were infected with PRRSV HuN4 (2 × 10<sup>5</sup> TCID<sub>50</sub>), administered orally with 80 mg/kg SS‐II once a day for 7 days. Pigs were infected with PRRSV and SS‐II untreated in the positive control group, while PRRSV uninfected and SS‐II untreated in the negative control group. Pigs were monitored daily for clinical signs including fever, body weight, lethargy, sneezing, and changes of skin. Fresh porcine whole blood was collected into anticoagulation tubes containing sodium heparin at different time point, and complete blood count (CBC) was measured using an IDEXX ProCyte Dx automated hematology analyzer. All piglets were humanely euthanized on 12 days after infection (dpi), and organ samples (tonsils, lymph nodes, heart, liver, spleen, lungs, and kidneys) of piglets were collected and observed by the histopathological sections.</p></sec><sec id="sec-0020"><title>2.18. Statistical Analysis</title><p>Numerical data were expressed as the mean ± S.D. and were analyzed using Graphpad 9.0 software (GraphPad Software Inc.). Statistical significance was determined by the <italic toggle="yes">t</italic>‐test or one‐way analysis of variance (ANOVA) and the Tukey multiple‐comparison test when more than two groups were compared. <italic toggle="yes">p</italic>‐Values of &lt;0.05 ( <sup>∗</sup>), <italic toggle="yes">p</italic>&lt; 0.01 ( <sup>∗∗</sup>), and <italic toggle="yes">p</italic>&lt; 0.001 ( <sup>∗∗∗</sup>) were considered statistically significant at different groups.</p></sec></sec><sec id="sec-0021"><title>3. Results</title><sec id="sec-0022"><title>3.1. SS‐II Strongly Inhibits Different PRRSV Strains Infection in Marc‐145 Cells</title><p>The structure of SS‐II, as depicted in Figure <xref rid="fig-0001" ref-type="fig">1</xref>A, belongs to the class of triterpenoids and features a complex glycosylation structure, typically comprising one or more sugar moieties attached to the aglycone portion of the saponin. The cellular cytotoxicity of SS‐II in Marc‐145 or PAM cells was first assessed using a CCK‐8 kit, indicating that SS‐II did not significantly affect the viability of Marc‐145 or PAM cells (Figure <xref rid="fig-0001" ref-type="fig">1</xref>B,C) at concentration up to 20 μg/mL, with a calculated 50% cytotoxic concentration (CC50) of 107.8 and 128.4 μg/mL. Thus, we set the highest SS‐II dose for our infectivity experiments at 20 μg/mL. The cytotoxic effect of the methanol used to dissolve SS‐II was also evaluated, and the results showed that 2% (v/v) methanol achieved 100% cell viability in Marc‐145 and PAMs (data not shown), indicating that 2% (v/v) final concentration of methanol had no effect on either Marc‐145 or PAMs.</p><fig-group position="float" id="fig-0001" content-type="Figure" orientation="portrait"><label>Figure 1</label><caption><p>Cytotoxicity and anti‐PRRSV activity of SS‐II in Marc‐145 cells. (A) Chemical structure of SS‐II. The cytotoxicity of SS‐II in Marc‐145 cells and PAMs was determined using the CCK‐8 assay in (B) and (C). (D) Anti‐PRRSV activity of different PRRSV strains (CH‐1a, NADC30‐like, VR‐2332, and HuN4) in Marc‐145 cells was determined by IFA, scale bar = 150 μm. (E) IC50 curves of SS‐II against different strains of PRRSV. Three independent experiments were conducted for each concentration, and the average value was then calculated. Results are expressed as means ± S.D, one‐way ANOVA used to analyze the data;  <sup>∗∗</sup>, <italic toggle="yes">p</italic>&lt; 0.01;  <sup>∗∗∗</sup>, <italic toggle="yes">p</italic>&lt; 0.001.</p></caption><fig position="anchor" fig-type="Figure" id="figpt-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="TBED-2026-1523780-g014.webp"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0002" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="TBED-2026-1523780-g013.webp"/></fig></fig-group><p>Next, we evaluated the antiviral effects of SS‐II against various PRRSV strains, including classic PRRSV CH‐1a, NADC30‐like, VR‐2332, and HP‐PRRSV HuN4 in Marc‐145 cells. IFA of infected PRRSV for 48 h showed that SS‐II effectively suppressed PRRSV replication in a dose‐dependent manner (Figure <xref rid="fig-0001" ref-type="fig">1</xref>D). The 50% inhibitory concentration (IC50) values of SS‐II against the four PRRSV strains were determined (Figure <xref rid="fig-0001" ref-type="fig">1</xref>E) by the CCK‐8 assay to be 6.53 μg/mL (HuN4), 8.521 μg/mL (NADC30‐like), 7.907 μg/mL (VR‐2332), and 7.165 μg/mL (CH‐1a). The SI is utilized to evaluate the therapeutic potential of a drug, with a higher SI value indicating greater potency against the virus. As presented in Table <xref rid="tbl-0002" ref-type="table">2</xref>, the SI values of SS‐II against the four PRRSV strains were consistently above 10. These findings demonstrated that SS‐II effectively inhibits productive PRRSV infection in a strain‐independent manner.</p><table-wrap position="float" id="tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Inhibitory activity of SS‐II against different PRRSV strains in Marc‐145 cells.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th rowspan="2" colspan="1"/><th rowspan="2" colspan="1"/><th colspan="4" align="center" rowspan="1">PRRSV strain</th></tr><tr><th align="center" rowspan="1" colspan="1">CH‐1a</th><th align="center" rowspan="1" colspan="1">NADC30‐like</th><th align="center" rowspan="1" colspan="1">VR2332</th><th align="center" rowspan="1" colspan="1">HuN4</th></tr></thead><tbody><tr><td colspan="2" align="left" rowspan="1">IC50 (μg/mL)</td><td align="center" rowspan="1" colspan="1">5.370</td><td align="center" rowspan="1" colspan="1">8.639</td><td align="center" rowspan="1" colspan="1">7.144</td><td align="center" rowspan="1" colspan="1">5.556</td></tr><tr><td colspan="2" align="left" rowspan="1">SI</td><td align="center" rowspan="1" colspan="1">20.074</td><td align="center" rowspan="1" colspan="1">12.478</td><td align="center" rowspan="1" colspan="1">15.089</td><td align="center" rowspan="1" colspan="1">19.402</td></tr></tbody></table><table-wrap-foot><fn id="tbed1523780-note-0004"><p>
+<italic toggle="yes">Note:</italic> IC50 is the 50% inhibitory concentration.</p></fn><fn id="tbed1523780-note-0005"><p>Abbreviation: SI, selectivity index.</p></fn></table-wrap-foot></table-wrap></sec><sec id="sec-0023"><title>3.2. PRRSV HuN4 Replication Status at Various Time Points Following SS‐II Medication</title><p>To evaluate the antiviral efficacy of SS‐II at varying infection time points, viral titration and IFA were employed to further examine the antiviral effects on HuN4 at 24 and 36 hpi. After HuN4‐infected Marc‐145 cells, progeny virus titers increased significantly at 24 and 36 hpi, whereas treatment with SS‐II significantly reduced titers in a dose‐dependent manner relative to untreated controls (Figure <xref rid="fig-0002" ref-type="fig">2</xref>A). Cells treated with SS‐II (20 μg/mL) had a relative reduction of more than 2 Log<sub>10</sub> TCID<sub>50</sub>/mL in viral titers at 36 hpi relative to those of untreated controls. Similarly, SS‐II concentrations from 5 to 20 μg/mL inhibited N‐protein expression at 24 and 36 hpi (Figure <xref rid="fig-0002" ref-type="fig">2</xref>B), and a clear dose‐dependent reduction in the number of PRRSV‐infected cells (Figure <xref rid="fig-0002" ref-type="fig">2</xref>C).</p><fig position="float" fig-type="Figure" id="fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>SS‐II inhibited PRRSV replication in Marc‐145 cells in a dose‐dependent manner. Marc‐145 cells were infected with PRRSV HuN4 (MOI 0.05) and treated with SS‐II. Viral titers and IFA were measured at 24 and 36 hpi. (A) PRRSV titers were measured using end‐point dilution and expressed as Log<sub>10</sub> TCID<sub>50</sub>/mL. Viral NP expression in SS‐II treated cells was detected by IFA and analyzed using Image J software in (B) and (C). Scale bar = 400 μm. The experiments were repeated three times and results are expressed as means ± S.D, one‐way ANOVA used to analyze the data;  <sup>∗</sup>, <italic toggle="yes">p</italic>&lt; 0.05;  <sup>∗∗∗</sup>, <italic toggle="yes">p</italic>&lt; 0.001.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="TBED-2026-1523780-g012.webp"/></fig></sec><sec id="sec-0024"><title>3.3. SS‐II Inhibits PRRSV Replication in Primary PAM Cells</title><p>Since primary PAMs more closely model the natural host of PRRSV, we also assessed the anti‐PRRSV effect of SS‐II in primary PAMs. Treatment with SS‐II resulted in a clear dose‐dependent reduction in virus production (Figure <xref rid="fig-0003" ref-type="fig">3</xref>A), N‐protein expression (Figure <xref rid="fig-0003" ref-type="fig">3</xref>B), and the number of HuN4‐infected cells at 24 hpi. The relative rates of PRRSV infection decreased (12.0%–44.7%, corresponding to a 100% infection) in the presence of SS‐II at concentrations of 5–20 μg/mL (Figure <xref rid="fig-0003" ref-type="fig">3</xref>C). This result was consistent with that in Marc‐145 cells and further confirmed that SS‐II interferes with productive PRRSV infection.</p><fig position="float" fig-type="Figure" id="fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>SS‐II inhibited PRRSV replication in PAMs in a dose‐dependent manner. PAMs were infected with PRRSV HuN4 (MOI 0.05) and treated with SS‐II. Viral titers and IFA were measured at 24 hpi. (A) PRRSV titers were measured using end‐point dilution and expressed as Log<sub>10</sub> TCID<sub>50</sub>/mL. Viral NP expression in SS‐II treated cells was detected by IFA and analyzed using Image J software in (B). The relative rates of PRRSV infection decreased at different SS‐II concentrations (C). Scale bar = 150 μm. The experiments were repeated three times and results are expressed as means ± S.D, one‐way ANOVA used to analyze the data;  <sup>∗∗∗</sup>, <italic toggle="yes">p</italic>&lt; 0.001.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="TBED-2026-1523780-g011.webp"/></fig></sec><sec id="sec-0025"><title>3.4. SS‐II Suppresses PRRSV Replication Regardless of Treatment Timing</title><p>In order to determine how the timing of SS‐II treatment affects the inhibitory effect of PRRSV HuN4, three different experiments were carried out: (i) preinfection (pretreatment); (ii) during infection (cotreatment); and (iii) postinfection (post‐treatment) (Figure <xref rid="fig-0004" ref-type="fig">4</xref>A). As shown in Figure <xref rid="fig-0004" ref-type="fig">4</xref>B, pretreatment, cotreatment, or post‐treatment with SS‐II resulted in a significant reduction in the infectious viral titer relative to the untreated control, ranging from 0.5 to 2 Log<sub>10</sub> TCID<sub>50</sub>/mL. SS‐II treatment also significantly reduced ORF7 RNA and N‐protein expression (Figure <xref rid="fig-0004" ref-type="fig">4</xref>C,D). Notably, we observed a correlation between SS‐II treatment duration and the antiviral effect in the post‐treatment group, with earlier and longer SS‐II treatment tending to a more pronounced antiviral effect. As shown in Figure <xref rid="fig-0004" ref-type="fig">4</xref>B,C, the most significant antiviral effect was observed when infected cells were treated with SS‐II between 2 and 6 hpi, which was further supported by IFA (Figure <xref rid="fig-0004" ref-type="fig">4</xref>D), with no detectable N‐protein expression in cells treated with SS‐II from 2 to 6 hpi. These data indicated that SS‐II markedly inhibited PRRSV replication in vitro no matter the kind of treatment modes.</p><fig position="float" fig-type="Figure" id="fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>SS‐II inhibited PRRSV replication in pretreatment, cotreatment, and post‐treatment modes. (A) Marc‐145 cells were treated with SS‐II (20 μg/mL) for 2 h before virus infection, during virus infection, or after virus infection, as indicated in the schedule. Cells and supernatants were harvested after 48 h for analysis by measuring virus titers (B), RT‐qPCR (C), and IFA (D) experiments. Scale bar = 400 μm. The experiments were repeated three times and results are expressed as means ± S.D, one‐way ANOVA used to analyze the data;  <sup>∗</sup>, <italic toggle="yes">p</italic>&lt; 0.05;  <sup>∗∗∗</sup>, <italic toggle="yes">p</italic>&lt; 0.001.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="TBED-2026-1523780-g010.webp"/></fig></sec><sec id="sec-0026"><title>3.5. SS‐II Does Not Interact Directly With PRRSV HuN4 Virions</title><p>To ascertain whether SS‐II exerts its inhibitory effect by direct viral interaction, PRRSV HuN4 (MOI = 1) was mixed with varying concentrations of SS‐II in basal medium at 37°C for 2 h, and then, the bound virus was collected by ultrafiltration, resuspended in basal medium, and used to infect Marc‐145 cells (Figure <xref rid="fig-0005" ref-type="fig">5</xref>A). Preincubation of PRRSV HuN4 with SS‐II (5, 10, or 20 μg/mL) did not result in a decreased reproductive capacity of PRRSV in Marc‐145 cells (Figure <xref rid="fig-0005" ref-type="fig">5</xref>B), nor were ORF7 mRNA expression (Figure <xref rid="fig-0005" ref-type="fig">5</xref>C) and N‐protein expression significantly reduced (Figure <xref rid="fig-0005" ref-type="fig">5</xref>D). This result indicated that SS‐II does not directly interact with PRRSV particles.</p><fig position="float" fig-type="Figure" id="fig-0005" orientation="portrait"><label>Figure 5</label><caption><p>SS‐II does not directly interact with PRRSV. (A) PRRSV HuN4 (MOI 0.1) was incubated with various concentrations of SS‐II and PRRSV was isolated by ultrafiltration. (B–D) Marc‐145 cells were infected with recovered PRRSV. At 48 hpi, cells and supernatants were harvested and determined for viral titer using end‐point dilution (B), viral copy number using RT‐qPCR (C), and viral NP using IFA (D). Scale bar = 400 μm. The experiments were repeated three times and results are expressed as means ± S.D, one‐way ANOVA used to analyze the data; ns, not significant.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="TBED-2026-1523780-g009.webp"/></fig></sec><sec id="sec-0027"><title>3.6. SS‐II Treatment Does Not Affect PRRSV Binding, Internalization, and Membrane Fusion, While Affecting PRRSV Replication and Release</title><p>Next, we wanted to determine exactly at what point in the viral life cycle SS‐II was exerting its antiviral effect. We started by confirming that SS‐II was not preventing the binding of PRRSV to cells. To this end, Marc‐145 cells were pretreated with SS‐II and then infected with PRRSV for 2 h at 4°C to maximize virus‐cell binding. There was no significant variation in adsorbed viral copies in the presence or absence of SS‐II (Figure <xref rid="fig-0006" ref-type="fig">6</xref>A). We next evaluated the effect of SS‐II on PRRSV internalization. Cells were pretreated with SS‐II and exposed to PRRSV at 4°C for 2 h; then, inoculum was replaced with basal medium containing SS‐II (or methanol as control) and incubated at 37°C for 2 h to allow virus internalization. There was no difference in total genome copies internalized between samples treated with SS‐II and mock‐treated controls (Figure <xref rid="fig-0006" ref-type="fig">6</xref>B).</p><fig position="float" fig-type="Figure" id="fig-0006" orientation="portrait"><label>Figure 6</label><caption><p>SS‐II inhibits PRRSV replication and release in Marc‐145 cells. Cells infected with PRRSV (MOI 1) were treated with SS‐II (20 μg/mL) in different ways and determined by RT‐qPCR. (A) Adsorption assay. (B) Internalization assay. (C) Membrane fusion assay, DiD‐labeled PRRSV particles (MOI 10) were treated with SS‐II (20 μg/mL) after infecting cells, images were analyzed using Image J software; scale bar = 20 μm. (D) Replication assay. (E) Release assay. The experiments were repeated three times and results are expressed as means ± S.D, one‐way ANOVA used to analyze the data; ns, not significant.  <sup>∗</sup>, <italic toggle="yes">p</italic> &lt; 0.05;  <sup>∗∗</sup>, <italic toggle="yes">p</italic>&lt; 0.01;  <sup>∗∗∗</sup>, <italic toggle="yes">p</italic>&lt; 0.001.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="TBED-2026-1523780-g008.webp"/></fig><p>Following internalization, PRRSV enters the early endosome, where membrane fusion takes place [<xref rid="bib-0010" ref-type="bibr">10</xref>, <xref rid="bib-0025" ref-type="bibr">25</xref>]. To assess whether SS‐II interferes with virus membrane fusion, we utilized a fluorescence‐based microscopic assay. Specifically, PRRSV particles were labeled with DiD, and fusion efficiency was quantified by measuring the total DiD fluorescence intensity, which reflected dequenching upon lipid mixing between viral and cellular membranes. Similar to the results of the binding and internalization assays, there was no apparent difference in the extent of membrane fusion between SS‐II‐treated and mock‐treated controls (Figure <xref rid="fig-0006" ref-type="fig">6</xref>C).</p><p>To determine whether SS‐II exerts its antiviral effect at the stage of viral genome replication or particle release, we quantified viral genomic copies and infectious titers at multiple time points postinfection. During the replication phase, no statistically significant difference in the intracellular PRRSV genomic copy number was observed between the SS‐II‐treated group and the PRRSV‐infected control group at 7 and 8 hpi. However, a significant reduction in intracellular viral genome copies was detected in the SS‐II‐treated group at 9 hpi (Figure <xref rid="fig-0006" ref-type="fig">6</xref>D). In contrast, during the release phase, the extracellular virus titer (measured as TCID<sub>50</sub>) was significantly lower in the SS‐II‐treated group compared with the infected control at 60 mpi in the supernatant, whereas no significant difference was observed in intracellular infectious titers (Figure <xref rid="fig-0006" ref-type="fig">6</xref>E). Collectively, these findings indicated that SS‐II inhibits both PRRSV genome replication and virion release without interfering with viral entry into host cells or membrane fusion.</p></sec><sec id="sec-0028"><title>3.7. SS‐II Binds to PRRSV 3CLpro and Alters Important Replication Components Downstream of 3CLpro</title><p>Since SS‐II did not inhibit PRRSV replication via direct interaction, next, we tested whether it was interacting with other viral proteins needed for replication. The interactions of SS‐II and viral different proteins of PRRSV were analyzed by molecular docking and their putative binding energies were calculated (Figure <xref rid="fig-0007" ref-type="fig">7</xref>A). Whereas SS‐II displayed relatively low binding energies to N‐protein, Nsp7, Nsp9, and Nsp10 (−4.59, −5.74 to −6.08 kcal/mol), potential binding was predicted with the Nsp4 (3CLpro) and Nsp 11 active regions of PRRSV (binding energies of −8.16 and −7.43, respectively). SS‐II was predicted to bind to the PRRSV 3CLpro tightly and hence may interfere with the formation of replication complex (Figure <xref rid="fig-0007" ref-type="fig">7</xref>B). We experimentally validated the direct binding of SS‐II to PRRSV 3CLpro following the expression of a soluble, His‐tagged 3CLpro using an <italic toggle="yes">E. coli</italic> expression system. After purification (Figure <xref rid="fig-0007" ref-type="fig">7</xref>C), a BLI assay showed that SS‐II exhibited strong affinity (KD = 902 nM) for the recombinant 3CLpro across the concentration range of 31.25–500 µM (Figure <xref rid="fig-0007" ref-type="fig">7</xref>D). To test whether SS‐II could inhibit the activity of PRRSV 3CLpro, we introduced an inhibitory activity assay by adding SS‐II and PRRSV 3CLpro to the FRET system. The results showed that PRRSV 3CLpro can cleave substrate peptides, and the fluorescence value increased with higher concentrations of 3CLpro (Figure <xref rid="fig-0007" ref-type="fig">7</xref>E), indicating enhanced catalytic activity. The inhibitory activity assay showed that the fluorescence value generated by 3CLpro was reduced at a concentration of 5 µM, indicating that SS‐II could inhibit the activity of 3CLpro (Figure <xref rid="fig-0007" ref-type="fig">7</xref>F). According to the inhibition rate calculation formula, the inhibition rate of 5 μM SS‐II on the 3CLpro enzymatic activity was 60.9%. The above results indicated that 3CLpro was a promising candidate target for SS‐II against PRRSV.</p><fig-group position="float" id="fig-0007" content-type="Figure" orientation="portrait"><label>Figure 7</label><caption><p>SS‐II binding to PRRSV 3CLpro and effect of SS‐II on downstream molecules of 3CLpro. (A) The interaction between SS‐II and PRRSV proteins was analyzed by molecular docking and evaluated by calculating scores. (B) Model of the interaction between SS‐II and PRRSV 3CLpro. (C) PRRSV 3CLpro expression was induced with IPTG and analyzed by SDS‐PAGE: lane 1, pET‐30a‐PRRSV 3CLpro without IPTG induction; lane 2, IPTG‐induced pET‐30a‐PRRSV 3CLpro; lane 3, supernatant after sonication; lane 4, purified pET‐30a‐PRRSV 3CLpro. (D) The interaction between PRRSV 3CLpro and SS‐II was further characterized using BLI assay. (E) Prokaryotic expression of PRRSV 3CLpro cleaved substrate peptides in FRET assays. (F) SS‐II at concentration of 5 µM reduced the fluorescence value generated by 3CLpro in FRET assays. Marc‐145 cells were infected with PRRSV (MOI 1) and SS‐II (20 μg/mL) was administered simultaneously. Cells were harvested after 12 h and determined by IFA assay (G) and RT‐qPCR (H) using specific primers. Scale bar = 150 μm. The experiments were repeated three times and results are expressed as means ± S.D, one‐way ANOVA used to analyze the data;  <sup>∗∗∗</sup>, <italic toggle="yes">p</italic>&lt; 0.001.</p></caption><fig position="anchor" fig-type="Figure" id="figpt-0003" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-15" orientation="portrait" xlink:href="TBED-2026-1523780-g007.webp"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0004" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-17" orientation="portrait" xlink:href="TBED-2026-1523780-g006.webp"/></fig></fig-group><p>Cleavage of 3CLpro is a key step in the formation of replication complexes during the viral life cycle, and the binding of SS‐II to 3CLpro affects its cutting ability and affects the release of Nsps. Thus, we first investigated the effect of SS‐II treatment on Nsp2. Marc‐145 cells were infected with PRRSV and simultaneously treated with SS‐II, and then cells were collected at 12 hpi for IFA analysis. We observed a substantial reduction in the Nsp2 expression (Figure <xref rid="fig-0007" ref-type="fig">7</xref>G). Subsequently, we examined the impact of SS‐II treatment on the formation of dsRNA and N‐protein. The results demonstrated a significant reduction in both dsRNA and N‐protein levels (Figure <xref rid="fig-0007" ref-type="fig">7</xref>H). Further quantification of viral RNA levels demonstrated that SS‐II significantly reduced the relative expression of long viral RNA and short subgenomic RNA (sgRNA) 2–7 compared to that of the mock‐treated controls (Figure <xref rid="fig-0008" ref-type="fig">8</xref>B). Collectively, these results indicated that the synthesis of downstream molecules of 3CLPro was adversely affected by SS‐II treatment, but the reduction of Nsp2 and dsRNA may also result from upstream effects, including generalized metabolic suppression or inhibition of polyprotein maturation, which require further trials to elucidate in the future.</p><fig position="float" fig-type="Figure" id="fig-0008" orientation="portrait"><label>Figure 8</label><caption><p>Anti‐PRRSV efficacy of SS‐II in vivo. (A) The body weight was monitored on the 0, 2, 4, 6, and 7 dpi, respectively. (B) Rectal temperatures of pigs from each group are presented as the mean ± S.D. (error bars). (C) The survival rates of each group were continuously monitored for a period of 7 days. WBC (D), RBC (E), and PLT (F) were detected. (G) The viral load in the tissues were determined by qRT‐PCR. (H) The tissues of each group were collected, fixed in paraformaldehyde, embedded in paraffin, sectioned and stained with hematoxylin–eosin (H&amp;E), and the lesions (200 μm) were observed under a microscope. WBC, RBC, PLT, and the viral load in the tissues were detected in triplicate and results are expressed as means ± S.D, two‐way ANOVA used to analyze the data; ns, not significant.  <sup>∗∗</sup>, <italic toggle="yes">p</italic>&lt; 0.01;  <sup>∗∗∗</sup>, <italic toggle="yes">p</italic>&lt; 0.001.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-19" orientation="portrait" xlink:href="TBED-2026-1523780-g005.webp"/></fig></sec><sec id="sec-0029"><title>3.8. SS‐II Alleviates Clinical Symptoms and Pathological Damages Caused by PRRSV Infection In Vivo</title><p>The animal experiments revealed that pigs in the PRRSV challenge group exhibited typical clinical manifestations, including persistent high fever, anorexia, lethargy, ruffled fur, dyspnea, and periorbital edema, while in the SS‐II‐treated piglets, the severity of clinical symptoms and the fever was mild compared with piglets without SS‐II treatment. PRRSV infection impaired the weight gain during the experiment, while the SS‐II treatment effectively improved this situation (Figure <xref rid="fig-0008" ref-type="fig">8</xref>A). Following viral challenge, the body temperature in the positive control group rose, peaking at 41.9°C, whereas the SS‐II‐treated group exhibited a reduction in the febrile symptoms (Figure <xref rid="fig-0008" ref-type="fig">8</xref>B). Furthermore, mortality was observed in the positive control group at 4 dpi, resulting in a survival rate of 80%, while the survival rate in the SS‐II‐treated group remained at 100%, comparable to that of the uninfected group (Figure <xref rid="fig-0008" ref-type="fig">8</xref>C).</p><p>With regard to the safety assessment of SS‐II in vivo, oral administration did not significantly affect white blood cell (WBC) or platelet (PLT) counts (Figure <xref rid="fig-0008" ref-type="fig">8</xref>D,F). Although PRRSV infection led to a significant decrease in red blood cell (RBC) levels, no statistically significant difference was observed between the SS‐II‐treated group and the positive control group, indicating that SS‐II at the administered dose not induce additional hematotoxicity (Figure <xref rid="fig-0008" ref-type="fig">8</xref>E). Viral load analysis of tissue samples revealed that SS‐II significantly suppressed viral replication in key target organs, including the lungs, inguinal lymph nodes, spleen, kidneys, and heart (Figure <xref rid="fig-0008" ref-type="fig">8</xref>G).</p><p>Histopathological analysis revealed widespread multiorgan pathological alterations (black curved or arrow‐shaped symbols) in the positive control group, including (i) inflammatory cell infiltration and macrophage hyperplasia within the tonsillar crypt epithelium; (ii) classic interstitial pneumonia, characterized by marked thickening of alveolar septa and diffuse inflammatory infiltration of the pulmonary interstitium, hyperplasia of pulmonary alveolar epithelial cells, and pulmonary fibroblasts; (iii) cortical lymphocyte depletion in inguinal lymph nodes; and (iv) inflammatory lesions in the spleen (associated with erythrocyte accumulation in the red pulp), kidneys, and heart (Figure <xref rid="fig-0008" ref-type="fig">8</xref>H). In contrast, the SS‐II‐treated group exhibited markedly attenuated histopathological changes. Only mild, localized lesions were observed, persistent but reduced alveolar septal thickening in the lungs and mild white pulp atrophy in the spleen, and no discernible pathology in other examined organs (Figure <xref rid="fig-0008" ref-type="fig">8</xref>H). The livers of the positive control group showed no obvious pathological changes, so the data were not shown. Collectively, these results demonstrated that SS‐II effectively alleviated both the clinical symptoms and histopathological injuries associated with PRRSV infection in vivo.</p></sec><sec id="sec-0030"><title>3.9. SS‐II Promotes Innate Immune Responses and Exerts Anti‐Inflammatory Activity After PRRSV Infection</title><p>To determine the effect of SS‐II on host innate immunity, we used RT‐qPCR to detect the transcription levels of specific cytokines in SS‐II‐treated PAMs infected by PRRSV (MOI = 0.05, 24 h). As shown in Figures <xref rid="fig-0009" ref-type="fig">9</xref>A–H, the mRNA expression levels of interferon (IFN)‐β, IFN‐γ, TNF‐α, IL‐1β, IL‐6, CXCL8, IL‐10, and IL‐18 all significantly increased in PRRSV‐infected cells compared with those in uninfected controls. This effect was significantly diminished by SS‐II treatment, suggesting an inhibition of inflammatory responses caused by the PRRSV infection. Moreover, the RNA transcription level of IFN‐β was significantly higher in PAMs treated with SS‐II than that in the control group, which suggest SS‐II promotes an innate immune response in PAMs. Meanwhile, the RNA transcription levels of IL‐10 significantly increased and IL‐18 significantly decreased in PAMs treated with SS‐II, which indicated that SS‐II had an anti‐inflammatory effect. Furthermore, western blot analysis showed that SS‐II treatment increased TLR4 receptor expression in both the uninfected and the infected cells (Figure <xref rid="fig-0009" ref-type="fig">9</xref>I), and increased the expression of p‐IκB after PRRSV infection (Figure <xref rid="fig-0009" ref-type="fig">9</xref>J) in Marc‐145 cells at 48 hpi. Moreover, SS‐II increased the expression of pSTAT‐1 (Figure <xref rid="fig-0009" ref-type="fig">9</xref>K), and decreased the expression of p‐STAT‐3 (Figure <xref rid="fig-0009" ref-type="fig">9</xref>L) in uninfected cells, while decreasing the expression of p‐STAT‐1 and increasing the expression of p‐STAT‐3 in the PRRSV‐infected cells, indicating the activation of IFN signaling pathways after SS‐II treatment. Furthermore, we also conducted tests on the cytokines present in the pig lung tissues from the animal experiments. The results showed that S‐II also demonstrated anti‐inflammatory effects (Figure <xref rid="fig-0009" ref-type="fig">9M–R</xref>).</p><fig-group position="float" id="fig-0009" content-type="Figure" orientation="portrait"><label>Figure 9</label><caption><p>SS‐II promotes innate immune response and exert anti‐inflammatory activity. (A–H) PAMs were incubated in the mixture of PRRSV (MOI 0.05) and SS‐II (20 μg/mL), and cells were collected at 24 h for RT‐qPCR. (I–L) Marc‐145 cells were incubated in the mixture of PRRSV (MOI 0.05) and SS‐II (20 μg/mL), and the cells were collected at 48 h for Western blot. (M–R) Detection of cytokines in pig lung tissue during animal experiments. All treatments were carried out in triplicate and results are expressed as means ± S.D, <italic toggle="yes">t</italic>‐test, and one‐way ANOVA used to analyze the data; ns, not significant;  <sup>∗</sup>, <italic toggle="yes">p</italic>&lt; 0.05;  <sup>∗∗</sup>, <italic toggle="yes">p</italic>&lt; 0.01;  <sup>∗∗∗</sup>, <italic toggle="yes">p</italic>&lt; 0.001.</p></caption><fig position="anchor" fig-type="Figure" id="figpt-0005" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-21" orientation="portrait" xlink:href="TBED-2026-1523780-g004.webp"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0006" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-23" orientation="portrait" xlink:href="TBED-2026-1523780-g003.webp"/></fig></fig-group></sec><sec id="sec-0031"><title>3.10. SS‐II Has Antiviral Activity Against Other Arteriviruses</title><p>The interaction between SS‐II and EAV 3CLpro was analyzed by means of molecular docking, and the binding energy (−4.27 kcal/mol) was calculated (Figure <xref rid="fig-0010" ref-type="fig">10</xref>A). The binding capacity between SS‐II and EAV was weaker than that of SS‐II with the 3CLpro of PRRSV. First, the safe concentration range of SS‐II on RK‐13 cells was determined to be ≤40 μg/mL (Figure <xref rid="fig-0010" ref-type="fig">10</xref>B), and the effect of SS‐II on the proliferation of EAV in vitro was further detected by measuring TCID<sub>50</sub> and IFA. The results showed that at 40 μg/mL, the virus titer was significantly reduced by nearly 2 Log<sub>10</sub> TCID<sub>50</sub>/mL titers at 36 hpi (Figure <xref rid="fig-0010" ref-type="fig">10</xref>C), and the fluorescence intensity of EAV viral protein was also reduced (Figure <xref rid="fig-0010" ref-type="fig">10</xref>D). In conclusion, these results indicate that SS‐II has a broad spectrum of antiviral activity against other arteritis viruses.</p><fig position="float" fig-type="Figure" id="fig-0010" orientation="portrait"><label>Figure 10</label><caption><p>Cytotoxicity and anti‐EAV activity of SS‐II in RK‐13 cells. (A) The interaction between SS‐II and EAV 3CLpro was analyzed by molecular docking. (B) The cytotoxicity of SS‐II in RK‐13 cells was determined using the CCK‐8 assay. (C) EAV titers were measured using end‐point dilution and expressed as Log<sub>10</sub> TCID<sub>50</sub>/mL. (D) Viral NP expression in SS‐II treated cells was detected by IFA. Scale bar = 200 μm. All treatments were carried out in triplicate and results are expressed as means ± S.D, one‐way ANOVA used to analyze the data; ns, not significant;  <sup>∗∗∗</sup>, <italic toggle="yes">p</italic>&lt; 0.001.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-25" orientation="portrait" xlink:href="TBED-2026-1523780-g002.webp"/></fig></sec></sec><sec id="sec-0032"><title>4. Discussion</title><p>In this study, we sought to validate the antiviral efficacy of SS‐II and elucidate its mechanism of action against PRRSV. We demonstrated that SS‐II exerts potent anti‐PRRSV activity both in vitro and in vivo. Mechanistically, SS‐II was found to interfere with the RNA replication phase of the PRRSV life cycle. Furthermore, we identified a direct interaction between SS‐II and PRRSV 3CLpro, with strong binding affinity observed at the enzyme’s active sites, establishing 3CLpro as a promising molecular target for SS‐II. Collectively, these findings suggest that SS‐II represents a promising antiviral candidate and a viable therapeutic strategy for combating PRRSV infection.</p><p>At the cellular level, addition of SS‐II to PRRSV‐infected Marc‐145 cells significantly reduced the number of infected cells and attenuated progeny virus release. Detailed mechanistic analysis revealed that SS‐II does not impair PRRSV attachment, internalization, membrane fusion, or genomic RNA delivery into the cytosol; rather, it specifically disrupts viral replication and release. Notably, while previous studies have reported that SS‐II directly inactivates viral particles of HSV‐1, human cytomegalovirus, IV, and HIV‐1 [<xref rid="bib-0016" ref-type="bibr">16</xref>, <xref rid="bib-0026" ref-type="bibr">26</xref>], our assays demonstrated no direct virucidal effect of SS‐II against PRRSV, indicating a distinct mechanism of action for this virus.</p><p>Following PRRSV entry, the viral positive‐sense genomic RNA is translated into polyproteins pp1a and pp1ab [<xref rid="bib-0018" ref-type="bibr">18</xref>, <xref rid="bib-0019" ref-type="bibr">19</xref>], which are subsequently processed by the viral 3CLpro to generate functional nonstructural proteins [<xref rid="bib-0027" ref-type="bibr">27</xref>, <xref rid="bib-0028" ref-type="bibr">28</xref>]. Owing to its critical role in viral polyprotein maturation, PRRSV 3CLpro has emerged as a promising target for antiviral drug development [<xref rid="bib-0029" ref-type="bibr">29</xref>–<xref rid="bib-0032" ref-type="bibr">32</xref>]. In the present study, molecular docking, BLI, and FRET assays collectively demonstrated a direct and specific interaction between SS‐II and PRRSV 3CLpro. Mechanistically, we found that this binding impaired the proteolytic release of Nsp2, thereby disrupting the assembly of the viral replication complex and compromising the synthesis of viral transcriptional enzymes. The consequent reduction in Nsp2 and dsRNA levels at 12 hpi resulted in decreased production of sgRNAs and structural proteins, ultimately attenuating both PRRSV replication and progeny virion release (Figure <xref rid="fig-0011" ref-type="fig">11</xref>). These findings establish a mechanistic framework wherein SS‐II exerts its antiviral activity by targeting the 3CLpro‐mediated polyprotein processing stage. Nevertheless, the present study did not assess whether SS‐II exerts off‐target effects on host cellular proteases, and the potential spectrum of affected host enzymes remains to be elucidated. Future studies should address this limitation to fully characterize the selectivity and safety profile of SS‐II as an antiviral agent.</p><fig position="float" fig-type="Figure" id="fig-0011" orientation="portrait"><label>Figure 11</label><caption><p>A diagram for the inhibitory stage of SS‐II on PRRSV replication.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-27" orientation="portrait" xlink:href="TBED-2026-1523780-g001.webp"/></fig><p>The present study demonstrates that SS‐II exhibits anti‐PRRSV activity in vivo. However, its clinical translation is impeded by two principal pharmacokinetic and pharmacodynamic challenges. First, oral bioavailability is severely limited due to the highly acidic gastric environment in swine, in which SS‐II is susceptible to degradation by gastric acid and gastrointestinal proteolytic enzymes, thereby compromising systemic exposure and reducing effective drug concentrations at target cells. Second, existing SS‐II lack selective tropism for PAMs, resulting in inefficient drug accumulation at infection foci and subtherapeutic intracellular drug levels. To address these limitations, future research warrants focus on engineering advanced delivery platforms. Specifically, nanocarrier‐based systems, functionalized with PAM‐targeting ligands (mannose or anti‐CD163 antibodies), enhance pulmonary biodistribution and promote receptor‐mediated uptake into PAMs. In addition, aerosolized inhalation delivery enables direct deposition in the respiratory tract, and sustained‐release formulations are designed to shield SS‐II from gastric degradation while enabling controlled release in the lower gastrointestinal tract. Thus, systematic studies on pharmacokinetics and tissue distribution are the next crucial steps, aiming to comprehensively evaluate the transformation potential of this drug and explore its correlation with both in vitro and in vivo dosages.</p><p>IFN‐I are central mediators of antiviral defense, acting both directly against viral replication and indirectly by priming adaptive immune responses [<xref rid="bib-0033" ref-type="bibr">33</xref>–<xref rid="bib-0035" ref-type="bibr">35</xref>]. In the present study, SS‐II treatment significantly upregulated IFN‐β transcription and enhanced the expression of pSTAT‐1 in vitro, indicating that SS‐II activates the host IFN‐I signaling axis to reinforce antiviral innate immunity. Moreover, pSTAT‐3 significantly increased after PRRSV infection, indicating that SS‐II has a regulatory effect on the IFN signaling pathway. Beyond its direct antiviral activity, SS‐II exhibited potent immunomodulatory effects. We observed that SS‐II shifted the cytokine balance toward an anti‐inflammatory phenotype both in vitro and in vivo, characterized by elevated IL‐10 production. Mechanistically, SS‐II suppressed NF‐κB activation in PRRSV‐infected PAMs through upregulation of phosphorylated IκB, thereby attenuating proinflammatory cytokine release. These findings align with previous reports documenting SS‐II‐mediated anti‐inflammatory activity via the TLR4/NF‐κB pathway [<xref rid="bib-0036" ref-type="bibr">36</xref>–<xref rid="bib-0038" ref-type="bibr">38</xref>]. The attenuation of inflammation likely reflects both the direct immunomodulatory action of SS‐II and the reduced viral load following the inhibition of PRRSV replication.</p><p>Collectively, these findings demonstrate that SS‐II exerts antiviral activity against PRRSV via a dual mechanism: direct inhibition of viral replication and coordinated regulation of host innate immune and inflammatory responses. These results support the therapeutic potential of SS‐II as a novel antiviral agent. Moreover, SS‐II may act synergistically with existing vaccines or antiviral therapeutics, warranting further investigation into combination strategies. However, optimization of its pharmaceutical formulation and delivery system remains necessary to enhance bioavailability and efficacy; this will constitute a key focus of our subsequent preclinical development.</p></sec><sec id="sec-0033"><title>Author Contributions</title><p>Kexin Gao, Xuehui Cai, and Shujie Wang conceived the study and designed the experimental procedures. Kexin Gao, Siyu Pan, Yuanzhe Bai, Shibo Su, Bingqian Zhou, and Xinqi Shi performed the experiments. Kexin Gao, Siyu Pan, Yanhe Zhang, Shibo Su, Xinqi Shi, Haiwei Wang, Yong‐Bo Yang, Changqing Yu, Bingqian Zhou, and Yanhua Li analyzed the data. Yan‐Dong Tang, Yuanzhe Bai, Haiwei Wang, Tong‐Qing An, Xuehui Cai, Changqing Yu, and Yanhua Li contributed reagents and materials. Kexin Gao, Yan‐Dong Tang, and Shujie Wang wrote the manuscript.</p></sec><sec id="sec-0035"><title>Funding</title><p>This work was supported by the National Natural Science Foundation of Heilongjiang (Grant ZD2024C004) and the National Natural Science Foundation of China (Grant 32273018).</p></sec><sec sec-type="COI-statement" id="sec-0036"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="sec-0034"><title>Acknowledgments</title><p>We would like to express our gratitude to Professors Xiaojun Wang and Chen Du of the Harbin Veterinary Research Institute for their generous support in the inhibition experiment of SS‐II on EAV conducted in this study. This work was supported by the National Natural Science Foundation of Heilongjiang (Grant ZD2024C004) and the National Natural Science Foundation of China (Grant 32273018). During the preparation of this work, the authors did not use any generative artificial intelligence (AI) or AI‐assisted technologies in the writing, editing, or content generation of this manuscript.</p></ack><sec sec-type="data-availability" id="sec-0038"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list><ref id="bib-0001"><label>1</label><mixed-citation publication-type="journal" id="cit-0001">
+<string-name name-style="western">
+<surname>Cai</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wen</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ren</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Progress in PRRSV Infection and Adaptive Immune Response Mechanisms</article-title>, <source>Viruses</source>. (<year>2023</year>) <volume>15</volume>, no. 7, <pub-id pub-id-type="doi">10.3390/v15071442</pub-id>.<pub-id pub-id-type="pmcid">PMC10385784</pub-id><pub-id pub-id-type="pmid">37515130</pub-id></mixed-citation></ref><ref id="bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cit-0002">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ge</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Dong</surname>
+<given-names>S.</given-names>
+</string-name>, et al.<article-title>Global miRNA, lncRNA, and mRNA Transcriptome Profiling of Endometrial Epithelial Cells Reveals Genes Related to Porcine Reproductive Failure Caused by Porcine Reproductive and Respiratory Syndrome Virus</article-title>, <source>Frontiers in Immunology</source>. (<year>2019</year>) <volume>10</volume>, <pub-id pub-id-type="doi">10.3389/fimmu.2019.01221</pub-id>.<pub-id pub-id-type="pmcid">PMC6559286</pub-id><pub-id pub-id-type="pmid">31231376</pub-id></mixed-citation></ref><ref id="bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cit-0003">
+<string-name name-style="western">
+<surname>Done</surname>
+<given-names>S. H.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Paton</surname>
+<given-names>D. J.</given-names>
+</string-name>, <article-title>Porcine Reproductive and Respiratory Syndrome: Clinical Disease, Pathology and Immunosuppression</article-title>, <source>The Veterinary Record</source>. (<year>1995</year>) <volume>136</volume>, no. 2, <fpage>32</fpage>–<lpage>35</lpage>, <pub-id pub-id-type="doi">10.1136/vr.136.2.32</pub-id>.<pub-id pub-id-type="pmid">7709569</pub-id></mixed-citation></ref><ref id="bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cit-0004">
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lv</surname>
+<given-names>F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>Y.</given-names>
+</string-name>, et al.<article-title>PRRSV Promotes Bacterial Infection by Remodeling Actin Cytoskeleton and Cell Membrane Proteins</article-title>, <source>mBio</source>. (<year>2025</year>) <volume>16</volume>, no. 10, <pub-id pub-id-type="doi">10.1128/mbio.01945-25</pub-id>.<pub-id pub-id-type="pmcid">PMC12506063</pub-id><pub-id pub-id-type="pmid">40937850</pub-id></mixed-citation></ref><ref id="bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cit-0005">
+<string-name name-style="western">
+<surname>Zheng</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ling</surname>
+<given-names>X.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Qiao</surname>
+<given-names>S.</given-names>
+</string-name>, et al.<article-title>PRRSV-2 Impedes Lysosomes From Eliminating Secondary Infected Bacteria</article-title>, <article-title>PLoS Pathogens</article-title>, <year>2026</year>, <volume>22</volume>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.ppat.1014000</pub-id><pub-id pub-id-type="pmcid">PMC12959842</pub-id><pub-id pub-id-type="pmid">41758870</pub-id></mixed-citation></ref><ref id="bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cit-0006">
+<string-name name-style="western">
+<surname>Snijder</surname>
+<given-names>E. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kikkert</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Fang</surname>
+<given-names>Y.</given-names>
+</string-name>, <article-title>Arterivirus Molecular Biology and Pathogenesis</article-title>, <source>The Journal of General Virology</source>. (<year>2013</year>) <volume>94</volume>, no. 10, <fpage>2141</fpage>–<lpage>2163</lpage>, <pub-id pub-id-type="doi">10.1099/vir.0.056341-0</pub-id>.<pub-id pub-id-type="pmid">23939974</pub-id></mixed-citation></ref><ref id="bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cit-0007">
+<string-name name-style="western">
+<surname>Thanawongnuwech</surname>
+<given-names>R.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Suradhat</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Taming PRRSV: Revisiting the Control Strategies and Vaccine Design</article-title>, <source>Virus Research</source>. (<year>2010</year>) <volume>154</volume>, no. 1-2, <fpage>133</fpage>–<lpage>140</lpage>, <pub-id pub-id-type="doi">10.1016/j.virusres.2010.09.003</pub-id>.<pub-id pub-id-type="pmid">20851723</pub-id></mixed-citation></ref><ref id="bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cit-0008">
+<string-name name-style="western">
+<surname>Chae</surname>
+<given-names>C.</given-names>
+</string-name>, <article-title>Commercial PRRS Modified-Live Virus Vaccines</article-title>, <source>Vaccines (Basel)</source>. (<year>2021</year>) <volume>9</volume>, no. 2, <pub-id pub-id-type="doi">10.3390/vaccines9020185</pub-id>.<pub-id pub-id-type="pmcid">PMC7926738</pub-id><pub-id pub-id-type="pmid">33671826</pub-id></mixed-citation></ref><ref id="bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cit-0009">
+<string-name name-style="western">
+<surname>Du</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nan</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xiao</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>Q.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>E. M.</given-names>
+</string-name>, <article-title>Antiviral Strategies Against PRRSV Infection</article-title>, <source>Trends in Microbiology</source>. (<year>2017</year>) <volume>25</volume>, no. 12, <fpage>968</fpage>–<lpage>979</lpage>, <pub-id pub-id-type="doi">10.1016/j.tim.2017.06.001</pub-id>.<pub-id pub-id-type="pmid">28652073</pub-id></mixed-citation></ref><ref id="bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cit-0010">
+<string-name name-style="western">
+<surname>Bai</surname>
+<given-names>Y. Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Y. G.</given-names>
+</string-name>, et al.<article-title>Nsp2 Replicase-Mediated Viral Uncoating in Porcine Alveolar Macrophages Contributes to the Attenuation of PRRSV-2 Live Attenuated Vaccine</article-title>, <source>Journal of Virology</source>. (<year>2025</year>) <volume>99</volume>, no. 9, <pub-id pub-id-type="doi">10.1128/jvi.00636-25</pub-id>.<pub-id pub-id-type="pmcid">PMC12456151</pub-id><pub-id pub-id-type="pmid">40757848</pub-id></mixed-citation></ref><ref id="bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cit-0011">
+<string-name name-style="western">
+<surname>Renukaradhya</surname>
+<given-names>G. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Meng</surname>
+<given-names>X. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Calvert</surname>
+<given-names>J. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Roof</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lager</surname>
+<given-names>K. M.</given-names>
+</string-name>, <article-title>Live Porcine Reproductive and Respiratory Syndrome Virus Vaccines: Current Status and Future Direction</article-title>, <source>Vaccine</source>. (<year>2015</year>) <volume>33</volume>, no. 33, <fpage>4069</fpage>–<lpage>4080</lpage>, <pub-id pub-id-type="doi">10.1016/j.vaccine.2015.06.092</pub-id>.<pub-id pub-id-type="pmid">26148878</pub-id></mixed-citation></ref><ref id="bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cit-0012">
+<string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Yu</surname>
+<given-names>L.</given-names>
+</string-name>, et al.<article-title>Genetic Diversity of Porcine Reproductive and Respiratory Syndrome Virus (PRRSV) From 1996 to 2017 in China</article-title>, <source>Frontiers in Microbiology</source>. (<year>2020</year>) <volume>11</volume>, <pub-id pub-id-type="doi">10.3389/fmicb.2020.00618</pub-id>.<pub-id pub-id-type="pmcid">PMC7193098</pub-id><pub-id pub-id-type="pmid">32390968</pub-id></mixed-citation></ref><ref id="bib-0013"><label>13</label><mixed-citation publication-type="journal" id="cit-0013">
+<string-name name-style="western">
+<surname>Kang</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Badger</surname>
+<given-names>T. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ronis</surname>
+<given-names>M. J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>X.</given-names>
+</string-name>, <article-title>Non-Isoflavone Phytochemicals in Soy and Their Health Effects</article-title>, <source>Journal of Agricultural &amp; Food Chemistry</source>. (<year>2010</year>) <volume>58</volume>, no. 14, <fpage>8119</fpage>–<lpage>8133</lpage>, <pub-id pub-id-type="doi">10.1021/jf100901b</pub-id>.<pub-id pub-id-type="pmid">20578706</pub-id></mixed-citation></ref><ref id="bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cit-0014">
+<string-name name-style="western">
+<surname>Singh</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Singh</surname>
+<given-names>J. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Singh</surname>
+<given-names>N.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kaur</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Saponins in Pulses and Their Health Promoting Activities: A Review</article-title>, <source>Food Chemistry</source>. (<year>2017</year>) <volume>233</volume>, <fpage>540</fpage>–<lpage>549</lpage>, <pub-id pub-id-type="doi">10.1016/j.foodchem.2017.04.161</pub-id>.<pub-id pub-id-type="pmid">28530610</pub-id></mixed-citation></ref><ref id="bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cit-0015">
+<string-name name-style="western">
+<surname>Guang</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sang</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Biological Functionality of Soyasaponins and Soyasapogenols</article-title>, <source>Journal of Agricultural &amp; Food Chemistry</source>. (<year>2014</year>) <volume>62</volume>, no. 33, <fpage>8247</fpage>–<lpage>8255</lpage>, <pub-id pub-id-type="doi">10.1021/jf503047a</pub-id>.<pub-id pub-id-type="pmid">25074337</pub-id></mixed-citation></ref><ref id="bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cit-0016">
+<string-name name-style="western">
+<surname>Hayashi</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hayashi</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hiraoka</surname>
+<given-names>N.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ikeshiro</surname>
+<given-names>Y.</given-names>
+</string-name>, <article-title>Inhibitory Activity of Soyasaponin II on Virus Replication In Vitro</article-title>, <source>Planta Medica</source>. (<year>1997</year>) <volume>63</volume>, no. 2, <fpage>102</fpage>–<lpage>105</lpage>, <pub-id pub-id-type="doi">10.1055/s-2006-957622</pub-id>.<pub-id pub-id-type="pmid">9140220</pub-id></mixed-citation></ref><ref id="bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cit-0017">
+<string-name name-style="western">
+<surname>Vlietinck</surname>
+<given-names>A. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>De Bruyne</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Apers</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Pieters</surname>
+<given-names>L. A.</given-names>
+</string-name>, <article-title>Plant-Derived Leading Compounds for Chemotherapy of Human Immunodeficiency Virus (HIV) Infection</article-title>, <source>Planta Medica</source>. (<year>1998</year>) <volume>64</volume>, no. 2, <fpage>97</fpage>–<lpage>109</lpage>, <pub-id pub-id-type="doi">10.1055/s-2006-957384</pub-id>.<pub-id pub-id-type="pmid">9525100</pub-id></mixed-citation></ref><ref id="bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cit-0018">
+<string-name name-style="western">
+<surname>Fang</surname>
+<given-names>Y.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Snijder</surname>
+<given-names>E. J.</given-names>
+</string-name>, <article-title>The PRRSV Replicase: Exploring the Multifunctionality of an Intriguing Set of Nonstructural Proteins</article-title>, <source>Virus Research</source>. (<year>2010</year>) <volume>154</volume>, no. 1-2, <fpage>61</fpage>–<lpage>76</lpage>, <pub-id pub-id-type="doi">10.1016/j.virusres.2010.07.030</pub-id>.<pub-id pub-id-type="pmcid">PMC7114499</pub-id><pub-id pub-id-type="pmid">20696193</pub-id></mixed-citation></ref><ref id="bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cit-0019">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tas</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sun</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Snijder</surname>
+<given-names>E. J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Fang</surname>
+<given-names>Y.</given-names>
+</string-name>, <article-title>Proteolytic Processing of the Porcine Reproductive and Respiratory Syndrome Virus Replicase</article-title>, <source>Virus Research</source>. (<year>2015</year>) <volume>202</volume>, <fpage>48</fpage>–<lpage>59</lpage>, <pub-id pub-id-type="doi">10.1016/j.virusres.2014.12.027</pub-id>.<pub-id pub-id-type="pmid">25557977</pub-id></mixed-citation></ref><ref id="bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cit-0020">
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>A. T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>Y. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>G. X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yu</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yan</surname>
+<given-names>L. P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Tong</surname>
+<given-names>G. Z.</given-names>
+</string-name>, <article-title>Characterization of the Biochemical Properties and Identification of Amino Acids Forming the Catalytic Center of 3C-Like Proteinase of Porcine Reproductive and Respiratory Syndrome Virus</article-title>, <source>Biotechnology Letters</source>. (<year>2010</year>) <volume>32</volume>, no. 12, <fpage>1905</fpage>–<lpage>1910</lpage>, <pub-id pub-id-type="doi">10.1007/s10529-010-0370-1</pub-id>.<pub-id pub-id-type="pmcid">PMC7088359</pub-id><pub-id pub-id-type="pmid">20865444</pub-id></mixed-citation></ref><ref id="bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cit-0021">
+<string-name name-style="western">
+<surname>Bai</surname>
+<given-names>Y. Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sun</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Y. G.</given-names>
+</string-name>, et al.<article-title>Minor Envelope Proteins From GP2a to GP4 Contribute to the Spread Pattern and Yield of Type 2 PRRSV in MARC-145 Cells</article-title>, <source>Frontiers in Cellular and Infection Microbiology</source>. (<year>2024</year>) <volume>14</volume>, <pub-id pub-id-type="doi">10.3389/fcimb.2024.1376725</pub-id>.<pub-id pub-id-type="pmcid">PMC10999527</pub-id><pub-id pub-id-type="pmid">38590440</pub-id></mixed-citation></ref><ref id="bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cit-0022">
+<string-name name-style="western">
+<surname>Bai</surname>
+<given-names>Y. Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Sun</surname>
+<given-names>Y.</given-names>
+</string-name>, et al.<article-title>The Full-Length nsp2 Replicase Contributes to Viral Assembly in Highly Pathogenic PRRSV-2</article-title>, <source>Journal of Virology</source>. (<year>2025</year>) <volume>99</volume>, no. 1, <pub-id pub-id-type="doi">10.1128/jvi.01821-24</pub-id>.<pub-id pub-id-type="pmcid">PMC11784222</pub-id><pub-id pub-id-type="pmid">39601570</pub-id></mixed-citation></ref><ref id="bib-0023"><label>23</label><mixed-citation publication-type="journal" id="cit-0023">
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ye</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Xiao</surname>
+<given-names>Y.</given-names>
+</string-name>, et al.<article-title>Development of Universal and Quadruplex Real-Time RT-PCR Assays for Simultaneous Detection and Differentiation of Porcine Reproductive and Respiratory Syndrome Viruses</article-title>, <source>Transboundary and Emerging Diseases</source>. (<year>2019</year>) <volume>66</volume>, no. 6, <fpage>2271</fpage>–<lpage>2278</lpage>, <pub-id pub-id-type="doi">10.1111/tbed.13276</pub-id>.<pub-id pub-id-type="pmid">31233656</pub-id></mixed-citation></ref><ref id="bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cit-0024">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>T. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Y. G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>L.</given-names>
+</string-name>, et al.<article-title>Porcine Alveolar Macrophage CD163 Abundance Is a Pivotal Switch for Porcine Reproductive and Respiratory Syndrome Virus Infection</article-title>, <source>Oncotarget</source>. (<year>2018</year>) <volume>9</volume>, no. 15, <fpage>12174</fpage>–<lpage>12185</lpage>, <pub-id pub-id-type="doi">10.18632/oncotarget.24040</pub-id>.<pub-id pub-id-type="pmcid">PMC5844737</pub-id><pub-id pub-id-type="pmid">29552301</pub-id></mixed-citation></ref><ref id="bib-0025"><label>25</label><mixed-citation publication-type="journal" id="cit-0025">
+<string-name name-style="western">
+<surname>Hou</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Qiao</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>X. X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xing</surname>
+<given-names>G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>G.</given-names>
+</string-name>, <article-title>Glycoprotein 5 Is Cleaved by Cathepsin E During Porcine Reproductive and Respiratory Syndrome Virus Membrane Fusion</article-title>, <source>Journal of Virology</source>. (<year>2020</year>) <volume>94</volume>, no. 10, <fpage>1</fpage>–<lpage>17</lpage>, <pub-id pub-id-type="doi">10.1128/JVI.00097-20</pub-id>.<pub-id pub-id-type="pmcid">PMC7199402</pub-id><pub-id pub-id-type="pmid">32102888</pub-id></mixed-citation></ref><ref id="bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cit-0026">
+<string-name name-style="western">
+<surname>Kinjo</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yokomizo</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hirakawa</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shii</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nohara</surname>
+<given-names>T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Uyeda</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Anti-herpes Virus Activity of Fabaceous Triterpenoidal Saponins</article-title>, <source>Biological &amp; Pharmaceutical Bulletin</source>. (<year>2000</year>) <volume>23</volume>, no. 7, <fpage>887</fpage>–<lpage>889</lpage>, <pub-id pub-id-type="doi">10.1248/bpb.23.887</pub-id>.<pub-id pub-id-type="pmid">10919372</pub-id></mixed-citation></ref><ref id="bib-0027"><label>27</label><mixed-citation publication-type="journal" id="cit-0027">
+<string-name name-style="western">
+<surname>Fang</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Treffers</surname>
+<given-names>E. E.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Y.</given-names>
+</string-name>, et al.<article-title>Efficient -2 Frameshifting by Mammalian Ribosomes to Synthesize an Additional Arterivirus Protein</article-title>, <source>Proceedings of the National Academy of Sciences of the United States of America</source>. (<year>2012</year>) <volume>109</volume>, <fpage>E2920</fpage>–<lpage>E2928</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1211145109</pub-id><pub-id pub-id-type="pmcid">PMC3491471</pub-id><pub-id pub-id-type="pmid">23043113</pub-id></mixed-citation></ref><ref id="bib-0028"><label>28</label><mixed-citation publication-type="journal" id="cit-0028">
+<string-name name-style="western">
+<surname>Pasternak</surname>
+<given-names>A. O.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Spaan</surname>
+<given-names>W. J. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Snijder</surname>
+<given-names>E. J.</given-names>
+</string-name>, <article-title>Nidovirus Transcription: How to Make Sense…?</article-title>, <source>The Journal of General Virology</source>. (<year>2006</year>) <volume>87</volume>, no. 6, <fpage>1403</fpage>–<lpage>1421</lpage>, <pub-id pub-id-type="doi">10.1099/vir.0.81611-0</pub-id>.<pub-id pub-id-type="pmid">16690906</pub-id></mixed-citation></ref><ref id="bib-0029"><label>29</label><mixed-citation publication-type="journal" id="cit-0029">
+<string-name name-style="western">
+<surname>Hilgenfeld</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>From SARS to MERS: Crystallographic Studies on Coronaviral Proteases Enable Antiviral Drug Design</article-title>, <source>The FEBS Journal</source>. (<year>2014</year>) <volume>281</volume>, no. 18, <fpage>4085</fpage>–<lpage>4096</lpage>, <pub-id pub-id-type="doi">10.1111/febs.12936</pub-id>.<pub-id pub-id-type="pmcid">PMC7163996</pub-id><pub-id pub-id-type="pmid">25039866</pub-id></mixed-citation></ref><ref id="bib-0030"><label>30</label><mixed-citation publication-type="journal" id="cit-0030">
+<string-name name-style="western">
+<surname>Tian</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lu</surname>
+<given-names>G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Gao</surname>
+<given-names>F.</given-names>
+</string-name>, et al.<article-title>Structure and Cleavage Specificity of the Chymotrypsin-Like Serine Protease (3CLSP/nsp4) of Porcine Reproductive and Respiratory Syndrome Virus (PRRSV)</article-title>, <source>Journal of Molecular Biology</source>. (<year>2009</year>) <volume>392</volume>, no. 4, <fpage>977</fpage>–<lpage>993</lpage>, <pub-id pub-id-type="doi">10.1016/j.jmb.2009.07.062</pub-id>.<pub-id pub-id-type="pmcid">PMC7094510</pub-id><pub-id pub-id-type="pmid">19646449</pub-id></mixed-citation></ref><ref id="bib-0031"><label>31</label><mixed-citation publication-type="journal" id="cit-0031">
+<string-name name-style="western">
+<surname>Pathak</surname>
+<given-names>R. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Seo</surname>
+<given-names>Y. J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>J. M.</given-names>
+</string-name>, <article-title>Structural Insights Into Inhibition of PRRSV Nsp4 Revealed by Structure-Based Virtual Screening, Molecular Dynamics, and MM-PBSA Studies</article-title>, <source>Journal of Biological Engineering</source>. (<year>2022</year>) <volume>16</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s13036-022-00284-x</pub-id>.<pub-id pub-id-type="pmcid">PMC8864930</pub-id><pub-id pub-id-type="pmid">35193698</pub-id></mixed-citation></ref><ref id="bib-0032"><label>32</label><mixed-citation publication-type="journal" id="cit-0032">
+<string-name name-style="western">
+<surname>Ding</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>D.</given-names>
+</string-name>, et al.<article-title>SRCAP Is Involved in Porcine Reproductive and Respiratory Syndrome Virus Activated Notch Signaling Pathway</article-title>, <source>Journal of Virology</source>. (<year>2024</year>) <volume>98</volume>, no. 12, <pub-id pub-id-type="doi">10.1128/jvi.01216-24</pub-id>.<pub-id pub-id-type="pmcid">PMC11650989</pub-id><pub-id pub-id-type="pmid">39530666</pub-id></mixed-citation></ref><ref id="bib-0033"><label>33</label><mixed-citation publication-type="journal" id="cit-0033">
+<string-name name-style="western">
+<surname>Rebolledo</surname>
+<given-names>F. A.</given-names>
+</string-name>, <article-title>[Interferons in Neurology]</article-title>, <source>Revista de Investigacion Clinica; Organo del Hospital de Enfermedades de la Nutricion</source>. (<year>2000</year>) <volume>52</volume>, <fpage>665</fpage>–<lpage>679</lpage>.<pub-id pub-id-type="pmid">11256110</pub-id></mixed-citation></ref><ref id="bib-0034"><label>34</label><mixed-citation publication-type="journal" id="cit-0034">
+<string-name name-style="western">
+<surname>Bulati</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Miceli</surname>
+<given-names>V.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Gallo</surname>
+<given-names>A.</given-names>
+</string-name>, et al.<article-title>The Immunomodulatory Properties of the Human Amnion-Derived Mesenchymal Stromal/Stem Cells Are Induced by INF-γ Produced by Activated Lymphomonocytes and Are Mediated by Cell-to-Cell Contact and Soluble Factors</article-title>, <source>Frontiers in Immunology</source>. (<year>2020</year>) <volume>11</volume>, <pub-id pub-id-type="doi">10.3389/fimmu.2020.00054</pub-id>.<pub-id pub-id-type="pmcid">PMC7028706</pub-id><pub-id pub-id-type="pmid">32117234</pub-id></mixed-citation></ref><ref id="bib-0035"><label>35</label><mixed-citation publication-type="journal" id="cit-0035">
+<string-name name-style="western">
+<surname>Mitsdoerffer</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Schreiner</surname>
+<given-names>B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kieseier</surname>
+<given-names>B. C.</given-names>
+</string-name>, et al.<article-title>Monocyte-Derived HLA-G Acts as a Strong Inhibitor of Autologous CD4 T Cell Activation and Is Upregulated by Interferon-Beta In Vitro and In Vivo: Rationale for the Therapy of Multiple Sclerosis</article-title>, <source>Journal of Neuroimmunology</source>. (<year>2005</year>) <volume>159</volume>, no. 1-2, <fpage>155</fpage>–<lpage>164</lpage>, <pub-id pub-id-type="doi">10.1016/j.jneuroim.2004.09.016</pub-id>.<pub-id pub-id-type="pmid">15652415</pub-id></mixed-citation></ref><ref id="bib-0036"><label>36</label><mixed-citation publication-type="journal" id="cit-0036">
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shen</surname>
+<given-names>P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>W.</given-names>
+</string-name>, et al.<article-title>Derivatization of Soyasapogenol A Through Microbial Transformation for Potential Anti-Inflammatory Food Supplements</article-title>, <source>Journal of Agricultural &amp; Food Chemistry</source>. (<year>2021</year>) <volume>69</volume>, no. 24, <fpage>6791</fpage>–<lpage>6798</lpage>, <pub-id pub-id-type="doi">10.1021/acs.jafc.1c01569</pub-id>.<pub-id pub-id-type="pmid">34101468</pub-id></mixed-citation></ref><ref id="bib-0037"><label>37</label><mixed-citation publication-type="journal" id="cit-0037">
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>T.</given-names>
+</string-name>, et al.<article-title>Soyasaponin Ab Inhibits Lipopolysaccharide-Induced Acute Lung Injury in Mice</article-title>, <source>International Immunopharmacology</source>. (<year>2016</year>) <volume>30</volume>, <fpage>121</fpage>–<lpage>128</lpage>, <pub-id pub-id-type="doi">10.1016/j.intimp.2015.12.001</pub-id>.<pub-id pub-id-type="pmid">26672918</pub-id></mixed-citation></ref><ref id="bib-0038"><label>38</label><mixed-citation publication-type="journal" id="cit-0038">
+<string-name name-style="western">
+<surname>Zha</surname>
+<given-names>L. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mao</surname>
+<given-names>L. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lu</surname>
+<given-names>X. C.</given-names>
+</string-name>, et al.<article-title>Anti-Inflammatory Effect of Soyasaponins Through Suppressing Nitric Oxide Production in LPS-Stimulated RAW 264.7 Cells by Attenuation of NF-κB-Mediated Nitric Oxide Synthase Expression</article-title>, <source>Bioorganic &amp; Medicinal Chemistry Letters</source>. (<year>2011</year>) <volume>21</volume>, no. 8, <fpage>2415</fpage>–<lpage>2418</lpage>, <pub-id pub-id-type="doi">10.1016/j.bmcl.2011.02.071</pub-id>.<pub-id pub-id-type="pmid">21397503</pub-id></mixed-citation></ref></ref-list></back></article>

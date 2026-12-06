@@ -1,0 +1,580 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="rda70333" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Reprod Domest Anim</journal-id><journal-id journal-id-type="iso-abbrev">Reprod Domest Anim</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">9015668</journal-id><journal-id journal-id-type="publisher-id">RDA</journal-id><journal-title-group><journal-title>Reproduction in Domestic Animals = Zuchthygiene</journal-title></journal-title-group><issn pub-type="ppub">0936-6768</issn><issn pub-type="epub">1439-0531</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13728969</article-id><article-id pub-id-type="pmcid-ver">PMC13728969.1</article-id><article-id pub-id-type="pmcaid">13728969</article-id><article-id pub-id-type="pmcaiid">13728969</article-id><article-id pub-id-type="pmid">42974762</article-id><article-id pub-id-type="doi">10.1111/rda.70333</article-id><article-id pub-id-type="publisher-id">RDA70333</article-id><article-id pub-id-type="other">1696831</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>Comparison of Progesterone Concentrations in Saliva and Blood in Intact Bitches</article-title></title-group><contrib-group><contrib id="rda70333-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Engel</surname><given-names initials="R">Rebekka</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0005-7144-9934</contrib-id><xref rid="rda70333-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>rebekka.engel@chir.vetmed.uni-muenchen.de</email></address></contrib><contrib id="rda70333-cr-0002" contrib-type="author"><name name-style="western"><surname>Cremer</surname><given-names initials="J">Jessica</given-names></name><xref rid="rda70333-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="rda70333-cr-0003" contrib-type="author"><name name-style="western"><surname>Bauer</surname><given-names initials="EM">Eva‐Maria</given-names></name><xref rid="rda70333-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="rda70333-cr-0004" contrib-type="author"><name name-style="western"><surname>Meder</surname><given-names initials="L">Laura</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0008-4648-1299</contrib-id><xref rid="rda70333-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="rda70333-cr-0005" contrib-type="author"><name name-style="western"><surname>Schroers</surname><given-names initials="M">Maike</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5537-1031</contrib-id><xref rid="rda70333-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="rda70333-cr-0006" contrib-type="author"><name name-style="western"><surname>Zablotski</surname><given-names initials="Y">Yury</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-6928-4089</contrib-id><xref rid="rda70333-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="rda70333-cr-0007" contrib-type="author"><name name-style="western"><surname>Walter</surname><given-names initials="B">Beate</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-3570-6620</contrib-id><xref rid="rda70333-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="rda70333-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Small Animal Clinic</named-content>
+<institution>Ludwig‐Maximilians University Munich</institution>
+<city>Munich</city>
+<country country="DE">Germany</country>
+</aff><aff id="rda70333-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Clinic for Ruminants With Ambulatory and Herd Health Services</named-content>
+<institution>Ludwig‐Maximilians University Munich</institution>
+<city>Oberschleissheim</city>
+<country country="DE">Germany</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Rebekka Engel (<email>rebekka.engel@chir.vetmed.uni-muenchen.de</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>03</day><month>11</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>11</month><year>2026</year></pub-date><volume>61</volume><issue seq="80">11</issue><issue-id pub-id-type="pmc-issue-id">524614</issue-id><issue-id pub-id-type="doi">10.1111/rda.v61.11</issue-id><elocation-id>e70333</elocation-id><history><date date-type="rev-recd"><day>13</day><month>10</month><year>2026</year></date><date date-type="received"><day>06</day><month>6</month><year>2026</year></date><date date-type="accepted"><day>28</day><month>10</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>03</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>04</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-27 14:33:57.903"><day>27</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Reproduction in Domestic Animals</italic> published by Wiley‐VCH GmbH.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="RDA-61-e70333.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:RDA-61-e70333.pdf"/><abstract><title>ABSTRACT</title><p>Accurate determination of the optimal mating time is essential in canine breeding management, with serum progesterone measurement serving as a key diagnostic tool. However, repeated blood sampling causes stress in dogs, motivating research into non‐invasive alternatives. Salivary diagnostics have shown promise for other hormones in dogs, but progesterone detection in saliva has not yet been reliably established in this species. The objective of the present study was to measure progesterone in canine saliva as described in women and to ascertain whether these values correlate with serum progesterone concentrations. A total of 34 paired blood and saliva samples were collected from 21 intact female dogs with a mean age of 3.5 years (range 1–10 years) and a mean weight of 26.1 kg (range 7.5–58 kg). Samples were taken at different stages of the reproductive cycle to ensure a broad range of progesterone concentrations and analysed using a chemiluminescence immunoassay (CLIA; IMMULITE 2000 XPi, Siemens). Salivary progesterone was detectable in 30 of 34 samples. A significant positive correlation was found between saliva and serum progesterone concentrations (<italic toggle="no">p</italic> = 0.005, marginal <italic toggle="no">R</italic>
+<sup>2</sup> = 0.18, conditional <italic toggle="no">R</italic>
+<sup>2</sup> = 0.68), accompanied by high individual variation. Although progesterone can be measured in canine saliva using CLIA, it is currently not reliable for clinical use. Salivary diagnostics remain a promising non‐invasive approach, but further methodological development and larger sample sizes are needed before salivary progesterone can be applied to oestrous cycle monitoring in bitches.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="rda70333-kwd-0001">chemiluminescence immunoassay</kwd><kwd id="rda70333-kwd-0002">dog</kwd><kwd id="rda70333-kwd-0003">non‐invasive method</kwd><kwd id="rda70333-kwd-0004">ovulation timing</kwd><kwd id="rda70333-kwd-0005">steroid hormones</kwd></kwd-group><counts><fig-count count="1"/><table-count count="1"/><page-count count="6"/><word-count count="4700"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>November 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:03.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="rda70333-body-0001"><sec id="rda70333-sec-0001"><label>1</label><title>Introduction</title><p>Successful breeding management requires determining the optimal mating time, particularly in artificial insemination (Steckler et al. <xref rid="rda70333-bib-0033" ref-type="bibr">2013</xref>; Thomassen et al. <xref rid="rda70333-bib-0036" ref-type="bibr">2006</xref>). Measuring serum progesterone in combination with other tests is one of the most important diagnostic tools for this purpose (Conley et al. <xref rid="rda70333-bib-0004" ref-type="bibr">2023</xref>; Hewitt and England <xref rid="rda70333-bib-0014" ref-type="bibr">2000</xref>). Nevertheless, the method necessitates recurrent veterinary consultations and blood sampling, which can induce stress and discomfort for the dog (Doring et al. <xref rid="rda70333-bib-0007" ref-type="bibr">2009</xref>; Hekman et al. <xref rid="rda70333-bib-0013" ref-type="bibr">2012</xref>; Stanford <xref rid="rda70333-bib-0032" ref-type="bibr">1981</xref>).</p><p>With the aim to reduce stress factors in veterinary medicine, saliva diagnostics have already been used extensively in studies as a non‐invasive diagnostic methods for other parameters such as cortisol, vasopressin and oxytocin in dogs (Hekman et al. <xref rid="rda70333-bib-0013" ref-type="bibr">2012</xref>; MacLean et al. <xref rid="rda70333-bib-0021" ref-type="bibr">2018</xref>; Pirrone et al. <xref rid="rda70333-bib-0024" ref-type="bibr">2019</xref>; Schroers, Juhasz, et al. <xref rid="rda70333-bib-0030" ref-type="bibr">2024</xref>; Schroers, Zablotski, and Meyer‐Lindenberg <xref rid="rda70333-bib-0031" ref-type="bibr">2024</xref>).</p><p>In human medicine, saliva‐based diagnostics have proven to be an effective, non‐invasive diagnostic alternative to blood samples and have been successfully established in numerous studies for monitoring estradiol, progesterone and cortisol (Gröschl et al. <xref rid="rda70333-bib-0010" ref-type="bibr">2001</xref>; Lu et al. <xref rid="rda70333-bib-0020" ref-type="bibr">1997</xref>; Meulenberg and Hofman <xref rid="rda70333-bib-0022" ref-type="bibr">1989</xref>; Reynolds et al. <xref rid="rda70333-bib-0025" ref-type="bibr">2018</xref>; Sakkas et al. <xref rid="rda70333-bib-0026" ref-type="bibr">2021</xref>). A key advantage is that the samples could be collected at home, allowing repeated sampling for monitoring the hormone rhythm. Previous studies comparing salivary and serum progesterone via radioimmunoassay (RIA) demonstrated strong positive correlations with coefficients up to 0.9 (Gröschl et al. <xref rid="rda70333-bib-0010" ref-type="bibr">2001</xref>; Lu et al. <xref rid="rda70333-bib-0020" ref-type="bibr">1997</xref>).</p><p>To our knowledge only one study has previously investigated salivary diagnostics for determining optimal mating periods in dogs. However, this study was based on saliva crystallisation rather than progesterone measurement. The authors evaluated the saliva of nine female beagles during oestrus. The results obtained demonstrated a sensitivity of only 40.6%, accompanied by a specificity of 86.1% for detection of ovulation, which indicates that crystallisation patterns are not sufficiently reliable for this purpose in bitches (Pardo‐Carmona et al. <xref rid="rda70333-bib-0023" ref-type="bibr">2010</xref>). A study in alpacas investigated the potential of progesterone in saliva for pregnancy diagnosis. However, this method was not found to be reliable too (Volkery et al. <xref rid="rda70333-bib-0038" ref-type="bibr">2012</xref>).</p><p>Other studies on non‐invasive methods of measuring progesterone have been conducted more frequently with different outcomes. In a study of intact pregnant and non‐pregnant female dogs, a significant correlation between progesterone measurements in faeces and serum was demonstrated (Gudermuth et al. <xref rid="rda70333-bib-0011" ref-type="bibr">1998</xref>). In a subsequent study, this finding was corroborated in Eurasian lynxes. However, it became evident that species‐specific excretion pathways and metabolites should be considered when evaluating these results (Dehnhard et al. <xref rid="rda70333-bib-0005" ref-type="bibr">2008</xref>). Furthermore, the successful analysis of progesterone levels in urine has been demonstrated in lynxes and alpacas (Braun et al. <xref rid="rda70333-bib-0002" ref-type="bibr">2009</xref>; Volkery et al. <xref rid="rda70333-bib-0038" ref-type="bibr">2012</xref>), and measurement of progesterone in milk has been well‐established in cows (Bruinje et al. <xref rid="rda70333-bib-0003" ref-type="bibr">2019</xref>; Hoffmann et al. <xref rid="rda70333-bib-0016" ref-type="bibr">1976</xref>; Schiavo et al. <xref rid="rda70333-bib-0027" ref-type="bibr">1975</xref>). In recent studies on pregnancy testing in alpacas and lamas, a significant correlation between progesterone levels in the blood and milk has also been demonstrated (Leisen et al. <xref rid="rda70333-bib-0019" ref-type="bibr">2025</xref>; Volkery et al. <xref rid="rda70333-bib-0038" ref-type="bibr">2012</xref>).</p><p>The objective of the present study was to measure progesterone in saliva using a conventional method, in this case chemiluminescence immunoassay (CLIA), and to ascertain whether these values correlate with serum progesterone concentrations. Additionally, the influence of body weight or salivation level on salivary progesterone concentrations was examined.</p></sec><sec sec-type="materials-and-methods" id="rda70333-sec-0002"><label>2</label><title>Materials and Methodes</title><p>The present study was approved by the Ethics Committee of the Faculty of Veterinary Medicine, LMU Munich (approval no. 420‐31‐10‐24, confirmed 31 October 2024). Sample collection was confirmed by the institutional animal welfare officer not to constitute an animal experiment under Directive 2010/63/EU and the German Animal Welfare Act.</p><sec id="rda70333-sec-0003"><label>2.1</label><title>Animals and Blood Sample Collection</title><p>34 blood and saliva samples were collected from 21 intact female dogs weighing over 5 km which were presented to our clinic. Physical examination was unaltered in all dogs. Breed, age, and body weight at the time of examination were recorded.</p><p>To ensure a broad range of progesterone concentrations, samples were collected at different time points of the reproductive cycle as part of the routine diagnostic procedure for pre‐breeding examination or for pregnancy monitoring between Days 25 and 35 post‐ovulation (p.o.). Blood samples were collected by puncturing the vena saphena. The samples were then centrifuged and the supernatant pipetted into an Eppendorf tube. Which were stored at −80°C until measurement. Saliva samples were obtained by a saliva swab (SalivaBio Children's Swab, Salimetrics LLC, USA) placed in the oral cavity and held in position by hand for approximately 2 min. Ideally, the dog chewed gently on the swab to stimulate saliva production. The swabs were then placed in designated storage tubes (Swab Storage Tube, Salimetrics LLC, USA) and centrifuged. The expressed saliva (minimum 200 μL per sample) was transferred to an Eppendorf tube and stored at −80°C until analysis.</p></sec><sec id="rda70333-sec-0004"><label>2.2</label><title>Hormone Analyses</title><p>All frozen samples were subsequently submitted to a commercial lab for analysis using a chemiluminescence immunoassay (IMMULITE 2000 XPi, Siemens). Both blood and salivary samples were measured in three separate batches in singlet. Blood samples were analysed according to the manufacturer's instructions. As no commercial saliva‐specific progesterone assay was available for this platform, salivary progesterone was analysed using the same serum assay protocol. Intra‐assay coefficient of variation (CV) of 3.72%–4.77% and an inter‐assay coefficient of variation (CV) of 2.72%–3.32% are described for canine serum (Hinderer et al. <xref rid="rda70333-bib-0015" ref-type="bibr">2021</xref>).</p></sec><sec id="rda70333-sec-0005"><label>2.3</label><title>Statistical Analysis</title><p>The statistical analysis was performed using the statistical software R (R version 4.5.0 (2025‐04‐11)). A priori power analysis was conducted for a two‐sided correlation test using the pwr.r.test function in R statistical software with an expected effect size of <italic toggle="yes">r</italic> = 0.50, significance level <italic toggle="yes">α</italic> = 0.05 and desired power 1 − <italic toggle="yes">β</italic> = 0.80. This analysis indicated that 28.2 sample pairs are required. To account for potential attrition during data collection, a 20% buffer was added. Multiplying the estimated sample size by 1.2 gave 33.84, which was rounded up to 34 sample pairs.</p><p>Data analysis was performed using R 4.5.0 (2025‐04‐11). Due to the presence of repeated measures, linear mixed effects models with individual animal as a random effect were chosen for analysis. The normality of residuals was checked visually via QQ‐plots and via the Shapiro–Wilk normality test. The heteroscedasticity (constancy of error variance) was also checked visually and via the Breusch–Pagan test. Since assumptions were satisfied, linear mixed effects models were used (R package—lmer). Results with a <italic toggle="yes">p</italic>‐value &lt; 0.05 were considered statistically significant.</p><p>In order to identify possible factors influencing progesterone concentration in saliva, saliva volume and body weight were examined as potential covariates. Therefore, the dogs were divided into two groups due to saliva volume and body weight by the sample median, which was 0.29 mL for saliva and 20.0 kg for body weight. These covariate analyses were conducted as secondary, exploratory analyses and were not included in the primary sample size calculation, which was based on the correlation between blood and saliva progesterone concentrations.</p></sec></sec><sec sec-type="results" id="rda70333-sec-0006"><label>3</label><title>Results</title><p>The 21 female canines were of 15 different breeds with a mean age of 3.5 years (range 1.0–10.0 years) and a mean weight of 26.1 kg (range 7.5–58.0 kg).</p><p>The 34 sample‐pairs consisted of six sample‐pairs collected from bitches in the late proestrus to preovulatory oestrus exhibiting low progesterone levels below 15 nmol/L in blood and 17 collected from bitches after ovulation and during pregnancy displaying high progesterone levels above 15 nmol/L. Furthermore, a total of 11 sample‐pairs were collected during the course of progesterone progression. In four bitches, two sample‐pairs were collected and in one bitch, three sample‐pairs were collected at intervals ranging from one to 5 days (Table <xref rid="rda70333-tbl-0001" ref-type="table">1</xref>).</p><table-wrap position="float" id="rda70333-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Number of bitches and sample pairs by reproductive stage.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Reproductive stage</th><th align="center" valign="bottom" rowspan="1" colspan="1">Blood progesterone (nmol/l)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Bitches (<italic toggle="yes">n</italic>)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Sample pairs (<italic toggle="yes">n</italic>)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Proestrus to preovulatory oestrus</td><td align="center" valign="top" rowspan="1" colspan="1">1.33–9.0</td><td align="center" valign="top" rowspan="1" colspan="1">6</td><td align="center" valign="top" rowspan="1" colspan="1">6</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Post ovulation, metestrus/pregnancy</td><td align="center" valign="top" rowspan="1" colspan="1">&gt; 15.0</td><td align="center" valign="top" rowspan="1" colspan="1">14</td><td align="center" valign="top" rowspan="1" colspan="1">17</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Repeated sampling across progesterone progression<xref rid="rda70333-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">5</td><td align="center" valign="top" rowspan="1" colspan="1">11</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Total</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">21<xref rid="rda70333-note-0002" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">34</td></tr></tbody></table><table-wrap-foot id="rda70333-ntgp-0001"><fn id="rda70333-note-0001"><label>
+<sup>a</sup>
+</label><p>Sample pairs obtain at intervals of one stage to 5 days within the same productive cycle to characterise the progesterone rise.</p></fn><fn id="rda70333-note-0002"><label>
+<sup>b</sup>
+</label><p>The bites (<italic toggle="yes">n</italic>) column sums to 25 rather than 21 because three animals were sampled during two different reproductive cycles up to 6 months later. These animals are therefore counted only once in this category above. The total number of distinct animals contributing to the study was 21.</p></fn></table-wrap-foot></table-wrap><p>Serum progesterone levels ranged from 1.33 nmol/L to a maximum of 127.0 nmol/L, with a mean of 26.8 nmol/L.</p><p>The presence of progesterone was detected in most saliva samples (<italic toggle="yes">n</italic> = 30). Four samples were found to be below the detection limit of 0.16 nmol/L and were included in the statistical analysis using the detection limit value. The highest concentration of progesterone in saliva was measured at 3.21 nmol/L and the mean was 0.71 nmol/L.</p><p>There was a significant correlation (estimate = 0.01, 95% CI 0.00–0.02, <italic toggle="yes">p</italic> = 0.005; marginal <italic toggle="yes">R</italic>
+<sup>2</sup> = 0.18, conditional <italic toggle="yes">R</italic>
+<sup>2</sup> = 0.68) between saliva and serum progesterone concentrations (Figure <xref rid="rda70333-fig-0001" ref-type="fig">1</xref>). However, a high degree of inter‐individual variation and inconsistency between media was observed. In particular, the group with repeated sampling (<italic toggle="yes">n</italic> = 5), only two bitches showed a progesterone progression in the salivary samples.</p><fig position="float" fig-type="FIGURE" id="rda70333-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Correlation of progesterone concentrations in blood and saliva (nmol/L) in intact bitches during oestrus cycle monitoring (<italic toggle="yes">n</italic> = 34).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="RDA-61-e70333-g001.webp"/></fig><p>In order to analyse co‐factors that might influence progesterone concentration in saliva, the samples were divided into two groups for each co‐factor. To analyse the influence of salivation levels, a median split was performed on the collected saliva volumes. Dogs that produced &lt; 0.29 mL of saliva within the 2‐min timeframe were categorised as having low salivation (<italic toggle="yes">n</italic> = 17), while those that produced 0.29 mL and more were categorised as having high salivation (<italic toggle="yes">n</italic> = 17). To analyse the influence of body weight, the dogs were categorised as having either a body weight below 20 kg (<italic toggle="yes">n</italic> = 23) or 20 kg and above (<italic toggle="yes">n</italic> = 11). The investigation revealed that saliva volume (≤ 0.29 mL; <italic toggle="yes">p</italic> = 0.0016, &gt; 0.29 mL; <italic toggle="yes">p</italic> = 0.13) as well as weight (≤ 20 kg; <italic toggle="yes">p</italic> = 0.0061; &gt; 20 kg; <italic toggle="yes">p</italic> = 0.256) exhibited a statistically significant influence on the correlation between serum and salivary progesterone concentrations. Smaller volumes had a significant correlation between serum and salivary progesterone as well as a lower weight.</p></sec><sec sec-type="discussion" id="rda70333-sec-0007"><label>4</label><title>Discussion</title><p>The study aimed to measure progesterone in saliva using a conventional method, and to investigate whether these values correlated with serum progesterone concentrations.</p><p>We detected progesterone in saliva and demonstrated a statistically significant, positive correlation between saliva and serum progesterone concentrations (<italic toggle="yes">p</italic> = 0.005). However, large variations were observed between individual animals. This was also reflected in the intraclass correlation coefficient (ICC = 0.61). The marginal <italic toggle="yes">R</italic>
+<sup>2</sup> (0.18) was considerably lower than the conditional <italic toggle="yes">R</italic>
+<sup>2</sup> (0.68). This indicates that blood progesterone alone explains only a modest proportion of the variance in saliva progesterone, whereas individual animal differences account for a substantially larger proportion.</p><p>In humans, correlation coefficients of up to 0.9 have been achieved; however, radioimmunoassay (RIA) was used in these studies to analyse serum progesterone (Gröschl et al. <xref rid="rda70333-bib-0010" ref-type="bibr">2001</xref>; Lu et al. <xref rid="rda70333-bib-0020" ref-type="bibr">1997</xref>; Wong et al. <xref rid="rda70333-bib-0040" ref-type="bibr">1990</xref>). This method was also previously used as the gold standard for the detection of progesterone in serum (Hussein et al. <xref rid="rda70333-bib-0017" ref-type="bibr">2022</xref>). However, this method is associated with high laboratory costs and risks for laboratory staff due to the radioactive isotopes used. In the meantime, other measurement methods such as CLIA and enzyme‐linked immunosorbent assay (ELISA) have established themselves as reliable alternatives (Gloria et al. <xref rid="rda70333-bib-0009" ref-type="bibr">2018</xref>; Hussein et al. <xref rid="rda70333-bib-0017" ref-type="bibr">2022</xref>; Schooley et al. <xref rid="rda70333-bib-0029" ref-type="bibr">2019</xref>). We therefore opted for CLIA in our experiment, as correlation coefficients of 0.96 between progesterone measurements from CLIA and RIA have been demonstrated (Gloria et al. <xref rid="rda70333-bib-0009" ref-type="bibr">2018</xref>).</p><p>In a further study in humans, Sakkas et al. (<xref rid="rda70333-bib-0026" ref-type="bibr">2021</xref>) measured salivary progesterone using enzyme‐linked immunosorbent assay (ELISA) kits. In contrast to oestradiol, only a weak correlation (<italic toggle="yes">r</italic> = 0.03) was found. The authors attributed this to daily individual fluctuations in progesterone (Delfs et al. <xref rid="rda70333-bib-0006" ref-type="bibr">1994</xref>; Steinetz et al. <xref rid="rda70333-bib-0034" ref-type="bibr">1990</xref>; Syrop and Hammond <xref rid="rda70333-bib-0035" ref-type="bibr">1987</xref>) and abnormal behaviour of progesterone in saliva in infertile women. Our bitches were all clinically healthy; however, the presence of subclinical conditions cannot be ruled out. This could be a further cause of the low correlation, even though blood and saliva samples were always collected concurrently.</p><p>Several factors likely contribute to the observed discrepancy between blood and saliva progesterone concentrations. We found a significant interaction between blood progesterone concentration and saliva volume (<italic toggle="yes">p</italic> = 0.039), with a significant association only in dogs producing lower saliva volumes (≤ 0.29 mL; <italic toggle="yes">p</italic> = 0.0016) but not in those producing higher volumes (<italic toggle="yes">p</italic> = 0.130). This is consistent with human data showing that higher saliva flow dilutes progesterone concentration, as hormone secretion does not increase proportionally with flow rate (Zhu et al. <xref rid="rda70333-bib-0041" ref-type="bibr">2021</xref>).</p><p>Other proposed explanations include differences in saliva composition between species, resulting in discrepancies between our findings and those in human studies (Hardaker et al. <xref rid="rda70333-bib-0012" ref-type="bibr">2025</xref>) as the proportion of free versus protein‐bound progesterone entering saliva (Meulenberg and Hofman <xref rid="rda70333-bib-0022" ref-type="bibr">1989</xref>; Wang and Knyba <xref rid="rda70333-bib-0039" ref-type="bibr">1985</xref>), and local salivary metabolism of progesterone (Gröschl et al. <xref rid="rda70333-bib-0010" ref-type="bibr">2001</xref>; Laine and Ojanotko <xref rid="rda70333-bib-0018" ref-type="bibr">1999</xref>). These explanations remain plausible but are not supported by canine‐specific data and could not be further examined in this study.</p><p>Due to the lower sample size in this preliminary study, individual variations carried greater weight; also, the subgroup analyses for saliva volume and body weight were based on sample sizes (<italic toggle="yes">n</italic> = 17/17 and <italic toggle="yes">n</italic> = 23/11, respectively) that were not independently powered and should therefore be interpreted with caution. To evaluate the applicability of the method under real‐world conditions, we recruited study participants from dogs seen in routine clinical practice. Factors such as water and food intake prior to sample collection could therefore only be controlled to a limited extent, and for this reason, our study did not impose any restrictions on feed and water intake prior to sampling. However, these factors may also have an influence on the results. In human medical studies, participants are generally instructed not to eat or drink anything for up to 30 min prior to sample collection, and to rinse their mouths with water approximately 10 min beforehand to prevent contamination of the saliva by blood or other substances (Bolaji <xref rid="rda70333-bib-0001" ref-type="bibr">1994</xref>; Sakkas et al. <xref rid="rda70333-bib-0026" ref-type="bibr">2021</xref>; Schiffer et al. <xref rid="rda70333-bib-0028" ref-type="bibr">2019</xref>).</p><p>Another limitation of saliva‐based diagnostics is the difficulty in obtaining sufficient sample material. In the present study, two saliva samples could not be analysed due to insufficient sample volume. Both samples were collected in summer, where more dogs tend to be slightly dehydrated. Another reason for the insufficient sample volume could be stress which leads to reduced salivation (Gholami et al. <xref rid="rda70333-bib-0008" ref-type="bibr">2017</xref>; Treder‐Rochna et al. <xref rid="rda70333-bib-0037" ref-type="bibr">2026</xref>).</p><p>Due to the limited sample volume and budget constraints, progesterone levels were measured in singlet rather than duplicate. Although duplicate testing is recommended to minimise intra‐assay variability and potential pipetting errors, single measurements are common practice in routine clinical settings. Nevertheless, this remains a methodological limitation of our study. Furthermore, the reported coefficients of variation refer to a validation study from Hinderer et al. (<xref rid="rda70333-bib-0015" ref-type="bibr">2021</xref>) in canine serum. To our knowledge, there is no corresponding data for saliva, and the limited saliva volume obtained did not permit additional replicate testing to establish this.</p><p>Salivary progesterone testing is not currently available for clinical use. However, salivary diagnostics in general, such as cortisol testing, have already been shown to offer a promising and stress‐free alternative to conventional blood‐based diagnostics in other areas. It is recommended that future research concentrate on the development of a methodology that is more sensitive yet cost‐effective. Subsequent testing of this hypothesis in larger study groups is recommended, with the objective of minimising the influence of individual variations.</p></sec><sec sec-type="conclusions" id="rda70333-sec-0008"><label>5</label><title>Conclusion</title><p>Although progesterone can be detected in saliva and it correlates significantly with blood levels, high individual variations were observed. This means saliva levels are not currently suitable for clinical use. Nevertheless, salivary diagnostics is a promising non‐invasive method for detecting steroid hormones; however, further research into salivary progesterone is required before its use in clinical practice for the determination of a bitch's oestrous cycle can be considered.</p></sec><sec id="rda70333-sec-0009"><title>Author Contributions</title><p>
+<bold>Rebekka Engel:</bold> writing – original draft, conceptualization, data curation. <bold>Jessica Cremer:</bold> writing – review and editing, data curation. <bold>Laura Meder:</bold> writing – review and editing, data curation. <bold>Eva‐Maria Bauer:</bold> writing – review and editing, data curation. <bold>Yury Zablotski:</bold> writing – review and editing, visualization, methodology, formal analysis. <bold>Maike Schroers:</bold> writing – review and editing, conceptualization. <bold>Beate Walter:</bold> writing – review and editing, supervision, conceptualization.</p></sec><sec sec-type="COI-statement" id="rda70333-sec-0011"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="rda70333-sec-0010"><title>Acknowledgements</title><p>The authors would like to thank Antech Lab Germany GmbH for providing a discount on the diagnostic measurements. We also wish to thank the dog owners for their cooperation and participation in this study. The authors acknowledge the use of Claude Sonnet 4.6 (Anthropic, accessed May 2026) to generate a first draft of the abstract as well as the first draft of the Acknowledgement section. DeepL Translate (free version, accessed May 2026) was used to translate the full manuscript from German to English. All AI‐assisted text was reviewed and revised by the authors to ensure accuracy and clarity of meaning.</p></ack><sec sec-type="data-availability" id="rda70333-sec-0013"><title>Data Availability Statement</title><p>The data that support the findings of this study are available on request from the corresponding author.</p></sec><ref-list content-type="cited-references" id="rda70333-bibl-0001"><title>References</title><ref id="rda70333-bib-0001"><mixed-citation publication-type="journal" id="rda70333-cit-0001">
+<string-name name-style="western">
+<surname>Bolaji</surname>, <given-names>I. I.</given-names>
+</string-name>
+<year>1994</year>. “<article-title>Sero‐Salivary Progesterone Correlation</article-title>.” <source>International Journal of Gynaecology and Obstetrics</source>
+<volume>45</volume>, no. <issue>2</issue>: <fpage>125</fpage>–<lpage>131</lpage>. <pub-id pub-id-type="doi">10.1016/0020-7292(94)90119-8</pub-id>.<pub-id pub-id-type="pmid">7915680</pub-id></mixed-citation></ref><ref id="rda70333-bib-0002"><mixed-citation publication-type="journal" id="rda70333-cit-0002">
+<string-name name-style="western">
+<surname>Braun</surname>, <given-names>B. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Frank</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Dehnhard</surname>
+</string-name>, et al. <year>2009</year>. “<article-title>Pregnancy Diagnosis in Urine of Iberian Lynx (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Lynx pardinus</italic>
+</styled-content>)</article-title>.” <source>Theriogenology</source>
+<volume>71</volume>, no. <issue>5</issue>: <fpage>754</fpage>–<lpage>761</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2008.09.054</pub-id>.<pub-id pub-id-type="pmid">19013637</pub-id></mixed-citation></ref><ref id="rda70333-bib-0003"><mixed-citation publication-type="journal" id="rda70333-cit-0003">
+<string-name name-style="western">
+<surname>Bruinje</surname>, <given-names>T. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Colazo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. S.</given-names>
+<surname>Ribeiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Gobikrushanth</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Ambrose</surname>
+</string-name>. <year>2019</year>. “<article-title>Using In‐Line Milk Progesterone Data to Characterize Parameters of Luteal Activity and Their Association With Fertility in Holstein Cows</article-title>.” <source>Journal of Dairy Science</source>
+<volume>102</volume>, no. <issue>1</issue>: <fpage>780</fpage>–<lpage>798</lpage>. <pub-id pub-id-type="doi">10.3168/jds.2018-14654</pub-id>.<pub-id pub-id-type="pmid">30343919</pub-id></mixed-citation></ref><ref id="rda70333-bib-0004"><mixed-citation publication-type="journal" id="rda70333-cit-0004">
+<string-name name-style="western">
+<surname>Conley</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K. L.</given-names>
+<surname>Gonzales</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. N.</given-names>
+<surname>Erb</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B. W.</given-names>
+<surname>Christensen</surname>
+</string-name>. <year>2023</year>. “<article-title>Progesterone Analysis in Canine Breeding Management</article-title>.” <source>Veterinary Clinics of North America. Small Animal Practice</source>
+<volume>53</volume>, no. <issue>5</issue>: <fpage>931</fpage>–<lpage>949</lpage>. <pub-id pub-id-type="doi">10.1016/j.cvsm.2023.05.007</pub-id>.<pub-id pub-id-type="pmid">37385875</pub-id></mixed-citation></ref><ref id="rda70333-bib-0005"><mixed-citation publication-type="journal" id="rda70333-cit-0005">
+<string-name name-style="western">
+<surname>Dehnhard</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Naidenko</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Frank</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Braun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Goritz</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Jewgenow</surname>
+</string-name>. <year>2008</year>. “<article-title>Non‐Invasive Monitoring of Hormones: A Tool to Improve Reproduction in Captive Breeding of the Eurasian Lynx</article-title>.” <source>Reproduction in Domestic Animals</source>
+<volume>43</volume>, no. <issue>Suppl 2</issue>: <fpage>74</fpage>–<lpage>82</lpage>. <pub-id pub-id-type="doi">10.1111/j.1439-0531.2008.01145.x</pub-id>.<pub-id pub-id-type="pmid">18638107</pub-id></mixed-citation></ref><ref id="rda70333-bib-0006"><mixed-citation publication-type="journal" id="rda70333-cit-0006">
+<string-name name-style="western">
+<surname>Delfs</surname>, <given-names>T. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Klein</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Fottrell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O. G.</given-names>
+<surname>Naether</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. A.</given-names>
+<surname>Leidenberger</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. C.</given-names>
+<surname>Zimmermann</surname>
+</string-name>. <year>1994</year>. “<article-title>24‐Hour Profiles of Salivary Progesterone</article-title>.” <source>Fertility and Sterility</source>
+<volume>62</volume>, no. <issue>5</issue>: <fpage>960</fpage>–<lpage>966</lpage>. <pub-id pub-id-type="doi">10.1016/s0015-0282(16)57058-7</pub-id>.<pub-id pub-id-type="pmid">7926142</pub-id></mixed-citation></ref><ref id="rda70333-bib-0007"><mixed-citation publication-type="journal" id="rda70333-cit-0007">
+<string-name name-style="western">
+<surname>Doring</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Roscher</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Scheipl</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kuchenhoff</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. H.</given-names>
+<surname>Erhard</surname>
+</string-name>. <year>2009</year>. “<article-title>Fear‐Related Behaviour of Dogs in Veterinary Practice</article-title>.” <source>Veterinary Journal</source>
+<volume>182</volume>, no. <issue>1</issue>: <fpage>38</fpage>–<lpage>43</lpage>. <pub-id pub-id-type="doi">10.1016/j.tvjl.2008.05.006</pub-id>.<pub-id pub-id-type="pmid">18700181</pub-id></mixed-citation></ref><ref id="rda70333-bib-0008"><mixed-citation publication-type="journal" id="rda70333-cit-0008">
+<string-name name-style="western">
+<surname>Gholami</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Sabzvari</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Razzaghi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Salah</surname>
+</string-name>. <year>2017</year>. “<article-title>Effect of Stress, Anxiety and Depression on Unstimulated Salivary Flow Rate and Xerostomia</article-title>.” <source>Journal of Dental Research, Dental Clinics, Dental Prospects</source>
+<volume>11</volume>: <fpage>247</fpage>–<lpage>252</lpage>. <pub-id pub-id-type="doi">10.15171/joddd.2017.043</pub-id>.<pub-id pub-id-type="pmcid">PMC5768958</pub-id><pub-id pub-id-type="pmid">29354252</pub-id></mixed-citation></ref><ref id="rda70333-bib-0009"><mixed-citation publication-type="journal" id="rda70333-cit-0009">
+<string-name name-style="western">
+<surname>Gloria</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Contri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Carluccio</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Robbe</surname>
+</string-name>. <year>2018</year>. “<article-title>Blood Periovulatory Progesterone Quantification Using Different Techniques in the Dog</article-title>.” <source>Animal Reproduction Science</source>
+<volume>192</volume>: <fpage>179</fpage>–<lpage>184</lpage>. <pub-id pub-id-type="doi">10.1016/j.anireprosci.2018.03.006</pub-id>.<pub-id pub-id-type="pmid">29545003</pub-id></mixed-citation></ref><ref id="rda70333-bib-0010"><mixed-citation publication-type="journal" id="rda70333-cit-0010">
+<string-name name-style="western">
+<surname>Gröschl</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Biskupek‐Sigwart</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Rauh</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H. G.</given-names>
+<surname>Dörr</surname>
+</string-name>. <year>2001</year>. “<article-title>Practicability of Commercial Methods for the Measurement of 17α‐Hydroxyprogesterone and Progesterone in Human Saliva. Zur Verwendbarkeit Kommerzieller Methoden zum Nachweis von 17α‐Hydroxyprogesteron und Progesteron aus Human‐Speichel</article-title>.” <source>LaboratoriumsMedizin / Journal of Laboratory Medicine</source>
+<volume>25</volume>, no. <issue>1–2</issue>: <fpage>36</fpage>–<lpage>42</lpage>. <pub-id pub-id-type="doi">10.1515/labm.2001.25.1-2.36</pub-id>.</mixed-citation></ref><ref id="rda70333-bib-0011"><mixed-citation publication-type="journal" id="rda70333-cit-0011">
+<string-name name-style="western">
+<surname>Gudermuth</surname>, <given-names>D. F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P. W.</given-names>
+<surname>Concannon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. F.</given-names>
+<surname>Daels</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B. L.</given-names>
+<surname>Lasley</surname>
+</string-name>. <year>1998</year>. “<article-title>Pregnancy‐Specific Elevations in Fecal Concentrations of Estradiol, Testosterone and Progesterone in the Domestic Dog (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Canis familiaris</italic>
+</styled-content>)</article-title>.” <source>Theriogenology</source>
+<volume>50</volume>, no. <issue>2</issue>: <fpage>237</fpage>–<lpage>248</lpage>. <pub-id pub-id-type="doi">10.1016/s0093-691x(98)00131-9</pub-id>.<pub-id pub-id-type="pmid">10734491</pub-id></mixed-citation></ref><ref id="rda70333-bib-0012"><mixed-citation publication-type="journal" id="rda70333-cit-0012">
+<string-name name-style="western">
+<surname>Hardaker</surname>, <given-names>N. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P. A.</given-names>
+<surname>Hume</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. T.</given-names>
+<surname>Sims</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Stewart</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. A.</given-names>
+<surname>King</surname>
+</string-name>. <year>2025</year>. “<article-title>Association Between Salivary and Blood Hormone Concentrations Using an Automated Electrochemiluminescence Immunoassay Technique: Challenges and Pitfalls</article-title>.” <source>Experimental Physiology</source>
+<volume>110</volume>, no. <issue>12</issue>: <fpage>1795</fpage>–<lpage>1801</lpage>. <pub-id pub-id-type="doi">10.1113/ep092542</pub-id>.<pub-id pub-id-type="pmcid">PMC12665927</pub-id><pub-id pub-id-type="pmid">40321070</pub-id></mixed-citation></ref><ref id="rda70333-bib-0013"><mixed-citation publication-type="journal" id="rda70333-cit-0013">
+<string-name name-style="western">
+<surname>Hekman</surname>, <given-names>J. P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. Z.</given-names>
+<surname>Karas</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N. A.</given-names>
+<surname>Dreschel</surname>
+</string-name>. <year>2012</year>. “<article-title>Salivary Cortisol Concentrations and Behavior in a Population of Healthy Dogs Hospitalized for Elective Procedures</article-title>.” <source>Applied Animal Behaviour Science</source>
+<volume>141</volume>, no. <issue>3–4</issue>: <fpage>149</fpage>–<lpage>157</lpage>. <pub-id pub-id-type="doi">10.1016/j.applanim.2012.08.007</pub-id>.<pub-id pub-id-type="pmcid">PMC3817620</pub-id><pub-id pub-id-type="pmid">24204086</pub-id></mixed-citation></ref><ref id="rda70333-bib-0014"><mixed-citation publication-type="journal" id="rda70333-cit-0014">
+<string-name name-style="western">
+<surname>Hewitt</surname>, <given-names>D.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>England</surname>
+</string-name>. <year>2000</year>. “<article-title>Assessment of Optimal Mating Time in the Bitch</article-title>.” <source>In Practice</source>
+<volume>22</volume>, no. <issue>1</issue>: <fpage>24</fpage>–<lpage>33</lpage>. <pub-id pub-id-type="doi">10.1136/inpract.22.1.24</pub-id>.</mixed-citation></ref><ref id="rda70333-bib-0015"><mixed-citation publication-type="journal" id="rda70333-cit-0015">
+<string-name name-style="western">
+<surname>Hinderer</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lüdeke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Riege</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Progesterone Concentrations During Canine Pregnancy</article-title>.” <source>Animals</source>
+<volume>11</volume>, no. <issue>12</issue>: <elocation-id>3369</elocation-id>. <pub-id pub-id-type="doi">10.3390/ani11123369</pub-id>.<pub-id pub-id-type="pmcid">PMC8697939</pub-id><pub-id pub-id-type="pmid">34944146</pub-id></mixed-citation></ref><ref id="rda70333-bib-0016"><mixed-citation publication-type="journal" id="rda70333-cit-0016">
+<string-name name-style="western">
+<surname>Hoffmann</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Gunzler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hamburger</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Schmidt</surname>
+</string-name>. <year>1976</year>. “<article-title>Milk Progesterone as a Parameter for Fertility Control in Cattle; Methodological Approaches and Present Status of Application in Germany</article-title>.” <source>British Veterinary Journal</source>
+<volume>132</volume>, no. <issue>5</issue>: <fpage>469</fpage>–<lpage>476</lpage>. <pub-id pub-id-type="doi">10.1016/s0007-1935(17)34584-0</pub-id>.<pub-id pub-id-type="pmid">963518</pub-id></mixed-citation></ref><ref id="rda70333-bib-0017"><mixed-citation publication-type="journal" id="rda70333-cit-0017">
+<string-name name-style="western">
+<surname>Hussein</surname>, <given-names>H. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Schuler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Conze</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Wehrend</surname>
+</string-name>. <year>2022</year>. “<article-title>Comparison of Three Progesterone Quantification Methods Using Blood Samples Drawn From Bitches During the Periovulatory Phase</article-title>.” <source>Veterinary World</source>
+<volume>15</volume>, no. <issue>1</issue>: <fpage>119</fpage>–<lpage>123</lpage>. <pub-id pub-id-type="doi">10.14202/vetworld.2022.119-123</pub-id>.<pub-id pub-id-type="pmcid">PMC8924395</pub-id><pub-id pub-id-type="pmid">35369603</pub-id></mixed-citation></ref><ref id="rda70333-bib-0018"><mixed-citation publication-type="journal" id="rda70333-cit-0018">
+<string-name name-style="western">
+<surname>Laine</surname>, <given-names>M. A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>A. O.</given-names>
+<surname>Ojanotko</surname>
+</string-name>. <year>1999</year>. “<article-title>Progesterone Metabolism in Human Saliva In Vitro</article-title>.” <source>Journal of Steroid Biochemistry and Molecular Biology</source>
+<volume>70</volume>, no. <issue>1–3</issue>: <fpage>109</fpage>–<lpage>113</lpage>. <pub-id pub-id-type="doi">10.1016/s0960-0760(99)00087-4</pub-id>.<pub-id pub-id-type="pmid">10529009</pub-id></mixed-citation></ref><ref id="rda70333-bib-0019"><mixed-citation publication-type="journal" id="rda70333-cit-0019">
+<string-name name-style="western">
+<surname>Leisen</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Schuler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Buttner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Wehrend</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wagner</surname>
+</string-name>. <year>2025</year>. “<article-title>Non‐Invasive Monitoring of Ovarian Function in Llamas and Alpacas ‐ Evaluation of the Suitability of Sex Steroid Measurement in Milk and Vaginal Cytology</article-title>.” <source>Tierärztliche Praxis. Ausgabe G, Grosstiere/Nutztiere</source>
+<volume>53</volume>, no. <issue>4</issue>: <fpage>231</fpage>–<lpage>244</lpage>. <pub-id pub-id-type="doi">10.1055/a-2625-9116</pub-id>.<pub-id pub-id-type="pmid">40897165</pub-id></mixed-citation></ref><ref id="rda70333-bib-0020"><mixed-citation publication-type="journal" id="rda70333-cit-0020">
+<string-name name-style="western">
+<surname>Lu</surname>, <given-names>Y. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R. T.</given-names>
+<surname>Chatterton</surname>
+<suffix>Jr.</suffix>
+</string-name>, <string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>Vogelsong</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L. K.</given-names>
+<surname>May</surname>
+</string-name>. <year>1997</year>. “<article-title>Direct Radioimmunoassay of Progesterone in Saliva</article-title>.” <source>Journal of Immunoassay</source>
+<volume>18</volume>, no. <issue>2</issue>: <fpage>149</fpage>–<lpage>163</lpage>. <pub-id pub-id-type="doi">10.1080/01971529708005810</pub-id>.<pub-id pub-id-type="pmid">9134474</pub-id></mixed-citation></ref><ref id="rda70333-bib-0021"><mixed-citation publication-type="journal" id="rda70333-cit-0021">
+<string-name name-style="western">
+<surname>MacLean</surname>, <given-names>E. L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L. R.</given-names>
+<surname>Gesquiere</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Gee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Levy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. L.</given-names>
+<surname>Martin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. S.</given-names>
+<surname>Carter</surname>
+</string-name>. <year>2018</year>. “<article-title>Validation of Salivary Oxytocin and Vasopressin as Biomarkers in Domestic Dogs</article-title>.” <source>Journal of Neuroscience Methods</source>
+<volume>293</volume>: <fpage>67</fpage>–<lpage>76</lpage>. <pub-id pub-id-type="doi">10.1016/j.jneumeth.2017.08.033</pub-id>.<pub-id pub-id-type="pmid">28865986</pub-id></mixed-citation></ref><ref id="rda70333-bib-0022"><mixed-citation publication-type="journal" id="rda70333-cit-0022">
+<string-name name-style="western">
+<surname>Meulenberg</surname>, <given-names>P. M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Hofman</surname>
+</string-name>. <year>1989</year>. “<article-title>Salivary Progesterone Excellently Reflects Free and Total Progesterone in Plasma During Pregnancy</article-title>.” <source>Clinical Chemistry</source>
+<volume>35</volume>, no. <issue>1</issue>: <fpage>168</fpage>–<lpage>172</lpage>. <pub-id pub-id-type="doi">10.1093/clinchem/35.1.168</pub-id>.<pub-id pub-id-type="pmid">2910560</pub-id></mixed-citation></ref><ref id="rda70333-bib-0023"><mixed-citation publication-type="journal" id="rda70333-cit-0023">
+<string-name name-style="western">
+<surname>Pardo‐Carmona</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Moyano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Fernandez‐Palacios</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. C.</given-names>
+<surname>Perez‐Marin</surname>
+</string-name>. <year>2010</year>. “<article-title>Saliva Crystallisation as a Means of Determining Optimal Mating Time in Bitches</article-title>.” <source>Journal of Small Animal Practice</source>
+<volume>51</volume>, no. <issue>8</issue>: <fpage>437</fpage>–<lpage>442</lpage>. <pub-id pub-id-type="doi">10.1111/j.1748-5827.2010.00967.x</pub-id>.<pub-id pub-id-type="pmid">20670256</pub-id></mixed-citation></ref><ref id="rda70333-bib-0024"><mixed-citation publication-type="journal" id="rda70333-cit-0024">
+<string-name name-style="western">
+<surname>Pirrone</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Pierantoni</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bossetti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Uccheddu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Albertini</surname>
+</string-name>. <year>2019</year>. “<article-title>Salivary Vasopressin as A Potential Non‐Invasive Biomarker of Anxiety in Dogs Diagnosed With Separation‐Related Problems</article-title>.” <source>Animals (Basel)</source>
+<volume>9</volume>, no. <issue>12</issue>: <elocation-id>1033</elocation-id>. <pub-id pub-id-type="doi">10.3390/ani9121033</pub-id>.<pub-id pub-id-type="pmcid">PMC6941168</pub-id><pub-id pub-id-type="pmid">31779267</pub-id></mixed-citation></ref><ref id="rda70333-bib-0025"><mixed-citation publication-type="journal" id="rda70333-cit-0025">
+<string-name name-style="western">
+<surname>Reynolds</surname>, <given-names>T. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Makhanova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>U. M.</given-names>
+<surname>Marcinkowska</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>Progesterone and Women's Anxiety Across the Menstrual Cycle</article-title>.” <source>Hormones and Behavior</source>
+<volume>102</volume>: <fpage>34</fpage>–<lpage>40</lpage>. <pub-id pub-id-type="doi">10.1016/j.yhbeh.2018.04.008</pub-id>.<pub-id pub-id-type="pmid">29673619</pub-id></mixed-citation></ref><ref id="rda70333-bib-0026"><mixed-citation publication-type="journal" id="rda70333-cit-0026">
+<string-name name-style="western">
+<surname>Sakkas</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Howles</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Atkinson</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>A Multi‐Centre International Study of Salivary Hormone Oestradiol and Progesterone Measurements in ART Monitoring</article-title>.” <source>Reproductive Biomedicine Online</source>
+<volume>42</volume>, no. <issue>2</issue>: <fpage>421</fpage>–<lpage>428</lpage>. <pub-id pub-id-type="doi">10.1016/j.rbmo.2020.10.012</pub-id>.<pub-id pub-id-type="pmid">33279419</pub-id></mixed-citation></ref><ref id="rda70333-bib-0027"><mixed-citation publication-type="journal" id="rda70333-cit-0027">
+<string-name name-style="western">
+<surname>Schiavo</surname>, <given-names>J. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R. L.</given-names>
+<surname>Matuszczak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. B.</given-names>
+<surname>Oltenacu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. H.</given-names>
+<surname>Foote</surname>
+</string-name>. <year>1975</year>. “<article-title>Milk Progesterone in Postpartum and Pregnant Cows as a Monitor of Reproductive Status</article-title>.” <source>Journal of Dairy Science</source>
+<volume>58</volume>, no. <issue>11</issue>: <fpage>1713</fpage>–<lpage>1716</lpage>. <pub-id pub-id-type="doi">10.3168/jds.S0022-0302(75)84773-4</pub-id>.<pub-id pub-id-type="pmid">1194471</pub-id></mixed-citation></ref><ref id="rda70333-bib-0028"><mixed-citation publication-type="journal" id="rda70333-cit-0028">
+<string-name name-style="western">
+<surname>Schiffer</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Adaway</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. S.</given-names>
+<surname>Baranowski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Arlt</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B. G.</given-names>
+<surname>Keevil</surname>
+</string-name>. <year>2019</year>. “<article-title>A Novel High‐Throughput Assay for the Measurement of Salivary Progesterone by Liquid Chromatography Tandem Mass Spectrometry</article-title>.” <source>Annals of Clinical Biochemistry</source>
+<volume>56</volume>, no. <issue>1</issue>: <fpage>64</fpage>–<lpage>71</lpage>. <pub-id pub-id-type="doi">10.1177/0004563218780904</pub-id>.<pub-id pub-id-type="pmid">29792048</pub-id></mixed-citation></ref><ref id="rda70333-bib-0029"><mixed-citation publication-type="journal" id="rda70333-cit-0029">
+<string-name name-style="western">
+<surname>Schooley</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Bilbrough</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Glavan</surname>
+</string-name>. <year>2019</year>. “<article-title>Art of Measuring Progesterone: Understanding Immunoassays</article-title>.” <source>Clinical Theriogenology</source>
+<volume>11</volume>, no. <issue>4</issue>: <fpage>627</fpage>–<lpage>631</lpage>. <pub-id pub-id-type="doi">10.58292/ct.v11.9464</pub-id>.</mixed-citation></ref><ref id="rda70333-bib-0030"><mixed-citation publication-type="journal" id="rda70333-cit-0030">
+<string-name name-style="western">
+<surname>Schroers</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Juhasz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zablotski</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Meyer‐Lindenberg</surname>
+</string-name>. <year>2024</year>. “<article-title>Effect of Casozepine Administration on Stress in Dogs During a Veterinary Examination–A Randomized Placebo‐Controlled Trial</article-title>.” <source>Veterinary Journal</source>
+<volume>306</volume>: <elocation-id>106148</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.tvjl.2024.106148</pub-id>.<pub-id pub-id-type="pmid">38838768</pub-id></mixed-citation></ref><ref id="rda70333-bib-0031"><mixed-citation publication-type="journal" id="rda70333-cit-0031">
+<string-name name-style="western">
+<surname>Schroers</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zablotski</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Meyer‐Lindenberg</surname>
+</string-name>. <year>2024</year>. “<article-title>Investigation of Stress in Dogs During an MRI Examination in Response to Hearing Protection</article-title>.” <source>PLoS One</source>
+<volume>19</volume>, no. <issue>10</issue>: <elocation-id>e0312166</elocation-id>. <pub-id pub-id-type="doi">10.1371/journal.pone.0312166</pub-id>.<pub-id pub-id-type="pmcid">PMC11486358</pub-id><pub-id pub-id-type="pmid">39418273</pub-id></mixed-citation></ref><ref id="rda70333-bib-0032"><mixed-citation publication-type="journal" id="rda70333-cit-0032">
+<string-name name-style="western">
+<surname>Stanford</surname>, <given-names>T. L.</given-names>
+</string-name>
+<year>1981</year>. “<article-title>Behavior of Dogs Entering a Veterinary Clinic</article-title>.” <source>Applied Animal Ethology</source>
+<volume>7</volume>, no. <issue>3</issue>: <fpage>271</fpage>–<lpage>279</lpage>. <pub-id pub-id-type="doi">10.1016/0304-3762(81)90083-3</pub-id>.</mixed-citation></ref><ref id="rda70333-bib-0033"><mixed-citation publication-type="journal" id="rda70333-cit-0033">
+<string-name name-style="western">
+<surname>Steckler</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. O.</given-names>
+<surname>Nothling</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Harper</surname>
+</string-name>. <year>2013</year>. “<article-title>Prediction of the Optimal Time for Insemination Using Frozen‐Thawed Semen in a Multi‐Sire Insemination Trial in Bitches</article-title>.” <source>Animal Reproduction Science</source>
+<volume>142</volume>, no. <issue>3–4</issue>: <fpage>191</fpage>–<lpage>197</lpage>. <pub-id pub-id-type="doi">10.1016/j.anireprosci.2013.09.013</pub-id>.<pub-id pub-id-type="pmid">24128644</pub-id></mixed-citation></ref><ref id="rda70333-bib-0034"><mixed-citation publication-type="journal" id="rda70333-cit-0034">
+<string-name name-style="western">
+<surname>Steinetz</surname>, <given-names>B. G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L. T.</given-names>
+<surname>Goldsmith</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. H.</given-names>
+<surname>Hasan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Lust</surname>
+</string-name>. <year>1990</year>. “<article-title>Diurnal Variation of Serum Progesterone, but Not Relaxin, Prolactin, or Estradiol‐17 Beta in the Pregnant Bitch</article-title>.” <source>Endocrinology</source>
+<volume>127</volume>, no. <issue>3</issue>: <fpage>1057</fpage>–<lpage>1063</lpage>. <pub-id pub-id-type="doi">10.1210/endo-127-3-1057</pub-id>.<pub-id pub-id-type="pmid">2387248</pub-id></mixed-citation></ref><ref id="rda70333-bib-0035"><mixed-citation publication-type="journal" id="rda70333-cit-0035">
+<string-name name-style="western">
+<surname>Syrop</surname>, <given-names>C. H.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Hammond</surname>
+</string-name>. <year>1987</year>. “<article-title>Diurnal Variations in Midluteal Serum Progesterone Measurements</article-title>.” <source>Fertility and Sterility</source>
+<volume>47</volume>, no. <issue>1</issue>: <fpage>67</fpage>–<lpage>70</lpage>. <pub-id pub-id-type="doi">10.1016/s0015-0282(16)49937-1</pub-id>.<pub-id pub-id-type="pmid">3792575</pub-id></mixed-citation></ref><ref id="rda70333-bib-0036"><mixed-citation publication-type="journal" id="rda70333-cit-0036">
+<string-name name-style="western">
+<surname>Thomassen</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Sanson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Krogenæs</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Fougner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. A.</given-names>
+<surname>Berg</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Farstad</surname>
+</string-name>. <year>2006</year>. “<article-title>Artificial Insemination With Frozen Semen in Dogs: A Retrospective Study of 10 Years Using a Non‐Surgical Approach</article-title>.” <source>Theriogenology</source>
+<volume>66</volume>, no. <issue>6</issue>: <fpage>1645</fpage>–<lpage>1650</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2006.01.022</pub-id>.<pub-id pub-id-type="pmid">16469370</pub-id></mixed-citation></ref><ref id="rda70333-bib-0037"><mixed-citation publication-type="journal" id="rda70333-cit-0037">
+<string-name name-style="western">
+<surname>Treder‐Rochna</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Chruściel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Gajewska</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Dziadosz‐Brzezińska</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Januszewska</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Żadkowska</surname>
+</string-name>. <year>2026</year>. “<article-title>Assessing Stress in Dogs During Saliva Sampling in Socio‐Psychological Research: Preliminary Development of Animal‐Friendly Practical Procedures</article-title>.” <source>Applied Animal Behaviour Science</source>
+<volume>294</volume>: <elocation-id>106868</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.applanim.2025.106868</pub-id>.</mixed-citation></ref><ref id="rda70333-bib-0038"><mixed-citation publication-type="journal" id="rda70333-cit-0038">
+<string-name name-style="western">
+<surname>Volkery</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Gottschalk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Sobiraj</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Wittek</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Einspanier</surname>
+</string-name>. <year>2012</year>. “<article-title>Progesterone, Pregnanediol‐3‐Glucuronide, Relaxin and Oestrone Sulphate Concentrations in Saliva, Milk and Urine of Female Alpacas (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Vicugna pacos</italic>
+</styled-content>) and Their Application in Pregnancy Diagnosis</article-title>.” <source>Veterinary Record</source>
+<volume>171</volume>, no. <issue>8</issue>: <fpage>195</fpage>. <pub-id pub-id-type="doi">10.1136/vr.100393</pub-id>.<pub-id pub-id-type="pmid">22859412</pub-id></mixed-citation></ref><ref id="rda70333-bib-0039"><mixed-citation publication-type="journal" id="rda70333-cit-0039">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>D. Y.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>R. E.</given-names>
+<surname>Knyba</surname>
+</string-name>. <year>1985</year>. “<article-title>Salivary Progesterone: Relation to Total and Non‐Protein‐Bound Blood Levels</article-title>.” <source>Journal of Steroid Biochemistry</source>
+<volume>23</volume>, no. <issue>6A</issue>: <fpage>975</fpage>–<lpage>979</lpage>. <pub-id pub-id-type="doi">10.1016/0022-4731(85)90055-x</pub-id>.<pub-id pub-id-type="pmid">4094425</pub-id></mixed-citation></ref><ref id="rda70333-bib-0040"><mixed-citation publication-type="journal" id="rda70333-cit-0040">
+<string-name name-style="western">
+<surname>Wong</surname>, <given-names>Y. F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Mao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. S.</given-names>
+<surname>Panesar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. P.</given-names>
+<surname>Loong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Chang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Z. J.</given-names>
+<surname>Mi</surname>
+</string-name>. <year>1990</year>. “<article-title>Salivary Estradiol and Progesterone During the Normal Ovulatory Menstrual Cycle in Chinese Women</article-title>.” <source>European Journal of Obstetrics, Gynecology, and Reproductive Biology</source>
+<volume>34</volume>, no. <issue>1–2</issue>: <fpage>129</fpage>–<lpage>135</lpage>. <pub-id pub-id-type="doi">10.1016/0028-2243(90)90016-t</pub-id>.<pub-id pub-id-type="pmid">2303146</pub-id></mixed-citation></ref><ref id="rda70333-bib-0041"><mixed-citation publication-type="journal" id="rda70333-cit-0041">
+<string-name name-style="western">
+<surname>Zhu</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Yuan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Ren</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Comparative Analysis of the Effects of Collection Methods on Salivary Steroids</article-title>.” <source>BMC Oral Health</source>
+<volume>21</volume>, no. <issue>1</issue>: <fpage>352</fpage>. <pub-id pub-id-type="doi">10.1186/s12903-021-01722-w</pub-id>.<pub-id pub-id-type="pmcid">PMC8285872</pub-id><pub-id pub-id-type="pmid">34271881</pub-id></mixed-citation></ref></ref-list></back></article>
