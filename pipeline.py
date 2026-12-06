@@ -32,6 +32,7 @@ import pandas as pd
 # self-invented similarity metric
 def compare_ranking_similarity_threshold(ranking_1, ranking_2, threshold):
     similarities = {}
+    threshold = int(threshold)
     number_entries = min(len(ranking_1), len(ranking_2))
     tally = 0
     for idx in range(number_entries):
@@ -75,7 +76,7 @@ def run():
 
     for row in rankings_cols:
         for col in rankings_cols:
-            matrix.loc[row, col] = compare_ranking_similarity_threshold(rankings[row], rankings[col])
+            matrix.loc[row, col] = compare_ranking_similarity_threshold(rankings[row], rankings[col], 3)
 
     print(matrix)
 
