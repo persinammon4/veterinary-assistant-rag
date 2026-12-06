@@ -1,0 +1,951 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="tbed8761874" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Transbound Emerg Dis</journal-id><journal-id journal-id-type="iso-abbrev">Transbound Emerg Dis</journal-id><journal-id journal-id-type="pmc-domain-id">4732</journal-id><journal-id journal-id-type="pmc-domain">tbed</journal-id><journal-id journal-id-type="nlm-id">101319538</journal-id><journal-id journal-id-type="publisher-id">TBED</journal-id><journal-title-group><journal-title>Transboundary and Emerging Diseases</journal-title></journal-title-group><issn pub-type="ppub">1865-1674</issn><issn pub-type="epub">1865-1682</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13813262</article-id><article-id pub-id-type="pmcid-ver">PMC13813262.1</article-id><article-id pub-id-type="pmcaid">13813262</article-id><article-id pub-id-type="pmcaiid">13813262</article-id><article-id pub-id-type="pmid">43102115</article-id><article-id pub-id-type="doi">10.1155/tbed/8761874</article-id><article-id pub-id-type="publisher-id">TBED8761874</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>Shifts in Genetic Diversity of Porcine Reproductive and Respiratory Syndrome Virus 2 in Vietnam Before and After African Swine Fever: Increased Diversity and Novel Sublineages</article-title></title-group><contrib-group><contrib id="cr-0001" contrib-type="author"><name name-style="western"><surname>Nguyen</surname><given-names initials="TC">Thanh Che</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-2904-1669</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0002" contrib-type="author"><name name-style="western"><surname>Pamornchainavakul</surname><given-names initials="N">Nakarin</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0378-0316</contrib-id><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0003" contrib-type="author"><name name-style="western"><surname>da Silva</surname><given-names initials="JPH">João P. Herrera</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3108-5313</contrib-id><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0004" contrib-type="author" corresp="yes"><name name-style="western"><surname>Thanawongnuwech</surname><given-names initials="R">Roongroje</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8780-9819</contrib-id><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>roongroje.t@chula.ac.th</email></address></contrib><contrib id="cr-0005" contrib-type="author" corresp="yes"><name name-style="western"><surname>VanderWaal</surname><given-names initials="K">Kimberly</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5764-6430</contrib-id><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><address><email>kvw@umn.edu</email></address></contrib></contrib-group><contrib-group><contrib id="cr-0006" contrib-type="editor"><name name-style="western"><surname>Chen</surname><given-names initials="NH">Nan-hua</given-names></name><address><email>chnhlh@126.com</email></address></contrib></contrib-group><aff id="aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>The International Graduate Program of Veterinary Science and Technology</institution>
+<named-content content-type="organisation-division">Faculty of Veterinary Science</named-content>
+<institution>Chulalongkorn University</institution>
+<city>Bangkok</city>
+<postal-code>10330</postal-code>
+<country country="TH">Thailand</country>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://chula.ac.th" ext-link-type="uri">chula.ac.th</ext-link>
+</aff><aff id="aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Veterinary Pathology</named-content>
+<named-content content-type="organisation-division">Faculty of Veterinary Science</named-content>
+<institution>Chulalongkorn University</institution>
+<city>Bangkok</city>
+<postal-code>10330</postal-code>
+<country country="TH">Thailand</country>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://chula.ac.th" ext-link-type="uri">chula.ac.th</ext-link>
+</aff><aff id="aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Veterinary Population Medicine</named-content>
+<institution>College of Veterinary Medicine</institution>
+<institution>University of Minnesota</institution>
+<city>Saint Paul</city>
+<postal-code>55108</postal-code>
+<named-content content-type="country-part">Minnesota</named-content>
+<country country="US">USA</country>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://umn.edu" ext-link-type="uri">umn.edu</ext-link>
+</aff><pub-date pub-type="epub"><day>27</day><month>11</month><year>2026</year></pub-date><pub-date pub-type="collection"><year>2026</year></pub-date><volume>2026</volume><issue-id pub-id-type="pmc-issue-id">503610</issue-id><elocation-id>8761874</elocation-id><history><date date-type="rev-recd"><day>29</day><month>10</month><year>2026</year></date><date date-type="received"><day>13</day><month>7</month><year>2026</year></date><date date-type="accepted"><day>10</day><month>11</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>27</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>28</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-28 09:57:15.803"><day>28</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">Copyright © 2026 Thanh Che Nguyen et al. Transboundary and Emerging Diseases published by John Wiley &amp; Sons Ltd.</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="TBED-2026-8761874.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:TBED-2026-8761874.pdf"/><abstract><p>Porcine reproductive and respiratory syndrome (PRRS) virus 2 (PRRSV‐2) is a critical transboundary swine pathogen in Vietnam. However, how PRRSV‐2 evolutionary dynamics were influenced by the African swine fever (ASF) epidemic introduction in 2019 remains insufficiently understood. Here, we investigated the molecular epidemiology and phylogeographic dynamics of PRRSV‐2 in Vietnam from 2007 to 2024 by integrating 366 Vietnamese open reading frame 5 (ORF5) sequences with a globally curated lineage reference dataset. Maximum‐likelihood (ML) phylogenetic, Bayesian phylodynamic, and discrete phylogeographic analyses revealed that the Vietnamese PRRSV‐2 population underwent a structural shift over the past years. The viral landscape transitioned from being dominated by endemic L8E and vaccine‐like L5A from 2007 to 2016 (pre‐ASF) to a more heterogeneous viral community comprising multiple established and newly introduced sublineages from 2020 to 2024 (post‐ASF). Despite this epidemiological shift, the endemic L8E population maintained a steady evolutionary rate across both periods, suggesting that host demographic disruptions and repopulation dynamics did not alter intrinsic viral substitution rates but rather reshaped viral population structure. Our analysis uncovered two genetically distinct monophyletic clades, which the International PRRSV‐2 Nomenclature Consortium (IPNC) formally designated as novel sublineages L1M and L10B. Discrete phylogeographic modeling indicated contrasting transmission patterns across sublineages: continuous domestic persistence for L8E; unidirectional introductions from Thailand for L1M and L10B; and potential direct transpacific migration, epidemiologically linking the United States (US) and Vietnam, for the earliest recorded L1A viruses in Vietnam. Although uneven sequence availability requires cautious interpretation of transboundary transmissions, as this could affect the inferred frequency and directionality of spread, our findings are consistent with post‐ASF expansion of PRRSV‐2 genetic diversity in Vietnam in recent years, possibly related to swine industry restructuring. This study provides an updated evolutionary framework for PRRSV‐2 surveillance and highlights the importance of continuous genomic monitoring and regional collaboration, which remain crucial for detecting emerging variants in the region.</p></abstract><kwd-group><title>Keywords</title><kwd id="kwd-0001">African swine fever epidemic</kwd><kwd id="kwd-0002">molecular epidemiology</kwd><kwd id="kwd-0003">phylodynamics</kwd><kwd id="kwd-0004">porcine reproductive and respiratory syndrome virus 2</kwd><kwd id="kwd-0005">sublineages</kwd><kwd id="kwd-0006">Vietnam</kwd><kwd id="kwd-0007">viral evolution</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Second Century Fund (C2F) at Chulalongkorn University</institution></institution-wrap>
+</funding-source></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>Ratchadapisek Somphot Endowment Fund</institution></institution-wrap>
+</funding-source></award-group><award-group id="funding-0003"><funding-source>
+<institution-wrap><institution>National Research Council of Thailand</institution><institution-id institution-id-type="doi">10.13039/501100004704</institution-id></institution-wrap>
+</funding-source><award-id>#N42A650553</award-id></award-group></funding-group><counts><fig-count count="6"/><table-count count="0"/><ref-count count="66"/><page-count count="14"/><word-count count="8004"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:27.11.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="tbed8761874-cit-2001">
+<string-name name-style="western">
+<surname>Nguyen</surname>, <given-names>Thanh Che</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pamornchainavakul</surname>, <given-names>Nakarin</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>da Silva</surname>, <given-names>João P. Herrera</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Thanawongnuwech</surname>, <given-names>Roongroje</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>VanderWaal</surname>, <given-names>Kimberly</given-names>
+</string-name>, 
+<article-title>Shifts in Genetic Diversity of Porcine Reproductive and Respiratory Syndrome Virus 2 in Vietnam Before and After African Swine Fever: Increased Diversity and Novel Sublineages</article-title>, 
+<source>Transboundary and Emerging Diseases</source>, <volume>2026</volume>, <elocation-id>8761874</elocation-id>, 14 pages, <year>2026</year>. 
+<pub-id pub-id-type="doi">10.1155/tbed/8761874</pub-id>
+<pub-id pub-id-type="pmcid">PMC13813262</pub-id><pub-id pub-id-type="pmid">43102115</pub-id></mixed-citation>
+</p><fn-group id="tbed8761874-ntgp-0001"><fn id="tbed8761874-note-0001"><p>
+<bold>Guest Editor:</bold> Nan‐hua Chen</p></fn></fn-group></notes></front><body><sec id="sec-0001"><title>1. Introduction</title><p>Porcine reproductive and respiratory syndrome (PRRS) remains a primary threat to sustainable swine production across Southeast Asia, causing severe reproductive failure in sows and respiratory distress in growing pigs [<xref rid="bib-0001" ref-type="bibr">1</xref>]. The etiological agent, PRRS virus (PRRSV), is an enveloped, single‐stranded positive‐sense RNA virus belonging to the family Arteriviridae (order Nidovirales) [<xref rid="bib-0002" ref-type="bibr">2</xref>]. Its genome is roughly 15 kilobases long and contains at least 10 open reading frames (ORFs): ORF1a, 1b, 2a, 2b, and 3–7, encoding eight structural proteins: glycoproteins (GP2–5 and GP5a), envelope (E), matrix (M), and nucleocapsid (N) [<xref rid="bib-0003" ref-type="bibr">3</xref>]. The lack of proofreading activity in its viral RNA‐dependent RNA polymerase and frequent intra‐ and interlineage recombination events drive the continuous emergence of novel variants and complicate control strategies [<xref rid="bib-0004" ref-type="bibr">4</xref>, <xref rid="bib-0005" ref-type="bibr">5</xref>]. The virus is classified into two distinct species: <italic toggle="yes">Betaarterivirus europensis</italic> (PRRSV‐1, historically European genotype) and <italic toggle="yes">Betaarterivirus americense</italic> (PRRSV‐2, historically North American genotype) [<xref rid="bib-0002" ref-type="bibr">2</xref>]. PRRSV‐2 has been the dominant virus type in Asia, particularly in Vietnam, since the first emergence of the highly pathogenic (HP‐PRRSV) lineage (L) 8 sublineage E (L8E) in early 2007 [<xref rid="bib-0006" ref-type="bibr">6</xref>].</p><p>To systematically track PRRSV‐2 genetic diversity, the global scientific community relies on genetic characterization of the ORF5 gene, which encodes the major viral glycoprotein 5 (GP5) [<xref rid="bib-0007" ref-type="bibr">7</xref>, <xref rid="bib-0008" ref-type="bibr">8</xref>]. PRRSV‐2 ORF5 exhibits high substitution rates (10<sup>−3</sup>–10<sup>−2</sup> substitutions/site/year, s/s/y) [<xref rid="bib-0007" ref-type="bibr">7</xref>, <xref rid="bib-0009" ref-type="bibr">9</xref>]. Standardized global nomenclature, which is curated by the International PRRSV‐2 Nomenclature Consortium (IPNC) [<xref rid="bib-0010" ref-type="bibr">10</xref>], classifies PRRSV‐2 into distinct phylogenetic lineages and sublineages based on pairwise nucleotide distances and phylogenetic analysis [<xref rid="bib-0007" ref-type="bibr">7</xref>, <xref rid="bib-0008" ref-type="bibr">8</xref>, <xref rid="bib-0011" ref-type="bibr">11</xref>–<xref rid="bib-0013" ref-type="bibr">13</xref>]. Viruses belonging to different lineages and sublineages are typically more than 10% divergent from each other based on the ORF5 gene [<xref rid="bib-0010" ref-type="bibr">10</xref>]. The most recent systematic update for PRRSV‐2 genetic classification was published in 2023 [<xref rid="bib-0011" ref-type="bibr">11</xref>], and the IPNC provides a mechanism to propose new lineages on an ongoing basis [<xref rid="bib-0010" ref-type="bibr">10</xref>]. Through the IPNC framework, novel lineages and sublineages have been reviewed and endorsed, including L12 in South Korea [<xref rid="bib-0014" ref-type="bibr">14</xref>], L13 in Japan [<xref rid="bib-0015" ref-type="bibr">15</xref>], and L1K and L1L in North America [<xref rid="bib-0016" ref-type="bibr">16</xref>]. In sum, there are at least 13 lineages (L1–L13) and 23 sublineages for PRRSV‐2 ORF5 sequences globally.</p><p>Vietnam is Southeast Asia’s leading pig producer, with a pork production of 3.94 million metric tons in 2025 [<xref rid="bib-0017" ref-type="bibr">17</xref>]. PRRSV‐2 emerged in early 2007 and has been the dominant species causing long‐term economic burdens associated with reproductive failure and reduced growth performance [<xref rid="bib-0018" ref-type="bibr">18</xref>]. During 2007–2015, the predominant HP‐PRRSV sublineage had an estimated evolutionary rate of 4.46 × 10<sup>−3</sup> s/s/y, and the time of the most recent common ancestor (tMRCA) was in the early 2000 s [<xref rid="bib-0019" ref-type="bibr">19</xref>]. Since then, studies on evolutionary trends and phylodynamics have been limited, although recent surveillance has begun to document PRRSV‐2 lineage cocirculation post‐African swine fever (ASF) [<xref rid="bib-0020" ref-type="bibr">20</xref>]. For a genetically variable and endemic virus, relying solely on historical sequences severely limits the ability to detect newly emerging variants or hidden transboundary introductions in real time.</p><p>This evolutionary landscape has potentially been influenced by the massive shift in the swine sectors caused by the ASF epidemic, which has fundamentally altered industry structures and generated specific selective pressures that may have influenced PRRSV‐2 evolution. In Asia, high mortality and subsequent culling during an ASF event can trigger sharp declines in the live pig population and prompt immediate enhancements in farm biosecurity and shifts in animal movement patterns [<xref rid="bib-0021" ref-type="bibr">21</xref>–<xref rid="bib-0023" ref-type="bibr">23</xref>]. This sudden contraction and strict containment could induce temporary viral genetic bottlenecks, dramatically shifting viral genetic pools. Indeed, post‐ASF genomic surveillance of PRRSV‐2 in China revealed that intensive biosecurity and animal transport restrictions appeared to suppress regional interlineage recombination while driving local intralineage recombination within isolated clusters. This accelerated lineage displacement and facilitated complex recombination events [<xref rid="bib-0024" ref-type="bibr">24</xref>].</p><p>Therefore, in Vietnam, establishing an updated and rigorous molecular surveillance framework is urgently needed to address critical gaps in current epidemiological data, characterize the structural shifts induced by epidemic field pressures, and standardize lineage classification within an increasingly complex viral ecosystem. This study aims to perform an extensive phylogenetic analysis of PRRSV‐2 strains circulating in Vietnam from 2007 to 2024. By leveraging contemporary genomic data, this study maps the shifting patterns of sublineage dominance, proposes new sublineages in the post‐ASF swine landscape, and provides an updated, standardized baseline essential for national disease control and management strategies.</p></sec><sec id="sec-0002"><title>2. Materials and Methods</title><sec id="sec-0003"><title>2.1. Compilation of Global and Domestic PRRSV‐2 ORF5 Sequence Data</title><p>The initial dataset contained 32,679 PRRSV‐2 ORF5 sequences obtained from two principal repositories spanning a 35‐year (1990–2024) window (Figure <xref rid="sec-0032" ref-type="sec">S1</xref>). First, a curated baseline of 7905 reference sequences was assembled [<xref rid="bib-0011" ref-type="bibr">11</xref>]. This reference set integrated published sequences, encompassing 1078 designated lineage anchor sequences described by Yim‐Im et al. [<xref rid="bib-0011" ref-type="bibr">11</xref>], 690 representative North American sequences from Paploski et al. [<xref rid="bib-0008" ref-type="bibr">8</xref>], and 6137 Chinese sequences compiled by Tian et al. [<xref rid="bib-0025" ref-type="bibr">25</xref>]. Second, a comprehensive global dataset comprising 24,774 sequences was extracted from the United States Swine Pathogen Database (US‐SPD, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://swinepathogendb.org" ext-link-type="uri">https://swinepathogendb.org</ext-link>, accessed on February 2, 2026), utilizing strict search criteria: organism: “Porcine reproductive and respiratory syndrome virus‐2,” sequence length: “603,” annotations: “ORF5 full,” and “Omit duplicate sequences.”</p><p>Contemporary Vietnamese PRRSV‐2 ORF5 records were retrieved from the National Center for Biotechnology Information (NCBI) GenBank database. Queries were conducted using combined search keywords “Porcine reproductive and respiratory syndrome virus 2” OR “PRRSV‐2,” AND “Viet Nam,” AND “ORF5 gene” OR “GP5 protein,” indexed up to February 2, 2026. Consequently, 366 PRRSV‐2 ORF5 sequences recovered from 2007 to 2024 were retained for preliminary analysis(Figure <xref rid="fig-0001" ref-type="fig">1</xref> and Figure <xref rid="sec-0032" ref-type="sec">S1</xref>).</p><fig position="float" fig-type="Figure" id="fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Number of PRRSV‐2 ORF5 Vietnamese sequences collected across two epidemiological periods: pre‐ASF (2007–2016) and post‐ASF (2020–2024). Numbers above the columns show the absolute sequence counts per year. The dotted line represents the 2019 ASF outbreak in Vietnam. Colors indicate the phylogenetic sublineage, with “UD” denoting monophyletic clades that were classified as undetermined by PRRSLoom.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="TBED-2026-8761874-g005.webp"/></fig></sec><sec id="sec-0004"><title>2.2. Sequence Quality Control and Filtering</title><p>The entire dataset, including global reference and Vietnamese sequences (<italic toggle="yes">n</italic> = 33,045), was aligned using multiple alignment using fast Fourier transform (MAFFT) v7.490 [<xref rid="bib-0026" ref-type="bibr">26</xref>]. The nucleotide‐aligned dataset was subjected to a rigorous quality control and filtering pipeline to remove substandard sequences before downsampling. Entries lacking a sample collection date and/or location (<italic toggle="yes">n</italic> = 10,842) were excluded. Duplicate sequences, defined by records sharing the same GenBank accession numbers or exhibiting 100% nucleotide identity with identical metadata (sampling time and location), were collapsed into a single representative sequence (<italic toggle="yes">n</italic> = 6467). Sequences displaying unresolved nucleotide ambiguities (apart from A, T, G, and C) or deviating from the expected 603 bp alignment length (<italic toggle="yes">n</italic> = 3390) were removed. Following initial filtering, sequences from European countries (<italic toggle="yes">n</italic> = 337) were excluded due to their sparse data density. The final dataset (<italic toggle="yes">n</italic> = 12,009) comprised the Vietnamese sequences (<italic toggle="yes">n</italic> = 366) and global references (<italic toggle="yes">n</italic> = 11,643) originating from the US, Canada, Mexico, South Korea, Japan, China, Taiwan, and Thailand (Figure <xref rid="sec-0032" ref-type="sec">S1</xref>). These retained sequences were utilized for downstream analysis, and their preliminary lineage assignment was identified via the PRRSLoom analytical interface (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://stemma.shinyapps.io/PRRSLoom/" ext-link-type="uri">https://stemma.shinyapps.io/PRRSLoom/</ext-link>) [<xref rid="bib-0012" ref-type="bibr">12</xref>]. Vietnamese sequences were classified as pre‐ versus post‐ASF outbreak using the year of sampling relative to the date of the ASF outbreak (2019) (Figure <xref rid="fig-0001" ref-type="fig">1</xref>).</p></sec><sec id="sec-0005"><title>2.3. Global Reference Dataset Downsampling</title><p>To establish a computationally tractable and epidemiologically balanced dataset for molecular epidemiological analysis, a stratified downsampling workflow adapted from Pamornchainavakul et al. [<xref rid="bib-0009" ref-type="bibr">9</xref>] was applied to the 11,643 reference sequences. This stratified downsampling approach mitigated spatial (geographic locale) and temporal (time of collection) sampling biases that can distort phylogeographic analysis while preserving the underlying global diversity. Contemporary wild‐type sequences originating in Vietnam and countries with fewer than 50 total records were exempted from downsampling to maintain localized genetic resolution. Downsampling was performed three times with replacement, generating three independent subdatasets with a possible sequence overlap, which were analyzed separately downstream. Details of downsampling are described below.</p><sec id="sec-0006"><title>2.3.1. Subsampling for Phylogenetic Lineage Assignment and Recombination Detection</title><p>The global reference dataset was partitioned into distinct spatiotemporal strata based on country and collection year. Within each independent country‐year stratum, pairwise genetic similarity matrices were computed across full alignments using the “ape” package in R software [<xref rid="bib-0027" ref-type="bibr">27</xref>]. Sequences sharing a genetic similarity ≥ 98% within a given stratum were pooled into discrete microclusters, and a single representative sequence from each cluster was preserved [<xref rid="bib-0028" ref-type="bibr">28</xref>, <xref rid="bib-0029" ref-type="bibr">29</xref>]. When multiple sequences had identical, complete metadata records (i.e., same country and year), the algorithm selected the centroid sequence of the microcluster as the representative sequence. Following this triple‐iterated subsampling step, the resulting subdatasets were utilized to construct maximum‐likelihood (ML) phylogenetic trees (described in Section <xref rid="sec-0008" ref-type="sec">2.4</xref>) to refine the classification and identify potential recombination events (described in Section <xref rid="sec-0009" ref-type="sec">2.5</xref>).</p></sec><sec id="sec-0007"><title>2.3.2. Subsampling for L1A‐Specific Phylogeographic Reconstruction</title><p>Preliminary analysis revealed a cluster of L1A sequences shared across Vietnam and the US, which was surprising and warranted further investigation. To trace potential transboundary transmission routes and ancestral spatial origins of L1A in Vietnam, we constructed an L1A‐specific dataset for phylogeographic analysis. To account for imbalances in data availability across countries, a weighted random sampling algorithm was used in place of standard uniform sampling methods. Given the limited number of Vietnamese L1A sequences (fewer than 30), sequences from other countries were capped at roughly twice the Vietnamese sample size to maintain a geographic balance, except for Taiwan, where only 12 sequences were available. Sampling weights were then assigned to each individual sequence (<italic toggle="yes">i</italic>) within a defined spatiotemporal stratum. The sampling probability weight (<italic toggle="yes">W</italic>
+<sub>
+<italic toggle="yes">i</italic>
+</sub>) was calculated as inversely proportional to its raw historical metadata density as follows:<disp-formula id="disp-0001">
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="M1" display="block"><mml:mtable><mml:mlabeledtr id="eq1"><mml:mtd><mml:msub><mml:mi>W</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:mtext> </mml:mtext><mml:mfrac><mml:mn>1</mml:mn><mml:msub><mml:mi>N</mml:mi><mml:mrow><mml:mi>y</mml:mi><mml:mo>.</mml:mo><mml:mi>c</mml:mi></mml:mrow></mml:msub></mml:mfrac><mml:mo>,</mml:mo></mml:mtd></mml:mlabeledtr></mml:mtable></mml:math>
+</disp-formula>
+where <italic toggle="yes">N</italic>
+<sub>
+<italic toggle="yes">y.c</italic>
+</sub> represents the total count of available sequences for a specific country (<italic toggle="yes">c</italic>) in a calendar year (<italic toggle="yes">y</italic>). By equalizing selection probabilities across periods of sparse and dense data collection, this sampling scheme down‐weighted heavily sequenced epidemic peaks to prevent temporal sampling bias [<xref rid="bib-0030" ref-type="bibr">30</xref>].</p><p>This subsampling was replicated three times and analyzed separately to ensure robustness of results across independent subsamples. The final subdataset comprised up to 225 sequences from five nations (US, South Korea, China, Taiwan, and Vietnam) for discrete‐trait phylogeographic modeling.</p></sec></sec><sec id="sec-0008"><title>2.4. ML Phylogenetic Analysis and Genetic Distance Estimation</title><p>The final downsampled datasets (i.e., the global subsampling dataset [<italic toggle="yes">n</italic> = 2264] and all 366 Vietnamese sequences) were aligned as described in Section <xref rid="sec-0004" ref-type="sec">2.2</xref>. ML trees were inferred using IQ‐TREE v2.4.0 [<xref rid="bib-0031" ref-type="bibr">31</xref>] with 1000 ultrafast bootstrap replicates to evaluate clade support. A best‐fit GTR + I+ R10 nucleotide substitution model was selected via ModelFinder based on the lowest Bayesian Information Criterion score [<xref rid="bib-0032" ref-type="bibr">32</xref>]. Crucially, many sequences initially categorized as “undetermined” by the automated PRRSLoom classifier were observed to fall within two main monophyletic clades [<xref rid="bib-0008" ref-type="bibr">8</xref>, <xref rid="bib-0011" ref-type="bibr">11</xref>]. The bootstrap values of the ancestral nodes of each clade were evaluated. Phylogenetic trees and taxonomic annotations were visualized and mapped using the “ggtree” package in R software [<xref rid="bib-0033" ref-type="bibr">33</xref>].</p><p>To estimate genetic divergence between the two undetermined Vietnamese clades and the global reference sequences, a pairwise genetic distance matrix was calculated using the <italic toggle="yes">p</italic>‐distance model in the Sequence Demarcation Tool v1.2 [<xref rid="bib-0034" ref-type="bibr">34</xref>] based on a MUSCLE alignment. The global reference dataset compiled by da Silva JP et al. [<xref rid="bib-0016" ref-type="bibr">16</xref>] was used for this comparison as this dataset included the most recently established sublineages. Pairwise genetic distance profiles were plotted using the “ggplot2” package in R software [<xref rid="bib-0035" ref-type="bibr">35</xref>].</p></sec><sec id="sec-0009"><title>2.5. Screening for Recombination</title><p>Alignments incorporating the downsampled reference sets and the Vietnamese sequences were scanned to identify signals of intra‐ and interlineage recombination using the Recombination Detection Program (RDP) v5.16 [<xref rid="bib-0036" ref-type="bibr">36</xref>]. Seven exploratory algorithms were executed simultaneously: RDP [<xref rid="bib-0037" ref-type="bibr">37</xref>], GENECONV [<xref rid="bib-0038" ref-type="bibr">38</xref>], Chimaera [<xref rid="bib-0039" ref-type="bibr">39</xref>], MaxChi [<xref rid="bib-0040" ref-type="bibr">40</xref>], BootScan [<xref rid="bib-0041" ref-type="bibr">41</xref>], SiScan [<xref rid="bib-0042" ref-type="bibr">42</xref>], and 3Seq [<xref rid="bib-0043" ref-type="bibr">43</xref>]. A potential recombination event was considered when statistical support was confirmed by a <italic toggle="yes">p</italic>‐value less than 0.05 across at least four independent methods. It should be noted that this recombination screening was performed strictly on the ORF5 gene alignment; recombination events occurring outside this region cannot be detected using single‐gene data. To prevent distortion of molecular clock rates and topologies, recombinant sequences were excluded from the dataset prior to Bayesian molecular clock inference (described in Section <xref rid="sec-0011" ref-type="sec">2.7</xref>) and ancestral‐state modeling (described in Section <xref rid="sec-0012" ref-type="sec">2.8</xref>).</p></sec><sec id="sec-0010"><title>2.6. Sublineage‐Specific Analysis and Rationale</title><p>To investigate the spatial epidemiology and evolutionary trends of wild‐type strains, PRRSV‐2 vaccine‐derived sequences attributed to anthropogenic sources were excluded from the dataset (<italic toggle="yes">n</italic> = 81 of 2264) and from the Vietnamese dataset (<italic toggle="yes">n</italic> = 43 of 366) because the inclusion of vaccine‐like sequences may interfere with molecular clock estimation in phylodynamic analysis. Vaccine‐like sequences were retained for descriptive comparisons of lineage diversity. Sequences with pairwise nucleotide identity &gt;95% to a vaccine reference sequence (calculated as described in Section <xref rid="sec-0008" ref-type="sec">2.4</xref>) were considered vaccine‐like [<xref rid="bib-0011" ref-type="bibr">11</xref>]. Six major global commercial vaccines were served as references: Prevacent PRRS from Elanco US Inc. (L1D, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="KU131568">KU131568</ext-link>), PRRSGard from Pharmagate Animal Health (L1F, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="OR293983">OR293983</ext-link>), Ingelvac PRRS MLV from Boehringer Ingelheim Animal Health USA Inc. (L5A, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="AF066183">AF066183</ext-link>), Prime Pac PRRS RR from Merck Animal Health (L7, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="AF066384">AF066384</ext-link>), Ingelvac PRRS ATP from Boehringer Ingelheim Animal Health USA Inc. (L8A, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="AY656991">AY656991</ext-link>), and Fostera PRRS from Zoetis Inc. (L8C, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="LC557039">LC557039</ext-link>). It is noteworthy that no vaccine–wild‐type recombinant were detected prior to performing vaccine exclusion, though recombination outside of ORF5 may still occur. Last, a finalized subdataset of 2183 reference sequences and 323 Vietnamese sequences was retained for phylodynamic analysis.</p><p>Phylodynamic and phylogeographic modeling was restricted to the four major sublineages circulating in Vietnam (L8E, L1A, and two novel sublineages), while minor cocirculating clades with sparse longitudinal data were not analyzed (Figure <xref rid="sec-0032" ref-type="sec">S1</xref>). The analytical frameworks were tailored to fit each group’s unique epidemiological context: we implemented a temporal Bayesian framework for L8E to monitor long‐term domestic evolution across the pre‐ and post‐ASF eras (Section <xref rid="sec-0011" ref-type="sec">2.7</xref>); performed phylodynamic and phylogeographic analysis for L1A to isolate its domestic tMRCA and map regional transboundary migration corridors (Sections <xref rid="sec-0011" ref-type="sec">2.7</xref> and <xref rid="sec-0012" ref-type="sec">2.8</xref>); and executed ancestral‐tracking analysis of two novel sublineages by augmenting the Vietnamese datasets with their closest related sublineages to pinpoint the estimated timing and ancestral sources of their introduction based on available data (Section <xref rid="sec-0012" ref-type="sec">2.8</xref>).</p></sec><sec id="sec-0011"><title>2.7. Temporal Signal Evaluation and Bayesian Molecular Clock Inference</title><p>Prior to initiating Bayesian Markov Chain Monte Carlo (MCMC) simulations, the strength of the temporal evolutionary signal in each sublineage alignment was assessed using root‐to‐tip regression on the initial IQ‐TREE topologies with TempEst v1.5.3 [<xref rid="bib-0044" ref-type="bibr">44</xref>]. Outlier sequences were removed using Tukey’s interquartile range (IQR) method [<xref rid="bib-0045" ref-type="bibr">45</xref>]; sequences with root‐to‐tip residuals exceeding 1.5 × IQR from the first or third quartiles were removed.</p><p>Bayesian phylodynamic inferences were performed with Bayesian Evolutionary Analysis Sampling Trees (BEAST) v1.10.4 to model tMRCA parameters, ancestral population changes, and evolutionary rates [<xref rid="bib-0046" ref-type="bibr">46</xref>]. The MCMC configuration utilized (i) the SRD06 codon‐partitioned substitution model to account for varying evolutionary constraints across the protein‐coding region by separating nucleotide positions 1 + 2 from position 3 [<xref rid="bib-0047" ref-type="bibr">47</xref>]; (ii) an uncorrelated relaxed clock following a lognormal distribution [<xref rid="bib-0048" ref-type="bibr">48</xref>]; and (iii) a flexible Gaussian Markov Random Field (GMRF) Bayesian SkyGrid coalescent tree prior in order to capture population size fluctuations [<xref rid="bib-0049" ref-type="bibr">49</xref>]. MCMC chains were independently run three times for each subdataset for 300 million generations, sampling every 30,000 generations. Posterior log files from independent runs were inspected in Tracer v1.7.2 [<xref rid="bib-0050" ref-type="bibr">50</xref>] to confirm convergence and combined using LogCombiner v1.10.4 [<xref rid="bib-0051" ref-type="bibr">51</xref>]. Convergence required an effective sample size (ESS) exceeding 200 for all primary parameters. Maximum clade credibility (MCC) trees were generated using TreeAnnotator v1.10.4 [<xref rid="bib-0051" ref-type="bibr">51</xref>], discarding the initial 10% as burn‐in. Finalized MCC trees were rendered in FigTree v1.4.4 [<xref rid="bib-0052" ref-type="bibr">52</xref>] to display node heights, divergence dates, and posterior probabilities.</p></sec><sec id="sec-0012"><title>2.8. Discrete‐Space Ancestral State Reconstruction</title><p>To infer transboundary transmission networks of L1A and two newly designated sublineages into and within Vietnam, discrete‐space Bayesian phylogeographic models were implemented in BEAST v1.10.4 [<xref rid="bib-0046" ref-type="bibr">46</xref>] using the sampling countries as discrete traits under an asymmetric continuous‐time Markov chain (CTMC) matrix [<xref rid="bib-0053" ref-type="bibr">53</xref>]. A Bayesian Stochastic Search Variable Selection (BSSVS) extension was applied to identify statistically significant transmission links. MCMC configurations, convergence criteria (ESS &gt; 200), and tree summarization matched the parameters described in Section <xref rid="sec-0011" ref-type="sec">2.7</xref>. Directional transmission pathways were quantified using Bayes Factors (BFs) with thresholds of BF 3–10 for statistically supported moderate evidence of transboundary transition routes, BF 10–30 for strong evidence, BF 30–100 for very strong evidence, and BF &gt; 100 for decisive evidence, and relative transition rates were calculated in SpreaD3 v0.9.7 [<xref rid="bib-0054" ref-type="bibr">54</xref>]. To account for stochastic variation across independent runs, the final spatial trajectory for L1A was determined by the arithmetic mean of the median transition rates from three independent subdatasets.</p></sec></sec><sec id="sec-0013"><title>3. Results</title><sec id="sec-0014"><title>3.1. Dataset Curation, Subsampling, and Preliminary Lineage Assignment</title><p>The final global dataset compiled for macrolevel PRRSV‐2 ORF5 classification was <italic toggle="yes">n</italic> = 2630 sequences from 1991 to 2024. This dataset incorporated sequences from Canada (<italic toggle="yes">n</italic> = 286), China (<italic toggle="yes">n</italic> = 945), Japan (<italic toggle="yes">n</italic> = 22), Mexico (<italic toggle="yes">n</italic> = 71), South Korea (<italic toggle="yes">n</italic> = 207), Taiwan (<italic toggle="yes">n</italic> = 105), Thailand (<italic toggle="yes">n</italic> = 43), the US (<italic toggle="yes">n</italic> = 579), Vietnam (<italic toggle="yes">n</italic> = 366), and vaccine references (<italic toggle="yes">n</italic> = 6). The original Vietnamese dataset (<italic toggle="yes">n</italic> = 366; collected between 2007 and 2024, except the 2017–2019 period) was stratified into two distinct epidemiological periods relative to the introduction of ASF: pre‐ASF outbreak phase (2007–2016, <italic toggle="yes">n =</italic> 195) and post‐ASF outbreak phase (2020–2024, <italic toggle="yes">n</italic> = 171) to evaluate the possible impact of the ASF epidemic on PRRSV‐2 evolutionary dynamics (Figure <xref rid="fig-0001" ref-type="fig">1</xref>). RDP analysis yielded no statistically significant evidence of intralineage, interlineage or vaccine–wild‐type recombinations within the Vietnamese ORF5 sequences.</p><p>Classification using PRRSLoom initially partitioned the Vietnamese dataset into four established lineages (L1, L3, L5, and L8) and five sublineages (L1A, L1H, L5A, L8C, and L8E). Intriguingly, 21 sequences were classified as L1H, a sublineage thought to be restricted to North American swine populations; however, an examination of these Vietnamese sequences relative to other L1H sequences in the phylogeny suggests that the PRRSLoom classification was erroneous. In addition, PRRSLoom classified 38 of the 366 sequences (10.4%) as “undetermined,” indicating that these sequences did not match any established sublineages.</p></sec><sec id="sec-0015"><title>3.2. ML Phylogenetic Topology and the Formalization of Novel Sublineages</title><p>To resolve the taxonomic status of the suspicious L1H (<italic toggle="yes">n</italic> = 21) and undetermined (<italic toggle="yes">n</italic> = 38) sequences (hereafter referred to as the query sequences), global ML phylogenetic trees were constructed using IQ‐TREE, incorporating anchor sequences for 12 recognized lineages (comprising 23 sublineages) identified by Yim‐Im et al. [<xref rid="bib-0011" ref-type="bibr">11</xref>], Paploski et al. [<xref rid="bib-0008" ref-type="bibr">8</xref>], and da Silva JP et al. [<xref rid="bib-0016" ref-type="bibr">16</xref>]. The majority of established sublineages resolved as distinct monophyletic clades with robust bootstrap support (≥80), validating the evolutionary fidelity of the reference framework (Figure <xref rid="fig-0002" ref-type="fig">2</xref>). The 59 query sequences were clearly separated from the recognized sublineages. In particular, the “undetermined” sequences were partitioned into three distinct, well‐supported monophyletic clades (bootstrap &gt;95), including “Undetermined 1” (<italic toggle="yes">n</italic> = 2; sampled in 2021 and 2022), which was nested within Chinese L5B (bootstrap = 96). “Undetermined 2” (<italic toggle="yes">n</italic> = 24; sampled in 2023 and 2024) diverged from an ancestral node basal to the L10 references in Thailand (bootstrap = 100); this group was provisionally labeled “L10‐UD.” “Undetermined 3” (<italic toggle="yes">n</italic> = 12) together with the 21 suspicious L1H sequences from 2021 and 2023–2024 formed a well‐supported clade nested within L1 (bootstrap = 99), exhibiting a sister‐group relationship with L1I from the US; this group was provisionally labeled “L1‐UD.” This group was not closely related to L1H (Figure <xref rid="fig-0002" ref-type="fig">2</xref>).</p><fig position="float" fig-type="Figure" id="fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Maximum‐likelihood (ML) phylogenetic tree of PRRSV‐2 Vietnamese sequences with (A) all 12 lineages (L1–L12) and (B) 12 sublineages (L1A–L1L) within L1. The yellowish 4‐point stars represent the vaccine references, and red labels and boxes indicate the proposed new sublineages. Bootstrap values ≥80 are displayed at the major ancestral nodes. The L13 is excluded because it was identified after this study was conducted.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="TBED-2026-8761874-g004.webp"/></fig><p>We calculated pairwise nucleotide genetic distances between L1‐UD and L10‐UD against the comprehensive global reference set using the SDT. Both candidate clusters exceeded 10% genetic divergence from other sublineages within their respective lineages, which matches values typically observed between PRRSV‐2 sublineages [<xref rid="bib-0010" ref-type="bibr">10</xref>, <xref rid="bib-0011" ref-type="bibr">11</xref>] (Figure <xref rid="fig-0003" ref-type="fig">3</xref> and Table <xref rid="sec-0032" ref-type="sec">S1</xref>). The clades were reviewed by the IPNC and endorsed as L1M and L10B (<xref rid="sec-0032" ref-type="sec">Appendix</xref>). To maintain a systematic, hierarchical nomenclature, the previously unsubdivided ancestral L10 sequences were reassigned to L10A.</p><fig position="float" fig-type="Figure" id="fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>Comparative pairwise genetic distance analysis of novel PRRSV‐2 sublineages: (A) L10B (L10‐UD) and (B) L1M (L1‐UD) relative to globally recognized PRRSV‐2 sublineages. Dots and bars denote the median and interquartile range (IQR: Q1–Q3), respectively. Pairwise nucleotide distances (<italic toggle="yes">p</italic>‐distance) were calculated using SDT v1.2.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="TBED-2026-8761874-g003.webp"/></fig><p>L10B exhibited a median intragroup genetic distance of 6.9% (IQR: 4.0%–10.0%), indicating substantial diversity. Its closest phylogenetic neighbors were L10 (now L10A) (median distance: 12.8%; IQR: 12.4%–13.1%) and L8C (13.9%; IQR: 13.4%–14.6%), with distances to all other sublineages exceeding 14% (Figure <xref rid="fig-0003" ref-type="fig">3</xref>A and Table <xref rid="sec-0032" ref-type="sec">S1</xref>). L1M exhibited a median intragroup genetic distance of 10.7% (IQR: 7.3%–12.2%). Intergroup analyses showed that it was most closely related to L1I (median distance 13.9%; IQR: 13.1%–14.4%), with all other comparisons exceeding 14% divergence (Figure <xref rid="fig-0003" ref-type="fig">3</xref>B and Table <xref rid="sec-0032" ref-type="sec">S1</xref>). The genetic distance between L10B and L1M was 18.4% (IQR: 17.2%–19.1%), supporting their independent evolutionary trajectories.</p><p>Spatiotemporal distribution data supported the observation that these novel sublineages have circulated not solely in Vietnam but, more likely, in neighboring Thailand, though there is limited data from most Southeast Asian countries. While L10B was first described in Vietnam (2023–2024), its presence was recently corroborated by preliminary genomic surveillance data from Thailand in 2023 [<xref rid="bib-0055" ref-type="bibr">55</xref>]. Similarly, L1M was detected in Vietnam in 2021 and 2023–2024, but historical sequences show circulation in Thailand between 2008 and 2015 [<xref rid="bib-0055" ref-type="bibr">55</xref>]. These parallel regional detections suggest that these groups represent widespread evolutionary trends in mainland Southeast Asia rather than localized or isolated sequencing artifacts.</p></sec><sec id="sec-0016"><title>3.3. Lineage Diversity Before and After ASF</title><p>Prior to ASF, our analysis demonstrates that L8E was predominant, accounting for 95.9% (187/195) of the pre‐ASF dataset; the remaining 4.1% (8/195) was L5A and was likely associated with the Boehringer Ingelheim MLV (Figures <xref rid="fig-0001" ref-type="fig">1</xref> and <xref rid="fig-0002" ref-type="fig">2</xref>). An expansion of lineage diversity was observed after ASF. L8E (26.3%; 45/171) and L5A (15.8%; 27/171, of which 96.3% [26/27] were vaccine‐like sequences) continued to circulate alongside a number of sublineages previously undetected in Vietnam. These include L1A (17.0%; 29/171), L8C (5.3%; 9/171, all of which were vaccine‐like), L5B (1.2%; 2/171), L3 (1.2%; 2/171), and the newly established L1M (19.3%; 33/171) and L10B (14.0%; 24/171). Macrolevel temporal analysis showed a wave of these introductions in 2021 for L1M, L5B, L8C, and L3, followed by the expansion of L1A and L10B in 2023–2024 (Figure <xref rid="fig-0001" ref-type="fig">1</xref>). However, the absence of data from 2017 to 2019 limits our ability to precisely understand how the detection of new lineages corresponded to ASF‐related perturbations in the swine industry.</p></sec><sec id="sec-0017"><title>3.4. Bayesian Phylodynamic Modeling and Spatiotemporal Dynamics in Vietnam</title><p>To unravel the evolutionary history and introduction dynamics of the Vietnamese PRRSV‐2 sublineages, molecular clock and discrete‐trait phylogeographic analyses were performed using BEAST. Prior to analysis, 43 vaccine‐like sequences sharing more than 95% nucleotide identity with L5A (<italic toggle="yes">n</italic> = 34 in both periods) and L8C (<italic toggle="yes">n</italic> = 9 in the post‐ASF period) commercial vaccines, representing 11.7% (pre‐ASF: 4.1% and post‐ASF: 20.5%) of the Vietnamese dataset, were removed to eliminate artificial evolutionary signals.</p><sec id="sec-0018"><title>3.4.1. Long‐Term Endemic Persistence and Evolutionary Rate of Sublineage L8E</title><p>As the only sublineage maintaining continuous endemicity across both investigated eras, L8E was evaluated to assess its evolutionary dynamics relative to the 2019 ASF epidemic. Under an uncorrelated relaxed lognormal molecular clock model, the historical baseline (pre‐ASF era) mean nucleotide substitution rate was estimated at 2.04 × 10<sup>−3</sup> s/s/y (95% highest posterior density [HPD]: 1.52–2.59 × 10<sup>−3</sup>). Analysis of the full longitudinal dataset (spanning both pre‐ and post‐ASF eras) yielded a comparable mean substitution rate of 2.46 × 10<sup>−3</sup> s/s/y (95% HPD: 1.95–3.00 × 10<sup>−3</sup>). The extensive overlap between these 95% HPD intervals indicated that the baseline evolutionary velocity of L8E remained highly stable in Vietnam, suggesting that the severe macroenvironmental disruptions and swine population culling associated with the 2019 ASF epidemic did not significantly alter the long‐term accumulation of substitutions within this endemic sublineage.</p><p>The tMRCA estimated for the root node of the Vietnamese L8E population was highly congruent between the pre‐ASF dataset (estimated: 2003.9; 95% HPD: 1999.4–2006.6) and the full dataset (estimated: 2003.4; 95% HPD: 1996.3–2006.4) (Figure <xref rid="sec-0032" ref-type="sec">S2</xref>). This temporal consistency was topologically supported by the direct descendant relationships within the tree, rather than forming distinct, independent branches from the root, the post‐ASF L8E field strains nested within the clades that existed during the pre‐ASF era. This continuous topological branching suggests unbroken domestic persistence and diversification of the endemic L8E population across the ASF epidemic threshold without any apparent population bottlenecks. However, given the limited availability of post‐ASF L8E sequences, the potential for low‐level undetected secondary transboundary introduction cannot be completely ruled out in this study.</p></sec><sec id="sec-0019"><title>3.4.2. Potential Transpacific Migration of Sublineage L1A to Vietnam</title><p>To model the spatiotemporal history of L1A, a subdataset of 225 PRRSV‐2 ORF5 sequences from five countries (China, the US, and South Korea: <italic toggle="yes">n</italic> = 61–62 per country, Taiwan: <italic toggle="yes">n</italic> = 12, and Vietnam: <italic toggle="yes">n</italic> = 29) was analyzed. Discrete‐trait phylogeographic reconstruction revealed multiple unidirectional transmission events from the US to East Asia and Vietnam (Figure <xref rid="fig-0004" ref-type="fig">4</xref>). The primitive origin of the L1A clade was situated within the US swine population in the early 2000 s. The virus subsequently evolved and was exported westward, resulting in separate transboundary transmissions into Vietnam, with at least two introductions around 2018 (tMRCA: 2018.0; 95% HPD: 2017.5–2019.7 and tMRCA: 2018.7; 95% HPD: 2018.2–2019.6), South Korea (tMRCA: 2016.9; 95% HPD: 2015.7–2018.7), Taiwan (tMRCA: 2015.1; 95% HPD: 2014.3–2016.2), and several introductions from the US into China (tMRCA: 2012.9; 95% HPD: 2012.5–2014.2 and tMRCA: 2014.0; 95% HPD: 2013.3–2014.7) (Figure <xref rid="fig-0004" ref-type="fig">4</xref>A). Incomplete sampling of sequences in Asia, particularly in Southeast Asia, could affect this finding.</p><fig position="float" fig-type="Figure" id="fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>Spatiotemporal evolutionary dynamics of PRRSV‐2 L1A. (A) Discrete‐space diffusion maximum clade credibility (MCC) phylogeographic tree reconstruction. Internal node labels represent the estimated time of the most recent common ancestor (tMRCA) for major clades. The blue box displays the potential unidirectional transmission with multiple introductions from the US to Vietnam around 2018. (B) Matrix heatmap detailing transboundary transition counts. Red borders denote the magnitude of Bayes Factor support; only well‐supported transitions (BF ≥ 3) are outlined.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="TBED-2026-8761874-g006.webp"/></fig><p>This transboundary spread between the US and various Asian countries was robustly supported by discrete‐trait modeling, which identified consistent transpacific migrations. The primary historical expansion route was from the US to China, with the most inferred migration events (7.26 transitions, BF &gt; 100). The US was also inferred as the direct source of L1A for Taiwan (2.91 transitions) and South Korea (2.88 transitions; all BF 3–10). This analysis also provided statistical support for a direct transpacific dissemination from the US to Vietnam (4.31 transitions, BF 30–100) rather than L1A being imported into Vietnam from neighboring countries (Figure <xref rid="fig-0004" ref-type="fig">4</xref>B). These inferences were consistent across three runs for each of the three subsamples.</p><p>Our findings support a close epidemiological link between the US and Vietnam for L1A (Figure <xref rid="fig-0004" ref-type="fig">4</xref>). Indeed, an ad hoc analysis revealed that the Vietnamese L1A sequences were more closely related to the US variant 1A.11 (mean and minimum genetic distance: 3.1% and 2.6%, respectively), which circulated in the US swine population between 2020 and 2025 with low prevalence [<xref rid="bib-0012" ref-type="bibr">12</xref>]. In terms of the GP5 protein sequence, these two local 1A.11 variants shared two unique amino acid substitutions: threonine (Thr) and valine (Val) at residues 95 and 96. Within the Vietnamese 1A.11 group, sequences harbored two signature amino acids: leucine (Leu, residue 15) and histidine (His, residue 38) (Figure <xref rid="sec-0032" ref-type="sec">S3</xref>). Consistent with these molecular features, all 29 Vietnamese L1A sequences were classified as variant 1A.11 using the PRRSLoom‐Variants classification tool (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://stemma.shinyapps.io/PRRSLoom-variants/" ext-link-type="uri">https://stemma.shinyapps.io/PRRSLoom-variants/</ext-link>) [<xref rid="bib-0012" ref-type="bibr">12</xref>].</p></sec><sec id="sec-0020"><title>3.4.3. Introduction of Sublineage L1M to Vietnam</title><p>The newly designated L1M exhibited a unidirectional dispersal pattern from Thailand to Vietnam, though sampling availability may have influenced this finding. To better define the ancestral root of this sublineage, sequences from the closest relative, L1I, were included in the analysis. The root of the L1M clade was localized to Thailand in the late 1990s (tMRCA: 1997.5; 95% HPD: 1992.5–2002.1), establishing a decade‐long history of cryptic diversification prior to detection in Vietnam (Figure <xref rid="fig-0005" ref-type="fig">5</xref>). While a mainland Southeast Asian ancestral location seems likely for L1M, the exact country is difficult to determine due to uneven sampling across time and space.</p><fig position="float" fig-type="Figure" id="fig-0005" orientation="portrait"><label>Figure 5</label><caption><p>Maximum clade credibility (MCC) tree of PRRSV‐2 L1M (L1‐UD) and L1I. The tree was reconstructed using a Bayesian MCMC approach in BEAST v1.10.4. Branches are color‐coded by geographic location as described in the legend. Internal node labels represent the estimated time of the most recent common ancestor (tMRCA) for major clades.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="TBED-2026-8761874-g002.webp"/></fig><p>Rather than entering Vietnam via a single seeding event, the MCC tree suggests multiple seeding events from Thailand into Vietnam, though the lack of sequencing data in the early 2010 s makes it difficult to fully elucidate transboundary transmission dynamics. That said, there appears to have been a major influx from Thailand to Vietnam sometime between 2008 and 2019 (Figure <xref rid="fig-0005" ref-type="fig">5</xref>). Given that L1M was not detected in Vietnam pre‐ASF (before 2019), it is likely that the introduction occurred closer to 2019.</p></sec><sec id="sec-0021"><title>3.4.4. Introduction and Post‐ASF Expansion of Sublineage L10B in Vietnam</title><p>The spatiotemporal dynamics of the newly designated L10B closely mirrored the apparent unidirectional, transboundary pattern observed in L1M, with a single seeding event from the Thai L10A population (Figure <xref rid="fig-0006" ref-type="fig">6</xref>). However, the lack of sequence data in the intervening years makes a definitive conclusion challenging. The global tMRCA of L10 as a whole was estimated to approximately 2006 (tMRCA: 2005.8; 95% HPD: 2002.2–2008.4). Shortly thereafter, around 2008 (tMRCA: 2007.9; 95% HPD: 2005.5–2009.5), L10B began to diverge.</p><fig position="float" fig-type="Figure" id="fig-0006" orientation="portrait"><label>Figure 6</label><caption><p>Maximum clade credibility (MCC) tree of PRRSV‐2 L10A (formerly L10) and L10B (L10‐UD). The tree was reconstructed using a Bayesian MCMC approach in BEAST v1.10.4. Branches are color‐coded by geographic location as described in the legend. Internal node labels represent the estimated time of the most recent common ancestor (tMRCA) for major clades.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="TBED-2026-8761874-g001.webp"/></fig><p>Based on available data, L10B spread from Thailand into Vietnam sometime between 2008 and 2016, although it did not appear in the Vietnamese pre‐ASF dataset. L10B underwent a major domestic expansion event beginning around 2016 (tMRCA: 2016.0; 95% HPD: 2011.4–2019.6), possibly as late as July 2019, consistent with a post‐ASF expansion driven by animal movement to meet increased market demand (Figure <xref rid="fig-0006" ref-type="fig">6</xref>).</p></sec></sec></sec><sec id="sec-0022"><title>4. Discussion</title><p>PRRS is one of the most economically devastating and challenging endemic diseases in the global swine industry, including in Vietnam [<xref rid="bib-0018" ref-type="bibr">18</xref>]. PRRSV‐2 continues to evolve rapidly in response to changing production systems, animal movement, and host immunity, making continuous molecular surveillance essential for disease control [<xref rid="bib-0008" ref-type="bibr">8</xref>]. This study provides an updated comprehensive characterization of lineage diversity and evolutionary dynamics of PRRSV‐2 in Vietnam, spanning nearly two decades (2007–2024). Our results highlight a major change in the PRRSV‐2 landscape in Vietnam that coincided with the 2019 ASF epidemic. While pre‐ASF (2007–2016) surveillance revealed near‐exclusive dominance of HP‐PRRSV L8E strains, as previously reported [<xref rid="bib-0006" ref-type="bibr">6</xref>, <xref rid="bib-0019" ref-type="bibr">19</xref>, <xref rid="bib-0056" ref-type="bibr">56</xref>], the post‐ASF era (2020–2024) was defined by a diverse viral community. This study also initially identified two previously undescribed PRRSV‐2 sublineages, L1M and L10B. Together, these findings establish an updated evolutionary baseline for PRRSV‐2 in Vietnam.</p><p>Despite unprecedented ASF‐related reductions in pig populations due to mortality and large‐scale culling, as well as enhanced biosecurity and restrictions on live animal movement, the substitution rate of endemic L8E remained comparable across pre‐ and post‐ASF periods. This observation suggests that the intrinsic molecular evolutionary rate of an established PRRSV‐2 lineage is relatively resilient to short‐term perturbations in the host demography. Indeed, post‐ASF L8E viruses appeared to evolve primarily through the continued diversification of existing domestic clades rather than through newly introduced L8 variants. Similar observations have been reported in China, where ASF‐associated movement restrictions reduced the interprovincial dissemination of NADC30‐like (L1C) strains [<xref rid="bib-0024" ref-type="bibr">24</xref>]. Collectively, ASF may have modified the ecological conditions under which different viral populations could persist, spread, and diversify but did not directly accelerate PRRSV evolution.</p><p>The post‐ASF period was characterized by increased genetic heterogeneity and the detection of several PRRSV‐2 sublineages previously unrecorded in Vietnam, with the number of cocirculating sublineages rising from two to at least eight, aligning with recent molecular surveillance [<xref rid="bib-0020" ref-type="bibr">20</xref>]. This increase in viral diversity likely coincided with changes in farming practices during the swine industry’s recovery efforts following ASF, including rapid repopulation with replacement breeding stock, restructuring of production systems, and renewed animal movement [<xref rid="bib-0057" ref-type="bibr">57</xref>]. However, because of the sampling gap from 2017 to 2019, it is challenging to determine precisely when the additional sublineages were introduced to the country and how this is related to ASF perturbations. By 2024, the country’s total pig population had recovered to ~27 million head, while the number of smallholder farms dropped by nearly 1 million compared with 2018, reflecting a trend of consolidating pig production into larger‐scale, financially stronger commercial systems [<xref rid="bib-0023" ref-type="bibr">23</xref>, <xref rid="bib-0058" ref-type="bibr">58</xref>]. Biosecurity and quarantine measures vary across these production systems, potentially resulting in repeated viral introductions and establishment [<xref rid="bib-0022" ref-type="bibr">22</xref>, <xref rid="bib-0023" ref-type="bibr">23</xref>]. Although our phylogenetic results differed from those previously reported in China regarding genetic diversity, shifts in PRRSV‐2 lineage composition were similar: the prevalence of L1A (NADC34‐like) viruses increased markedly in recent years, while L8E (HP‐PRRSV‐like) strains have become comparatively less dominant [<xref rid="bib-0024" ref-type="bibr">24</xref>]. Future analyses with a larger number of sequences, particularly in the post‐ASF period, are warranted to confirm these patterns. Together, as suggested by these data, major disease outbreaks can indirectly reshape the genetic diversity of other endemic pathogens by altering the host population structure and transmission networks.</p><p>This study’s major contribution is the formal designation of two novel PRRSV‐2 sublineages, L1M and L10B, in mainland Southeast Asia. One of them, the L10B cluster diverging from the parent L10 (L10A) clade, was also recently observed in Vietnam [<xref rid="bib-0020" ref-type="bibr">20</xref>]. These viruses fulfilled all criteria established by the IPNC, including robust monophyletic clustering, appropriate within‐ and between‐sublineage genetic divergence, and sustained epidemiological circulation [<xref rid="bib-0010" ref-type="bibr">10</xref>]. Their recognition further validates the robustness of the recently standardized global nomenclature framework, which improves the reproducibility and consistency of PRRSV classification across studies [<xref rid="bib-0011" ref-type="bibr">11</xref>–<xref rid="bib-0013" ref-type="bibr">13</xref>]. Indeed, at the time of publication, the two new sublineages have been incorporated into PRRSLoom so that others can easily assess whether their sequences belonged to these new clades. Molecular clock inferences suggest that both sublineages circulated cryptically in the regions for years prior to detection. Given the 2017–2019 sequence gap, we cannot rule out a low‐level undetected presence of these lineages prior to or during the initial onset of the ASF epidemic (2019), though they were not detected until post‐ASF. The discrepancy between estimated emergence and first detection may reflect historical limitations in key diagnostic and genomic monitoring (e.g., the primers utilized in routine diagnosis in Vietnam predominantly targeted the severe, endemic HP‐PRRSV strain, and the sparse availability of viral sequences across countries in publicly accessible global databases) and trade in animal and/or pork products. Similar retrospective identification of long‐circulating novel PRRSV‐2 sublineages has been reported in North America (L1K and L1L), South Korea (L12), and Japan (L13) following expanded molecular surveillance data [<xref rid="bib-0014" ref-type="bibr">14</xref>–<xref rid="bib-0016" ref-type="bibr">16</xref>]. These findings emphasize that the current diversity of PRRSV‐2 circulating throughout mainland Southeast Asia is probably still underestimated, highlighting the importance of continuous genomic surveillance and regional data sharing.</p><p>The phylogeographic analyses further demonstrated that different PRRSV‐2 sublineages follow distinct transmission dynamics, although the lack of consistently available sequence data across space and time may influence inferred spatiotemporal patterns [<xref rid="bib-0059" ref-type="bibr">59</xref>]. Both L1M and L10B exhibited predominantly unidirectional transitions from Thailand into Vietnam, followed by successful domestic establishment and diversification. These findings partially support the hypothesis that cross‐border livestock movements remain an important mechanism for the regional dissemination of PRRSV in mainland Southeast Asia. Although legal importation of breeding pigs is regulated, the informal movement of live pigs, breeding materials, contaminated vehicles, and other indirect transmission pathways may facilitate repeated viral introduction across neighboring countries [<xref rid="bib-0060" ref-type="bibr">60</xref>, <xref rid="bib-0061" ref-type="bibr">61</xref>]. To cool down pork prices driven by the first ASF wave in Vietnam, ~5 million live pigs were imported from Thailand in 2020; such movements were banned a year later due to the ASF outbreak in Thailand [<xref rid="bib-0062" ref-type="bibr">62</xref>]. The apparent absence of reverse transmission for these two sublineages suggests that Vietnam functioned primarily as a recipient rather than a source population for their regional spread, though results could differ with the inclusion of additional data from neighboring countries.</p><p>The evolutionary history of L1A was characterized by unidirectional transpacific transmission. Consistent with previous studies, our analyses support a North American origin followed by introduction into East Asia and at least Vietnam [<xref rid="bib-0007" ref-type="bibr">7</xref>, <xref rid="bib-0063" ref-type="bibr">63</xref>], though through multiple independent introductions to different Asian countries. For example, Bayesian phylogeographic reconstruction revealed that the origin of L1A in Vietnam was in the US rather than in China, despite Vietnam’s shared border with China. Multiple introductions occurred around 2018; although the first ASF endemic outbreaks in Vietnam occurred in 2019, any association remains unclear. According to US livestock international trade data, more than 16,500 hogs (including breeders) have been exported from the US to Vietnam since 1996 (half of which were exported after the ASF outbreak), which could be the source of this introduction [<xref rid="bib-0064" ref-type="bibr">64</xref>]. In addition, international movement of feed ingredients [<xref rid="bib-0065" ref-type="bibr">65</xref>], breeding genetics [<xref rid="bib-0063" ref-type="bibr">63</xref>], germplasm [<xref rid="bib-0066" ref-type="bibr">66</xref>], and complex multinational production networks may facilitate long‐distance dissemination beyond direct live animal trade. Although our results should be interpreted cautiously because of incomplete sampling from intermediary countries and limited transportation route and epidemiological survey data, they nevertheless highlight the interconnected nature of global PRRSV evolution.</p><p>From a disease control perspective, our findings reinforce the importance of integrating genomic surveillance into routine PRRS monitoring programs. Reliance on historical lineage classifications risks overlooking newly emerging virus groups that may differ in epidemiological behavior or vaccine responsiveness. Adoption of the standardized IPNC classification framework provides a consistent approach for identifying novel lineages and enables direct comparison among surveillance systems worldwide. Furthermore, because multiple emerging sublineages appear to have originated through repeated cross‐border introductions, strengthening regional collaboration among the Southeast Asian countries should become a priority. Improved sharing of sequence data, harmonized surveillance strategies, and coordinated monitoring of transboundary pig movement would substantially enhance the early detection of emerging variants and improve preparedness for future disease incursions. The detection and circulation of vaccine‐like sequences identified in L5A and L8C also underscore the need to distinguish vaccine‐derived viruses from field strains during molecular surveillance to avoid misinterpretation of epidemiological trends.</p></sec><sec id="sec-0023"><title>5. Limitations</title><p>Several limitations should be acknowledged. First, all phylogenetic analyses were based on the ORF5 gene sequence, which remains the international standard for PRRSV classification and genealogical tracking but represents only a small fraction (~4%) of the viral genome. A single‐gene ORF5 analysis cannot capture intra‐ and interlineage recombination events occurring across other regions, nor can it account for multigenic determinants of adaptive evolution, host immune escape, or altered pathogenicity. Thus, our findings reflect gene‐level lineages rather than full‐genome evolutionary dynamics. Second, despite the implementation of a stratified downsampling framework designed to minimize sampling bias, publicly available sequence datasets remain unevenly distributed across countries and years, potentially influencing phylogeographic reconstruction and ancestral‐state estimation. Third, the Vietnamese data rely on public GenBank submissions, which makes the post‐ASF sample (<italic toggle="yes">n</italic> = 171) and the sparse 2017–2019 data vulnerable to sampling bias. Several sublineages (e.g., L5B and L3) are represented by very few sequences and should be treated purely as observational occurrences. Finally, although Bayesian phylogeographic models provide valuable insight into historical viral movement, inferred transmission routes should be interpreted with caution alongside epidemiological, trade, and animal movement records.</p></sec><sec id="sec-0024"><title>6. Conclusions</title><p>The current study indicates a marked restructuring of the Vietnamese PRRSV‐2 population between the pre‐ and post‐ASF time periods, with the latter period characterized by the persistence of the endemic L8E alongside the repeated introductions of new, previously unrecorded sublineages. The exact timing of the introduction of new lineages is challenging to pinpoint due to a gap in sequence data availability, but there was a clear expansion in the number of cocirculating lineages in recent years. Prior to ASF, only L8E and vaccine‐like L5A were detected in Vietnam. In the post‐ASF era, lineage diversity increased drastically, with six new sublineages present, resulting in at least eight sublineages cocirculating. The formal recognition of L1M and L10B expands the global PRRSV‐2 nomenclature and highlights Vietnam’s potential role in the contemporary evolution of PRRSV in mainland Southeast Asia. These newly introduced Vietnamese sublineages likely originated in diverse countries: Thailand for L1M and L10B and the US for the earliest recorded L1A. However, these findings are limited to ORF5 gene sequences, reflecting only the envelope glycoprotein. This constraint underscores the necessity of transitioning from single‐gene passive surveillance to a continuous, active, whole‐genome sequencing program. Comprehensive genomic monitoring will be vital for tracking recombinant strains, evaluating multigene adaptation, and informing effective, target‐matched vaccine strategies for swine health management. Ultimately, standardized lineage classification and strengthened regional collaboration will be essential to improve the early detection of emerging variants and support evidence‐based control of this continually evolving transboundary pathogen.</p></sec><sec id="sec-0025"><title>Author Contributions</title><p>
+<bold>Thanh Che Nguyen</bold>: conceptualization, investigation, formal analysis, visualization, writing – original draft manuscript. <bold>João P. Herrera da Silva and Nakarin Pamornchainavakul</bold>: methodology, data validation, writing – review and edit. <bold>Roongroje Thanawongnuwech</bold>: supervision, funding, writing – review and edit. <bold>Kimberly VanderWaal</bold>: project administration, conceptualization, methodology, data validation, writing – review and edit.</p></sec><sec id="sec-0027"><title>Funding</title><p>This research was partially supported by the Second Century Fund (C2F) at Chulalongkorn University, the 90th Anniversary of Chulalongkorn University Scholarship under the Ratchadapisek Somphot Endowment Fund for the funding to conduct research abroad, and the National Research Council of Thailand: Roongroje Thanawongnuwech NRCT Senior Scholar 2022 (Grant #N42A650553).</p></sec><sec id="sec-0028"><title>Ethics Statement</title><p>This study does not involve animals or humans, as the analysis utilized only pre‐existing sequence data from established public repositories and in‐house database, ethical approval and informed consent were not required.</p></sec><sec sec-type="COI-statement" id="sec-0029"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec id="sec-0032"><title>Supporting Information</title><p>Additional supporting information can be found online in the Supporting Information section.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="link-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting Information</bold> Figure S1: Flowchart of the PRRSV‐2 ORF5 data processing and analyses. Figure S2: Maximum clade credibility (MCC) tree of PRRSV‐2 L8E in Vietnam. Figure S3: The GP5 protein alignment analysis between the Vietnamese and US 1 A.11 variant sequences. Table S1: Genetic distances between the two newly established sublineages and well‐identified sublineages. Appendix: The International PRRSV‐2 Nomenclature Consortium (IPNC) endorsements for the two newly established sublineages L10B and L1M.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="TBED-2026-8761874-s001.pdf" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="sec-0026"><title>Acknowledgments</title><p>The authors thank the members of the Morrison Swine Health Monitoring Project (MSHMP). Thanh Che Nguyen acknowledges the Second Century Fund (C2F) at Chulalongkorn University for his doctoral program scholarship.</p></ack><sec sec-type="data-availability" id="sec-0031"><title>Data Availability Statement</title><p>The data that support the findings of this study and IPNC proposals for newly established sublineages are available from the corresponding author, Kimberly VanderWaal (<email>kvw@umn.edu</email>), upon reasonable request.</p></sec><ref-list><ref id="bib-0001"><label>1</label><mixed-citation publication-type="book" id="cit-0001">
+<string-name name-style="western">
+<surname>Dietze</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pinto</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khomenko</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wainwright</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Hamilton</surname>
+<given-names>C.</given-names>
+</string-name>, <source>Porcine Reproductive and Respiratory Syndrome (PRRS) Virulence Jumps and Persistent Circulation in South East Asia</source>, <year>2011</year>, <publisher-name>Food and Agriculture Organization of the United Nations (FAO)</publisher-name>.</mixed-citation></ref><ref id="bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cit-0002">
+<string-name name-style="western">
+<surname>Black</surname>
+<given-names>E. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Powell</surname>
+<given-names>C. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dempsey</surname>
+<given-names>D. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hendrickson</surname>
+<given-names>R. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mims</surname>
+<given-names>L. R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lefkowitz</surname>
+<given-names>E. J.</given-names>
+</string-name>, <article-title>Virus Taxonomy: The Database of the International Committee on Taxonomy of Viruses</article-title>, <source>Nucleic Acids Research</source>. (<year>2026</year>) <volume>54</volume>, no. D1, <fpage>D776</fpage>–<lpage>D789</lpage>, <pub-id pub-id-type="doi">10.1093/nar/gkaf1159</pub-id>.<pub-id pub-id-type="pmcid">PMC12807731</pub-id><pub-id pub-id-type="pmid">41296552</pub-id></mixed-citation></ref><ref id="bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cit-0003">
+<string-name name-style="western">
+<surname>Shi</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lam</surname>
+<given-names>T. T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Hon</surname>
+<given-names>C. C.</given-names>
+</string-name>, et al.<article-title>Molecular Epidemiology of PRRSV: A Phylogenetic Perspective</article-title>, <source>Virus Research</source>. (<year>2010</year>) <volume>154</volume>, no. 1-2, <fpage>7</fpage>–<lpage>17</lpage>, <pub-id pub-id-type="doi">10.1016/j.virusres.2010.08.014</pub-id>.<pub-id pub-id-type="pmid">20837072</pub-id></mixed-citation></ref><ref id="bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cit-0004">
+<string-name name-style="western">
+<surname>Hanada</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Suzuki</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nakane</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hirose</surname>
+<given-names>O.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Gojobori</surname>
+<given-names>T.</given-names>
+</string-name>, <article-title>The Origin and Evolution of Porcine Reproductive and Respiratory Syndrome Viruses</article-title>, <source>Molecular Biology and Evolution</source>. (<year>2005</year>) <volume>22</volume>, no. 4, <fpage>1024</fpage>–<lpage>1031</lpage>, <pub-id pub-id-type="doi">10.1093/molbev/msi089</pub-id>.<pub-id pub-id-type="pmcid">PMC7107557</pub-id><pub-id pub-id-type="pmid">15659555</pub-id></mixed-citation></ref><ref id="bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cit-0005">
+<string-name name-style="western">
+<surname>Murtaugh</surname>
+<given-names>M. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Stadejek</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Abrahante</surname>
+<given-names>J. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lam</surname>
+<given-names>T. T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Leung</surname>
+<given-names>F. C.</given-names>
+</string-name>, <article-title>The Ever-Expanding Diversity of Porcine Reproductive and Respiratory Syndrome Virus</article-title>, <source>Virus Research</source>. (<year>2010</year>) <volume>154</volume>, no. 1-2, <fpage>18</fpage>–<lpage>30</lpage>, <pub-id pub-id-type="doi">10.1016/j.virusres.2010.08.015</pub-id>.<pub-id pub-id-type="pmid">20801173</pub-id></mixed-citation></ref><ref id="bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cit-0006">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>He</surname>
+<given-names>C.</given-names>
+</string-name>, et al.<article-title>Sequence Analysis of the GP5 Protein of Porcine Reproductive and Respiratory Syndrome Virus in Vietnam From 2007 to 2023</article-title>, <source>Frontiers in Microbiology</source>. (<year>2024</year>) <volume>15</volume>, <pub-id pub-id-type="doi">10.3389/fmicb.2024.1475208</pub-id>, <elocation-id>1475208</elocation-id>.<pub-id pub-id-type="pmcid">PMC11473425</pub-id><pub-id pub-id-type="pmid">39411437</pub-id></mixed-citation></ref><ref id="bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cit-0007">
+<string-name name-style="western">
+<surname>Shi</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lam</surname>
+<given-names>T. T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Hon</surname>
+<given-names>C. C.</given-names>
+</string-name>, et al.<article-title>Phylogeny-Based Evolutionary, Demographical, and Geographical Dissection of North American Type 2 Porcine Reproductive and Respiratory Syndrome Viruses</article-title>, <source>Journal of Virology</source>. (<year>2010</year>) <volume>84</volume>, no. 17, <fpage>8700</fpage>–<lpage>8711</lpage>, <pub-id pub-id-type="doi">10.1128/JVI.02551-09</pub-id>.<pub-id pub-id-type="pmcid">PMC2919017</pub-id><pub-id pub-id-type="pmid">20554771</pub-id></mixed-citation></ref><ref id="bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cit-0008">
+<string-name name-style="western">
+<surname>Paploski</surname>
+<given-names>I. A. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Corzo</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Rovira</surname>
+<given-names>A.</given-names>
+</string-name>, et al.<article-title>Temporal Dynamics of Co-Circulating Lineages of Porcine Reproductive and Respiratory Syndrome Virus</article-title>, <source>Frontiers in Microbiology</source>. (<year>2019</year>) <volume>10</volume>, <pub-id pub-id-type="doi">10.3389/fmicb.2019.02486</pub-id>, <elocation-id>2486</elocation-id>.<pub-id pub-id-type="pmcid">PMC6839445</pub-id><pub-id pub-id-type="pmid">31736919</pub-id></mixed-citation></ref><ref id="bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cit-0009">
+<string-name name-style="western">
+<surname>Pamornchainavakul</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Paploski</surname>
+<given-names>I. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Makau</surname>
+<given-names>D. N.</given-names>
+</string-name>, et al.<article-title>Mapping the Dynamics of Contemporary PRRSV-2 Evolution and Its Emergence and Spreading Hotspots in the US Using Phylogeography</article-title>, <source>Pathogens</source>. (<year>2023</year>) <volume>12</volume>, no. 5, <pub-id pub-id-type="doi">10.3390/pathogens12050740</pub-id>, <elocation-id>740</elocation-id>.<pub-id pub-id-type="pmcid">PMC10222675</pub-id><pub-id pub-id-type="pmid">37242410</pub-id></mixed-citation></ref><ref id="bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cit-0010">
+<string-name name-style="western">
+<surname>VanderWaal</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>An</surname>
+<given-names>T. Q.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Anderson</surname>
+<given-names>T. K.</given-names>
+</string-name>, et al.<article-title>A Framework for Ongoing Curation and Expansion of PRRSV-2 Lineage Nomenclature</article-title>, <source>Frontiers in Veterinary Science</source>. (<year>2026</year>) <volume>13</volume>, <pub-id pub-id-type="doi">10.3389/fvets.2026.2000033</pub-id>, <elocation-id>33</elocation-id>.<pub-id pub-id-type="pmcid">PMC13793061</pub-id><pub-id pub-id-type="pmid">43080408</pub-id></mixed-citation></ref><ref id="bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cit-0011">
+<string-name name-style="western">
+<surname>Yim-Im</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Anderson</surname>
+<given-names>T. K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Paploski</surname>
+<given-names>I. A.</given-names>
+</string-name>, et al.<article-title>Refining PRRSV-2 Genetic Classification Based on Global ORF5 Sequences and Investigation of Their Geographic Distributions and Temporal Changes</article-title>, <source>Microbiology Spectrum</source>. (<year>2023</year>) <volume>11</volume>, no. 6, <fpage>e02916</fpage>–<lpage>e02923</lpage>, <pub-id pub-id-type="doi">10.1128/spectrum.02916-23</pub-id>.<pub-id pub-id-type="pmcid">PMC10848785</pub-id><pub-id pub-id-type="pmid">37933982</pub-id></mixed-citation></ref><ref id="bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cit-0012">
+<string-name name-style="western">
+<surname>VanderWaal</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pamornchainavakul</surname>
+<given-names>N.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kikuti</surname>
+<given-names>M.</given-names>
+</string-name>, et al.<article-title>PRRSV-2 Variant Classification: A Dynamic Nomenclature for Enhanced Monitoring and Surveillance</article-title>, <source>mSphere</source>. (<year>2025</year>) <volume>10</volume>, no. 2, <pub-id pub-id-type="doi">10.1128/msphere.00709-24</pub-id>.<pub-id pub-id-type="pmcid">PMC11852939</pub-id><pub-id pub-id-type="pmid">39846734</pub-id></mixed-citation></ref><ref id="bib-0013"><label>13</label><mixed-citation publication-type="journal" id="cit-0013">
+<string-name name-style="western">
+<surname>VanderWaal</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pamornchainavakul</surname>
+<given-names>N.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kikuti</surname>
+<given-names>M.</given-names>
+</string-name>, et al.<article-title>Phylogenetic-Based Methods for Fine-Scale Classification of PRRSV-2 ORF5 Sequences: A Comparison of Their Robustness and Reproducibility</article-title>, <source>Frontiers in Virology</source>. (<year>2024</year>) <volume>4</volume>, <pub-id pub-id-type="doi">10.3389/fviro.2024.1433931</pub-id>, <elocation-id>1433931</elocation-id>.</mixed-citation></ref><ref id="bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cit-0014">
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>S. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kang</surname>
+<given-names>S. C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>H. J.</given-names>
+</string-name>, et al.<article-title>Nationwide Emergence and Spread of Highly Virulent PRRSV-2 Mutants in Korea</article-title>, <source>Porcine Health Management</source>. (<year>2025</year>) <volume>11</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s40813-025-00470-5</pub-id>, <elocation-id>58</elocation-id>.<pub-id pub-id-type="pmcid">PMC12606797</pub-id><pub-id pub-id-type="pmid">41219787</pub-id></mixed-citation></ref><ref id="bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cit-0015">
+<string-name name-style="western">
+<surname>Taira</surname>
+<given-names>O.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Takai</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yonezawa</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tsutsumi</surname>
+<given-names>N.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Sugiura</surname>
+<given-names>K.</given-names>
+</string-name>, <article-title>Reassessment of PRRSV-2 ORF5 Sequence Diversity in Japan Identifies a Previously Unrecognized Candidate Lineage-Level Clade</article-title>, <source>Archives of Virology</source>. (<year>2026</year>) <volume>171</volume>, no. 8, <pub-id pub-id-type="doi">10.1007/s00705-026-06696-0</pub-id>, <elocation-id>232</elocation-id>.<pub-id pub-id-type="pmid">42489934</pub-id></mixed-citation></ref><ref id="bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cit-0016">
+<string-name name-style="western">
+<surname>da Silva JP</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Paploski</surname>
+<given-names>I.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Charette</surname>
+<given-names>R.</given-names>
+</string-name>, et al.<article-title>Phylogenetic Lineages of PRRSV-2 From Canada Reveal Patterns of Transboundary Spread and Two Novel Sub-Lineages in North America</article-title>, <source>Pathogens</source>. (<year>2026</year>) <volume>15</volume>, no. 4, <elocation-id>346</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/pathogens15040346</pub-id><pub-id pub-id-type="pmcid">PMC13118526</pub-id><pub-id pub-id-type="pmid">42075673</pub-id></mixed-citation></ref><ref id="bib-0017"><label>17</label><mixed-citation publication-type="book" id="cit-0017">
+<string-name name-style="western">
+<surname>Foreign Agricultural Services</surname>
+</string-name>, <source>Production-Pork</source>, <year>2026</year>, <publisher-name>US Department of Agriculture</publisher-name>.</mixed-citation></ref><ref id="bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cit-0018">
+<string-name name-style="western">
+<surname>Feng</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>T.</given-names>
+</string-name>, et al.<article-title>Porcine Respiratory and Reproductive Syndrome Virus Variants, Vietnam and China, 2007</article-title>, <source>Emerging Infectious Diseases</source>. (<year>2008</year>) <volume>14</volume>, no. 11, <fpage>1774</fpage>–<lpage>1776</lpage>, <pub-id pub-id-type="doi">10.3201/eid1411.071676</pub-id>.<pub-id pub-id-type="pmcid">PMC2630730</pub-id><pub-id pub-id-type="pmid">18976568</pub-id></mixed-citation></ref><ref id="bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cit-0019">
+<string-name name-style="western">
+<surname>Do</surname>
+<given-names>H. Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Trinh</surname>
+<given-names>D. T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>T. L.</given-names>
+</string-name>, et al.<article-title>Molecular Evolution of Type 2 Porcine Reproductive and Respiratory Syndrome Viruses Circulating in Vietnam From 2007 to 2015</article-title>, <source>Bmc Veterinary Research</source>. (<year>2016</year>) <volume>12</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s12917-016-0885-3</pub-id>, <elocation-id>256</elocation-id>.<pub-id pub-id-type="pmcid">PMC5112882</pub-id><pub-id pub-id-type="pmid">27855667</pub-id></mixed-citation></ref><ref id="bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cit-0020">
+<string-name name-style="western">
+<surname>Mai</surname>
+<given-names>N. T. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Giang Tran</surname>
+<given-names>T. C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Hang Vu</surname>
+<given-names>T. T.</given-names>
+</string-name>, et al.<article-title>ORF5-Based Molecular Characterization of PRRSV Reveals Multiple Co-Circulating Lineages in Vietnam, 2021-2026</article-title>, <source>Veterinary Journal</source>. (<year>2026</year>) <volume>319</volume>, <pub-id pub-id-type="doi">10.1016/j.tvjl.2026.106830</pub-id>, <elocation-id>106830</elocation-id>.<pub-id pub-id-type="pmid">42612749</pub-id></mixed-citation></ref><ref id="bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cit-0021">
+<string-name name-style="western">
+<surname>Assavacheep</surname>
+<given-names>P.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Thanawongnuwech</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Porcine Respiratory Disease Complex: Dynamics of Polymicrobial Infections and Management Strategies After the Introduction of the African Swine Fever</article-title>, <source>Frontiers in Veterinary Science</source>. (<year>2022</year>) <volume>9</volume>, <pub-id pub-id-type="doi">10.3389/fvets.2022.1048861</pub-id>, <elocation-id>1048861</elocation-id>.<pub-id pub-id-type="pmcid">PMC9732666</pub-id><pub-id pub-id-type="pmid">36504860</pub-id></mixed-citation></ref><ref id="bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cit-0022">
+<string-name name-style="western">
+<surname>Kedkovid</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sirisereewan</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Thanawongnuwech</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Major Swine Viral Diseases: An Asian Perspective After the African Swine Fever Introduction</article-title>, <source>Porcine Health Management</source>. (<year>2020</year>) <volume>6</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s40813-020-00159-x</pub-id>, <elocation-id>20</elocation-id>.<pub-id pub-id-type="pmcid">PMC7336096</pub-id><pub-id pub-id-type="pmid">32637149</pub-id></mixed-citation></ref><ref id="bib-0023"><label>23</label><mixed-citation publication-type="journal" id="cit-0023">
+<string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>T. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pamornchainavakul</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>VanderWaal</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kedkovid</surname>
+<given-names>R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Thanawongnuwech</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Comparative Epidemiology and Preparedness for African Swine Fever and Porcine Reproductive and Respiratory Syndrome in Four Major Asian Swine Industries</article-title>, <source>Frontiers in Veterinary Science</source>. (<year>2026</year>) <volume>13</volume>, <pub-id pub-id-type="doi">10.3389/fvets.2026.1888726</pub-id>, <elocation-id>1888726</elocation-id>.<pub-id pub-id-type="pmcid">PMC13429513</pub-id><pub-id pub-id-type="pmid">42548586</pub-id></mixed-citation></ref><ref id="bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cit-0024">
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chang</surname>
+<given-names>T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>D.</given-names>
+</string-name>, et al.<article-title>Genomic Surveillance and Evolutionary Dynamics of Type 2 Porcine Reproductive and Respiratory Syndrome Virus in China Spanning the African Swine Fever Outbreak</article-title>, <source>Virus Evolution</source>. (<year>2024</year>) <volume>10</volume>, no. 1, <pub-id pub-id-type="doi">10.1093/ve/veae016</pub-id>, <elocation-id>veae016</elocation-id>.<pub-id pub-id-type="pmcid">PMC10890815</pub-id><pub-id pub-id-type="pmid">38404965</pub-id></mixed-citation></ref><ref id="bib-0025"><label>25</label><mixed-citation publication-type="journal" id="cit-0025">
+<string-name name-style="western">
+<surname>Tian</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wei</surname>
+<given-names>Z.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>M.</given-names>
+</string-name>, et al.<article-title>Refining Lineage Classification and Updated RFLP Patterns of PRRSV-2 Revealed Viral Spatiotemporal Distribution Characteristics in China in 1991–2023</article-title>, <source>Transboundary and Emerging Diseases</source>. (<year>2025</year>) <volume>2025</volume>, no. 1, <pub-id pub-id-type="doi">10.1155/tbed/9977088</pub-id>, <elocation-id>9977088</elocation-id>.<pub-id pub-id-type="pmcid">PMC12017074</pub-id><pub-id pub-id-type="pmid">40302738</pub-id></mixed-citation></ref><ref id="bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cit-0026">
+<string-name name-style="western">
+<surname>Katoh</surname>
+<given-names>K.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Standley</surname>
+<given-names>D. M.</given-names>
+</string-name>, <article-title>MAFFT Multiple Sequence Alignment Software Version 7: Improvements in Performance and Usability</article-title>, <source>Molecular Biology and Evolution</source>. (<year>2013</year>) <volume>30</volume>, no. 4, <fpage>772</fpage>–<lpage>780</lpage>, <pub-id pub-id-type="doi">10.1093/molbev/mst010</pub-id>.<pub-id pub-id-type="pmcid">PMC3603318</pub-id><pub-id pub-id-type="pmid">23329690</pub-id></mixed-citation></ref><ref id="bib-0027"><label>27</label><mixed-citation publication-type="journal" id="cit-0027">
+<string-name name-style="western">
+<surname>Paradis</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Schliep</surname>
+<given-names>K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Schwartz</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Ape 5.0: An Environment for Modern Phylogenetics and Evolutionary Analyses in R</article-title>, <source>Bioinformatics</source>. (<year>2019</year>) <volume>35</volume>, no. 3, <fpage>526</fpage>–<lpage>528</lpage>, <pub-id pub-id-type="doi">10.1093/bioinformatics/bty633</pub-id>.<pub-id pub-id-type="pmid">30016406</pub-id></mixed-citation></ref><ref id="bib-0028"><label>28</label><mixed-citation publication-type="book" id="cit-0028">
+<string-name name-style="western">
+<surname>Murtaugh</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Use and Interpretation of Sequencing in PRRSV Control Programs</article-title>, <volume>39</volume>, <italic toggle="yes">Proceedings of the 2012 Allen D. Leman Swine Conference</italic>, 2012, <publisher-name>Veterinary Continuing Education</publisher-name>, <fpage>49</fpage>–<lpage>55</lpage>.</mixed-citation></ref><ref id="bib-0029"><label>29</label><mixed-citation publication-type="journal" id="cit-0029">
+<string-name name-style="western">
+<surname>Pamornchainavakul</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kikuti</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Paploski</surname>
+<given-names>I. A. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Corzo</surname>
+<given-names>C. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>VanderWaal</surname>
+<given-names>K.</given-names>
+</string-name>, <article-title>Predicting Potential PRRSV-2 Variant Emergence Through Phylogenetic Inference</article-title>, <source>Transboundary and Emerging Diseases</source>. (<year>2024</year>) <volume>2024</volume>, no. 1, <pub-id pub-id-type="doi">10.1155/2024/7945955</pub-id>, <elocation-id>7945955</elocation-id>.<pub-id pub-id-type="pmcid">PMC12017126</pub-id><pub-id pub-id-type="pmid">40303160</pub-id></mixed-citation></ref><ref id="bib-0030"><label>30</label><mixed-citation publication-type="book" id="cit-0030">
+<string-name name-style="western">
+<surname>Efraimidis</surname>
+<given-names>P. S.</given-names>
+</string-name>, <part-title>Weighted Random Sampling Over Data Streams. Algorithms, Probability, Networks, and Games: Scientific Papers and Essays Dedicated to Paul g. Spirakis on the Occasion of His 60th Birthday</part-title>, <source>Lecture Notes in Computer Science</source>, <year>2015</year>, <publisher-name>Springer</publisher-name>, <fpage>183</fpage>–<lpage>195</lpage>.</mixed-citation></ref><ref id="bib-0031"><label>31</label><mixed-citation publication-type="journal" id="cit-0031">
+<string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>L. T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Schmidt</surname>
+<given-names>H. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>von Haeseler</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Minh</surname>
+<given-names>B. Q.</given-names>
+</string-name>, <article-title>IQ-TREE: A Fast and Effective Stochastic Algorithm for Estimating Maximum-Likelihood Phylogenies</article-title>, <source>Molecular Biology and Evolution</source>. (<year>2015</year>) <volume>32</volume>, no. 1, <fpage>268</fpage>–<lpage>274</lpage>, <pub-id pub-id-type="doi">10.1093/molbev/msu300</pub-id>.<pub-id pub-id-type="pmcid">PMC4271533</pub-id><pub-id pub-id-type="pmid">25371430</pub-id></mixed-citation></ref><ref id="bib-0032"><label>32</label><mixed-citation publication-type="journal" id="cit-0032">
+<string-name name-style="western">
+<surname>Kalyaanamoorthy</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Minh</surname>
+<given-names>B. Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wong</surname>
+<given-names>T. K. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>von Haeseler</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Jermiin</surname>
+<given-names>L. S.</given-names>
+</string-name>, <article-title>ModelFinder: Fast Model Selection for Accurate Phylogenetic Estimates</article-title>, <source>Nature Methods</source>. (<year>2017</year>) <volume>14</volume>, no. 6, <fpage>587</fpage>–<lpage>589</lpage>, <pub-id pub-id-type="doi">10.1038/nmeth.4285</pub-id>.<pub-id pub-id-type="pmcid">PMC5453245</pub-id><pub-id pub-id-type="pmid">28481363</pub-id></mixed-citation></ref><ref id="bib-0033"><label>33</label><mixed-citation publication-type="journal" id="cit-0033">
+<string-name name-style="western">
+<surname>Yu</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Smith</surname>
+<given-names>D. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Guan</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lam</surname>
+<given-names>T. T. Y.</given-names>
+</string-name>, <article-title>Ggtree: An R Package for Visualization and Annotation of Phylogenetic Trees With Their Covariates and Other Associated Data</article-title>, <source>Methods in Ecology and Evolution</source>. (<year>2017</year>) <volume>8</volume>, no. 1, <fpage>28</fpage>–<lpage>36</lpage>, <pub-id pub-id-type="doi">10.1111/2041-210X.12628</pub-id>.</mixed-citation></ref><ref id="bib-0034"><label>34</label><mixed-citation publication-type="journal" id="cit-0034">
+<string-name name-style="western">
+<surname>Muhire</surname>
+<given-names>B. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Roumagnac</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Varsani</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Martin</surname>
+<given-names>D. P.</given-names>
+</string-name>, <article-title>Sequence Demarcation Tool (SDT), a Free User-Friendly Computer Program Using Pairwise Genetic Identity Calculations to Classify Nucleotide or Amino Acid Sequences</article-title>, <source>Methods in Molecular Biology</source>. (<year>2025</year>) <volume>2912</volume>, <fpage>71</fpage>–<lpage>79</lpage>, <pub-id pub-id-type="doi">10.1007/978-1-0716-4454-6</pub-id>.<pub-id pub-id-type="pmid">40064775</pub-id></mixed-citation></ref><ref id="bib-0035"><label>35</label><mixed-citation publication-type="book" id="cit-0035">
+<string-name name-style="western">
+<surname>Wickham</surname>
+<given-names>H.</given-names>
+</string-name>, <source>Elegant Graphics for Data Analysis</source>, <year>2016</year>, <publisher-name>Springer</publisher-name>.</mixed-citation></ref><ref id="bib-0036"><label>36</label><mixed-citation publication-type="journal" id="cit-0036">
+<string-name name-style="western">
+<surname>Martin</surname>
+<given-names>D. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Varsani</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Roumagnac</surname>
+<given-names>P.</given-names>
+</string-name>, et al.<article-title>RDP5: A Computer Program for Analyzing Recombination in, and Removing Signals of Recombination From, Nucleotide Sequence Datasets</article-title>, <source>Virus Evolution</source>. (<year>2021</year>) <volume>7</volume>, no. 1, <pub-id pub-id-type="doi">10.1093/ve/veaa087</pub-id>, <elocation-id>veaa087</elocation-id>.<pub-id pub-id-type="pmcid">PMC8062008</pub-id><pub-id pub-id-type="pmid">33936774</pub-id></mixed-citation></ref><ref id="bib-0037"><label>37</label><mixed-citation publication-type="journal" id="cit-0037">
+<string-name name-style="western">
+<surname>Martin</surname>
+<given-names>D.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Rybicki</surname>
+<given-names>E.</given-names>
+</string-name>, <article-title>RDP: Detection of Recombination Amongst Aligned Sequences</article-title>, <source>Bioinformatics</source>. (<year>2000</year>) <volume>16</volume>, no. 6, <fpage>562</fpage>–<lpage>563</lpage>, <pub-id pub-id-type="doi">10.1093/bioinformatics/16.6.562</pub-id>.<pub-id pub-id-type="pmid">10980155</pub-id></mixed-citation></ref><ref id="bib-0038"><label>38</label><mixed-citation publication-type="journal" id="cit-0038">
+<string-name name-style="western">
+<surname>Padidam</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sawyer</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Fauquet</surname>
+<given-names>C. M.</given-names>
+</string-name>, <article-title>Possible Emergence of New Geminiviruses by Frequent Recombination</article-title>, <source>Virology</source>. (<year>1999</year>) <volume>265</volume>, no. 2, <fpage>218</fpage>–<lpage>225</lpage>, <pub-id pub-id-type="doi">10.1006/viro.1999.0056</pub-id>.<pub-id pub-id-type="pmid">10600594</pub-id></mixed-citation></ref><ref id="bib-0039"><label>39</label><mixed-citation publication-type="journal" id="cit-0039">
+<string-name name-style="western">
+<surname>Posada</surname>
+<given-names>D.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Crandall</surname>
+<given-names>K. A.</given-names>
+</string-name>, <article-title>Evaluation of Methods for Detecting Recombination From DNA Sequences: Computer Simulations</article-title>, <source>Proceedings of the National Academy of Sciences</source>. (<year>2001</year>) <volume>98</volume>, no. 24, <fpage>13757</fpage>–<lpage>13762</lpage>, <pub-id pub-id-type="doi">10.1073/pnas.241370698</pub-id>.<pub-id pub-id-type="pmcid">PMC61114</pub-id><pub-id pub-id-type="pmid">11717435</pub-id></mixed-citation></ref><ref id="bib-0040"><label>40</label><mixed-citation publication-type="journal" id="cit-0040">
+<string-name name-style="western">
+<surname>Smith</surname>
+<given-names>J. M.</given-names>
+</string-name>, <article-title>Analyzing the Mosaic Structure of Genes</article-title>, <source>Journal of Molecular Evolution</source>. (<year>1992</year>) <volume>34</volume>, no. 2, <fpage>126</fpage>–<lpage>129</lpage>, <pub-id pub-id-type="doi">10.1007/BF00182389</pub-id>.<pub-id pub-id-type="pmid">1556748</pub-id></mixed-citation></ref><ref id="bib-0041"><label>41</label><mixed-citation publication-type="journal" id="cit-0041">
+<string-name name-style="western">
+<surname>Martin</surname>
+<given-names>D. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Posada</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Crandall</surname>
+<given-names>K. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Williamson</surname>
+<given-names>C.</given-names>
+</string-name>, <article-title>A Modified Bootscan Algorithm for Automated Identification of Recombinant Sequences and Recombination Breakpoints</article-title>, <source>AIDS Research and Human Retroviruses</source>. (<year>2005</year>) <volume>21</volume>, no. 1, <fpage>98</fpage>–<lpage>102</lpage>, <pub-id pub-id-type="doi">10.1089/aid.2005.21.98</pub-id>.<pub-id pub-id-type="pmid">15665649</pub-id></mixed-citation></ref><ref id="bib-0042"><label>42</label><mixed-citation publication-type="journal" id="cit-0042">
+<string-name name-style="western">
+<surname>Gibbs</surname>
+<given-names>M. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Armstrong</surname>
+<given-names>J. S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Gibbs</surname>
+<given-names>A. J.</given-names>
+</string-name>, <article-title>Sister-Scanning: A Monte Carlo Procedure for Assessing Signals in Recombinant Sequences</article-title>, <source>Bioinformatics</source>. (<year>2000</year>) <volume>16</volume>, no. 7, <fpage>573</fpage>–<lpage>582</lpage>, <pub-id pub-id-type="doi">10.1093/bioinformatics/16.7.573</pub-id>.<pub-id pub-id-type="pmid">11038328</pub-id></mixed-citation></ref><ref id="bib-0043"><label>43</label><mixed-citation publication-type="journal" id="cit-0043">
+<string-name name-style="western">
+<surname>Lam</surname>
+<given-names>H. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ratmann</surname>
+<given-names>O.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Boni</surname>
+<given-names>M. F.</given-names>
+</string-name>, <article-title>Improved Algorithmic Complexity for the 3SEQ Recombination Detection Algorithm</article-title>, <source>Molecular Biology and Evolution</source>. (<year>2018</year>) <volume>35</volume>, no. 1, <fpage>247</fpage>–<lpage>251</lpage>, <pub-id pub-id-type="doi">10.1093/molbev/msx263</pub-id>.<pub-id pub-id-type="pmcid">PMC5850291</pub-id><pub-id pub-id-type="pmid">29029186</pub-id></mixed-citation></ref><ref id="bib-0044"><label>44</label><mixed-citation publication-type="journal" id="cit-0044">
+<string-name name-style="western">
+<surname>Rambaut</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lam</surname>
+<given-names>T. T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Max Carvalho</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Pybus</surname>
+<given-names>O. G.</given-names>
+</string-name>, <article-title>Exploring the Temporal Structure of Heterochronous Sequences Using TempEst (Formerly Path-O-Gen)</article-title>, <source>Virus Evolution</source>. (<year>2016</year>) <volume>2</volume>, no. 1, <pub-id pub-id-type="doi">10.1093/ve/vew007</pub-id>, <elocation-id>vew007</elocation-id>.<pub-id pub-id-type="pmcid">PMC4989882</pub-id><pub-id pub-id-type="pmid">27774300</pub-id></mixed-citation></ref><ref id="bib-0045"><label>45</label><mixed-citation publication-type="book" id="cit-0045">
+<string-name name-style="western">
+<surname>Tukey</surname>
+<given-names>J. W.</given-names>
+</string-name>, <source>Exploratory Data Analysis</source>, <year>1977</year>, <publisher-name>Springer</publisher-name>.</mixed-citation></ref><ref id="bib-0046"><label>46</label><mixed-citation publication-type="journal" id="cit-0046">
+<string-name name-style="western">
+<surname>Suchard</surname>
+<given-names>M. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lemey</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Baele</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ayres</surname>
+<given-names>D. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Drummond</surname>
+<given-names>A. J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Rambaut</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Bayesian Phylogenetic and Phylodynamic Data Integration Using BEAST 1.10</article-title>, <source>Virus Evolution</source>. (<year>2018</year>) <volume>4</volume>, no. 1, <pub-id pub-id-type="doi">10.1093/ve/vey016</pub-id>, <elocation-id>vey016</elocation-id>.<pub-id pub-id-type="pmcid">PMC6007674</pub-id><pub-id pub-id-type="pmid">29942656</pub-id></mixed-citation></ref><ref id="bib-0047"><label>47</label><mixed-citation publication-type="journal" id="cit-0047">
+<string-name name-style="western">
+<surname>Shapiro</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rambaut</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Drummond</surname>
+<given-names>A. J.</given-names>
+</string-name>, <article-title>Choosing Appropriate Substitution Models for the Phylogenetic Analysis of Protein-Coding Sequences</article-title>, <source>Molecular Biology and Evolution</source>. (<year>2006</year>) <volume>23</volume>, no. 1, <fpage>7</fpage>–<lpage>9</lpage>, <pub-id pub-id-type="doi">10.1093/molbev/msj021</pub-id>.<pub-id pub-id-type="pmid">16177232</pub-id></mixed-citation></ref><ref id="bib-0048"><label>48</label><mixed-citation publication-type="journal" id="cit-0048">
+<string-name name-style="western">
+<surname>Drummond</surname>
+<given-names>A. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ho</surname>
+<given-names>S. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Phillips</surname>
+<given-names>M. J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Rambaut</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Relaxed Phylogenetics and Dating With Confidence</article-title>, <source>PLoS Biology</source>. (<year>2006</year>) <volume>4</volume>, no. 5, <pub-id pub-id-type="doi">10.1371/journal.pbio.0040088</pub-id>.<pub-id pub-id-type="pmcid">PMC1395354</pub-id><pub-id pub-id-type="pmid">16683862</pub-id></mixed-citation></ref><ref id="bib-0049"><label>49</label><mixed-citation publication-type="journal" id="cit-0049">
+<string-name name-style="western">
+<surname>Gill</surname>
+<given-names>M. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lemey</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Faria</surname>
+<given-names>N. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rambaut</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shapiro</surname>
+<given-names>B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Suchard</surname>
+<given-names>M. A.</given-names>
+</string-name>, <article-title>Improving Bayesian Population Dynamics Inference: A Coalescent-Based Model for Multiple Loci</article-title>, <source>Molecular Biology and Evolution</source>. (<year>2013</year>) <volume>30</volume>, no. 3, <fpage>713</fpage>–<lpage>724</lpage>, <pub-id pub-id-type="doi">10.1093/molbev/mss265</pub-id>.<pub-id pub-id-type="pmcid">PMC3563973</pub-id><pub-id pub-id-type="pmid">23180580</pub-id></mixed-citation></ref><ref id="bib-0050"><label>50</label><mixed-citation publication-type="journal" id="cit-0050">
+<string-name name-style="western">
+<surname>Rambaut</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Drummond</surname>
+<given-names>A. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xie</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Baele</surname>
+<given-names>G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Suchard</surname>
+<given-names>M. A.</given-names>
+</string-name>, <article-title>Posterior Summarization in Bayesian Phylogenetics Using Tracer 1.7</article-title>, <source>Systematic Biology</source>. (<year>2018</year>) <volume>67</volume>, no. 5, <fpage>901</fpage>–<lpage>904</lpage>, <pub-id pub-id-type="doi">10.1093/sysbio/syy032</pub-id>.<pub-id pub-id-type="pmcid">PMC6101584</pub-id><pub-id pub-id-type="pmid">29718447</pub-id></mixed-citation></ref><ref id="bib-0051"><label>51</label><mixed-citation publication-type="journal" id="cit-0051">
+<string-name name-style="western">
+<surname>Drummond</surname>
+<given-names>A. J.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Rambaut</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>BEAST: Bayesian Evolutionary Analysis by Sampling Trees</article-title>, <source>BMC Evolutionary Biology</source>. (<year>2007</year>) <volume>7</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/1471-2148-7-214</pub-id>, <elocation-id>214</elocation-id>.<pub-id pub-id-type="pmcid">PMC2247476</pub-id><pub-id pub-id-type="pmid">17996036</pub-id></mixed-citation></ref><ref id="bib-0052"><label>52</label><mixed-citation publication-type="miscellaneous" id="cit-0052">
+<string-name name-style="western">
+<surname>Rambaut</surname>
+<given-names>A.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Drummond</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>FigTree Version 1.4.0</article-title>, <year>2012</year>.</mixed-citation></ref><ref id="bib-0053"><label>53</label><mixed-citation publication-type="journal" id="cit-0053">
+<string-name name-style="western">
+<surname>Lemey</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rambaut</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Drummond</surname>
+<given-names>A. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Suchard</surname>
+<given-names>M. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Fraser</surname>
+<given-names>C.</given-names>
+</string-name>, <article-title>Bayesian Phylogeography Finds Its Roots</article-title>, <source>PLoS Computational Biology</source>. (<year>2009</year>) <volume>5</volume>, no. 9, <pub-id pub-id-type="doi">10.1371/journal.pcbi.1000520</pub-id>.<pub-id pub-id-type="pmcid">PMC2740835</pub-id><pub-id pub-id-type="pmid">19779555</pub-id></mixed-citation></ref><ref id="bib-0054"><label>54</label><mixed-citation publication-type="journal" id="cit-0054">
+<string-name name-style="western">
+<surname>Bielejec</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Baele</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Vrancken</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Suchard</surname>
+<given-names>M. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rambaut</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lemey</surname>
+<given-names>P.</given-names>
+</string-name>, <article-title>SpreaD3: Interactive Visualization of Spatiotemporal History and Trait Evolutionary Processes</article-title>, <source>Molecular Biology and Evolution</source>. (<year>2016</year>) <volume>33</volume>, no. 8, <fpage>2167</fpage>–<lpage>2169</lpage>, <pub-id pub-id-type="doi">10.1093/molbev/msw082</pub-id>.<pub-id pub-id-type="pmcid">PMC6398721</pub-id><pub-id pub-id-type="pmid">27189542</pub-id></mixed-citation></ref><ref id="bib-0055"><label>55</label><mixed-citation publication-type="miscellaneous" id="cit-0055">
+<string-name name-style="western">
+<surname>Nilubol</surname>
+<given-names>D.</given-names>
+</string-name>, <article-title>Novel PRRSV Lineage 10 in Southeast Asia—How They Emerged and Evolved, and What’s Next?</article-title>, <year>2026</year>.</mixed-citation></ref><ref id="bib-0056"><label>56</label><mixed-citation publication-type="journal" id="cit-0056">
+<string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>N. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tran</surname>
+<given-names>H. A. T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>T. Q.</given-names>
+</string-name>, et al.<article-title>Phylogenetic Analysis of Porcine Reproductive and Respiratory Syndrome Virus in Vietnam, 2021</article-title>, <source>Virus Genes</source>. (<year>2022</year>) <volume>58</volume>, no. 4, <fpage>361</fpage>–<lpage>366</lpage>, <pub-id pub-id-type="doi">10.1007/s11262-022-01912-w</pub-id>.<pub-id pub-id-type="pmcid">PMC9119219</pub-id><pub-id pub-id-type="pmid">35589912</pub-id></mixed-citation></ref><ref id="bib-0057"><label>57</label><mixed-citation publication-type="journal" id="cit-0057">
+<string-name name-style="western">
+<surname>Chuong</surname>
+<given-names>V. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Schambow</surname>
+<given-names>R. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Diep</surname>
+<given-names>N. T.</given-names>
+</string-name>, et al.<article-title>Epidemiology and Control of African Swine Fever in Vietnam: A Scoping Review</article-title>, <source>Pathogens</source>. (<year>2025</year>) <volume>14</volume>, no. 4, <pub-id pub-id-type="doi">10.3390/pathogens14040329</pub-id>, <elocation-id>329</elocation-id>.<pub-id pub-id-type="pmcid">PMC12030036</pub-id><pub-id pub-id-type="pmid">40333166</pub-id></mixed-citation></ref><ref id="bib-0058"><label>58</label><mixed-citation publication-type="book" id="cit-0058">
+<string-name name-style="western">
+<surname>National Statistics Office of Vietnam</surname>
+</string-name>, <source>Agriculture, Forestry and Fishing</source>, <year>2025</year>, <publisher-name>NSO</publisher-name>.</mixed-citation></ref><ref id="bib-0059"><label>59</label><mixed-citation publication-type="journal" id="cit-0059">
+<string-name name-style="western">
+<surname>Gámbaro</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Layan</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Baele</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Vrancken</surname>
+<given-names>B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Dellicour</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Navigating Sampling Bias in Discrete Phylogeographic Analysis: Assessing the Performance of an Adjusted Bayes Factor</article-title>, <source>Molecular Biology and Evolution</source>. (<year>2025</year>) <volume>42</volume>, no. 11, <pub-id pub-id-type="doi">10.1093/molbev/msaf253</pub-id>, <elocation-id>msaf253</elocation-id>.<pub-id pub-id-type="pmcid">PMC12571152</pub-id><pub-id pub-id-type="pmid">41056469</pub-id></mixed-citation></ref><ref id="bib-0060"><label>60</label><mixed-citation publication-type="journal" id="cit-0060">
+<string-name name-style="western">
+<surname>Wiratsudakul</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wongnak</surname>
+<given-names>P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Thanapongtharm</surname>
+<given-names>W.</given-names>
+</string-name>, <article-title>Emerging Infectious Diseases May Spread Across Pig Trade Networks in Thailand once Introduced: A Network Analysis Approach</article-title>, <source>Tropical Animal Health and Production</source>. (<year>2022</year>) <volume>54</volume>, no. 4, <pub-id pub-id-type="doi">10.1007/s11250-022-03205-8</pub-id>, <elocation-id>209</elocation-id>.<pub-id pub-id-type="pmid">35687155</pub-id></mixed-citation></ref><ref id="bib-0061"><label>61</label><mixed-citation publication-type="journal" id="cit-0061">
+<string-name name-style="western">
+<surname>Gao</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xiao</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>H.</given-names>
+</string-name>, <article-title>Transmission of African Swine Fever in China Through Legal Trade of Live Pigs</article-title>, <source>Transboundary and Emerging Diseases</source>. (<year>2021</year>) <volume>68</volume>, no. 2, <fpage>355</fpage>–<lpage>360</lpage>, <pub-id pub-id-type="doi">10.1111/tbed.13681</pub-id>.<pub-id pub-id-type="pmid">32530109</pub-id></mixed-citation></ref><ref id="bib-0062"><label>62</label><mixed-citation publication-type="book" id="cit-0062">
+<string-name name-style="western">
+<surname>Ministry of Agriculture and Rural Development Vietnam</surname>
+</string-name>, <source>Vietnam Starts to Import Live Pigs From Thailand</source>, <year>2020</year>, <publisher-name>MARD</publisher-name>.</mixed-citation></ref><ref id="bib-0063"><label>63</label><mixed-citation publication-type="journal" id="cit-0063">
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ding</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ge</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Guo</surname>
+<given-names>X.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>H.</given-names>
+</string-name>, <article-title>NADC30-Like Strain of Porcine Reproductive and Respiratory Syndrome Virus, China</article-title>, <source>Emerging Infectious Diseases</source>. (<year>2015</year>) <volume>21</volume>, no. 12, <fpage>2256</fpage>–<lpage>2257</lpage>, <pub-id pub-id-type="doi">10.3201/eid2112.150360</pub-id>.<pub-id pub-id-type="pmcid">PMC4672414</pub-id><pub-id pub-id-type="pmid">26584305</pub-id></mixed-citation></ref><ref id="bib-0064"><label>64</label><mixed-citation publication-type="book" id="cit-0064">
+<string-name name-style="western">
+<surname>U.S. Department of Agriculture</surname>
+</string-name>, <article-title>Livestock and Meat International Trade Data</article-title>, <year>2026</year>, <publisher-name>USDA</publisher-name>.</mixed-citation></ref><ref id="bib-0065"><label>65</label><mixed-citation publication-type="journal" id="cit-0065">
+<string-name name-style="western">
+<surname>Dee</surname>
+<given-names>S. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bauermann</surname>
+<given-names>F. V.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Niederwerder</surname>
+<given-names>M. C.</given-names>
+</string-name>, et al.<article-title>Survival of Viral Pathogens in Animal Feed Ingredients Under Transboundary Shipping Models</article-title>, <source>PLoS ONE</source>. (<year>2018</year>) <volume>13</volume>, no. 3, <pub-id pub-id-type="doi">10.1371/journal.pone.0194509</pub-id>.<pub-id pub-id-type="pmcid">PMC5860775</pub-id><pub-id pub-id-type="pmid">29558524</pub-id></mixed-citation></ref><ref id="bib-0066"><label>66</label><mixed-citation publication-type="journal" id="cit-0066">
+<string-name name-style="western">
+<surname>Nathues</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Perler</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Bruhn</surname>
+<given-names>S.</given-names>
+</string-name>, et al.<article-title>An Outbreak of Porcine Reproductive and Respiratory Syndrome Virus in Switzerland Following Import of Boar Semen</article-title>, <source>Transboundary and Emerging Diseases</source>. (<year>2016</year>) <volume>63</volume>, no. 2, <fpage>e251</fpage>–<lpage>e261</lpage>, <pub-id pub-id-type="doi">10.1111/tbed.12262</pub-id>.<pub-id pub-id-type="pmid">25209832</pub-id></mixed-citation></ref></ref-list></back></article>

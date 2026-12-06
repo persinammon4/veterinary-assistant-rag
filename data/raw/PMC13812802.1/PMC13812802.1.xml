@@ -1,0 +1,589 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="tbed3560292" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Transbound Emerg Dis</journal-id><journal-id journal-id-type="iso-abbrev">Transbound Emerg Dis</journal-id><journal-id journal-id-type="pmc-domain-id">4732</journal-id><journal-id journal-id-type="pmc-domain">tbed</journal-id><journal-id journal-id-type="nlm-id">101319538</journal-id><journal-id journal-id-type="publisher-id">TBED</journal-id><journal-title-group><journal-title>Transboundary and Emerging Diseases</journal-title></journal-title-group><issn pub-type="ppub">1865-1674</issn><issn pub-type="epub">1865-1682</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13812802</article-id><article-id pub-id-type="pmcid-ver">PMC13812802.1</article-id><article-id pub-id-type="pmcaid">13812802</article-id><article-id pub-id-type="pmcaiid">13812802</article-id><article-id pub-id-type="pmid">43100147</article-id><article-id pub-id-type="doi">10.1155/tbed/3560292</article-id><article-id pub-id-type="publisher-id">TBED3560292</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>An Innovative Livestock Trailer Fitted With Air Filtration System for Preventing Airborne Influenza A Virus Transmission During Swine Transport</article-title></title-group><contrib-group><contrib id="cr-0001" contrib-type="author"><name name-style="western"><surname>Alvarado</surname><given-names initials="A">Alvin</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9724-1622</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0002" contrib-type="author"><name name-style="western"><surname>Baguindoc</surname><given-names initials="M">Marjorette</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0004-3655-7908</contrib-id><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0003" contrib-type="author"><name name-style="western"><surname>Bolo</surname><given-names initials="R">Roger</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0000-8580-0004</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0004" contrib-type="author"><name name-style="western"><surname>Kirychuk</surname><given-names initials="S">Shelley</given-names></name><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0005" contrib-type="author" corresp="yes"><name name-style="western"><surname>Predicala</surname><given-names initials="B">Bernardo</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9688-0326</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>bernardo.predicala@usask.ca</email></address></contrib></contrib-group><contrib-group><contrib id="cr-0006" contrib-type="editor"><name name-style="western"><surname>Chen</surname><given-names initials="NH">Nan-hua</given-names></name><address><email>chnhlh@126.com</email></address></contrib></contrib-group><aff id="aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Chemical and Biological Engineering</named-content>
+<institution>University of Saskatchewan</institution>
+<named-content content-type="street">3B48 Engineering Building, 57 Campus Drive</named-content>
+<city>Saskatoon</city>
+<named-content content-type="country-part">Saskatchewan</named-content>
+<postal-code>S7N 5A9</postal-code>
+<country country="CA">Canada</country>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://usask.ca" ext-link-type="uri">usask.ca</ext-link>
+</aff><aff id="aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>Prairie Swine Centre Inc.</institution>
+<named-content content-type="street">P.O. Box 21057, 2105 8 St E</named-content>
+<city>Saskatoon</city>
+<named-content content-type="country-part">Saskatchewan</named-content>
+<postal-code>S7H 5N9</postal-code>
+<country country="CA">Canada</country>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://prairieswine.com" ext-link-type="uri">prairieswine.com</ext-link>
+</aff><aff id="aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Medicine</named-content>
+<institution>University of Saskatchewan</institution>
+<named-content content-type="street">Health Sciences E-Wing, 104 Clinic Place, P.O. Box 23</named-content>
+<city>Saskatoon</city>
+<postal-code>S7N 2Z4</postal-code>
+<named-content content-type="country-part">Saskatchewan</named-content>
+<country country="CA">Canada</country>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://usask.ca" ext-link-type="uri">usask.ca</ext-link>
+</aff><pub-date pub-type="epub"><day>27</day><month>11</month><year>2026</year></pub-date><pub-date pub-type="collection"><year>2026</year></pub-date><volume>2026</volume><issue-id pub-id-type="pmc-issue-id">503610</issue-id><elocation-id>3560292</elocation-id><history><date date-type="rev-recd"><day>16</day><month>10</month><year>2026</year></date><date date-type="received"><day>08</day><month>5</month><year>2026</year></date><date date-type="accepted"><day>04</day><month>11</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>27</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>28</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-28 00:07:07.780"><day>28</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">Copyright © 2026 Alvin Alvarado et al. Transboundary and Emerging Diseases published by John Wiley &amp; Sons Ltd.</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="TBED-2026-3560292.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:TBED-2026-3560292.pdf"/><abstract><p>Airborne transmissible swine diseases, such as influenza A virus (IAV), can adversely affect animal health and pose a significant threat to the swine industry. Although current mitigation strategies are effective within barn facilities, pigs remain vulnerable to airborne pathogen exposure during transport. This study evaluated the effectiveness of a prototype livestock trailer equipped with an air filtration and mechanical ventilation system designed to protect pigs from airborne pathogens during transportation. Disease‐challenge experiments were conducted using IAV‐negative nursery pigs exposed to exhaust air from a participating IAV‐positive commercial pig barn. Trials were performed with the air filtration system either nonoperational (Control, <italic toggle="yes">n</italic> = 2) and operational (Treatment, <italic toggle="yes">n</italic> = 3). Air samples collected during the 14‐h exposure period tested positive for IAV in the animal compartment during Control trials, with viral loads ranging from 21 to 327 viral copies/mL. In contrast, samples from Treatment trials were consistently IAV‐negative despite upstream viral concentration ranging from 19 to 1220 viral copies/mL. Pigs in the Control group developed clinical signs consistent with IAV infection within 5 days postexposure; 80% tested positive for IAV and exhibited reduced growth performance. Conversely, pigs in the Treatment group remained healthy throughout the observation period, with no clinical symptoms of infection detected. The prototype trailer maintained appropriate thermal conditions (14.5–20.3°C) despite fluctuating outdoor temperatures. These findings demonstrate that integrating air filtration with mechanical ventilation can effectively prevent transmission of airborne swine diseases such as IAV during swine transport, highlighting the importance of enhanced biosecurity measures in livestock transportation.</p></abstract><kwd-group><title>Keywords</title><kwd id="kwd-0001">biosecurity</kwd><kwd id="kwd-0002">filtration</kwd><kwd id="kwd-0003">influenza</kwd><kwd id="kwd-0004">transportation</kwd><kwd id="kwd-0005">ventilation</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Ministry of Agriculture - Saskatchewan</institution><institution-id institution-id-type="doi">10.13039/100008921</institution-id></institution-wrap>
+</funding-source><award-id>ADF#20180345</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>Agriculture and Agri-Food Canada</institution><institution-id institution-id-type="doi">10.13039/501100000040</institution-id></institution-wrap>
+</funding-source><award-id>CASPP-001</award-id></award-group></funding-group><counts><fig-count count="6"/><table-count count="2"/><ref-count count="32"/><page-count count="12"/><word-count count="7038"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:27.11.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="tbed3560292-cit-2001">
+<string-name name-style="western">
+<surname>Alvarado</surname>, <given-names>Alvin</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Baguindoc</surname>, <given-names>Marjorette</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bolo</surname>, <given-names>Roger</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kirychuk</surname>, <given-names>Shelley</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Predicala</surname>, <given-names>Bernardo</given-names>
+</string-name>, 
+<article-title>An Innovative Livestock Trailer Fitted With Air Filtration System for Preventing Airborne Influenza A Virus Transmission During Swine Transport</article-title>, 
+<source>Transboundary and Emerging Diseases</source>, <volume>2026</volume>, <elocation-id>3560292</elocation-id>, 12 pages, <year>2026</year>. 
+<pub-id pub-id-type="doi">10.1155/tbed/3560292</pub-id>
+<pub-id pub-id-type="pmcid">PMC13812802</pub-id><pub-id pub-id-type="pmid">43100147</pub-id></mixed-citation>
+</p><fn-group id="tbed3560292-ntgp-0001"><fn id="tbed3560292-note-0001"><p>
+<bold>Academic Editor:</bold> Nan‐hua Chen</p></fn></fn-group></notes></front><body><sec id="sec-0001"><title>1. Introduction</title><p>Swine farms can suffer major economic losses from increased mortality, reduced growth, poor feed conversion, and poor reproductive performance due to pathogens that can infect pigs and spread via aerosols [<xref rid="bib-0001" ref-type="bibr">1</xref>]. Pathogens of concern in swine production include influenza A virus (IAV), porcine reproductive respiratory syndrome virus (PRRSV), foot and mouth disease virus, and classical swine fever virus that can remain infectious when suspended in the air and spread rapidly within swine herds [<xref rid="bib-0002" ref-type="bibr">2</xref>]. Notably, IAV can be transmitted as far as 2.1–9 km downwind from positive barns, demonstrating the potential for long‐distance airborne dispersal [<xref rid="bib-0003" ref-type="bibr">3</xref>–<xref rid="bib-0005" ref-type="bibr">5</xref>]. Multisite production operations that routinely transfer animals from one specialized site to another (i.e., from nursery to grower‐finisher barns) have also reported the occurrence of airborne infection during the transport process, contributing to significant economic losses [<xref rid="bib-0004" ref-type="bibr">4</xref>]. Haden et al. [<xref rid="bib-0006" ref-type="bibr">6</xref>] reported an estimated US$3.23 per pig in financial losses associated with IAV infection, primarily due to increased mortality and reduced piglet production. Similarly, a recent study conducted in Ireland reported that IAV‐infected herds incurred financial losses of €7.5/pig in farms implementing an IAV vaccination program, higher than losses observed in unvaccinated farms with losses of €3.1/pig [<xref rid="bib-0007" ref-type="bibr">7</xref>]. The lower losses observed in unvaccinated herds were attributed to greater reliance on stringent biosecurity and disease management practices, particularly under conditions of low disease prevalence.</p><p>Vaccination and biosecurity programs have well‐documented economic and animal welfare benefits in swine production by reducing disease incidence and improving productivity [<xref rid="bib-0008" ref-type="bibr">8</xref>, <xref rid="bib-0009" ref-type="bibr">9</xref>]. Established biosecurity measures include physical barriers, enhanced sanitation, all‐in/all‐out management, and strict transport sanitation protocols, including trailer cleaning, disinfection, and downtime [<xref rid="bib-0010" ref-type="bibr">10</xref>]. However, vaccines applied in the farms tend to mainly reduce the clinical effects rather than fully prevent disease occurrence [<xref rid="bib-0007" ref-type="bibr">7</xref>], while the implemented biosecurity measures primarily target surface contamination and may not adequately address pathogens that remain suspended in the air. Consequently, airborne transmission in swine operations remain an important biosecurity challenge [<xref rid="bib-0005" ref-type="bibr">5</xref>].</p><p>Emerging approaches are exploring the potential use of functional water as an enhanced decontamination strategy for controlling aerosolized pathogens within barn facilities. Naide et al. [<xref rid="bib-0011" ref-type="bibr">11</xref>] demonstrated that slightly acidic electrolyzed water rapidly inactivated aerosolized porcine Sapelovirus, with viral concentrations falling below the detection limit in an in vitro study. Another strategy is the application of electronanospray technology to remove both surface and airborne contaminants during barn operations [<xref rid="bib-0012" ref-type="bibr">12</xref>]. Early and rapid detection tools that are capable of providing results within a short period and requiring minimal laboratory equipment have also been developed, allowing for the immediate deployment of intervention and containment measures. These include reverse transcription loop‐mediated isothermal amplification for IAV and the nanogold biosensor test kits for African swine fever (ASF) virus detection [<xref rid="bib-0013" ref-type="bibr">13</xref>, <xref rid="bib-0014" ref-type="bibr">14</xref>]. Despite their potential, most of these control and detection strategies remain in the early stages of development, whether conducted in vitro or at the pilot scale, and require further validation before widespread adoption in commercial swine production systems.</p><p>Current mitigation strategies for pathogen transmission in animal transportation are mainly focused on enhanced cleaning and disinfection of trucks and trailers [<xref rid="bib-0015" ref-type="bibr">15</xref>]. These practices target fomites such as contaminated trailer surfaces, organic matter, equipment or handling tools, loading ramps, and bedding materials. However, they do not address pathogens that remain suspended in the air through dust and aerosols, nor do they prevent contaminated air from entering the ventilation openings. Consequently, the risk of airborne disease transmission remains significant. Integrating air filtration in the trailer represents a potential mitigation strategy complementary to existing sanitation practices. Swine producers have adopted air filtration systems in swine production barns [<xref rid="bib-0003" ref-type="bibr">3</xref>, <xref rid="bib-0016" ref-type="bibr">16</xref>, <xref rid="bib-0017" ref-type="bibr">17</xref>]. A 7‐year study by Alonso et al. [<xref rid="bib-0003" ref-type="bibr">3</xref>] reported an 80% reduction in PRRSV outbreaks, while Dee et al. [<xref rid="bib-0018" ref-type="bibr">18</xref>] observed an 86% reduction in PRRSV incidence per herd within 1 year using a minimum efficiency reporting value (MERV) 16‐based filtration system. Given the established effectiveness of air filtration in barn settings and the role of animal transport in disseminating airborne viruses [<xref rid="bib-0019" ref-type="bibr">19</xref>], this study developed a new prototype trailer fitted with air filtration and ventilation systems to bridge the biosecurity gap and protect the animals from airborne transmissible diseases during transport.</p><p>The primary objective of this study was to assess the performance of an animal transport trailer equipped with air filtration and mechanical ventilation systems in maintaining a pathogen‐free environment inside the trailer during transportation. This study will help address one critical component of preventing the spread of airborne transmissible diseases within the Canadian swine herd. Furthermore, the findings of this study will support the protection of high‐value breeding stock during transit, where valuable stock (i.e., gilts and boars) are transported from areas with lower disease concentrations to production areas with high disease concentrations.</p></sec><sec id="sec-0002"><title>2. Materials and Methods</title><sec id="sec-0003"><title>2.1. Description of the Prototype Trailer</title><p>The prototype trailer used in this experiment was a dual (top and bottom) straight‐deck trailer with fully enclosed animal compartments equipped with a positive‐pressure ventilation system. A comprehensive description of the trailer configuration has been reported previously [<xref rid="bib-0020" ref-type="bibr">20</xref>]. Figure <xref rid="fig-0001" ref-type="fig">1</xref> illustrates the layout of the air filtration system and airflow patterns within the trailer.</p><fig position="float" fig-type="Figure" id="fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Layout of the air filtration system and airflow patterns within the trailer.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="TBED-2026-3560292-g006.webp"/></fig><p>The front compartment housed two air inlets, one of which also functioned as an access door, as well as filter banks and ventilation fans. Incoming air first passed through a bank of six filter sets, each consisting of a 60.9 cm × 60.9 cm × 2.5‐cm MERV 8 prefilter (30/30, Camfil Farr, AB, Canada), followed by a 60.9 cm × 60.9 cm × 2.5‐cm MERV 16 filter (Durafil ES, Camfil Farr, AB, Canada). According to the manufacturer, the MERV 8 prefilter was made from a proprietary blend of fiber and operates via mechanical particle capture, with molded wire grids to maintain its radial pleat structure. On the other hand, the MERV 16 filter was composed of microfine glass fibers arranged in mini‐pleats and assembled into multiple V‐banks to achieve a high filtration efficiency. Following filtration, air was forced into the animal compartment by two 18‐inch diameter axial fans, each powered by a 2 HP, 3‐phase electric motor (Sukup, Sheffield, IA, USA). The fans were installed downstream of the filters and operated at controlled flow rates depending on the ambient temperature conditions. The filtered air then moved through the animal compartment and was exhausted through outlets located at the rear part of the trailer, thereby maintaining a positive‐pressure environment throughout the animal compartment.</p></sec><sec id="sec-0004"><title>2.2. Experimental Procedure</title><p>The disease challenge trials were designed to assess the effectiveness of the prototype trailer in protecting pigs from airborne pathogens from the external environment. Experiments were conducted under two conditions: with the trailer filtration system in operation (Treatment) and without filtration (Control).</p><p>Mixed‐sex weaned pigs with a body weight of approximately 25–30 kg were randomly selected and sourced from the Prairie Swine Centre (PSC) barn facility, a herd confirmed negative for IAV based on a 5‐year diagnostic record. To account for the limited number of pigs used per trial, the pen partition within the trailer compartment was adjusted to comply with the recommended stocking density of 0.15 m<sup>2</sup>/25‐kg pig for transporting pigs of this weight class [<xref rid="bib-0021" ref-type="bibr">21</xref>]. Each trial utilized 10 pigs per test, and since the two decks were thermally‐isolated from one another, only the bottom deck was loaded with pigs throughout the study. Overall, a total of 50 pigs were used for the disease challenge trials. Control tests were done in duplicate, while Treatment trials were conducted in triplicate. Each trial was performed as a separate transport event using the same prototype trailer. The study was approved by the Animal Care and Ethics Board of the University of Saskatchewan (Animal Use Protocol # 20210078).</p><sec id="sec-0005"><title>2.2.1. Verification of IAV in the Barn</title><p>In this study, a commercial barn located about 5 h southwest of Saskatoon, SK, Canada, previously identified as IAV‐positive, was recruited to participate in the trials. The IAV strain circulating in the barn was identified as H3N2 using the Swine Influenza Virus Subtyping RNA reagents (Applied Biosystems, Thermo Fisher Scientific, MA, USA) with the Path‐ID Multiplex One‐Step RT‐PCR Kit, following the protocol of Zhang and Harmon [<xref rid="bib-0022" ref-type="bibr">22</xref>]. Prior to the actual experiment, the infection status of the barn was confirmed through preliminary testing. Nasal swab and oral fluid samples were collected from nursery pigs in the cooperating barn. In addition, air filter samples were collected from the nursery rooms in the barn. All samples were analyzed for IAV at the Western College of Veterinary Medicine laboratory of the University of Saskatchewan, Saskatoon, Canada.</p></sec><sec id="sec-0006"><title>2.2.2. Exposure Period</title><p>Within 1 week after confirmation of IAV infection in the participating barn, the animal transport trailer loaded with 10 pigs was transported to the IAV‐positive barn to facilitate controlled exposure to contaminated barn air. To direct virus‐laden air into the trailer, a 60.9‐cm diameter duct was installed on the exhaust fan of one of the nursery rooms in the barn and connected to one of the trailer’s air inlets. The other air inlet on the opposite side of the trailer was sealed to ensure that all incoming air originated exclusively from the barn exhaust. Airborne virus sampling was conducted using 1‐μm pore size polytetrafluoroethylene (PTFE) filters housed in 37‐mm cassettes (Concept Controls Inc., AB, Canada) and connected to a double‐head vacuum pump operating at a flow rate 0.02 m<sup>3</sup>/min (Cole‐Parmer, QC, Canada). Samples were collected at two locations: (1) immediately inside the trailer’s air inlet (upstream of the filtration system) and (2) near the fans inside the animal compartment (downstream of the filtration system) to monitor airborne IAV concentrations before and after filtration. The exposure period for each experimental run was 14 h. During this period, pigs were provided with feed and water ad libitum, and all environmental control systems were in operation to maintain appropriate environmental conditions for the pigs.</p></sec><sec id="sec-0007"><title>2.2.3. Observation Period</title><p>Following exposure, the trailer was transported to the University of Saskatchewan Livestock and Forage Centre of Excellence facility in Clavet, SK, Canada, which is about 450 km away from the IAV‐positive barn to prevent further exposure to IAV‐contaminated air. Pigs remained housed in the trailer and were monitored for up to 14 days. During the observation period, pigs were given appropriate animal care following similar standards and guidelines applied in the PSC barn facility for the care of research animals. The trailer ancillary systems (i.e., ventilation, heating, and misting) were in operation to maintain the thermal environment and air quality in the trailer’s animal compartment and within the same set‐point range that were applied in the PSC barn. The feeder and drinkers installed in the trailer pen were used to supply the PSC standard diet for 25‐kg pigs as well as clean drinking water to the pigs ad libitum. Environmental parameters (i.e., temperature inside the trailer, relative humidity, carbon dioxide levels, and ventilation rates), bedding conditions, feed, and water levels were monitored daily by trained technicians as well as through remote access of the ancillary system controllers and closed‐circuit video cameras.</p><p>Clinical assessments were carried out twice a day. Pigs were observed for signs consistent with IAV infection such as coughing, severe dyspnea, mucoid nasal discharge, fever, or observable weight loss. Symptoms were assessed using a scoring sheet to determine humane endpoints using the detailed Humane Intervention Point protocol. Pigs exhibiting clinical signs were sampled immediately (nasal swabs and blood) to confirm infection. Once the test results confirmed the IAV infection of any pig in the group, then the test was terminated immediately. Pigs exhibiting severe symptoms and distress were humanely euthanized by trained personnel, and the carcass was disposed through the Waste Management Facility at the University of Saskatchewan. If no infection was confirmed, monitoring continued for the full 14‐day period, with body weight, blood, and nasal swab samples collected on Days 7 and 14 (if necessary). Upon completion of the trials, healthy pigs were donated to the cooperating barn and raised to market weight.</p></sec><sec id="sec-0008"><title>2.2.4. RNA Extraction and RT‐PCR</title><p>Viral RNA from nasal swabs, oral fluids, and air filter samples was extracted using a magnetic particle‐based RNA extraction kit (MagMAX Pathogen RNA/DNA Kit, Cat. No. 4462359, Applied Biosystems, Thermo Fisher Scientific, MA, USA). Real‐time reverse transcription PCR (rRT‐PCR) was performed on an Applied Biosystems 7500 Fast instrument (Thermo Fisher Scientific, MA, USA) using the commercial VetMAX‐Gold SIV Detection Kit (Applied Biosystems, Thermo Fisher Scientific, MA, USA) which provides 2× multiplex RT‐PCR buffer, 10× multiplex RT‐PCR enzyme mix, SIV primer probe mix, SIV‐Xeno RNA control mix (1000 copies/µL), and Xeno RNA control (10,000 copies/µL). This USDA‐licensed assay has a manufacturer‐reported limit of detection of approximately 25 copies/mL. The assay protocol followed was by Zhang and Harmon [<xref rid="bib-0022" ref-type="bibr">22</xref>]. For blood samples, RNA was extracted using the MagMax Core Nucleic Acid Purification kit (Cat. No. A32702, Applied Biosystems, Thermo Fisher Scientific, MA, USA). rRT‐PCR was performed using the AgPath‐ID One‐Step RT‐PCR kit (Cat. No. 4387391, Applied Biosystems, Thermo Fisher Scientific, MA, USA), with IAV‐specific primers, probes, and controls supplied by the Canadian Food Inspection Agency.</p></sec><sec id="sec-0009"><title>2.2.5. Statistical Analysis</title><p>Statistical analyses were performed using SAS 9.4 (SAS Institute Inc., NC, USA). The average daily gain (ADG), rectal temperature, and average temperature across all monitoring locations inside the trailer were analyzed using a mixed‐model procedure. Univariate data, including viral copies per mL in all samples, were analyzed using analysis of variance (ANOVA). A Tukey’s multiple comparison test was carried out to compare the means and, consequently, to determine which pair of means was significantly different.</p></sec></sec></sec><sec id="sec-0010"><title>3. Results and Discussion</title><sec id="sec-0011"><title>3.1. Efficacy of Air Filtration System During the Exposure Period</title><p>A total of five disease challenge trials were completed. The air filtration system in the trailer was not installed during the first and third trials (Controls 1 and 2), while it was installed and operational during the second, fourth, and fifth trials (Treatments 1, 2, and 3). Following the 14‐h exposure period, samples were collected on 37‐mm air filter cassettes and analyzed for IAV RNA using the VetMAX‐Gold SIV Detection kit (Applied Biosystems, Thermo Fisher Scientific, MA, USA). Results are summarized in Table <xref rid="tbl-0001" ref-type="table">1</xref> and the corresponding cycle threshold (Ct) values are provided in Supporting Information Table <xref rid="sec-0022" ref-type="sec">S1</xref>.</p><table-wrap position="float" id="tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Viral load (viral copies/mL) detected in air filter cassette samples collected from upstream and downstream locations during the disease‐challenge tests.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th rowspan="2" align="left" colspan="1">Sampling location</th><th align="center" rowspan="1" colspan="1">Control 1</th><th align="center" rowspan="1" colspan="1">Control 2</th><th align="center" rowspan="1" colspan="1">Treatment 1</th><th align="center" rowspan="1" colspan="1">Treatment 2</th><th align="center" rowspan="1" colspan="1">Treatment 3</th></tr><tr><th align="center" rowspan="1" colspan="1">Viral load<sup>b</sup>
+</th><th align="center" rowspan="1" colspan="1">Viral load</th><th align="center" rowspan="1" colspan="1">Viral load</th><th align="center" rowspan="1" colspan="1">Viral load</th><th align="center" rowspan="1" colspan="1">Viral load</th></tr></thead><tbody><tr><td colspan="6" align="left" rowspan="1">Upstream (front compartment), <italic toggle="yes">U</italic>
+<sup>a</sup>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">U1</td><td align="center" rowspan="1" colspan="1">278</td><td align="center" rowspan="1" colspan="1">36</td><td align="center" rowspan="1" colspan="1">49</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">772</td></tr><tr><td align="left" rowspan="1" colspan="1">U2</td><td align="center" rowspan="1" colspan="1">388</td><td align="center" rowspan="1" colspan="1">40</td><td align="center" rowspan="1" colspan="1">1220</td><td align="center" rowspan="1" colspan="1">19</td><td align="center" rowspan="1" colspan="1">577</td></tr><tr><td colspan="6" align="left" rowspan="1">Downstream (animal compartment), <italic toggle="yes">D</italic>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">D1</td><td align="center" rowspan="1" colspan="1">305</td><td align="center" rowspan="1" colspan="1">21</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1">D2</td><td align="center" rowspan="1" colspan="1">327</td><td align="center" rowspan="1" colspan="1">8</td><td align="center" rowspan="1" colspan="1">8</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr></tbody></table><table-wrap-foot><fn id="tbed3560292-note-0002"><p>
+<sup>a</sup>In the Control group, viral loads did not differ significantly between upstream and downstream values (<italic toggle="yes">p</italic> &gt; 0.05), whereas in the Treatment group, upstream viral loads were significantly higher than downstream levels (<italic toggle="yes">p</italic> &lt; 0.05).</p></fn><fn id="tbed3560292-note-0003"><p>
+<sup>b</sup>Viral load (viral copies per mL) was calculated from real‐time RT‐PCR cycle threshold (Ct) values using a standard curve, based on the VetMAX‐Gold SIV Detection kit (manufacturer‐reported detection limit ≈ 25 copies/mL). Corresponding Ct values and classification criteria are reported in Supporting Information Table <xref rid="sec-0022" ref-type="sec">S1</xref>.</p></fn></table-wrap-foot></table-wrap><p>For Control 1, IAV was detected in all air filter cassette samples collected from both upstream and downstream locations, with viral load ranging from 278 to 388 viral copies/mL, and the corresponding Ct values ranged from 32.72 to 33.34 (Supporting Information Table <xref rid="sec-0022" ref-type="sec">S1</xref>), well within the assay’s validated positive range. These results confirmed that pigs in the animal compartment were exposed to substantial concentrations of IAV‐contaminated air in the absence of filtration. For Control 2, upstream samples were positive for IAV, with viral loads ranging from 36 to 40 viral copies/mL. One downstream sample yielded a Ct of 38.15 (Supporting Information Table <xref rid="sec-0022" ref-type="sec">S1</xref>), corresponding to 21 viral copies/mL, which was near the assay’s reported limit of detection. Because this sample was not tested in replicate, the result was considered a low‐confidence, near‐threshold detection rather than a definitive positive. Nevertheless, the finding was consistent with IAV exposure within the animal compartment during Control 2 when considered alongside the clinical and blood sample findings from the trial (Section <xref rid="sec-0012" ref-type="sec">3.2</xref>), rather than being interpreted solely on the basis of the air filter result. The second downstream sample (Ct 39.99; Supporting Information Table <xref rid="sec-0022" ref-type="sec">S1</xref>) exceeded the assay’s positive threshold and was therefore classified as negative.</p><p>Notably, viral concentrations detected during Control 2 were lower than those in Control 1. This variation may be attributed to seasonal differences at the time of testing. Based on the 5‐year surveillance study by Chamba Pardo et al. [<xref rid="bib-0023" ref-type="bibr">23</xref>], herd‐level IAV prevalence in swine follows a cyclical trend, with peaks occurring during the fall (onset of winter) and late spring (May). Control 1 was conducted in the fourth week of October, which aligned with a seasonal peak, while Control 2 was conducted during winter in the fourth week of January.</p><p>Among the treatment trials, Treatment 1 exhibited the highest upstream (before the air filtration system) viral load, with concentrations ranging from 49 to 1220 viral copies/mL. Despite this, all downstream (after the filtration system) samples were negative for IAV, indicating effective removal of the detectable virus by the filtration system. Similarly, upstream samples in Treatments 2 and 3 were positive for IAV, with viral loads ranging from non‐detectable to 19 viral copies/mL and 577–772 viral copies/mL, respectively. The air filter cassette samples collected after the trailer air filtration system (i.e., inside the animal compartment) in Treatments 2 and 3 were negative for IAV.</p><p>Overall, viral loads did not differ significantly between upstream and downstream samples in the Control trials (<italic toggle="yes">p</italic>  &gt; 0.05). In contrast, upstream viral loads were significantly higher than downstream levels in the Treatment trials (<italic toggle="yes">p</italic>  &lt; 0.05). This finding was consistent with the individual sample results indicating that while upstream samples consistently confirmed the presence of IAV in the incoming air across all trials, downstream samples from Treatment trials showed no detectable viral load, demonstrating that the air filtration system in the trailer was capable of removing IAV in the air, even during periods of high viral prevalence, thereby protecting the pigs in the animal compartment from potential IAV exposure. Notably, Brito et al. [<xref rid="bib-0024" ref-type="bibr">24</xref>] reported that higher frequency, concentration, and diversity of virus strains in the air were detected in areas with higher pig production density, suggesting that aerosol transmission as plausible route of infection between farms. A 2‐year study (2020–2021) conducted by Havas et al. [<xref rid="bib-0025" ref-type="bibr">25</xref>] evaluated the effectiveness of an air filtration system in reducing PRRSV outbreaks across sites with varying infection levels in the United States. In highly infected sites (13/15), the air filtration system reduced the probability of infection from 98.2% to 73.7%, whereas it decreased the probability of infection from 44.5% to 3.9% in less infected sites (5/24). Consistent with these observations, Alonso et al. [<xref rid="bib-0003" ref-type="bibr">3</xref>] reported up to 80% reduction in infection risk with the use of air filtration in swine barns. These past studies support the plausibility of installing air filtration systems in animal transport trailers as a means to reduce the risk of airborne pathogen exposure of pigs during transport.</p></sec><sec id="sec-0012"><title>3.2. Postexposure Clinical Assessment</title><p>Following the 14‐h of exposure, the trailer loaded with 10 pigs was moved away from the IAV‐infected barn. Pigs remained in the trailer for a maximum of 14 days to observe any clinical signs and symptoms of IAV infection. Results of IAV testing, growth performance represented by ADG, rectal temperature, and any clinical signs and symptoms of IAV infection observed during the Controls 1 and 2. Treatments 1, 2, and 3 trials are summarized in Table <xref rid="tbl-0002" ref-type="table">2</xref>. Figure <xref rid="fig-0002" ref-type="fig">2</xref> presents the individual rectal temperatures of pigs during the monitoring period.</p><table-wrap position="float" id="tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>IAV tests results, average daily gain, rectal temperature, and clinical signs and symptoms observed during the Control and Treatment trials after 14‐h exposure.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Parameters</th><th align="center" rowspan="1" colspan="1">Days</th><th align="center" rowspan="1" colspan="1">Control 1</th><th align="center" rowspan="1" colspan="1">Control 2</th><th align="center" rowspan="1" colspan="1">Treatment 1</th><th align="center" rowspan="1" colspan="1">Treatment 2</th><th align="center" rowspan="1" colspan="1">Treatment 3</th></tr></thead><tbody><tr><td rowspan="2" align="left" colspan="1">Average daily gain (kg/day‐pig)<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">0–7</td><td align="center" rowspan="1" colspan="1">0.40 ± 0.41</td><td align="center" rowspan="1" colspan="1">0.69 ± 0.22</td><td align="center" rowspan="1" colspan="1">0.78 ± 0.07</td><td align="center" rowspan="1" colspan="1">0.78 ± 0.27</td><td align="center" rowspan="1" colspan="1">0.91 ± 0.10</td></tr><tr><td align="center" rowspan="1" colspan="1">8–14</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">0.76 ± 0.20</td><td align="center" rowspan="1" colspan="1">0.92 ± 0.10</td><td align="center" rowspan="1" colspan="1">1.31 ± 0.11</td><td align="center" rowspan="1" colspan="1">1.17 ± 0.13</td></tr><tr><td rowspan="3" align="left" colspan="1">Average rectal temperature (°C)<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">40.1 ± 0.5</td><td align="center" rowspan="1" colspan="1">39.6 ± 0.4</td><td align="center" rowspan="1" colspan="1">39.8 ± 0.3</td><td align="center" rowspan="1" colspan="1">39.5 ± 0.2</td><td align="center" rowspan="1" colspan="1">39.5 ± 0.2</td></tr><tr><td align="center" rowspan="1" colspan="1">7</td><td align="center" rowspan="1" colspan="1">40.4 ± 0.6</td><td align="center" rowspan="1" colspan="1">40.0 ± 0.5</td><td align="center" rowspan="1" colspan="1">39.8 ± 0.5</td><td align="center" rowspan="1" colspan="1">39.9 ± 0.2</td><td align="center" rowspan="1" colspan="1">39.9 ± 0.2</td></tr><tr><td align="center" rowspan="1" colspan="1">14</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">39.5 ± 0.2</td><td align="center" rowspan="1" colspan="1">39.8 ± 0.4</td><td align="center" rowspan="1" colspan="1">39.6 ± 0.3</td><td align="center" rowspan="1" colspan="1">39.6 ± 0.3</td></tr><tr><td rowspan="2" align="left" colspan="1">Number of IAV‐positive pigs based on blood samples<sup>c</sup>
+</td><td align="center" rowspan="1" colspan="1">7</td><td align="center" rowspan="1" colspan="1">7/9</td><td align="center" rowspan="1" colspan="1">1/10</td><td align="center" rowspan="1" colspan="1">0/10</td><td align="center" rowspan="1" colspan="1">0/10</td><td align="center" rowspan="1" colspan="1">0/10</td></tr><tr><td align="center" rowspan="1" colspan="1">14</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">2/10</td><td align="center" rowspan="1" colspan="1">0/10</td><td align="center" rowspan="1" colspan="1">0/10</td><td align="center" rowspan="1" colspan="1">0/10</td></tr><tr><td rowspan="2" align="left" colspan="1">Number of IAV‐positive pigs based on nasal samples<sup>c</sup>
+</td><td align="center" rowspan="1" colspan="1">7</td><td align="center" rowspan="1" colspan="1">0/9</td><td align="center" rowspan="1" colspan="1">0/10</td><td align="center" rowspan="1" colspan="1">0/10</td><td align="center" rowspan="1" colspan="1">0/10</td><td align="center" rowspan="1" colspan="1">0/10</td></tr><tr><td align="center" rowspan="1" colspan="1">14</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">0/10</td><td align="center" rowspan="1" colspan="1">0/10</td><td align="center" rowspan="1" colspan="1">0/10</td><td align="center" rowspan="1" colspan="1">0/10</td></tr><tr><td align="left" rowspan="1" colspan="1">Clinical signs observed</td><td align="center" rowspan="1" colspan="1">0–14</td><td align="center" rowspan="1" colspan="1">Coughing and weight loss starting on day 5; one pig died on day 6; slight abdominal breathing on day 6; trial terminated on day 7</td><td align="center" rowspan="1" colspan="1">Weight loss starting on day 6; coughing on day 7; elevated rectal temp starting on day 9; trial terminated on day 12</td><td align="center" rowspan="1" colspan="1">None</td><td align="center" rowspan="1" colspan="1">None</td><td align="center" rowspan="1" colspan="1">None</td></tr></tbody></table><table-wrap-foot><fn id="tbed3560292-note-0004"><p>
+<italic toggle="yes">Note</italic>: “—” represents no data; trial was terminated before this time point.</p></fn><fn id="tbed3560292-note-0005"><p>
+<sup>a</sup>Mean ± SD daily gain per pig during the monitoring period. Control: ADG did not change significantly between days 0–7 and 8–14 (<italic toggle="yes">p</italic> &gt; 0.05); Treatment: ADG increased significantly from days 0–7 to 8–14 (<italic toggle="yes">p</italic> &lt; 0.05).</p></fn><fn id="tbed3560292-note-0006"><p>
+<sup>b</sup>Mean ± SD rectal temperature during the monitoring period. Control: rectal temperature increased significantly over time (<italic toggle="yes">p</italic> &lt; 0.05); Treatment: rectal temperature did not change significantly over time (<italic toggle="yes">p</italic> &gt; 0.05).</p></fn><fn id="tbed3560292-note-0007"><p>
+<sup>c</sup>Number of pigs positive for IAV based on blood and nasal samples collected. Values are presented as positive pigs/total pigs tested. For example, 7/9 indicates seven of nine pigs tested positive for IAV while 0/10 indicates none of the 10 pigs tested positive.</p></fn></table-wrap-foot></table-wrap><fig position="float" fig-type="Figure" id="fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Individual rectal temperatures of pigs in the Control and Treatment trials. Each point represents an individual pig.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="TBED-2026-3560292-g005.webp"/></fig><p>In the Control trials, clinical disease consistent with IAV infection developed following exposure, albeit with varying onset and severity. Control 1 pigs exhibited an early onset of clinical signs, including coughing, weight loss, and respiratory distress beginning on Day 5. On Day 6, one pig was found dead during the regular morning checks. On the same day, two more pigs developed symptoms such as abdominal breathing, weight loss, and coughing. This was reflected in reduced and highly variable ADG during Days 0–7 (0.40 ± 0.41 kg per day per pig), suggesting substantial disruption to feed intake and growth. Rectal temperature was elevated at baseline and increased further by Day 7 (40.4 ± 0.6°C), with six of nine pigs recording temperatures above 40°C. Based on the blood samples collected on Day 7, seven of nine pigs tested positive for IAV, including the two pigs which developed symptoms (i.e., abnormal breathing and weight loss) on Days 6 and 7. These findings are consistent with previous studies, which reported rapid transmission affecting up to 50% of the herd within days of introducing a single infected gilt [<xref rid="bib-0026" ref-type="bibr">26</xref>, <xref rid="bib-0027" ref-type="bibr">27</xref>]. In accordance with the protocol, the trial was terminated early (Day 7) once infection was confirmed.</p><p>In contrast, Control 2 pigs showed a slower progression of the disease. ADG during Days 0–7 (0.69 ± 0.22 kg per day per pig) was higher than that of Control 1 pigs but remained lower than that of treatment groups, suggesting a more moderate disease impact. Mild clinical signs (weight loss and coughing) appeared around Days 6–7, with elevated rectal temperature recorded on Day 7. Based on the blood samples collected on Day 6, one pig, which had an apparent weight loss, tested positive for IAV. On Day 12, one more pig with a high rectal temperature was tested positive for IAV. Based on these observations, the trial was terminated on Day 12, and all pigs were euthanized according to the study protocol. When Control trials were pooled, ADG did not change significantly between days 0–7 and 8–14 (<italic toggle="yes">p</italic>  &gt; 0.05), whereas rectal temperature increased significantly over time (<italic toggle="yes">p</italic>  &lt; 0.05).</p><p>The variability observed between Control groups likely reflects differences in individual susceptibility or exposure dose. The earlier and more severe response in Control 1 pigs could be attributed to the higher viral load in the air detected in the animal compartment during the exposure period (i.e., 305–327 viral copies/mL for Control 1 vs. 8–21 viral copies/mL for Control 2). This pattern is consistent with experimental studies reporting that higher IAV exposure doses are associated with increased disease severity [<xref rid="bib-0002" ref-type="bibr">2</xref>, <xref rid="bib-0028" ref-type="bibr">28</xref>]. However, unlike these controlled inoculation trials, airborne viral concentration in our study arose from natural shedding by infected animals rather than a standardized dose and was not actively controlled or held constant between trials. This means that the observed severity differences may also reflect other uncontrolled factors such as individual pig susceptibility or timing of exposure relative to peak shedding. Nonetheless, the consistent relationship between airborne viral load and clinical outcome across our two Control trials suggests that the level of aerosol exposure may play an important role in disease severity under field conditions.</p><p>It is also important to note that the exposure route used in this study is novel within the context of swine transport biosecurity research. While indirect and airborne exposure dynamics have been well‐documented in general swine IAV transmission research, this study is unique because it evaluates these exposure dynamics and the performance of active air filtration as a mitigation strategy within a simulated transport setting. In this study, pigs were indirectly exposed to contaminated air from the exhaust of the infected barn over a 14‐h period, whereas many earlier studies used pigs directly inoculated with swine IAV. Hemmink et al. [<xref rid="bib-0029" ref-type="bibr">29</xref>] reported distinct immune responses and viral shedding patterns from pigs infected with IAV via high‐dose intranasal and low‐dose aerosol compared with contact infection. High‐dose intranasal infection resulted in rapid and elevated viral shedding, while contact‐based infection induced adaptive immune response, resulting in slower and delayed viral shedding similar to aerosol exposure at a low dose. These findings help explain the variability observed between Control 1 and 2. At lower exposure doses, infection may still occur, but timing and levels of viral shedding can vary considerably among individual pigs.</p><p>In contrast, all Treatment groups maintained normal growth performance and physiological parameters throughout the 14‐day observation period. During Days 0–7, ADG was consistently higher in Treatment groups (0.78–0.91 kg per day per pig) compared to Control groups, with Treatment 3 pigs demonstrating the highest growth rate. This trend continued through Days 8–14 where Treatment groups exhibited significant improvement in ADG (0.92–1.31 kg per day per pig; <italic toggle="yes">p</italic>  &lt; 0.05) and exceeded the Control groups. Rectal temperatures did not change significantly over time (39.5–39.9°C; <italic toggle="yes">p</italic>  &gt; 0.05). Furthermore, no clinical signs consistent with IAV infection were observed, and all animals remained negative for IAV by both blood and nasal diagnostics (0/10 at all sampling points). These findings indicate that the installation of the air filtration system in the trailer effectively prevented infection and growth performance losses. Studies on the effect of an air filtration system in barns have also demonstrated a significant reduction in viral outbreaks, particularly PRRSV. According to a study by Reicks [<xref rid="bib-0010" ref-type="bibr">10</xref>], the average annual PRRSV outbreak rate across 93 participating barns was 52.5% over 5 years prior to implementation of the air filtration system. After installation of the filtration system in the same barns, the outbreak rate decreased significantly to 11.35% per year, translating to an increase in the average number of years between PRRSV outbreaks from 1.9 to 8.9 years. In a separate analysis, there was a significant reduction in the odds of PRRS outbreaks (OR = 0.099, <italic toggle="yes">p</italic> = 0.003), reinforcing that the application of an air filtration system reduces the likelihood of viral outbreaks [<xref rid="bib-0030" ref-type="bibr">30</xref>].</p><p>A notable observation was the absence of IAV RNA detection in nasal swabs across all groups, including infected Controls, despite viral RNA being detected in blood samples via RT‐PCR. A similar pattern of discordance between serum and nasal sample results was reported by Hancox et al. [<xref rid="bib-0031" ref-type="bibr">31</xref>] in PRRSV‐1 vaccinated pigs, where 154 of 173 samples were positive in serum but negative in nasal swabs, and only 19 samples tested negative for serum but positive in nasal swabs. While PRRSV and IAV differ substantially in pathogenesis, the Hancox et al. [<xref rid="bib-0031" ref-type="bibr">31</xref>] findings show that nasal swab PCR may not always be the most sensitive sample type for detecting infection. In our study, it is possible that IAV shedding in the nasal cavity was transient, below the RT‐PCR detection threshold, or not captured at the selected sampling time points. This has important implications for surveillance strategies as reliance solely on nasal swabs may underestimate infection prevalence under certain conditions.</p><p>Overall, the results demonstrate that the absence of a filtration system in the transport trailer resulted in the exposure of pigs to IAV, causing subsequent infection, reduced growth performance, and manifestation of clinical disease. The severity of infection tends to vary depending on individual pig susceptibility and/or the magnitude of viral exposure. On the other hand, the installation of an air filtration system effectively mitigated exposure to airborne pathogens, such as IAV. This was demonstrated by the complete absence of detectable infection, lack of clinical signs, stable thermoregulation, and undiminished growth performance. These results provide strong evidence that the installation and proper operation of an air filtration system during transport were effective not only in preventing infection but also in preserving animal health and performance following exposure.</p><p>Aside from demonstrating the protective effect of air filtration against potential airborne pathogens, this study also offers valuable insights into the impact of aerosol transmission of IAV particularly in the context of animal transportation, as established research studies focused mostly on barn environments. Additionally, this study provides some useful observations on airborne viral concentrations during indirect exposure and how these levels may relate to the risk of infection. However, because the airborne viral concentrations in this study were measured postexposure rather than experimentally controlled, our findings should be interpreted as an observed association rather than a defined infectious dose threshold. In general, higher airborne viral concentrations appeared to correspond with a greater infection prevalence. At a viral concentration of 327 viral copies/mL, nearly all pigs tested positive within 1 week. At the lowest detected concentration of 21 viral copies/mL, 20% of the herd tested positive for IAV within 2 weeks of postexposure, while other pigs developed clinical signs such as coughing and elevated rectal temperatures. These observations suggest that airborne viral concentration may play a role in IAV infection risk during transport, though controlled dose–response studies are still needed to establish defined exposure thresholds.</p><p>IAV infection also had a noticeable effect on the growth performance. Pigs exposed to air containing viral loads ranging from 21 to 327 viral copies/mL exhibited up to 58% reduced weight gain compared to unexposed pigs (8 kg gain over 2 weeks in Control vs. 14 kg in Treatment). These results highlight both the threat posed by airborne IAV transmission and the importance of effective biosecurity measures, particularly during transportation.</p><p>This study has some diagnostic limitations related to pathogen and disease confirmation. First, coinfection with other common swine respiratory pathogens, such as PRRSV, could not be confirmed because swab and air samples were not retained beyond the IAV‐specific testing. Coinfections may have contributed to the clinical severity observed in this study, particularly the more rapid and severe disease progression observed in Control 1. Second, the association between IAV infection and the observed clinical outcomes was based on clinical signs, including coughing, respiratory distress, and elevated rectal temperature, together with PCR‐confirmed IAV infection. Necropsy was not performed on the pig that died in Control 1, and histopathology or immunostaining was not conducted on any of the euthanized or deceased pigs. Thus, IAV‐associated lesions and the specific contribution of IAV to the observed clinical outcomes and mortality could not be confirmed histologically. Overall, these limitations mean that the disease outcomes reported in this study should be interpreted as clinically and virologically consistent with IAV infection rather than histologically confirmed. Future studies should consider retaining samples for broader pathogen testing and incorporating necropsy, histopathology, and immunohistochemistry to better characterize coinfections and confirm IAV‐associated infection.</p></sec><sec id="sec-0013"><title>3.3. Environmental Conditions Within the Trailer</title><sec id="sec-0014"><title>3.3.1. Exposure Period</title><p>Figure <xref rid="fig-0003" ref-type="fig">3</xref> presents the average temperature at different locations within the trailer during the 14‐h exposure period. Overall, temperature distribution patterns were similar between Control and Treatment groups. The recorded average inlet temperatures (12.4°C for Control and 13.7°C for Treatment) were significantly lower compared to temperatures within the animal compartment (<italic toggle="yes">p</italic> &lt; 0.05). The highest temperatures were observed near the fans and in the middle section of the compartment, averaging 19.45°C for Control and 20.6°C for Treatment. Temperature gradually decreased toward the rear section of the trailer, reaching averages of 15.1°C and 17.74°C for Control and Treatment groups, respectively. This spatial variation in temperature can be attributed to the configuration of the ventilation and heating system, with heating elements located in the front compartment and exhaust outlets in the rear section of the animal compartment. In addition, the strategic location of 10 pigs near the fan area in the front animal compartment likely contributed to localized heat generation.</p><fig position="float" fig-type="Figure" id="fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>Average air temperature at different monitoring locations in the trailer during the 14‐h exposure period for Control (<italic toggle="yes">n</italic> = 2) and Treatment (<italic toggle="yes">n</italic> = 3) groups. Means with the same letters within the same graph are not significantly different (<italic toggle="yes">p</italic>  &gt; 0.05).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="TBED-2026-3560292-g004.webp"/></fig><p>This observation is further supported by the recorded thermal comfort classification, as shown in Figure <xref rid="fig-0004" ref-type="fig">4</xref>. It indicated that pigs were maintained within the thermoneutral zone (18–25°C) for almost 90% of the time during the 14‐h exposure period. Temperatures in the cool but acceptable range (10–18°C) were observed 50%–60% of the time across both Control and Treatment trials. Although slightly lower temperatures were observed in the Control trials compared to the Treatment trials, particularly in the rear section, these differences were minimal and were unlikely to have significant impact on animal response, given that the pigs were consistently placed in the front animal compartment.</p><fig position="float" fig-type="Figure" id="fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>Thermal comfort classification during the 14‐h exposure period at different monitoring locations in the trailer for Control (<italic toggle="yes">n</italic> = 2) and Treatment (<italic toggle="yes">n</italic> = 3) groups.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="TBED-2026-3560292-g003.webp"/></fig></sec><sec id="sec-0015"><title>3.3.2. Observation Period</title><p>The environmental conditions inside the animal compartment were continuously monitored and maintained throughout the 14‐day observation period. Figure <xref rid="fig-0005" ref-type="fig">5</xref> shows the average temperature recorded at different locations in the animal compartment, while Figure <xref rid="fig-0006" ref-type="fig">6</xref> presents the thermal comfort classification in the trailer during the observation period. A similar trend was observed in the temperature distribution during the exposure period. The average inlet temperatures during the Control (−4.3°C) and Treatment trials (−1.5°C) were significantly lower compared to temperatures within the animal compartment (<italic toggle="yes">p</italic>  &lt; 0.05). Despite these low inlet temperatures, the temperatures in the front animal compartment occupied by the pigs were above 14°C, with average values of 14.4°C and 16.1°C for the Control and Treatment trials, respectively. Although temperatures inside the animal compartment were slightly higher during the Treatment trials compared to Controls, they remained within acceptable limits. As shown in Figure <xref rid="fig-0005" ref-type="fig">5</xref>, temperatures fell within the cool and acceptable range (10–18°C) and the thermoneutral range (18–25°C) for approximately 85% of the observation period in both groups, particularly in the front part of the animal compartment in which the pigs were located.</p><fig position="float" fig-type="Figure" id="fig-0005" orientation="portrait"><label>Figure 5</label><caption><p>Average air temperature during the postexposure observation period at different monitoring locations in the trailer for Control (<italic toggle="yes">n</italic> = 2) and Treatment (<italic toggle="yes">n</italic> = 3) groups. Means with the same letters within the same graph are not significantly different (<italic toggle="yes">p</italic>  &gt; 0.05).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="TBED-2026-3560292-g002.webp"/></fig><fig position="float" fig-type="Figure" id="fig-0006" orientation="portrait"><label>Figure 6</label><caption><p>Thermal comfort classification during the postexposure observation period at different monitoring locations in the trailer for Control (<italic toggle="yes">n</italic> = 2) and Treatment (<italic toggle="yes">n</italic> = 3) groups.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="TBED-2026-3560292-g001.webp"/></fig><p>The environmental temperature typically observed inside a barn was successfully replicated and maintained throughout the exposure and observation periods. A thermoneutral temperature range of 19.4–20.3°C was achieved for both the Control and Treatment groups about 90% of the time. A similar trend was observed during the observation period. Despite ambient outdoor temperatures dropping below 0°C, the temperature within the animal compartment was maintained between 14.4°C (Control) and 16.1°C (Treatment) for 85% of the observation period. These values fall within the recommended thermal comfort zone of 10–24°C established by the National Farm Animal Care Council in Canada [<xref rid="bib-0032" ref-type="bibr">32</xref>]. Maintaining this temperature range was challenging given the fluctuating weather conditions throughout the day, ranging from moderate to severe.</p><p>Previous studies have shown that meteorological factors like temperature and relative humidity affect the prevalence and persistence of IAV, with peak infection rates occurring under cold and dry conditions [<xref rid="bib-0023" ref-type="bibr">23</xref>]. Transporting pigs without regard for weather conditions, especially when using conventional trailers, may render animals more prone to airborne infection. Cheung et al. [<xref rid="bib-0019" ref-type="bibr">19</xref>] reported that pigs were more susceptible to IAV infection during transportation due to viral cross‐infection. Therefore, maintaining the temperature and humidity inside the trailer while in transport and implementing enhanced biosecurity measure such as an air filtration system can significantly reduce the risk of IAV transmission during transport.</p></sec></sec></sec><sec id="sec-0016"><title>4. Conclusion</title><p>This study demonstrated that a mechanically ventilated prototype trailer fitted with an air filtration system can effectively prevent the transmission of airborne swine diseases such as IAV during pig transport. In Control trials without the operation of the filtration system, pigs exposed to IAV‐positive air (21–327 viral copies/mL) developed clinical symptoms within 5 days postexposure and exhibited reduced growth performance. In contrast, pigs transported in the trailer equipped with an air filtration system remained clinically healthy throughout the 14‐day observation period, despite exposure to exhaust air containing a high viral load of 1220 viral copies/mL. These findings highlight the effectiveness of a mechanically ventilated prototype trailer fitted with an air filtration system in mitigating the airborne disease transmission risk and emphasize the importance of enhanced biosecurity measures during animal transport.</p></sec><sec id="sec-0018"><title>Funding</title><p>Financial support to this project was provided by the Agriculture Development Fund (Grant ADF#20180345) through the Saskatchewan Ministry of Agriculture and the Canadian Agri‐Safety Applied Research Program (Grant CASPP‐001) funded by Agriculture and Agri‐Food Canada.</p></sec><sec sec-type="COI-statement" id="sec-0019"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec id="sec-0022"><title>Supporting Information</title><p>Additional supporting information can be found online in the Supporting Information section.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="link-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting Information</bold> Table S1: Cycle threshold (Ct) values obtained by real‐time RT‐PCR for air filter cassette samples collected from upstream and downstream locations during the disease‐challenge tests.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="TBED-2026-3560292-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="sec-0017"><title>Acknowledgments</title><p>Financial support to this project was provided by the Agriculture Development Fund through the Saskatchewan Ministry of Agriculture and the Canadian Agri‐Safety Applied Research Program funded by Agriculture and Agri‐Food Canada. The support provided by the farm owners, management, and production staff and technicians in the participating barns is greatly appreciated. The authors would also like to acknowledge the strategic program funding provided by Sask Pork, Alberta Pork, Ontario Pork, the Manitoba Pork Council, and the Saskatchewan Agriculture Development Fund.</p></ack><sec sec-type="data-availability" id="sec-0021"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list><ref id="bib-0001"><label>1</label><mixed-citation publication-type="journal" id="cit-0001">
+<string-name name-style="western">
+<surname>Oba</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wieland</surname>
+<given-names>B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Mwiine</surname>
+<given-names>F. N.</given-names>
+</string-name>, et al.<article-title>Status and Gaps of Research on Respiratory Disease Pathogens of Swine in Africa</article-title>, <source>Porcine Health Management</source>. (<year>2020</year>) <volume>6</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s40813-020-0144-7</pub-id>, <elocation-id>5</elocation-id>.<pub-id pub-id-type="pmcid">PMC7066813</pub-id><pub-id pub-id-type="pmid">32257367</pub-id></mixed-citation></ref><ref id="bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cit-0002">
+<string-name name-style="western">
+<surname>Alonso</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Raynor</surname>
+<given-names>P. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Davies</surname>
+<given-names>P. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Torremorell</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Tripp</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Concentration, Size Distribution, and Infectivity of Airborne Particles Carrying Swine Viruses</article-title>, <source>PLoS ONE</source>. (<year>2015</year>) <volume>10</volume>, no. 8, <pub-id pub-id-type="doi">10.1371/journal.pone.0135675</pub-id>, <elocation-id>e0135675</elocation-id>.<pub-id pub-id-type="pmcid">PMC4545937</pub-id><pub-id pub-id-type="pmid">26287616</pub-id></mixed-citation></ref><ref id="bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cit-0003">
+<string-name name-style="western">
+<surname>Alonso</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Murtaugh</surname>
+<given-names>M. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dee</surname>
+<given-names>S. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Davies</surname>
+<given-names>P. R.</given-names>
+</string-name>, <article-title>Epidemiological Study of Air Filtration Systems for Preventing PRRSV Infection in Large Sow Herds</article-title>, <source>Preventive Veterinary Medicine</source>. (<year>2013</year>) <volume>112</volume>, no. 1-2, <fpage>109</fpage>–<lpage>117</lpage>, <pub-id pub-id-type="doi">10.1016/j.prevetmed.2013.06.001</pub-id>.<pub-id pub-id-type="pmid">23870693</pub-id></mixed-citation></ref><ref id="bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cit-0004">
+<string-name name-style="western">
+<surname>Corzo</surname>
+<given-names>C. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Culhane</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dee</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Morrison</surname>
+<given-names>R. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Torremorell</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kimman</surname>
+<given-names>T.</given-names>
+</string-name>, <article-title>Airborne Detection and Quantification of Swine Influenza A Virus in Air Samples Collected Inside, Outside and Downwind From Swine Barns</article-title>, <source>PLoS ONE</source>. (<year>2013</year>) <volume>8</volume>, no. 8, <pub-id pub-id-type="doi">10.1371/journal.pone.0071444</pub-id>, <elocation-id>e71444</elocation-id>.<pub-id pub-id-type="pmcid">PMC3738518</pub-id><pub-id pub-id-type="pmid">23951164</pub-id></mixed-citation></ref><ref id="bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cit-0005">
+<string-name name-style="western">
+<surname>Hu</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tian</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lai</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ji</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>X.</given-names>
+</string-name>, <article-title>Airborne Transmission of Common Swine Viruses</article-title>, <source>Porcine Health Management</source>. (<year>2023</year>) <volume>9</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s40813-023-00346-6</pub-id>, <elocation-id>50</elocation-id>.<pub-id pub-id-type="pmcid">PMC10619269</pub-id><pub-id pub-id-type="pmid">37908005</pub-id></mixed-citation></ref><ref id="bib-0006"><label>6</label><mixed-citation publication-type="book" id="cit-0006">
+<string-name name-style="western">
+<surname>Haden</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Painter</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fangman</surname>
+<given-names>T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Holtkamp</surname>
+<given-names>D.</given-names>
+</string-name>, <article-title>Assessing Production Parameters and Economic Impact of Swine Influenza, PRRS and Mycoplasma hyopneumoniae on Finishing Pigs in a Large Production System</article-title>, <italic toggle="yes">AASV Annual Meeting</italic>, 2012, Denver, Colorado, USA, <publisher-name>American Association of Swine Veterinarians</publisher-name>, <fpage>75</fpage>–<lpage>76</lpage>.</mixed-citation></ref><ref id="bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cit-0007">
+<string-name name-style="western">
+<surname>Calderón Díaz</surname>
+<given-names>J. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fitzgerald</surname>
+<given-names>R. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Shalloo</surname>
+<given-names>L.</given-names>
+</string-name>, et al.<article-title>Financial Analysis of Herd Status and Vaccination Practices for Porcine Reproductive and Respiratory Syndrome Virus, Swine Influenza Virus, and Mycoplasma Hyopneumoniae in Farrow-to-Finish Pig Farms Using a Bio-Economic Simulation Model</article-title>, <source>Frontiers in Veterinary Science</source>. (<year>2020</year>) <volume>7</volume>, <pub-id pub-id-type="doi">10.3389/fvets.2020.556674</pub-id>, <elocation-id>556674</elocation-id>.<pub-id pub-id-type="pmcid">PMC7680737</pub-id><pub-id pub-id-type="pmid">33240946</pub-id></mixed-citation></ref><ref id="bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cit-0008">
+<string-name name-style="western">
+<surname>Alarcón</surname>
+<given-names>L. V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Allepuz</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Mateu</surname>
+<given-names>E.</given-names>
+</string-name>, <article-title>Biosecurity in Pig Farms: A Review</article-title>, <source>Porcine Health Management</source>. (<year>2021</year>) <volume>7</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s40813-020-00181-z</pub-id>, <elocation-id>5</elocation-id>.<pub-id pub-id-type="pmcid">PMC7780598</pub-id><pub-id pub-id-type="pmid">33397483</pub-id></mixed-citation></ref><ref id="bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cit-0009">
+<string-name name-style="western">
+<surname>Otake</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yoshida</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Dee</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>A Review of Swine Breeding Herd Biosecurity in the United States to Prevent Virus Entry Using Porcine Reproductive and Respiratory Syndrome Virus as a Model Pathogen</article-title>, <source>Animals</source>. (<year>2024</year>) <volume>14</volume>, no. 18, <pub-id pub-id-type="doi">10.3390/ani14182694</pub-id>, <elocation-id>2694</elocation-id>.<pub-id pub-id-type="pmcid">PMC11440104</pub-id><pub-id pub-id-type="pmid">39335283</pub-id></mixed-citation></ref><ref id="bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cit-0010">
+<string-name name-style="western">
+<surname>Reicks</surname>
+<given-names>D. L.</given-names>
+</string-name>, <article-title>Effective Biosecurity to Protect North American Studs and Clients From Emerging Infectious Disease</article-title>, <source>Theriogenology</source>. (<year>2019</year>) <volume>137</volume>, <fpage>82</fpage>–<lpage>87</lpage>, <pub-id pub-id-type="doi">10.1016/j.theriogenology.2019.05.041</pub-id>.<pub-id pub-id-type="pmcid">PMC7103121</pub-id><pub-id pub-id-type="pmid">31285050</pub-id></mixed-citation></ref><ref id="bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cit-0011">
+<string-name name-style="western">
+<surname>Naide</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ikeguchi</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Miyazaki</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Katsuda</surname>
+<given-names>K.</given-names>
+</string-name>, <article-title>Effect of Spraying Functional Water on Aerosolized <italic toggle="yes">Escherichia coli</italic> and Two Physicochemically Distinct Swine Viruses</article-title>, <source>Transactions of the ASABE</source>. (<year>2018</year>) <volume>61</volume>, no. 6, <fpage>1925</fpage>–<lpage>1931</lpage>, <pub-id pub-id-type="doi">10.13031/trans.12671</pub-id>.</mixed-citation></ref><ref id="bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cit-0012">
+<string-name name-style="western">
+<surname>Bolo</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Predicala</surname>
+<given-names>B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Barraza-Garcia</surname>
+<given-names>F.</given-names>
+</string-name>, et al.<article-title>Pilot-Scale Electro-Nanospray System for Decontamination of Pig Barns</article-title>, <source>Environmental Technology and Innovation</source>. (<year>2025</year>) <volume>40</volume>, <pub-id pub-id-type="doi">10.1016/j.eti.2025.104490</pub-id>, <elocation-id>104490</elocation-id>.</mixed-citation></ref><ref id="bib-0013"><label>13</label><mixed-citation publication-type="book" id="cit-0013">
+<string-name name-style="western">
+<surname>Domingo</surname>
+<given-names>C. Y. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pilare</surname>
+<given-names>R. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Barangan</surname>
+<given-names>T. G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Cruz</surname>
+<given-names>L. C.</given-names>
+</string-name>, <article-title>ASF Nanogold Biosensor Test Kit: An Alternative Decentralized ASF Detection Assay</article-title>, <italic toggle="yes">GARA ASF Gap Analysis Workshop in Asia Proceedings</italic>, 2026, Manila Philippines, <publisher-name>Global African Swine Fever Research Alliance</publisher-name>, accessed 5 March.</mixed-citation></ref><ref id="bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cit-0014">
+<string-name name-style="western">
+<surname>Storms</surname>
+<given-names>S. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shisler</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>T. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zuckermann</surname>
+<given-names>F. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lowe</surname>
+<given-names>J. F.</given-names>
+</string-name>, <article-title>RT-LAMP as Diagnostic Tool for Influenza—A Virus Detection in Swine</article-title>, <source>Veterinary Sciences</source>. (<year>2023</year>) <volume>10</volume>, no. 3, <pub-id pub-id-type="doi">10.3390/vetsci10030220</pub-id>, <elocation-id>220</elocation-id>.<pub-id pub-id-type="pmcid">PMC10051247</pub-id><pub-id pub-id-type="pmid">36977259</pub-id></mixed-citation></ref><ref id="bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cit-0015">
+<string-name name-style="western">
+<surname>Martinez</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Corzo</surname>
+<given-names>C. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Machado</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ekiri</surname>
+<given-names>A. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Deza-Cruz</surname>
+<given-names>I.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Prada</surname>
+<given-names>J. M.</given-names>
+</string-name>, <article-title>Truck Cleaning and Disinfection, and the Risk of PRRSV Dissemination in Multi-Site Pig Production Systems in the United States: A Network-Epidemiological Model Approach</article-title>, <source>Preventive Veterinary Medicine</source>. (<year>2025</year>) <volume>240</volume>, <pub-id pub-id-type="doi">10.1016/j.prevetmed.2025.106539</pub-id>, <elocation-id>106539</elocation-id>.<pub-id pub-id-type="pmid">40279929</pub-id></mixed-citation></ref><ref id="bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cit-0016">
+<string-name name-style="western">
+<surname>Dee</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pitkin</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Deen</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Evaluation of Alternative Strategies to MERV 16-Based Air Filtration Systems for Reduction of the Risk of Airborne Spread of Porcine Reproductive and Respiratory Syndrome Virus</article-title>, <source>Veterinary Microbiology</source>. (<year>2009</year>) <volume>138</volume>, no. 1-2, <fpage>106</fpage>–<lpage>113</lpage>, <pub-id pub-id-type="doi">10.1016/j.vetmic.2009.03.019</pub-id>.<pub-id pub-id-type="pmid">19345522</pub-id></mixed-citation></ref><ref id="bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cit-0017">
+<string-name name-style="western">
+<surname>Desrosiers</surname>
+<given-names>R.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Cousin</surname>
+<given-names>V.</given-names>
+</string-name>, <article-title>Air Filtration to Prevent Porcine Reproductive and Respiratory Syndrome Virus Infection</article-title>, <source>Journal of Swine Health and Production</source>. (<year>2023</year>) <volume>31</volume>, no. 2, <fpage>77</fpage>–<lpage>81</lpage>, <pub-id pub-id-type="doi">10.54846/jshap/1303</pub-id>.</mixed-citation></ref><ref id="bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cit-0018">
+<string-name name-style="western">
+<surname>Dee</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cano</surname>
+<given-names>J. P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Spronk</surname>
+<given-names>G.</given-names>
+</string-name>, et al.<article-title>Evaluation of the Long-Term Effect of Air Filtration on the Occurrence of New PRRSV Infections in Large Breeding Herds in Swine-Dense Regions</article-title>, <source>Viruses</source>. (<year>2012</year>) <volume>4</volume>, no. 5, <fpage>654</fpage>–<lpage>662</lpage>, <pub-id pub-id-type="doi">10.3390/v4050654</pub-id>.<pub-id pub-id-type="pmcid">PMC3386623</pub-id><pub-id pub-id-type="pmid">22754642</pub-id></mixed-citation></ref><ref id="bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cit-0019">
+<string-name name-style="western">
+<surname>Cheung</surname>
+<given-names>J. T. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lau</surname>
+<given-names>E. H. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jin</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Guan</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Peiris</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Influenza A Virus Transmission in Swine Farms and During Transport in the Swine Supply Chain</article-title>, <source>Transboundary and Emerging Diseases</source>. (<year>2022</year>) <volume>69</volume>, no. 5, <fpage>e3101</fpage>–<lpage>e3110</lpage>, <pub-id pub-id-type="doi">10.1111/tbed.14667</pub-id>.<pub-id pub-id-type="pmcid">PMC9529857</pub-id><pub-id pub-id-type="pmid">35881331</pub-id></mixed-citation></ref><ref id="bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cit-0020">
+<string-name name-style="western">
+<surname>Alvarado</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Baguindoc</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bolo</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kirychuk</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Predicala</surname>
+<given-names>B.</given-names>
+</string-name>, <article-title>Performance Evaluation of Fan-Ventilated Swine Trailer With Air Filtration for Maintaining Satisfactory Transport Conditions</article-title>, <source>Animals</source>. (<year>2026</year>) <volume>16</volume>, no. 1, <pub-id pub-id-type="doi">10.3390/ani16010083</pub-id>, <elocation-id>83</elocation-id>.<pub-id pub-id-type="pmcid">PMC12785050</pub-id><pub-id pub-id-type="pmid">41514771</pub-id></mixed-citation></ref><ref id="bib-0021"><label>21</label><mixed-citation publication-type="miscellaneous" id="cit-0021">
+<string-name name-style="western">
+<surname>Canadian Pork Council</surname>
+</string-name>, <article-title>Pig Transport Stocking Density</article-title>, <year>2022</year>, (Accessed 22 November 2025) <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.cpc-ccp.com/file.aspx?id=a8a17b90-5c8e-4e84-99d3-431868b306e8" ext-link-type="uri">https://www.cpc-ccp.com/file.aspx?id=a8a17b90-5c8e-4e84-99d3-431868b306e8</ext-link>.</mixed-citation></ref><ref id="bib-0022"><label>22</label><mixed-citation publication-type="book" id="cit-0022">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>J.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Harmon</surname>
+<given-names>K.</given-names>
+</string-name>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Spackman</surname>
+<given-names>E.</given-names>
+</string-name>
+</person-group>, <part-title>RNA Extraction from Swine Samples and Detection of Influenza A Virus in Swine by Real-Time RT-PCR</part-title>, <source>Animal Influenza Virus</source>, <year>2014</year>, <volume>1161</volume>, <publisher-name>Humana Press</publisher-name>, <fpage>277</fpage>–<lpage>293</lpage>, <pub-id pub-id-type="doi">10.1007/978-1-4939-0758-8_23</pub-id>.<pub-id pub-id-type="pmid">24899437</pub-id></mixed-citation></ref><ref id="bib-0023"><label>23</label><mixed-citation publication-type="journal" id="cit-0023">
+<string-name name-style="western">
+<surname>Chamba Pardo</surname>
+<given-names>F. O.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Alba-Casals</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nerem</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Morrison</surname>
+<given-names>R. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Puig</surname>
+<given-names>P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Torremorell</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Influenza Herd-Level Prevalence and Seasonality in Breed-to-Wean Pig Farms in the Midwestern United States</article-title>, <source>Frontiers in Veterinary Science</source>. (<year>2017</year>) <volume>4</volume>, <pub-id pub-id-type="doi">10.3389/fvets.2017.00167</pub-id>, <elocation-id>167</elocation-id>.<pub-id pub-id-type="pmcid">PMC5641542</pub-id><pub-id pub-id-type="pmid">29075636</pub-id></mixed-citation></ref><ref id="bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cit-0024">
+<string-name name-style="western">
+<surname>Brito</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dee</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wayne</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Alvarez</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Perez</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Genetic Diversity of PRRS Virus Collected From Air Samples in Four Different Regions of Concentrated Swine Production during a High Incidence Season</article-title>, <source>Viruses</source>. (<year>2014</year>) <volume>6</volume>, no. 11, <fpage>4424</fpage>–<lpage>4436</lpage>, <pub-id pub-id-type="doi">10.3390/v6114424</pub-id>.<pub-id pub-id-type="pmcid">PMC4246231</pub-id><pub-id pub-id-type="pmid">25405592</pub-id></mixed-citation></ref><ref id="bib-0025"><label>25</label><mixed-citation publication-type="journal" id="cit-0025">
+<string-name name-style="western">
+<surname>Havas</surname>
+<given-names>K. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Brands</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cochrane</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Spronk</surname>
+<given-names>G. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nerem</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Dee</surname>
+<given-names>S. A.</given-names>
+</string-name>, <article-title>An Assessment of Enhanced Biosecurity Interventions and Their Impact on Porcine Reproductive and Respiratory Syndrome Virus Outbreaks Within a Managed Group of Farrow-to-Wean Farms, 2020-2021</article-title>, <source>Frontiers in Veterinary Science</source>. (<year>2023</year>) <volume>9</volume>, <pub-id pub-id-type="doi">10.3389/fvets.2022.952383</pub-id>, <elocation-id>952383</elocation-id>.<pub-id pub-id-type="pmcid">PMC9879578</pub-id><pub-id pub-id-type="pmid">36713879</pub-id></mixed-citation></ref><ref id="bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cit-0026">
+<string-name name-style="western">
+<surname>Etbaigha</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Willms</surname>
+<given-names>A. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Poljak</surname>
+<given-names>Z.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Torremorell</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>An SEIR Model of Influenza A Virus Infection and Reinfection Within a Farrow-to-Finish Swine Farm</article-title>, <source>PLoS ONE</source>. (<year>2018</year>) <volume>13</volume>, no. 9, <pub-id pub-id-type="doi">10.1371/journal.pone.0202493</pub-id>, <elocation-id>e0202493</elocation-id>.<pub-id pub-id-type="pmcid">PMC6152865</pub-id><pub-id pub-id-type="pmid">30248106</pub-id></mixed-citation></ref><ref id="bib-0027"><label>27</label><mixed-citation publication-type="journal" id="cit-0027">
+<string-name name-style="western">
+<surname>Romagosa</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Allerson</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Gramer</surname>
+<given-names>M.</given-names>
+</string-name>, et al.<article-title>Vaccination of Influenza A Virus Decreases Transmission Rates in Pigs</article-title>, <source>Veterinary Research</source>. (<year>2011</year>) <volume>42</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/1297-9716-42-120</pub-id>, <elocation-id>120</elocation-id>.<pub-id pub-id-type="pmcid">PMC3258204</pub-id><pub-id pub-id-type="pmid">22185601</pub-id></mixed-citation></ref><ref id="bib-0028"><label>28</label><mixed-citation publication-type="journal" id="cit-0028">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Morán</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Olson</surname>
+<given-names>B. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hogan</surname>
+<given-names>C. J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Torremorell</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Size Distribution and Viral RNA Load of Influenza Virus-Laden Airborne Particles Emitted From Pigs Over the Course of an H1N1 Infection</article-title>, <source>Scientific Reports</source>. (<year>2025</year>) <volume>15</volume>, no. 1, <pub-id pub-id-type="doi">10.1038/s41598-025-18467-z</pub-id>, <elocation-id>33301</elocation-id>.<pub-id pub-id-type="pmcid">PMC12475501</pub-id><pub-id pub-id-type="pmid">41006812</pub-id></mixed-citation></ref><ref id="bib-0029"><label>29</label><mixed-citation publication-type="journal" id="cit-0029">
+<string-name name-style="western">
+<surname>Hemmink</surname>
+<given-names>J. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Morgan</surname>
+<given-names>S. B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Aramouni</surname>
+<given-names>M.</given-names>
+</string-name>, et al.<article-title>Distinct Immune Responses and Virus Shedding in Pigs Following Aerosol, Intra-Nasal and Contact Infection With Pandemic Swine Influenza a Virus, A(H1N1)09</article-title>, <source>Veterinary Research</source>. (<year>2016</year>) <volume>47</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s13567-016-0390-5</pub-id>, <elocation-id>103</elocation-id>.<pub-id pub-id-type="pmcid">PMC5073419</pub-id><pub-id pub-id-type="pmid">27765064</pub-id></mixed-citation></ref><ref id="bib-0030"><label>30</label><mixed-citation publication-type="journal" id="cit-0030">
+<string-name name-style="western">
+<surname>Moeller</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mount</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Geary</surname>
+<given-names>E.</given-names>
+</string-name>, et al.<article-title>Investigation of the Distance to Slaughterhouses and Weather Parameters in the Occurrence of Porcine Reproductive and Respiratory Syndrome Outbreaks in U.S. Swine Breeding Herds</article-title>, <source>Canadian Veterinary Journal</source>. (<year>2022</year>) <volume>63</volume>, no. 5, <fpage>528</fpage>–<lpage>534</lpage>.<pub-id pub-id-type="pmcid">PMC9009730</pub-id><pub-id pub-id-type="pmid">35502250</pub-id></mixed-citation></ref><ref id="bib-0031"><label>31</label><mixed-citation publication-type="journal" id="cit-0031">
+<string-name name-style="western">
+<surname>Hancox</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Balasch</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Angulo</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Scott-Baird</surname>
+<given-names>E.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Mah</surname>
+<given-names>C. K.</given-names>
+</string-name>, <article-title>Comparison of Viraemia and Nasal Shedding After PRRSV-1 Challenge Following Vaccination With Three Commercially Available PRRS Modified Live Virus Vaccines</article-title>, <source>Research in Veterinary Science</source>. (<year>2024</year>) <volume>180</volume>, <pub-id pub-id-type="doi">10.1016/j.rvsc.2024.105416</pub-id>, <elocation-id>105416</elocation-id>.<pub-id pub-id-type="pmid">39293105</pub-id></mixed-citation></ref><ref id="bib-0032"><label>32</label><mixed-citation publication-type="miscellaneous" id="cit-0032">
+<string-name name-style="western">
+<surname>National Farm Animal Care Council (NFACC)</surname>
+</string-name>, <article-title>Code of Practice for the Care and Handling of Pigs: Review of Scientific Research on Priority Issues</article-title>, <year>2014</year>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.nfacc.ca/pdfs/codes/pig_code_of_practice.pdf" ext-link-type="uri">https://www.nfacc.ca/pdfs/codes/pig_code_of_practice.pdf</ext-link>, (Accessed on 13 March 2026).</mixed-citation></ref></ref-list></back></article>

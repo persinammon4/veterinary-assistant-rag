@@ -1,0 +1,679 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vde70118" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Dermatol</journal-id><journal-id journal-id-type="iso-abbrev">Vet Dermatol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">9426187</journal-id><journal-id journal-id-type="publisher-id">VDE</journal-id><journal-title-group><journal-title>Veterinary Dermatology</journal-title></journal-title-group><issn pub-type="ppub">0959-4493</issn><issn pub-type="epub">1365-3164</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13751055</article-id><article-id pub-id-type="pmcid-ver">PMC13751055.1</article-id><article-id pub-id-type="pmcaid">13751055</article-id><article-id pub-id-type="pmcaiid">13751055</article-id><article-id pub-id-type="pmid">42692466</article-id><article-id pub-id-type="doi">10.1111/vde.70118</article-id><article-id pub-id-type="publisher-id">VDE70118</article-id><article-id pub-id-type="other">8730629</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Hypersensitivity disorders</subject><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></subj-group></article-categories><title-group><article-title>Systemic Inflammation in Dogs With Atopic Dermatitis Compared to Healthy Dogs and Dogs With Pemphigus Foliaceus: A Study Using a Limited Cytokine Panel</article-title></title-group><contrib-group><contrib id="vde70118-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Herrmann</surname><given-names initials="I">Ina</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-2772-9144</contrib-id><xref rid="vde70118-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>iherrma@ncsu.edu</email></address></contrib><contrib id="vde70118-cr-0002" contrib-type="author"><name name-style="western"><surname>Mamo</surname><given-names initials="LB">Lisa B.</given-names></name><xref rid="vde70118-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vde70118-cr-0003" contrib-type="author"><name name-style="western"><surname>Bizikova</surname><given-names initials="P">Petra</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8629-0528</contrib-id><xref rid="vde70118-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="vde70118-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Clinical Sciences, College of Veterinary Medicine</named-content>
+<institution>North Carolina State University</institution>
+<city>Raleigh</city>
+<named-content content-type="country-part">North Carolina</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Ina Herrmann (<email>iherrma@ncsu.edu</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>03</day><month>9</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>12</month><year>2026</year></pub-date><volume>37</volume><issue seq="110">6</issue><issue-id pub-id-type="pmc-issue-id">525095</issue-id><issue-id pub-id-type="doi">10.1111/vde.v37.6</issue-id><fpage>998</fpage><lpage>1004</lpage><history><date date-type="rev-recd"><day>15</day><month>7</month><year>2026</year></date><date date-type="received"><day>01</day><month>4</month><year>2026</year></date><date date-type="accepted"><day>20</day><month>7</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>10</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>11</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-28 11:33:33.137"><day>28</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Dermatology</italic> published by John Wiley &amp; Sons Ltd on behalf of ESVD and ACVD.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbynclicense">https://creativecommons.org/licenses/by-nc/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc/4.0/">http://creativecommons.org/licenses/by-nc/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited and is not used for commercial purposes.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VDE-37-998.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VDE-37-998.pdf"/><abstract><title>ABSTRACT</title><sec id="vde70118-sec-0001"><title>Background</title><p>Atopic dermatitis (AD) is a common chronic, pruritic and inflammatory skin disease in both humans and dogs. In people, AD is increasingly recognised as a systemic inflammatory disease in which immune dysregulation drives chronic inflammation extending beyond the skin, particularly in moderate‐to‐severe disease. Whether a comparable systemic inflammation exists in canine AD, however, remains poorly characterised.</p></sec><sec id="vde70118-sec-0002"><title>Hypothesis/Objectives</title><p>We hypothesised that serum cytokine concentrations would differ between dogs with varying AD severity and healthy controls. This study aimed to identify systemic inflammatory markers correlating with AD severity, by comparing cytokine profiles in dogs with mild AD and moderate‐to‐severe AD against healthy dogs (negative control) and dogs with active pemphigus foliaceus (PF) lesions (positive control).</p></sec><sec id="vde70118-sec-0003"><title>Animals</title><p>Forty client‐owned dogs were enrolled, with 10 dogs in each of four groups: healthy controls, mild AD, moderate‐to‐severe AD and PF.</p></sec><sec id="vde70118-sec-0004"><title>Materials and Methods</title><p>Serum concentrations of tumour necrosis factor (TNF)‐α, TNF‐β/lymphotoxin‐α, interleukin (IL)‐1β, IL‐6, IL‐12 and IL‐1 receptor antagonist (IL‐1RA) were measured using standardised immunoassays to evaluate systemic inflammation across groups.</p></sec><sec id="vde70118-sec-0005"><title>Results</title><p>Marked interindividual variability was observed across all groups. No statistically significant differences in serum concentrations of any of the six cytokines were detected between the healthy, mild AD, moderate‐to‐severe AD and PF groups.</p></sec><sec id="vde70118-sec-0006"><title>Conclusions and Clinical Relevance</title><p>In a limited cytokine panel, no evidence of differential systemic inflammation was detected across groups, including dogs with moderate‐to‐severe AD compared to healthy controls. These findings may reflect true lack of systemic inflammation in dogs or may be attributable to the small sample size, high interindividual variability or the limited scope of the cytokine panel evaluated.</p></sec></abstract><abstract abstract-type="graphical"><p>Background: Atopic dermatitis (AD) is a common chronic, pruritic and inflammatory skin disease in both humans and dogs. In people, AD is increasingly recognised as a systemic inflammatory disease in which immune dysregulation drives chronic inflammation extending beyond the skin, particularly in moderate‐to‐severe disease. Whether a comparable systemic inflammation exists in canine AD, however, remains poorly characterised. Hypothesis/Objectives: We hypothesised that serum cytokine concentrations would differ between dogs with varying AD severity and healthy controls. This study aimed to identify systemic inflammatory markers correlating with AD severity by comparing cytokine profiles in dogs with mild AD and moderate‐to‐severe AD against healthy dogs (negative control) and dogs with active pemphigus foliaceus lesions (positive control). Conclusions and Clinical Relevance: In a limited cytokine panel, no evidence of differential systemic inflammation was detected across groups, including dogs with moderate‐to‐severe AD compared to healthy controls. These findings may reflect a true lack of systemic inflammation in dogs, or may be attributable to the small sample size, high interindividual variability or the limited scope of the cytokine panel evaluated.<boxed-text position="anchor" content-type="graphic" id="vde70118-blkfxd-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VDE-37-998-g001.webp"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vde70118-kwd-0001">canine atopic dermatitis</kwd><kwd id="vde70118-kwd-0002">cytokines</kwd><kwd id="vde70118-kwd-0003">systemic inflammation</kwd></kwd-group><counts><fig-count count="2"/><table-count count="0"/><page-count count="7"/><word-count count="5200"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:10.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="vde70118-body-0001"><sec id="vde70118-sec-0007"><label>1</label><title>Introduction</title><p>Atopic dermatitis (AD) is a common inflammatory and pruritic skin disease affecting ≤ 20% of children, 2%–8% of adult humans and approximately 10% of dogs worldwide [<xref rid="vde70118-bib-0001" ref-type="bibr">1</xref>, <xref rid="vde70118-bib-0002" ref-type="bibr">2</xref>]. Because of shared clinical and immunopathological features, canine AD is considered a spontaneous disease homologue of human AD [<xref rid="vde70118-bib-0002" ref-type="bibr">2</xref>]. In humans, AD has been associated with systemic inflammation, characterised by increased circulating pro‐inflammatory cytokines, suspected to link AD to cardiovascular and neurological comorbidities, particularly in patients with moderate‐to‐severe disease [<xref rid="vde70118-bib-0003" ref-type="bibr">3</xref>, <xref rid="vde70118-bib-0004" ref-type="bibr">4</xref>, <xref rid="vde70118-bib-0005" ref-type="bibr">5</xref>, <xref rid="vde70118-bib-0006" ref-type="bibr">6</xref>, <xref rid="vde70118-bib-0007" ref-type="bibr">7</xref>, <xref rid="vde70118-bib-0008" ref-type="bibr">8</xref>]. Likewise, an increase of pro‐inflammatory cytokines was shown in people diagnosed with pemphigus foliaceus (PF) [<xref rid="vde70118-bib-0009" ref-type="bibr">9</xref>, <xref rid="vde70118-bib-0010" ref-type="bibr">10</xref>].</p><p>In atopic dogs, however, investigations of systemic inflammation beyond routine markers such as C‐reactive protein (CRP) and standard haematological and biochemical parameters remain limited [<xref rid="vde70118-bib-0011" ref-type="bibr">11</xref>, <xref rid="vde70118-bib-0012" ref-type="bibr">12</xref>, <xref rid="vde70118-bib-0013" ref-type="bibr">13</xref>].</p><p>Given the chronic nature and early onset of canine AD, improved characterisation of systemic inflammation may have important implications for disease management and for the prevention of associated inflammation. Therefore, the objective of this study was to characterise systemic inflammatory profiles in dogs with AD across a range of disease severities, as measured by Canine Atopic Dermatitis Extent and Severity Index, 4th iteration (CADESI‐04), and to compare these profiles with those of healthy dogs and dogs with active PF expected to be associated with systemic inflammation. A cytokine panel comprising interleukin (IL)‐1β, IL‐1 receptor antagonist (IL‐1RA), IL‐6, IL‐12, tumour necrosis factor (TNF)‐α and TNF‐β was selected based on evidence from both canine and human literature, as well as the availability of validated protein assays for canine use [<xref rid="vde70118-bib-0003" ref-type="bibr">3</xref>, <xref rid="vde70118-bib-0014" ref-type="bibr">14</xref>, <xref rid="vde70118-bib-0015" ref-type="bibr">15</xref>, <xref rid="vde70118-bib-0016" ref-type="bibr">16</xref>, <xref rid="vde70118-bib-0017" ref-type="bibr">17</xref>, <xref rid="vde70118-bib-0018" ref-type="bibr">18</xref>, <xref rid="vde70118-bib-0019" ref-type="bibr">19</xref>].</p></sec><sec sec-type="materials-and-methods" id="vde70118-sec-0008"><label>2</label><title>Materials and Methods</title><sec id="vde70118-sec-0009"><label>2.1</label><title>Ethics</title><p>This study included client‐owned dogs that presented to the authors' institution for the management of AD or PF. Healthy control dogs were volunteered by their owners for participation in the study. All procedures involving animals were approved by the Institutional Animal Care and Use Committee of the authors' institution (IACUC#. 21‐281). Written informed consent was obtained from the owners of all participating animals. Patient data were recorded electronically in numerical order and stored without any personal client‐identifying information to maintain owner confidentiality.</p></sec><sec id="vde70118-sec-0010"><label>2.2</label><title>Sample Size Calculation</title><p>Owing to the lack of existing studies specifically evaluating systemic inflammation in dogs with AD, we anticipated a moderate effect size between the healthy and moderate‐to‐severe AD samples. Based on this assumption, a minimum of nine dogs per group was determined to be sufficient to achieve &gt; 80% power with a significance level of <italic toggle="yes">p</italic> = 0.05. This calculation also accounted for an estimated 20% dropout or assay error [<xref rid="vde70118-bib-0020" ref-type="bibr">20</xref>].</p></sec><sec id="vde70118-sec-0011"><label>2.3</label><title>Animals</title><p>Client‐owned dogs were included in the study. Enrolment criteria were as follows for every group.</p><sec id="vde70118-sec-0012"><label>2.3.1</label><title>Healthy Dogs</title><p>
+<list list-type="bullet" id="vde70118-list-0001"><list-item id="vde70118-li-0001"><p>Classified as healthy based on history, physical examination, complete blood count and serum biochemical results at the day of the blood draw.</p></list-item><list-item id="vde70118-li-0002"><p>No history of severe clinical infection, inflammation or neoplasia 2 months before blood sampling.</p></list-item><list-item id="vde70118-li-0003"><p>Up‐to‐date on flea, tick and heartworm prevention.</p></list-item><list-item id="vde70118-li-0004"><p>CADESI‐04 score &lt; 5 and pruritus visual analog scale (PVAS) score ≤ 2 [<xref rid="vde70118-bib-0021" ref-type="bibr">21</xref>, <xref rid="vde70118-bib-0022" ref-type="bibr">22</xref>].</p></list-item></list>
+</p></sec><sec id="vde70118-sec-0013"><label>2.3.2</label><title>Dogs With Atopic Dermatitis</title><p>
+<list list-type="bullet" id="vde70118-list-0002"><list-item id="vde70118-li-0005"><p>Diagnosis of AD (environmental AD; or combination of food and environmental AD) based on published criteria [<xref rid="vde70118-bib-0023" ref-type="bibr">23</xref>].</p></list-item><list-item id="vde70118-li-0006"><p>Exclusion of other pruritic diseases [<xref rid="vde70118-bib-0023" ref-type="bibr">23</xref>].</p></list-item><list-item id="vde70118-li-0007"><p>No other infectious or inflammatory conditions except AD‐associated yeast and/or mild bacterial dysbiosis.</p></list-item><list-item id="vde70118-li-0008"><p>Inclusion was permitted if topical antiseptics and not systemic treatments were used before the time of inclusion.</p></list-item><list-item id="vde70118-li-0009"><p>Drug withdrawal times were as follows:
+<list list-type="simple" id="vde70118-list-0003"><list-item id="vde70118-li-0010"><label>○</label><p>No use of glucocorticoids, NSAIDs, oclacitinib, ciclosporin, doxycycline, macrolides or antihistamines for ≥ 1 month before enrolment [<xref rid="vde70118-bib-0005" ref-type="bibr">5</xref>, <xref rid="vde70118-bib-0008" ref-type="bibr">8</xref>, <xref rid="vde70118-bib-0013" ref-type="bibr">13</xref>, <xref rid="vde70118-bib-0024" ref-type="bibr">24</xref>, <xref rid="vde70118-bib-0025" ref-type="bibr">25</xref>]; lokivetmab for 8 weeks, topical steroids for 2 weeks [<xref rid="vde70118-bib-0005" ref-type="bibr">5</xref>]; oral fatty acids supplementation for 1 month [<xref rid="vde70118-bib-0026" ref-type="bibr">26</xref>].</p></list-item></list>
+</p></list-item><list-item id="vde70118-li-0011"><p>AD severity was defined as follows:
+<list list-type="simple" id="vde70118-list-0004"><list-item id="vde70118-li-0012"><label>○</label><p>Mild AD: CADESI‐04 score ≥ 5 (modified from original definition of mild AD to reflect focal disease presentation) and &lt; 35 and PVAS score ≥ 2 [<xref rid="vde70118-bib-0021" ref-type="bibr">21</xref>, <xref rid="vde70118-bib-0022" ref-type="bibr">22</xref>].</p></list-item><list-item id="vde70118-li-0013"><label>○</label><p>Moderate AD: CADESI‐04 score ≥ 35 and ≤ 59, and PVAS score ≥ 2 [<xref rid="vde70118-bib-0021" ref-type="bibr">21</xref>, <xref rid="vde70118-bib-0022" ref-type="bibr">22</xref>].</p></list-item><list-item id="vde70118-li-0014"><label>○</label><p>Severe AD: CADESI‐04 score ≥ 60–180 and PVAS score ≥ 2 [<xref rid="vde70118-bib-0021" ref-type="bibr">21</xref>, <xref rid="vde70118-bib-0022" ref-type="bibr">22</xref>].</p></list-item></list>
+</p></list-item></list>
+</p></sec><sec id="vde70118-sec-0014"><label>2.3.3</label><title>Dogs With Pemphigus Foliaceus</title><p>Patients with active PF expected to be associated with systemic inflammation were recruited as a positive control sample. Based on the patient population at our institution, recruiting 10 dogs with PF meeting the same strict drug withdrawal criteria as the atopic group was not feasible. We included patients receiving anti‐inflammatory drugs at doses considered to be within the anti‐inflammatory range yet presenting with generalised classic PF lesions.</p></sec><sec id="vde70118-sec-0015"><label>2.3.4</label><title>Inclusion Criteria</title><p>
+<list list-type="bullet" id="vde70118-list-0005"><list-item id="vde70118-li-0015"><p>Adapted from previously published criteria [<xref rid="vde70118-bib-0027" ref-type="bibr">27</xref>].</p></list-item><list-item id="vde70118-li-0016"><p>Clinical confirmation of active pustular dermatitis characterised by erosions and yellow crusting, with a classic facial phenotype and additional multifocal (four or more sites) to generalised lesion distribution at the time of sampling.</p></list-item><list-item id="vde70118-li-0017"><p>Microscopically confirmed pustular acantholytic dermatitis.</p></list-item><list-item id="vde70118-li-0018"><p>Complete remission following immunosuppressive therapy initiated after sampling.</p></list-item><list-item id="vde70118-li-0019"><p>Anti‐inflammatory dosages of individually used prednisone ≤ 1 mg/kg/day or an equivalent glucocorticoid; oclacitinib ≤ 0.8 mg/kg/day; ciclosporin ≤ 5 mg/kg/day.</p></list-item></list>
+</p></sec></sec><sec id="vde70118-sec-0016"><label>2.4</label><title>Selection of Cytokines</title><p>The cytokine panel was selected based on a combination of canine and predominantly human literature describing serum expression of inflammatory cytokines, as well as cytokines associated with comorbidities in human studies [<xref rid="vde70118-bib-0003" ref-type="bibr">3</xref>, <xref rid="vde70118-bib-0014" ref-type="bibr">14</xref>, <xref rid="vde70118-bib-0015" ref-type="bibr">15</xref>, <xref rid="vde70118-bib-0016" ref-type="bibr">16</xref>, <xref rid="vde70118-bib-0017" ref-type="bibr">17</xref>]. When data on serum cytokine concentrations in dogs were lacking, information on skin expression was considered and selection was further guided by the availability of validated protein assays for canine use [<xref rid="vde70118-bib-0018" ref-type="bibr">18</xref>, <xref rid="vde70118-bib-0019" ref-type="bibr">19</xref>].</p></sec><sec id="vde70118-sec-0017"><label>2.5</label><title>Protein Analysis by Enzyme‐Linked Immunosorbent Assay (<styled-content style="fixed-case" toggle="no">ELISA</styled-content>)</title><p>Whole blood was obtained via jugular venepuncture, allowed 30 min to clot, and serum was collected after centrifugation using serum separator collector tubes (Becton Dickinson). The serum was then aliquoted into microcentrifuge tubes, frozen and stored at −80°C until analysis. Protein concentrations were determined using previously validated commercially available ELISA kits specific for canine IL1β and IL1RA1 (RayBiotech), IL6 and IL12, TNF‐α (Biotechne) and TNF‐β (AssayGenie) according to the manufacturers' instructions. Briefly, standards and samples were incubated in a plate pre‐coated with the appropriate specific antibody, washed to remove any unbound substances, and incubated with an enzyme‐linked specific antibody conjugate. Following additional washes, a 3,3′,5,5′‐tetramethylbenzidine substrate solution was added, and the reaction completed with the addition of an acidic stop solution. Signal intensity was determined by a microphotometer at 450 and 540 nm to correct for any plate imperfections. The blanks were subtracted for background corrections and the final absorbances determined (Fluoroscan; Fisher Scientific). Samples were titred as necessary to fit the generated standard curves. The detection ranges for the assays were as follows: IL‐1β (10–8000 pg/mL); IL‐1RA (29.5–8000 pg/mL); IL‐6 (11.8–1000 pg/mL); IL‐12 (1–4000 pg/mL); TNF‐α (2–700 pg/mL); TNF‐β (3.6–1000 pg/mL). Values under the detection limit were set to zero. All samples were analysed in triplicate and the mean was extrapolated and analysed using the statistical software program <sc>prism</sc> v6 (GraphPad Software).</p></sec><sec id="vde70118-sec-0018"><label>2.6</label><title>Statistics</title><p>Calculations were performed using <sc>prism</sc> v9.0.0 (GraphPad Software). The threshold of significance was set at <italic toggle="yes">p</italic> &lt; 0.05. The Shapiro–Wilk test was used to test the data set for normal distribution. A one‐way ANOVA was used when the data were normally distributed (IL‐6; IL1‐RA/IL‐1β ratio). For nonparametric data (IL‐1β, TNF‐β, IL‐1RA, IL‐12), the Kruskal–Wallis test was used.</p><p>Language editing assistance was provided by <sc>claude</sc> (Anthropic, Claude Sonnet 4.6) for grammar and spelling corrections only. All scientific content and interpretation were performed by the authors.</p></sec></sec><sec sec-type="results" id="vde70118-sec-0019"><label>3</label><title>Results</title><p>Ten dogs were recruited per group; detailed clinical information is provided in Table <xref rid="vde70118-supitem-0001" ref-type="supplementary-material">S1</xref> in the <xref rid="vde70118-supitem-0001" ref-type="supplementary-material">Supporting Information</xref>. The median CADESI‐04 and PVAS scores in the mild AD group were 11.5 (range 5–23) and 4.7 (2.8–10), respectively. Given the clinical nature of the cases, the discomfort associated with AD and the practical difficulty of recruiting moderate‐to‐severe AD cases with appropriate drug withdrawal times, both AD severity groups were combined for analysis. Based on CADESI‐04 scores, the group included five dogs with moderate AD and five with severe AD. The median CADESI‐04 and PVAS scores in the moderate‐to‐severe AD group were 59 (43–135) and 7 (4–9.5), respectively.</p><p>Three dogs with PF met drug withdrawal criteria comparable to those applied to the AD group. Of the remaining dogs, seven of 10 were either receiving anti‐inflammatory treatment at the time of presentation or had discontinued such treatment within 1 week before evaluation. All dogs with PF presented with active, generalised disease exhibiting a classical phenotype.</p><p>Owing to limited serum availability, the total number of samples analysed differed from the intended 10 dogs per group. Specifically, nine dogs in the mild AD group were analysed for IL‐6 and IL‐1RA; nine dogs in both the healthy and mild AD groups were analysed for TNF‐β and IL‐1β; and eight dogs in the healthy group were analysed for IL‐12.</p><p>TNF‐α concentrations were below the assay detection limit in all subjects and were therefore excluded from further analysis. Additionally, except for IL‐12, many measured values across all groups fell below detection limits. For the remaining cytokines, considerable interindividual variability was observed across all groups (Figure <xref rid="vde70118-fig-0001" ref-type="fig">1</xref>). No statistically significant differences were observed between groups for any of the analysed cytokines. Given that IL‐1β concentrations should not be interpreted in isolation owing to the decoy function of IL‐1RA, the IL‐1β/IL‐1RA ratio also was evaluated; however, no differences between groups were observed. A subgroup analysis of PF dogs on versus off anti‐inflammatory treatment likewise revealed no significant differences.</p><fig position="float" fig-type="FIGURE" id="vde70118-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Dot plots of measured cytokine concentrations in healthy dogs, dogs with mild atopic dermatitis (AD), dogs with moderate‐to‐severe AD and dogs with classic generalised pemphigus foliaceus (PF). The horizontal line represents the median value for each group.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VDE-37-998-g002.webp"/></fig></sec><sec sec-type="discussion" id="vde70118-sec-0020"><label>4</label><title>Discussion</title><p>This is the first study to evaluate a limited selection of pro‐inflammatory cytokine profiles across well‐defined severities of canine AD. Although several studies have evaluated cytokine expression in atopic dogs, none have specifically focused on pro‐inflammatory cytokines including dogs with severe spontaneous disease. In contrast to findings in adults and children with moderate‐to‐severe AD, no significant differences in the inflammatory profile were identified in this study [<xref rid="vde70118-bib-0015" ref-type="bibr">15</xref>, <xref rid="vde70118-bib-0024" ref-type="bibr">24</xref>]. This lack of detectable differences may stem from limitations in the sample size, disease duration of AD, selection of serum or the cytokine panel or represent a true absence of clinically relevant systemic inflammation in canine AD.</p><p>Previous studies on serum cytokines in dogs with spontaneous disease or atopic models have focused on more classic T‐helper cell (Th)1 or Th2 cytokines with limited evaluation of pro‐inflammatory cytokines [<xref rid="vde70118-bib-0014" ref-type="bibr">14</xref>, <xref rid="vde70118-bib-0028" ref-type="bibr">28</xref>, <xref rid="vde70118-bib-0029" ref-type="bibr">29</xref>, <xref rid="vde70118-bib-0030" ref-type="bibr">30</xref>, <xref rid="vde70118-bib-0031" ref-type="bibr">31</xref>]. In these, mostly TNF‐α, IL‐6 and IL‐12 were evaluated; studies of serum IL‐1β, IL‐1RA and TNF‐β were lacking.</p><p>Here, we focused on pro‐inflammatory cytokines (TNF‐α, TNF‐β, IL‐1β, IL‐6) and innate cytokines such as IL‐12, which promote immune activation independently of a specific antigen stimulus and are often elevated in response to nonspecific injuries, including skin barrier disruption and the release of damage‐associated molecular patterns (DAMPs) or pathogen‐associated molecular patterns (PAMPs). However, owing to cytokine redundancy, synergistic interactions, pleiotropic effects and the dynamic context of cytokine production during disease progression, interpretation of individual cytokine functions remains complex. For example, evaluation of IL‐1β as a standalone marker may be misleading, as its activity is inhibited and counterbalanced by IL‐1RA. Therefore, we also analysed the ratio of IL‐1β to IL‐1RA, with the RA mitigating the pro‐inflammatory effects of IL‐1β [<xref rid="vde70118-bib-0032" ref-type="bibr">32</xref>].</p><p>Additionally, the classically pro‐inflammatory cytokine IL‐6 has been shown to exert anti‐inflammatory and regenerative effects, including the limitation of neutrophil recruitment [<xref rid="vde70118-bib-0033" ref-type="bibr">33</xref>]. Likewise, transforming growth factor‐β (TGF‐β) plays a key role in immune activation by promoting Th17 cell differentiation in conjunction with IL‐6, while also being critical for the induction of regulatory T cells [<xref rid="vde70118-bib-0034" ref-type="bibr">34</xref>].</p><p>Unfortunately, all tested dogs had TNF‐α concentrations below the detection limit. Comparison with previous studies is challenging owing to the use of different assays. Multiplex analysis likewise reported TNF‐α concentrations below the detection limit in all healthy dogs and at least one AD dog, and IL‐6 concentrations below the detection limit in all tested dogs [<xref rid="vde70118-bib-0031" ref-type="bibr">31</xref>]. A study using an ELISA from a different manufacturer than that used in the present study detected serum TNF‐α concentrations above the detection limit, yet found no significant differences between healthy dogs and dogs with spontaneous AD [<xref rid="vde70118-bib-0029" ref-type="bibr">29</xref>]. By contrast, TNF‐α gene expression concentrations were increased in peripheral blood mononuclear cells in AD compared to healthy dogs, and serum concentrations decreased in dogs with AD when treated with allergen‐specific immunotherapy [<xref rid="vde70118-bib-0030" ref-type="bibr">30</xref>, <xref rid="vde70118-bib-0035" ref-type="bibr">35</xref>].</p><p>IL‐12 concentrations have been infrequently evaluated in previous studies. IL‐12 not only functions as a pro‐inflammatory cytokine, but also promotes lymphocyte differentiation into the Th1 phenotype [<xref rid="vde70118-bib-0036" ref-type="bibr">36</xref>]. No difference was previously found in serum IL‐12 concentrations between atopic and healthy dogs when measured via the p40 subunit [<xref rid="vde70118-bib-0031" ref-type="bibr">31</xref>]. The total IL‐12 assay used in the present study measured the active 70 kDa heterodimer, reflecting the biological capacity to induce IFN‐γ, yet revealed no significant differences in concentrations between groups.</p><p>In summary, measurement of cytokines in the serum of atopic dogs compared to healthy dogs presents several challenges, including limited comparability among different assays and variations in study populations. This study adds to the conflicting results in the existing literature, which continue to limit our understanding of the pathogenesis of canine AD.</p><p>Our results contrast with previously published transcriptomic studies of spontaneous and induced canine AD, which report increases in TNF‐α, IL‐1β, IL‐6 and IL‐12 in the skin [<xref rid="vde70118-bib-0019" ref-type="bibr">19</xref>, <xref rid="vde70118-bib-0037" ref-type="bibr">37</xref>, <xref rid="vde70118-bib-0038" ref-type="bibr">38</xref>]. This discrepancy may reflect the predominantly localised nature of cutaneous inflammation or differences between cytokine transcription and protein translation, which may limit detection in protein‐based assays, as reported previously for IL‐1β and TNF‐α [<xref rid="vde70118-bib-0032" ref-type="bibr">32</xref>, <xref rid="vde70118-bib-0039" ref-type="bibr">39</xref>].</p><p>Contrary to our expectations, dogs with PF did not exhibit consistent increases in cytokine concentrations; elevations were observed only in individual outliers. We cannot exclude that the lack of strict drug withdrawal may have obscured such inflammation. However, a previous report claiming significantly increased IL‐6 and TNF‐α concentrations in dogs with pemphigus foliaceus following strict drug withdrawal compared to healthy controls appeared to be driven by a single outlier, underscoring the importance of using medians rather than means when analysing skewed data [<xref rid="vde70118-bib-0040" ref-type="bibr">40</xref>]. In our cohort, individual dogs likewise displayed markedly elevated cytokine concentrations, yet these elevations occurred independently of disease group.</p><p>Indirectly supporting our findings, CRP concentrations in atopic dogs measured previously did not differ significantly between different disease severities [<xref rid="vde70118-bib-0011" ref-type="bibr">11</xref>]. IL‐6 is reported to be the primary inducer of CRP gene expression, with IL‐1 enhancing this effect [<xref rid="vde70118-bib-0041" ref-type="bibr">41</xref>]. CRP was not measured in this study, as it is important to recognise that CRP should not be interpreted in isolation, as CRP concentrations can be influenced by factors independent of inflammation, such as exercise [<xref rid="vde70118-bib-0042" ref-type="bibr">42</xref>].</p><p>The cytokines included in this study were selected based on their pro‐inflammatory functions and their suspected involvement in comorbidities observed in humans with AD. Evidence for such comorbidities in dogs with AD remains limited; however, seizure activity and behavioural changes—such as decreased trainability and increased fear, anxiety and aggression—have been reported [<xref rid="vde70118-bib-0043" ref-type="bibr">43</xref>, <xref rid="vde70118-bib-0044" ref-type="bibr">44</xref>, <xref rid="vde70118-bib-0045" ref-type="bibr">45</xref>]. By contrast, stronger evidence exists in humans, where epidemiological studies have associated AD with comorbidities including other atopic conditions, cardiovascular disease and psychiatric or neurodegenerative disorders [<xref rid="vde70118-bib-0046" ref-type="bibr">46</xref>]. However, these associations should be interpreted cautiously, as shared risk factors rather than shared inflammatory pathways may underlie these links. Mechanistic data remain limited, although increasing evidence suggests overlap in inflammatory mediators. For example, IL‐1β has been implicated in multiple neurodegenerative diseases in humans and dogs, IL‐6 is associated with treatment‐resistant depression and elevated TNF‐α concentrations correlate with suicidal ideation in humans [<xref rid="vde70118-bib-0047" ref-type="bibr">47</xref>, <xref rid="vde70118-bib-0048" ref-type="bibr">48</xref>, <xref rid="vde70118-bib-0049" ref-type="bibr">49</xref>, <xref rid="vde70118-bib-0050" ref-type="bibr">50</xref>], potentially explaining an increased risk of dogs with AD developing epilepsy [<xref rid="vde70118-bib-0045" ref-type="bibr">45</xref>]. It remains unclear whether cutaneous cytokines could directly influence the central nervous system through a systemic distribution, whether cytokines are locally produced in the brain, or whether systemic inflammation amplifies cytokine production in resident immune cells in other organs.</p><sec id="vde70118-sec-0021"><label>4.1</label><title>Limitations</title><p>This was a small study with a limited sample size and cytokine panel. The selection of cytokines, guided by both canine and human literature, was further constrained by the availability of validated assays for canine samples. Our primary aim was to investigate the cytokine concentrations according to the skin inflammation and therefore, CADESI‐04 was used as the primary clinical indicator with the PVAS score required to be above that of normal dogs. Additionally, breed matching was not performed in the present study to account for potential endotypic differences in serum inflammation profiles, which represents a limitation. Nonetheless, a breed‐specific study analysing Staffordshire terriers with AD exclusively likewise found no differences in TNF‐α, IL‐6 or IL‐12 concentrations [<xref rid="vde70118-bib-0031" ref-type="bibr">31</xref>]. Additionally, these cytokines may be elevated as part of a pro‐inflammatory and innate immune response following infection. Dogs with clinical signs of superficial or deep pyoderma were excluded from the study. However, bacterial or yeast dysbiosis is expected in dogs with moderate‐to‐severe, uncontrolled AD. Notably, our results did not demonstrate an increase in the measured cytokine concentrations in dogs with moderate‐to‐severe AD compared to healthy controls.</p><p>Additionally, we were unable to include 10 dogs with PF that met the initially intended strict drug withdrawal periods. Elevated CRP concentrations or standardised disease activity assessments were available for five of 10 PF cases in our study; notably, one dog receiving anti‐inflammatory dosages of prednisolone exhibited a marked increase in CRP concentration. Nevertheless, all PF dogs presented with active, generalised disease and based on this clinical presentation, we hypothesised that these patients would exhibit systemic inflammation.</p></sec></sec><sec id="vde70118-sec-0022"><label>5</label><title>Conclusion and Future Directions</title><p>This study did not identify significant differences in the limited serum cytokine panel evaluated for systemic inflammation among healthy dogs, dogs with AD and dogs with PF on anti‐inflammatory therapy.</p><p>Future studies should consider more sensitive approaches, such as broader cytokine panels or proteomic sequencing, to better characterise potential systemic inflammatory profiles in canine inflammatory skin diseases. Additionally, increasing sample size and incorporating a longitudinal study design may further enhance the evaluation of systemic inflammation.</p></sec><sec id="vde70118-sec-0028"><title>Author Contributions</title><p>
+<bold>Ina Herrmann:</bold> investigation, writing – original draft, methodology, validation, software, formal analysis, supervision. <bold>Petra Bizikova:</bold> writing – review and editing, investigation, data curation, resources. <bold>Lisa B. Mamo:</bold> validation, writing – review and editing, data curation.</p></sec><sec id="vde70118-sec-0025"><title>Funding</title><p>The authors have nothing to report.</p></sec><sec sec-type="COI-statement" id="vde70118-sec-0024"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="vde70118-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S1:</bold> Signalment, clinical presentation and relevant clinical information for study participants.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VDE-37-998-s001.xlsx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="vde70118-sec-0023"><title>Acknowledgements</title><p>The authors thank the North Carolina State University (NCSU) Dermatology Service for their assistance with identifying dogs and collecting samples, with special thanks to Tammy Buck and Amanda Quinn. We also are grateful to the dog owners who volunteered their pets for this study and to the cooperative canine patients.</p></ack><sec sec-type="data-availability" id="vde70118-sec-0027"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list content-type="cited-references" id="vde70118-bibl-0001"><title>References</title><ref id="vde70118-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vde70118-cit-0001">
+<string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Eisenschenk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Hensel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. N.</given-names>
+<surname>Saridomichelakis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Tamamoto‐Mochizuki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Pucheu‐Haston</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Santoro</surname>
+</string-name>, “<article-title>Introduction to the ICADA 2023 Canine Atopic Dermatitis Pathogenesis Review Articles and Updated Definition</article-title>,” <source>Veterinary Dermatology</source>
+<volume>35</volume> (<year>2024</year>): <fpage>3</fpage>–<lpage>4</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.13183</pub-id><pub-id pub-id-type="pmid">38095285</pub-id></mixed-citation></ref><ref id="vde70118-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vde70118-cit-0002">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Labib</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Yosipovitch</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Olivry</surname>
+</string-name>, “<article-title>What Can We Learn From Treating Atopic Itch in Dogs?</article-title>,” <source>Journal of Allergy and Clinical Immunology</source>
+<volume>150</volume> (<year>2022</year>): <fpage>284</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jaci.2022.05.007</pub-id><pub-id pub-id-type="pmid">35609710</pub-id></mixed-citation></ref><ref id="vde70118-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vde70118-cit-0003">
+<string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Thijs</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Strickland</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. A. F. M.</given-names>
+<surname>Bruijnzeel‐Koomen</surname>
+</string-name>, et al., “<article-title>Serum Biomarker Profiles Suggest That Atopic Dermatitis Is a Systemic Disease</article-title>,” <source>Journal of Allergy and Clinical Immunology</source>
+<volume>141</volume> (<year>2018</year>): <fpage>1523</fpage>–<lpage>1526</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jaci.2017.12.991</pub-id><pub-id pub-id-type="pmid">29410314</pub-id></mixed-citation></ref><ref id="vde70118-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vde70118-cit-0004">
+<string-name name-style="western">
+<given-names>A. P.</given-names>
+<surname>Villani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. B.</given-names>
+<surname>Pavel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wu</surname>
+</string-name>, et al., “<article-title>Vascular Inflammation in Moderate‐To‐Severe Atopic Dermatitis Is Associated With Enhanced Th2 Response</article-title>,” <source>Allergy</source>
+<volume>76</volume> (<year>2021</year>): <fpage>3107</fpage>–<lpage>3121</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/all.14859</pub-id><pub-id pub-id-type="pmid">33866573</pub-id></mixed-citation></ref><ref id="vde70118-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vde70118-cit-0005">
+<string-name name-style="western">
+<given-names>P. M.</given-names>
+<surname>Brunner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. I.</given-names>
+<surname>Silverberg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Guttman‐Yassky</surname>
+</string-name>, et al., “<article-title>Increasing Comorbidities Suggest That Atopic Dermatitis Is a Systemic Disorder</article-title>,” <source>Journal of Investigative Dermatology</source>
+<volume>137</volume> (<year>2017</year>): <fpage>18</fpage>–<lpage>25</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jid.2016.08.022</pub-id><pub-id pub-id-type="pmid">27771048</pub-id></mixed-citation></ref><ref id="vde70118-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vde70118-cit-0006">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Paller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Jaworski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. L.</given-names>
+<surname>Simpson</surname>
+</string-name>, et al., “<article-title>Major Comorbidities of Atopic Dermatitis: Beyond Allergic Disorders</article-title>,” <source>American Journal of Clinical Dermatology</source>
+<volume>19</volume> (<year>2018</year>): <fpage>821</fpage>–<lpage>838</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s40257-018-0383-4</pub-id><pub-id pub-id-type="pmid">30168085</pub-id></mixed-citation></ref><ref id="vde70118-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vde70118-cit-0007">
+<string-name name-style="western">
+<given-names>D. M. R.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Drucker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Alikhan</surname>
+</string-name>, et al., “<article-title>American Academy of Dermatology Guidelines: Awareness of Comorbidities Associated With Atopic Dermatitis in Adults</article-title>,” <source>Journal of the American Academy of Dermatology</source>
+<volume>86</volume> (<year>2022</year>): <fpage>1335</fpage>–<lpage>1336</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jaad.2022.01.009</pub-id><pub-id pub-id-type="pmid">35085682</pub-id></mixed-citation></ref><ref id="vde70118-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vde70118-cit-0008">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. D.</given-names>
+<surname>Duca</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Diaz</surname>
+</string-name>, et al., “<article-title>Mild Atopic Dermatitis Lacks Systemic Inflammation and Shows Reduced Nonlesional Skin Abnormalities</article-title>,” <source>Journal of Allergy and Clinical Immunology</source>
+<volume>147</volume> (<year>2021</year>): <fpage>1369</fpage>–<lpage>1380</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jaci.2020.08.041</pub-id><pub-id pub-id-type="pmid">33011244</pub-id></mixed-citation></ref><ref id="vde70118-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vde70118-cit-0009">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Tavakolpour</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Mahmoudi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Mirzazadeh</surname>
+</string-name>, et al., “<article-title>Pathogenic and Protective Roles of Cytokines in Pemphigus: A Systematic Review</article-title>,” <source>Cytokine</source>
+<volume>129</volume> (<year>2020</year>): <elocation-id>155026</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cyto.2020.155026</pub-id><pub-id pub-id-type="pmid">32058276</pub-id></mixed-citation></ref><ref id="vde70118-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vde70118-cit-0010">
+<string-name name-style="western">
+<given-names>D. B.</given-names>
+<surname>Rocha‐Rodrigues</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Paschoini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. A. L.</given-names>
+<surname>Pereira</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>dos Reis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. P.</given-names>
+<surname>Teixeira</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Rodrigues Júnior</surname>
+</string-name>, “<article-title>High Levels of Interleukin‐1 in Patients With Endemic Pemphigus Foliaceus</article-title>,” <source>Clinical and Vaccine Immunology</source>
+<volume>10</volume> (<year>2003</year>): <fpage>741</fpage>–<lpage>743</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/CDLI.10.5.741-743.2003</pub-id><pub-id pub-id-type="pmcid">PMC193914</pub-id><pub-id pub-id-type="pmid">12965897</pub-id></mixed-citation></ref><ref id="vde70118-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vde70118-cit-0011">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Favrot</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Fischer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Rostaher</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Olivry</surname>
+</string-name>, “<article-title>Evaluation of Plasma C‐Reactive Protein as a Biomarker in Dogs With Atopic Dermatitis Receiving Allergen‐Specific Immunotherapy: A Pilot Study</article-title>,” <source>Schweizer Archiv für Tierheilkunde</source>
+<volume>163</volume> (<year>2021</year>): <fpage>67</fpage>–<lpage>72</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.17236/sat00287</pub-id><pub-id pub-id-type="pmid">33528368</pub-id></mixed-citation></ref><ref id="vde70118-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vde70118-cit-0012">
+<string-name name-style="western">
+<given-names>T. C.</given-names>
+<surname>Ferreira</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Lima‐Verde</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>da Silva Júnior</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. M. V.</given-names>
+<surname>Ferreira</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. A.</given-names>
+<surname>Viana</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. C. S.</given-names>
+<surname>Nunes‐Pinheiro</surname>
+</string-name>, “<article-title>Analysis of Systemic and Cutaneous Inflammatory Immune Response in Canine Atopic Dermatitis</article-title>,” <source>Acta Scientiae Veterinariae</source>
+<volume>49</volume> (<year>2021</year>): <fpage>1</fpage>–<lpage>8</lpage>.</mixed-citation></ref><ref id="vde70118-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vde70118-cit-0013">
+<string-name name-style="western">
+<given-names>G. D. C.</given-names>
+<surname>Martins</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O. A.</given-names>
+<surname>de Oliveira Melo Júnior</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. S.</given-names>
+<surname>Botoni</surname>
+</string-name>, et al., “<article-title>Clinical‐Pathological and Immunological Biomarkers in Dogs With Atopic Dermatitis</article-title>,” <source>Veterinary Immunology and Immunopathology</source>
+<volume>205</volume> (<year>2018</year>): <fpage>58</fpage>–<lpage>64</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.vetimm.2018.10.009</pub-id><pub-id pub-id-type="pmid">30459002</pub-id></mixed-citation></ref><ref id="vde70118-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vde70118-cit-0014">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Majewska</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Gajewska</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Dembele</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Maciejewski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Prostek</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Jank</surname>
+</string-name>, “<article-title>Lymphocytic, Cytokine and Transcriptomic Profiles in Peripheral Blood of Dogs With Atopic Dermatitis</article-title>,” <source>BMC Veterinary Research</source>
+<volume>12</volume> (<year>2016</year>): <fpage>174</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12917-016-0805-6</pub-id><pub-id pub-id-type="pmcid">PMC4995625</pub-id><pub-id pub-id-type="pmid">27553600</pub-id></mixed-citation></ref><ref id="vde70118-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vde70118-cit-0015">
+<string-name name-style="western">
+<given-names>P. M.</given-names>
+<surname>Brunner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Suárez‐Fariñas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>He</surname>
+</string-name>, et al., “<article-title>The Atopic Dermatitis Blood Signature Is Characterized by Increases in Inflammatory and Cardiovascular Risk Proteins</article-title>,” <source>Scientific Reports</source>
+<volume>7</volume> (<year>2017</year>): <fpage>8707</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-017-09207-z</pub-id><pub-id pub-id-type="pmcid">PMC5562859</pub-id><pub-id pub-id-type="pmid">28821884</pub-id></mixed-citation></ref><ref id="vde70118-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vde70118-cit-0016">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Machura</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Szczepańska</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Mazur</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Ziora</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kasperska‐Zajac</surname>
+</string-name>, “<article-title>Interleukin 1‐β, Interleukin‐1 Receptor Antagonist and Vitamin D Levels in Children With Atopic Dermatitis</article-title>,” <source>Central European Journal of Immunology</source>
+<volume>43</volume> (<year>2018</year>): <fpage>180</fpage>–<lpage>185</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.5114/ceji.2018.77388</pub-id><pub-id pub-id-type="pmcid">PMC6102616</pub-id><pub-id pub-id-type="pmid">30135631</pub-id></mixed-citation></ref><ref id="vde70118-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vde70118-cit-0017">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Piancatelli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Bellotta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Del Beato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Duse</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Della Penna</surname>
+</string-name>, “<article-title>Total IL‐12 Levels Are Increased in Paediatric Atopic Dermatitis: Correlations With Age and Disease Severity</article-title>,” <source>International Journal of Immunopathology and Pharmacology</source>
+<volume>21</volume> (<year>2008</year>): <fpage>359</fpage>–<lpage>365</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/039463200802100213</pub-id><pub-id pub-id-type="pmid">18547480</pub-id></mixed-citation></ref><ref id="vde70118-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="vde70118-cit-0018">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Marsella</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Olivry</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Maeda</surname>
+</string-name>, “<article-title>Cellular and Cytokine Kinetics After Epicutaneous Allergen Challenge (Atopy Patch Testing) With House Dust Mites in High‐IgE Beagles</article-title>,” <source>Veterinary Dermatology</source>
+<volume>17</volume> (<year>2006</year>): <fpage>111</fpage>–<lpage>120</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1365-3164.2006.00508.x</pub-id><pub-id pub-id-type="pmid">16515653</pub-id></mixed-citation></ref><ref id="vde70118-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vde70118-cit-0019">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Olivry</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Mayhew</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Paps</surname>
+</string-name>, et al., “<article-title>Early Activation of Th2/Th22 Inflammatory and Pruritogenic Pathways in Acute Canine Atopic Dermatitis Skin Lesions</article-title>,” <source>Journal of Investigative Dermatology</source>
+<volume>136</volume> (<year>2016</year>): <fpage>1961</fpage>–<lpage>1969</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jid.2016.05.117</pub-id><pub-id pub-id-type="pmid">27342734</pub-id></mixed-citation></ref><ref id="vde70118-bib-0020"><label>20</label><mixed-citation publication-type="miscellaneous" id="vde70118-cit-0020">
+<article-title>“Sample Size Calculator,”</article-title> accessed October 9, 2025, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://homepage.univie.ac.at/robin.ristl/samplesize.php?test=anova" ext-link-type="uri">https://homepage.univie.ac.at/robin.ristl/samplesize.php?test=anova</ext-link>.</mixed-citation></ref><ref id="vde70118-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vde70118-cit-0021">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Rybníček</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Lau‐Gillard</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Harvey</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. B.</given-names>
+<surname>Hill</surname>
+</string-name>, “<article-title>Further Validation of a Pruritus Severity Scale for Use in Dogs</article-title>,” <source>Veterinary Dermatology</source>
+<volume>20</volume> (<year>2009</year>): <fpage>115</fpage>–<lpage>122</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1365-3164.2008.00728.x</pub-id><pub-id pub-id-type="pmid">19171021</pub-id></mixed-citation></ref><ref id="vde70118-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vde70118-cit-0022">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Olivry</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Saridomichelakis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Nuttall</surname>
+</string-name>, et al., “<article-title>Validation of the Canine Atopic Dermatitis Extent and Severity Index (CADESI)‐4, a Simplified Severity Scale for Assessing Skin Lesions of Atopic Dermatitis in Dogs</article-title>,” <source>Veterinary Dermatology</source>
+<volume>25</volume> (<year>2014</year>): <fpage>77</fpage>–<lpage>85</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.12107</pub-id><pub-id pub-id-type="pmid">24461108</pub-id></mixed-citation></ref><ref id="vde70118-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="vde70118-cit-0023">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Hensel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Santoro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Favrot</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Hill</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Griffin</surname>
+</string-name>, “<article-title>Canine Atopic Dermatitis : Detailed Guidelines for Diagnosis and Allergen Identification</article-title>,” <source>BMC Veterinary Research</source>
+<volume>11</volume> (<year>2015</year>): <elocation-id>96</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12917-015-0515-5</pub-id><pub-id pub-id-type="pmcid">PMC4531508</pub-id><pub-id pub-id-type="pmid">26260508</pub-id></mixed-citation></ref><ref id="vde70118-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vde70118-cit-0024">
+<string-name name-style="western">
+<given-names>P. M.</given-names>
+<surname>Brunner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. B.</given-names>
+<surname>Pavel</surname>
+</string-name>, et al., “<article-title>The Blood Proteomic Signature of Early‐Onset Pediatric Atopic Dermatitis Shows Systemic Inflammation and Is Distinct From Adult Long‐Standing Disease</article-title>,” <source>Journal of the American Academy of Dermatology</source>
+<volume>81</volume> (<year>2019</year>): <fpage>510</fpage>–<lpage>519</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jaad.2019.04.036</pub-id><pub-id pub-id-type="pmid">31009665</pub-id></mixed-citation></ref><ref id="vde70118-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="vde70118-cit-0025">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Santoro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Archer</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Chong</surname>
+</string-name>, “<article-title>Evaluation of Cutaneous and Circulating (Serum and Exosomes) Levels of Chemokines (CCL17, CCL22, CCL27 and CCL28) in Atopic Dogs and Their Correlation With Severity of the Disease</article-title>,” <source>Veterinary Dermatology</source>
+<volume>33</volume> (<year>2022</year>): <fpage>195</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.13061</pub-id><pub-id pub-id-type="pmid">35187733</pub-id></mixed-citation></ref><ref id="vde70118-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="vde70118-cit-0026">
+<string-name name-style="western">
+<given-names>G. E.</given-names>
+<surname>Caughey</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Mantzioris</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Gibson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. G.</given-names>
+<surname>Cleland</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>James</surname>
+</string-name>, “<article-title>The Effect on Human Tumor Necrosis Factor α and Interleukin 1β Production of Diets Enriched in n‐3 Fatty Acids From Vegetable Oil or Fish Oil</article-title>,” <source>American Journal of Clinical Nutrition</source>
+<volume>63</volume> (<year>1996</year>): <fpage>116</fpage>–<lpage>122</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/ajcn/63.1.116</pub-id><pub-id pub-id-type="pmid">8604658</pub-id></mixed-citation></ref><ref id="vde70118-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="vde70118-cit-0027">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Bizikova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. E.</given-names>
+<surname>Linder</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L. B.</given-names>
+<surname>Mamo</surname>
+</string-name>, “<article-title>Trunk‐Dominant and Classic Facial Pemphigus Foliaceus in Dogs—Comparison of Anti‐Desmocollin‐1 and Anti‐Desmoglein‐1 Autoantibodies and Clinical Presentations</article-title>,” <source>Veterinary Dermatology</source>
+<volume>33</volume> (<year>2022</year>): <fpage>414</fpage>–<lpage>425</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.13094</pub-id><pub-id pub-id-type="pmid">35670648</pub-id></mixed-citation></ref><ref id="vde70118-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="vde70118-cit-0028">
+<string-name name-style="western">
+<given-names>M.‐J.</given-names>
+<surname>Chae</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.‐H.</given-names>
+<surname>Kang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.‐M.</given-names>
+<surname>Park</surname>
+</string-name>, “<article-title>Evaluation of Total Eosinophil Counts, Serum Allergen‐Specific IgE and Related Cytokines in Dogs With Atopic Dermatitis</article-title>,” <source>Animals</source>
+<volume>15</volume> (<year>2025</year>): <elocation-id>3219</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ani15213219</pub-id><pub-id pub-id-type="pmcid">PMC12609046</pub-id><pub-id pub-id-type="pmid">41227548</pub-id></mixed-citation></ref><ref id="vde70118-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="vde70118-cit-0029">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Koury</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ramirez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Xie</surname>
+</string-name>, et al., “<article-title>Phosphodiesterase 4D, miR‐203 and Selected Cytokines in the Peripheral Blood Are Associated With Canine Atopic Dermatitis</article-title>,” <source>PLoS One</source>
+<volume>14</volume> (<year>2019</year>): <elocation-id>e0218670</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0218670</pub-id><pub-id pub-id-type="pmcid">PMC6588236</pub-id><pub-id pub-id-type="pmid">31226136</pub-id></mixed-citation></ref><ref id="vde70118-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="vde70118-cit-0030">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Majewska</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Dembele</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Dziendzikowska</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Prostek</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Gajewska</surname>
+</string-name>, “<article-title>Cytokine and Lymphocyte Profiles in Dogs With Atopic Dermatitis After Allergen‐Specific Immunotherapy</article-title>,” <source>Vaccine</source>
+<volume>10</volume> (<year>2022</year>): <elocation-id>1037</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/vaccines10071037</pub-id><pub-id pub-id-type="pmcid">PMC9323343</pub-id><pub-id pub-id-type="pmid">35891200</pub-id></mixed-citation></ref><ref id="vde70118-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="vde70118-cit-0031">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Mazrier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. J.</given-names>
+<surname>Vogelnest</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. M.</given-names>
+<surname>Taylor</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Williamson</surname>
+</string-name>, “<article-title>Altered Plasma Cytokines in Dogs With Atopic Dermatitis</article-title>,” <source>Veterinary Dermatology</source>
+<volume>33</volume> (<year>2022</year>): <fpage>131</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.13044</pub-id><pub-id pub-id-type="pmcid">PMC9299684</pub-id><pub-id pub-id-type="pmid">34817106</pub-id></mixed-citation></ref><ref id="vde70118-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="vde70118-cit-0032">
+<string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Dinarello</surname>
+</string-name>, “<article-title>Biologic Basis for Interleukin‐1 in Disease</article-title>,” <source>Blood</source>
+<volume>87</volume> (<year>1996</year>): <fpage>2095</fpage>–<lpage>2147</lpage>.<pub-id pub-id-type="pmid">8630372</pub-id></mixed-citation></ref><ref id="vde70118-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="vde70118-cit-0033">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Scheller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Chalaris</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Schmidt‐Arras</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Rose‐John</surname>
+</string-name>, “<article-title>The Pro‐ and Anti‐Inflammatory Properties of the Cytokine Interleukin‐6</article-title>,” <source>Biochimica et Biophysica Acta</source>
+<volume>1813</volume> (<year>2011</year>): <fpage>878</fpage>–<lpage>888</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bbamcr.2011.01.034</pub-id><pub-id pub-id-type="pmid">21296109</pub-id></mixed-citation></ref><ref id="vde70118-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="vde70118-cit-0034">
+<string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Shachar</surname>
+</string-name> and <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Karin</surname>
+</string-name>, “<article-title>The Dual Roles of Inflammatory Cytokines and Chemokines in the Regulation of Autoimmune Diseases and Their Clinical Implications</article-title>,” <source>Journal of Leukocyte Biology</source>
+<volume>93</volume> (<year>2013</year>): <fpage>51</fpage>–<lpage>61</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1189/jlb.0612293</pub-id><pub-id pub-id-type="pmid">22949334</pub-id></mixed-citation></ref><ref id="vde70118-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="vde70118-cit-0035">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kanwal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. K.</given-names>
+<surname>Singh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. P.</given-names>
+<surname>Soman</surname>
+</string-name>, et al., “<article-title>Expression of Barrier Proteins in the Skin Lesions and Inflammatory Cytokines in Peripheral Blood Mononuclear Cells of Atopic Dogs</article-title>,” <source>Scientific Reports</source>
+<volume>11</volume> (<year>2021</year>): <elocation-id>11418</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-021-90992-z</pub-id><pub-id pub-id-type="pmcid">PMC8169657</pub-id><pub-id pub-id-type="pmid">34075152</pub-id></mixed-citation></ref><ref id="vde70118-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="vde70118-cit-0036">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Peng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Duan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Li</surname>
+</string-name>, “<article-title>Interleukin‐12: Structure, Function, and Its Impact in Colorectal Cancer</article-title>,” <source>Journal of Interferon &amp; Cytokine Research</source>
+<volume>44</volume> (<year>2024</year>): <fpage>158</fpage>–<lpage>169</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1089/jir.2023.0190</pub-id><pub-id pub-id-type="pmid">38498032</pub-id></mixed-citation></ref><ref id="vde70118-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="vde70118-cit-0037">
+<string-name name-style="western">
+<given-names>D. A.</given-names>
+<surname>Plager</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. M. F.</given-names>
+<surname>Torres</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. N.</given-names>
+<surname>Koch</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kita</surname>
+</string-name>, “<article-title>Gene Transcription Abnormalities in Canine Atopic Dermatitis and Related Human Eosinophilic Allergic Diseases</article-title>,” <source>Veterinary Immunology and Immunopathology</source>
+<volume>149</volume> (<year>2012</year>): <fpage>136</fpage>–<lpage>142</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.vetimm.2012.06.003</pub-id><pub-id pub-id-type="pmcid">PMC4459581</pub-id><pub-id pub-id-type="pmid">22749291</pub-id></mixed-citation></ref><ref id="vde70118-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="vde70118-cit-0038">
+<string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Nuttall</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. A.</given-names>
+<surname>Knight</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>McAleese</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Lamb</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. B.</given-names>
+<surname>Hill</surname>
+</string-name>, “<article-title>Expression of Th1, Th2 and Immunosuppressive Cytokine Gene Transcripts in Canine Atopic Dermatitis</article-title>,” <source>Clinical and Experimental Allergy</source>
+<volume>32</volume> (<year>2002</year>): <fpage>789</fpage>–<lpage>795</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1046/j.1365-2222.2002.01356.x</pub-id><pub-id pub-id-type="pmid">11994107</pub-id></mixed-citation></ref><ref id="vde70118-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="vde70118-cit-0039">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Schindler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. D.</given-names>
+<surname>Clark</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Dinarello</surname>
+</string-name>, “<article-title>Dissociation Between Interleukin‐1 Beta mRNA and Protein Synthesis in Human Peripheral Blood Mononuclear Cells</article-title>,” <source>Journal of Biological Chemistry</source>
+<volume>265</volume> (<year>1990</year>): <fpage>10232</fpage>–<lpage>10237</lpage>.<pub-id pub-id-type="pmid">2354999</pub-id></mixed-citation></ref><ref id="vde70118-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="vde70118-cit-0040">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Starr</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Howerth</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Gogal</surname>, <suffix>Jr.</suffix>
+</string-name>, et al., “<article-title>Characterization of the Serum and Skin Inflammatory Profile in Canine Pemphigus Foliaceus Using Multiplex Assay and Quantitative Real‐Time Polymerase Chain Reaction (qRT‐PCR)</article-title>,” <source>Veterinary Immunology and Immunopathology</source>
+<volume>262</volume> (<year>2023</year>): <elocation-id>110631</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.vetimm.2023.110631</pub-id><pub-id pub-id-type="pmid">37473673</pub-id></mixed-citation></ref><ref id="vde70118-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="vde70118-cit-0041">
+<string-name name-style="western">
+<given-names>N. R.</given-names>
+<surname>Sproston</surname>
+</string-name> and <string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Ashworth</surname>
+</string-name>, “<article-title>Role of C‐Reactive Protein at Sites of Inflammation and Infection</article-title>,” <source>Frontiers in Immunology</source>
+<volume>9</volume> (<year>2018</year>): <elocation-id>754</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fimmu.2018.00754</pub-id><pub-id pub-id-type="pmcid">PMC5908901</pub-id><pub-id pub-id-type="pmid">29706967</pub-id></mixed-citation></ref><ref id="vde70118-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="vde70118-cit-0042">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Malin</surname>
+</string-name> and <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Witkowska‐Piłaszewicz</surname>
+</string-name>, “<article-title>C‐Reactive Protein as a Diagnostic Marker in Dogs: A Review</article-title>,” <source>Animals: An Open Access Journal From MDPI</source>
+<volume>12</volume> (<year>2022</year>): <elocation-id>2888</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ani12202888</pub-id><pub-id pub-id-type="pmcid">PMC9598812</pub-id><pub-id pub-id-type="pmid">36290272</pub-id></mixed-citation></ref><ref id="vde70118-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="vde70118-cit-0043">
+<string-name name-style="western">
+<given-names>N. D.</given-names>
+<surname>Harvey</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Craigon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. C.</given-names>
+<surname>Shaw</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. C.</given-names>
+<surname>Blott</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G. C. W.</given-names>
+<surname>England</surname>
+</string-name>, “<article-title>Behavioural Differences in Dogs With Atopic Dermatitis Suggest Stress Could Be a Significant Problem Associated With Chronic Pruritus</article-title>,” <source>Animals</source>
+<volume>9</volume> (<year>2019</year>): <elocation-id>813</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ani9100813</pub-id><pub-id pub-id-type="pmcid">PMC6826574</pub-id><pub-id pub-id-type="pmid">31623070</pub-id></mixed-citation></ref><ref id="vde70118-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="vde70118-cit-0044">
+<string-name name-style="western">
+<given-names>L. R.</given-names>
+<surname>McAuliffe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. S.</given-names>
+<surname>Koch</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Serpell</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. L.</given-names>
+<surname>Campbell</surname>
+</string-name>, “<article-title>Associations Between Atopic Dermatitis and Anxiety, Aggression, and Fear‐Based Behaviors in Dogs</article-title>,” <source>Journal of the American Animal Hospital Association</source>
+<volume>58</volume> (<year>2022</year>): <fpage>161</fpage>–<lpage>167</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.5326/JAAHA-MS-7210</pub-id><pub-id pub-id-type="pmid">35793484</pub-id></mixed-citation></ref><ref id="vde70118-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="vde70118-cit-0045">
+<string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Herrmann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Kradischnig</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Skor</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Pakozdy</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Panakova</surname>
+</string-name>, “<article-title>Higher Prevalence of Seizure Activity in a Small Population of Atopic Dogs: A Retrospective Breed‐ and Age‐Matched Study</article-title>,” <source>Veterinary Dermatology</source>
+<volume>32</volume> (<year>2021</year>): <fpage>126</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.12913</pub-id><pub-id pub-id-type="pmid">33245178</pub-id></mixed-citation></ref><ref id="vde70118-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="vde70118-cit-0046">
+<string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Thyssen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.‐S.</given-names>
+<surname>Halling</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Schmid‐Grendelmeier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Guttman‐Yassky</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. I.</given-names>
+<surname>Silverberg</surname>
+</string-name>, “<article-title>Comorbidities of Atopic Dermatitis—What Does the Evidence Say?</article-title>,” <source>Journal of Allergy and Clinical Immunology</source>
+<volume>151</volume> (<year>2023</year>): <fpage>1155</fpage>–<lpage>1162</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jaci.2022.12.002</pub-id><pub-id pub-id-type="pmid">36621338</pub-id></mixed-citation></ref><ref id="vde70118-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="vde70118-cit-0047">
+<string-name name-style="western">
+<given-names>M. M.</given-names>
+<surname>Rizk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Bolton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Cathomas</surname>
+</string-name>, et al., “<article-title>Immune‐Targeted Therapies for Depression: Current Evidence for Antidepressant Effects of Monoclonal Antibodies</article-title>,” <source>Journal of Clinical Psychiatry</source>
+<volume>85</volume> (<year>2024</year>): <elocation-id>23nr15243</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.4088/JCP.23nr15243</pub-id><pub-id pub-id-type="pmcid">PMC11892342</pub-id><pub-id pub-id-type="pmid">38959503</pub-id></mixed-citation></ref><ref id="vde70118-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="vde70118-cit-0048">
+<string-name name-style="western">
+<given-names>A. S.</given-names>
+<surname>Mendiola</surname>
+</string-name> and <string-name name-style="western">
+<given-names>A. E.</given-names>
+<surname>Cardona</surname>
+</string-name>, “<article-title>The IL‐1β Phenomena in Neuroinflammatory Diseases</article-title>,” <source>Journal of Neural Transmission</source>
+<volume>125</volume> (<year>2018</year>): <fpage>781</fpage>–<lpage>795</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00702-017-1732-9</pub-id><pub-id pub-id-type="pmcid">PMC5699978</pub-id><pub-id pub-id-type="pmid">28534174</pub-id></mixed-citation></ref><ref id="vde70118-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="vde70118-cit-0049">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Kostic</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Carlson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Henke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Rohn</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Tipold</surname>
+</string-name>, “<article-title>Evaluation of IL‐1β Levels in Epilepsy and Traumatic Brain Injury in Dogs</article-title>,” <source>BMC Neuroscience</source>
+<volume>20</volume> (<year>2019</year>): <fpage>29</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12868-019-0509-5</pub-id><pub-id pub-id-type="pmcid">PMC6580646</pub-id><pub-id pub-id-type="pmid">31208341</pub-id></mixed-citation></ref><ref id="vde70118-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="vde70118-cit-0050">
+<string-name name-style="western">
+<given-names>E. L.</given-names>
+<surname>von Rüden</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Potschka</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Tipold</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>V. M.</given-names>
+<surname>Stein</surname>
+</string-name>, “<article-title>The Role of Neuroinflammation in Canine Epilepsy</article-title>,” <source>Veterinary Journal</source>
+<volume>298–9</volume> (<year>2023</year>): <elocation-id>106014</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2023.106014</pub-id><pub-id pub-id-type="pmid">37393038</pub-id></mixed-citation></ref></ref-list></back></article>

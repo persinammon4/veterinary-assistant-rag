@@ -1,0 +1,882 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vms371326" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Med Sci</journal-id><journal-id journal-id-type="iso-abbrev">Vet Med Sci</journal-id><journal-id journal-id-type="pmc-domain-id">3144</journal-id><journal-id journal-id-type="pmc-domain">vetmedsci</journal-id><journal-id journal-id-type="nlm-id">101678837</journal-id><journal-id journal-id-type="publisher-id">VMS3</journal-id><journal-title-group><journal-title>Veterinary Medicine and Science</journal-title></journal-title-group><issn pub-type="epub">2053-1095</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13739129</article-id><article-id pub-id-type="pmcid-ver">PMC13739129.1</article-id><article-id pub-id-type="pmcaid">13739129</article-id><article-id pub-id-type="pmcaiid">13739129</article-id><article-id pub-id-type="pmid">42986790</article-id><article-id pub-id-type="doi">10.1002/vms3.71326</article-id><article-id pub-id-type="publisher-id">VMS371326</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject><subj-group subj-group-type="heading"><subject>Ruminants</subject></subj-group></subj-group></article-categories><title-group><article-title>Prevalence, Associated Risk Factors, Farmers' Knowledge, and Farm Management Practices of Calf Coccidiosis in and Around Gondar City, Northwest Ethiopia</article-title></title-group><contrib-group><contrib id="vms371326-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Guto</surname><given-names initials="NT">Nibretu Tsegaye</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0004-9647-8363</contrib-id><xref rid="vms371326-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>nibret561@gmail.com</email></address></contrib><contrib id="vms371326-cr-0002" contrib-type="author"><name name-style="western"><surname>Zeleke</surname><given-names initials="YB">Yohannes Balework</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0001-3572-3669</contrib-id><xref rid="vms371326-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms371326-cr-0003" contrib-type="author"><name name-style="western"><surname>Wubie</surname><given-names initials="GA">Gebremikael Asnakew</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0000-0060-3176</contrib-id><xref rid="vms371326-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms371326-cr-0004" contrib-type="author"><name name-style="western"><surname>Hailu</surname><given-names initials="BK">Bezawit Kassaw</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0004-7996-727X</contrib-id><xref rid="vms371326-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms371326-cr-0005" contrib-type="author"><name name-style="western"><surname>Kenubih</surname><given-names initials="A">Ambaye</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-5481-0365</contrib-id><xref rid="vms371326-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib></contrib-group><aff id="vms371326-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Biomedical Sciences</named-content>
+<named-content content-type="organisation-division">College of Veterinary Medicine and Animal Sciences</named-content>
+<institution>University of Gondar</institution>
+<city>Gondar</city>
+<country country="ET">Ethiopia</country>
+</aff><aff id="vms371326-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pathobiology</named-content>
+<named-content content-type="organisation-division">College of Veterinary Medicine and Animal Sciences</named-content>
+<institution>University of Gondar</institution>
+<city>Gondar</city>
+<country country="ET">Ethiopia</country>
+</aff><pub-date pub-type="epub"><day>05</day><month>11</month><year>2026</year></pub-date><pub-date pub-type="collection"><month>11</month><year>2026</year></pub-date><volume>12</volume><issue seq="650">6</issue><issue-id pub-id-type="pmc-issue-id">522433</issue-id><issue-id pub-id-type="doi">10.1002/vms3.v12.6</issue-id><elocation-id>e71326</elocation-id><history><date date-type="rev-recd"><day>12</day><month>10</month><year>2026</year></date><date date-type="received"><day>17</day><month>6</month><year>2026</year></date><date date-type="accepted"><day>24</day><month>10</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>05</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>06</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-28 00:22:20.530"><day>28</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Medicine and Science</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VMS3-12-e71326.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VMS3-12-e71326.pdf"/><abstract><title>ABSTRACT</title><sec id="vms371326-sec-0010"><title>Background</title><p>Coccidiosis is an important enteric disease of calves caused by protozoan parasites of the genus <italic toggle="yes">Eimeria</italic>. Despite its impact on calf health, information on its occurrence, associated factors, and farm‐level management practices is limited in and around Gondar City, Northwest Ethiopia. This study was conducted to estimate the prevalence of calf coccidiosis, identify factors associated with <italic toggle="yes">Eimeria</italic> infection, and assess farmers' knowledge and farm management practices.</p></sec><sec id="vms371326-sec-0020"><title>Methods</title><p>A cross‐sectional study was conducted from December 2024 to June 2025. A two‐stage sampling procedure was employed to collect 256 faecal samples from calves up to 1 year of age across 71 randomly selected farms. Samples were examined for <italic toggle="yes">Eimeria</italic> oocysts using a flotation technique with saturated salt solution. Data were summarized using descriptive statistics, and factors associated with <italic toggle="yes">Eimeria</italic> infection were assessed using logistic regression analysis in SPSS version 30.</p></sec><sec id="vms371326-sec-0030"><title>Results</title><p>The overall prevalence of coccidiosis was 29.7% (76/256) at calf‐level and 59.2% (42/71) at farm‐level. Multivariable logistic regression analysis showed that age ≤6 months (AOR = 5.73), poor body condition (AOR = 14.46), herd size &gt;50 animals (AOR = 9.79), intensive farming (AOR = 7.34), river water (AOR = 10.24), and soil flooring (AOR = 6.81) were significantly associated with higher odds of Eimeria infection (<italic toggle="yes">p</italic> &lt; 0.05). In contrast, non‐weaned calves had significantly lower odds of infection compared to weaned calves (AOR = 0.19; <italic toggle="yes">p</italic> = 0.011). Assessment of farm practices showed that 84.5% of the farm owners had no knowledge of calf coccidiosis, improper waste disposal was practiced on 53.5% of the farms, and inadequate implementation of control measures was observed on 54.9% of the farms.</p></sec><sec id="vms371326-sec-0040"><title>Conclusions</title><p>The findings indicate that calf coccidiosis is an important health problem in the study area and emphasize the need for improved farm management, enhanced farmer knowledge, and effective control strategies.</p></sec></abstract><abstract id="vms371326-abs-0001" abstract-type="graphical"><p>This study found a high prevalence of calf coccidiosis in and around Gondar City, Ethiopia, with significant associations between infection and management‐related risk factors such as age, body condition, herd size, water source, and housing conditions, highlighting the need for improved control measures and targeted prevention strategies.
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VMS3-12-e71326-g002.webp"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vms371326-kwd-0001">calves</kwd><kwd id="vms371326-kwd-0002">coccidiosis</kwd><kwd id="vms371326-kwd-0003">Eimeria</kwd><kwd id="vms371326-kwd-0004">Gondar</kwd><kwd id="vms371326-kwd-0005">prevalence</kwd><kwd id="vms371326-kwd-0006">risk factors</kwd></kwd-group><counts><fig-count count="2"/><table-count count="7"/><page-count count="13"/><word-count count="9718"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>November 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:05.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="vms371326-sec-0050"><label>1</label><title>Introduction</title><p>Bovine coccidiosis is a globally important enteric disease of cattle, caused by protozoan parasites belonging to the genus <italic toggle="yes">Eimeria</italic> (Daugschies and Najdrowski <xref rid="vms371326-bib-0023" ref-type="bibr">2005</xref>). The disease imposes heavy economic losses on both dairy and beef operations worldwide (Sarfaraz et al. <xref rid="vms371326-bib-0059" ref-type="bibr">2025</xref>). In cattle, more than 20 <italic toggle="yes">Eimeria</italic> species have been described, of which <italic toggle="yes">Eimeria bovis</italic> and <italic toggle="yes">Eimeria zuernii</italic> are the most pathogenic and account for the majority of clinical outbreaks, particularly in young animals (Olivares‐Muñoz et al. <xref rid="vms371326-bib-0049" ref-type="bibr">2022</xref>). Calves up to 1 year of age are especially vulnerable because their immune systems are not yet fully mature, increasing the risk of both clinical and subclinical disease (Lopez‐Osorio et al. <xref rid="vms371326-bib-0037" ref-type="bibr">2020</xref>). Clinical coccidiosis is characterized by acute damage to the intestinal mucosa, resulting in diarrhoea (often haemorrhagic), dehydration, anorexia, weight loss, and, in severe cases, mortality (Tomczuk et al. <xref rid="vms371326-bib-0066" ref-type="bibr">2015</xref>). Subclinical infections, though less apparent, are equally detrimental to productivity, leading to reduced feed conversion efficiency, poor weight gain, and compromised long‐term performance, ultimately affecting age at first calving and lifetime milk yield (Ekawasti et al. <xref rid="vms371326-bib-0027" ref-type="bibr">2022</xref>).</p><p>Transmission occurs when calves ingest sporulated oocysts from contaminated feed, water, or bedding (Olivares‐Muñoz et al. <xref rid="vms371326-bib-0049" ref-type="bibr">2022</xref>). The epidemiology of bovine coccidiosis is complex and shaped by multiple interacting factors (Tamrat et al. <xref rid="vms371326-bib-0063" ref-type="bibr">2020</xref>). Among host‐related variables, age stands out as the most consistent predictor of infection risk; calves aged 1–6 months are most susceptible, with resistance gradually developing as they grow older. Management practices are equally critical. Poor pen hygiene, infrequent manure removal, high stocking densities, and housing calves together with adults all promote oocyst build‐up in the environment and increase infection pressure (Das et al. <xref rid="vms371326-bib-0021" ref-type="bibr">2015</xref>; Mathewos and Endale <xref rid="vms371326-bib-0041" ref-type="bibr">2024</xref>). Stressful events such as weaning, dehorning, transport, or abrupt diet changes can also trigger clinical disease by temporarily suppressing immunity (Razavi et al. <xref rid="vms371326-bib-0055" ref-type="bibr">2024</xref>). Environmental conditions also influence coccidiosis occurrence, as warm and humid climates favour oocyst sporulation and survival, contributing to higher prevalence during rainy seasons (Adinehbeigi et al. <xref rid="vms371326-bib-0002" ref-type="bibr">2018</xref>). The combined effect of these risk factors explains why the disease prevalence varies so widely across farms, regions, and production systems (Shamsi et al. <xref rid="vms371326-bib-0060" ref-type="bibr">2026</xref>; Disfani et al. <xref rid="vms371326-bib-0025" ref-type="bibr">2025</xref>).</p><p>In Ethiopia, livestock production is central to the national economy and supports millions of smallholder farmers. However, the sector faces major constraints from infectious and parasitic diseases, which remain leading causes of substantial losses in animal health and productivity (Tsouloufi et al. <xref rid="vms371326-bib-0067" ref-type="bibr">2023</xref>). Coccidiosis is among these constraints and continues to affect productivity, especially in intensive and semi‐intensive calf rearing systems. Several studies from different parts of Ethiopia have documented calf coccidiosis, with prevalence figures ranging from 18% to over 70% depending on location, season, and management (Tamrat et al. <xref rid="vms371326-bib-0063" ref-type="bibr">2020</xref>; Mathewos and Endale <xref rid="vms371326-bib-0041" ref-type="bibr">2024</xref>; Alemayehu et al. <xref rid="vms371326-bib-0003" ref-type="bibr">2013</xref>; Gebeyehu et al. <xref rid="vms371326-bib-0031" ref-type="bibr">2018</xref>; Ambaw et al. <xref rid="vms371326-bib-0007" ref-type="bibr">2025</xref>). Although these studies have investigated the prevalence and associated risk factors in various parts of the country, data from Gondar and its surroundings remain limited. To date, only one study exists, and it was conducted more than 7 years ago (Alemie and Duguma <xref rid="vms371326-bib-0004" ref-type="bibr">2020</xref>). Since then, farming practices have changed, livestock production systems have intensified in some areas, and environmental conditions have shifted, all of which could alter disease patterns. Furthermore, none of the previous studies in this area have examined farm management practices or farmers' awareness related to calf coccidiosis, which are important components for understanding disease prevention and control at the farm level. This is a notable gap because effective disease control depends not only on understanding biological risk factors but also on addressing how farmers manage their animals and perceive the disease. Therefore, the present cross‐sectional study was designed to estimate the current prevalence of <italic toggle="yes">Eimeria</italic> infection in calves up to 1 year of age; to identify the host, management, and environmental factors associated with infection; and to assess farm owners' awareness and management practices regarding calf coccidiosis in and around Gondar City, Northwest Ethiopia.</p></sec><sec id="vms371326-sec-0060"><label>2</label><title>Materials and Methods</title><sec id="vms371326-sec-0070"><label>2.1</label><title>Study Area</title><p>The study was conducted in and around Gondar City from December 2024 to June 2025. Gondar City is located in the Amhara Regional State of northwestern Ethiopia (Figure <xref rid="vms371326-fig-0001" ref-type="fig">1</xref>). The study area lies between 12.30° and 13.80°N latitude and 35.30° and 35.70°E longitude, with an average altitude of approximately 2220 m above sea level. The city is approximately 727 km from Addis Ababa, the capital city of Ethiopia. The mean annual rainfall is 1172 mm, and the average annual temperature is 19.7°C (Taddese et al. <xref rid="vms371326-bib-0062" ref-type="bibr">2021</xref>).</p><fig position="float" fig-type="FIGURE" id="vms371326-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Map of the study area showing the location of Ethiopia within Africa (inset), Ethiopia with the Amhara Region and Gondar City, and an enlarged view of Gondar City and surrounding districts where faecal samples were collected from dairy and beef farms. SNNPR, Southern Nations, Nationalities, and Peoples’ Region.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VMS3-12-e71326-g001.webp"/></fig><p>The predominant production system in the region is mixed crop‐livestock farming, and cattle are the most important livestock species reared in this region (Worku et al. <xref rid="vms371326-bib-0070" ref-type="bibr">2018</xref>). The study area encompasses three main cattle production systems: extensive, semi‑intensive, and intensive. Under the extensive system, cattle graze communally with little or no housing, and calves are kept alongside adults with minimal intervention. Semi‑intensive farms provide partial housing and daytime grazing with some supplementary feeding. Intensive operations, by contrast, keep cattle housed year‑round under zero‑grazing systems, relying on concentrate feeds and improved water supply (Food and Agriculture Organization of the United Nations <xref rid="vms371326-bib-0029" ref-type="bibr">2017</xref>). The study area experiences a shortage of tap water, and many farms rely on river water for their cattle, including intensive farms where water is fetched to housed calves. In the highlands of North Gondar, mixed crop‑livestock and transhumance systems are also common; during the rainy season, many farmers move cattle to lowland areas where feed and grazing land are more readily available (Tegegne et al. <xref rid="vms371326-bib-0064" ref-type="bibr">2009</xref>).</p><p>According to the Gondar City Administration Livestock Development Office (unpublished data), the city administration comprises 11 rural and 25 urban kebeles and has more than 600 cattle owners/handlers. In 2024, the estimated cattle population was approximately 91,000, of which about 61,000 were local breeds and 29,100 were crossbreeds.</p></sec><sec id="vms371326-sec-0080"><label>2.2</label><title>Study Population</title><p>The study population comprised both male and female calves up to 1 year of age. Calves were divided into two age categories: up to 6 months and &gt;6–12 months. The ages were determined using records from animal history logs maintained on intensive dairy farms, as well as through information obtained from farm owners. Based on breed, calves were classified as local or crossbred, determined through owner information and physical inspection. Body condition score was assessed using the criteria described by Nicholson and Butterworth (<xref rid="vms371326-bib-0047" ref-type="bibr">1986</xref>) (Supporting Information <xref rid="vms371326-supinfo-0001" ref-type="">1</xref>), with calves categorized as poor, medium, or good. The scoring system was originally developed for zebu cattle and was considered appropriate for the local breeds included in this study. A similar 1–9 scale was later developed for dairy cattle (Edmonson et al. <xref rid="vms371326-bib-0026" ref-type="bibr">1989</xref>). Although these systems were primarily developed for adult cattle, modified body condition scoring approaches based on palpation have been applied to calves (Raschke <xref rid="vms371326-bib-0054" ref-type="bibr">2007</xref>). Therefore, in the present study, body condition was assessed through palpation of anatomical landmarks rather than visual appraisal alone, which is considered more appropriate for young animals where fat deposition patterns differ from mature cattle.</p></sec><sec id="vms371326-sec-0090"><label>2.3</label><title>Sample Size Determination</title><p>The minimum sample size was calculated using the single population proportion formula described by Thrusfield and Christley (<xref rid="vms371326-bib-0065" ref-type="bibr">2018</xref>): <italic toggle="yes">n</italic> =<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-1" display="inline"><mml:mrow><mml:mrow><mml:mspace width="0.28em"/><mml:mfrac><mml:mrow><mml:mspace width="0.28em"/><mml:mi>p</mml:mi><mml:mspace width="0.28em"/><mml:mo>×</mml:mo><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mrow><mml:mn>1</mml:mn><mml:mo>−</mml:mo><mml:mi>p</mml:mi></mml:mrow><mml:mo stretchy="false">)</mml:mo></mml:mrow><mml:msup><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mrow><mml:mi>Z</mml:mi><mml:mi>α</mml:mi><mml:mo>/</mml:mo><mml:mn>2</mml:mn></mml:mrow><mml:mo stretchy="false">)</mml:mo></mml:mrow><mml:mn>2</mml:mn></mml:msup></mml:mrow><mml:msup><mml:mi>d</mml:mi><mml:mn>2</mml:mn></mml:msup></mml:mfrac></mml:mrow></mml:mrow></mml:math>, with the following assumptions: expected prevalence (<italic toggle="yes">p</italic>) of 21.1% from a previous study in Gondar City (Alemie and Duguma <xref rid="vms371326-bib-0004" ref-type="bibr">2020</xref>), 95% confidence level (<italic toggle="yes">Z</italic> = 1.96), and 5% margin of error (<italic toggle="yes">d</italic>). Accordingly, the minimum sample size (<italic toggle="yes">n</italic>) was found to be 256 calves.</p></sec><sec id="vms371326-sec-0100"><label>2.4</label><title>Study Design and Sampling Technique</title><p>A cross‐sectional study was conducted from December 2024 to June 2025 using a two‐stage sampling procedure. In the first stage, cattle‐owning households (farms) were randomly selected from the sampling frame (600) obtained from the Gondar City Administration Livestock Development Office. Selected farms were visited and screened for eligibility based on the presence of at least one calf up to 1 year of age and not treated with anticoccidials within the previous 2 weeks. Farms without eligible calves were excluded, and additional farms were randomly selected from the remaining sampling frame until sufficient farms were obtained. For the purpose of this study, a farm was defined as a household‐level production unit managed by an individual owner.</p><p>In the second stage, all eligible calves within the selected farms were identified through direct animal inventory. The number of calves sampled from each farm was determined using proportional allocation based on the number of eligible calves available on each farm. Within farms with more than one eligible calf, calves were selected using a simple random sampling method. Farms with only one eligible calf contributed that calf to the study. Farm selection and calf sampling continued until the required sample size of 256 calves was achieved, resulting in the inclusion of 71 farms. Farms were categorized as extensive (<italic toggle="yes">n</italic> = 20), semi‐intensive (<italic toggle="yes">n</italic> = 15), or intensive (<italic toggle="yes">n</italic> = 36) based on the production system definitions described in Section <xref rid="vms371326-sec-0070" ref-type="sec">2.1</xref>.</p></sec><sec id="vms371326-sec-0110"><label>2.5</label><title>Sample Collection</title><p>A fresh faecal sample of approximately 20 g was collected directly from the rectum of each calf using a sterile universal container. Each sample was placed in a clean, labelled glass bottle and transported in an ice box with ice packs to the Gondar University Veterinary Parasitology Laboratory on the same day. Samples were stored at 4°C in a refrigerator and processed within 48 h of arrival (Modrý et al. <xref rid="vms371326-bib-0045" ref-type="bibr">2017</xref>). During sample collection, relevant information, including the owner's name, date of sampling, age, sex, breed, body condition score, and tag number (if available), was recorded for each calf using a structured data recording sheet (Supporting Information <xref rid="vms371326-supinfo-0001" ref-type="">2</xref>). Weaning status was assessed through farmer interviews and calf management history. Calves were categorized as weaned if they had been separated from the dam and were no longer receiving milk, while calves still receiving milk were classified as non‐weaned.</p></sec><sec id="vms371326-sec-0120"><label>2.6</label><title>Faecal Examination</title><p>A simple flotation technique was applied to concentrate coccidian oocysts. Briefly, approximately 3 g of faecal material was placed in a beaker, followed by the addition of 42 mL of saturated salt (sodium chloride) flotation solution. The mixture was thoroughly stirred to obtain a homogeneous faecal suspension, which was then poured through a tea strainer into a second beaker. From this beaker, the suspension was transferred into a test tube, which was gently filled to form a convex meniscus at the top. A coverslip was carefully placed over the opening of the test tube to trap oocysts on the surface, and the setup was allowed to stand for 20 min (the detailed procedure is provided in Supporting Information 3). After this period, the coverslip was removed and placed on a microscope slide for examination under a microscope (Zajac et al. <xref rid="vms371326-bib-0072" ref-type="bibr">2021</xref>). A photomicrograph of the detected <italic toggle="yes">Eimeria</italic> oocyst is presented in Supporting Information <xref rid="vms371326-supinfo-0001" ref-type="">4</xref>.</p></sec><sec id="vms371326-sec-0130"><label>2.7</label><title>Assessment of Farm Management Practices</title><p>A semi‐structured questionnaire (Supporting Information <xref rid="vms371326-supinfo-0001" ref-type="">5</xref>) was administered to 71 farm owners available during the sampling period to assess farm management practices and farmers’ knowledge of calf coccidiosis. The questionnaire covered hygiene practices, waste disposal, calf housing, colostrum feeding, history and treatment of diarrhoea, calf–adult cattle contact, preventive measures, and owner‐related characteristics, including education level, farming experience, training status, and animal‐related educational background. Additional information was obtained through direct observation of farm conditions. Facility‐based indicators, including ventilation, footbaths, isolation facilities, housing separation, overcrowding, and floor condition, were assessed for descriptive purposes only on semi‐intensive and intensive farms where housing facilities were present (<italic toggle="yes">n</italic> = 51). For analysis of factors associated with <italic toggle="yes">Eimeria</italic> infection, calf–adult cattle contact, overcrowding, housing separation, and floor type were operationally classified for calves across all three production systems. In extensive farms, calves were classified as having contact with adult cattle because they shared grazing areas with adult animals, as not overcrowded because they were not confined in housing structures, as unseparated because separate calf housing was absent, and as having soil floors because they were maintained on natural ground. These operational classifications enabled the inclusion of these variables in the association analysis across all production systems, although the corresponding facility‐based conditions were not directly observed in extensive farms.</p></sec><sec id="vms371326-sec-0140"><label>2.8</label><title>Data Management and Statistical Analysis</title><p>Data collected from each examined calf, including laboratory results, animal characteristics, and management‐related factors, were recorded in a Microsoft Excel database. The dataset was cleaned, coded, and summarized using descriptive statistics, including frequencies, proportions, and percentages. Statistical analysis was performed using the Statistical Package for the Social Sciences (SPSS) version 30. Calf‐level prevalence was calculated as the proportion of <italic toggle="yes">Eimeria</italic>‐positive calves among all examined calves, while farm‐level prevalence was calculated as the proportion of farms with at least one positive calf. Associations between explanatory variables and <italic toggle="yes">Eimeria</italic> infection status were assessed using univariable and multivariable logistic regression. Variables with a <italic toggle="yes">p</italic> value ≤0.25 and without evidence of collinearity were included in the multivariable logistic regression model. This selection criterion was used to retain potentially important variables and minimize the effect of confounding. Multicollinearity among explanatory variables was evaluated using variance inflation factors (VIFs) and tolerance values; variables with VIF values &lt;5 were considered free from problematic multicollinearity. The goodness‐of‐fit of the final multivariable logistic regression model was assessed using the Hosmer–Lemeshow test, with a <italic toggle="yes">p</italic> value &gt;0.05 indicating adequate model fit (Audige <xref rid="vms371326-bib-0010" ref-type="bibr">2005</xref>). Statistical significance was declared at <italic toggle="yes">p</italic> &lt; 0.05.</p></sec></sec><sec id="vms371326-sec-0150"><label>3</label><title>Results</title><sec id="vms371326-sec-0160"><label>3.1</label><title>Demographic Characteristics of Farm Owners</title><p>A total of 71 farm owners were surveyed in the study area. Most farm owners were male (71.8%), and the majority had primary education or above (60.6%). Farms were typically managed by the owners themselves (97.2%). Although over half of the respondents (63.4%) had received training related to calf management, very few had an animal‐related academic background. In terms of experience, almost half (47.9%) had less than 10 years of farm experience, while 52.1% had 10 years or more (Table <xref rid="vms371326-tbl-0001" ref-type="table">1</xref>).</p><table-wrap position="float" id="vms371326-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Demographic characteristics of farm owners in and around Gondar City (<italic toggle="yes">n</italic> = 71).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Owner characteristic</th><th align="center" rowspan="1" colspan="1">Category</th><th align="center" rowspan="1" colspan="1">Frequency</th><th align="center" rowspan="1" colspan="1">Percentage</th></tr></thead><tbody><tr><td rowspan="2" align="left" colspan="1">Sex of owners</td><td align="center" rowspan="1" colspan="1">Male</td><td align="center" rowspan="1" colspan="1">51</td><td align="center" rowspan="1" colspan="1">71.8</td></tr><tr><td align="center" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">20</td><td align="center" rowspan="1" colspan="1">28.2</td></tr><tr><td rowspan="2" align="left" colspan="1">Level of education</td><td align="center" rowspan="1" colspan="1">Illiterates</td><td align="center" rowspan="1" colspan="1">28</td><td align="center" rowspan="1" colspan="1">39.4</td></tr><tr><td align="center" rowspan="1" colspan="1">Primary and above</td><td align="center" rowspan="1" colspan="1">43</td><td align="center" rowspan="1" colspan="1">60.6</td></tr><tr><td rowspan="2" align="left" colspan="1">Person who manages the farm</td><td align="center" rowspan="1" colspan="1">Owner</td><td align="center" rowspan="1" colspan="1">69</td><td align="center" rowspan="1" colspan="1">97.2</td></tr><tr><td align="center" rowspan="1" colspan="1">Employer</td><td align="center" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">2.8</td></tr><tr><td rowspan="2" align="left" colspan="1">Owner received training</td><td align="center" rowspan="1" colspan="1">Yes</td><td align="center" rowspan="1" colspan="1">45</td><td align="center" rowspan="1" colspan="1">63.4</td></tr><tr><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">26</td><td align="center" rowspan="1" colspan="1">36.6</td></tr><tr><td rowspan="2" align="left" colspan="1">Years of farm experience</td><td align="center" rowspan="1" colspan="1">&lt;10</td><td align="center" rowspan="1" colspan="1">34</td><td align="center" rowspan="1" colspan="1">47.9</td></tr><tr><td align="center" rowspan="1" colspan="1">&gt;10</td><td align="center" rowspan="1" colspan="1">37</td><td align="center" rowspan="1" colspan="1">52.1</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms371326-sec-0170"><label>3.2</label><title>Assessment of Farm Management Practices and Farmers Knowledge</title><p>Assessment of the 71 farms revealed notable gaps in calf management practices and disease awareness. Feeding and watering hygiene and colostrum feeding were practiced on more than half of the farms, whereas proper waste disposal and general control measures were less commonly practiced. Awareness of coccidiosis and calf vaccination among farm owners was low, despite a high reported history of diarrhoea. Details are presented in Table <xref rid="vms371326-tbl-0002" ref-type="table">2</xref>.</p><table-wrap position="float" id="vms371326-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Assessment of calf management practices, disease awareness, and preventive measures among farms in and around Gondar City (<italic toggle="yes">n</italic> = 71).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Parameter</th><th align="center" rowspan="1" colspan="1">Yes, n (%)</th><th align="center" rowspan="1" colspan="1">No, n (%)</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Feeding and watering hygiene practised</td><td align="center" rowspan="1" colspan="1">39 (54.9)</td><td align="center" rowspan="1" colspan="1">32 (45.1)</td></tr><tr><td align="left" rowspan="1" colspan="1">Proper waste disposal practiced</td><td align="center" rowspan="1" colspan="1">33 (46.5)</td><td align="center" rowspan="1" colspan="1">38 (53.5)</td></tr><tr><td align="left" rowspan="1" colspan="1">Knowledge of coccidiosis</td><td align="center" rowspan="1" colspan="1">11 (15.5)</td><td align="center" rowspan="1" colspan="1">60 (84.5)</td></tr><tr><td align="left" rowspan="1" colspan="1">History of diarrhoea on the farm</td><td align="center" rowspan="1" colspan="1">70 (98.6)</td><td align="center" rowspan="1" colspan="1">1 (1.4)</td></tr><tr><td align="left" rowspan="1" colspan="1">Diarrhoea treatment provided</td><td align="center" rowspan="1" colspan="1">54 (76.1)</td><td align="center" rowspan="1" colspan="1">17 (23.9)</td></tr><tr><td align="left" rowspan="1" colspan="1">General control measures implemented</td><td align="center" rowspan="1" colspan="1">32 (45.1)</td><td align="center" rowspan="1" colspan="1">39 (54.9)</td></tr><tr><td align="left" rowspan="1" colspan="1">Owner awareness of calf vaccination</td><td align="center" rowspan="1" colspan="1">15 (21.1)</td><td align="center" rowspan="1" colspan="1">56 (78.9)</td></tr><tr><td align="left" rowspan="1" colspan="1">Colostrum feeding practiced</td><td align="center" rowspan="1" colspan="1">53 (74.6)</td><td align="center" rowspan="1" colspan="1">18 (25.4)</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms371326-sec-0180"><label>3.3</label><title>Researcher's on‐Site Observational Evaluation</title><p>The researcher's observations on semi‑intensive and intensive farms (n = 51) are summarized in Table <xref rid="vms371326-tbl-0003" ref-type="table">3</xref>. Isolation facilities were lacking on most farms (84.5%), and footbaths were present on very few farms (9.9%). Overcrowding was observed on nearly 40% of farms, and rough or wet floors were common (63.4%).</p><table-wrap position="float" id="vms371326-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Findings based on the researcher's observation on semi‑intensive and intensive farms in and around Gondar City (<italic toggle="yes">n</italic> = 51).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Farm assessment indicator</th><th align="center" rowspan="1" colspan="1">Yes, n (%)</th><th align="center" rowspan="1" colspan="1">No, n (%)</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Isolation facility for sick animals</td><td align="center" rowspan="1" colspan="1">8 (15.7)</td><td align="center" rowspan="1" colspan="1">43 (84.3)</td></tr><tr><td align="left" rowspan="1" colspan="1">Housing partitioned by age group</td><td align="center" rowspan="1" colspan="1">35 (68.6)</td><td align="center" rowspan="1" colspan="1">16 (31.4)</td></tr><tr><td align="left" rowspan="1" colspan="1">Calf–adult cattle contact</td><td align="center" rowspan="1" colspan="1">18 (35.3)</td><td align="center" rowspan="1" colspan="1">33 (64.7)</td></tr><tr><td align="left" rowspan="1" colspan="1">Adequate ventilation</td><td align="center" rowspan="1" colspan="1">37 (72.5)</td><td align="center" rowspan="1" colspan="1">14 (27.5)</td></tr><tr><td align="left" rowspan="1" colspan="1">Footbath at the farm entrance</td><td align="center" rowspan="1" colspan="1">5 (9.8)</td><td align="center" rowspan="1" colspan="1">46 (90.2)</td></tr><tr><td align="left" rowspan="1" colspan="1">Overcrowding of cattle</td><td align="center" rowspan="1" colspan="1">20 (39.2)</td><td align="center" rowspan="1" colspan="1">31 (60.8)</td></tr><tr><td align="left" rowspan="1" colspan="1">Pen floor condition (rough or wet)</td><td align="center" rowspan="1" colspan="1">32 (62.7)</td><td align="center" rowspan="1" colspan="1">19 (37.3)</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms371326-sec-0190"><label>3.4</label><title>Farm Level Prevalence</title><p>Out of the 71 total farms surveyed, 42 farms (59.2%) had at least one calf that tested positive for coccidiosis, while 29 farms (40.8%) had no positive cases. This indicates that calf coccidiosis was present in more than half of the farms included in the study.</p></sec><sec id="vms371326-sec-0200"><label>3.5</label><title>Prevalence of <italic toggle="yes">Eimeria</italic> Infection</title><p>Out of 256 faecal samples tested, 76 were positive for <italic toggle="yes">Eimeria</italic> oocysts, resulting in an overall calf‐level prevalence of 29.7% (95% CI: 24.2%–35.8%). When considering host‐related factors (Table <xref rid="vms371326-tbl-0004" ref-type="table">4</xref>), the prevalence of <italic toggle="yes">Eimeria</italic> infection varied across the different categories. Higher prevalence was observed among calves aged ≤6 months (36.9%), those with poor body condition (65.3%), weaned calves (43.3%), and calves from herds with more than 50 animals (55.2%). The prevalence was relatively similar between male (32.1%) and female calves (27.8%) and between local (36.8%) and crossbred calves (26.0%).</p><table-wrap position="float" id="vms371326-tbl-0004" content-type="TABLE" orientation="portrait"><label>TABLE 4</label><caption><p>Prevalence of calf coccidiosis according to host‐related factors in and around Gondar City (<italic toggle="yes">n</italic> = 256).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Variables</th><th align="center" rowspan="1" colspan="1">Category</th><th align="center" rowspan="1" colspan="1">Total examined, n</th><th align="center" rowspan="1" colspan="1">Positives, n (%)</th></tr></thead><tbody><tr><td rowspan="2" align="left" colspan="1">Sex</td><td align="center" rowspan="1" colspan="1">Male</td><td align="center" rowspan="1" colspan="1">112</td><td align="center" rowspan="1" colspan="1">36 (32.1)</td></tr><tr><td align="center" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">144</td><td align="center" rowspan="1" colspan="1">40 (27.8)</td></tr><tr><td rowspan="2" align="left" colspan="1">Breed</td><td align="center" rowspan="1" colspan="1">Local</td><td align="center" rowspan="1" colspan="1">87</td><td align="center" rowspan="1" colspan="1">32 (36.8)</td></tr><tr><td align="center" rowspan="1" colspan="1">Cross</td><td align="center" rowspan="1" colspan="1">169</td><td align="center" rowspan="1" colspan="1">44 (26.0)</td></tr><tr><td rowspan="2" align="left" colspan="1">Age</td><td align="center" rowspan="1" colspan="1">≤6 months</td><td align="center" rowspan="1" colspan="1">141</td><td align="center" rowspan="1" colspan="1">52 (36.9)</td></tr><tr><td align="center" rowspan="1" colspan="1">&gt;6–12 months</td><td align="center" rowspan="1" colspan="1">115</td><td align="center" rowspan="1" colspan="1">24 (20.9)</td></tr><tr><td rowspan="3" align="left" colspan="1">Body condition</td><td align="center" rowspan="1" colspan="1">Good</td><td align="center" rowspan="1" colspan="1">86</td><td align="center" rowspan="1" colspan="1">6 (7.0)</td></tr><tr><td align="center" rowspan="1" colspan="1">Medium</td><td align="center" rowspan="1" colspan="1">98</td><td align="center" rowspan="1" colspan="1">23 (23.5)</td></tr><tr><td align="center" rowspan="1" colspan="1">Poor</td><td align="center" rowspan="1" colspan="1">72</td><td align="center" rowspan="1" colspan="1">47 (65.3)</td></tr><tr><td rowspan="2" align="left" colspan="1">Weaning status</td><td align="center" rowspan="1" colspan="1">Weaned</td><td align="center" rowspan="1" colspan="1">90</td><td align="center" rowspan="1" colspan="1">39 (43.3)</td></tr><tr><td align="center" rowspan="1" colspan="1">Non‐weaned</td><td align="center" rowspan="1" colspan="1">166</td><td align="center" rowspan="1" colspan="1">37 (22.3)</td></tr><tr><td rowspan="3" align="left" colspan="1">Herd size</td><td align="center" rowspan="1" colspan="1">&lt;10 animals</td><td align="center" rowspan="1" colspan="1">119</td><td align="center" rowspan="1" colspan="1">28 (23.5)</td></tr><tr><td align="center" rowspan="1" colspan="1">10–50 animals</td><td align="center" rowspan="1" colspan="1">108</td><td align="center" rowspan="1" colspan="1">32 (29.6)</td></tr><tr><td align="center" rowspan="1" colspan="1">&gt;50 animals</td><td align="center" rowspan="1" colspan="1">29</td><td align="center" rowspan="1" colspan="1">16 (55.2)</td></tr><tr><td align="left" rowspan="1" colspan="1">Total</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">256</td><td align="center" rowspan="1" colspan="1">76 (29.7)</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>Management and environmental factors were assessed in relation to calf coccidiosis prevalence (Table <xref rid="vms371326-tbl-0005" ref-type="table">5</xref>). Prevalence varied across farming systems, with higher infection observed in intensively managed calves. Higher prevalence was also observed in unseparated housing, overcrowded conditions, and among calves with soil flooring. In contrast, prevalence was similar between calves from farms where proper colostrum feeding was practiced (29.7%) and those from farms where it was not practiced (29.3%). Water source also showed variation in prevalence, with the highest infection observed among calves provided with river water. The distribution of water sources across production systems showed that river water was used in all systems: all 20 extensive farms, seven of 15 semi‑intensive farms, and 16 of 36 intensive farms, reflecting tap water shortages in the area. Across all calves, 151 used river water, 30 used underground water, and 75 used tap water. The VIF indicated no substantial multicollinearity between farming system and water source (VIF = 1.59).</p><table-wrap position="float" id="vms371326-tbl-0005" content-type="TABLE" orientation="portrait"><label>TABLE 5</label><caption><p>Prevalence of calf coccidiosis according to farm management and environmental factors in and around Gondar City (<italic toggle="yes">n</italic> = 256).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Variable</th><th align="center" rowspan="1" colspan="1">Category</th><th align="center" rowspan="1" colspan="1">Calves examined, n</th><th align="center" rowspan="1" colspan="1">Positives, n (%)</th></tr></thead><tbody><tr><td rowspan="3" align="left" colspan="1">Farming system</td><td align="center" rowspan="1" colspan="1">Extensive</td><td align="center" rowspan="1" colspan="1">63</td><td align="center" rowspan="1" colspan="1">9 (14.3)</td></tr><tr><td align="center" rowspan="1" colspan="1">Semi‐intensive</td><td align="center" rowspan="1" colspan="1">53</td><td align="center" rowspan="1" colspan="1">9 (17.0)</td></tr><tr><td align="center" rowspan="1" colspan="1">Intensive</td><td align="center" rowspan="1" colspan="1">140</td><td align="center" rowspan="1" colspan="1">58 (41.4)</td></tr><tr><td rowspan="2" align="left" colspan="1">Proper colostrum feeding</td><td align="center" rowspan="1" colspan="1">Yes</td><td align="center" rowspan="1" colspan="1">192</td><td align="center" rowspan="1" colspan="1">56 (29.2)</td></tr><tr><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">64</td><td align="center" rowspan="1" colspan="1">20 (31.3)</td></tr><tr><td rowspan="2" align="left" colspan="1">House condition</td><td align="center" rowspan="1" colspan="1">Separated</td><td align="center" rowspan="1" colspan="1">202</td><td align="center" rowspan="1" colspan="1">54 (26.7)</td></tr><tr><td align="center" rowspan="1" colspan="1">Unseparated</td><td align="center" rowspan="1" colspan="1">54</td><td align="center" rowspan="1" colspan="1">22 (40.7)</td></tr><tr><td rowspan="3" align="left" colspan="1">Water source</td><td align="center" rowspan="1" colspan="1">Tap water</td><td align="center" rowspan="1" colspan="1">75</td><td align="center" rowspan="1" colspan="1">11 (14.7)</td></tr><tr><td align="center" rowspan="1" colspan="1">Underground</td><td align="center" rowspan="1" colspan="1">30</td><td align="center" rowspan="1" colspan="1">9 (30.0)</td></tr><tr><td align="center" rowspan="1" colspan="1">River</td><td align="center" rowspan="1" colspan="1">151</td><td align="center" rowspan="1" colspan="1">56 (37.1)</td></tr><tr><td rowspan="2" align="left" colspan="1">Calf–adult cattle contact</td><td align="center" rowspan="1" colspan="1">Yes</td><td align="center" rowspan="1" colspan="1">202</td><td align="center" rowspan="1" colspan="1">60 (29.7)</td></tr><tr><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">54</td><td align="center" rowspan="1" colspan="1">16 (29.3)</td></tr><tr><td rowspan="2" align="left" colspan="1">Floor type</td><td align="center" rowspan="1" colspan="1">Concrete</td><td align="center" rowspan="1" colspan="1">146</td><td align="center" rowspan="1" colspan="1">35 (24.0)</td></tr><tr><td align="center" rowspan="1" colspan="1">Soil</td><td align="center" rowspan="1" colspan="1">110</td><td align="center" rowspan="1" colspan="1">41 (37.3)</td></tr><tr><td rowspan="2" align="left" colspan="1">Overcrowding</td><td align="center" rowspan="1" colspan="1">Yes</td><td align="center" rowspan="1" colspan="1">107</td><td align="center" rowspan="1" colspan="1">40 (37.4)</td></tr><tr><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">149</td><td align="center" rowspan="1" colspan="1">36 (24.2)</td></tr><tr><td align="left" rowspan="1" colspan="1">Total</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">256</td><td align="center" rowspan="1" colspan="1">76 (29.7)</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms371326-sec-0210"><label>3.6</label><title>Factors Associated With <italic toggle="yes">Eimeria</italic> Infection</title><p>In the univariable logistic regression analysis, more than 20 potential animal‐related and farm management and environmental factors were assessed for their association with Eimeria infection among calves. Animal‐related factors included age, breed, sex, body condition, and weaning status, whereas farm management and environmental factors included farming system, total herd size, housing separation, overcrowding, floor type, and water source. These factors were considered epidemiologically relevant because farm management, housing conditions, and environmental conditions may influence faecal contamination and exposure to <italic toggle="yes">Eimeria</italic> oocysts. Variables with <italic toggle="yes">p</italic> &lt; 0.25 in the univariable analysis were considered for inclusion in the multivariable logistic regression model.</p><p>Multicollinearity among the predictor variables was assessed using the VIF. All variables included in the final model had VIF values below 5, ranging from 1.18 to 1.98, indicating no evidence of problematic multicollinearity. The Hosmer–Lemeshow goodness‐of‐fit test showed a <italic toggle="yes">χ</italic>
+<sup>2</sup> value of 14.486 with 8 degrees of freedom and a <italic toggle="yes">p</italic> value of 0.070, indicating an adequate fit of the final model.</p><p>The final multivariable logistic regression model identified several factors significantly associated (<italic toggle="yes">p</italic> &lt; 0.05) with <italic toggle="yes">Eimeria</italic> infection (Table <xref rid="vms371326-tbl-0006" ref-type="table">6</xref>). Calves aged ≤6 months had higher odds of infection than those aged &gt;6–12 months (AOR = 5.73). Compared with calves in good body condition, those in medium and poor body condition had significantly higher odds of infection (AOR = 3.57 and 14.46, respectively). Non‐weaned calves had lower odds of infection than weaned calves (AOR = 0.19). Among the farm management and environmental factors, intensive farming systems (AOR = 7.34), herd sizes &gt;50 animals (AOR = 9.79), soil flooring (AOR = 6.81), and river water sources (AOR = 10.24) were significantly associated with increased odds of <italic toggle="yes">Eimeria</italic> infection. In contrast, semi‐intensive farming, medium‐sized herds, underground water sources, housing separation, and overcrowding were not significantly associated (<italic toggle="yes">p</italic> &gt; 0.05) with infection after adjustment for other variables in the model. Breed and sex were also not significantly associated with infection.</p><table-wrap position="float" id="vms371326-tbl-0006" content-type="TABLE" orientation="portrait"><label>TABLE 6</label><caption><p>Univariable and multivariable logistic regression analysis of factors associated with <italic toggle="yes">Eimeria</italic> infection among calves in and around Gondar City (<italic toggle="yes">n</italic> = 256).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th align="left" rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1"/><th colspan="2" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Test result</th><th colspan="2" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Univariate</th><th colspan="2" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Multivariate</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Variable</th><th align="center" rowspan="1" colspan="1">Category</th><th align="center" rowspan="1" colspan="1">Positive, n (%)</th><th align="center" rowspan="1" colspan="1">Negative, n (%)</th><th align="center" rowspan="1" colspan="1">COR (95% CI)</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> value</th><th align="center" rowspan="1" colspan="1">AOR (95% CI)</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> value</th></tr></thead><tbody><tr><td rowspan="2" align="left" colspan="1">Age</td><td align="center" rowspan="1" colspan="1">&gt;6–12 months</td><td align="center" rowspan="1" colspan="1">24 (20.9)</td><td align="center" rowspan="1" colspan="1">91 (79.1)</td><td align="center" rowspan="1" colspan="1">Ref</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">Ref</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="center" rowspan="1" colspan="1">≤6 months</td><td align="center" rowspan="1" colspan="1">52 (36.9)</td><td align="center" rowspan="1" colspan="1">89 (63.1)</td><td align="center" rowspan="1" colspan="1">2.22 (1.26–3.90)</td><td align="center" rowspan="1" colspan="1">0.006</td><td align="center" rowspan="1" colspan="1">5.73 (1.66–19.78)</td><td align="center" rowspan="1" colspan="1">0.006</td></tr><tr><td rowspan="2" align="left" colspan="1">Breed</td><td align="center" rowspan="1" colspan="1">Local</td><td align="center" rowspan="1" colspan="1">32 (36.8)</td><td align="center" rowspan="1" colspan="1">55 (63.2)</td><td align="center" rowspan="1" colspan="1">Ref</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">Ref</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="center" rowspan="1" colspan="1">Cross</td><td align="center" rowspan="1" colspan="1">44 (26.0)</td><td align="center" rowspan="1" colspan="1">125 (74.0)</td><td align="center" rowspan="1" colspan="1">0.61 (0.35–1.05)</td><td align="center" rowspan="1" colspan="1">0.076</td><td align="center" rowspan="1" colspan="1">0.36 (0.12–1.12)</td><td align="center" rowspan="1" colspan="1">0.078</td></tr><tr><td rowspan="2" align="left" colspan="1">Sex</td><td align="center" rowspan="1" colspan="1">Male</td><td align="center" rowspan="1" colspan="1">36 (32.1)</td><td align="center" rowspan="1" colspan="1">76(67.9)</td><td align="center" rowspan="1" colspan="1">Ref</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="center" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">40 (27.8)</td><td align="center" rowspan="1" colspan="1">104 (72.2)</td><td align="center" rowspan="1" colspan="1">0.81 (0.47–1.39)</td><td align="center" rowspan="1" colspan="1">0.449</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td rowspan="3" align="left" colspan="1">Body condition</td><td align="center" rowspan="1" colspan="1">Good</td><td align="center" rowspan="1" colspan="1">6 (7.0)</td><td align="center" rowspan="1" colspan="1">80 (93.0)</td><td align="center" rowspan="1" colspan="1">Ref</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">Ref</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="center" rowspan="1" colspan="1">Medium</td><td align="center" rowspan="1" colspan="1">23 (23.5)</td><td align="center" rowspan="1" colspan="1">75 (76.5)</td><td align="center" rowspan="1" colspan="1">4.09 (1.58–10.59)</td><td align="center" rowspan="1" colspan="1">0.004</td><td align="center" rowspan="1" colspan="1">3.57 (1.06–12.07)</td><td align="center" rowspan="1" colspan="1">0.040</td></tr><tr><td align="center" rowspan="1" colspan="1">Poor</td><td align="center" rowspan="1" colspan="1">47 (65.3)</td><td align="center" rowspan="1" colspan="1">25 (34.7)</td><td align="center" rowspan="1" colspan="1">25.07 (9.59–65.54)</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td><td align="center" rowspan="1" colspan="1">14.46 (4.11–50.81)</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td rowspan="2" align="left" colspan="1">Weaning status</td><td align="center" rowspan="1" colspan="1">Weaned</td><td align="center" rowspan="1" colspan="1">39 (43.3)</td><td align="center" rowspan="1" colspan="1">51 (56.7)</td><td align="center" rowspan="1" colspan="1">Ref</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">Ref</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="center" rowspan="1" colspan="1">Non‐weaned</td><td align="center" rowspan="1" colspan="1">37 (22.3)</td><td align="center" rowspan="1" colspan="1">129 (77.7)</td><td align="center" rowspan="1" colspan="1">0.38 (0.21–0.65)</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td><td align="center" rowspan="1" colspan="1">0.19 (0.06–0.69)</td><td align="center" rowspan="1" colspan="1">0.011</td></tr><tr><td rowspan="3" align="left" colspan="1">Farming system</td><td align="center" rowspan="1" colspan="1">Extensive</td><td align="center" rowspan="1" colspan="1">9 (14.3)</td><td align="center" rowspan="1" colspan="1">54 (85.7)</td><td align="center" rowspan="1" colspan="1">Ref</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">Ref</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="center" rowspan="1" colspan="1">Semi‐intensive</td><td align="center" rowspan="1" colspan="1">9 (17.0)</td><td align="center" rowspan="1" colspan="1">44 (83.0)</td><td align="center" rowspan="1" colspan="1">1.23 (0.45–3.36)</td><td align="center" rowspan="1" colspan="1">0.690</td><td align="center" rowspan="1" colspan="1">0.30 (0.06–1.45)</td><td align="center" rowspan="1" colspan="1">0.134</td></tr><tr><td align="center" rowspan="1" colspan="1">Intensive</td><td align="center" rowspan="1" colspan="1">58 (41.4)</td><td align="center" rowspan="1" colspan="1">82 (58.6)</td><td align="center" rowspan="1" colspan="1">4.24 (1.94–9.27)</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td><td align="center" rowspan="1" colspan="1">7.34 (1.62– 33.21)</td><td align="center" rowspan="1" colspan="1">0.010</td></tr><tr><td rowspan="3" align="left" colspan="1">Total herd size</td><td align="center" rowspan="1" colspan="1">&lt;10 animals</td><td align="center" rowspan="1" colspan="1">28 (23.5)</td><td align="center" rowspan="1" colspan="1">91 (76.5)</td><td align="center" rowspan="1" colspan="1">Ref</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">Ref</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="center" rowspan="1" colspan="1">10–50</td><td align="center" rowspan="1" colspan="1">32 (29.6)</td><td align="center" rowspan="1" colspan="1">76 (70.4)</td><td align="center" rowspan="1" colspan="1">1.37 (0.76–2.47)</td><td align="center" rowspan="1" colspan="1">0.299</td><td align="center" rowspan="1" colspan="1">1.87 (0.48–7.25)</td><td align="center" rowspan="1" colspan="1">0.364</td></tr><tr><td align="center" rowspan="1" colspan="1">&gt;50 animals</td><td align="center" rowspan="1" colspan="1">16 (55.2)</td><td align="center" rowspan="1" colspan="1">13 (44.8)</td><td align="center" rowspan="1" colspan="1">4.00 (1.72–9.32)</td><td align="center" rowspan="1" colspan="1">0.001</td><td align="center" rowspan="1" colspan="1">9.79 (1.42–67.46)</td><td align="center" rowspan="1" colspan="1">0.021</td></tr><tr><td rowspan="2" align="left" colspan="1">Housing separation</td><td align="center" rowspan="1" colspan="1">Separated</td><td align="center" rowspan="1" colspan="1">54 (26.7)</td><td align="center" rowspan="1" colspan="1">148 (73.3)</td><td align="center" rowspan="1" colspan="1">Ref</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">Ref</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="center" rowspan="1" colspan="1">Unseparated</td><td align="center" rowspan="1" colspan="1">22 (40.7)</td><td align="center" rowspan="1" colspan="1">32 (59.3)</td><td align="center" rowspan="1" colspan="1">1.88 (1.01–3.52)</td><td align="center" rowspan="1" colspan="1">0.047</td><td align="center" rowspan="1" colspan="1">1.59 (0.41–6.13)</td><td align="center" rowspan="1" colspan="1">0.498</td></tr><tr><td rowspan="2" align="left" colspan="1">Overcrowded</td><td align="center" rowspan="1" colspan="1">Yes</td><td align="center" rowspan="1" colspan="1">40 (37.4)</td><td align="center" rowspan="1" colspan="1">67 (62.6)</td><td align="center" rowspan="1" colspan="1">Ref</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">Ref</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">36 (24.2)</td><td align="center" rowspan="1" colspan="1">113 (75.8)</td><td align="center" rowspan="1" colspan="1">0.53 (0.31–0.92)</td><td align="center" rowspan="1" colspan="1">0.023</td><td align="center" rowspan="1" colspan="1">1.34 (0.44– 4.02)</td><td align="center" rowspan="1" colspan="1">0.608</td></tr><tr><td rowspan="2" align="left" colspan="1">Floor type</td><td align="center" rowspan="1" colspan="1">Concrete</td><td align="center" rowspan="1" colspan="1">35 (24.0)</td><td align="center" rowspan="1" colspan="1">111 (76.0)</td><td align="center" rowspan="1" colspan="1">Ref</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">Ref</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="center" rowspan="1" colspan="1">Soil</td><td align="center" rowspan="1" colspan="1">41 (37.3)</td><td align="center" rowspan="1" colspan="1">69 (62.7)</td><td align="center" rowspan="1" colspan="1">1.88 (1.09–3.24)</td><td align="center" rowspan="1" colspan="1">0.022</td><td align="center" rowspan="1" colspan="1">6.81 (1.62–28.73)</td><td align="center" rowspan="1" colspan="1">0.009</td></tr><tr><td rowspan="3" align="left" colspan="1">Water source</td><td align="center" rowspan="1" colspan="1">Tap water</td><td align="center" rowspan="1" colspan="1">11 (14.7)</td><td align="center" rowspan="1" colspan="1">64 (85.3)</td><td align="center" rowspan="1" colspan="1">Ref</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">Ref</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="center" rowspan="1" colspan="1">Underground</td><td align="center" rowspan="1" colspan="1">9 (30.0)</td><td align="center" rowspan="1" colspan="1">21 (70.0)</td><td align="center" rowspan="1" colspan="1">2.49 (0.91–6.84)</td><td align="center" rowspan="1" colspan="1">0.076</td><td align="center" rowspan="1" colspan="1">3.49 (0.71–17.15)</td><td align="center" rowspan="1" colspan="1">0.123</td></tr><tr><td align="center" rowspan="1" colspan="1">River</td><td align="center" rowspan="1" colspan="1">56 (37.1)</td><td align="center" rowspan="1" colspan="1">95 (62.9)</td><td align="center" rowspan="1" colspan="1">3.43 (1.67–7.05)</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td><td align="center" rowspan="1" colspan="1">10.24 (2.43–43.18)</td><td align="center" rowspan="1" colspan="1">0.002</td></tr><tr><td align="left" rowspan="1" colspan="1">Total</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">76 (29.7)</td><td align="center" rowspan="1" colspan="1">180 (70.3)</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr></tbody></table><table-wrap-foot><fn id="vms371326-tbl6-note-0001"><p>Abbreviation: AOR, adjusted odds ratio; CI, confidence interval; COR, crude odds ratio; Ref, reference.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec></sec><sec id="vms371326-sec-0220"><label>4</label><title>Discussion</title><sec id="vms371326-sec-0230"><label>4.1</label><title>Prevalence of Calf Coccidiosis</title><p>The overall prevalence of calf coccidiosis was 29.7% in the study area. This finding is consistent with several previous studies reporting nearly similar prevalence, including 31.0% in Jimma (Nuriye et al. <xref rid="vms371326-bib-0048" ref-type="bibr">2020</xref>), 31.9% in Kombolcha (Alemayehu et al. <xref rid="vms371326-bib-0003" ref-type="bibr">2013</xref>), 26.0% in and around Holeta (Regasa et al. <xref rid="vms371326-bib-0056" ref-type="bibr">2018</xref>), and 30.7% in Sekota (Worku et al. <xref rid="vms371326-bib-0069" ref-type="bibr">2019</xref>). Similarly, studies in Thailand reported a prevalence of 22.3% (Keomoungkhoun and Taweenan <xref rid="vms371326-bib-0033" ref-type="bibr">2015</xref>). The prevalence observed in the present study was lower than those reported in previous studies conducted in Asela town (62.5%) (Asfaw et al. <xref rid="vms371326-bib-0008" ref-type="bibr">2016</xref>), Arsi Zone (53.6%) (Mekonnin and Furgasa <xref rid="vms371326-bib-0042" ref-type="bibr">2018</xref>), Mekelle (72.7%) (Gebeyehu et al. <xref rid="vms371326-bib-0031" ref-type="bibr">2018</xref>), and Sebeta (57.5%) (Ashagrie et al. <xref rid="vms371326-bib-0009" ref-type="bibr">2022</xref>). Similarly, higher prevalence was documented in other countries, including Poland (93.0%) (Klockiewicz et al. <xref rid="vms371326-bib-0034" ref-type="bibr">2007</xref>), Colombia (75.5%) (Lopez‐Osorio et al. <xref rid="vms371326-bib-0037" ref-type="bibr">2020</xref>), and Mexico (39.7%) (Olivares‐Muñoz et al. <xref rid="vms371326-bib-0049" ref-type="bibr">2022</xref>). In contrast, the current finding reported a higher prevalence than reports from Bahir Dar (20.1%) (Adinehbeigi et al. <xref rid="vms371326-bib-0002" ref-type="bibr">2018</xref>), Kacha Bira District (17.8%) (Tamrat et al. <xref rid="vms371326-bib-0063" ref-type="bibr">2020</xref>), and Iraq (9.5%) (Hussin <xref rid="vms371326-bib-0032" ref-type="bibr">2016</xref>). The differences in prevalence reported across studies may be attributable to variations in diagnostic methods, the age distribution of sampled calves, production systems, farm management practices, and sampling periods. Diagnostic sensitivity varies considerably among coprological techniques. The choice of flotation solution and its specific gravity can affect oocyst recovery, although within an optimal range, the specific gravity remains sufficient to float <italic toggle="yes">Eimeria</italic> oocysts effectively (Cruvinel et al. <xref rid="vms371326-bib-0020" ref-type="bibr">2021</xref>). The timing of sample collection relative to seasonal peaks in oocyst shedding also influences prevalence estimates, as oocyst excretion varies by season and by age, with younger animals typically shedding higher numbers of oocysts (Lucas et al. <xref rid="vms371326-bib-0040" ref-type="bibr">2014</xref>). In addition, differences in housing conditions, stocking density, and hygiene practices may affect the level of environmental contamination and calves’ exposure to infective oocysts (Radostits et al. <xref rid="vms371326-bib-0053" ref-type="bibr">2010</xref>).</p><p>The farm‐level prevalence of calf coccidiosis in and around Gondar City was 59.2%. This finding was lower than the herd‐level prevalence reported from Sebeta Town (78.7%) and Dire Dawa (99.0%) in Ethiopia (Ashagrie et al. <xref rid="vms371326-bib-0009" ref-type="bibr">2022</xref>; Dawid et al. <xref rid="vms371326-bib-0024" ref-type="bibr">2012</xref>). Similarly, higher farm‐level prevalences have been reported outside Ethiopia, including 93.0% in Poland and 83.1% in Germany (Klockiewicz et al. <xref rid="vms371326-bib-0034" ref-type="bibr">2007</xref>; Bangoura et al. <xref rid="vms371326-bib-0012" ref-type="bibr">2012</xref>). These variations may be attributed to differences in environmental conditions, farmer awareness, management practices, production systems, and other factors influencing the transmission and distribution of coccidiosis (Adinehbeigi et al. <xref rid="vms371326-bib-0002" ref-type="bibr">2018</xref>). The farm‐level prevalence of 59.2% was higher than the calf‐level prevalence of 29.7%, indicating that Eimeria infection was detected on a substantial proportion of surveyed farms, although not all calves were infected. These results highlight the importance of considering both animal‐level and farm‐level occurrence when planning surveillance and preventive interventions.</p></sec><sec id="vms371326-sec-0240"><label>4.2</label><title>Associated Factors of Calf Coccidiosis</title><p>Among the factors analyzed, calf age showed a significant association with coccidial infection (<italic toggle="yes">p</italic> &lt; 0.05). A higher prevalence was observed among calves aged ≤6 months (36.9%) compared with those aged &gt;6–12 months (20.9%). This association was further supported by multivariable logistic regression analysis, which showed that calves aged ≤6 months had 5.73 times higher odds of infection than calves aged &gt;6–12 months. The higher occurrence of coccidiosis among younger calves is consistent with previous studies reporting greater susceptibility of young animals to coccidial infection (Tamrat et al. <xref rid="vms371326-bib-0063" ref-type="bibr">2020</xref>, Worku et al. <xref rid="vms371326-bib-0069" ref-type="bibr">2019</xref>, Hussin <xref rid="vms371326-bib-0032" ref-type="bibr">2016</xref>). The higher susceptibility of younger calves observed in the present study may be associated with the immunobiology of <italic toggle="yes">Eimeria</italic> infection. Protective immunity against <italic toggle="yes">Eimeria</italic> is species‐specific and develops gradually following repeated exposure to infective oocysts (Faber et al. <xref rid="vms371326-bib-0028" ref-type="bibr">2002</xref>). Young calves have limited prior exposure and therefore have not yet acquired sufficient protective immunity. In contrast, older calves may develop partial immunity following repeated exposure to the parasite (Faber et al. <xref rid="vms371326-bib-0028" ref-type="bibr">2002</xref>). Furthermore, coccidiosis may be self‐limiting, with recovery occurring after the parasite completes its endogenous developmental stages (Daugschies and Najdrowski <xref rid="vms371326-bib-0023" ref-type="bibr">2005</xref>). These factors may partly explain the lower prevalence observed in older calves. However, other studies have reported higher prevalence in older calves than in younger calves (Raschke <xref rid="vms371326-bib-0054" ref-type="bibr">2007</xref>; Mekonnin and Furgasa <xref rid="vms371326-bib-0042" ref-type="bibr">2018</xref>; Dawid et al. <xref rid="vms371326-bib-0024" ref-type="bibr">2012</xref>), which may be explained by differences in cumulative exposure to <italic toggle="yes">Eimeria</italic> spp. as calves age. These contrasting findings suggest that the relationship between age and infection may vary according to local ecological conditions and husbandry practices.</p><p>The farming system was significantly associated with the prevalence of calf coccidiosis. Calves reared under intensive farming systems had the highest prevalence (41.4%), followed by those under semi‑intensive (17.0%) and extensive systems (14.3%). Multivariable logistic regression analysis showed that calves managed under intensive systems had 7.34 times higher odds of infection compared with those managed under extensive systems, after adjusting for other variables. Similar associations were also reported by studies in other parts of Ethiopia (Asfaw et al. <xref rid="vms371326-bib-0008" ref-type="bibr">2016</xref>; Mohamed et al. <xref rid="vms371326-bib-0046" ref-type="bibr">2017</xref>). The higher prevalence in intensively managed calves may be associated with management conditions that facilitate exposure to infective oocysts, including animal concentration, housing hygiene, and the accumulation of faecal material. Higher stocking densities in intensive systems increase the probability of fecal–oral transmission by concentrating infectious oocysts in a smaller area (Keomoungkhoun and Taweenan <xref rid="vms371326-bib-0033" ref-type="bibr">2015</xref>). Confined housing often results in poor ventilation and the accumulation of moisture in bedding and flooring, creating environmental conditions that favour oocyst sporulation (Mitchell et al. <xref rid="vms371326-bib-0043" ref-type="bibr">2012</xref>). Additionally, the stress associated with intensive management may impair cell‐mediated immunity, increasing calves’ susceptibility to clinical disease (Lucas <xref rid="vms371326-bib-0038" ref-type="bibr">2011</xref>). These findings highlight the importance of hygiene and calf‐housing conditions in intensive production systems, where higher animal density and environmental contamination increase infection pressure compared with extensive systems.</p><p>Coccidiosis prevalence was higher among calves with poor body condition (65.3%) than those with medium (23.5%) or good body condition (7.0%). Calves with poor body condition had 14.46 times higher odds of infection than well‐conditioned calves. Similar associations have been reported previously (Tamrat et al. <xref rid="vms371326-bib-0063" ref-type="bibr">2020</xref>; Ambaw et al. <xref rid="vms371326-bib-0007" ref-type="bibr">2025</xref>; Asfaw et al. <xref rid="vms371326-bib-0008" ref-type="bibr">2016</xref>; Alemnew et al. <xref rid="vms371326-bib-0005" ref-type="bibr">2017</xref>). The relationship between body condition and coccidiosis may be bidirectional, as poor condition may increase susceptibility to <italic toggle="yes">Eimeria</italic> infection through impaired immunity (Peek et al. <xref rid="vms371326-bib-0052" ref-type="bibr">2018</xref>), while coccidiosis may also reduce body condition through intestinal damage and poor nutrient utilization (Bangoura and Bardsley <xref rid="vms371326-bib-0011" ref-type="bibr">2020</xref>). However, due to the cross‐sectional design, the direction of this association cannot be determined and should be interpreted cautiously. This finding differs from a previous report showing higher prevalence in well‐conditioned calves, possibly due to differences in management and production systems (Worku et al. <xref rid="vms371326-bib-0069" ref-type="bibr">2019</xref>).</p><p>Herd size was significantly associated with calf coccidiosis. The highest prevalence was observed in large herds (&gt;50 animals) (55.2%), followed by medium (29.6%) and small herds (23.5%). Multivariable logistic regression analysis showed that calves from large herds had 9.79 times higher odds of infection compared with those from small herds after adjusting for potential confounding factors. Similar associations between larger herd size and increased coccidial infection have been reported in Holeta (Regasa et al. <xref rid="vms371326-bib-0056" ref-type="bibr">2018</xref>) and Kenya (Gakuru et al. <xref rid="vms371326-bib-0030" ref-type="bibr">2022</xref>). The increased odds of infection among calves from herds containing more than 50 animals may reflect greater opportunities for faecal contamination or differences in management conditions associated with herd size. Larger herds may have higher stocking densities, increasing the likelihood of fecal–oral transmission (Koutny et al. <xref rid="vms371326-bib-0035" ref-type="bibr">2012</xref>). Additionally, more animals may contribute to greater environmental accumulation of <italic toggle="yes">Eimeria</italic> oocysts (Vilatuña et al. <xref rid="vms371326-bib-0068" ref-type="bibr">2026</xref>). Maintaining consistent hygiene and adequate space for calves may also be more challenging in larger herds, potentially increasing exposure to infective oocysts (Rehman et al. <xref rid="vms371326-bib-0057" ref-type="bibr">2011</xref>). However, herd size does not necessarily indicate overcrowding or poor management, and these potential mechanisms were not directly established by the present study. Therefore, herd size should be interpreted as an associated factor that may reflect differences in exposure and management rather than a direct cause of infection.</p><p>Floor type was significantly associated with calf coccidiosis. Calves housed on soil floors had a higher prevalence of infection (37.3%) than those kept on concrete floors (24.0%) and had 6.81 times higher odds of infection. Similar associations have been reported in previous studies (Lopez‐Osorio et al. <xref rid="vms371326-bib-0037" ref-type="bibr">2020</xref>; Ashagrie et al. <xref rid="vms371326-bib-0009" ref-type="bibr">2022</xref>; Rehman et al. <xref rid="vms371326-bib-0057" ref-type="bibr">2011</xref>). The higher odds of infection among calves housed on soil floors may be associated with differences in moisture retention, faecal contamination, and ease of cleaning compared with concrete floors. These conditions may influence the persistence of <italic toggle="yes">Eimeria</italic> oocysts in the farm environment (Parker and Jones <xref rid="vms371326-bib-0051" ref-type="bibr">1990</xref>). Soil floors may retain moisture and faecal material, potentially creating conditions that favour oocyst survival, whereas well‐maintained concrete floors may facilitate cleaning and removal of faecal contamination. This interpretation is consistent with epidemiological evidence linking non‐cemented floors to higher <italic toggle="yes">Eimeria</italic> prevalence (Sufi et al. <xref rid="vms371326-bib-0061" ref-type="bibr">2016</xref>). However, the present study did not directly assess oocyst survival or viability on different flooring materials. Therefore, the findings highlight the importance of floor hygiene, adequate drainage, and regular removal of faecal material without establishing a direct causal effect of flooring type on infection.</p><p>Calves that accessed river water had a higher prevalence of coccidiosis (37.1%) than those using tap water (30.0%) or underground water (14.7%). Multivariable logistic regression analysis showed a significant association between river water use and <italic toggle="yes">Eimeria</italic> infection. This association is consistent with previous studies (Ashagrie et al. <xref rid="vms371326-bib-0009" ref-type="bibr">2022</xref>; Abebe and Tadesse <xref rid="vms371326-bib-0001" ref-type="bibr">2015</xref>). This association may reflect greater exposure to faecal contamination, as surface water can receive runoff from livestock areas, grazing lands, and surrounding settlements (Daugschies <xref rid="vms371326-bib-0022" ref-type="bibr">2000</xref>). The environmental persistence of <italic toggle="yes">Eimeria</italic> oocysts may further contribute to potential exposure through contaminated water sources (Cruvinel et al. <xref rid="vms371326-bib-0019" ref-type="bibr">2024</xref>). In contrast, properly treated tap water and protected underground water sources may reduce exposure to faecal contaminants (Lassen et al. <xref rid="vms371326-bib-0036" ref-type="bibr">2014</xref>). However, water samples were not examined in the present study; therefore, contamination of river water with <italic toggle="yes">Eimeria</italic> oocysts and direct waterborne transmission could not be confirmed. These findings highlight the importance of access to safe drinking water as a potential component of calf coccidiosis prevention, while further studies incorporating water‐quality assessment are needed to clarify the role of water sources in transmission.</p><p>The results showed that non‐weaned calves had significantly lower odds of <italic toggle="yes">Eimeria</italic> infection than weaned calves (AOR = 0.19), indicating that non‐weaned calves had approximately 81.0% lower odds of infection compared with weaned calves. This finding is consistent with previous studies reporting that weaning stress can compromise immune function and increase susceptibility to <italic toggle="yes">Eimeria</italic> infection (Bruhn et al. <xref rid="vms371326-bib-0016" ref-type="bibr">2011</xref>; Lucas et al. <xref rid="vms371326-bib-0039" ref-type="bibr">2007</xref>; Parker et al. <xref rid="vms371326-bib-0050" ref-type="bibr">1984</xref>). Weaning is a stressful management period involving dietary changes, separation from the dam, and exposure to new environments, which may reduce immune competence and increase vulnerability to infectious agents. Additionally, calves are often grouped during the weaning period, increasing the risk of fecal–oral transmission through greater animal contact and contamination of shared environments (Roth et al. <xref rid="vms371326-bib-0058" ref-type="bibr">2009</xref>).</p></sec><sec id="vms371326-sec-0250"><label>4.3</label><title>Farmers’ Knowledge and Farm Management Practices Related to Calf Coccidiosis</title><p>In addition to the associated factors analyzed, farmers’ knowledge and farm management practices related to calf coccidiosis were assessed to provide further insight into disease transmission and control. Knowledge of coccidiosis among farm owners was low, with only 15.5% of the respondents reporting prior knowledge of the disease. This finding agrees with previous reports from Ethiopia, where low levels of farmer knowledge and disease prevention practices have been documented across different livestock production systems (Yizengaw et al. <xref rid="vms371326-bib-0071" ref-type="bibr">2026</xref>; Chere <xref rid="vms371326-bib-0018" ref-type="bibr">2019</xref>; Ambaw et al. <xref rid="vms371326-bib-0006" ref-type="bibr">2026</xref>). This limited knowledge has important implications for disease control. Limited awareness may hinder the recognition of potential disease signs and the adoption of appropriate preventive measures, although these effects were not directly assessed in the present study. Effective prevention of coccidiosis requires appropriate hygiene, proper waste disposal, and management practices that minimize calves’ exposure to faecal contamination (Mitiku et al. <xref rid="vms371326-bib-0044" ref-type="bibr">2025</xref>). Therefore, improving farmers’ awareness of disease transmission, recognition, and prevention may contribute to better calf health management.</p><p>Proper waste disposal was practiced on less than half of the farms (46.5%), one‐quarter of farms did not provide colostrum feeding (25.4%), calf contact with adult cattle was common, and footbath use was largely absent (90.1%). Similarly, inadequate implementation of control measures was observed on more than half of the farms (54.9%), indicating a gap in the adoption of preventive strategies against coccidiosis. This finding is consistent with reports from other parts of Ethiopia, where poor biosecurity and limited adoption of disease prevention practices were common (Mitiku et al. <xref rid="vms371326-bib-0044" ref-type="bibr">2025</xref>; Birhanu et al. <xref rid="vms371326-bib-0014" ref-type="bibr">2025</xref>). These practices may increase environmental contamination with <italic toggle="yes">Eimeria</italic> oocysts and enhance exposure of susceptible calves to infection (Blowey and Weaver <xref rid="vms371326-bib-0015" ref-type="bibr">2011</xref>). Furthermore, inadequate hygiene and biosecurity measures may facilitate the persistence and transmission of oocysts within farms (Campbell <xref rid="vms371326-bib-0017" ref-type="bibr">2018</xref>). Similar deficiencies in calf management, hygiene, and biosecurity practices have been reported in other parts of Ethiopia (Belay and Mekibib <xref rid="vms371326-bib-0013" ref-type="bibr">2022</xref>). Although the contribution of each management practice to infection was not independently established in this assessment, the observed deficiencies identify potentially modifiable areas for intervention. The identified gaps in farmers’ knowledge and farm management practices highlight the need for targeted farmer education and extension interventions to strengthen preventive practices and reduce the risk of calf coccidiosis in the study area.</p></sec><sec id="vms371326-sec-0260"><label>4.4</label><title>Limitations of the Study</title><p>Several limitations should be considered when interpreting the findings. The cross‐sectional design precludes establishing temporal or causal relationships between <italic toggle="yes">Eimeria</italic> infection and the identified associated factors. <italic toggle="yes">Eimeria</italic> species were not identified, limiting species‐specific epidemiological interpretation and targeted control recommendations; species identification would have required additional procedures, including oocyst sporulation and detailed morphological examination, which were beyond the scope of the study given the available laboratory facilities. Although palpation was used to improve body condition scoring, the scoring criteria were not specifically validated for the local and crossbred calves included in the study. Variation in age, breed, and body composition may therefore have resulted in some misclassification, and the association between body condition and <italic toggle="yes">Eimeria</italic> infection should be interpreted with caution. Shared environmental exposures, such as communal grazing areas, watering points, and other commonly used resources, were not assessed and may have contributed to similarities in infection status among calves from different households, particularly under extensive production systems. In addition, some facility‐related variables, particularly housing conditions included in the analysis, were not directly comparable across production systems because extensive farms generally lacked confined housing facilities.</p><p>Despite these limitations, the study provides baseline information on <italic toggle="yes">Eimeria</italic> infection, associated factors, farmer awareness, and management practices, while informing future research and context‐specific control strategies.</p></sec></sec><sec id="vms371326-sec-0270"><label>5</label><title>Conclusion and Recommendations</title><p>This study found that <italic toggle="yes">Eimeria</italic> infection was common among calves in and around Gondar City, with a calf‐level prevalence of 29.7% and a farm‐level prevalence of 59.2%. Infection was significantly associated with age, body condition, weaning status, management system, herd size, floor type, and water source. These findings suggest that calf characteristics and farm management conditions may contribute to exposure to <italic toggle="yes">Eimeria</italic> infection. In addition, the study identified limited farmer awareness of coccidiosis and deficiencies in waste disposal, colostrum provision, and biosecurity practices on the surveyed farms. Collectively, these findings highlight the need to strengthen preventive management practices and farmer awareness to reduce calves’ exposure to <italic toggle="yes">Eimeria</italic> infection.</p><p>Based on the findings of this study, the following measures are recommended. Age‐targeted and management‐based coccidia control strategies are warranted, with particular emphasis on younger calves and those managed under intensive management systems. The association between river water use and infection highlights the need to promote safe water sources for calves, while further research is needed to confirm whether water quality directly contributes to <italic toggle="yes">Eimeria</italic> exposure. Floor hygiene should be improved through regular removal of faecal material, adequate drainage, and maintenance of clean and dry calf‐housing areas. Weaning management and space availability should also be reviewed, particularly in intensive production systems and larger herds, although the effectiveness of specific interventions targeting these factors requires further evaluation. Farmer education on coccidiosis recognition, transmission, prevention, colostrum provision, and effective hygiene practices should be strengthened in the study area. Further studies should identify <italic toggle="yes">Eimeria</italic> species, investigate seasonal and environmental exposures, assess water quality, and use longitudinal designs to clarify temporal relationships between infection and the associated factors identified in this study.</p></sec><sec id="vms371326-sec-0280"><title>Author Contributions</title><p>
+<bold>Nibretu Tsegaye Guto</bold>: conceptualization, sample collection and investigation, methodology, software, formal analysis, writing – original draft, writing – review and editing. <bold>Yohannes Balework Zeleke</bold>: data curation, methodology, software, writing – review and editing. <bold>Gebremikael Asnakew Wubie</bold>: conceptualization, data curation, writing – review and editing, project administration. <bold>Bezawit Kassaw Hailu</bold>: writing – original draft, resources, validation, visualization. <bold>Ambaye Kenubih</bold>: Conceptualization, investigation, methodology, software, supervision, writing – review and editing.</p></sec><sec id="vms371326-sec-0300"><title>Funding</title><p>The authors have nothing to report.</p></sec><sec id="vms371326-sec-0310"><title>Ethics Statement</title><p>This study was approved by the Animal Welfare and Ethical Review Committee of the College of Veterinary Medicine and Animal Sciences, University of Gondar (Ref. No. CVMASc/UoG/RERC/24/11/2024) on 24 November 2024. All appropriate precautions were taken to minimize pain experienced by animals in this study. Prior to data collection, informed consent was obtained from all farm owners after clearly explaining the purpose and procedures of the study. All methods were performed in accordance with relevant guidelines and regulations.</p></sec><sec sec-type="COI-statement" id="vms371326-sec-0320"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="vms371326-supinfo-0001" position="float" content-type="local-data" orientation="portrait"/><supplementary-material id="vms371326-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supplementary material 1</bold>: Description of condition scores</p><p>
+<bold>Supplementary material 2</bold>: Data collection sheet used during sample collection for individual calves.</p><p>
+<bold>Supplementary material 3</bold>: Laboratory procedures followed during fecal examination</p><p>
+<bold>Supplementary material 4</bold>: Coccidia oocysts examined under a microscope by fecal floatation</p><p>
+<bold>Supplementary material 5</bold>: Questionnaire prepared to assess farm management practices and demographic characterstics of farm owners.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VMS3-12-e71326-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="vms371326-sec-0290"><title>Acknowledgements</title><p>The authors would like to thank the University of Gondar for providing access to its Parasitology Laboratory, which facilitated the microscopic examination and analysis of faecal samples. We are also grateful to the dairy and beef farm owners and farmers for their cooperation, for responding to the questionnaire, and for allowing us to collect samples from their calves during the study. Our thanks also go to the laboratory staff for their technical assistance.</p></ack><sec sec-type="data-availability" id="vms371326-sec-0340"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list id="vms371326-bibl-0001"><title>References</title><ref id="vms371326-bib-0001"><mixed-citation publication-type="journal" id="vms371326-cite-0001">
+<string-name name-style="western">
+<surname>Abebe</surname>, <given-names>R.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Tadesse</surname>
+</string-name>. <year>2015</year>. “<article-title>Prevalence and Risk Factors for <italic toggle="yes">Eimeria</italic> spp. Infections in Small Scale Dairy Farms in Hawassa and Arsi Negele Towns, Southern Ethiopia</article-title>.” <source>Journal of Scientific Development Research</source>
+<volume>3</volume>, no. <issue>1</issue>: <fpage>1</fpage>–<lpage>6</lpage>. <pub-id pub-id-type="doi">10.20372/erc89760</pub-id>.</mixed-citation></ref><ref id="vms371326-bib-0002"><mixed-citation publication-type="journal" id="vms371326-cite-0002">
+<string-name name-style="western">
+<surname>Adinehbeigi</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Khedri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Rahmani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Afshari Moghaddam</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hashemi</surname>
+</string-name>. <year>2018</year>. “<article-title>Determination and Diversity of Bovine Coccidia in Zabol, East of Iran</article-title>.” <source>Archives of Razi Institute</source>
+<volume>73</volume>, no. <issue>1</issue>: <fpage>45</fpage>–<lpage>53</lpage>. <pub-id pub-id-type="doi">10.22092/ari.2018.114060</pub-id>.<pub-id pub-id-type="pmid">30256038</pub-id></mixed-citation></ref><ref id="vms371326-bib-0003"><mixed-citation publication-type="journal" id="vms371326-cite-0003">
+<string-name name-style="western">
+<surname>Alemayehu</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Nuru</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Belina</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Mekibib</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Desta</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Tesfaye</surname>
+</string-name>. <year>2013</year>. “<article-title>Prevalence of Bovine Coccidia in Kombolcha District of South Wollo</article-title>.” <source>Journal of Veterinary Medicine and Animal Health</source>
+<volume>5</volume>, no. <issue>2</issue>: <fpage>41</fpage>–<lpage>45</lpage>. <pub-id pub-id-type="doi">10.5897/JVMAH12.049</pub-id>.</mixed-citation></ref><ref id="vms371326-bib-0004"><mixed-citation publication-type="journal" id="vms371326-cite-0004">
+<string-name name-style="western">
+<surname>Alemie</surname>, <given-names>Y.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Duguma</surname>
+</string-name>. <year>2020</year>. “<article-title>Prevalence and Associated Risk Factors of Calf Coccidiosis in and Around Gondar Town, North West Ethiopia</article-title>.” <source>Journal of Veterinary Medicine and Animal Health</source>
+<volume>1</volume>: <fpage>26</fpage>–<lpage>33</lpage>.</mixed-citation></ref><ref id="vms371326-bib-0005"><mixed-citation publication-type="journal" id="vms371326-cite-0005">
+<string-name name-style="western">
+<surname>Alemnew</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Delil</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Addis</surname>
+</string-name>. <year>2017</year>. “<article-title>Prevalence of Bovine Coccidiosis and Ostertagiosis in and Around Kombolcha District of South Wollo</article-title>.” <source>Ethiopia Acad Arena</source>
+<volume>9</volume>, no. <issue>11</issue>: <fpage>16</fpage>–<lpage>25</lpage>. <pub-id pub-id-type="doi">10.7537/marsaaj091117.03</pub-id>.</mixed-citation></ref><ref id="vms371326-bib-0006"><mixed-citation publication-type="journal" id="vms371326-cite-0006">
+<string-name name-style="western">
+<surname>Ambaw</surname>, <given-names>Y. G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Kallu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. W.</given-names>
+<surname>Fentie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. B.</given-names>
+<surname>Derso</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Worku</surname>
+</string-name>. <year>2026</year>. “<article-title>Prevalence, Species Composition, and Associated Factors of Coccidiosis Among Domestic Ruminants in Ethiopia: Systematic Review and Meta‐Analysis</article-title>.” <source>Veterinary and Animal Science</source>
+<volume>32</volume>: <elocation-id>100647</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.vas.2026.100647</pub-id><pub-id pub-id-type="pmcid">PMC13091838</pub-id><pub-id pub-id-type="pmid">42011249</pub-id></mixed-citation></ref><ref id="vms371326-bib-0007"><mixed-citation publication-type="journal" id="vms371326-cite-0007">
+<string-name name-style="western">
+<surname>Ambaw</surname>, <given-names>Y. G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Tafesa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Wubaye</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. G.</given-names>
+<surname>Endalamew</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Kallu</surname>
+</string-name>. <year>2025</year>. “<article-title>Status of <italic toggle="yes">Eimeria</italic> Infection in Dairy Calves in and Around Bishoftu, Central Ethiopia</article-title>.” <source>Journal of Parasitology Research</source>
+<volume>2025</volume>: <elocation-id>8117528</elocation-id>. <pub-id pub-id-type="doi">10.1155/japr/8117528</pub-id>.<pub-id pub-id-type="pmcid">PMC12259326</pub-id><pub-id pub-id-type="pmid">40661786</pub-id></mixed-citation></ref><ref id="vms371326-bib-0008"><mixed-citation publication-type="journal" id="vms371326-cite-0008">
+<string-name name-style="western">
+<surname>Asfaw</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Deneke</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Ibrahim</surname>
+</string-name>. <year>2016</year>. “<article-title>Prevalence and Associated Risk Factors of Calf Coccidiosis in and Around Asela Town, Southeast Ethiopia</article-title>.” <source>Journal of Natural Sciences Research</source>
+<volume>6</volume>, no. <issue>4</issue>: <fpage>107</fpage>–<lpage>111</lpage>.</mixed-citation></ref><ref id="vms371326-bib-0009"><mixed-citation publication-type="journal" id="vms371326-cite-0009">
+<string-name name-style="western">
+<surname>Ashagrie</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Zewde</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Yemanebrhan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Yenew</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Yalew</surname>
+</string-name>. <year>2022</year>. “<article-title>Prevalence and Species Identification of Calves Eimerosis in Sebeta Town Oromia Specila Zone, Ethiopia</article-title>.” <source>Journal of Veterinary Science and Animal Husbandry</source>
+<volume>9</volume>, no. <issue>5</issue>: <fpage>1</fpage>–<lpage>7</lpage>. <pub-id pub-id-type="doi">10.26420/austinjvetscianimhusb.2022.1106</pub-id>.</mixed-citation></ref><ref id="vms371326-bib-0010"><mixed-citation publication-type="journal" id="vms371326-cite-0010">
+<string-name name-style="western">
+<surname>Audige</surname>, <given-names>L.</given-names>
+</string-name>
+<year>2005</year>. “<article-title>Veterinary Epidemiologic Research: I. Dohoo, W. Martin, H. Stryhn, Atlantic Veterinary College, Charlottetown, PE, Canada, 2003</article-title>.” <source>Preventive Veterinary Medicine</source>
+<volume>68</volume>: <fpage>289</fpage>–<lpage>292</lpage>. <pub-id pub-id-type="doi">10.1016/j.prevetmed.2005.01.012</pub-id>.</mixed-citation></ref><ref id="vms371326-bib-0011"><mixed-citation publication-type="journal" id="vms371326-cite-0011">
+<string-name name-style="western">
+<surname>Bangoura</surname>, <given-names>B.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>K. D.</given-names>
+<surname>Bardsley</surname>
+</string-name>. <year>2020</year>. “<article-title>Ruminant Coccidiosis</article-title>.” <source>The Veterinary Clinics of North America Food Animal Practice</source>
+<volume>36</volume>, no. <issue>1</issue>: <fpage>187</fpage>–<lpage>203</lpage>. <pub-id pub-id-type="doi">10.1016/j.cvfa.2019.12.006.006</pub-id>.<pub-id pub-id-type="pmid">32029184</pub-id></mixed-citation></ref><ref id="vms371326-bib-0012"><mixed-citation publication-type="journal" id="vms371326-cite-0012">
+<string-name name-style="western">
+<surname>Bangoura</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H. C.</given-names>
+<surname>Mundt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Schmäschke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Westphal</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Daugschies</surname>
+</string-name>. <year>2012</year>. “<article-title>Prevalence of <italic toggle="yes">Eimeria bovis</italic> and <italic toggle="yes">Eimeria zuernii</italic> in German Cattle Herds and Factors Influencing Oocyst Excretion</article-title>.” <source>Parasitology Research</source>
+<volume>110</volume>, no. <issue>2</issue>: <fpage>875</fpage>–<lpage>881</lpage>. <pub-id pub-id-type="doi">10.1007/s00436-011-2573-5</pub-id>.<pub-id pub-id-type="pmid">21808979</pub-id></mixed-citation></ref><ref id="vms371326-bib-0013"><mixed-citation publication-type="journal" id="vms371326-cite-0013">
+<string-name name-style="western">
+<surname>Belay</surname>, <given-names>T.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Mekibib</surname>
+</string-name>. <year>2022</year>. “<article-title>Assessment of Calf Management and Hygiene Practices Adopted in Large and Small‐Scale Dairy Farms in Wondo Genet Area, Southern Ethiopia</article-title>.” <source>Veterinary Medicine: Research and Reports</source>
+<volume>13</volume>: <fpage>329</fpage>–<lpage>337</lpage>. <pub-id pub-id-type="doi">10.2147/VMRR.S387838</pub-id>.<pub-id pub-id-type="pmcid">PMC9759114</pub-id><pub-id pub-id-type="pmid">36536892</pub-id></mixed-citation></ref><ref id="vms371326-bib-0014"><mixed-citation publication-type="journal" id="vms371326-cite-0014">
+<string-name name-style="western">
+<surname>Birhanu</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Kebebew</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Debelu</surname>
+</string-name>. <year>2025</year>. “<article-title>Biosecurity and Vaccination Practices of Small‐Scale Commercial Chicken Farms in North‐Central Oromia</article-title>.” <source>Ethiopian Veterinary Journal</source>
+<volume>29</volume>, no. <issue>2</issue>: <fpage>1</fpage>–<lpage>17</lpage>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ajol.info/index.php/evj/article/view/311249" ext-link-type="uri">https://www.ajol.info/index.php/evj/article/view/311249</ext-link>.</mixed-citation></ref><ref id="vms371326-bib-0015"><mixed-citation publication-type="book" id="vms371326-cite-0015">
+<string-name name-style="western">
+<surname>Blowey</surname>, <given-names>R. W.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>A. D.</given-names>
+<surname>Weaver</surname>
+</string-name>. <year>2011</year>. <source>Color Atlas of Diseases and Disorders of Cattle</source>. <edition>3rd ed</edition>. <publisher-name>Mosby/Elsevier</publisher-name>.</mixed-citation></ref><ref id="vms371326-bib-0016"><mixed-citation publication-type="journal" id="vms371326-cite-0016">
+<string-name name-style="western">
+<surname>Bruhn</surname>, <given-names>F. R. P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Lopes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. A.</given-names>
+<surname>Demeu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Perazza</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. F.</given-names>
+<surname>Pedrosa</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Guimarães</surname>
+</string-name>. <year>2011</year>. “<article-title>Frequency of Species of <italic toggle="yes">Eimeria</italic> in Females of the Holstein‐Friesian Breed at the Post‐Weaning Stage During Autumn and Winter</article-title>.” <source>Revista Brasileira de Parasitologia Veterinária</source>
+<volume>20</volume>, no. <issue>4</issue>: <fpage>303</fpage>–<lpage>307</lpage>. <pub-id pub-id-type="doi">10.1590/S1984-29612011000400007</pub-id>.<pub-id pub-id-type="pmid">22166384</pub-id></mixed-citation></ref><ref id="vms371326-bib-0017"><mixed-citation publication-type="book" id="vms371326-cite-0017">
+<string-name name-style="western">
+<surname>Campbell</surname>, <given-names>J.</given-names>
+</string-name>
+<year>2018</year>. <source>Coccidiosis in Weaned Calves</source>. Edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Smith Thomas</surname>
+</string-name>
+</person-group>, <publisher-name>Hereford World</publisher-name>.</mixed-citation></ref><ref id="vms371326-bib-0018"><mixed-citation publication-type="book" id="vms371326-cite-0018">
+<string-name name-style="western">
+<surname>Chere</surname>, <given-names>M. A.</given-names>
+</string-name>
+<year>2019</year>. “<part-title>Major Health Constraints and Ethno‐Vet Practices of Small‐Scale and Backyard Chicken Production in Some Selected Regions of Ethiopia</part-title>.” In <source>Veterinary Anatomy and Physiology</source>, edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>C. S.</given-names>
+<surname>Rutland</surname>
+</string-name>
+</person-group> and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Kubale</surname>
+</string-name>
+</person-group>. <publisher-name>IntechOpen</publisher-name>. <pub-id pub-id-type="doi">10.5772/intechopen.81302</pub-id>.</mixed-citation></ref><ref id="vms371326-bib-0019"><mixed-citation publication-type="journal" id="vms371326-cite-0019">
+<string-name name-style="western">
+<surname>Cruvinel</surname>, <given-names>L. B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L. G. F.</given-names>
+<surname>de Paula</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. C. F.</given-names>
+<surname>Dos Santos</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Viability Time of Sporulated Oocysts of Bovine <italic toggle="yes">Eimeria</italic> spp. in Water and Efficacy of Disinfectants in a Region With Tropical Climate</article-title>.” <source>Veterinary Research Communications</source>
+<volume>48</volume>, no. <issue>6</issue>: <fpage>3639</fpage>–<lpage>3653</lpage>. <pub-id pub-id-type="doi">10.1007/s11259-024-10451-8</pub-id>.<pub-id pub-id-type="pmid">39196493</pub-id></mixed-citation></ref><ref id="vms371326-bib-0020"><mixed-citation publication-type="journal" id="vms371326-cite-0020">
+<string-name name-style="western">
+<surname>Cruvinel</surname>, <given-names>L. B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L. L.</given-names>
+<surname>Ferreira</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Nicaretta</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Eimeria spp. in Naturally Infected Beef Cattle: Dynamics of Oocysts Excretion, Prevalence, and Comparison Between Parasitological Diagnostics</article-title>.” <source>Preventive Veterinary Medicine</source>
+<volume>194</volume>: <elocation-id>105447</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.prevetmed.2021.105447</pub-id>.<pub-id pub-id-type="pmid">34333412</pub-id></mixed-citation></ref><ref id="vms371326-bib-0021"><mixed-citation publication-type="journal" id="vms371326-cite-0021">
+<string-name name-style="western">
+<surname>Das</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D. K.</given-names>
+<surname>Deka</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. C.</given-names>
+<surname>Sarmah</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Islam</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sarma</surname>
+</string-name>. <year>2015</year>. “<article-title>Diversity of <italic toggle="yes">Eimeria</italic> spp. in Dairy Cattle of Guwahati, Assam</article-title>.” <source>India Research ‐ Veterinary World</source>
+<volume>8</volume>, no. <issue>8</issue>: <fpage>941</fpage>. <pub-id pub-id-type="doi">10.14202/vetworld.2015.941-945</pub-id>.<pub-id pub-id-type="pmcid">PMC4774760</pub-id><pub-id pub-id-type="pmid">27047181</pub-id></mixed-citation></ref><ref id="vms371326-bib-0022"><mixed-citation publication-type="journal" id="vms371326-cite-0022">
+<string-name name-style="western">
+<surname>Daugschies</surname>, <given-names>A.</given-names>
+</string-name>
+<year>2000</year>. “<article-title>Wasser Als Vektor von Parasitären Dauerstadien in der Tierhaltung [Water as a Vector for Infectious Stages of Parasites in Livestock]</article-title>.” <source>Deutsche Tierarztliche Wochenschrift</source>
+<volume>107</volume>, no. <issue>8</issue>: <fpage>316</fpage>–<lpage>319</lpage>.<pub-id pub-id-type="pmid">11036782</pub-id></mixed-citation></ref><ref id="vms371326-bib-0023"><mixed-citation publication-type="journal" id="vms371326-cite-0023">
+<string-name name-style="western">
+<surname>Daugschies</surname>, <given-names>A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Najdrowski</surname>
+</string-name>. <year>2005</year>. “<article-title>Eimeriosis in Cattle: Current Understanding</article-title>.” <source>Journal of Veterinary Medicine, Series B</source>
+<volume>52</volume>, no. <issue>10</issue>: <fpage>417</fpage>–<lpage>427</lpage>. <pub-id pub-id-type="doi">10.1111/j.1439-0450.2005.00894.x</pub-id>.<pub-id pub-id-type="pmid">16364016</pub-id></mixed-citation></ref><ref id="vms371326-bib-0024"><mixed-citation publication-type="journal" id="vms371326-cite-0024">
+<string-name name-style="western">
+<surname>Dawid</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Amede</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bekele</surname>
+</string-name>. <year>2012</year>. “<article-title>Calf Coccidiosis in Selected Dairy Farms of Dire Dawa, Eastern Ethiopia</article-title>.” <source>Global Veterinaria</source>
+<volume>9</volume>, no. <issue>4</issue>: <fpage>460</fpage>–<lpage>464</lpage>.</mixed-citation></ref><ref id="vms371326-bib-0025"><mixed-citation publication-type="journal" id="vms371326-cite-0025">
+<string-name name-style="western">
+<surname>Disfani</surname>, <given-names>R. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Shadfar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Mohammadi</surname>
+</string-name>, et al. <year>2025</year>. “<article-title>Systematic Review and Meta‐Analysis of the Prevalence, Species Distribution and Risk Factors of <italic toggle="yes">Eimeria</italic> spp. in Iranian Livestock</article-title>.” <source>Veterinary Medicine and Science</source>
+<volume>11</volume>, no. <issue>4</issue>: <elocation-id>e70450</elocation-id>. <pub-id pub-id-type="doi">10.1002/vms3.70450</pub-id>.<pub-id pub-id-type="pmcid">PMC13045758</pub-id><pub-id pub-id-type="pmid">40509950</pub-id></mixed-citation></ref><ref id="vms371326-bib-0026"><mixed-citation publication-type="journal" id="vms371326-cite-0026">
+<string-name name-style="western">
+<surname>Edmonson</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>I. J.</given-names>
+<surname>Lean</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Weaver</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Farver</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Webster</surname>
+</string-name>. <year>1989</year>. “<article-title>A Body Condition Scoring Chart for Holstein Dairy Cows</article-title>.” <source>Journal of Dairy Science</source>
+<volume>72</volume>, no. <issue>1</issue>: <fpage>68</fpage>–<lpage>78</lpage>. <pub-id pub-id-type="doi">10.3168/jds.S0022-0302(89)79081-0</pub-id>.</mixed-citation></ref><ref id="vms371326-bib-0027"><mixed-citation publication-type="journal" id="vms371326-cite-0027">
+<string-name name-style="western">
+<surname>Ekawasti</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. F.</given-names>
+<surname>Nashrulloh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. W.</given-names>
+<surname>Nurcahyo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Priyowidodo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Prastowo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L. W.</given-names>
+<surname>Firdausy</surname>
+</string-name>. <year>2022</year>. “<article-title>Development of Nested Duplex PCR Assays for Detection of Pathogen Eimeria Species in Cattle in Papua, Indonesia</article-title>.” <source>IOP Conference Series: Earth and Environmental Science</source>
+<volume>976</volume>, no. <issue>1</issue>: <elocation-id>012008</elocation-id>. <pub-id pub-id-type="doi">10.1088/1755-1315/976/1/012008</pub-id>.</mixed-citation></ref><ref id="vms371326-bib-0028"><mixed-citation publication-type="journal" id="vms371326-cite-0028">
+<string-name name-style="western">
+<surname>Faber</surname>, <given-names>J. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Kollmann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Heise</surname>
+</string-name>, et al. <year>2002</year>. “<article-title>
+<italic toggle="yes">Eimeria</italic> Infections in Cows in the Periparturient Phase and Their Calves: Oocyst Excretion and Levels of Specific Serum and Colostrum Antibodies</article-title>.” <source>Veterinary Parasitology</source>
+<volume>104</volume>, no. <issue>1</issue>: <fpage>1</fpage>–<lpage>17</lpage>. <pub-id pub-id-type="doi">10.1016/S0304-4017(01)00624-7</pub-id>.<pub-id pub-id-type="pmid">11779651</pub-id></mixed-citation></ref><ref id="vms371326-bib-0029"><mixed-citation publication-type="book" id="vms371326-cite-0029">
+<collab collab-type="authors">Food and Agriculture Organization of the United Nations</collab>
+. <year>2017</year>. <source>Livestock Production Systems Spotlight: Cattle Sectors in Ethiopia</source>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.wto.org/english/res_e/booksp_e/tradefoodfao17_e.pdf" ext-link-type="uri">https://www.wto.org/english/res_e/booksp_e/tradefoodfao17_e.pdf</ext-link>.</mixed-citation></ref><ref id="vms371326-bib-0030"><mixed-citation publication-type="journal" id="vms371326-cite-0030">
+<string-name name-style="western">
+<surname>Gakuru</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G. K.</given-names>
+<surname>Gitau</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Kaunga</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Ikiror</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. W.</given-names>
+<surname>Muasya</surname>
+</string-name>. <year>2022</year>. “<article-title>The Epidemiological Factors Associated With Helminths and Coccidia in Zebu Calves Under Pastoralism in Isiolo County Kenya</article-title>.” <source>East African Journal of Scientific and Technological Innovations</source>
+<volume>4</volume>, no. <issue>1</issue>. <pub-id pub-id-type="doi">10.37425/eajsti.v4i1.541</pub-id>.</mixed-citation></ref><ref id="vms371326-bib-0031"><mixed-citation publication-type="journal" id="vms371326-cite-0031">
+<string-name name-style="western">
+<surname>Gebeyehu</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Kebede</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kifleyohannes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Abebe</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Kumar</surname>
+</string-name>. <year>2018</year>. “<article-title>Prevalence of Calf Coccidiosis in Mekelle, Northern Ethiopia. Ethiop</article-title>.” <source>Veterinary Journal</source>
+<volume>22</volume>, no. <issue>2</issue>: <fpage>1</fpage>–<lpage>13</lpage>. <pub-id pub-id-type="doi">10.4314/evj.v22i2.1</pub-id>.</mixed-citation></ref><ref id="vms371326-bib-0032"><mixed-citation publication-type="journal" id="vms371326-cite-0032">
+<string-name name-style="western">
+<surname>Hussin</surname>, <given-names>A. G.</given-names>
+</string-name>
+<year>2016</year>. “<article-title>Prevalence and Associated Risk Factors of <italic toggle="yes">Eimeria</italic> spp. in Cattle of Baghdad</article-title>.” <source>Iraqi Journal for Applied Science</source>
+<volume>9</volume>, no. <issue>1</issue>: <fpage>37</fpage>–<lpage>44</lpage>.</mixed-citation></ref><ref id="vms371326-bib-0033"><mixed-citation publication-type="journal" id="vms371326-cite-0033">
+<string-name name-style="western">
+<surname>Keomoungkhoun</surname>, <given-names>B.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Taweenan</surname>
+</string-name>. <year>2015</year>. “<article-title>Prevalence and Associated Risk Factors of <italic toggle="yes">Eimeria</italic> in Dairy Calves in Khon Kaen Province</article-title>.” <source>Khon Kaen Veterinary Journal</source>
+<volume>25</volume>, no. <issue>2</issue>: <fpage>95</fpage>–<lpage>107</lpage>.</mixed-citation></ref><ref id="vms371326-bib-0034"><mixed-citation publication-type="journal" id="vms371326-cite-0034">
+<string-name name-style="western">
+<surname>Klockiewicz</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Kaba</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Tomczuk</surname>
+</string-name>, et al. <year>2007</year>. “<article-title>The Epidemiology of Calf Coccidiosis (<italic toggle="yes">Eimeria</italic> spp.) in Poland</article-title>.” <source>Parasitology Research</source>
+<volume>101</volume>, no. Suppl <issue>1</issue>: <fpage>121</fpage>–<lpage>128</lpage>. <pub-id pub-id-type="doi">10.1007/s00436-007-0679-0</pub-id>.</mixed-citation></ref><ref id="vms371326-bib-0035"><mixed-citation publication-type="journal" id="vms371326-cite-0035">
+<string-name name-style="western">
+<surname>Koutny</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Joachim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Tichy</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Baumgartner</surname>
+</string-name>. <year>2012</year>. “<article-title>Bovine <italic toggle="yes">Eimeria</italic> Species in Austria</article-title>.” <source>Parasitology Research</source>
+<volume>110</volume>, no. <issue>5</issue>: <fpage>1893</fpage>–<lpage>1901</lpage>. <pub-id pub-id-type="doi">10.1007/s00436-011-2732-8</pub-id>.<pub-id pub-id-type="pmcid">PMC7087621</pub-id><pub-id pub-id-type="pmid">22167365</pub-id></mixed-citation></ref><ref id="vms371326-bib-0036"><mixed-citation publication-type="journal" id="vms371326-cite-0036">
+<string-name name-style="western">
+<surname>Lassen</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Lepik</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Järvis</surname>
+</string-name>. <year>2014</year>. “<article-title>Seasonal Recovery of <italic toggle="yes">Eimeria</italic> Oocysts From Soil on Naturally Contaminated Pastures</article-title>.” <source>Parasitology Research</source>
+<volume>113</volume>, no. <issue>3</issue>: <fpage>993</fpage>–<lpage>999</lpage>. <pub-id pub-id-type="doi">10.1007/s00436-013-3717-5</pub-id>.<pub-id pub-id-type="pmid">24337512</pub-id></mixed-citation></ref><ref id="vms371326-bib-0037"><mixed-citation publication-type="journal" id="vms371326-cite-0037">
+<string-name name-style="western">
+<surname>Lopez‐Osorio</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Villar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Failing</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Taubert</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Hermosilla</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Chaparro‐Gutierrez</surname>
+</string-name>. <year>2020</year>. “<article-title>Epidemiological Survey and Risk Factor Analysis on Eimeria Infections in Calves and Young Cattle up to 1 Year Old in Colombia</article-title>.” <source>Parasitology Research</source>
+<volume>119</volume>, no. <issue>1</issue>: <fpage>255</fpage>–<lpage>266</lpage>. <pub-id pub-id-type="doi">10.1007/s00436-019-06525-0</pub-id>.<pub-id pub-id-type="pmid">31760498</pub-id></mixed-citation></ref><ref id="vms371326-bib-0038"><mixed-citation publication-type="miscellaneous" id="vms371326-cite-0038">
+<string-name name-style="western">
+<surname>Lucas</surname>, <given-names>A. S.</given-names>
+</string-name>
+<year>2011</year>. “<article-title>Bovine Coccidiosis: Dynamics of Infection in Grazing Cattle and the Potential Role of Stress and immunity</article-title>.” Ph.D. diss., Virginia Polytechnic Institute and State University. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.handle.net/10919/39126" ext-link-type="uri">http://hdl.handle.net/10919/39126</ext-link>.</mixed-citation></ref><ref id="vms371326-bib-0039"><mixed-citation publication-type="journal" id="vms371326-cite-0039">
+<string-name name-style="western">
+<surname>Lucas</surname>, <given-names>A. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>W. S.</given-names>
+<surname>Swecker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. S.</given-names>
+<surname>Lindsay</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Scaglia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. C.</given-names>
+<surname>Elvinger</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Zajac</surname>
+</string-name>. <year>2007</year>. “<article-title>The Effect of Weaning Method on Coccidial Infections in Beef Calves</article-title>.” <source>Veterinary Parasitology</source>
+<volume>145</volume>, no. <issue>3–4</issue>: <fpage>228</fpage>–<lpage>233</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.vetpar.2007.01.002</pub-id><pub-id pub-id-type="pmid">17289269</pub-id></mixed-citation></ref><ref id="vms371326-bib-0040"><mixed-citation publication-type="journal" id="vms371326-cite-0040">
+<string-name name-style="western">
+<surname>Lucas</surname>, <given-names>A. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>W. S.</given-names>
+<surname>Swecker</surname>
+<suffix>Jr.</suffix>
+</string-name>, <string-name name-style="western">
+<given-names>D. S.</given-names>
+<surname>Lindsay</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Scaglia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Neel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. C.</given-names>
+<surname>Elvinger</surname>
+</string-name>, et al. <year>2014</year>. “<article-title>A Study of the Level and Dynamics of Eimeria Populations in Naturally Infected, Grazing Beef Cattle at Various Stages of Production in the Mid‐Atlantic USA</article-title>.” <source>Veterinary Parasitology</source>
+<volume>202</volume>, no. <issue>3–4</issue>: <fpage>201</fpage>–<lpage>206</lpage>. <pub-id pub-id-type="doi">10.1016/j.vetpar.2014.02.053</pub-id>.<pub-id pub-id-type="pmid">24680603</pub-id></mixed-citation></ref><ref id="vms371326-bib-0041"><mixed-citation publication-type="journal" id="vms371326-cite-0041">
+<string-name name-style="western">
+<surname>Mathewos</surname>, <given-names>M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Endale</surname>
+</string-name>. <year>2024</year>. “<article-title>Prevalence and Associated Risk Factors of Eimeria Bovis and Eimeria Zuernii in Kacha Bira District, Central Ethiopia</article-title>.” <source>Veterinary Medicine International</source>
+<volume>2024</volume>: <elocation-id>3145241</elocation-id>. <pub-id pub-id-type="doi">10.1155/2024/3145241</pub-id>.<pub-id pub-id-type="pmcid">PMC10978082</pub-id><pub-id pub-id-type="pmid">38550281</pub-id></mixed-citation></ref><ref id="vms371326-bib-0042"><mixed-citation publication-type="journal" id="vms371326-cite-0042">
+<string-name name-style="western">
+<surname>Mekonnin</surname>, <given-names>M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Furgasa</surname>
+</string-name>. <year>2018</year>. “<article-title>Prevalence and Associated Risk Factors of Calves Coccidiosis in Honkolo Wabe District of East Arsi Zone, Ethiopia</article-title>.” <source>East African Journal of Veterinary and Animal Sciences</source>
+<volume>2</volume>, no. <issue>2</issue>: <fpage>73</fpage>–<lpage>78</lpage>. <pub-id pub-id-type="doi">10.20372/eajvas.v2i2</pub-id>.</mixed-citation></ref><ref id="vms371326-bib-0043"><mixed-citation publication-type="journal" id="vms371326-cite-0043">
+<string-name name-style="western">
+<surname>Mitchell</surname>, <given-names>E. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R. P.</given-names>
+<surname>Smith</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Ellis‐Iversen</surname>
+</string-name>. <year>2012</year>. “<article-title>Husbandry Risk Factors Associated With Subclinical Coccidiosis in Young Cattle</article-title>.” <source>Veterinary Journal</source>
+<volume>193</volume>, no. <issue>1</issue>: <fpage>119</fpage>–<lpage>123</lpage>. <pub-id pub-id-type="doi">10.1016/j.tvjl.2011.09.017</pub-id>.<pub-id pub-id-type="pmid">22082508</pub-id></mixed-citation></ref><ref id="vms371326-bib-0044"><mixed-citation publication-type="journal" id="vms371326-cite-0044">
+<string-name name-style="western">
+<surname>Mitiku</surname>, <given-names>B. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Gedifew</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T. S.</given-names>
+<surname>Ayalew</surname>
+</string-name>. <year>2025</year>. “<article-title>Smallholder Farmer's Knowledge and Practice towards Farm Biosecurity Measures to Prevent Infectious Diseases in Bahir Dar City, Ethiopia</article-title>.” <source>Journals in Veterinary Science</source>
+<volume>11</volume>, no. <issue>6</issue>: <elocation-id>e70651</elocation-id>. <pub-id pub-id-type="doi">10.1002/vms3.70651</pub-id>.<pub-id pub-id-type="pmcid">PMC12523951</pub-id><pub-id pub-id-type="pmid">41091525</pub-id></mixed-citation></ref><ref id="vms371326-bib-0045"><mixed-citation publication-type="book" id="vms371326-cite-0045">
+<string-name name-style="western">
+<surname>Modrý</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Hofmannová</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. D.</given-names>
+<surname>Mihalca</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Juránková</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Neumayerová</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>D'Amico</surname>
+</string-name>. <year>2017</year>. <source>Field and Laboratory Diagnostics of Parasitic Diseases of Domestic Animals: From Sampling to Diagnosis</source>. <publisher-name>Department of Pathology and Parasitology, University of Veterinary and Pharmaceutical Sciences Brno</publisher-name>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.usamvcluj.ro/wp-content/uploads/2020/12/Field-parasitology.pdf" ext-link-type="uri">https://www.usamvcluj.ro/wp‐content/uploads/2020/12/Field‐parasitology.pdf</ext-link>.</mixed-citation></ref><ref id="vms371326-bib-0046"><mixed-citation publication-type="journal" id="vms371326-cite-0046">
+<string-name name-style="western">
+<surname>Mohamed</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Muktar</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Shiferaw</surname>
+</string-name>. <year>2017</year>. “<article-title>Calf Coccidiosis in Local Dairy Farming System in and Around Haromaya District, Oromiya Region State, Ethiopia</article-title>.” <source>Middle‐East Journal of Scientific Research</source>
+<volume>3</volume>, no. <issue>3</issue>: <fpage>30</fpage>–<lpage>37</lpage>. <pub-id pub-id-type="doi">10.5829/idosi.mejas.2017.30.37</pub-id>.</mixed-citation></ref><ref id="vms371326-bib-0047"><mixed-citation publication-type="book" id="vms371326-cite-0047">
+<string-name name-style="western">
+<surname>Nicholson</surname>, <given-names>M. J.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M. H.</given-names>
+<surname>Butterworth</surname>
+</string-name>. <year>1986</year>. <source>A Guide to Condition Scoring of Zebu Cattle</source>. <publisher-name>International Livestock Centre for Africa</publisher-name>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hdl.handle.net/10568/49674" ext-link-type="uri">https://hdl.handle.net/10568/49674</ext-link>.</mixed-citation></ref><ref id="vms371326-bib-0048"><mixed-citation publication-type="journal" id="vms371326-cite-0048">
+<string-name name-style="western">
+<surname>Nuriye</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Abdurahaman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Begna</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Deres</surname>
+</string-name>. <year>2020</year>. “<article-title>Study on Prevalence and Risk Factors of Calf Coccidiosis in and Around Jimma Town, Southwest Ethiopia</article-title>.” <source>Ethiopian Journal of Applied Science and Technology</source>
+<volume>7</volume>, no. <issue>2</issue>: <fpage>1</fpage>–<lpage>8</lpage>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://journals.ju.edu.et/index.php/ejast/article/view/981" ext-link-type="uri">https://journals.ju.edu.et/index.php/ejast/article/view/981</ext-link>.</mixed-citation></ref><ref id="vms371326-bib-0049"><mixed-citation publication-type="journal" id="vms371326-cite-0049">
+<string-name name-style="western">
+<surname>Olivares‐Muñoz</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Alonso‐Díaz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Romero‐Salas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Cruz‐Romero</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Barrientos‐Morales</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Pinos‐Rodríguez</surname>
+</string-name>. <year>2022</year>. “<article-title>Prevalence and Risk Factors of Coccidiosis in Calves From Veracruz</article-title>.” <source>México Revista Brasileira de Parasitologia Veterinária</source>
+<volume>31</volume>, no. <issue>3</issue>: <elocation-id>e005622</elocation-id>. <pub-id pub-id-type="doi">10.1590/S1984-29612022043</pub-id>.<pub-id pub-id-type="pmcid">PMC12136391</pub-id><pub-id pub-id-type="pmid">35946612</pub-id></mixed-citation></ref><ref id="vms371326-bib-0050"><mixed-citation publication-type="journal" id="vms371326-cite-0050">
+<string-name name-style="western">
+<surname>Parker</surname>, <given-names>R. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Boothby</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Polkinghorne</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. G.</given-names>
+<surname>Holroyd</surname>
+</string-name>. <year>1984</year>. “<article-title>Coccidiosis Associated With Post‐Weaning Diarrhoea in Beef Calves in a Dry Tropical Region</article-title>.” <source>Australian Veterinary Journal</source>
+<volume>61</volume>, no. <issue>6</issue>: <fpage>181</fpage>–<lpage>183</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1751-0813.1984.tb07236.x</pub-id><pub-id pub-id-type="pmid">6497791</pub-id></mixed-citation></ref><ref id="vms371326-bib-0051"><mixed-citation publication-type="journal" id="vms371326-cite-0051">
+<string-name name-style="western">
+<surname>Parker</surname>, <given-names>R. J.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>G. W.</given-names>
+<surname>Jones</surname>
+</string-name>. <year>1990</year>. “<article-title>Destruction of Bovine Coccidial Oocysts in Simulated Cattle Yards by Dry Tropical Winter Weather</article-title>.” <source>Veterinary Parasitology</source>
+<volume>35</volume>, no. <issue>3</issue>: <fpage>269</fpage>–<lpage>272</lpage>. <pub-id pub-id-type="doi">10.1016/0304-4017(90)90061-F</pub-id>.<pub-id pub-id-type="pmid">2343541</pub-id></mixed-citation></ref><ref id="vms371326-bib-0052"><mixed-citation publication-type="book" id="vms371326-cite-0052">
+<string-name name-style="western">
+<surname>Peek</surname>, <given-names>S. F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>McGuirk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. W.</given-names>
+<surname>Sweeney</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. J.</given-names>
+<surname>Cummings</surname>
+</string-name>. <year>2018</year>. “<part-title>Infectious Diseases of the Gastrointestinal Tract</part-title>.” In <source>Rebhun's Diseases of Dairy Cattle</source>, <edition>3rd ed.</edition>, <fpage>249</fpage>–<lpage>356</lpage>. <pub-id pub-id-type="doi">10.1016/B978-0-323-39055-2.00006-1</pub-id>.</mixed-citation></ref><ref id="vms371326-bib-0053"><mixed-citation publication-type="book" id="vms371326-cite-0053">
+<string-name name-style="western">
+<surname>Radostits</surname>, <given-names>O. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C. C.</given-names>
+<surname>Gay</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. W.</given-names>
+<surname>Hinchcliff</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. D.</given-names>
+<surname>Constable</surname>
+</string-name>. <year>2010</year>. <source>Veterinary Medicine: A Textbook of the Diseases of Cattle, Horses, Sheep, Pigs and Goats</source>. <edition>10th ed.</edition>
+<publisher-name>Elsevier</publisher-name>.</mixed-citation></ref><ref id="vms371326-bib-0054"><mixed-citation publication-type="miscellaneous" id="vms371326-cite-0054">
+<string-name name-style="western">
+<surname>Raschke</surname>, <given-names>K.</given-names>
+</string-name>
+<year>2007</year>. <article-title>Erarbeitung eines Schemas zur Beurteilung der Körperkondition von Kälbern der Rassen Deutsches Fleckvieh und Holstein Friesian [Development of a scheme for assessing body condition of calves of the German Simmental and Holstein Friesian breeds]</article-title>. PhD dissertation. Ludwig‐Maximilians‐Universität München.</mixed-citation></ref><ref id="vms371326-bib-0055"><mixed-citation publication-type="journal" id="vms371326-cite-0055">
+<string-name name-style="western">
+<surname>Razavi</surname>, <given-names>S. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Soltan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Abbasian</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Karami</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Nazifi</surname>
+</string-name>. <year>2024</year>. “<article-title>Acute Phase Response and Oxidative Stress in Coccidiosis: A Review in Domestic Animals</article-title>.” <source>Veterinary Parasitology</source>
+<volume>331</volume>: <elocation-id>110286</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.vetpar.2024.110286</pub-id>.<pub-id pub-id-type="pmid">39128326</pub-id></mixed-citation></ref><ref id="vms371326-bib-0056"><mixed-citation publication-type="journal" id="vms371326-cite-0056">
+<string-name name-style="western">
+<surname>Regasa</surname>, <given-names>Z. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Mulate</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T. K.</given-names>
+<surname>Getahun</surname>
+</string-name>. <year>2018</year>. “<article-title>Study on Calf Coccidiosis in Dairy Farms in and Around Holeta Town, Finfine Zuria Liyu Zone, Oromia, Ethiopia</article-title>.” <source>Journal of Veterinary Medicine and Animal Health</source>
+<volume>10</volume>, no. <issue>6</issue>: <fpage>153</fpage>–<lpage>158</lpage>. <pub-id pub-id-type="doi">10.5897/JVMAH2017.0631</pub-id>.</mixed-citation></ref><ref id="vms371326-bib-0057"><mixed-citation publication-type="journal" id="vms371326-cite-0057">
+<string-name name-style="western">
+<surname>Rehman</surname>, <given-names>T. U.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. N.</given-names>
+<surname>Khan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Sajid</surname>
+</string-name>, et al. <year>2011</year>. “<article-title>Epidemiology of <italic toggle="yes">Eimeria</italic> and Associated Risk Factors in Cattle of District Toba Tek Singh, Pakistan</article-title>.” <source>Parasitology Research</source>
+<volume>108</volume>, no. <issue>5</issue>: <fpage>1171</fpage>–<lpage>1177</lpage>. <pub-id pub-id-type="doi">10.1007/s00436-010-2159-5</pub-id>.<pub-id pub-id-type="pmid">21110042</pub-id></mixed-citation></ref><ref id="vms371326-bib-0058"><mixed-citation publication-type="journal" id="vms371326-cite-0058">
+<string-name name-style="western">
+<surname>Roth</surname>, <given-names>B. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N. M.</given-names>
+<surname>Keil</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Gygax</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Hillmann</surname>
+</string-name>. <year>2009</year>. “<article-title>Influence of Weaning Method on Health Status and Rumen Development in Dairy Calves</article-title>.” <source>Journal of Dairy Science</source>
+<volume>92</volume>, no. <issue>2</issue>: <fpage>645</fpage>–<lpage>656</lpage>. <pub-id pub-id-type="doi">10.3168/jds.2008-1153</pub-id>.<pub-id pub-id-type="pmid">19164677</pub-id></mixed-citation></ref><ref id="vms371326-bib-0059"><mixed-citation publication-type="journal" id="vms371326-cite-0059">
+<string-name name-style="western">
+<surname>Sarfaraz</surname>, <given-names>M. Z.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Abbas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Zaman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Parveen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kousar</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zulqarnain</surname>
+</string-name>. <year>2025</year>. “<article-title>A Step Forward to Revolutionize the Eimeriosis Controlling Strategies in Cattle by Using Traditional Medication</article-title>.” <source>Experimental Parasitology</source>
+<volume>271</volume>: <elocation-id>108926</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.exppara.2025.108926</pub-id>.<pub-id pub-id-type="pmid">40044068</pub-id></mixed-citation></ref><ref id="vms371326-bib-0060"><mixed-citation publication-type="journal" id="vms371326-cite-0060">
+<string-name name-style="western">
+<surname>Shamsi</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Pouryousef</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Mohammadi</surname>
+</string-name>, et al. <year>2026</year>. “<article-title>
+<italic toggle="yes">Eimeria</italic> spp. in Cattle: A Global Systematic Review and Meta‐Analysis</article-title>.” <source>Veterinary Medicine and Science</source>
+<volume>12</volume>, no. <issue>3</issue>: <elocation-id>e70991</elocation-id>. <pub-id pub-id-type="doi">10.1002/vms3.70991</pub-id>.<pub-id pub-id-type="pmcid">PMC13159717</pub-id><pub-id pub-id-type="pmid">42113544</pub-id></mixed-citation></ref><ref id="vms371326-bib-0061"><mixed-citation publication-type="journal" id="vms371326-cite-0061">
+<string-name name-style="western">
+<surname>Sufi</surname>, <given-names>I. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Cahyaningsih</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Sudarnika</surname>
+</string-name>. <year>2016</year>. “<article-title>Prevalence and Risk Factors of Coccidiosis in Dairy Cattle in Bandung District</article-title>.” <source>Jurnal Kedokteran Hewan</source>
+<volume>10</volume>, no. <issue>2</issue>: <fpage>195</fpage>–<lpage>199</lpage>.</mixed-citation></ref><ref id="vms371326-bib-0062"><mixed-citation publication-type="journal" id="vms371326-cite-0062">
+<string-name name-style="western">
+<surname>Taddese</surname>, <given-names>A. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Z. N.</given-names>
+<surname>Azene</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Merid</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Knowledge and Attitude of the Communities Towards COVID‐19 and Associated Factors Among Gondar City Residents, Northwest Ethiopia: A Community Based Cross‐Sectional Study</article-title>.” <source>PLoS ONE</source>
+<volume>16</volume>, no. <issue>4</issue>: <elocation-id>e0248821</elocation-id>. <pub-id pub-id-type="doi">10.1371/journal.pone.0248821</pub-id>.<pub-id pub-id-type="pmcid">PMC8051777</pub-id><pub-id pub-id-type="pmid">33861758</pub-id><related-article xmlns:xlink="http://www.w3.org/1999/xlink" related-article-type="retraction-forward" ext-link-type="pmc" xlink:href="PMC13086296"/></mixed-citation></ref><ref id="vms371326-bib-0063"><mixed-citation publication-type="journal" id="vms371326-cite-0063">
+<string-name name-style="western">
+<surname>Tamrat</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Mekonnen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ferede</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Cassini</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Belayneh</surname>
+</string-name>. <year>2020</year>. “<article-title>Epidemiological Study on Calf Diarrhea and Coccidiosis in Dairy Farms in Bahir Dar, North West Ethiopia</article-title>.” <source>Irish Veterinary Journal</source>
+<volume>73</volume>, no. <issue>1</issue>: <fpage>14</fpage>. <pub-id pub-id-type="doi">10.1186/s13620-020-00168-w</pub-id>.<pub-id pub-id-type="pmcid">PMC7374837</pub-id><pub-id pub-id-type="pmid">32704347</pub-id></mixed-citation></ref><ref id="vms371326-bib-0064"><mixed-citation publication-type="book" id="vms371326-cite-0064">
+<string-name name-style="western">
+<surname>Tegegne</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Mengistie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Desalew</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Teka</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Dejen</surname>
+</string-name>. <year>2009</year>. <source>
+<italic toggle="yes">Transhumance Cattle Production System in North Gondar, Amhara Region, Ethiopia: Is It Sustainable?</italic> IPMS Working paper No. 14</source>. <publisher-name>International Livestock Research Institute</publisher-name>.</mixed-citation></ref><ref id="vms371326-bib-0065"><mixed-citation publication-type="book" id="vms371326-cite-0065">
+<string-name name-style="western">
+<surname>Thrusfield</surname>, <given-names>M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Christley</surname>
+</string-name>. <year>2018</year>. <source>Veterinary Epidemiology</source>. <edition>4th ed.</edition>
+<publisher-name>John Wiley &amp; Sons</publisher-name>.</mixed-citation></ref><ref id="vms371326-bib-0066"><mixed-citation publication-type="journal" id="vms371326-cite-0066">
+<string-name name-style="western">
+<surname>Tomczuk</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Grzybek</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Szczepaniak</surname>
+</string-name>, et al. <year>2015</year>. “<article-title>Analysis of Intrinsic and Extrinsic Factors Influencing the Dynamics of Bovine <italic toggle="yes">Eimeria</italic> spp. From Central–Eastern Poland</article-title>.” <source>Veterinary Parasitology</source>
+<volume>214</volume>, no. <issue>1–2</issue>: <fpage>22</fpage>–<lpage>28</lpage>. <pub-id pub-id-type="doi">10.1016/j.vetpar.2015.09.027</pub-id>.<pub-id pub-id-type="pmid">26455571</pub-id></mixed-citation></ref><ref id="vms371326-bib-0067"><mixed-citation publication-type="journal" id="vms371326-cite-0067">
+<string-name name-style="western">
+<surname>Tsouloufi</surname>, <given-names>T. K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>I. S.</given-names>
+<surname>MacVicar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. M.</given-names>
+<surname>Donnison</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. L.</given-names>
+<surname>Smyth</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Peters</surname>
+</string-name>. <year>2023</year>. “<article-title>Systematic Map of the Most Recent Evidence (2010–2019) on Ruminant Production‐Limiting Disease Prevalence and Associated Mortality in Ethiopia</article-title>.” <source>Frontiers in Veterinary Science</source>
+<volume>10</volume>: <elocation-id>995213</elocation-id>. <pub-id pub-id-type="doi">10.3389/fvets.2023.995213</pub-id>.<pub-id pub-id-type="pmcid">PMC9940709</pub-id><pub-id pub-id-type="pmid">36814468</pub-id></mixed-citation></ref><ref id="vms371326-bib-0068"><mixed-citation publication-type="journal" id="vms371326-cite-0068">
+<string-name name-style="western">
+<surname>Vilatuña</surname>, <given-names>E. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Cantón</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. F.</given-names>
+<surname>Ovelar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Morrell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. M.</given-names>
+<surname>Lloberas</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>García</surname>
+</string-name>. <year>2026</year>. “<article-title>Bovine Coccidiosis: Retrospective Study in Central Argentina</article-title>.” <source>Veterinary Parasitology: Regional Studies and Reports</source>
+<volume>67</volume>: <elocation-id>101410</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.vprsr.2025.101410</pub-id>.<pub-id pub-id-type="pmid">41651633</pub-id></mixed-citation></ref><ref id="vms371326-bib-0069"><mixed-citation publication-type="journal" id="vms371326-cite-0069">
+<string-name name-style="western">
+<surname>Worku</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hamid</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Dubie</surname>
+</string-name>. <year>2019</year>. “<article-title>Study on Prevalence and Risk Factors of Calf Coccidiosis in Around Sekota Town, Northern Ethiopia</article-title>.” <source>International Journal of Current Research in Biology and Medicine</source>
+<volume>4</volume>, no. <issue>8</issue>: <fpage>7</fpage>–<lpage>16</lpage>. <pub-id pub-id-type="doi">10.22192/ijcrbm.2019.04.08.002</pub-id>.</mixed-citation></ref><ref id="vms371326-bib-0070"><mixed-citation publication-type="book" id="vms371326-cite-0070">
+<string-name name-style="western">
+<surname>Worku</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bidru</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Abegal</surname>
+</string-name>, et al. <year>2018</year>. <source>A Participatory Agricultural Production Systems Analysis of AGP‐II Districts in North Gondar Zone: Implications for Research and Development</source>. <publisher-name>Amhara Agricultural Research Institute</publisher-name>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.researchgate.net/publication/334491011" ext-link-type="uri">https://www.researchgate.net/publication/334491011</ext-link>.</mixed-citation></ref><ref id="vms371326-bib-0071"><mixed-citation publication-type="journal" id="vms371326-cite-0071">
+<string-name name-style="western">
+<surname>Yizengaw</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Yesigat</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Wondimagegnehu</surname>
+</string-name>, et al. <year>2026</year>. “<article-title>Knowledge, Attitudes and Practices Regarding Livestock Diseases Among Residents of East Gojjam Zone, Amhara Region, Ethiopia</article-title>.” <source>Veterinary Medicine and Science</source>
+<volume>12</volume>, no. <issue>1</issue>: <elocation-id>e70743</elocation-id>. <pub-id pub-id-type="doi">10.1002/vms3.70743</pub-id>.<pub-id pub-id-type="pmcid">PMC12745495</pub-id><pub-id pub-id-type="pmid">41457421</pub-id></mixed-citation></ref><ref id="vms371326-bib-0072"><mixed-citation publication-type="book" id="vms371326-cite-0072">
+<string-name name-style="western">
+<surname>Zajac</surname>, <given-names>A. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G. A.</given-names>
+<surname>Conboy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. E.</given-names>
+<surname>Little</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. V.</given-names>
+<surname>Reichard</surname>
+</string-name>. <year>2021</year>. <source>Veterinary Clinical Parasitology</source>. <edition>9th ed.</edition>
+<publisher-name>John Wiley &amp; Sons</publisher-name>.</mixed-citation></ref></ref-list></back></article>

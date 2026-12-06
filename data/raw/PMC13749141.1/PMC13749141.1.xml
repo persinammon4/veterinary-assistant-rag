@@ -1,0 +1,716 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="zph70092" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Zoonoses Public Health</journal-id><journal-id journal-id-type="iso-abbrev">Zoonoses Public Health</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">101300786</journal-id><journal-id journal-id-type="publisher-id">ZPH</journal-id><journal-title-group><journal-title>Zoonoses and Public Health</journal-title></journal-title-group><issn pub-type="ppub">1863-1959</issn><issn pub-type="epub">1863-2378</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13749141</article-id><article-id pub-id-type="pmcid-ver">PMC13749141.1</article-id><article-id pub-id-type="pmcaid">13749141</article-id><article-id pub-id-type="pmcaiid">13749141</article-id><article-id pub-id-type="pmid">42706840</article-id><article-id pub-id-type="doi">10.1111/zph.70092</article-id><article-id pub-id-type="publisher-id">ZPH70092</article-id><article-id pub-id-type="other">8093273</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>Molecular Detection of <italic toggle="no">Sarcocystis suihominis</italic> and <italic toggle="no">Sarcocystis miescheriana</italic> in Wild Boars Hunted for Human Consumption in Poland Highlights a Potential Risk for the Consumer</article-title></title-group><contrib-group><contrib id="zph70092-cr-0001" contrib-type="author"><name name-style="western"><surname>Korpysa‐Dzirba</surname><given-names initials="W">Weronika</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8266-581X</contrib-id><xref rid="zph70092-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="zph70092-cr-0002" contrib-type="author" corresp="yes"><name name-style="western"><surname>Rubiola</surname><given-names initials="S">Selene</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1120-6501</contrib-id><xref rid="zph70092-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>selene.rubiola@unito.it</email></address></contrib><contrib id="zph70092-cr-0003" contrib-type="author"><name name-style="western"><surname>Bilska‐Zając</surname><given-names initials="E">Ewa</given-names></name><xref rid="zph70092-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="zph70092-cr-0004" contrib-type="author"><name name-style="western"><surname>Chiesa</surname><given-names initials="F">Francesco</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-6781-682X</contrib-id><xref rid="zph70092-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="zph70092-cr-0005" contrib-type="author"><name name-style="western"><surname>Różycki</surname><given-names initials="M">Mirosław</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8125-973X</contrib-id><xref rid="zph70092-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="zph70092-cr-0006" contrib-type="author"><name name-style="western"><surname>Bełcik</surname><given-names initials="A">Aneta</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5322-2569</contrib-id><xref rid="zph70092-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="zph70092-cr-0007" contrib-type="author"><name name-style="western"><surname>Samorek‐Pieróg</surname><given-names initials="M">Małgorzata</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-2135-701X</contrib-id><xref rid="zph70092-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="zph70092-cr-0008" contrib-type="author"><name name-style="western"><surname>Lovisolo</surname><given-names initials="S">Stella</given-names></name><xref rid="zph70092-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="zph70092-cr-0009" contrib-type="author"><name name-style="western"><surname>Prakas</surname><given-names initials="P">Petras</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5115-2659</contrib-id><xref rid="zph70092-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="zph70092-cr-0010" contrib-type="author"><name name-style="western"><surname>Baranauskaitė</surname><given-names initials="A">Agnė</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9416-0333</contrib-id><xref rid="zph70092-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="zph70092-cr-0011" contrib-type="author"><name name-style="western"><surname>Karamon</surname><given-names initials="J">Jacek</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5830-167X</contrib-id><xref rid="zph70092-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="zph70092-cr-0012" contrib-type="author"><name name-style="western"><surname>Sroka</surname><given-names initials="J">Jacek</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7372-7636</contrib-id><xref rid="zph70092-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="zph70092-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="zph70092-cr-0013" contrib-type="author"><name name-style="western"><surname>Cencek</surname><given-names initials="T">Tomasz</given-names></name><xref rid="zph70092-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="zph70092-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Parasitology and Invasive Diseases</named-content>
+<institution>National Veterinary Research Institute</institution>
+<city>Puławy</city>
+<country country="PL">Poland</country>
+</aff><aff id="zph70092-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Veterinary Sciences</named-content>
+<institution>University of Turin</institution>
+<city>Torino</city>
+<country country="IT">Italy</country>
+</aff><aff id="zph70092-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Preclinical Sciences and Infectious Diseases, Faculty of Veterinary Medicine and Animal Science</named-content>
+<institution>Poznań University of Life Sciences</institution>
+<city>Poznań</city>
+<country country="PL">Poland</country>
+</aff><aff id="zph70092-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Regione Piemonte</named-content>
+<institution>Assessorato alla Sanità, Direzione Sanità‐Settore “Prevenzione, Sanità Pubblica, Veterinaria e Sicurezza Alimentare”</institution>
+<city>Torino</city>
+<country country="IT">Italy</country>
+</aff><aff id="zph70092-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<institution>Nature Research Centre</institution>
+<city>Vilnius</city>
+<country country="LT">Lithuania</country>
+</aff><aff id="zph70092-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">Department of Health Biohazards and Parasitology</named-content>
+<institution>Institute of Rural Health</institution>
+<city>Lublin</city>
+<country country="PL">Poland</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Selene Rubiola (<email>selene.rubiola@unito.it</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>07</day><month>9</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>12</month><year>2026</year></pub-date><volume>73</volume><issue seq="30">8</issue><issue-id pub-id-type="pmc-issue-id">525095</issue-id><issue-id pub-id-type="doi">10.1111/zph.v73.8</issue-id><fpage>706</fpage><lpage>715</lpage><history><date date-type="rev-recd"><day>17</day><month>7</month><year>2026</year></date><date date-type="received"><day>15</day><month>8</month><year>2025</year></date><date date-type="accepted"><day>01</day><month>9</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>10</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>11</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-28 09:59:03.787"><day>28</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Zoonoses and Public Health</italic> published by Wiley‐VCH GmbH.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="ZPH-73-706.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:ZPH-73-706.pdf"/><abstract><title>ABSTRACT</title><sec id="zph70092-sec-0001"><title>Introduction</title><p>Wild boars and domestic pigs can act as intermediate hosts for two <italic toggle="no">Sarcocystis</italic> species: <italic toggle="no">Sarcocystis miescheriana</italic> and the zoonotic <italic toggle="no">Sarcocystis suihominis</italic>. Humans become infected with <italic toggle="no">S. suihominis</italic> by eating raw or undercooked meat. Herein we investigated the occurrence of <italic toggle="no">Sarcocystis</italic> spp. in wild boars hunted for human consumption in Poland.</p></sec><sec id="zph70092-sec-0002"><title>Methods</title><p>Diaphragms were collected from 241 wild boars during two hunting seasons; a multiplex‐PCR protocol targeting the mtDNA <italic toggle="no">cox1</italic> gene of <italic toggle="no">S. miescheriana</italic> and <italic toggle="no">S. suihominis</italic> was applied; diaphragm samples testing positive for <italic toggle="no">S. suihominis</italic> underwent sarcocysts isolation and molecular characterization.</p></sec><sec id="zph70092-sec-0003"><title>Results</title><p>Out of 241 wild boars, 216 (90%) revealed the presence of <italic toggle="no">S. miescheriana</italic> DNA, including eight (3.3%) co‐infected with <italic toggle="no">S. suihominis</italic>. The diaphragms of three wild boars testing positive for <italic toggle="no">S. suihominis</italic> and <italic toggle="no">S. miescheriana</italic> were further processed, yielding 37 sarcocysts. Two out of 37 isolated sarcocysts tested positive for <italic toggle="no">S. suihominis</italic> and were further molecularly characterized, showing 98.9%–100% identity on the 18S rRNA gene and 98.7% identity on the <italic toggle="no">cox1</italic> mtDNA gene with <italic toggle="no">S. suihominis</italic>. Thirteen of the remaining sarcocysts were molecularly characterized, leading to the identification of <italic toggle="no">S. miescheriana</italic> in 12 cysts; one out of the 13 sarcocysts yielded a 1053 bp <italic toggle="no">cox1</italic> mtDNA sequence and a 923 bp 18S rDNA sequence showing &lt; 89.1% and 95.6% homology, respectively, with any known <italic toggle="no">Sarcocystis</italic> species.</p></sec><sec id="zph70092-sec-0004"><title>Conclusions</title><p>This is the first study identifying <italic toggle="no">Sarcocystis</italic> spp. circulating in wild boars intended for human consumption in Poland, revealing a non‐negligible rate of infection with the zoonotic <italic toggle="no">S. suihominis,</italic> a high rate of infection with <italic toggle="no">S. miescheriana</italic> and the presence of a putative new <italic toggle="no">Sarcocystis</italic> sp. Our study highlights that the risk for the consumers of undercooked wild boar meat cannot be excluded.</p></sec></abstract><abstract abstract-type="highlights" id="zph70092-abs-5002"><title>Impacts</title><p>
+<list list-type="bullet" id="zph70092-list-0001"><list-item id="zph70092-li-0001"><p>Wild boars hunted for human consumption in Poland were tested for <italic toggle="no">Sarcocystis</italic> spp., revealing the presence of the zoonotic <italic toggle="no">Sarcocystis suihominis</italic> in 3.3% of samples.</p></list-item><list-item id="zph70092-li-0002"><p>The canid‐transmitted <italic toggle="no">Sarcocystis miescheriana</italic> was detected in 90% of wild boars; concurrently, a putative new <italic toggle="no">Sarcocystis</italic> sp. using wild boar as intermediate hosts was identified.</p></list-item><list-item id="zph70092-li-0003"><p>Humans consuming raw or undercooked wild boar meat infected by <italic toggle="no">Sarcocystis suihominis</italic> can develop sarcocystosis; our results highlight that the risk for the consumers cannot be excluded.</p></list-item></list>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="zph70092-kwd-0001">food safety</kwd><kwd id="zph70092-kwd-0002"><italic toggle="no">Sarcocystis miescheriana</italic></kwd><kwd id="zph70092-kwd-0003"><italic toggle="no">Sarcocystis suihominis</italic></kwd><kwd id="zph70092-kwd-0004">wild boar meat</kwd><kwd id="zph70092-kwd-0005">zoonotic sarcocystosis</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Università degli Studi di Torino</institution><institution-id institution-id-type="doi">10.13039/501100006692</institution-id></institution-wrap>
+</funding-source><award-id>Ricerca Locale 2023‐Linea B‐RUBS_RILO_23_01</award-id></award-group></funding-group><counts><fig-count count="2"/><table-count count="0"/><page-count count="10"/><word-count count="8100"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:10.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="zph70092-body-0001"><sec id="zph70092-sec-0005"><label>1</label><title>Introduction</title><p>During the last decades, the consumption of wild game meat has increased in European countries, mainly due to the consumer demand for a more ‘natural’, ethical and sustainable meat. Despite this increasing trend, game meat consumption in Europe is still quite low, with only 2%–4% of the population reporting regular consumption, mainly limited to hunters and their relatives and friends (Soriano and Sánchez‐García <xref rid="zph70092-bib-0046" ref-type="bibr">2021</xref>). Among the reasons behind these data, food safety concerns of the consumer towards wild game play an important role. Nevertheless, hunting of game animals remains an important activity in many European countries; in this context, wild boars (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Sus scrofa</italic>
+</styled-content>) are among the most hunted wild game in Europe and the most hunted game animals in Poland (Rutkowska‐Mazur et al. <xref rid="zph70092-bib-0044" ref-type="bibr">2023</xref>; Czarniecka‐Skubina et al. <xref rid="zph70092-bib-0010" ref-type="bibr">2022</xref>).</p><p>
+<italic toggle="yes">Sarcocystis</italic> is a genus of Apicomplexan parasites comprising more than 200 species with a dixenous life cycle, requiring a predator (definitive host) and a prey (intermediate host). Wild boars and domestic pigs can serve as intermediate hosts for at least two <italic toggle="yes">Sarcocystis</italic> species: <italic toggle="yes">Sarcocystis miescheriana</italic> and <italic toggle="yes">Sarcocystis suihominis</italic>. Dogs, foxes, wolves, jackals, raccoon dogs (Canidae) and probably raccoons (Procyonidae) (Odening <xref rid="zph70092-bib-0035" ref-type="bibr">1998</xref>) can act as definitive hosts for <italic toggle="yes">S. miescheriana</italic>, while humans serve as definitive hosts for <italic toggle="yes">S. suihominis</italic> (Dubey et al. <xref rid="zph70092-bib-0015" ref-type="bibr">2016</xref>). According to data from the 1970s, a third species of <italic toggle="yes">Sarcocystis</italic> infecting pigs was detected in the former Sovietic Union and named <italic toggle="yes">Sarcocystis porcifelis</italic> (Gazzonis et al. <xref rid="zph70092-bib-0019" ref-type="bibr">2019</xref>). However, the existence of this species has not been confirmed.</p><p>Wild boars and domestic pigs can be infected by <italic toggle="yes">Sarcocystis</italic> spp. after ingesting sporulated oocysts or free sporocysts released by the definitive hosts through the faeces (Coelho et al. <xref rid="zph70092-bib-0009" ref-type="bibr">2015</xref>). Both <italic toggle="yes">S. suihominis</italic> and <italic toggle="yes">S. miescheriana</italic> can be pathogenic for suids; nevertheless, symptoms depend on the number of ingested oocysts and on the overall health condition of the animals. Although boars' sarcocystosis typically leads to subclinical infections, experimental studies have proven that the consumption of more than one million sporocysts can cause weight loss, thrombocytopenia, skin purpura, muscle tremors, shortness of breath, miscarriage, and even death in pigs (Daugschies et al. <xref rid="zph70092-bib-0013" ref-type="bibr">1987</xref>).</p><p>Only one case of clinical sarcocystosis in pigs following natural infection has been reported, with a fatal outcome due to severe myocarditis (Caspari et al. <xref rid="zph70092-bib-0006" ref-type="bibr">2011</xref>). Although no further clinical cases have been described, studies conducted in Europe reported a prevalence of <italic toggle="yes">Sarcocystis</italic> spp. infection in domestic pigs ranging from 3% to 43% (Damriyasa et al. <xref rid="zph70092-bib-0012" ref-type="bibr">2004</xref>; Dubey et al. <xref rid="zph70092-bib-0015" ref-type="bibr">2016</xref>). However, most of these investigations were performed many years ago in pigs raised under intensive production systems and did not differentiate <italic toggle="yes">S. miescheriana</italic> from <italic toggle="yes">S. suihominis</italic>. More recent studies confirmed the occurrence of <italic toggle="yes">S. suihominis</italic> in domestic pigs in Japan, Spain, China, India and Brazil (Chen et al. <xref rid="zph70092-bib-0007" ref-type="bibr">2007</xref>; González et al. <xref rid="zph70092-bib-0022" ref-type="bibr">2006</xref>; Kaur et al. <xref rid="zph70092-bib-0028" ref-type="bibr">2016</xref>; Saito et al. <xref rid="zph70092-bib-0045" ref-type="bibr">1995</xref>; Huang et al. <xref rid="zph70092-bib-0025" ref-type="bibr">2019</xref>; da Rosa et al. <xref rid="zph70092-bib-0011" ref-type="bibr">2024</xref>).</p><p>In recent years, research has increasingly focused on wild boars, in which <italic toggle="yes">Sarcocystis</italic> spp. infection is consistently reported at higher prevalence than in domestic pigs, generally ranging from 61.2% to 97% across Europe and South America (Coelho et al. <xref rid="zph70092-bib-0009" ref-type="bibr">2015</xref>; Calero‐Bernal et al. <xref rid="zph70092-bib-0005" ref-type="bibr">2016</xref>; Gazzonis et al. <xref rid="zph70092-bib-0019" ref-type="bibr">2019</xref>; Moré et al. <xref rid="zph70092-bib-0031" ref-type="bibr">2025</xref>; Prakas, Kirillova, et al. <xref rid="zph70092-bib-0040" ref-type="bibr">2020</xref>; Helman et al. <xref rid="zph70092-bib-0023" ref-type="bibr">2023</xref>; Dimzas et al. <xref rid="zph70092-bib-0014" ref-type="bibr">2024</xref>; da Rosa et al. <xref rid="zph70092-bib-0011" ref-type="bibr">2024</xref>). Most studies reported a medium to high prevalence of <italic toggle="yes">S. miescheriana</italic>, and a very low or absent occurrence of <italic toggle="yes">S. suihominis</italic>, which was detected in 1% of wild boars in Italy, in a wild boar in Spain, in 3.6% of wild boars in Argentina, in 1.75% of wild boars in Switzerland and in 3.8% of wild boars in Brazil (Calero‐Bernal et al. <xref rid="zph70092-bib-0005" ref-type="bibr">2016</xref>; Gazzonis et al. <xref rid="zph70092-bib-0019" ref-type="bibr">2019</xref>; Helman et al. <xref rid="zph70092-bib-0023" ref-type="bibr">2023</xref>; Moré et al. <xref rid="zph70092-bib-0031" ref-type="bibr">2025</xref>; da Rosa et al. <xref rid="zph70092-bib-0011" ref-type="bibr">2024</xref>). Routine meat inspection, based on visual examination and artificial digestion for the detection of <italic toggle="yes">Trichinella</italic> spp. larvae, does not usually allow to detect sarcocysts. Nevertheless, incidental reports of macroscopic sarcocystosis in pigs and wild boars at slaughter have been recently recorded in Italy, Nigeria, Grenada (Central America), Portugal and Poland (Rubiola et al. <xref rid="zph70092-bib-0043" ref-type="bibr">2023</xref>; Obadiah et al. <xref rid="zph70092-bib-0034" ref-type="bibr">2024</xref>; Chikweto et al. <xref rid="zph70092-bib-0008" ref-type="bibr">2024</xref>; Vieira‐Pinto et al. <xref rid="zph70092-bib-0051" ref-type="bibr">2024</xref>; Korpysa‐Dzirba et al. <xref rid="zph70092-bib-0029" ref-type="bibr">2024</xref>).</p><p>As previously mentioned, <italic toggle="yes">S. suihominis</italic> may pose a risk for consumers of raw or undercooked pork meat (Pacifico et al. <xref rid="zph70092-bib-0036" ref-type="bibr">2023</xref>), leading to human intestinal sarcocystosis. This disease is usually asymptomatic or mild‐symptomatic, with gastrointestinal symptoms such as abdominal pain, diarrhoea, nausea, and fever arising within 3 h after the consumption of meat containing sarcocysts and lasting up to 36 h (Rosenthal <xref rid="zph70092-bib-0042" ref-type="bibr">2021</xref>); the symptom intensity is proportional to the amount of consumed meat (Fayer <xref rid="zph70092-bib-0016" ref-type="bibr">2004</xref>). According to the data collected by Official Veterinarians in Poland, between 2015 and 2023, a total of 98 cases of swine sarcocystosis have been recorded during post‐mortem examinations in slaughterhouses (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.wetgiw.gov.pl" ext-link-type="uri">www.wetgiw.gov.pl</ext-link>); no data are available for wild boars. Sarcocystosis is not notifiable within the European Union (EU), and no specific regulations concerning the handling of meat containing sarcocysts are available. Therefore, Commission Implementing Regulation (EU) 2019/627, stating that meat intended for human consumption cannot contain parasites, must be applied. As most practitioners do not consider parasites in their initial diagnoses as a possible source of gastrointestinal diseases, the real incidence of human sarcocystosis is unknown, and many infections may go unreported (Nimri <xref rid="zph70092-bib-0033" ref-type="bibr">2014</xref>). The lack of actual data on the prevalence of <italic toggle="yes">Sarcocystis</italic> spp. in animals and foodstuffs has been highlighted by the European Food Safety Authority (EFSA) in a scientific report published in 2010, emphasizing the need for harmonized schemes for the monitoring and reporting of <italic toggle="yes">Sarcocystis</italic> spp. in food products and in meat‐producing animals (Taylor et al. <xref rid="zph70092-bib-0048" ref-type="bibr">2010</xref>). Based on the mentioned scientific report, the prevalence of human sarcocystosis in Europe should range between 1.6% and 10.4%; however, these numbers are dated and based only on the microscopic analysis of faecal samples. According to the recent revision of Regulation (EU) 2019/627, there is a need for enforced food chain information and surveillance strategies to deal with the new risk‐based meat inspection strategies. Monitoring emerging foodborne zoonoses is especially important in the present context of growing demand for organic, traditional food products, including traditional homemade meat products such as sausages made of raw or minimally heat‐treated pork originating from home slaughtered backyard pigs or hunted wild boars (Imre et al. <xref rid="zph70092-bib-0027" ref-type="bibr">2017</xref>). In Poland, the consumption of raw meat is claimed to be approximately 0.5 kg per person per year; however, some groups of people, such as hunters and their families, consume greater amounts of game meat. Moreover, different provinces show different dietary habits, and in some voivodeships there is a strong tradition of consuming food products made from raw or undercooked meat (Rutkowska‐Mazur et al. <xref rid="zph70092-bib-0044" ref-type="bibr">2023</xref>; Czarniecka‐Skubina et al. <xref rid="zph70092-bib-0010" ref-type="bibr">2022</xref>). Therefore, further investigation and monitoring are needed to better understand and assess the potential risk of contracting foodborne parasites, such as <italic toggle="yes">S. suihominis</italic>, through the consumption of wild boar meat, in order to safeguard public health and ensure food safety.</p><p>The aim of the present study was to determine the occurrence of <italic toggle="yes">S. miescheriana</italic> and <italic toggle="yes">S. suihominis</italic> in wild boars hunted for human consumption in Poland, in order to evaluate the risk for the consumers of wild boar meat.</p></sec><sec sec-type="materials-and-methods" id="zph70092-sec-0006"><label>2</label><title>Materials and Methods</title><sec id="zph70092-sec-0007"><label>2.1</label><title>Sample Collection and <styled-content style="fixed-case" toggle="no">DNA</styled-content> Extraction</title><p>During the 2022–2023 and 2023–2024 hunting seasons, the diaphragmatic muscle samples of 125 and 116 wild boars hunted for human consumption in the 16 Polish Provinces (Lower Silesian, Kuyavian‐Pomeranian, Lublin, Lubusz, Łódź, Lesser Poland, Masovian, Opole, Subcarpathian, Podlaskie, Pomeranian, Silesian, Świętokrzyskie, Warmian‐Masurian, Greater Poland and West Pomeranian) were collected as part of the routine official inspection for <italic toggle="yes">Trichinella</italic> spp. at the National Veterinary Research Institute (NVRI) in Pulawy (Poland). Following completion of the official testing, the remaining tissue samples (<italic toggle="yes">n</italic> = 241) were used for the present study. The sample size was determined by the availability of these samples; therefore, no a priori sample size calculation was performed, and the study was based on a convenience sample. Upon arrival, 10 g of diaphragmatic muscle samples of each wild boar were individually placed in a 50 mL tube and minced with up to 50 mL of phosphate‐buffered saline (PBS) using a tissue homogenizer; the resulting homogenate was filtered with a sieve and centrifuged for 5 min at 600×<italic toggle="yes">g</italic> (Moré et al. <xref rid="zph70092-bib-0032" ref-type="bibr">2013</xref>). The supernatant was discarded, and 1 mL of pellet was submitted to DNA extraction using the DNeasy Blood and Tissue Kit (QIAGEN, Hilden, Germany), following the tissue protocol. The resulting samples were stored at −20°C for further molecular analysis. The remaining muscle tissue was stored at −20°C when available.</p></sec><sec id="zph70092-sec-0008"><label>2.2</label><title>Molecular Detection of Sarcocystis Suihominis and Sarcocystis Miescheriana by Multiplex‐<styled-content style="fixed-case" toggle="no">PCR</styled-content>
+</title><p>The DNA samples were processed applying the multiplex‐PCR protocol targeting the cytochrome C oxidase subunit I mitochondrial gene (mtDNA <italic toggle="yes">cox1</italic>) described by Pacifico et al. (<xref rid="zph70092-bib-0036" ref-type="bibr">2023</xref>) to detect and discriminate <italic toggle="yes">S. suihominis</italic> and <italic toggle="yes">S. miescheriana</italic> using a single forward primer (Cox1 SM) and two reverse primers (Cox1 S and Cox1 M) (Pacifico et al. <xref rid="zph70092-bib-0036" ref-type="bibr">2023</xref>). DNA extracted from wild boar muscle samples previously confirmed to be negative for <italic toggle="yes">Sarcocystis</italic> spp. by PCR, together with a no‐template control (PCR‐grade water), was included as negative controls in each PCR run. DNA from <italic toggle="yes">S. miescheriana</italic> and <italic toggle="yes">S. suihominis</italic> previously identified in wild boar muscle tissue from Italy (Gazzonis et al. <xref rid="zph70092-bib-0019" ref-type="bibr">2019</xref>) was included as positive controls. PCR products were separated in 2% agarose gel stained with SYBR Gold Nucleic Acid Gel Stain (Invitrogen by ThermoFisher Scientific, USA) and observed in a UV transilluminator (GelDoc XR Imaging System, BioRad, Hercules, CA, USA). Samples showing the ∼140 bp and/or ∼400 bp amplicons were considered positive for <italic toggle="yes">S. miescheriana</italic> and/or <italic toggle="yes">S. suihominis</italic>, respectively. PCR products corresponding to <italic toggle="yes">S. suihominis</italic> (∼400 bp amplicons) were purified through the ExoSAP‐IT Express treatment (Thermo Fisher Scientific, USA) and sequenced using the BigDye Terminator v3.1 Cycle Sequencing Kit (Applied Biosystems by Thermo Fisher Scientific, Foster City, CA). Sequenced fragments were purified using the NucleoSEQ kit for dye terminator removal (Macherey‐Nagel, Germany) and run on an Applied Biosystems SeqStudio Genetic Analyser (ThermoFisher Scientific, USA). The generated sequences were analysed using the BLASTn sequence similarity search algorithm on the NCBI NT database (Altschul et al. <xref rid="zph70092-bib-0001" ref-type="bibr">1990</xref>). Differences in prevalence between hunting seasons and among Provinces were assessed using the chi‐square (<italic toggle="yes">χ</italic>
+<sup>2</sup>) test and Fisher's exact test. Statistical significance was set at <italic toggle="yes">p</italic> &lt; 0.05. Only confirmed cases of <italic toggle="yes">S. suihominis</italic> were included in the statistical analysis.</p></sec><sec id="zph70092-sec-0009"><label>2.3</label><title>Microscopic Detection and Molecular Characterization of <italic toggle="no">Sarcocystis</italic> spp. Sarcocysts</title><p>Muscle samples that were positive for the presence of <italic toggle="yes">S. suihominis</italic> were recovered in order to proceed with the isolation and molecular characterization of single sarcocysts. Up to 10 g of diaphragmatic muscle samples were placed in a 50 mL tube and minced with sterile PBS to a volume of 50 mL using a tissue homogenizer, applying the protocol described by Moré et al. (<xref rid="zph70092-bib-0032" ref-type="bibr">2013</xref>) with slight modifications. The resulting homogenate was filtered using a sieve and centrifuged at 600×<italic toggle="yes">g</italic> for 5 min. The supernatant was discarded, the pellet was resuspended in 20 mL of PBS and observed using an inverted microscope at 40× magnification (Nikon TMS). The detected sarcocysts were individually collected and submitted to DNA extraction using the DNeasy Blood and Tissue Kit (QIAGEN, Hilden, Germany). The resulting single‐sarcocyst DNA samples were molecularly tested with primers Cox1 SM and Cox1 S to identify the <italic toggle="yes">S. suihominis</italic> sarcocysts (Pacifico et al. <xref rid="zph70092-bib-0036" ref-type="bibr">2023</xref>). Samples resulting positive to <italic toggle="yes">S. suihominis</italic> were molecularly characterized by amplifying and sequencing the partial mtDNA <italic toggle="yes">cox1</italic> gene with the primer pair SF1 and SR11 targeting a fragment of ∼1100 bp as described by Gazzonis et al. (<xref rid="zph70092-bib-0019" ref-type="bibr">2019</xref>), and the complete 18S ribosomal RNA gene (rRNA) using the two primer sets ERIB1—S2 and S3—Primer BSarc (Barta et al. <xref rid="zph70092-bib-0002" ref-type="bibr">1997</xref>; Fischer and Odening <xref rid="zph70092-bib-0018" ref-type="bibr">1998</xref>; Gazzonis et al. <xref rid="zph70092-bib-0019" ref-type="bibr">2019</xref>; Gjerde <xref rid="zph70092-bib-0021" ref-type="bibr">2014</xref>). A subset of the remaining single‐sarcocyst DNA samples which did not give positive results for <italic toggle="yes">S. suihominis</italic> was molecularly characterized by amplifying and sequencing the partial mtDNA <italic toggle="yes">cox1</italic> gene with primers SF1 and SR11 (Gazzonis et al. <xref rid="zph70092-bib-0019" ref-type="bibr">2019</xref>). A further molecular characterization was performed on the 18S rRNA gene of a single‐sarcocyst DNA sample whose amplification and sequencing of the mtDNA <italic toggle="yes">cox1</italic> gene revealed the presence of an unidentified <italic toggle="yes">Sarcocystis</italic> sp. After multiple attempts, a newly designed primers set (primer SUNIF1 ACCTGGTTGATCCTGCCAGT and primer SUNIR1 TTCGCAGTAGTTCGTCTTTAACA) was used to amplify and sequence a ∼950–1000 bp fragment of the 18S rRNA gene following a procedure previously described by Prakas, Strazdaitė‐Žielienė, et al. (<xref rid="zph70092-bib-0041" ref-type="bibr">2020</xref>). The software Primer3Plus (Untergasser et al. <xref rid="zph70092-bib-0050" ref-type="bibr">2012</xref>) was used to create the new primers set. Generated sequences were analysed using MEGA11 (Kumar et al. <xref rid="zph70092-bib-0030" ref-type="bibr">2016</xref>). Briefly, forward and reverse sequences were assembled into consensus sequences, as well as the 18S rRNA gene overlapping sequences. Nucleotide sequences were trimmed to remove primers and were analysed with the BLASTn sequence similarity search algorithm on the NCBI NT database. The 18S rRNA gene sequences and the mtDNA <italic toggle="yes">cox1</italic> gene sequences obtained were analysed separately, using 59 sequences from 57 taxa for the 18S rRNA gene, including one new sequence generated in this study, and 74 partial sequences from 57 taxa for the mtDNA <italic toggle="yes">cox1</italic> gene, including 14 new sequences generated in this study. The ClustalW algorithm was used to get multiple alignments of the generated sequences and of the sequences retrieved from GenBank. Sequences were truncated at both ends, so that all sequences started and ended at the same nucleotide positions. The final alignments of the mtDNA <italic toggle="yes">cox1</italic> gene and of the 18S rDNA gene comprised 969 and 1904 nucleotide positions, respectively, gaps included. Shorter sequences generated in the present study were removed from the phylogenetic analysis. The phylogenetic trees were reconstructed using the Neighbour‐Joining method, while the evolutionary distances were computed using the Kimura two‐parameter method within MEGA11. In both analyses, the phylogenetic trees were rooted on a sequence of <italic toggle="yes">Toxoplasma gondii</italic>. The phylogeny was tested using the bootstrap test (1000 bootstrap replicates). Accession numbers of the sequences included in the phylogenetic analyses are shown near the species names corresponding to the different branches.</p></sec></sec><sec sec-type="results" id="zph70092-sec-0010"><label>3</label><title>Results</title><p>The application of the multiplex‐PCR protocol revealed the presence of <italic toggle="yes">S. miescheriana</italic> DNA in 217 out of 241 wild boars (217/241, 90%, 95% CI 85.6%–93.3%), eight of which tested positive also for <italic toggle="yes">S. suihominis</italic> (8/241, 3.3%, 95% CI 1.6%–6.5%). No statistically significant differences in the prevalence of <italic toggle="yes">S. suihominis</italic> were observed between hunting seasons (<italic toggle="yes">χ</italic>
+<sup>2</sup> test, <italic toggle="yes">p</italic> = 0.33; Fisher's exact test, <italic toggle="yes">p</italic> = 0.28) or among Provinces (<italic toggle="yes">χ</italic>
+<sup>2</sup> test, <italic toggle="yes">p</italic> = 0.90). The <italic toggle="yes">Sarcocystis</italic> spp. infection rates according to hunting seasons and hunting Provinces are reported in Table <xref rid="zph70092-supitem-0002" ref-type="supplementary-material">S1</xref>. The <italic toggle="yes">S. suihominis</italic> positive samples originated wild boars hunted in four Provinces located in the Western and in the Central part of Poland (Zachodniopomorskie, Wielkopolskie, Pomorskie and Łódzkie voivodeships), while <italic toggle="yes">S. miescheriana</italic> was detected in each targeted Province (Figure <xref rid="zph70092-fig-0001" ref-type="fig">1</xref>). Sanger sequencing of the eight amplicons resulted in 374–403 bp fragments showing a percentage of identity of 97.3%–99% with <italic toggle="yes">S. suihominis</italic> GenBank entries <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="MH404228">MH404228</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PV769072">PV769072</ext-link>‐76 and &lt; 82% identity with other <italic toggle="yes">Sarcocystis</italic> spp. sequences available in GenBank.</p><fig position="float" fig-type="FIGURE" id="zph70092-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Location of <italic toggle="yes">Sarcocystis</italic> spp. positive wild boars; yellow dot—presence of wild boars affected by <italic toggle="yes">S. miescheriana</italic>; pink dot—presence of wild boars affected by <italic toggle="yes">S. miescheriana</italic> and <italic toggle="yes">S. suihominis</italic>.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="ZPH-73-706-g002.webp"/></fig><p>The diaphragmatic muscle samples of three out of eight wild boars testing positive for <italic toggle="yes">S. suihominis</italic> were enough to be recovered and processed for the sarcocysts isolation; muscle tissues of the other wild boars could not be recovered. The direct microscopic examination of the muscle homogenates obtained revealed the presence of six, 15 and 16 <italic toggle="yes">Sarcocystis</italic> spp. sarcocysts or cyst‐portions, respectively, in the three diaphragms examined. Out of a total of 37 sarcocysts, two cyst‐portions collected from two different wild boars tested positive for <italic toggle="yes">S. suihominis</italic> and were further molecularly characterized. The partial mtDNA <italic toggle="yes">cox1</italic> gene fragment (∼1100 bp) and the complete 18S rDNA gene of one of the two <italic toggle="yes">S. suihominis</italic> sarcocyst‐portions was successfully amplified, while for the second <italic toggle="yes">S. suihominis</italic> cyst only a ∼400 bp fragment of the mtDNA <italic toggle="yes">cox1</italic> gene (primer pair: Cox1SM and Cox1 S) and a ∼1100 bp fragment of the 18S rDNA gene (primer pair: ERIB1 and S2) could be successfully amplified. Sanger sequencing of the mtDNA <italic toggle="yes">cox1</italic> and of the 18S rDNA amplicons of the first sarcocyst resulted in a 1049 bp and a 1840 bp sequences with a percentage of identity of 98.7% and 98.9%–100%, respectively, with <italic toggle="yes">S. suihominis</italic> GenBank entry <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="MH404228">MH404228</ext-link> and with <italic toggle="yes">S. suihominis</italic> GenBank entries <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="MH404229">MH404229</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="MK867455">MK867455</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="KP732433">KP732433</ext-link>‐<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="KP732435">KP732435</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="OR120386">OR120386</ext-link> and &lt; 80.8% and 97.5% identity with <italic toggle="yes">S. miescheriana</italic> or other <italic toggle="yes">Sarcocystis</italic> spp. sequences available in GenBank, respectively. Sanger sequencing of the mtDNA <italic toggle="yes">cox1</italic> and of the 18S rDNA amplicons of the second sarcocyst‐portion resulted in a 376 bp mtDNA <italic toggle="yes">cox1</italic> and a 602 bp 18S rDNA sequences with a percentage of identity of 97.3% and 99.3%–100%, respectively, with <italic toggle="yes">S. suihominis</italic> GenBank entry <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="MH404228">MH404228</ext-link> and with <italic toggle="yes">S. suihominis</italic> GenBank entries <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="MH404229">MH404229</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="MK867455">MK867455</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="KP732433">KP732433</ext-link>‐ <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="KP732435">KP732435</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="OR120386">OR120386</ext-link> and &lt; 81.5% and 97.6% identity with <italic toggle="yes">S. miescheriana</italic> or other <italic toggle="yes">Sarcocystis</italic> spp. sequences available in GenBank, respectively. The 376 and 602 bp sequences were excluded from the phylogenetic analyses due to the short length.</p><p>The partial mtDNA <italic toggle="yes">cox1</italic> gene fragment (∼1100 bp) of 13 sarcocysts which did not give positive results for <italic toggle="yes">S. suihominis</italic> was successfully amplified and sequenced, yielding twelve 1015–1055 bp sequences with a percentage of identity of 94.1%–99.9% with <italic toggle="yes">S. miescheriana</italic> GenBank entries (accession n. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="MK867462">MK867462</ext-link>‐<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="MK867464">MK867464</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="LC349977">LC349977</ext-link>‐<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="LC349980">LC349980</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="MH404185">MH404185</ext-link>‐<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="MH404227">MH404227</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="MT070614">MT070614</ext-link>‐<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="MT070635">MT070635</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="OP681505">OP681505</ext-link>‐<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="OP681509">OP681509</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="ON211345">ON211345</ext-link>‐<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="ON211346">ON211346</ext-link>), and &lt; 79.9% identity with <italic toggle="yes">S. suihominis</italic> or other <italic toggle="yes">Sarcocystis</italic> spp. sequences available in GenBank. Furthermore, one out of the 13 sarcocysts or cyst‐portions isolated from one of the wild boars concurrently positive for <italic toggle="yes">S. suihominis</italic> and <italic toggle="yes">S. miescheriana</italic> yielded a 1053 bp sequence showing less than 89.1% sequence homology with any known <italic toggle="yes">Sarcocystis</italic> spp. (best match <italic toggle="yes">Sarcocystis japonica</italic>, accession n. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="OP617452">OP617452</ext-link>). Multiple attempts made to further characterize the 18S rDNA gene of the unidentified <italic toggle="yes">Sarcocystis</italic> sp. yielded a 923 bp fragment of the 18S rDNA gene showing &lt; 95.6% identity with any known <italic toggle="yes">Sarcocystis</italic> spp. (best match <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. japonica</italic>
+</styled-content>, accession n. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="LC349464">LC349464</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="LC349445">LC349445</ext-link>).</p><p>The phylogenetic analysis based on the mtDNA <italic toggle="yes">cox1</italic> sequences showed close relationships between the <italic toggle="yes">S. miescheriana</italic> sequences generated in the present study and the <italic toggle="yes">S. miescheriana</italic> specimens isolated in wild boars from Greece, Italy, Latvia and Lithuania, which were all positioned together in a branch; a higher genetic distance was recorded between the <italic toggle="yes">S. miescheriana</italic> sequences obtained herein and the <italic toggle="yes">S. miescheriana</italic> sequences originating from Japan (Figure <xref rid="zph70092-fig-0002" ref-type="fig">2A</xref>). Similarly, the 1049 bp <italic toggle="yes">S. suihominis</italic> mtDNA <italic toggle="yes">cox1</italic> sequences generated in the present study showed a close relationship with a <italic toggle="yes">S. suihominis</italic> specimen isolated in a wild boar in Italy; the other <italic toggle="yes">S. suihominis</italic> sequences publicly available were excluded from the analysis due to the short length. The unidentified <italic toggle="yes">Sarcocystis</italic> sp. sequence was placed within a clade including sequences from <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. japonica</italic>
+</styled-content>, <italic toggle="yes">S. silva</italic>, <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. truncata</italic>
+</styled-content>, <italic toggle="yes">S. rangiferi</italic>, <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. tarandi</italic>
+</styled-content> and <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. elongata</italic>
+</styled-content>, forming a sister group to another clade including <italic toggle="yes">S. entzerothi</italic>, <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. hominis</italic>
+</styled-content>, <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. sinensis</italic>
+</styled-content>, <italic toggle="yes">S. bovini</italic> and <italic toggle="yes">S. bovifelis</italic>.</p><fig position="float" fig-type="FIGURE" id="zph70092-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Neighbour‐joining phylogenetic trees based on the alignment of 74 sequences from 57 taxa for the mtDNA cox1 gene (A) and 59 sequences from 57 taxa for the 18S rRNA gene (B), including 15 sequences generated in the present study. Evolutionary distances were computed according to the Kimura two‐parameter method. Branch consensus support is expressed as percentage from 1000 bootstraps and is reported next to the branches. Branch support values lower than 75% are not shown. Trees were rooted on a <italic toggle="yes">Toxoplasma gondii</italic> sequence. GenBank accession numbers are shown next to the branches.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="ZPH-73-706-g001.webp"/></fig><p>The phylogenetic analysis based on the 18S rDNA sequence showed close relationships between the <italic toggle="yes">S. suihominis</italic> sequence obtained in the present study and the <italic toggle="yes">S. suihominis</italic> specimen isolated in a wild boar in Italy, while a higher genetic distance was recorded between the <italic toggle="yes">S. suihominis</italic> sequence obtained herein and the <italic toggle="yes">S. suihominis</italic> sequences originating from China (Figure <xref rid="zph70092-fig-0002" ref-type="fig">2B</xref>). The phylogenetic analysis including the 923 bp 18S rDNA sequence corresponding to the unidentified <italic toggle="yes">Sarcocystis</italic> sp. was conducted separately due to the short length of the fragment (Figure <xref rid="zph70092-supitem-0001" ref-type="supplementary-material">S1</xref>), confirming the same phylogenetic position resulted from the mtDNA <italic toggle="yes">cox1</italic> gene analysis.</p><p>All the generated mtDNA <italic toggle="yes">cox1</italic> and 18S rDNA sequences were deposited in GenBank under accession numbers <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="PQ274657:PQ274676">PQ274657–PQ274676</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide-range" xlink:href="PQ253008:PQ253010">PQ253008–PQ253010</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PX123326">PX123326</ext-link> and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PX123327">PX123327</ext-link>.</p></sec><sec sec-type="discussion" id="zph70092-sec-0011"><label>4</label><title>Discussion</title><p>In the present study, the occurrence of <italic toggle="yes">S. suihominis</italic> and <italic toggle="yes">S. miescheriana</italic> in wild boars hunted for human consumption in Poland was evaluated, revealing a very high rate of infection with <italic toggle="yes">S. miescheriana</italic> (90%) and a low but non‐negligible rate of infection with <italic toggle="yes">S. suihominis</italic> (3.3%). To the best of the authors knowledge, the occurrence of <italic toggle="yes">Sarcocystis</italic> spp. in wild boars in Poland has only been previously investigated in 2001, showing a low infection rate (∼25%) without distinguishing between the two species (Tropilo et al. <xref rid="zph70092-bib-0049" ref-type="bibr">2001</xref>); the less sensitive detection method applied by Tropilo et al. (<xref rid="zph70092-bib-0049" ref-type="bibr">2001</xref>), based on the use of microscopy to detect positive samples, might explain the lower prevalence detected. Data on the occurrence of <italic toggle="yes">Sarcocystis</italic> spp. in wild boars in the other European countries ranges from 60.4% (Romania) to 97% (Italy) (Gazzonis et al. <xref rid="zph70092-bib-0019" ref-type="bibr">2019</xref>; Imre et al. <xref rid="zph70092-bib-0027" ref-type="bibr">2017</xref>), with various countries reporting prevalence rates of ∼70%–90% (Calero‐Bernal et al. <xref rid="zph70092-bib-0005" ref-type="bibr">2016</xref>; Coelho et al. <xref rid="zph70092-bib-0009" ref-type="bibr">2015</xref>; Dimzas et al. <xref rid="zph70092-bib-0014" ref-type="bibr">2024</xref>; Hvizdosova and Goldová <xref rid="zph70092-bib-0026" ref-type="bibr">2009</xref>; Pacifico et al. <xref rid="zph70092-bib-0036" ref-type="bibr">2023</xref>; Prakas <xref rid="zph70092-bib-0039" ref-type="bibr">2011</xref>; Prakas, Kirillova, et al. <xref rid="zph70092-bib-0040" ref-type="bibr">2020</xref>; Moré et al. <xref rid="zph70092-bib-0031" ref-type="bibr">2025</xref>) thereby indicating high level of exposure of wild boars to these protozoa. Nevertheless, as different diagnostic methods were often applied, a comparison between data of different European countries is not always practicable.</p><p>While the occurrence of <italic toggle="yes">Sarcocystis</italic> spp. in wild boars appears to be high in most published studies, the literature reporting the application of detection methods allowing to differentiate between <italic toggle="yes">S. miescheriana</italic> and <italic toggle="yes">S. suihominis</italic> reveals a low to very low prevalence of the latter species, which has been detected only in Italy (Gazzonis et al. <xref rid="zph70092-bib-0019" ref-type="bibr">2019</xref>) and Spain (Calero‐Bernal et al. <xref rid="zph70092-bib-0005" ref-type="bibr">2016</xref>), with a single positivity detected in both countries, and a reported prevalence of 1% in Switzerland (Moré et al. <xref rid="zph70092-bib-0031" ref-type="bibr">2025</xref>), in Argentina and in Brazil, where a slightly higher occurrence has been reported (3.6% and 3.8%, respectively) (Helman et al. <xref rid="zph70092-bib-0023" ref-type="bibr">2023</xref>; da Rosa et al. <xref rid="zph70092-bib-0011" ref-type="bibr">2024</xref>); in other countries, including Lithuania, Portugal, Romania, USA and Greece, the presence of <italic toggle="yes">S. suihominis</italic> has never been confirmed (Prakas <xref rid="zph70092-bib-0039" ref-type="bibr">2011</xref>; Coelho et al. <xref rid="zph70092-bib-0009" ref-type="bibr">2015</xref>; Imre et al. <xref rid="zph70092-bib-0027" ref-type="bibr">2017</xref>; Calero‐Bernal et al. <xref rid="zph70092-bib-0004" ref-type="bibr">2015</xref>; Dimzas et al. <xref rid="zph70092-bib-0014" ref-type="bibr">2024</xref>). Otherwise, higher prevalence rates of <italic toggle="yes">S. suihominis</italic> have been reported in domestic pigs in India and China; these data might be related to the management and slaughtering practices, the poor sanitary conditions and the consumer habits, as previously hypothesised (Helman et al. <xref rid="zph70092-bib-0023" ref-type="bibr">2023</xref>; Helman et al. <xref rid="zph70092-bib-0024" ref-type="bibr">2024</xref>; Huang et al. <xref rid="zph70092-bib-0025" ref-type="bibr">2019</xref>; Kaur et al. <xref rid="zph70092-bib-0028" ref-type="bibr">2016</xref>; Pacifico et al. <xref rid="zph70092-bib-0036" ref-type="bibr">2023</xref>). While wild boars should be less exposed to <italic toggle="yes">S. suihominis</italic> oocysts present in infected human faeces with respect to domestic pigs, the higher occurrence of <italic toggle="yes">S. suihominis</italic> reported in the present study highlights a non‐negligible level of environmental contamination by sporocysts of human origin. In areas where the access to sanitation infrastructure is limited or sewage treatment is insufficient, untreated wastewater released into natural water bodies may enhance the environmental circulation of the parasite and increase the risk of exposure for wildlife. Indeed, in rural areas of Poland, access to centralized sewerage systems remains considerably lower than in urban areas, and many households rely on septic tanks or small decentralized wastewater treatment systems, potentially leading to the release of insufficiently treated wastewater into the environment (Piasecki <xref rid="zph70092-bib-0037" ref-type="bibr">2019</xref>). The traditional consumption of raw or poorly cooked game meat further contributes to maintenance of the parasite's life cycle. Indeed, in Poland, the consumption of traditional food, including meat without or with limited heat treatment, has increased significantly in the last decades, mainly due to the fact that these products are considered to be high quality, made with natural raw materials and sustainable (Szafrańska and Sołowiej <xref rid="zph70092-bib-0047" ref-type="bibr">2021</xref>). In particular, in the West part of Poland, the tradition of consuming raw meat products is very strong; this habit might explain the detection of <italic toggle="yes">S. suihominis</italic>‐positive wild boars in Wielkopolskie, Zachodniopomorskie, Łódzkie and Pomorskie Provinces, the above‐mentioned Provinces resulting from the present investigation. However, this study was based on a convenience sample consisting of diaphragm tissues remaining after routine official meat inspection. Consequently, the sample was not intended to be representative of each Polish Province. Moreover, the low number of <italic toggle="yes">S. suihominis</italic>‐positive wild boars may have limited the statistical power to detect differences among hunting seasons and Provinces. Therefore, the absence of statistically significant differences, as well as the regional distribution observed in the present study, should be interpreted with caution. Further studies based on larger, geographically stratified sample sizes would be valuable to better investigate the spatial and temporal distribution of <italic toggle="yes">S. suihominis</italic> in Poland.</p><p>Although <italic toggle="yes">S. suihominis</italic> is a recognized foodborne zoonotic parasite, epidemiological data in humans remain scarce. Intestinal sarcocystosis is usually asymptomatic or associated with mild, self‐limiting gastrointestinal symptoms, including nausea, abdominal pain and diarrhoea; more severe symptoms have been reported following the ingestion of large numbers of sarcocysts. Experimental human infections have shown that clinical manifestations tend to be more severe following <italic toggle="yes">S. suihominis</italic> infection than <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. hominis</italic>
+</styled-content> infection (Fayer et al. <xref rid="zph70092-bib-0017" ref-type="bibr">2015</xref>). Despite its zoonotic importance, the epidemiology of human intestinal sarcocystosis remains poorly understood. Available studies estimated a prevalence ranging from 1.1% to 10.4% in Europe and from 0.4% to 23.2% in Asia. However, these estimates are difficult to compare because study populations, diagnostic methods and species identification differed considerably. Most surveys relied exclusively on light microscopy, and species‐level identification was only rarely achieved, making it impossible to estimate the true occurrence of <italic toggle="yes">S. suihominis</italic> infection in humans (Poulsen and Stensvold <xref rid="zph70092-bib-0038" ref-type="bibr">2014</xref>). Interestingly, Poland is among the European countries where naturally acquired human intestinal sarcocystosis has previously been reported, although species identification was not available in these historical studies (Fayer et al. <xref rid="zph70092-bib-0017" ref-type="bibr">2015</xref>). The detection of <italic toggle="yes">S. suihominis</italic> in 3.3% of wild boars hunted for human consumption therefore highlights the need for increased attention to this neglected foodborne parasite, particularly in countries where consumption of raw or undercooked wild boar meat is common. Public education on the importance of thoroughly cooking wild boar meat, together with appropriate sanitation measures to prevent environmental contamination with human faeces, would contribute to reducing transmission of the parasite.</p><p>Taking the above into account, the presence of the zoonotic <italic toggle="yes">S. suihominis</italic> in wild boar meat found in this study is the basis for further research to assess the real risk to consumers' health. In line with Regulation (EC) 853/2004, hunters are required to perform an initial inspection of wild game upon capture. Additionally, Regulation (EU) 2017/625 mandates that carcasses infested with parasites must be deemed unsuitable for human consumption. However, the presence of <italic toggle="yes">Sarcocystis</italic> spp. in both wild and domestic swine goes usually unnoticed during meat inspections, due to their microscopic nature. Furthermore, the differentiation of <italic toggle="yes">S. suihominis</italic> and <italic toggle="yes">S. miescheriana</italic> sarcocysts through morphological examination can be difficult and affected by the cyst age and the methods used for fixation (Pacifico et al. <xref rid="zph70092-bib-0036" ref-type="bibr">2023</xref>). In this context, the application of molecular methods performed herein has allowed the fast and reliable identification of the zoonotic <italic toggle="yes">S. suihominis</italic> in wild boar meat. Moreover, this work contributes to increase the limited number of <italic toggle="yes">S. suihominis</italic> sequences publicly available, which included, so far, only six fragments of mtDNA <italic toggle="yes">cox1</italic> sequences generated from European isolates in wild boars (Gazzonis et al. <xref rid="zph70092-bib-0019" ref-type="bibr">2019</xref>; Moré et al. <xref rid="zph70092-bib-0031" ref-type="bibr">2025</xref>), three mtDNA <italic toggle="yes">cox1</italic> sequences generated from Chinese isolates detected in domestic pigs (Huang et al. <xref rid="zph70092-bib-0025" ref-type="bibr">2019</xref>) and one mtDNA <italic toggle="yes">cox1</italic> sequence generated from a domestic pig in Nigeria (Obadiah et al. <xref rid="zph70092-bib-0034" ref-type="bibr">2024</xref>), together with around 20 partial 18S rDNA sequences, including only one European isolate (Gazzonis et al. <xref rid="zph70092-bib-0019" ref-type="bibr">2019</xref>). As the mtDNA <italic toggle="yes">cox1</italic> gene has proven to be a promising tool to differentiate closely related <italic toggle="yes">Sarcocystis</italic> spp. using ungulates as intermediate hosts (Gjerde <xref rid="zph70092-bib-0020" ref-type="bibr">2013</xref>), and as a high sequence variation between different isolates and different geographical locations can be inferred by the mtDNA <italic toggle="yes">cox1</italic> phylogenetic analysis, the molecular characterization of different <italic toggle="yes">Sarcocystis</italic> spp. isolates should be highly encouraged.</p><p>Unlike <italic toggle="yes">S. suihominis</italic>, based on our data and on the data generated in other countries, <italic toggle="yes">S. miescheriana</italic> is widespread in wild boars, reaching up to 90% of occurrence in Poland. This might be explained by the coexistence of the intermediate and definitive hosts, including several wild canids, especially wolves (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Canis lupus</italic>
+</styled-content>) and red foxes (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Vulpes vulpes</italic>
+</styled-content>). Moreover, a role of the hunting dogs in the maintenance of <italic toggle="yes">S. miescheriana</italic> life cycle has been previously hypothesized (Basso et al. <xref rid="zph70092-bib-0003" ref-type="bibr">2020</xref>; Pacifico et al. <xref rid="zph70092-bib-0036" ref-type="bibr">2023</xref>). In the present work, all the wild boars testing positive for <italic toggle="yes">S. suihominis</italic> revealed the co‐occurrence of <italic toggle="yes">S. miescheriana</italic> by multiplex‐PCR; moreover, the three wild boars muscle samples subjected to sarcocysts isolation and molecular characterization of the single cysts revealed a higher cyst burden of <italic toggle="yes">S. miescheriana</italic>, as already pointed out by other authors (Helman et al. <xref rid="zph70092-bib-0023" ref-type="bibr">2023</xref>). The high occurrence of <italic toggle="yes">S. miescheriana</italic> in wild boars, together with the high cyst burden, highlights the possible underreporting of <italic toggle="yes">S. suihominis</italic>, and the resulting need to use molecular and morphological tools enabling a proper detection and differentiation of the two <italic toggle="yes">Sarcocystis</italic> spp. In the present work, the application of the multiplex‐PCR set‐up by Pacifico et al. (<xref rid="zph70092-bib-0036" ref-type="bibr">2023</xref>) and previously applied in Italy (Pacifico et al. <xref rid="zph70092-bib-0036" ref-type="bibr">2023</xref>) and in Greece (Dimzas et al. <xref rid="zph70092-bib-0014" ref-type="bibr">2024</xref>) has allowed the fast identification of <italic toggle="yes">S. suihominis</italic> and <italic toggle="yes">S. miescheriana</italic>. Furthermore, the single‐sarcocyst molecular characterization performed herein in three wild boar carcasses co‐infected with <italic toggle="yes">S. miescheriana</italic> and <italic toggle="yes">S. suihominis</italic> revealed the presence of a third, unidentified <italic toggle="yes">Sarcocystis</italic> sp. harboured by wild boars; based on the phylogenetic analyses performed on the mtDNA <italic toggle="yes">cox1</italic> gene (Figure <xref rid="zph70092-fig-0002" ref-type="fig">2</xref>), this species was clearly separated from all the other described <italic toggle="yes">Sarcocystis</italic> spp. and was included in a cluster together with other <italic toggle="yes">Sarcocystis</italic> spp. using cervids as intermediate hosts and either confirmed or predicted to use mustelids or felids as definitive hosts, that is <italic toggle="yes">
+<styled-content style="fixed-case" toggle="no">S. tarandi</styled-content>, <styled-content style="fixed-case" toggle="no">S. elongata</styled-content>, S. rangiferi, <styled-content style="fixed-case" toggle="no">S. japonica</styled-content>
+</italic>, and <italic toggle="yes">S. silva</italic>. The clade including the putative new <italic toggle="yes">Sarcocystis</italic> sp. was sister to another clade including <italic toggle="yes">Sarcocystis</italic> spp. using bovids as intermediate hosts. The analysis performed on the 923 bp 18S rDNA gene fragment confirmed the same phylogenetic position, which placed the unidentified <italic toggle="yes">Sarcocystis</italic> sp. in a major clade with other <italic toggle="yes">Sarcocystis</italic> spp. using ruminants (Cervidae—<italic toggle="yes">S. entzerothi, <styled-content style="fixed-case" toggle="no">S. tarandi</styled-content>, <styled-content style="fixed-case" toggle="no">S. elongata</styled-content>, S. silva, S. rangiferi, <styled-content style="fixed-case" toggle="no">S. truncata</styled-content>, <styled-content style="fixed-case" toggle="no">S. japonica</styled-content>
+</italic>—and Bovidae—<italic toggle="yes">S. bovifelis, S. bovini, <styled-content style="fixed-case" toggle="no">S. sinensis</styled-content>, <styled-content style="fixed-case" toggle="no">S. hominis</styled-content>
+</italic>) as intermediate hosts (Figure <xref rid="zph70092-supitem-0001" ref-type="supplementary-material">S1</xref>). A third species of <italic toggle="yes">Sarcocystis</italic> using wild and domestic swine as intermediate hosts was already described before. Indeed, in 1976, in the former Union of Soviet Socialist Republics, Dubey described the presence of a <italic toggle="yes">Sarcocystis</italic> sp. using domestic cats as definitive hosts and pigs as intermediate hosts, and named it <italic toggle="yes">Sarcocystis porcifelis</italic> (Dubey et al. <xref rid="zph70092-bib-0015" ref-type="bibr">2016</xref>); based on Dubey et al. (<xref rid="zph70092-bib-0015" ref-type="bibr">2016</xref>), sarcocysts of this third cat‐transmitted species have been found in pigs in Romania, in Japan and in India. Nevertheless, the structure of the sarcocysts was not described, and no molecular data have ever been provided, so that <italic toggle="yes">S. porcifelis</italic> is actually considered an invalid <italic toggle="yes">Sarcocystis</italic> species (Dubey et al. <xref rid="zph70092-bib-0015" ref-type="bibr">2016</xref>). Based on these phylogenetic analyses, mustelids and felids may represent potential definitive hosts. Further research is needed to characterize the putative new species here reported, to investigate its life cycle and to evaluate if this unknown <italic toggle="yes">Sarcocystis</italic> sp. might match with the forgotten <italic toggle="yes">S. porcifelis</italic>.</p><p>Although the presence of grossly visible lesions was not recorded in the diaphragmatic samples collected and processed in the present study, the possible association of <italic toggle="yes">S. miescheriana</italic> or <italic toggle="yes">S. suihominis</italic> with macroscopic pathological changes such as cystic lesions has been recently reported in domestic pigs (Chikweto et al. <xref rid="zph70092-bib-0008" ref-type="bibr">2024</xref>; Korpysa‐Dzirba et al. <xref rid="zph70092-bib-0029" ref-type="bibr">2024</xref>; Obadiah et al. <xref rid="zph70092-bib-0034" ref-type="bibr">2024</xref>; Rubiola et al. <xref rid="zph70092-bib-0043" ref-type="bibr">2023</xref>) and wild boars (Vieira‐Pinto et al. <xref rid="zph70092-bib-0051" ref-type="bibr">2024</xref>). As the detection of macroscopic parasitic lesions at slaughter leads to carcass condemnation and resulting economic losses, the association of <italic toggle="yes">Sarcocystis</italic> spp. with visible pathological lesions in wild boars and domestic swine should be further investigated.</p><p>In conclusion, this is the first study identifying <italic toggle="yes">Sarcocystis</italic> spp. circulating in wild boars hunted for human consumption in Poland, revealing a very high rate of infection with <italic toggle="yes">S. miescheriana</italic>, a non‐negligible rate of infection with the zoonotic <italic toggle="yes">S. suihominis</italic> and the presence of a putative new <italic toggle="yes">Sarcocystis</italic> sp. using boars as intermediate hosts. Although the prevalence of <italic toggle="yes">S. suihominis</italic> detected in this study appears limited, the identification of this zoonotic species in wild boars intended for human consumption deserves attention, particularly considering the traditional consumption of raw or undercooked game meat in some regions. Further research should be conducted to monitor the presence of <italic toggle="yes">S. suihominis</italic> in wild boars and domestic swine meat intended for human consumption in order to evaluate the risk for the consumer of raw or undercooked products.</p></sec><sec id="zph70092-sec-0014"><title>Funding</title><p>This research did not receive any specific grant from funding agencies in the public, commercial, or not‐for‐profit sectors. Funding for the study was partially provided by the University of Turin, grant ‘Ricerca Locale 2023‐Linea B‐RUBS_RILO_23_01’.</p></sec><sec id="zph70092-sec-0013"><title>Ethics Statement</title><p>The wild boars used in the present study were legally hunted in accordance with EU legislation, during the hunting seasons and with routine sanitary surveillance. Consequently, ethical approval was not deemed necessary.</p></sec><sec sec-type="COI-statement" id="zph70092-sec-0015"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="zph70092-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Figure S1:</bold> Neighbour‐joining phylogenetic trees based on the alignment of 60 18S rRNA sequences from 58 taxa, the unidentified <italic toggle="yes">Sarcocystis</italic> sp. sequence generated in the present study (Accession number <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PQ253010">PQ253010</ext-link>). A total of 948 nucleotide positions were included in the final dataset. Evolutionary distances were computed according to the Kimura two‐parameter method. Branch consensus support is expressed as percentage from 1000 bootstraps and is reported next to the branches. Branch support values lower than 75% are not shown. The tree was rooted on a <italic toggle="yes">Toxoplasma gondii</italic> sequence. GenBank accession numbers are shown next to the branches.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ZPH-73-706-s001.docx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="zph70092-supitem-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S1:</bold>
+<italic toggle="yes">Sarcocystis</italic> spp. infection rates according to hunting seasons and hunting Provinces.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ZPH-73-706-s002.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="zph70092-sec-0012"><title>Acknowledgements</title><p>This article is based upon work from COST Action Safety in the Game Meat Chain (SafeGameMeat) CA22166, supported by COST (European Cooperation in Science and Technology). Open access publishing facilitated by Universita degli Studi di Torino, as part of the Wiley ‐ CRUI‐CARE agreement.</p></ack><sec sec-type="data-availability" id="zph70092-sec-0017"><title>Data Availability Statement</title><p>The datasets generated in the present study are available in GenBank database with accession numbers <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PQ274657">PQ274657</ext-link>‐<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PQ274676">PQ274676</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PQ253008">PQ253008</ext-link>‐<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PQ253010">PQ253010</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PX123326">PX123326</ext-link> and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PX123327">PX123327</ext-link>.</p></sec><ref-list content-type="cited-references" id="zph70092-bibl-0001"><title>References</title><ref id="zph70092-bib-0001"><mixed-citation publication-type="journal" id="zph70092-cit-0001">
+<string-name name-style="western">
+<surname>Altschul</surname>, <given-names>S. F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Gish</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Miller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. W.</given-names>
+<surname>Myers</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Lipman</surname>
+</string-name>. <year>1990</year>. “<article-title>Basic Local Alignment Search Tool</article-title>.” <source>Journal of Molecular Biology</source>
+<volume>215</volume>, no. <issue>3</issue>: <fpage>403</fpage>–<lpage>410</lpage>. <pub-id pub-id-type="doi">10.1016/s0022-2836(05)80360-2</pub-id>.<pub-id pub-id-type="pmid">2231712</pub-id></mixed-citation></ref><ref id="zph70092-bib-0002"><mixed-citation publication-type="journal" id="zph70092-cit-0002">
+<string-name name-style="western">
+<surname>Barta</surname>, <given-names>J. R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D. S.</given-names>
+<surname>Martin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. A.</given-names>
+<surname>Liberator</surname>
+</string-name>, et al. <year>1997</year>. “<article-title>Phylogenetic Relationships Among Eight <italic toggle="yes">Eimeria</italic> Species Infecting Domestic Fowl Inferred Using Complete Small Subunit Ribosomal DNA Sequences</article-title>.” <source>Journal of Parasitology</source>
+<volume>83</volume>, no. <issue>2</issue>: <fpage>262</fpage>–<lpage>271</lpage>.<pub-id pub-id-type="pmid">9105308</pub-id></mixed-citation></ref><ref id="zph70092-bib-0003"><mixed-citation publication-type="journal" id="zph70092-cit-0003">
+<string-name name-style="western">
+<surname>Basso</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Alvarez Rojas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Buob</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ruetten</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Deplazes</surname>
+</string-name>. <year>2020</year>. “<article-title>
+<italic toggle="yes">Sarcocystis</italic> Infection in Red Deer (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Cervus elaphus</italic>
+</styled-content>) With Eosinophilic Myositis/Fasciitis in Switzerland and Involvement of Red Foxes (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Vulpes vulpes</italic>
+</styled-content>) and Hunting Dogs in the Transmission</article-title>.” <source>International Journal for Parasitology: Parasites and Wildlife</source>
+<volume>13</volume>: <fpage>130</fpage>–<lpage>141</lpage>. <pub-id pub-id-type="doi">10.1016/j.ijppaw.2020.09.005</pub-id>.<pub-id pub-id-type="pmcid">PMC7551655</pub-id><pub-id pub-id-type="pmid">33083225</pub-id></mixed-citation></ref><ref id="zph70092-bib-0005"><mixed-citation publication-type="journal" id="zph70092-cit-0005">
+<string-name name-style="western">
+<surname>Calero‐Bernal</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Pérez‐Martín</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Reina</surname>
+</string-name>, et al. <year>2016</year>. “<article-title>Detection of Zoonotic Protozoa <italic toggle="yes">Toxoplasma gondii</italic> and <italic toggle="yes">Sarcocystis suihominis</italic> in Wild Boars From Spain</article-title>.” <source>Zoonoses and Public Health</source>
+<volume>63</volume>, no. <issue>5</issue>: <fpage>346</fpage>–<lpage>350</lpage>. <pub-id pub-id-type="doi">10.1111/zph.12243</pub-id>.<pub-id pub-id-type="pmid">26604045</pub-id></mixed-citation></ref><ref id="zph70092-bib-0004"><mixed-citation publication-type="journal" id="zph70092-cit-0004">
+<string-name name-style="western">
+<surname>Calero‐Bernal</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. K.</given-names>
+<surname>Verma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Oliveira</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. M.</given-names>
+<surname>Rosenthal</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Dubey</surname>
+</string-name>. <year>2015</year>. “<article-title>In the United States, Negligible Rates of Zoonotic Sarcocystosis Occur in Feral Swine That, by Contrast, Frequently Harbour Infections With <italic toggle="yes">Sarcocystis miescheriana</italic>, a Related Parasite Contracted From Canids</article-title>.” <source>Parasitology</source>
+<volume>142</volume>: <fpage>549</fpage>–<lpage>556</lpage>. <pub-id pub-id-type="doi">10.1017/S0031182014001553</pub-id>.<pub-id pub-id-type="pmid">25363485</pub-id></mixed-citation></ref><ref id="zph70092-bib-0006"><mixed-citation publication-type="journal" id="zph70092-cit-0006">
+<string-name name-style="western">
+<surname>Caspari</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Grimm</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Kühn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. C.</given-names>
+<surname>Caspari</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Basso</surname>
+</string-name>. <year>2011</year>. “<article-title>First Report of Naturally Acquired Clinical Sarcocystosis in a Pig Breeding Stock</article-title>.” <source>Veterinary Parasitology</source>
+<volume>177</volume>, no. <issue>1–2</issue>: <fpage>175</fpage>–<lpage>178</lpage>. <pub-id pub-id-type="doi">10.1016/j.vetpar.2010.11.019</pub-id>.<pub-id pub-id-type="pmid">21145659</pub-id></mixed-citation></ref><ref id="zph70092-bib-0007"><mixed-citation publication-type="journal" id="zph70092-cit-0007">
+<string-name name-style="western">
+<surname>Chen</surname>, <given-names>L. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B. J.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. Q.</given-names>
+<surname>Yang</surname>
+</string-name>, et al. <year>2007</year>. “<article-title>Effects of Frozen Storage on the Structure of Sarcocysts in Pig Muscle and Implications in Taxonomic Studies</article-title>.” <source>Experimental Parasitology</source>
+<volume>115</volume>, no. <issue>4</issue>: <fpage>393</fpage>–<lpage>398</lpage>. <pub-id pub-id-type="doi">10.1016/j.exppara.2006.10.003</pub-id>.<pub-id pub-id-type="pmid">17126836</pub-id></mixed-citation></ref><ref id="zph70092-bib-0008"><mixed-citation publication-type="journal" id="zph70092-cit-0008">
+<string-name name-style="western">
+<surname>Chikweto</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Mapp‐Alexander</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Cummings</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. I.</given-names>
+<surname>Bhaiyat</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Alhassan</surname>
+</string-name>. <year>2024</year>. “<article-title>Disseminated <italic toggle="yes">Sarcocystis miescheriana</italic> Infection in a Finisher Pig in Grenada</article-title>.” <source>Veterinary Medicine and Science</source>
+<volume>10</volume>, no. <issue>4</issue>: <elocation-id>e1480</elocation-id>. <pub-id pub-id-type="doi">10.1002/vms3.1480</pub-id>.<pub-id pub-id-type="pmcid">PMC11180362</pub-id><pub-id pub-id-type="pmid">38879810</pub-id></mixed-citation></ref><ref id="zph70092-bib-0009"><mixed-citation publication-type="journal" id="zph70092-cit-0009">
+<string-name name-style="western">
+<surname>Coelho</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Gomes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Inácio</surname>
+</string-name>, et al. <year>2015</year>. “<article-title>Unraveling <italic toggle="yes">Sarcocystis miescheriana</italic> and <italic toggle="yes">Sarcocystis suihominis</italic> Infections in Wild Boar</article-title>.” <source>Veterinary Parasitology</source>
+<volume>212</volume>, no. <issue>3–4</issue>: <fpage>100</fpage>–<lpage>104</lpage>. <pub-id pub-id-type="doi">10.1016/j.vetpar.2015.08.015</pub-id>.<pub-id pub-id-type="pmid">26319199</pub-id></mixed-citation></ref><ref id="zph70092-bib-0010"><mixed-citation publication-type="journal" id="zph70092-cit-0010">
+<string-name name-style="western">
+<surname>Czarniecka‐Skubina</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D. M.</given-names>
+<surname>Stasiak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Latoch</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Owczarek</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Hamulka</surname>
+</string-name>. <year>2022</year>. “<article-title>Consumers' Perception and Preference for the Consumption of Wild Game Meat Among Adults in Poland</article-title>.” <source>Food</source>
+<volume>11</volume>, no. <issue>6</issue>: <elocation-id>830</elocation-id>. <pub-id pub-id-type="doi">10.3390/foods11060830</pub-id>.<pub-id pub-id-type="pmcid">PMC8954458</pub-id><pub-id pub-id-type="pmid">35327252</pub-id></mixed-citation></ref><ref id="zph70092-bib-0011"><mixed-citation publication-type="journal" id="zph70092-cit-0011">
+<string-name name-style="western">
+<surname>da Rosa</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>I. J.</given-names>
+<surname>Roman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. T.</given-names>
+<surname>Gressler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Cargnelutti</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F. S. F.</given-names>
+<surname>Vogel</surname>
+</string-name>. <year>2024</year>. “<article-title>Molecular Identification of <italic toggle="yes">Sarcocystis</italic> Species in Wild Boar (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Sus scrofa</italic>
+</styled-content>) and Pigs (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Sus scrofa domesticus</italic>
+</styled-content>) in Brazil</article-title>.” <source>Veterinary Parasitology: Regional Studies and Reports</source>
+<volume>50</volume>: <elocation-id>101020</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.vprsr.2024.101020</pub-id>.<pub-id pub-id-type="pmid">38644041</pub-id></mixed-citation></ref><ref id="zph70092-bib-0012"><mixed-citation publication-type="journal" id="zph70092-cit-0012">
+<string-name name-style="western">
+<surname>Damriyasa</surname>, <given-names>I. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Bauer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Edelhofer</surname>
+</string-name>, et al. <year>2004</year>. “<article-title>Cross‐Sectional Survey in Pig Breeding Farms in Hesse, Germany: Seroprevalence and Risk Factors of Infections With <italic toggle="yes">Toxoplasma Gondii, sarcocystis</italic> spp. and <italic toggle="yes">Neospora caninum</italic> in Sows</article-title>.” <source>Veterinary Parasitology</source>
+<volume>126</volume>, no. <issue>3</issue>: <fpage>271</fpage>–<lpage>286</lpage>. <pub-id pub-id-type="doi">10.1016/j.vetpar.2004.07.016</pub-id>.<pub-id pub-id-type="pmid">15567591</pub-id></mixed-citation></ref><ref id="zph70092-bib-0013"><mixed-citation publication-type="journal" id="zph70092-cit-0013">
+<string-name name-style="western">
+<surname>Daugschies</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Rommel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Schnieder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Henning</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Kallweit</surname>
+</string-name>. <year>1987</year>. “<article-title>Effects of <italic toggle="yes">Sarcocystis miescheriana</italic> Infection on Carcass Weight and Meat Quality of Halothane‐Tested Fattening Pigs</article-title>.” <source>Veterinary Parasitology</source>
+<volume>25</volume>, no. <issue>1</issue>: <fpage>19</fpage>–<lpage>31</lpage>. <pub-id pub-id-type="doi">10.1016/0304-4017(87)90061-6</pub-id>.<pub-id pub-id-type="pmid">3114937</pub-id></mixed-citation></ref><ref id="zph70092-bib-0014"><mixed-citation publication-type="journal" id="zph70092-cit-0014">
+<string-name name-style="western">
+<surname>Dimzas</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Rubiola</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Pacifico</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Microscopic Detection and Molecular Characterization of <italic toggle="yes">Sarcocystis miescheriana</italic> in Wild Boars (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Sus scrofa</italic>
+</styled-content>): First Report From Greece</article-title>.” <source>Parasitology Research</source>
+<volume>123</volume>, no. <issue>6</issue>: <fpage>234</fpage>. <pub-id pub-id-type="doi">10.1007/s00436-024-08254-6</pub-id>.<pub-id pub-id-type="pmid">38850432</pub-id></mixed-citation></ref><ref id="zph70092-bib-0015"><mixed-citation publication-type="book" id="zph70092-cit-0015">
+<string-name name-style="western">
+<surname>Dubey</surname>, <given-names>J. P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Calero‐Bernal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. M.</given-names>
+<surname>Rosenthal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Speer</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Fayer</surname>
+</string-name>. <year>2016</year>. <source>Sarcocystosis of Animals and Humans</source>. <edition designator="2">2nd ed</edition>. <publisher-name>Taylor &amp; Francis, CRC Press</publisher-name>.</mixed-citation></ref><ref id="zph70092-bib-0016"><mixed-citation publication-type="journal" id="zph70092-cit-0016">
+<string-name name-style="western">
+<surname>Fayer</surname>, <given-names>R.</given-names>
+</string-name>
+<year>2004</year>. “<article-title>
+<italic toggle="yes">Sarcocystis</italic> spp. in Human Infections</article-title>.” <source>Clinical Microbiology Reviews</source>
+<volume>17</volume>, no. <issue>4</issue>: <fpage>894</fpage>–<lpage>902</lpage>. <pub-id pub-id-type="doi">10.1128/cmr.17.4.894-902.2004</pub-id>.<pub-id pub-id-type="pmcid">PMC523554</pub-id><pub-id pub-id-type="pmid">15489353</pub-id></mixed-citation></ref><ref id="zph70092-bib-0017"><mixed-citation publication-type="journal" id="zph70092-cit-0017">
+<string-name name-style="western">
+<surname>Fayer</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>Esposito</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Dubey</surname>
+</string-name>. <year>2015</year>. “<article-title>Human Infections With Sarcocystis Species</article-title>.” <source>Clinical Microbiology Reviews</source>
+<volume>28</volume>, no. <issue>2</issue>: <fpage>295</fpage>–<lpage>311</lpage>. <pub-id pub-id-type="doi">10.1128/cmr.00113-14</pub-id>.<pub-id pub-id-type="pmcid">PMC4402950</pub-id><pub-id pub-id-type="pmid">25715644</pub-id></mixed-citation></ref><ref id="zph70092-bib-0018"><mixed-citation publication-type="journal" id="zph70092-cit-0018">
+<string-name name-style="western">
+<surname>Fischer</surname>, <given-names>S.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Odening</surname>
+</string-name>. <year>1998</year>. “<article-title>Characterization of Bovine <italic toggle="yes">Sarcocystis</italic> Species by Analysis of Their 18S Ribosomal DNA Sequences</article-title>.” <source>Journal of Parasitology</source>
+<volume>84</volume>, no. <issue>1</issue>: <fpage>50</fpage>–<lpage>54</lpage>. <pub-id pub-id-type="doi">10.2307/3284529</pub-id>.<pub-id pub-id-type="pmid">9488337</pub-id></mixed-citation></ref><ref id="zph70092-bib-0019"><mixed-citation publication-type="journal" id="zph70092-cit-0019">
+<string-name name-style="western">
+<surname>Gazzonis</surname>, <given-names>A. L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Gjerde</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Villa</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>Prevalence and Molecular Characterisation of <italic toggle="yes">Sarcocystis miescheriana</italic> and <italic toggle="yes">Sarcocystis suihominis</italic> in Wild Boars (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Sus scrofa</italic>
+</styled-content>) in Italy</article-title>.” <source>Parasitology Research</source>
+<volume>118</volume>, no. <issue>4</issue>: <fpage>1271</fpage>–<lpage>1287</lpage>. <pub-id pub-id-type="doi">10.1007/s00436-019-06249-2</pub-id>.<pub-id pub-id-type="pmid">30788573</pub-id></mixed-citation></ref><ref id="zph70092-bib-0020"><mixed-citation publication-type="journal" id="zph70092-cit-0020">
+<string-name name-style="western">
+<surname>Gjerde</surname>, <given-names>B.</given-names>
+</string-name>
+<year>2013</year>. “<article-title>Phylogenetic Relationships Among <italic toggle="yes">Sarcocystis</italic> Species in Cervids, Cattle and Sheep Inferred From the Mitochondrial Cytochrome c Oxidase Subunit I Gene</article-title>.” <source>International Journal for Parasitology</source>
+<volume>43</volume>, no. <issue>7</issue>: <fpage>579</fpage>–<lpage>591</lpage>. <pub-id pub-id-type="doi">10.1016/j.ijpara.2013.02.004</pub-id>.<pub-id pub-id-type="pmid">23542092</pub-id></mixed-citation></ref><ref id="zph70092-bib-0021"><mixed-citation publication-type="journal" id="zph70092-cit-0021">
+<string-name name-style="western">
+<surname>Gjerde</surname>, <given-names>B.</given-names>
+</string-name>
+<year>2014</year>. “<article-title>
+<italic toggle="yes">Sarcocystis</italic> Species in Red Deer Revisited: With a Re‐Description of Two Known Species as <italic toggle="yes">Sarcocystis elongata</italic> n. sp. and <italic toggle="yes">Sarcocystis truncata</italic> n. sp. Based on Mitochondrial <italic toggle="yes">cox1</italic> Sequences</article-title>.” <source>Parasitology</source>
+<volume>141</volume>, no. <issue>3</issue>: <fpage>441</fpage>–<lpage>452</lpage>. <pub-id pub-id-type="doi">10.1017/s0031182013001819</pub-id>.<pub-id pub-id-type="pmid">24230915</pub-id></mixed-citation></ref><ref id="zph70092-bib-0022"><mixed-citation publication-type="journal" id="zph70092-cit-0022">
+<string-name name-style="western">
+<surname>González</surname>, <given-names>L. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Villalobos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Montero</surname>
+</string-name>, et al. <year>2006</year>. “<article-title>Differential Molecular Identification of <italic toggle="yes">Taeniid</italic> spp. and <italic toggle="yes">Sarcocystis</italic> spp. Cysts Isolated From Infected Pigs and Cattle</article-title>.” <source>Veterinary Parasitology</source>
+<volume>142</volume>, no. <issue>1–2</issue>: <fpage>95</fpage>–<lpage>101</lpage>. <pub-id pub-id-type="doi">10.1016/j.vetpar.2006.06.009</pub-id>.<pub-id pub-id-type="pmid">16870346</pub-id></mixed-citation></ref><ref id="zph70092-bib-0023"><mixed-citation publication-type="journal" id="zph70092-cit-0023">
+<string-name name-style="western">
+<surname>Helman</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Dellarupe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Cifuentes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Chang Reissig</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Moré</surname>
+</string-name>. <year>2023</year>. “<article-title>Identification of <italic toggle="yes">Sarcocystis</italic> spp. in Wild Boars (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Sus scrofa</italic>
+</styled-content>) From Argentina</article-title>.” <source>Parasitology Research</source>
+<volume>122</volume>, no. <issue>2</issue>: <fpage>471</fpage>–<lpage>478</lpage>. <pub-id pub-id-type="doi">10.1007/s00436-022-07743-w</pub-id>.<pub-id pub-id-type="pmid">36471091</pub-id></mixed-citation></ref><ref id="zph70092-bib-0024"><mixed-citation publication-type="journal" id="zph70092-cit-0024">
+<string-name name-style="western">
+<surname>Helman</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Dellarupe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. D.</given-names>
+<surname>Steffen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bernstein</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Moré</surname>
+</string-name>. <year>2024</year>. “<article-title>Morphological and Molecular Characterization of <italic toggle="yes">Sarcocystis</italic> spp. in Pigs (<italic toggle="yes">
+<styled-content style="fixed-case" toggle="no">Sus scrofa</styled-content> Domestica</italic>) From Argentina</article-title>.” <source>Parasitology International</source>
+<volume>100</volume>: <elocation-id>102859</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.parint.2024.102859</pub-id>.<pub-id pub-id-type="pmid">38199523</pub-id></mixed-citation></ref><ref id="zph70092-bib-0025"><mixed-citation publication-type="journal" id="zph70092-cit-0025">
+<string-name name-style="western">
+<surname>Huang</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ye</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zhang</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>Morphological and Molecular Characterizations of <italic toggle="yes">Sarcocystis miescheriana</italic> and <italic toggle="yes">Sarcocystis suihominis</italic> in Domestic Pigs (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Sus scrofa</italic>
+</styled-content>) in China</article-title>.” <source>Parasitology Research</source>
+<volume>118</volume>, no. <issue>12</issue>: <fpage>3491</fpage>–<lpage>3496</lpage>. <pub-id pub-id-type="doi">10.1007/s00436-019-06521-5</pub-id>.<pub-id pub-id-type="pmid">31728723</pub-id></mixed-citation></ref><ref id="zph70092-bib-0026"><mixed-citation publication-type="journal" id="zph70092-cit-0026">
+<string-name name-style="western">
+<surname>Hvizdosova</surname>, <given-names>N.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Goldová</surname>
+</string-name>. <year>2009</year>. “<article-title>Monitoring of Occurence of Sarcocystosis in Hoofed Game in Eastern Slovakia</article-title>.” <source>Folia Veterinaria</source>
+<volume>53</volume>: <fpage>5</fpage>–<lpage>7</lpage>.</mixed-citation></ref><ref id="zph70092-bib-0027"><mixed-citation publication-type="journal" id="zph70092-cit-0027">
+<string-name name-style="western">
+<surname>Imre</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Sala</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Morar</surname>
+</string-name>, et al. <year>2017</year>. “<article-title>Occurrence and First Molecular Characterization of <italic toggle="yes">Sarcocystis</italic> spp. in Wild Boars (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Sus scrofa</italic>
+</styled-content>) and Domestic Pigs (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Sus scrofa domesticus</italic>
+</styled-content>) in Romania: Public Health Significance of the Isolates</article-title>.” <source>Acta Tropica</source>
+<volume>167</volume>: <fpage>191</fpage>–<lpage>195</lpage>. <pub-id pub-id-type="doi">10.1016/j.actatropica.2016.12.038</pub-id>.<pub-id pub-id-type="pmid">28041999</pub-id></mixed-citation></ref><ref id="zph70092-bib-0028"><mixed-citation publication-type="journal" id="zph70092-cit-0028">
+<string-name name-style="western">
+<surname>Kaur</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B. B.</given-names>
+<surname>Singh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Sharma</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Gill</surname>
+</string-name>. <year>2016</year>. “<article-title>Pervasive Environmental Contamination With Human Feces Results in High Prevalence of Zoonotic <italic toggle="yes">Sarcocystis</italic> Infection in Pigs in the Punjab, India</article-title>.” <source>Journal of Parasitology</source>
+<volume>102</volume>, no. <issue>2</issue>: <fpage>229</fpage>–<lpage>232</lpage>. <pub-id pub-id-type="doi">10.1645/15-828</pub-id>.<pub-id pub-id-type="pmid">26588086</pub-id></mixed-citation></ref><ref id="zph70092-bib-0029"><mixed-citation publication-type="journal" id="zph70092-cit-0029">
+<string-name name-style="western">
+<surname>Korpysa‐Dzirba</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Rubiola</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Bilska‐Zając</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>First Molecular Characterisation of Sarcocystis Miescheriana in a Pig Carcass Condemned During Routine Meat Inspection in Poland</article-title>.” <source>Journal of Veterinary Research</source>
+<volume>68</volume>, no. <issue>4</issue>: <fpage>563</fpage>–<lpage>569</lpage>. <pub-id pub-id-type="doi">10.2478/jvetres-2024-0067</pub-id>.<pub-id pub-id-type="pmcid">PMC11702243</pub-id><pub-id pub-id-type="pmid">39776681</pub-id></mixed-citation></ref><ref id="zph70092-bib-0030"><mixed-citation publication-type="journal" id="zph70092-cit-0030">
+<string-name name-style="western">
+<surname>Kumar</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Stecher</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Tamura</surname>
+</string-name>. <year>2016</year>. “<article-title>MEGA7: Molecular Evolutionary Genetics Analysis Version 7.0 for Bigger Datasets</article-title>.” <source>Molecular Biology and Evolution</source>
+<volume>33</volume>, no. <issue>7</issue>: <fpage>1870</fpage>–<lpage>1874</lpage>. <pub-id pub-id-type="doi">10.1093/molbev/msw054</pub-id>.<pub-id pub-id-type="pmcid">PMC8210823</pub-id><pub-id pub-id-type="pmid">27004904</pub-id></mixed-citation></ref><ref id="zph70092-bib-0031"><mixed-citation publication-type="journal" id="zph70092-cit-0031">
+<string-name name-style="western">
+<surname>Moré</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Filippini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. W.</given-names>
+<surname>Oehm</surname>
+</string-name>, et al. <year>2025</year>. “<article-title>
+<italic toggle="yes">Sarcocystis</italic> spp. and <italic toggle="yes">Toxoplasma gondii</italic> in Muscles From Wild Boars (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Sus scrofa</italic>
+</styled-content>) Consumed in Switzerland</article-title>.” <source>International Journal for Parasitology: Parasites and Wildlife</source>
+<volume>27</volume>: <elocation-id>101114</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.ijppaw.2025.101114</pub-id>.<pub-id pub-id-type="pmcid">PMC12274798</pub-id><pub-id pub-id-type="pmid">40688178</pub-id></mixed-citation></ref><ref id="zph70092-bib-0032"><mixed-citation publication-type="journal" id="zph70092-cit-0032">
+<string-name name-style="western">
+<surname>Moré</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Schares</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Maksimov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. J.</given-names>
+<surname>Conraths</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Venturini</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>g.</given-names>
+<surname>Schares</surname>
+</string-name>. <year>2013</year>. “<article-title>Development of a Multiplex Real Time PCR to Differentiate <italic toggle="yes">Sarcocystis</italic> spp. Affecting Cattle</article-title>.” <source>Veterinary Parasitology</source>
+<volume>197</volume>: <fpage>85</fpage>–<lpage>94</lpage>. <pub-id pub-id-type="doi">10.1016/j.vetpar.2013.04.024</pub-id>.<pub-id pub-id-type="pmid">23680541</pub-id></mixed-citation></ref><ref id="zph70092-bib-0033"><mixed-citation publication-type="journal" id="zph70092-cit-0033">
+<string-name name-style="western">
+<surname>Nimri</surname>, <given-names>L.</given-names>
+</string-name>
+<year>2014</year>. “<article-title>Unusual Case Presentation of Intestinal <italic toggle="yes">Sarcocystis hominis</italic> Infection in a Healthy Adult</article-title>.” <source>JMM Case Reports</source>
+<volume>1</volume>, no. <issue>4</issue>: <elocation-id>e004069</elocation-id>. <pub-id pub-id-type="doi">10.1099/jmmcr.0.T00019</pub-id>.<pub-id pub-id-type="pmcid">PMC5415925</pub-id><pub-id pub-id-type="pmid">28663816</pub-id></mixed-citation></ref><ref id="zph70092-bib-0034"><mixed-citation publication-type="journal" id="zph70092-cit-0034">
+<string-name name-style="western">
+<surname>Obadiah</surname>, <given-names>H. I.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. N.</given-names>
+<surname>Wieser</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. N.</given-names>
+<surname>Nzelu</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>First Molecular Detection of <italic toggle="yes">Sarcocystis suihominis</italic> in a Domestic Pig of Nigeria</article-title>.” <source>Parasitology Research</source>
+<volume>123</volume>, no. <issue>2</issue>: <fpage>142</fpage>. <pub-id pub-id-type="doi">10.1007/s00436-024-08160-x</pub-id>.<pub-id pub-id-type="pmid">38393400</pub-id></mixed-citation></ref><ref id="zph70092-bib-0035"><mixed-citation publication-type="journal" id="zph70092-cit-0035">
+<string-name name-style="western">
+<surname>Odening</surname>, <given-names>K.</given-names>
+</string-name>
+<year>1998</year>. “<article-title>The Present State of Species‐Systematics in <italic toggle="yes">Sarcocystis</italic> Lankester, 1882 (Protista, Sporozoa, Coccidia)</article-title>.” <source>Systematic Parasitology</source>
+<volume>41</volume>, no. <issue>3</issue>: <fpage>209</fpage>–<lpage>233</lpage>. <pub-id pub-id-type="doi">10.1023/A:1006090232343</pub-id>.</mixed-citation></ref><ref id="zph70092-bib-0036"><mixed-citation publication-type="journal" id="zph70092-cit-0036">
+<string-name name-style="western">
+<surname>Pacifico</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Rubiola</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Buono</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Molecular Differentiation of <italic toggle="yes">Sarcocystis miescheriana</italic> and <italic toggle="yes">Sarcocystis suihominis</italic> Using a New Multiplex PCR Targeting the mtDNA cox1 Gene in Wild Boars in Southern Italy</article-title>.” <source>Research in Veterinary Science</source>
+<volume>164</volume>: <elocation-id>105039</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.rvsc.2023.105039</pub-id>.<pub-id pub-id-type="pmid">37812987</pub-id></mixed-citation></ref><ref id="zph70092-bib-0037"><mixed-citation publication-type="journal" id="zph70092-cit-0037">
+<string-name name-style="western">
+<surname>Piasecki</surname>, <given-names>A.</given-names>
+</string-name>
+<year>2019</year>. “<article-title>Water and Sewage Management Issues in Rural Poland</article-title>.” <source>Water</source>
+<volume>11</volume>, no. <issue>3</issue>: <elocation-id>625</elocation-id>. <pub-id pub-id-type="doi">10.3390/w11030625</pub-id>.</mixed-citation></ref><ref id="zph70092-bib-0038"><mixed-citation publication-type="journal" id="zph70092-cit-0038">
+<string-name name-style="western">
+<surname>Poulsen</surname>, <given-names>C. S.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>C. R.</given-names>
+<surname>Stensvold</surname>
+</string-name>. <year>2014</year>. “<article-title>Current Status of Epidemiology and Diagnosis of Human Sarcocystosis</article-title>.” <source>Journal of Clinical Microbiology</source>
+<volume>52</volume>, no. <issue>10</issue>: <fpage>3524</fpage>–<lpage>3530</lpage>. <pub-id pub-id-type="doi">10.1128/jcm.00955-14</pub-id>.<pub-id pub-id-type="pmcid">PMC4187749</pub-id><pub-id pub-id-type="pmid">24759707</pub-id></mixed-citation></ref><ref id="zph70092-bib-0039"><mixed-citation publication-type="miscellaneous" id="zph70092-cit-0039">
+<string-name name-style="western">
+<surname>Prakas</surname>, <given-names>P.</given-names>
+</string-name>
+<year>2011</year>. <article-title>“Diversity and Ecology of <italic toggle="yes">Sarcocystis</italic> in Lithuanian Game Fauna. PhD Thesis, Vilnius University, Vilnius, Lithuania.”</article-title>
+</mixed-citation></ref><ref id="zph70092-bib-0040"><mixed-citation publication-type="journal" id="zph70092-cit-0040">
+<string-name name-style="western">
+<surname>Prakas</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Kirillova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Dzerkale</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>First Molecular Characterization of <italic toggle="yes">Sarcocystis miescheriana</italic> in Wild Boars (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Sus scrofa</italic>
+</styled-content>) From Latvia</article-title>.” <source>Parasitology Research</source>
+<volume>119</volume>: <fpage>3777</fpage>–<lpage>3783</lpage>. <pub-id pub-id-type="doi">10.1007/s00436-020-06882-2</pub-id>.<pub-id pub-id-type="pmid">32929632</pub-id></mixed-citation></ref><ref id="zph70092-bib-0041"><mixed-citation publication-type="journal" id="zph70092-cit-0041">
+<string-name name-style="western">
+<surname>Prakas</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Ž.</given-names>
+<surname>Strazdaitė‐Žielienė</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Januškevičius</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Molecular Identification of Four <italic toggle="yes">Sarcocystis</italic> Species in Cattle From Lithuania, Including <italic toggle="yes">S. hominis</italic>, and Development of a Rapid Molecular Detection Method</article-title>.” <source>Parasites &amp; Vectors</source>
+<volume>13</volume>, no. <issue>1</issue>: <fpage>610</fpage>. <pub-id pub-id-type="doi">10.1186/s13071-020-04473-9</pub-id>.<pub-id pub-id-type="pmcid">PMC7720396</pub-id><pub-id pub-id-type="pmid">33287879</pub-id></mixed-citation></ref><ref id="zph70092-bib-0042"><mixed-citation publication-type="journal" id="zph70092-cit-0042">
+<string-name name-style="western">
+<surname>Rosenthal</surname>, <given-names>B. M.</given-names>
+</string-name>
+<year>2021</year>. “<article-title>Zoonotic Sarcocystis</article-title>.” <source>Research in Veterinary Science</source>
+<volume>136</volume>: <fpage>151</fpage>–<lpage>157</lpage>. <pub-id pub-id-type="doi">10.1016/j.rvsc.2021.02.008</pub-id>.<pub-id pub-id-type="pmid">33626441</pub-id></mixed-citation></ref><ref id="zph70092-bib-0043"><mixed-citation publication-type="journal" id="zph70092-cit-0043">
+<string-name name-style="western">
+<surname>Rubiola</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Pasquariello</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Panebianco</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Macroscopic Sarcocystosis in a Pig Carcass From an Italian Abattoir</article-title>.” <source>Veterinary Research Communications</source>
+<volume>47</volume>: <fpage>2271</fpage>–<lpage>2277</lpage>. <pub-id pub-id-type="doi">10.1007/s11259-023-10137-7</pub-id>.<pub-id pub-id-type="pmid">37166530</pub-id></mixed-citation></ref><ref id="zph70092-bib-0044"><mixed-citation publication-type="journal" id="zph70092-cit-0044">
+<string-name name-style="western">
+<surname>Rutkowska‐Mazur</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Niedziółka</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Walczycka</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Gubała</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Ł.</given-names>
+<surname>Migdał</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Migdał</surname>
+</string-name>. <year>2023</year>. “<article-title>The Chemical Composition and Safety of Wild Boars Meat Hunted in Poland</article-title>.” <source>Journal of Hygienic Engineering and Design</source>
+<volume>39</volume>: <fpage>57</fpage>–<lpage>69</lpage>.</mixed-citation></ref><ref id="zph70092-bib-0045"><mixed-citation publication-type="journal" id="zph70092-cit-0045">
+<string-name name-style="western">
+<surname>Saito</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Taguchi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Shibata</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kobayashi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Shimura</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Itagaki</surname>
+</string-name>. <year>1995</year>. “<article-title>Toxicity and Properties of the Extract From <italic toggle="yes">Sarcocystis cruzi</italic> Cysts</article-title>.” <source>Journal of Veterinary Medical Science</source>
+<volume>57</volume>, no. <issue>6</issue>: <fpage>1049</fpage>–<lpage>1051</lpage>. <pub-id pub-id-type="doi">10.1292/jvms.57.1049</pub-id>.<pub-id pub-id-type="pmid">8720045</pub-id></mixed-citation></ref><ref id="zph70092-bib-0046"><mixed-citation publication-type="book" id="zph70092-cit-0046">
+<string-name name-style="western">
+<surname>Soriano</surname>, <given-names>A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Sánchez‐García</surname>
+</string-name>. <year>2021</year>. “<part-title>Nutritional Composition of Game Meat From Wild Species Harvested in Europe</part-title>.” In <source>Meat Nutrition</source>, <fpage>77</fpage>–<lpage>100</lpage>. <publisher-name>IntechOpen</publisher-name>. <pub-id pub-id-type="doi">10.5772/intechopen.97763</pub-id>.</mixed-citation></ref><ref id="zph70092-bib-0047"><mixed-citation publication-type="journal" id="zph70092-cit-0047">
+<string-name name-style="western">
+<surname>Szafrańska</surname>, <given-names>J. O.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>B. G.</given-names>
+<surname>Sołowiej</surname>
+</string-name>. <year>2021</year>. “<article-title>Polish Meat Products ‐ Tradition and Modernity</article-title>.” <source>IOP Conference Series: Earth and Environmental Science</source>
+<volume>854</volume>, no. <issue>1</issue>: <elocation-id>012090</elocation-id>. <pub-id pub-id-type="doi">10.1088/1755-1315/854/1/012090</pub-id>.</mixed-citation></ref><ref id="zph70092-bib-0048"><mixed-citation publication-type="journal" id="zph70092-cit-0048">
+<string-name name-style="western">
+<surname>Taylor</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Boes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Boireau</surname>
+</string-name>, et al. <year>2010</year>. “<article-title>Development of Harmonised Schemes for the Monitoring and Reporting of <italic toggle="yes">Sarcocystis</italic> in Animals and Foodstuffs in the European Union</article-title>.” <source>EFSA Supporting Publications</source>
+<volume>7</volume>, no. <issue>1</issue>: <elocation-id>33E</elocation-id>. <pub-id pub-id-type="doi">10.2903/sp.efsa.2010.EN-33</pub-id>.</mixed-citation></ref><ref id="zph70092-bib-0049"><mixed-citation publication-type="journal" id="zph70092-cit-0049">
+<string-name name-style="western">
+<surname>Tropilo</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. T.</given-names>
+<surname>Katkiewicz</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>j.</given-names>
+<surname>Wisniewski</surname>
+</string-name>. <year>2001</year>. “<article-title>
+<italic toggle="yes">Sarcocystis</italic> spp. Infection in Free‐Living Animals: Wild Boar (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Sus scrofa</italic>
+</styled-content> L.), Deer (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Cervus elaphus</italic>
+</styled-content> L.), Roe Deer (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Capreolus capreolus</italic>
+</styled-content> L.)</article-title>.” <source>Polish Journal of Veterinary Sciences</source>
+<volume>4</volume>, no. <issue>1</issue>: <fpage>15</fpage>–<lpage>18</lpage>. <pub-id pub-id-type="doi">10.5555/20013077795</pub-id>.</mixed-citation></ref><ref id="zph70092-bib-0050"><mixed-citation publication-type="journal" id="zph70092-cit-0050">
+<string-name name-style="western">
+<surname>Untergasser</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Cutcutache</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Koressaar</surname>
+</string-name>, et al. <year>2012</year>. “<article-title>Primer3—New Capabilities and Interfaces</article-title>.” <source>Nucleic Acids Research</source>
+<volume>40</volume>, no. <issue>15</issue>: <fpage>e115</fpage>. <pub-id pub-id-type="doi">10.1093/nar/gks596</pub-id>.<pub-id pub-id-type="pmcid">PMC3424584</pub-id><pub-id pub-id-type="pmid">22730293</pub-id></mixed-citation></ref><ref id="zph70092-bib-0051"><mixed-citation publication-type="journal" id="zph70092-cit-0051">
+<string-name name-style="western">
+<surname>Vieira‐Pinto</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Chiesa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. C. R.</given-names>
+<surname>Pires</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. G.</given-names>
+<surname>Duarte</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Rubiola</surname>
+</string-name>. <year>2024</year>. “<article-title>Gross Lesions Associated With <italic toggle="yes">Sarcocystis miescheriana</italic> in a Wild Boar Hunted for Human Consumption: The Importance of Trained Hunters to Ensure Animal Health Surveillance and Food Safety</article-title>.” <source>Parasitology Research</source>
+<volume>123</volume>, no. <issue>9</issue>: <fpage>321</fpage>. <pub-id pub-id-type="doi">10.1007/s00436-024-08342-7</pub-id>.<pub-id pub-id-type="pmcid">PMC11387434</pub-id><pub-id pub-id-type="pmid">39254713</pub-id></mixed-citation></ref></ref-list></back></article>

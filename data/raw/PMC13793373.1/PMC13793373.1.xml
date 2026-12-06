@@ -1,0 +1,1086 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vms371356" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Med Sci</journal-id><journal-id journal-id-type="iso-abbrev">Vet Med Sci</journal-id><journal-id journal-id-type="pmc-domain-id">3144</journal-id><journal-id journal-id-type="pmc-domain">vetmedsci</journal-id><journal-id journal-id-type="nlm-id">101678837</journal-id><journal-id journal-id-type="publisher-id">VMS3</journal-id><journal-title-group><journal-title>Veterinary Medicine and Science</journal-title></journal-title-group><issn pub-type="epub">2053-1095</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13793373</article-id><article-id pub-id-type="pmcid-ver">PMC13793373.1</article-id><article-id pub-id-type="pmcaid">13793373</article-id><article-id pub-id-type="pmcaiid">13793373</article-id><article-id pub-id-type="pmid">43073717</article-id><article-id pub-id-type="doi">10.1002/vms3.71356</article-id><article-id pub-id-type="publisher-id">VMS371356</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject><subj-group subj-group-type="heading"><subject>Cats</subject></subj-group></subj-group></article-categories><title-group><article-title>Investigation of the Bacterial Flora of External Reproductive System in Female and Male Stray Cats</article-title></title-group><contrib-group><contrib id="vms371356-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Garoussi</surname><given-names initials="MT">Massoud Talebkhan</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3673-2284</contrib-id><xref rid="vms371356-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>garoussi@ut.ac.ir</email></address></contrib><contrib id="vms371356-cr-0002" contrib-type="author"><name name-style="western"><surname>Sheibani</surname><given-names initials="N">Narges</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0005-7409-9714</contrib-id><xref rid="vms371356-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms371356-cr-0003" contrib-type="author"><name name-style="western"><surname>Zahraei</surname><given-names initials="TS">Taghei Salehi</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5665-5757</contrib-id><xref rid="vms371356-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vms371356-cr-0004" contrib-type="author"><name name-style="western"><surname>Malmasi</surname><given-names initials="AA">Abdol Ali</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0004-4132-2505</contrib-id><xref rid="vms371356-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib></contrib-group><aff id="vms371356-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Theriogenology</named-content>
+<named-content content-type="organisation-division">Faculty of Veterinary Medicine</named-content>
+<institution>University of Tehran</institution>
+<city>Tehran</city>
+<country country="IR">Iran</country>
+</aff><aff id="vms371356-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Microbiology and Immunology</named-content>
+<named-content content-type="organisation-division">Faculty of Veterinary Medicine</named-content>
+<institution>University of Tehran</institution>
+<city>Tehran</city>
+<country country="IR">Iran</country>
+</aff><aff id="vms371356-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Internal Medicine</named-content>
+<named-content content-type="organisation-division">Faculty of Veterinary Medicine</named-content>
+<institution>University of Tehran</institution>
+<city>Tehran</city>
+<country country="IR">Iran</country>
+</aff><pub-date pub-type="epub"><day>23</day><month>11</month><year>2026</year></pub-date><pub-date pub-type="collection"><month>11</month><year>2026</year></pub-date><volume>12</volume><issue seq="920">6</issue><issue-id pub-id-type="pmc-issue-id">522433</issue-id><issue-id pub-id-type="doi">10.1002/vms3.v12.6</issue-id><elocation-id>e71356</elocation-id><history><date date-type="rev-recd"><day>17</day><month>10</month><year>2026</year></date><date date-type="received"><day>03</day><month>10</month><year>2025</year></date><date date-type="accepted"><day>06</day><month>11</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>23</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>25</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-25 00:07:47.590"><day>25</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Medicine and Science</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VMS3-12-e71356.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VMS3-12-e71356.pdf"/><abstract><title>ABSTRACT</title><sec id="vms371356-sec-0010"><title>Background</title><p>Various infectious agents can infect the reproductive system.</p></sec><sec id="vms371356-sec-0020"><title>Objectives</title><p>This study aimed to analyse the status of bacterial flora at external parts of reproductive system of female and male stray cats which may affect recognizing of healthcare risks and transfer of pathogens from animals to the human and public health.</p></sec><sec id="vms371356-sec-0030"><title>Methods</title><p>Totally, 116 samples of male (no. 54, 46.55%) and female (no. 62, 53.44%) cats without owners were taken from external organs of reproductive system (included penis and prepuce, vagina and vulva, respectively) using sterilized swab. The extracted swabs were cultured in appropriate media. Morphological and biochemical tests were conducted on isolates to determine the microorganism (no. 335 out of 696 cultures, 48.13%).</p></sec><sec id="vms371356-sec-0040"><title>Results</title><p>In total, 21 isolates were determined. <italic toggle="yes">Escherichia coli</italic> (40.59%) was the most prevalent. A significant relationship was observed among the age of animals (1–2 years) and rate of infection (<italic toggle="yes">p</italic> &lt; 0.05). However, there was no significant relationship between weight and infected animals (<italic toggle="yes">p</italic> &gt; 0.05).</p></sec><sec id="vms371356-sec-0050"><title>Conclusions</title><p>It was concluded that female and male stray cats with different ages and various weights can be infected by bacterial agents, which could have endogenous or environmental origin. Most of the bacterial infections of reproductive system are created by endogenous microflora with the presence of susceptive factors. It may be a risk factor for human sanitation.</p></sec></abstract><abstract id="vms371356-abs-0001" abstract-type="graphical"><p>There is limited data regarding bacterial flora of normal external reproduction system of female and male stray cats. In total, <italic toggle="yes">Escherichia coli</italic> was the most prevalent (29.31%). A significant relationship was observed among the age of animals (1–2 years) and rate of infection (<italic toggle="yes">p</italic> &lt; 0.05). However, there was no significant relationship between weight and infected animals (<italic toggle="yes">p</italic> &gt; 0.05). The bacterial agents could have endogenous or environmental origin. It may be a risk factor for human sanitation in cats as a companion animal. 
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VMS3-12-e71356-g001.webp"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vms371356-kwd-0001">bacteria</kwd><kwd id="vms371356-kwd-0002">cat</kwd><kwd id="vms371356-kwd-0003">female</kwd><kwd id="vms371356-kwd-0004">flora</kwd><kwd id="vms371356-kwd-0005">infection</kwd><kwd id="vms371356-kwd-0006">male</kwd><kwd id="vms371356-kwd-0007">reproduction</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>the Research Council of Faculty of Veterinary Medicine, University of Tehran, Tehran, Iran</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="1"/><table-count count="16"/><page-count count="11"/><word-count count="7819"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>November 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:23.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="vms371356-sec-0060"><label>1</label><title>Introduction</title><p>Infertility is a complex issue frequently encountered in pets visiting veterinary clinics (Mason <xref rid="vms371356-bib-0046" ref-type="bibr">2023</xref>). The fertility and reproductive performance of both female and male cats depend on the normal functioning of their reproductive systems, as well as the quality and quantity of hormones released (Johnson <xref rid="vms371356-bib-0035" ref-type="bibr">2022</xref>). The external reproductive organs play a crucial role in this process, serving as both the entry point for sperm and the exit point for offspring (Rickard et al. <xref rid="vms371356-bib-0051" ref-type="bibr">2019</xref>). Various inflammatory diseases can affect the reproductive systems of dogs, cats and other domestic and wild animals, which are often caused by infectious agents (Dixit et al. <xref rid="vms371356-bib-0012" ref-type="bibr">2024</xref>; Garoussi et al. <xref rid="vms371356-bib-0023" ref-type="bibr">2007</xref>, <xref rid="vms371356-bib-0024" ref-type="bibr">2008</xref>, <xref rid="vms371356-bib-0022" ref-type="bibr">2016</xref>, <xref rid="vms371356-bib-0026" ref-type="bibr">2024</xref>).</p><p>Infertility can arise from male factors, such as sperm production and functional disorders, or female factors, including ovulation issues and abnormalities in the genital tract, such as cervix, uterine and oviducts (Babakhanzadeh et al. <xref rid="vms371356-bib-0007" ref-type="bibr">2020</xref>; Olooto et al. <xref rid="vms371356-bib-0053" ref-type="bibr">2012</xref>). However, different infectious agents of the genital tract can contribute significantly to infertility in both sexes (Pai et al. <xref rid="vms371356-bib-0054" ref-type="bibr">2020</xref>). A wide range of pathogens can inhabit the genital tracts of cats without necessarily causing clinical signs (Garoussi et al. <xref rid="vms371356-bib-0026" ref-type="bibr">2024</xref>). Previous studies have identified bacteria as a major contributor to reproductive failures in dogs and cats, leading to infertility, abortion and neonatal mortality (Graham and Taylor <xref rid="vms371356-bib-0030" ref-type="bibr">2012</xref>; Mantziaras and Zakosek Pipan <xref rid="vms371356-bib-0044" ref-type="bibr">2025</xref>). Typically, bacterial infections in the reproductive system are of endogenous origin. Many bacteria agents implicated in reproductive diseases are part of the normal microflora of these systems (Feng and Liu <xref rid="vms371356-bib-0017" ref-type="bibr">2022</xref>; Garoussi, Soleymani, et al. <xref rid="vms371356-bib-0027" ref-type="bibr">2020</xref>; Garoussi, Teymoori, et al. <xref rid="vms371356-bib-0028" ref-type="bibr">2020</xref>). As a result, the bacterial agents responsible for reproductive diseases are often opportunistic, requiring specific predisposing factors to cause illness (Baecher‐Lind et al. <xref rid="vms371356-bib-0008" ref-type="bibr">2010</xref>). For instance, one research indicated that vaginal microbiota influences significantly on fertility and pregnancy outcomes, highlighting the need for maintaining reproductive health while recognizing that these microorganisms can also be sources of disease (Banchi et al. <xref rid="vms371356-bib-0009" ref-type="bibr">2024</xref>).</p><p>Human interactions with companion animals create opportunities for the transmission of bacteria from animals to humans, which can lead to significant morbidity and pose risks to reproductive health. Infections have a profound impact on male infertility by causing tissue damage and inflammation that impede spermatogenesis and testosterone production (Okeleji et al. <xref rid="vms371356-bib-0052" ref-type="bibr">2024</xref>). In male animals, bacterial infections can compromise sperm cell structure and function through mechanisms, such as DNA fragmentation, disruption of the acrosome reaction and peroxidation of cell membranes (Tvrdá et al. <xref rid="vms371356-bib-0073" ref-type="bibr">2022</xref>). Additionally, bacteria may exert indirect harmful effects by secreting toxins, like purines and lipopolysaccharides, which induce inflammation and oxidative stress, ultimately damaging sperm DNA through apoptosis (Fraczek and Kurpisz <xref rid="vms371356-bib-0020" ref-type="bibr">2015</xref>).</p><p>In female cats, common bacteria, such as <italic toggle="yes">Escherichia coli</italic>, <italic toggle="yes">Streptococcus</italic> and <italic toggle="yes">Staphylococcus</italic>, have been isolated from the genital tract. These microorganisms can cause injury and disease through various pathogenic mechanisms (Graham and Taylor <xref rid="vms371356-bib-0030" ref-type="bibr">2012</xref>). Zoonotic diseases represent significant public health risks, accounting for more than half of all human diseases and a substantial portion of recent outbreaks (Westropp and Sykes. <xref rid="vms371356-bib-0075" ref-type="bibr">2021</xref>; Shaheen <xref rid="vms371356-bib-0061" ref-type="bibr">2022</xref>). A study conducted in Africa reported high prevalence rates of bacterial zoonosis, like brucellosis and leptospirosis, highlighting the complex interactions among humans, animals and pathogens that facilitate disease transmission (Asante et al. <xref rid="vms371356-bib-0006" ref-type="bibr">2019</xref>).</p><p>Although domestic stray cats are popular pets and may exist at any community level, comprehensive studies examining the composition and dynamics of the genital tract microbiota in both female and male cats are lacking. Understanding this microbiota is essential for managing feline reproduction, addressing fertility‐related diseases and tackling other health issues (Holst et al. <xref rid="vms371356-bib-0033" ref-type="bibr">2003</xref>). Although polymerase chain reaction (PCR) is considered the most accurate method for identifying the microbiome of the genital tract, direct bacterial culture remains the gold standard (Koedooder et al. <xref rid="vms371356-bib-0038" ref-type="bibr">2018</xref>). Evaluating and understanding the healthy microbiota of the reproductive systems in animals that coexist with humans can guide antimicrobial use while preventing zoonotic disease occurrences (Zhang et al. <xref rid="vms371356-bib-0078" ref-type="bibr">2024</xref>).</p><p>Therefore, this survey was conducted with the aim of investigating bacterial flora of the external part of the reproductive system of female and male stray cats.</p></sec><sec id="vms371356-sec-0070"><label>2</label><title>Materials and Methods</title><sec id="vms371356-sec-0080"><label>2.1</label><title>Animal Study</title><p>This study was conducted on 116 stray cats, comprising 62 males (53.44%) and 54 females (46.55%), collected from various areas in Meshkin‐Shahr in Ardabil province, Iran (no. 61, 52.58%) and Mashhad in Khorassan Razavi province, Iran (no. 55, 47.41%). The external organs of the cats were free of any lesions. The cats were captured either manually or using traps (Figure <xref rid="vms371356-supinfo-0001" ref-type="">S1</xref>) (Garoussi et al. <xref rid="vms371356-bib-0025" ref-type="bibr">2018</xref>). All examined cats were unowned, and none had received vaccinations or antimicrobial treatments prior to the study. After manual restraining, the cats underwent sampling, weighing and age determination (Tables <xref rid="vms371356-tbl-0001" ref-type="table">1</xref> and <xref rid="vms371356-tbl-0002" ref-type="table">2</xref>, respectively). The age determination was performed using dental formula (Tobias et al. <xref rid="vms371356-bib-0071" ref-type="bibr">1998</xref>). In instances where manual restraining was not feasible, sampling was performed under anaesthesia (20 samples) using a combination of ketamine (Kon‐pharma, Germany) at a dosage of 22 mg/kg and acepromazine (Kela Laboratories, Belgium) at 0.02 mg/kg.</p><table-wrap position="float" id="vms371356-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Weight distribution of stray cats.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th rowspan="2" align="left" colspan="1">Sex</th><th colspan="3" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Weight (kg)</th><th rowspan="2" align="center" colspan="1">Total</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" rowspan="1" colspan="1">&lt;1 (%)</th><th align="center" rowspan="1" colspan="1">1–2 (%)</th><th align="center" rowspan="1" colspan="1">&gt;2 (%)</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">17 (14.65)</td><td align="center" rowspan="1" colspan="1">23 (18.82)</td><td align="center" rowspan="1" colspan="1">14 (12.06)</td><td align="center" rowspan="1" colspan="1">54 (46.55)</td></tr><tr><td align="left" rowspan="1" colspan="1">Male</td><td align="center" rowspan="1" colspan="1">14 (12.06)</td><td align="center" rowspan="1" colspan="1">29 (25)</td><td align="center" rowspan="1" colspan="1">19 (16.37)</td><td align="center" rowspan="1" colspan="1">62 (53.44)</td></tr><tr><td align="left" rowspan="1" colspan="1">Total</td><td align="center" rowspan="1" colspan="1">31 (26.72)</td><td align="center" rowspan="1" colspan="1">52 (44.82)</td><td align="center" rowspan="1" colspan="1">33 (28.44)</td><td align="center" rowspan="1" colspan="1">116</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><table-wrap position="float" id="vms371356-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Findings of age determination based on tooth condition.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th rowspan="2" align="left" colspan="1">Sex</th><th colspan="3" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Age (year)</th><th rowspan="2" align="center" colspan="1">Total (%)</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" rowspan="1" colspan="1">&lt;1</th><th align="center" rowspan="1" colspan="1">1–2</th><th align="center" rowspan="1" colspan="1">&gt;2</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">11 (9.48)</td><td align="center" rowspan="1" colspan="1">27 (23.27)</td><td align="center" rowspan="1" colspan="1">16 (13.79)</td><td align="center" rowspan="1" colspan="1">54 (46.55)</td></tr><tr><td align="left" rowspan="1" colspan="1">Male</td><td align="center" rowspan="1" colspan="1">16 (13.79)</td><td align="center" rowspan="1" colspan="1">31 (26.72)</td><td align="center" rowspan="1" colspan="1">15 (12.93)</td><td align="center" rowspan="1" colspan="1">62 (53.44)</td></tr><tr><td align="left" rowspan="1" colspan="1">Total</td><td align="center" rowspan="1" colspan="1">27 (23.27)</td><td align="center" rowspan="1" colspan="1">58 (50)</td><td align="center" rowspan="1" colspan="1">31 (26.72)</td><td align="center" rowspan="1" colspan="1">116</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms371356-sec-0090"><label>2.2</label><title>Sampling</title><p>Swabs were collected from the vulva, vagina, penis and prepuce of both female and male stray cats using sterile swabs, respectively. For female cats, the edges of the vulva were gently separated, and a sterile swab moistened with sterile physiological saline (0.9% NaCl) was rotated on the inner edges of the vulva to collect a sample. Another moistened sterile swab was then inserted approximately 1 cm into the caudal part of the vagina or vestibul vagina, where it was rotated against the mucosa to obtain a sample from the vagina. For male cats, sterile swabs moistened with 0.9% NaCl solution were rotated on the mucosa of the penis (Figure <xref rid="vms371356-supinfo-0001" ref-type="">S2</xref>) and prepuce (Garoussi et al. <xref rid="vms371356-bib-0026" ref-type="bibr">2024</xref>). The prepared swabs were immediately placed in sterile screw‐cap tubes containing Stewart's transport media (Difco Laboratories, USA) and transported on ice to the Bacteriology Laboratory at the Faculty of Veterinary Medicine, University of Tehran, Tehran, Iran.</p></sec><sec id="vms371356-sec-0100"><label>2.3</label><title>Cultivation and Identification of Bacteria</title><p>Samples were cultured aerobically on blood agar and MacConkey agar to promote the growth of Gram‐negative and Gram‐positive bacteria (Figure <xref rid="vms371356-supinfo-0001" ref-type="">S3</xref>). These media were incubated at 37°C for 24 hours. For cultivation, cotton swabs were streaked linearly across half of the surface, followed by spreading with a sterile loop to achieve isolated colonies. If no bacterial growth was observed after 24 hours, the media were incubated for an additional 48 hours. Cultures that showed no bacterial growth, were considered negative. Various biochemical tests—including catalase, coagulase, oxidase, sugar fermentation, nitrate reduction, motility, indole production, citrate utilization and MR–VP (Methyl Red–Voges Proskauer)—were performed on isolated colonies to identify the genus and species of bacteria. If more than one bacterial species was detected in the initial culturing, sequential re‐culturing was performed until a pure colony was obtained. The cultures and biochemical tests were compared with the reference sources to determine the bacterial types and genus (Figures <xref rid="vms371356-supinfo-0001" ref-type="">S4</xref> and <xref rid="vms371356-supinfo-0001" ref-type="">S5</xref>, respectively). Subtractive and complementary tests were conducted to identify the genus and species of bacteria (Tables <xref rid="vms371356-tbl-0003" ref-type="table">3</xref>, <xref rid="vms371356-tbl-0004" ref-type="table">4</xref>, <xref rid="vms371356-tbl-0005" ref-type="table">5</xref>, <xref rid="vms371356-tbl-0006" ref-type="table">6</xref>, <xref rid="vms371356-tbl-0007" ref-type="table">7</xref>, <xref rid="vms371356-tbl-0008" ref-type="table">8</xref>, <xref rid="vms371356-tbl-0009" ref-type="table">9</xref>, respectively).</p><table-wrap position="float" id="vms371356-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Differential figure of Gram‐negative bacilli of external of reproductive organs of stray cat based on biochemical tests.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Bacteria</th><th align="center" rowspan="1" colspan="1">Oxidase</th><th align="center" rowspan="1" colspan="1">Nitrate</th><th align="center" rowspan="1" colspan="1">Mac</th><th align="center" rowspan="1" colspan="1">TsI</th><th align="center" rowspan="1" colspan="1">Urease</th><th align="center" rowspan="1" colspan="1">Indole</th><th align="center" rowspan="1" colspan="1">MR</th><th align="center" rowspan="1" colspan="1">VP</th><th align="center" rowspan="1" colspan="1">Citrate</th><th align="center" rowspan="1" colspan="1">Motility</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Escherichia coli</italic>
+</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">Lac+</td><td align="center" rowspan="1" colspan="1">A/A</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Klebsiella</italic>
+</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">Lac+</td><td align="center" rowspan="1" colspan="1">A/A</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">−</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Proteus</italic>
+</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">Lac−</td><td align="center" rowspan="1" colspan="1">K/A</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">V</td><td align="center" rowspan="1" colspan="1">+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Pseudomonas</italic>
+</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">Lac−</td><td align="center" rowspan="1" colspan="1">K/K</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">V</td><td align="center" rowspan="1" colspan="1">+</td></tr></tbody></table><table-wrap-foot><fn id="vms371356-tbl3-note-0001"><p>
+<italic toggle="yes">Note</italic>: +: positive; −: negative; A/A: acid/acid (yellow/yellow); K/A: alkaline/acid (red/yellow); K/K: alkaline/alkaline (red/red); Lac+: lactose positive; Lac−: lactose negative.</p></fn><fn id="vms371356-tbl3-note-0002"><p>Abbreviations: Mac, Mac Conkey; MR, methyl red; V, variable; VP, Voges Proskauer.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><table-wrap position="float" id="vms371356-tbl-0004" content-type="TABLE" orientation="portrait"><label>TABLE 4</label><caption><p>Differential figure of Gram‐positive cocci of external of reproductive organs of stray cats based on biochemical tests.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Bacteria</th><th align="center" rowspan="1" colspan="1">Coagulase</th><th align="center" rowspan="1" colspan="1">Catalase</th><th align="center" rowspan="1" colspan="1">Oxidase</th><th align="center" rowspan="1" colspan="1">O–F test</th><th align="center" rowspan="1" colspan="1">Bacitracin disc</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus</italic>
+</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">F</td><td align="center" rowspan="1" colspan="1">R</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Streptococcus</italic>
+</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">F</td><td align="center" rowspan="1" colspan="1">R</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Micrococcus</italic>
+</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">O</td><td align="center" rowspan="1" colspan="1">S</td></tr></tbody></table><table-wrap-foot><fn id="vms371356-tbl4-note-0001"><p>
+<italic toggle="yes">Note</italic>: +: positive; −: negative; O–F test: oxidation/fermentation test.</p></fn><fn id="vms371356-tbl4-note-0002"><p>Abbreviations: R, resistance; S, sensitive.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><table-wrap position="float" id="vms371356-tbl-0005" content-type="TABLE" orientation="portrait"><label>TABLE 5</label><caption><p>Differential diagnosis of staphylococci of external of reproductive organs of stray cats based on biochemical tests.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Bacteria</th><th align="center" rowspan="1" colspan="1">Coagulase</th><th align="center" rowspan="1" colspan="1">DNase</th><th align="center" rowspan="1" colspan="1">Haemolysis</th><th align="center" rowspan="1" colspan="1">Mannitol</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus aureus</italic>
+</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus epidermidis</italic>
+</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">−</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus simulans</italic>
+</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus saprophyticus</italic>
+</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">D</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus sciuri</italic>
+</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">V</td><td align="center" rowspan="1" colspan="1">V</td><td align="center" rowspan="1" colspan="1">V</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus xylosus</italic>
+</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus pseudintermedius</italic>
+</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">+</td></tr></tbody></table><table-wrap-foot><fn id="vms371356-tbl5-note-0001"><p>
+<italic toggle="yes">Note</italic>: +: positive; −: negative.</p></fn><fn id="vms371356-tbl5-note-0002"><p>Abbreviations: V, variable; D, diffuse.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><table-wrap position="float" id="vms371356-tbl-0006" content-type="TABLE" orientation="portrait"><label>TABLE 6</label><caption><p>Differential diagnosis of coagulase‐positive staphylococci of external of reproductive organs of stray cats based on biochemical tests.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th rowspan="2" align="left" colspan="1">Bacteria</th><th rowspan="2" align="center" colspan="1">Colony colour</th><th rowspan="2" align="center" colspan="1">Haemolysis</th><th colspan="2" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Coagulase</th><th rowspan="2" align="center" colspan="1">Acetoein</th><th rowspan="2" align="center" colspan="1">Maltose utilization</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" rowspan="1" colspan="1">Tube test</th><th align="center" rowspan="1" colspan="1">Slide test</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus aureus</italic>
+</td><td align="center" rowspan="1" colspan="1">Golden yellow</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus pseudintermedius</italic>
+</td><td align="center" rowspan="1" colspan="1">White</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">±</td></tr></tbody></table><table-wrap-foot><fn id="vms371356-tbl6-note-0001"><p>
+<italic toggle="yes">Note</italic>: +: positive, −: negative.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><table-wrap position="float" id="vms371356-tbl-0007" content-type="TABLE" orientation="portrait"><label>TABLE 7</label><caption><p>Detection of Gram‐negative coccobacilli of external of reproductive organs of stray cats based on biochemical tests.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Bacteria</th><th align="center" rowspan="1" colspan="1">MCA</th><th align="center" rowspan="1" colspan="1">Indole</th><th align="center" rowspan="1" colspan="1">Urease</th><th align="center" rowspan="1" colspan="1">Maltose</th><th align="center" rowspan="1" colspan="1">Lactose</th><th align="center" rowspan="1" colspan="1">Glucose</th><th align="center" rowspan="1" colspan="1">Sucrose</th><th align="center" rowspan="1" colspan="1">Mannitol</th><th align="center" rowspan="1" colspan="1">Haemolysis</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Pasteurella multocida</italic>
+</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">−</td></tr></tbody></table><table-wrap-foot><fn id="vms371356-tbl7-note-0001"><p>
+<italic toggle="yes">Note</italic>: +: positive; −: negative.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><table-wrap position="float" id="vms371356-tbl-0008" content-type="TABLE" orientation="portrait"><label>TABLE 8</label><caption><p>Diagnosis of Gram‐positive large bacilli of external of reproductive organs of stray cats based on biochemical tests.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Bacteria</th><th align="center" rowspan="1" colspan="1">MCA</th><th align="center" rowspan="1" colspan="1">Catalase</th><th align="center" rowspan="1" colspan="1">Indole</th><th align="center" rowspan="1" colspan="1">Nitrate</th><th align="center" rowspan="1" colspan="1">Urease</th><th align="center" rowspan="1" colspan="1">Motility</th><th align="center" rowspan="1" colspan="1">MR</th><th align="center" rowspan="1" colspan="1">Gelatinase</th><th align="center" rowspan="1" colspan="1">Citrate</th><th align="center" rowspan="1" colspan="1">Mannitol</th><th align="center" rowspan="1" colspan="1">Oxidase</th><th align="center" rowspan="1" colspan="1">Haemolysis</th><th align="center" rowspan="1" colspan="1">H<sub>2</sub>S</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Bacillus</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>No growth</bold>
+</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">+</td></tr></tbody></table><table-wrap-foot><fn id="vms371356-tbl8-note-0001"><p>
+<italic toggle="yes">Note</italic>: +: positive; −: negative.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><table-wrap position="float" id="vms371356-tbl-0009" content-type="TABLE" orientation="portrait"><label>TABLE 9</label><caption><p>Detection of Gram‐positive coccobacilli of external of reproductive organs of stray cats based on biochemical tests.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Bacteria</th><th align="center" rowspan="1" colspan="1">MCA</th><th align="center" rowspan="1" colspan="1">Catalase</th><th align="center" rowspan="1" colspan="1">Nitrate</th><th align="center" rowspan="1" colspan="1">Urease</th><th align="center" rowspan="1" colspan="1">Motility</th><th align="center" rowspan="1" colspan="1">Oxidase</th><th align="center" rowspan="1" colspan="1">Haemolysis</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Corynebacterium</italic>
+</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">+</td><td align="center" rowspan="1" colspan="1">V</td><td align="center" rowspan="1" colspan="1">V</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">−</td><td align="center" rowspan="1" colspan="1">Beta</td></tr></tbody></table><table-wrap-foot><fn id="vms371356-tbl9-note-0001"><p>Abbreviation: V, variable.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms371356-sec-0110"><label>2.4</label><title>Statistical Analysis</title><p>The minimum sample size required to estimate the prevalence of female and male external genital bacterial contamination with a level of confidence of 95%, desired absolute precision of 10% and an expected prevalence of 50% was found to be at least 96 female and male cats using the relevant formula as follows (Thrusfield and Christley <xref rid="vms371356-bib-0070" ref-type="bibr">2018</xref>):
+<disp-formula id="vms371356-disp-0001">
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-1" display="block"><mml:mrow><mml:mrow><mml:mi>N</mml:mi><mml:mo linebreak="badbreak">=</mml:mo><mml:mn>1</mml:mn><mml:mo>.</mml:mo><mml:msup><mml:mn>96</mml:mn><mml:mn>2</mml:mn></mml:msup><mml:msub><mml:mi>P</mml:mi><mml:mi>exp</mml:mi></mml:msub><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mn>1</mml:mn><mml:mo linebreak="goodbreak">−</mml:mo><mml:msub><mml:mi>P</mml:mi><mml:mi>exp</mml:mi></mml:msub><mml:mo stretchy="false">)</mml:mo></mml:mrow><mml:mo linebreak="goodbreak">÷</mml:mo><mml:msup><mml:mi>d</mml:mi><mml:mn>2</mml:mn></mml:msup><mml:mo>,</mml:mo></mml:mrow></mml:mrow></mml:math>
+</disp-formula> where <italic toggle="yes">N</italic> is the required sample size; <italic toggle="yes">P</italic>
+<sub>exp</sub> is the expected prevalence; <italic toggle="yes">d</italic> is the desired absolute precision; and 1.962 is the multiplier for level of confidence 95%.</p><p>Therefore, substituting these values in the above formula:
+<disp-formula id="vms371356-disp-0002">
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-2" display="block"><mml:mrow><mml:mrow><mml:mi>N</mml:mi><mml:mo linebreak="badbreak">=</mml:mo><mml:mn>1</mml:mn><mml:mo>.</mml:mo><mml:msup><mml:mn>96</mml:mn><mml:mn>2</mml:mn></mml:msup><mml:mo linebreak="goodbreak">×</mml:mo><mml:mn>0.50</mml:mn><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mn>1</mml:mn><mml:mo linebreak="goodbreak">−</mml:mo><mml:mn>0.50</mml:mn><mml:mo stretchy="false">)</mml:mo></mml:mrow><mml:mo linebreak="goodbreak">÷</mml:mo><mml:msup><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mn>0.1</mml:mn><mml:mo stretchy="false">)</mml:mo></mml:mrow><mml:mn>2</mml:mn></mml:msup><mml:mo linebreak="goodbreak">=</mml:mo><mml:mn>96.4</mml:mn><mml:mo>.</mml:mo></mml:mrow></mml:mrow></mml:math>
+</disp-formula>
+</p><p>Data and binary variables were analysed using Genmod procedure (logistic regression), including age risk, weight risk, organs of genital system risk and distribution of no. of contaminating bacteria risk function with the link logit in the model. Differences at <italic toggle="yes">p</italic> &lt; 0.05 were considered statistically significant. The obtained information was statistically evaluated using SPSS version 16 software.</p></sec></sec><sec id="vms371356-sec-0120"><label>3</label><title>Results</title><sec id="vms371356-sec-0130"><label>3.1</label><title>Bacterial Culture Examination Results</title><p>This survey was conducted to examine bacterial contamination of the external reproductive organs of 116 stray cats, comprising 62 males (53.44%) and 54 females (46.55%). The results indicated that a high prevalence of infection was observed in both genders, with 90.74% (49 out of 54) of female cats and 91.93% (57 out of 62) of male cats testing positive for at least one bacterial sample. Notably, the contamination rate was higher in the vaginal area (79.62%) compared to the vaginal edges (75.92%) in females, whereas male cats exhibited greater contamination of the prepuce (82.25%) than the penis (74.74%) (Table <xref rid="vms371356-tbl-0010" ref-type="table">10</xref>).</p><table-wrap position="float" id="vms371356-tbl-0010" content-type="TABLE" orientation="portrait"><label>TABLE 10</label><caption><p>Distribution of bacterial contamination of the external reproductive system of female and male stray cats.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th align="left" rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1"/><th colspan="2" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Contaminated organs (%)</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Sex</th><th align="center" rowspan="1" colspan="1">Cats no.</th><th align="center" rowspan="1" colspan="1">Positive cases (%)</th><th align="center" rowspan="1" colspan="1">Vulva</th><th align="center" rowspan="1" colspan="1">Vagina</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">54</td><td align="center" rowspan="1" colspan="1">49 (90.74)</td><td align="center" rowspan="1" colspan="1">41 (75.92)</td><td align="center" rowspan="1" colspan="1">43 (79.62)</td></tr></tbody></table><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1">Penis</th><th align="center" rowspan="1" colspan="1">Prepuce</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Male</td><td align="center" rowspan="1" colspan="1">62</td><td align="center" rowspan="1" colspan="1">57 (91.93)</td><td align="center" rowspan="1" colspan="1">42 (67.74)</td><td align="center" rowspan="1" colspan="1">51 (82.25)</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms371356-sec-0140"><label>3.2</label><title>Age‐Related Contamination Findings</title><p>Analysis of bacterial cultures by age revealed that cats aged 1–2 years old had the highest infection rates, accounting for 50% (no. 58) of the total population. In contrast, younger than 1 year and older than 2 years represented 23.27% (no. 27) and 26.72% (no. 31), respectively. Statistically significant differences were noted, with cats aged 1–2 years showing a higher prevalence of contamination compared to those in other age groups (<italic toggle="yes">p</italic> &lt; 0.05) (Table <xref rid="vms371356-tbl-0011" ref-type="table">11</xref>).</p><table-wrap position="float" id="vms371356-tbl-0011" content-type="TABLE" orientation="portrait"><label>TABLE 11</label><caption><p>Distribution of bacterial contamination of the external part of the production system of female and male cats according to age.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th rowspan="2" align="left" colspan="1">Sex</th><th rowspan="2" align="center" colspan="1">Organ</th><th colspan="3" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Age (year)</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" rowspan="1" colspan="1">&gt;1 (%)</th><th align="center" rowspan="1" colspan="1">1–2 (%)</th><th align="center" rowspan="1" colspan="1">&gt;2 (%)</th></tr></thead><tbody><tr><td rowspan="2" align="left" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">Vulva</td><td align="center" rowspan="1" colspan="1">7 (6.60)<xref rid="vms371356-tbl11-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">23 (21.69)<xref rid="vms371356-tbl11-note-0001" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">11 (10.37)<xref rid="vms371356-tbl11-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr><tr><td align="center" rowspan="1" colspan="1">Vagina</td><td align="center" rowspan="1" colspan="1">8 (7.5)<xref rid="vms371356-tbl11-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">23 (21.69)<xref rid="vms371356-tbl11-note-0001" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">12 (11.32)<xref rid="vms371356-tbl11-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr><tr><td rowspan="2" align="left" colspan="1">Male</td><td align="center" rowspan="1" colspan="1">Penis</td><td align="center" rowspan="1" colspan="1">11 (10.37)<xref rid="vms371356-tbl11-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">21 (19.81)<xref rid="vms371356-tbl11-note-0001" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">10 (9.43)<xref rid="vms371356-tbl11-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr><tr><td align="center" rowspan="1" colspan="1">Prepuce</td><td align="center" rowspan="1" colspan="1">14 (13.20)<xref rid="vms371356-tbl11-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">25 (23.58)<xref rid="vms371356-tbl11-note-0001" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">12 (11.32)<xref rid="vms371356-tbl11-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr><tr><td colspan="2" align="left" rowspan="1">Total</td><td align="center" rowspan="1" colspan="1">40</td><td align="center" rowspan="1" colspan="1">92</td><td align="center" rowspan="1" colspan="1">45</td></tr></tbody></table><table-wrap-foot><fn id="vms371356-tbl11-note-0001"><p>
+<italic toggle="yes">Note</italic>: a and b: The differences are significant (<italic toggle="yes">p</italic> &lt; 0.05).</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms371356-sec-0150"><label>3.3</label><title>Weight‐Related Contamination Findings</title><p>The survey also assessed the weight distribution of infected stray cats, revealing that those weighing between 1 and 2 kg exhibited the highest contamination rates, constituting 44.82% (no. 52) of the sample. Male cats weighing less than 1 kg showed significantly lower contamination levels compared to those weighing between 1 and 2 kg (<italic toggle="yes">p</italic> &lt; 0.05). However, no significant differences were found in contamination rates among cats over 2 kg compared to lighter categories (<italic toggle="yes">p</italic> &gt; 0.05). Overall, cats under 1 and over 2 kg had lower infection rates than those within the 1–2 kg range (<italic toggle="yes">p</italic> &lt; 0.05) (Table <xref rid="vms371356-tbl-0012" ref-type="table">12</xref>).</p><table-wrap position="float" id="vms371356-tbl-0012" content-type="TABLE" orientation="portrait"><label>TABLE 12</label><caption><p>Distribution of bacterial contamination of the different external parts of the reproductive system of female and male stray cats in different weights.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th rowspan="2" align="left" colspan="1">Sex</th><th rowspan="2" align="center" colspan="1">Organs</th><th colspan="3" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Weight (kg)</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" rowspan="1" colspan="1">&gt;1 (%)</th><th align="center" rowspan="1" colspan="1">1–2 (%)</th><th align="center" rowspan="1" colspan="1">&gt;2 (%)</th></tr></thead><tbody><tr><td rowspan="2" align="left" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">Vulva</td><td align="center" rowspan="1" colspan="1">12 (11.32)</td><td align="center" rowspan="1" colspan="1">17 (16.03)<xref rid="vms371356-tbl12-note-0001" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">12 (11.32)<xref rid="vms371356-tbl12-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr><tr><td align="center" rowspan="1" colspan="1">Vagina</td><td align="center" rowspan="1" colspan="1">11 (10.37)<xref rid="vms371356-tbl12-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">17 (16.03)<xref rid="vms371356-tbl12-note-0001" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">15 (14.15)<xref rid="vms371356-tbl12-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr><tr><td rowspan="2" align="left" colspan="1">Male</td><td align="center" rowspan="1" colspan="1">Penis</td><td align="center" rowspan="1" colspan="1">12 (11.32)<xref rid="vms371356-tbl12-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">20 (18.86)<xref rid="vms371356-tbl12-note-0001" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">10 (9.43)<xref rid="vms371356-tbl12-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr><tr><td align="center" rowspan="1" colspan="1">Prepuce</td><td align="center" rowspan="1" colspan="1">16 (15.09)<xref rid="vms371356-tbl12-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">22 (20.75)<xref rid="vms371356-tbl12-note-0001" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">13 (12.26)<xref rid="vms371356-tbl12-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr><tr><td colspan="2" align="left" rowspan="1">Total</td><td align="center" rowspan="1" colspan="1">51</td><td align="center" rowspan="1" colspan="1">76</td><td align="center" rowspan="1" colspan="1">50</td></tr></tbody></table><table-wrap-foot><fn id="vms371356-tbl12-note-0001"><p>
+<italic toggle="yes">Note</italic>: a and b: The difference is significant (<italic toggle="yes">p</italic> &lt; 0.05).</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms371356-sec-0160"><label>3.4</label><title>Bacteria</title><p>The bacteria identified from the samples are shown in Table <xref rid="vms371356-tbl-0013" ref-type="table">13</xref>.</p><table-wrap position="float" id="vms371356-tbl-0013" content-type="TABLE" orientation="portrait"><label>TABLE 13</label><caption><p>Isolated bacteria of the external organs of reproduction system of stray cats.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Row</th><th align="center" rowspan="1" colspan="1">Type of bacteria</th><th align="center" rowspan="1" colspan="1">Row</th><th align="center" rowspan="1" colspan="1">Type of bacteria</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Escherichia coli</italic>
+</td><td align="center" rowspan="1" colspan="1">12</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus sciuri</italic>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Corynebacterium</italic>
+</td><td align="center" rowspan="1" colspan="1">13</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus aureus</italic>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Streptococcus viridans</italic>
+</td><td align="center" rowspan="1" colspan="1">14</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus</italic>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">4</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Proteus mirabilis</italic>
+</td><td align="center" rowspan="1" colspan="1">15</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Mucor</italic>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">5</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Pasteurella multocida</italic>
+</td><td align="center" rowspan="1" colspan="1">16</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus xylosus</italic>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">6</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Micrococcus luteus</italic>
+</td><td align="center" rowspan="1" colspan="1">17</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Bacillus licheniformis</italic>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">7</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus epidermidis</italic>
+</td><td align="center" rowspan="1" colspan="1">18</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Proteus vulgaris</italic>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">8</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus simulans</italic>
+</td><td align="center" rowspan="1" colspan="1">19</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Bacillus cereus</italic>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">9</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus saprophyticus</italic>
+</td><td align="center" rowspan="1" colspan="1">20</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus</italic>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">10</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Streptococcus</italic>
+</td><td align="center" rowspan="1" colspan="1">21</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Pseudomonas</italic>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">11</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Klebsiella</italic>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms371356-sec-0170"><label>3.5</label><title>Bacterial Diversity in Contamination</title><p>The types of bacteria identified in the external reproductive systems included various species, with <italic toggle="yes">E. coli</italic> being the most prevalent at 31.34% (no. 105). Conversely, <italic toggle="yes">Staphylococcus aureus</italic> was the least detected, with only three cases (0.89%). Certain bacteria, such as <italic toggle="yes">Pseudomonas</italic>, <italic toggle="yes">Bacillus cereus</italic>, <italic toggle="yes">Proteus vulgaris</italic> and <italic toggle="yes">Staphylococcus xylosus</italic>, were exclusively cultured from male cats, indicating a gender‐specific distribution of bacterial contamination (Table <xref rid="vms371356-tbl-0014" ref-type="table">14</xref>).</p><table-wrap position="float" id="vms371356-tbl-0014" content-type="TABLE" orientation="portrait"><label>TABLE 14</label><caption><p>Distribution of bacteria by organs of the reproductive system of female and male stray cats.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th align="left" rowspan="1" colspan="1"/><th colspan="6" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Sex</th><th align="center" rowspan="1" colspan="1"/></tr><tr><th align="left" rowspan="1" colspan="1"/><th colspan="3" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Female</th><th colspan="3" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Male</th><th align="center" rowspan="1" colspan="1"/></tr><tr><th align="left" rowspan="1" colspan="1"/><th colspan="3" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Organs</th><th colspan="3" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Organs</th><th align="center" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Bacteria</th><th align="center" rowspan="1" colspan="1">Vulva (%)</th><th align="center" rowspan="1" colspan="1">Vagina (%)</th><th align="center" rowspan="1" colspan="1">Vagina and vulva (%)</th><th align="center" rowspan="1" colspan="1">Penis (%)</th><th align="center" rowspan="1" colspan="1">Prepuce (%)</th><th align="center" rowspan="1" colspan="1">Penis and prepuce (%)</th><th align="center" rowspan="1" colspan="1">Total (%)</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Escherichia coli</italic>
+</td><td align="center" rowspan="1" colspan="1">14 (4.17)</td><td align="center" rowspan="1" colspan="1">18 (8.81)</td><td align="center" rowspan="1" colspan="1">14 (2.27)</td><td align="center" rowspan="1" colspan="1">20 (5.97)</td><td align="center" rowspan="1" colspan="1">18 (8.81)</td><td align="center" rowspan="1" colspan="1">21 (6.26)</td><td align="center" rowspan="1" colspan="1">105 (40.59)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Corynebacterium</italic>
+</td><td align="center" rowspan="1" colspan="1">3 (0.89)</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">5 (1.49)</td><td align="center" rowspan="1" colspan="1">5 (1.49)</td><td align="center" rowspan="1" colspan="1">3 (0.89)</td><td align="center" rowspan="1" colspan="1">9 (2.68)</td><td align="center" rowspan="1" colspan="1">27 (8.05)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Streptococcus viridans</italic>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">2 (0.9)</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">4 (1.19)</td><td align="center" rowspan="1" colspan="1">7 (2.08)</td><td align="center" rowspan="1" colspan="1">11 (3.28)</td><td align="center" rowspan="1" colspan="1">26 (7.76)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Proteus mirabilis</italic>
+</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">3 (0.89)</td><td align="center" rowspan="1" colspan="1">5 (1.49)</td><td align="center" rowspan="1" colspan="1">5 (1.49)</td><td align="center" rowspan="1" colspan="1">3 (0.89)</td><td align="center" rowspan="1" colspan="1">5 (1.49)</td><td align="center" rowspan="1" colspan="1">23 (6.86)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Pasteurella multocida</italic>
+</td><td align="center" rowspan="1" colspan="1">5 (1.49)</td><td align="center" rowspan="1" colspan="1">5 (1.49)</td><td align="center" rowspan="1" colspan="1">3 (0.89)</td><td align="center" rowspan="1" colspan="1">3 (0.89)</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">20 (5.97)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Micrococcus luteus</italic>
+</td><td align="center" rowspan="1" colspan="1">1 (0.29)</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">1 (0.29)</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">6 (1.79)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus epidermidis</italic>
+</td><td align="center" rowspan="1" colspan="1">3 (0.89)</td><td align="center" rowspan="1" colspan="1">3 (0.89)</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">3 (0.89)</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">15 (4.47)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus simulans</italic>
+</td><td align="center" rowspan="1" colspan="1">4 (1.19)</td><td align="center" rowspan="1" colspan="1">1 (0.29)</td><td align="center" rowspan="1" colspan="1">5 (1.49)</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">14 (4.17)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus saprophyticus</italic>
+</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">3 (0.89)</td><td align="center" rowspan="1" colspan="1">1 (0.29)</td><td align="center" rowspan="1" colspan="1">3 (0.89)</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">3 (0.89)</td><td align="center" rowspan="1" colspan="1">14 (4.17)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Streptococcus</italic>
+</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">3 (0.89)</td><td align="center" rowspan="1" colspan="1">1 (0.29)</td><td align="center" rowspan="1" colspan="1">5 (1.49)</td><td align="center" rowspan="1" colspan="1">6 (1.79)</td><td align="center" rowspan="1" colspan="1">19 (5.67)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Klebsiella</italic>
+</td><td align="center" rowspan="1" colspan="1">1 (0.29)</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">4 (1.19)</td><td align="center" rowspan="1" colspan="1">9 (2.68)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus sciuri</italic>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">1 (0.29)</td><td align="center" rowspan="1" colspan="1">1 (0.29)</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">6 (1.79)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus aureus</italic>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">1 (0.29)</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">3 (0.89)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus</italic>
+</td><td align="center" rowspan="1" colspan="1">1 (0.29)</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">3 (0.89)</td><td align="center" rowspan="1" colspan="1">1 (0.29)</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">1 (0.29)</td><td align="center" rowspan="1" colspan="1">8 (2.38)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Mucor</italic>
+</td><td align="center" rowspan="1" colspan="1">1 (0.29)</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">1 (0.29)</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus xylosus</italic>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">4 (1.19)</td><td align="center" rowspan="1" colspan="1">8 (2.38)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Bacillus licheniformis</italic>
+</td><td align="center" rowspan="1" colspan="1">1 (0.29)</td><td align="center" rowspan="1" colspan="1">3 (0.89)</td><td align="center" rowspan="1" colspan="1">4 (1.19)</td><td align="center" rowspan="1" colspan="1">1 (0.29)</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">1 (0.29)</td><td align="center" rowspan="1" colspan="1">10 (2.98)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Proteus vulgaris</italic>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">4 (1.19)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Bacillus cereus</italic>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">4 (1.19)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus</italic>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">1 (0.29)</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">3 (0.89)</td><td align="center" rowspan="1" colspan="1">8 (2.38)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Pseudomonas</italic>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">2 (0.59)</td><td align="center" rowspan="1" colspan="1">4 (1.19)</td></tr><tr><td align="left" rowspan="1" colspan="1">Total</td><td align="center" rowspan="1" colspan="1">40 (11.94)</td><td align="center" rowspan="1" colspan="1">45 (13.43)</td><td align="center" rowspan="1" colspan="1">52 (15.52)</td><td align="center" rowspan="1" colspan="1">57 (17.01)<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">57 (17.01)<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">84 (25.07)<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">335</td></tr></tbody></table><table-wrap-foot><fn id="vms371356-tbl14-note-0001"><p>
+<italic toggle="yes">Note</italic>: a and b: The differences are significant (<italic toggle="yes">p</italic> &lt; 0.05).</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>Contamination was differed significantly among the cultures in male cats. This rate was significantly higher in the simultaneous culturing of one or two parts of genital system (<italic toggle="yes">p</italic> &lt; 0.05) (Table <xref rid="vms371356-tbl-0014" ref-type="table">14</xref>).</p></sec><sec id="vms371356-sec-0180"><label>3.6</label><title>Distribution of Contaminating Number of Bacteria</title><p>The current survey investigated the prevalence of bacterial contamination in the external reproductive systems of both female and male stray cats (Figures <xref rid="vms371356-supinfo-0001" ref-type="">S6</xref> and <xref rid="vms371356-supinfo-0001" ref-type="">S7</xref>, respectively). The findings revealed that 24.52% of the cats (26/106) were infected with more than three bacterial species. Cats exhibiting infections with three bacterial agents were less common compared to other infection groups, showing a statistically significant difference (<italic toggle="yes">p</italic> &lt; 0.05).</p><p>In female cats, no significant differences were noted between those infected with one or more than three bacterial agents (<italic toggle="yes">p</italic> &gt; 0.05). However, a significant difference was observed between female cats with two versus three infections (<italic toggle="yes">p</italic> &lt; 0.05). These results indicate variations in bacterial load based on gender and the number of bacterial agents present (Table <xref rid="vms371356-tbl-0015" ref-type="table">15</xref>).</p><table-wrap position="float" id="vms371356-tbl-0015" content-type="TABLE" orientation="portrait"><label>TABLE 15</label><caption><p>Frequency distribution of the number of bacterial agents infecting the external part of the reproductive system of cats without owners.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th rowspan="2" align="left" colspan="1">Sex</th><th colspan="4" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Number of contaminating bacteria</th><th align="center" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><th align="center" rowspan="1" colspan="1">1 (%)</th><th align="center" rowspan="1" colspan="1">2 (%)</th><th align="center" rowspan="1" colspan="1">3 (%)</th><th align="center" rowspan="1" colspan="1">&gt;3 (%)</th><th align="center" rowspan="1" colspan="1">Total (%)</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">14 (13.20)<xref rid="vms371356-tbl15-note-0001" ref-type="table-fn">
+<sup>ab</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">18 (16.98)<xref rid="vms371356-tbl15-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">7 (6.60)<xref rid="vms371356-tbl15-note-0001" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">10 (9.43)<xref rid="vms371356-tbl15-note-0001" ref-type="table-fn">
+<sup>ab</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">49 (46.22)</td></tr><tr><td align="left" rowspan="1" colspan="1">Male</td><td align="center" rowspan="1" colspan="1">21 (19.81)<xref rid="vms371356-tbl15-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">17 (16.03)<xref rid="vms371356-tbl15-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">3 (2.83)<xref rid="vms371356-tbl15-note-0001" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">16 (15.09)<xref rid="vms371356-tbl15-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">57 (53.77)</td></tr><tr><td align="left" rowspan="1" colspan="1">Total</td><td align="center" rowspan="1" colspan="1">35 (33.01)<xref rid="vms371356-tbl15-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">35 (33.01)<xref rid="vms371356-tbl15-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">10 (9.43)<xref rid="vms371356-tbl15-note-0001" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">26 (24.52)<xref rid="vms371356-tbl15-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">106</td></tr></tbody></table><table-wrap-foot><fn id="vms371356-tbl15-note-0001"><p>
+<italic toggle="yes">Note</italic>: a and b: The differences are significant (<italic toggle="yes">p</italic> &lt; 0.05).</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec></sec><sec id="vms371356-sec-0190"><label>4</label><title>Discussion</title><p>This survey investigated the bacterial flora of the external genitalia in female and male stray cats, emphasizing its importance for fertility and reproductive health. Very few studies have been conducted on the contamination of the reproductive system of male and female stray cats. Therefore, this preliminary study was conducted solely to identify the bacterial contamination status of the external organs of reproductive system of male and female cats. The normal functioning of the reproductive system and the quality of hormones are crucial for reproductive ability, and bacteria can impact significantly on reproductive failure in cats and dogs (Fontbonne et al. <xref rid="vms371356-bib-0018" ref-type="bibr">2020</xref>). Most bacterial infections in the reproductive tract are of endogenous origin, with many bacteria being part of the normal microflora (Appiah et al. <xref rid="vms371356-bib-0004" ref-type="bibr">2020</xref>). Exogenous pathogens are rare, indicating that reproductive diseases often arise from opportunistic bacteria under certain predisposing conditions (Samsing and Barnes <xref rid="vms371356-bib-0060" ref-type="bibr">2024</xref>). The external genitalia serve as critical entry and exit points for the reproductive system. In healthy cats and dogs, bacteria are typically absent from the upper urinary tract and prostate (Sykes and Westropp <xref rid="vms371356-bib-0067" ref-type="bibr">2013</xref>). However, because cats share their urinary and reproductive tracts, ascending infections can complicate issues, highlighting the importance of external genital hygiene. The microbial flora of the external reproductive system can influence the transmission of pathogens to other parts of urinary system, such as bladder, ureters and kidneys (Appiah et al. <xref rid="vms371356-bib-0004" ref-type="bibr">2020</xref>; Al‐Nasiry et al. <xref rid="vms371356-bib-0003" ref-type="bibr">2020</xref>). Research on contamination in various animal species is less extensive than in humans. Microorganisms inhabit natural environments and are found in the digestive and genitourinary tracts of domestic animals. In cases of reproductive dysfunction, bacterial populations complicate infection diagnosis (Pradyutha and Kumari <xref rid="vms371356-bib-0055" ref-type="bibr">2024</xref>). Understanding the urogenital microbiome is vital for treating diseases in dogs and cats, given their close relationship with human health. Monitoring animal health is essential for preventing disease spread and understanding ecosystem changes (Knight <xref rid="vms371356-bib-0037" ref-type="bibr">2024</xref>). In recent years, there has been an increasing interest in pet ownership, highlighting the importance of stray cat health due to potential contamination risks (Szwabe and Błaszkowska <xref rid="vms371356-bib-0068" ref-type="bibr">2017</xref>). This survey aimed to address this concern, as every species plays a role in the ecosystem and requires efforts for its health and well‐being.</p><p>The survey examined 54 female stray cats, finding that 49 (90.74%) were infected with at least one bacterial sample (Tables <xref rid="vms371356-tbl-0010" ref-type="table">10</xref> and <xref rid="vms371356-tbl-0015" ref-type="table">15</xref>). In male stray cats, the prevalence was 91.93% (57 out of 62). No previous research has focused on the prevalence of external genital tract infections in cats, but stray animals often exhibit high bacterial infection rates due to contaminated environments (Abdulkarim et al. <xref rid="vms371356-bib-0001" ref-type="bibr">2021</xref>). Cats frequently come into contact with contaminated soil and water, leading to various infections. Soil can harbour pathogenic microbes, including protozoa, fungi, and bacteria, with over 400 genera identified. Contaminated water is another infection source for stray cats, as noted in a study by Zaidi et al. (<xref rid="vms371356-bib-0077" ref-type="bibr">2018</xref>), which linked contaminated urine or water to infections, like leptospirosis. Additionally, sexual transmission of bacteria is common among unmonitored stray cats, contributing to high infection rates (Hwang et al. <xref rid="vms371356-bib-0034" ref-type="bibr">2018</xref>). The current study found higher infection prevalence in males compared to females. However, a study by Martinez‐Ruzafa et al. (<xref rid="vms371356-bib-0045" ref-type="bibr">2012</xref>) indicated that urinary tract infections were more prevalent in female cats, suggesting that various factors, such as age, sex, breed, housing conditions and nutrition, may influence infection rates differently. In this survey, the infection rate was higher in the vagina of female cats (79.62%) compared to the vulva (75.92%), whereas in male cats, infections of the sheath were significantly more common than those of the penis (Table <xref rid="vms371356-tbl-0010" ref-type="table">10</xref>). This is attributed to the protective covering of the prepuce, making it less exposed to infections (Stratton and Alexander <xref rid="vms371356-bib-0066" ref-type="bibr">1993</xref>). Additionally, many female genital tract infections can be transmitted through sexual intercourse, suggesting that seasonal mating should be considered in future research (Van Gerwen et al. <xref rid="vms371356-bib-0074" ref-type="bibr">2022</xref>).</p><p>The majority of infected cats were aged 1–2 years old (50%), whereas those &lt;1‐year‐old and &gt;2‐year‐old represented 23.27% and 26.72%, respectively (Table <xref rid="vms371356-tbl-0011" ref-type="table">11</xref>). The study indicated that infection rates were significantly lower in cats younger than 1 year and older than 2 years compared to those aged 1–2 years (<italic toggle="yes">p</italic> &lt; 0.05). Cats aged 1–2 years old had the highest number of external reproductive system infections (no. 92), whereas younger and older cats had 40 and 45 cases, respectively. Age‐related changes effect on immune and endocrine systems, leading to differences in genital tract infection incidence. Both females and males show a decline in antibody response with age (Giefing‐Kroll et al. <xref rid="vms371356-bib-0029" ref-type="bibr">2015</xref>). A study by Kline et al. (<xref rid="vms371356-bib-0036" ref-type="bibr">2014</xref>) noted that younger animals had significantly higher bacterial levels than older ones, indicating a greater susceptibility to urinary tract infections in older mice. Additionally, childbirth can alter the urinary tract's response to pathogens, increasing susceptibility to infections (Bothamley and Boyle <xref rid="vms371356-bib-0010" ref-type="bibr">2015</xref>). In males, reproductive tract infections are often linked to bacterial or viral causes, as well as non‐infectious processes. Conditions, like prostatitis, epididymitis, and orchitis, can lead to infertility, and inflammatory processes are more common in older males, although their incidence varies widely among them (Frungieri et al. <xref rid="vms371356-bib-0021" ref-type="bibr">2018</xref>). In the study by Hollinshead and Krekeler (<xref rid="vms371356-bib-0031" ref-type="bibr">2016</xref>), it was found that the incidence of reproductive diseases, like cystic endometrial hyperplasia (CEH) and pyometra, increases with age, particularly in female cats over 5–7 years old. The average age of puberty in cats is 6 months to 1 year old, with a higher likelihood of genital infections following the first mating. Subsequent mating may reduce infection rates due to immune system adaptations (Reichler <xref rid="vms371356-bib-0057" ref-type="bibr">2009</xref>; Abrams and Miller <xref rid="vms371356-bib-0002" ref-type="bibr">2011</xref>).</p><p>The current survey revealed that cats weighing 1–2 kg made up the largest group (44.82%) (Table <xref rid="vms371356-tbl-0012" ref-type="table">12</xref>). Male cats &lt;1 kg had a lower infection rate compared to those weighing 1–2 kg (<italic toggle="yes">p</italic> &lt; 0.05). However, there was no significant difference in infection rates among cats &gt;2 kg compared to those &lt;1 kg and between 1 and 2 kg (<italic toggle="yes">p</italic> &lt; 0.05). No differences were found in contamination among different organ systems based on weight (<italic toggle="yes">p</italic> &lt; 0.05), though male cats showed significant differences (<italic toggle="yes">p</italic> &lt; 0.05) (Table <xref rid="vms371356-tbl-0012" ref-type="table">12</xref>). Generally, cats under 1 kg and over 2 kg had less contamination than those weighing 1–2 kg (<italic toggle="yes">p</italic> &lt; 0.05). Kouamo and Asongafec (<xref rid="vms371356-bib-0039" ref-type="bibr">2020</xref>) identified age and live weight as major risk factors for genital tract abnormalities in ewes. Levy et al. (<xref rid="vms371356-bib-0040" ref-type="bibr">2011</xref>) noted that sterilization in cats increases fat mass and decreases immune efficiency. Naidenko et al. (<xref rid="vms371356-bib-0049" ref-type="bibr">2020</xref>) highlighted that weight fluctuations affect blood composition and immune levels. Sexual maturity in animals is weight‐dependent, with lower weights delaying maturity, which can increase the likelihood of infections during ovulation seasons. Additionally, increased weight leads to more skin folds, which can harbour moisture and bacteria (Burge et al. <xref rid="vms371356-bib-0011" ref-type="bibr">1994</xref>). Interestingly, overweight cats exhibit decreased roaming activity, potentially reducing infection prevalence (Arena et al. <xref rid="vms371356-bib-0005" ref-type="bibr">2021</xref>).</p><p>This survey identified 21 types of bacteria infecting the external reproductive system of female and male cats (Table <xref rid="vms371356-tbl-0013" ref-type="table">13</xref>), with <italic toggle="yes">E. coli</italic> being the most prevalent (40.59%), followed by <italic toggle="yes">Corynebacterium</italic> (8.05%) and <italic toggle="yes">Streptococcus viridans</italic> (7.76%) (Table <xref rid="vms371356-tbl-0014" ref-type="table">14</xref>). Most research supports <italic toggle="yes">E. coli</italic> as the primary bacterium found in the genital tract of cats. However, Maksimovic et al. (<xref rid="vms371356-bib-0043" ref-type="bibr">2023</xref>) noted variations on the basis of maintenance, feeding, age and climate, highlighting <italic toggle="yes">Streptococcus</italic> and <italic toggle="yes">Staphylococcus</italic> species in stray and domestic cats, respectively. <italic toggle="yes">E. coli</italic>’s ability to adhere to epithelial cells makes it a common pathogen in genital infections. <italic toggle="yes">Corynebacterium</italic> was the second most common bacterial agent found (Ruiz‐Pino et al. <xref rid="vms371356-bib-0058" ref-type="bibr">2019</xref>). This Gram‐positive bacterium, specifically <italic toggle="yes">Corynebacterium urolyticum</italic>, is known to cause bladder infections by producing urease, leading to struvite and calcium phosphate deposits in the bladder and urinary tract (Soriano and Tauch <xref rid="vms371356-bib-0063" ref-type="bibr">2008</xref>). Studies indicate that urinary tract disorders are prevalent in animals with existing <italic toggle="yes">Corynebacterium</italic> infections, suggesting that appropriate antimicrobial treatment combined with surgical debridement may be necessary (Maurey et al. <xref rid="vms371356-bib-0047" ref-type="bibr">2019</xref>; Sakhi et al. <xref rid="vms371356-bib-0059" ref-type="bibr">2021</xref>). Other studies have documented the role of <italic toggle="yes">Streptococcus</italic> species in urinary tract infections, accounting for 2%–19% of cases (Dorsch et al. <xref rid="vms371356-bib-0014" ref-type="bibr">2019</xref>). Lund et al. (<xref rid="vms371356-bib-0041" ref-type="bibr">2015</xref>) found that <italic toggle="yes">E. coli</italic> and various species of <italic toggle="yes">Staphylococcus</italic>, <italic toggle="yes">Enterococcus</italic> and <italic toggle="yes">Streptococcus</italic> were the most commonly isolated bacteria in sick cats’ genitourinary tracts. Additionally, Dokuzeylul et al. (<xref rid="vms371356-bib-0013" ref-type="bibr">2015</xref>) reported <italic toggle="yes">E. coli</italic>, <italic toggle="yes">Proteus</italic> species, <italic toggle="yes">Staphylococcus</italic> species, and <italic toggle="yes">Streptococcus</italic> species as the primary bacteria associated with urinary tract infections in both cats and dogs.</p><p>In addition to host‐related factors (age, breed, weight and nutrition), various bacterial virulence factors influence the ability of bacteria, particularly <italic toggle="yes">E. coli</italic>, to invade tissues and cause disease (Luthje and Brauner <xref rid="vms371356-bib-0042" ref-type="bibr">2014</xref>.). Opportunistic bacteria, often of genitourinary and environmental origin, are prevalent in female cats with pyometra (Westropp and Sykes <xref rid="vms371356-bib-0075" ref-type="bibr">2021</xref>.). A study by Termelioğlu et al. (<xref rid="vms371356-bib-0069" ref-type="bibr">2022</xref>) found that infection rates peak during pregnancy, with different sexual phases affecting vaginal flora, hormones and immunity, potentially leading to infections.</p><p>
+<italic toggle="yes">E. coli</italic>, a Gram‐negative bacterium from the Enterobacteriaceae family, is part of the intestinal microflora of mammals and commonly infects the reproductive systems of female and male cats (Moxley <xref rid="vms371356-bib-0048" ref-type="bibr">2022</xref>). These infections are often caused by extra intestinal pathogenic <italic toggle="yes">E. coli</italic> (ExPEC) strains, which possess virulence genes that enhance their ability to resist host defences and adhere to organs (Sora et al. <xref rid="vms371356-bib-0062" ref-type="bibr">2021</xref>). <italic toggle="yes">E. coli</italic> is a major cause of vaginitis, metritis, mastitis and pyometra in cats, with 70% of pyometra cases isolating <italic toggle="yes">E. coli</italic> (Sroithongkham et al. <xref rid="vms371356-bib-0064" ref-type="bibr">2024</xref>). The highest attachment rates occur early in the luteal phase, making cats vulnerable to pyometra. Co‐infections of the urinary tract with <italic toggle="yes">E. coli</italic> are common, but it remains unclear whether gastrointestinal colonization predisposes cats to pyometra or results from it (Nascimento et al. <xref rid="vms371356-bib-0050" ref-type="bibr">2024</xref>; Prescott et al. <xref rid="vms371356-bib-0056" ref-type="bibr">2021</xref>). Most cases of epididymitis, orchitis and prostatitis in domestic animals are bacterial, with <italic toggle="yes">E. coli</italic> being predominant (Foster <xref rid="vms371356-bib-0019" ref-type="bibr">2016</xref>). A study by Stokholm et al. (<xref rid="vms371356-bib-0065" ref-type="bibr">2012</xref>) indicated that living with cats or dogs increases vaginal <italic toggle="yes">E. coli</italic> colonization in pregnant women, highlighting potential transmission risks of pathogenic bacteria from pets.</p><p>
+<italic toggle="yes">Streptococcus</italic> species are small, non‐motile, facultative anaerobic Gram‐positive cocci that typically appear in chains and are part of the feline microflora found on skin and mucous membranes. These bacteria are common opportunistic pathogens in both animals and humans (Toit et al. <xref rid="vms371356-bib-0072" ref-type="bibr">2014</xref>). Most pathogenic <italic toggle="yes">streptococci</italic> are beta‐haemolytic, which have been linked to various genitourinary diseases, including infertility (Efstratiou et al. <xref rid="vms371356-bib-0015" ref-type="bibr">2006</xref>). Although, as beta‐haemolytic streptococci are frequently isolated from healthy animals’ genitourinary tracts, earlier associations with infertility should be viewed cautiously (Elder et al. <xref rid="vms371356-bib-0016" ref-type="bibr">2004</xref>). Currently, there is limited evidence connecting beta‐haemolytic streptococci to infertility in female cats (Wiebe and Howard <xref rid="vms371356-bib-0076" ref-type="bibr">2009</xref>). Younger cats tend to have higher bacterial loads in the vagina during pregnancy, whereas older cats can clear the infection by mid‐pregnancy, suggesting that the potential for disease in cats older than 2 years may affect newborn kittens (Holst <xref rid="vms371356-bib-0032" ref-type="bibr">2022</xref>).</p></sec><sec id="vms371356-sec-0200"><label>5</label><title>Conclusions</title><p>Primary exogenous bacterial pathogens in female and male cats may be a common cause of reproductive infection in cats. This study revealed that female and male cats of different ages and weights are capable of being infected with bacterial agents that may have environmental origins. Most bacterial infections of the genital tract are caused by endogenous microflora in the presence of predisposing factors, and establishing a definitive diagnosis can be challenging. Bacterial reproductive infection in cats appears to be underdiagnosed, and other bacterial diagnostic methods, such as anaerobic bacterial evaluation, should have been used for better confirmation diagnosis. These infections can pose a public health risk factor for human. This study was performed on the basis of the bacterial cultures and biochemical tests. However, using molecular methods, such as PCR, 16SrRNA and MALDI‐TOF, for further studies in the field of genital system of cat as a companion animal and also in human aspects as a zoonotic disease should be followed.</p></sec><sec id="vms371356-sec-0210"><title>Author Contributions</title><p>
+<bold>Massoud Talebkhan Garoussi</bold>: writing – review, editing, methodology, sampling, supervision, conceptualization, project administration, funding acquisition. <bold>Narges Sheibani</bold>: writing – original draft, conceptualization, methodology, sampling, laboratory works. <bold>Taghei Salehi Zahraei</bold>: laboratory supervision, visualization. <bold>Abdol Ali Malmasi</bold>: visualization.</p></sec><sec id="vms371356-sec-0230"><title>Funding</title><p>This work was supported by the Research Council of Faculty of Veterinary Medicine, University of Tehran, Tehran, Iran.</p></sec><sec id="vms371356-sec-0240"><title>Ethics Statement</title><p>The present study was approved by Animal Ethics Committee at University of Tehran in terms of animal welfare and ethics (IR.UT.VETMED.REC.1404.017). Faculty of Veterinary Medicine, Veterinary Ethical Review Committee (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://ethics.research.ac.ir/IR.UT.VETMED.REC.1404.017" ext-link-type="uri">https://ethics.research.ac.ir/IR.UT.VETMED.REC.1404.017</ext-link>) in accordance with institutional and national or international guidelines.</p></sec><sec sec-type="COI-statement" id="vms371356-sec-0250"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="vms371356-supinfo-0001" position="float" content-type="local-data" orientation="portrait"/><supplementary-material id="vms371356-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting File 1</bold>: vms371356‐sup‐0001‐SuppMat.docx</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VMS3-12-e71356-s001.docx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="vms371356-supitem-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting File 2</bold>: vms371356‐sup‐0002‐SuppMat.docx</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VMS3-12-e71356-s002.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="vms371356-sec-0220"><title>Acknowledgements</title><p>We would like to thank the vice‐chancellor for Research and Technology, Faculty of Veterinary Medicine, University of Tehran, Tehran, Iran.</p></ack><sec sec-type="data-availability" id="vms371356-sec-0270"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list id="vms371356-bibl-0001"><title>References</title><ref id="vms371356-bib-0001"><mixed-citation publication-type="journal" id="vms371356-cite-0001">
+<string-name name-style="western">
+<surname>Abdulkarim</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Khan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Aklilu</surname>
+</string-name>. <year>2021</year>. “<article-title>Stray Animal Population Control: Methods, Public Health Concern, Ethics, and Animal Welfare Issues</article-title>.” <source>World's Veterinary Journal</source>
+<volume>11</volume>, no. <issue>3</issue>: <fpage>319</fpage>–<lpage>326</lpage>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org.org/10.54203/scil.2021.wvj44" ext-link-type="uri">https://doi.org.org/10.54203/scil.2021.wvj44</ext-link>.</mixed-citation></ref><ref id="vms371356-bib-0002"><mixed-citation publication-type="journal" id="vms371356-cite-0002">
+<string-name name-style="western">
+<surname>Abrams</surname>, <given-names>E. T.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>E. M.</given-names>
+<surname>Miller</surname>
+</string-name>. <year>2011</year>. “<article-title>The Roles of the Immune System in Women's Reproduction: Evolutionary Constraints and Life History Trade‐Offs</article-title>.” <source>American Journal of Physical Anthropology</source>
+<volume>146</volume>, no. <issue>S53</issue>: <fpage>134</fpage>–<lpage>154</lpage>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org.org/10.1002/ajpa.21621" ext-link-type="uri">https://doi.org.org/10.1002/ajpa.21621</ext-link>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ajpa.21621</pub-id><pub-id pub-id-type="pmid">22101690</pub-id></mixed-citation></ref><ref id="vms371356-bib-0003"><mixed-citation publication-type="journal" id="vms371356-cite-0003">
+<string-name name-style="western">
+<surname>Al‐Nasiry</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Ambrosino</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Schlaepfer</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>The Interplay Between Reproductive Tract Microbiota and Immunological System in Human Reproduction</article-title>.” <source>Frontiers in Immunology</source>
+<volume>11</volume>: <elocation-id>378</elocation-id>. <pub-id pub-id-type="doi">10.3389/fimmu.2020.00378</pub-id>.<pub-id pub-id-type="pmcid">PMC7087453</pub-id><pub-id pub-id-type="pmid">32231664</pub-id></mixed-citation></ref><ref id="vms371356-bib-0004"><mixed-citation publication-type="journal" id="vms371356-cite-0004">
+<string-name name-style="western">
+<surname>Appiah</surname>, <given-names>M. O.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Lu</surname>
+</string-name>. <year>2020</year>. “<article-title>Microflora in the Reproductive Tract of Cattle: A Review</article-title>.” <source>Agriculture</source>
+<volume>10</volume>, no. <issue>6</issue>: <elocation-id>232</elocation-id>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org.org/10.3390/agriculture10060232" ext-link-type="uri">https://doi.org.org/10.3390/agriculture10060232</ext-link>.</mixed-citation></ref><ref id="vms371356-bib-0005"><mixed-citation publication-type="journal" id="vms371356-cite-0005">
+<string-name name-style="western">
+<surname>Arena</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Menchetti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Diverio</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Guardini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Gazzano</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Mariti</surname>
+</string-name>. <year>2021</year>. “<article-title>Overweight in Domestic Cats Living in Urban Areas of Italy: Risk Factors for an Emerging Welfare Issue</article-title>.” <source>Animals</source>
+<volume>11</volume>, no. <issue>8</issue>: <elocation-id>2246</elocation-id>. <pub-id pub-id-type="doi">10.3390/ani11082246</pub-id>.<pub-id pub-id-type="pmcid">PMC8388420</pub-id><pub-id pub-id-type="pmid">34438704</pub-id></mixed-citation></ref><ref id="vms371356-bib-0006"><mixed-citation publication-type="journal" id="vms371356-cite-0006">
+<string-name name-style="western">
+<surname>Asante</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Noreddin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. E.</given-names>
+<surname>El Zowalaty</surname>
+</string-name>. <year>2019</year>. “<article-title>Systematic Review of Important Bacterial Zoonoses in Africa in the Last Decade in Light of the ‘One Health’ Concept</article-title>.” <source>Pathogens</source>
+<volume>8</volume>, no. <issue>2</issue>: <elocation-id>50</elocation-id>. <pub-id pub-id-type="doi">10.3390/pathogens8020050</pub-id>.<pub-id pub-id-type="pmcid">PMC6631375</pub-id><pub-id pub-id-type="pmid">30995815</pub-id></mixed-citation></ref><ref id="vms371356-bib-0007"><mixed-citation publication-type="journal" id="vms371356-cite-0007">
+<string-name name-style="western">
+<surname>Babakhanzadeh</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Nazari</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ghasemifar</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Khodadadian</surname>
+</string-name>. <year>2020</year>. “<article-title>Some of the Factors Involved in Male Infertility: A Prospective Review</article-title>.” <source>International Journal of General Medicine</source>
+<volume>13</volume>: <fpage>29</fpage>–<lpage>41</lpage>. <pub-id pub-id-type="doi">10.2147/IJGM.S241099</pub-id>.<pub-id pub-id-type="pmcid">PMC7008178</pub-id><pub-id pub-id-type="pmid">32104049</pub-id></mixed-citation></ref><ref id="vms371356-bib-0008"><mixed-citation publication-type="journal" id="vms371356-cite-0008">
+<string-name name-style="western">
+<surname>Baecher‐Lind</surname>, <given-names>L. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>W. C.</given-names>
+<surname>Miller</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Wilcox</surname>
+</string-name>. <year>2010</year>. “<article-title>Infectious Disease and Reproductive Health: A Review</article-title>.” <source>Obstetrical &amp; Gynecological Survey</source>
+<volume>65</volume>, no. <issue>1</issue>: <fpage>53</fpage>–<lpage>65</lpage>. <pub-id pub-id-type="doi">10.1097/OGX.0b013e3181c9e7a1</pub-id>.<pub-id pub-id-type="pmid">20040130</pub-id></mixed-citation></ref><ref id="vms371356-bib-0009"><mixed-citation publication-type="journal" id="vms371356-cite-0009">
+<string-name name-style="western">
+<surname>Banchi</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Spanoghe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Maes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Morrell</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Van Soom</surname>
+</string-name>. <year>2024</year>. “<article-title>The Reproductive Microbiome in Dogs: Friend or Foe?</article-title>” <source>Veterinary Journal</source>
+<volume>304</volume>: <elocation-id>106100</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.tvjl.2024.106100</pub-id>.<pub-id pub-id-type="pmid">38484870</pub-id></mixed-citation></ref><ref id="vms371356-bib-0010"><mixed-citation publication-type="book" id="vms371356-cite-0010">
+<string-name name-style="western">
+<surname>Bothamley</surname>, <given-names>J.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Boyle</surname>
+</string-name>. <year>2015</year>. <source>Infections Affecting Pregnancy and Childbirth</source>. <publisher-name>Radcliffe Publishing</publisher-name>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org.org/10.1201/b20750" ext-link-type="uri">https://doi.org.org/10.1201/b20750</ext-link>.</mixed-citation></ref><ref id="vms371356-bib-0011"><mixed-citation publication-type="book" id="vms371356-cite-0011">
+<string-name name-style="western">
+<surname>Burge</surname>, <given-names>H. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H. J.</given-names>
+<surname>Su</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Spengler</surname>
+</string-name>. <year>1994</year>. “<part-title>Moisture, Organisms, and Health Effects</part-title>.” In <source>Moisture Control in Buildings, ASTM Manual Series</source>, MNL 18, Chapter 6. <publisher-name>ASTM</publisher-name>. pp. <fpage>84</fpage>–<lpage>90</lpage>.</mixed-citation></ref><ref id="vms371356-bib-0012"><mixed-citation publication-type="book" id="vms371356-cite-0012">
+<string-name name-style="western">
+<surname>Dixit</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Meshram</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. K.</given-names>
+<surname>Jha</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Khare</surname>
+</string-name>. <year>2024</year>. “<part-title>Parasitic Fauna Associated With Reproductive Disorders</part-title>.” In <source>Principles and Practices of Canine and Feline Clinical Parasitic Diseases</source>. <publisher-name>Wiley‐Blackwell</publisher-name>.</mixed-citation></ref><ref id="vms371356-bib-0013"><mixed-citation publication-type="journal" id="vms371356-cite-0013">
+<string-name name-style="western">
+<surname>Dokuzeylul</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B. B.</given-names>
+<surname>Kahraman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bayrakal</surname>
+</string-name>, et al. <year>2015</year>. “<article-title>Bacterial Species Isolated From Cats With Lower Urinary Tract Infection and Their Susceptibilities to Cefovecin</article-title>.” <source>Irish Veterinary Journal</source>
+<volume>68</volume>: <fpage>1</fpage>–<lpage>5</lpage>. <pub-id pub-id-type="doi">10.1186/s13620-015-0030-9</pub-id>.<pub-id pub-id-type="pmcid">PMC4350456</pub-id><pub-id pub-id-type="pmid">25745557</pub-id></mixed-citation></ref><ref id="vms371356-bib-0014"><mixed-citation publication-type="journal" id="vms371356-cite-0014">
+<string-name name-style="western">
+<surname>Dorsch</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Teichmann‐Knorrn</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Sjetne Lund</surname>
+</string-name>. <year>2019</year>. “<article-title>Urinary Tract Infection and Subclinical Bacteriuria in Cats: A Clinical Update</article-title>.” <source>JFMS</source>
+<volume>21</volume>, no. <issue>11</issue>: <fpage>1023</fpage>–<lpage>1038</lpage>. <pub-id pub-id-type="doi">10.1177/1098612X19880435</pub-id>.<pub-id pub-id-type="pmcid">PMC6826873</pub-id><pub-id pub-id-type="pmid">31601143</pub-id></mixed-citation></ref><ref id="vms371356-bib-0015"><mixed-citation publication-type="book" id="vms371356-cite-0015">
+<string-name name-style="western">
+<surname>Efstratiou</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sriskandan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Lamagni</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Whatmore</surname>
+</string-name>. <year>2006</year>. “<part-title>Beta‐Haemolytic Streptococci</part-title>.” In <source>Principles and Practice of Clinical Bacteriology</source>. <publisher-name>John Wiley &amp; Sons, Ltd</publisher-name>. <pub-id pub-id-type="doi">10.1002/9780470017968</pub-id>.</mixed-citation></ref><ref id="vms371356-bib-0016"><mixed-citation publication-type="book" id="vms371356-cite-0016">
+<string-name name-style="western">
+<surname>Elder</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Baker</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Ribes</surname>
+</string-name>. <year>2004</year>. <source>Infections, Infertility, and Assisted Reproduction</source>. <publisher-name>Cambridge University Press</publisher-name>.</mixed-citation></ref><ref id="vms371356-bib-0017"><mixed-citation publication-type="journal" id="vms371356-cite-0017">
+<string-name name-style="western">
+<surname>Feng</surname>, <given-names>T.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liu</surname>
+</string-name>. <year>2022</year>. “<article-title>Microorganisms in the Reproductive System and Probiotic's Regulatory Effects on Reproductive Health</article-title>.” <source>Computational and Structural Biotechnology Journal</source>
+<volume>20</volume>: <fpage>1541</fpage>–<lpage>1553</lpage>. <pub-id pub-id-type="doi">10.1016/j.csbj.2022.03.017</pub-id>.<pub-id pub-id-type="pmcid">PMC9010680</pub-id><pub-id pub-id-type="pmid">35465162</pub-id></mixed-citation></ref><ref id="vms371356-bib-0018"><mixed-citation publication-type="journal" id="vms371356-cite-0018">
+<string-name name-style="western">
+<surname>Fontbonne</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Prochowska</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Niewiadomska</surname>
+</string-name>. <year>2020</year>. “<article-title>Infertility in Purebred Cats—A Review of the Potential Causes</article-title>.” <source>Theriogenology</source>
+<volume>158</volume>: <fpage>339</fpage>–<lpage>345</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2020.09.032</pub-id>.<pub-id pub-id-type="pmcid">PMC7521919</pub-id><pub-id pub-id-type="pmid">33038819</pub-id></mixed-citation></ref><ref id="vms371356-bib-0019"><mixed-citation publication-type="book" id="vms371356-cite-0019">
+<string-name name-style="western">
+<surname>Foster</surname>, <given-names>R. A.</given-names>
+</string-name>
+<year>2016</year>. “<part-title>Male Genital System</part-title>.” In <source>Jubb, Kennedy &amp; Palmer's Pathology of Domestic Animals</source>. <publisher-name>Elsevier</publisher-name>. <pub-id pub-id-type="doi">10.1016/B978-0-7020-5319-1.00016-5</pub-id>.</mixed-citation></ref><ref id="vms371356-bib-0020"><mixed-citation publication-type="journal" id="vms371356-cite-0020">
+<string-name name-style="western">
+<surname>Fraczek</surname>, <given-names>M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kurpisz</surname>
+</string-name>. <year>2015</year>. “<article-title>Mechanisms of the Harmful Effects of Bacterial Semen Infection on Ejaculated Human Spermatozoa: Potential Inflammatory Markers in Semen</article-title>.” <source>Folia Histochemica et Cytobiologica</source>
+<volume>53</volume>, no. <issue>3</issue>: <fpage>201</fpage>–<lpage>217</lpage>. <pub-id pub-id-type="doi">10.5603/fhc.a2015.0019</pub-id>.<pub-id pub-id-type="pmid">26306512</pub-id></mixed-citation></ref><ref id="vms371356-bib-0021"><mixed-citation publication-type="journal" id="vms371356-cite-0021">
+<string-name name-style="western">
+<surname>Frungieri</surname>, <given-names>M. B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R. S.</given-names>
+<surname>Calandra</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bartke</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. E.</given-names>
+<surname>Matzkin</surname>
+</string-name>. <year>2018</year>. “<article-title>Ageing and Inflammation in the Male Reproductive Tract</article-title>.” <source>Andrologia</source>
+<volume>50</volume>, no. <issue>11</issue>: <elocation-id>e13034</elocation-id>. <pub-id pub-id-type="doi">10.1111/and.13034</pub-id>.<pub-id pub-id-type="pmid">29740839</pub-id></mixed-citation></ref><ref id="vms371356-bib-0022"><mixed-citation publication-type="journal" id="vms371356-cite-0022">
+<string-name name-style="western">
+<surname>Garoussi</surname>, <given-names>M. T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Eidi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Mehravaran</surname>
+</string-name>. <year>2016</year>. “<article-title>Isolation and Comparative Investigation of Vaginal Mycoflora in Feline Population of Urban and Dairy Cattle Herds</article-title>.” <source>Journal of Medical Mycology</source>
+<volume>26</volume>: <fpage>22</fpage>–<lpage>27</lpage>. <pub-id pub-id-type="doi">10.1016/j.mycmed.2015.10.013</pub-id>.<pub-id pub-id-type="pmid">26711354</pub-id></mixed-citation></ref><ref id="vms371356-bib-0023"><mixed-citation publication-type="journal" id="vms371356-cite-0023">
+<string-name name-style="western">
+<surname>Garoussi</surname>, <given-names>M. T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Khosrave</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Havareshti</surname>
+</string-name>. <year>2007</year>. “<article-title>Mycoflora of Cervicovaginal Fluids in Dairy Cows With or Without Reproductive Disorders</article-title>.” <source>Mycopathologia</source>
+<volume>164</volume>: <fpage>97</fpage>–<lpage>100</lpage>. <pub-id pub-id-type="doi">10.1007/s11046-007-9031-x</pub-id>.<pub-id pub-id-type="pmid">17577679</pub-id></mixed-citation></ref><ref id="vms371356-bib-0024"><mixed-citation publication-type="journal" id="vms371356-cite-0024">
+<string-name name-style="western">
+<surname>Garoussi</surname>, <given-names>M. T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Khosrave</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Hovarashte</surname>
+</string-name>. <year>2008</year>. “<article-title>The Survey of Mycotic Flora of Uterine Cows With Reproductive Disorders and Healthy</article-title>.” <source>Journal of Veterinary Research</source>
+<volume>63</volume>, no. <issue>1</issue>: <fpage>7</fpage>–<lpage>10</lpage>.</mixed-citation></ref><ref id="vms371356-bib-0025"><mixed-citation publication-type="journal" id="vms371356-cite-0025">
+<string-name name-style="western">
+<surname>Garoussi</surname>, <given-names>M. T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Mehrzad</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Baniassadi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Khoshnegah</surname>
+</string-name>. <year>2018</year>. “<article-title>Seroprevalence of Brucellosis in Different Kinds of Feline Population in North‐East of Iran</article-title>.” <source>Comparative Clinical Pathology</source>
+<volume>27</volume>: <fpage>1155</fpage>–<lpage>1160</lpage>. <pub-id pub-id-type="doi">10.1007/s00580-018-2714-5</pub-id>.</mixed-citation></ref><ref id="vms371356-bib-0026"><mixed-citation publication-type="journal" id="vms371356-cite-0026">
+<string-name name-style="western">
+<surname>Garoussi</surname>, <given-names>M. T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Sharifzadeh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Khodabakhsh</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Malmasi</surname>
+</string-name>. <year>2024</year>. “<article-title>Isolation and Investigation of External Reproduction Tract Mycoflora in Healthy Male Cats</article-title>.” <source>Veterinary Medicine and Science</source>
+<volume>10</volume>, no. <issue>1</issue>: <elocation-id>e31351</elocation-id>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org.org/10.1002/vms3.1351" ext-link-type="uri">https://doi.org.org/10.1002/vms3.1351</ext-link>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/vms3.1351</pub-id><pub-id pub-id-type="pmcid">PMC10790507</pub-id><pub-id pub-id-type="pmid">38227711</pub-id></mixed-citation></ref><ref id="vms371356-bib-0027"><mixed-citation publication-type="journal" id="vms371356-cite-0027">
+<string-name name-style="western">
+<surname>Garoussi</surname>, <given-names>M. T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Soleymani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. T.</given-names>
+<surname>Zahraei</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Gharagozloo</surname>
+</string-name>. <year>2020</year>. “<article-title>The Survey of <italic toggle="yes">Pseudomonas aeruginosa</italic> Infection of Reproduction System of Mares in Suburb of Tehran and Alborz Provinces of Iran</article-title>.” <source>Iranian Veterinary Journal</source>
+<volume>18</volume>, no. <issue>4</issue>: <fpage>59</fpage>–<lpage>67</lpage>. <pub-id pub-id-type="doi">10.22055/ivj.2020.245788.2294</pub-id>.</mixed-citation></ref><ref id="vms371356-bib-0028"><mixed-citation publication-type="journal" id="vms371356-cite-0028">
+<string-name name-style="western">
+<surname>Garoussi</surname>, <given-names>M. T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Teymoori</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Zahrai salehi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Gharagozloo</surname>
+</string-name>. <year>2020</year>. “<article-title>
+<italic toggle="yes">Mycoplasma equigenitalium</italic> Infection Survey of External Organs of Mare Reproduction System in the Suburb of Tehran‐Iran</article-title>.” <source>Iranian Veterinary Journal</source>
+<volume>16</volume>, no. <issue>1</issue>: <fpage>63</fpage>–<lpage>71</lpage>. <pub-id pub-id-type="doi">10.22055/ivj.2019.144980.2065</pub-id>.</mixed-citation></ref><ref id="vms371356-bib-0029"><mixed-citation publication-type="journal" id="vms371356-cite-0029">
+<string-name name-style="western">
+<surname>Giefing‐Kroll</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Berger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Lepperdinger</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Grubeck‐Loebenstein</surname>
+</string-name>. <year>2015</year>. “<article-title>How Sex and Age Affect Immune Responses, Susceptibility to Infections, and Response to Vaccination</article-title>.” <source>Aging Cell</source>
+<volume>14</volume>, no. <issue>3</issue>: <fpage>309</fpage>–<lpage>321</lpage>. <pub-id pub-id-type="doi">10.1111/acel.12326</pub-id>.<pub-id pub-id-type="pmcid">PMC4406660</pub-id><pub-id pub-id-type="pmid">25720438</pub-id></mixed-citation></ref><ref id="vms371356-bib-0030"><mixed-citation publication-type="journal" id="vms371356-cite-0030">
+<string-name name-style="western">
+<surname>Graham</surname>, <given-names>E. M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Taylor</surname>
+</string-name>. <year>2012</year>. “<article-title>Bacterial Reproductive Pathogens of Cats and Dogs</article-title>.” <source>Veterinary Clinics of North America Small Animal Practice</source>
+<volume>42</volume>, no. <issue>3</issue>: <fpage>561</fpage>–<lpage>582</lpage>. <pub-id pub-id-type="doi">10.1016/j.cvsm.2012.01.013</pub-id>.<pub-id pub-id-type="pmid">22482819</pub-id></mixed-citation></ref><ref id="vms371356-bib-0031"><mixed-citation publication-type="journal" id="vms371356-cite-0031">
+<string-name name-style="western">
+<surname>Hollinshead</surname>, <given-names>F.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Krekeler</surname>
+</string-name>. <year>2016</year>. “<article-title>Pyometra in the Queen: To Spay or Not to Spay?</article-title>” <source>Journal of Feline Medicine and Surgery</source>
+<volume>18</volume>, no. <issue>1</issue>: <fpage>21</fpage>–<lpage>33</lpage>. <pub-id pub-id-type="doi">10.1177/1098612X15623114</pub-id>.<pub-id pub-id-type="pmcid">PMC11148877</pub-id><pub-id pub-id-type="pmid">26733546</pub-id></mixed-citation></ref><ref id="vms371356-bib-0032"><mixed-citation publication-type="journal" id="vms371356-cite-0032">
+<string-name name-style="western">
+<surname>Holst</surname>, <given-names>B. S.</given-names>
+</string-name>
+<year>2022</year>. “<article-title>Feline Breeding and Pregnancy Management: What Is Normal and When to Intervene</article-title>.” <source>Journal of Feline Medicine and Surgery</source>
+<volume>24</volume>, no. <issue>3</issue>: <fpage>221</fpage>–<lpage>231</lpage>. <pub-id pub-id-type="doi">10.1177/1098612X221079708</pub-id>.<pub-id pub-id-type="pmcid">PMC9099157</pub-id><pub-id pub-id-type="pmid">35209770</pub-id></mixed-citation></ref><ref id="vms371356-bib-0033"><mixed-citation publication-type="journal" id="vms371356-cite-0033">
+<string-name name-style="western">
+<surname>Holst</surname>, <given-names>B. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bergström</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.‐S.</given-names>
+<surname>Lagerstedt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Karlstam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Englund</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Båverud</surname>
+</string-name>. <year>2003</year>. “<article-title>Characterization of the Bacterial Population of the Genital Tract of Adult Cats</article-title>.” <source>American Journal of Veterinary Research</source>
+<volume>64</volume>, no. <issue>8</issue>: <fpage>963</fpage>–<lpage>968</lpage>. <pub-id pub-id-type="doi">10.2460/ajvr.2003.64.963</pub-id>.<pub-id pub-id-type="pmid">12926586</pub-id></mixed-citation></ref><ref id="vms371356-bib-0034"><mixed-citation publication-type="journal" id="vms371356-cite-0034">
+<string-name name-style="western">
+<surname>Hwang</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N. L.</given-names>
+<surname>Gottdenker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.‐H.</given-names>
+<surname>Oh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.‐W.</given-names>
+<surname>Nam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Lee</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.‐S.</given-names>
+<surname>Chun</surname>
+</string-name>. <year>2018</year>. “<article-title>Disentangling the Link Between Supplemental Feeding, Population Density, and the Prevalence of Pathogens in Urban Stray Cats</article-title>.” <source>PeerJ</source>
+<volume>6</volume>: <elocation-id>e4988</elocation-id>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org.org/10.7717/peerj.4988" ext-link-type="uri">https://doi.org.org/10.7717/peerj.4988</ext-link>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.7717/peerj.4988</pub-id><pub-id pub-id-type="pmcid">PMC6022734</pub-id><pub-id pub-id-type="pmid">29967720</pub-id></mixed-citation></ref><ref id="vms371356-bib-0035"><mixed-citation publication-type="journal" id="vms371356-cite-0035">
+<string-name name-style="western">
+<surname>Johnson</surname>, <given-names>A. K.</given-names>
+</string-name>
+<year>2022</year>. “<article-title>Normal Feline Reproduction: The Tom</article-title>.” <source>Journal of Feline Medicine and Surgery</source>
+<volume>24</volume>, no. <issue>3</issue>: <fpage>212</fpage>–<lpage>220</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X221079707</pub-id><pub-id pub-id-type="pmcid">PMC10845405</pub-id><pub-id pub-id-type="pmid">35209771</pub-id></mixed-citation></ref><ref id="vms371356-bib-0036"><mixed-citation publication-type="journal" id="vms371356-cite-0036">
+<string-name name-style="western">
+<surname>Kline</surname>, <given-names>K. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Schwartz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. M.</given-names>
+<surname>Gilbert</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Lewis</surname>
+</string-name>. <year>2014</year>. “<article-title>Impact of Host Age and Parity on Susceptibility to Severe Urinary Tract Infection in a Murine Model</article-title>.” <source>PLoS ONE</source>
+<volume>9</volume>, no. <issue>5</issue>: <elocation-id>e97798</elocation-id>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org.org/10.1371/journal.pone.0097798" ext-link-type="uri">https://doi.org.org/10.1371/journal.pone.0097798</ext-link>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0097798</pub-id><pub-id pub-id-type="pmcid">PMC4024022</pub-id><pub-id pub-id-type="pmid">24835885</pub-id></mixed-citation></ref><ref id="vms371356-bib-0037"><mixed-citation publication-type="book" id="vms371356-cite-0037">
+<string-name name-style="western">
+<surname>Knight</surname>, <given-names>B. R.</given-names>
+</string-name>
+<year>2024</year>. “<article-title>Investigating Pet Dogs as a Potential Source of Antimicrobial Resistant Enteric Bacteria and Parasites That May Impact on Human Health</article-title>.” PhD diss., <publisher-name>Murdoch University</publisher-name>.</mixed-citation></ref><ref id="vms371356-bib-0038"><mixed-citation publication-type="journal" id="vms371356-cite-0038">
+<string-name name-style="western">
+<surname>Koedooder</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Mackens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Budding</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>Identification and Evaluation of the Microbiome in the Female and Male Reproductive Tracts</article-title>.” <source>Human Reproduction Update</source>
+<volume>25</volume>, no. <issue>3</issue>: <fpage>298</fpage>–<lpage>325</lpage>. <pub-id pub-id-type="doi">10.1093/humupd/dmy048</pub-id>.<pub-id pub-id-type="pmid">30938752</pub-id></mixed-citation></ref><ref id="vms371356-bib-0039"><mixed-citation publication-type="journal" id="vms371356-cite-0039">
+<string-name name-style="western">
+<surname>Kouamo</surname>, <given-names>J.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>T. B.</given-names>
+<surname>Asongafec</surname>
+</string-name>. <year>2020</year>. “<article-title>Prevalence and Associated Risk Factors of Genital Abnormalities of Does and Ewes in the West Region of Cameroon</article-title>.” <source>PSM Veterinary Research</source>
+<volume>5</volume>, no. <issue>3</issue>: <fpage>81</fpage>–<lpage>96</lpage>.</mixed-citation></ref><ref id="vms371356-bib-0040"><mixed-citation publication-type="journal" id="vms371356-cite-0040">
+<string-name name-style="western">
+<surname>Levy</surname>, <given-names>J. K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Friary</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. A.</given-names>
+<surname>Miller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Tucker</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. A.</given-names>
+<surname>Fagerstone</surname>
+</string-name>. <year>2011</year>. “<article-title>Long‐Term Fertility Control in Female Cats With GonaCon™, a GnRH Immunocontraceptive</article-title>.” <source>Theriogenology</source>
+<volume>76</volume>, no. <issue>8</issue>: <fpage>1517</fpage>–<lpage>1525</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2011.06.022</pub-id>.<pub-id pub-id-type="pmid">21835455</pub-id></mixed-citation></ref><ref id="vms371356-bib-0041"><mixed-citation publication-type="journal" id="vms371356-cite-0041">
+<string-name name-style="western">
+<surname>Lund</surname>, <given-names>H. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Skogtun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Sørum</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. V.</given-names>
+<surname>Eggertsdóttir</surname>
+</string-name>. <year>2015</year>. “<article-title>Antimicrobial Susceptibility in Bacterial Isolates From Norwegian Cats With Lower Urinary Tract Disease</article-title>.” <source>Journal of Feline Medicine and Surgery</source>
+<volume>17</volume>, no. <issue>6</issue>: <fpage>507</fpage>–<lpage>515</lpage>. <pub-id pub-id-type="doi">10.1177/1098612X14550171</pub-id>.<pub-id pub-id-type="pmcid">PMC10816785</pub-id><pub-id pub-id-type="pmid">25216729</pub-id></mixed-citation></ref><ref id="vms371356-bib-0042"><mixed-citation publication-type="journal" id="vms371356-cite-0042">
+<string-name name-style="western">
+<surname>Luthje</surname>, <given-names>P.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Brauner</surname>
+</string-name>. <year>2014</year>. “<article-title>Virulence Factors of Uropathogenic <italic toggle="yes">E. coli</italic> and Their Interaction With the Host</article-title>.” <source>Advances in Microbial Physiology</source>
+<volume>65</volume>: <fpage>337</fpage>–<lpage>372</lpage>. <pub-id pub-id-type="doi">10.1016/bs.ampbs.2014.08.006</pub-id>.<pub-id pub-id-type="pmid">25476769</pub-id></mixed-citation></ref><ref id="vms371356-bib-0043"><mixed-citation publication-type="journal" id="vms371356-cite-0043">
+<string-name name-style="western">
+<surname>Maksimovic</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Nurkic</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Maksimovic</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Rifatbegovic</surname>
+</string-name>. <year>2023</year>. “<article-title>Vaginal Bacteria of Healthy Cats During Different Stages of Their Oestrous Cycle</article-title>.” <source>Journal of the Hellenic Veterinary Medical Society</source>
+<volume>74</volume>, no. <issue>2</issue>: <fpage>5737</fpage>–<lpage>5842</lpage>.</mixed-citation></ref><ref id="vms371356-bib-0044"><mixed-citation publication-type="journal" id="vms371356-cite-0044">
+<string-name name-style="western">
+<surname>Mantziaras</surname>, <given-names>G.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zakosek Pipan</surname>
+</string-name>. <year>2025</year>. “<article-title>“My Bitch Is Empty!” An Overview of the Reasons for Pregnancy Loss in Dogs</article-title>.” <source>Veterinary Sciences</source>
+<volume>12</volume>, no. <issue>2</issue>: <elocation-id>127</elocation-id>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org.org/10.3390/vetsci12020127" ext-link-type="uri">https://doi.org.org/10.3390/vetsci12020127</ext-link>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/vetsci12020127</pub-id><pub-id pub-id-type="pmcid">PMC11860774</pub-id><pub-id pub-id-type="pmid">40005887</pub-id></mixed-citation></ref><ref id="vms371356-bib-0045"><mixed-citation publication-type="journal" id="vms371356-cite-0045">
+<string-name name-style="western">
+<surname>Martinez‐Ruzafa</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Kruger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Miller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. L.</given-names>
+<surname>Swenson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Bolin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. B.</given-names>
+<surname>Kaneene</surname>
+</string-name>. <year>2012</year>. “<article-title>Clinical Features and Risk Factors for Development of Urinary Tract Infections in Cats</article-title>.” <source>Journal of Feline Medicine and Surgery</source>
+<volume>14</volume>, no. <issue>10</issue>: <fpage>729</fpage>–<lpage>740</lpage>. <pub-id pub-id-type="doi">10.1177/1098612X12451372</pub-id>.<pub-id pub-id-type="pmcid">PMC11104101</pub-id><pub-id pub-id-type="pmid">22710859</pub-id></mixed-citation></ref><ref id="vms371356-bib-0046"><mixed-citation publication-type="journal" id="vms371356-cite-0046">
+<string-name name-style="western">
+<surname>Mason</surname>, <given-names>S. J.</given-names>
+</string-name>
+<year>2023</year>. “<article-title>An Update on Male Canine Infertility</article-title>.” <source>Veterinary Clinics of North America Small Animal Practice</source>
+<volume>53</volume>, no. <issue>5</issue>: <fpage>1063</fpage>–<lpage>1081</lpage>. <pub-id pub-id-type="doi">10.1016/j.cvsm.2023.04.006</pub-id>.<pub-id pub-id-type="pmid">37221101</pub-id></mixed-citation></ref><ref id="vms371356-bib-0047"><mixed-citation publication-type="journal" id="vms371356-cite-0047">
+<string-name name-style="western">
+<surname>Maurey</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H. J.</given-names>
+<surname>Boulouis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Canonne‐Guibert</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Benchekroun</surname>
+</string-name>. <year>2019</year>. “<article-title>Clinical Description of <italic toggle="yes">Corynebacterium urealyticum</italic> Urinary Tract Infections in 11 Dogs and 10 Cats</article-title>.” <source>JSAP</source>
+<volume>60</volume>, no. <issue>4</issue>: <fpage>239</fpage>–<lpage>246</lpage>. <pub-id pub-id-type="doi">10.1111/jsap.12973</pub-id>.<pub-id pub-id-type="pmid">30653665</pub-id></mixed-citation></ref><ref id="vms371356-bib-0048"><mixed-citation publication-type="book" id="vms371356-cite-0048">
+<string-name name-style="western">
+<surname>Moxley</surname>, <given-names>R. A.</given-names>
+</string-name>
+<year>2022</year>. “<part-title>Enterobacteriaceae: Escherichia</part-title>.” In <source>Veterinary Microbiology</source>. <publisher-name>Wiley Blackwell</publisher-name>. <pub-id pub-id-type="doi">10.1002/9781119650836.ch6</pub-id>.</mixed-citation></ref><ref id="vms371356-bib-0049"><mixed-citation publication-type="journal" id="vms371356-cite-0049">
+<string-name name-style="western">
+<surname>Naidenko</surname>, <given-names>S. V.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P. S.</given-names>
+<surname>Klyuchnikova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. E.</given-names>
+<surname>Kirilyuk</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G. S.</given-names>
+<surname>Alekseeva</surname>
+</string-name>. <year>2020</year>. “<article-title>Effect of Population Density on Number of Leukocytes in Domestic Cats</article-title>.” <source>Nature Conservation Research</source>
+<volume>5</volume>, no. <issue>2</issue>: <fpage>89</fpage>–<lpage>96</lpage>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org.org/10.24189/ncr.2020.021" ext-link-type="uri">https://doi.org.org/10.24189/ncr.2020.021</ext-link>.</mixed-citation></ref><ref id="vms371356-bib-0050"><mixed-citation publication-type="journal" id="vms371356-cite-0050">
+<string-name name-style="western">
+<surname>Nascimento</surname>, <given-names>A. E. D. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L. C.</given-names>
+<surname>Santos</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Silva</surname>
+</string-name>. <year>2024</year>. “<article-title>Molecular Factors Involved in the Pathogenesis of Pyometra in Domestic Cats (<italic toggle="yes">Felis catus</italic>)</article-title>.” <source>Animals</source>
+<volume>14</volume>, no. <issue>20</issue>: <elocation-id>2987</elocation-id>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org.org/10.3390/ani14202987" ext-link-type="uri">https://doi.org.org/10.3390/ani14202987</ext-link>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ani14202987</pub-id><pub-id pub-id-type="pmcid">PMC12045293</pub-id><pub-id pub-id-type="pmid">39457917</pub-id></mixed-citation></ref><ref id="vms371356-bib-0051"><mixed-citation publication-type="journal" id="vms371356-cite-0051">
+<string-name name-style="western">
+<surname>Rickard</surname>, <given-names>J. P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K. R.</given-names>
+<surname>Pool</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Druart</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. P.</given-names>
+<surname>de Graaf</surname>
+</string-name>. <year>2019</year>. “<article-title>The Fate of Spermatozoa in the Female Reproductive Tract: A Comparative Review</article-title>.” <source>Theriogenology</source>
+<volume>137</volume>, no. <issue>1</issue>: <fpage>104</fpage>–<lpage>112</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2019.05.044</pub-id>.<pub-id pub-id-type="pmid">31230704</pub-id></mixed-citation></ref><ref id="vms371356-bib-0052"><mixed-citation publication-type="journal" id="vms371356-cite-0052">
+<string-name name-style="western">
+<surname>Okeleji</surname>, <given-names>L. O.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L. O.</given-names>
+<surname>Ajayi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. N.</given-names>
+<surname>Odeyemi</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Bacterial Zoonotic Diseases and Male Reproduction</article-title>.” <source>Zoonotic Diseases</source>
+<volume>4</volume>, no. <issue>1</issue>: <fpage>97</fpage>–<lpage>113</lpage>. <pub-id pub-id-type="doi">10.3390/zoonoticdis4010010</pub-id>.</mixed-citation></ref><ref id="vms371356-bib-0053"><mixed-citation publication-type="journal" id="vms371356-cite-0053">
+<string-name name-style="western">
+<surname>Olooto</surname>, <given-names>W. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Amballi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T. A.</given-names>
+<surname>Banjo</surname>
+</string-name>. <year>2012</year>. “<article-title>A Review of Female Infertility; Important Etiological Factors and Management</article-title>.” <source>Journal of Microbiology and Biotechnology</source>
+<volume>2</volume>, no. <issue>3</issue>: <fpage>379</fpage>–<lpage>385</lpage>.</mixed-citation></ref><ref id="vms371356-bib-0054"><mixed-citation publication-type="journal" id="vms371356-cite-0054">
+<string-name name-style="western">
+<surname>Pai</surname>, <given-names>M. O.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Venkatesh</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Gupta</surname>
+</string-name>. <year>2020</year>. “<article-title>The Role of Infections in Infertility: A Review</article-title>.” <source>International Journal of Academic Medicine and Pharmacy</source>
+<volume>6</volume>, no. <issue>3</issue>: <fpage>189</fpage>–<lpage>196</lpage>. <pub-id pub-id-type="doi">10.4103/IJAM.IJAM_44_19</pub-id>.</mixed-citation></ref><ref id="vms371356-bib-0055"><mixed-citation publication-type="book" id="vms371356-cite-0055">
+<string-name name-style="western">
+<surname>Pradyutha</surname>, <given-names>A. C.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>S. C.</given-names>
+<surname>Kumari</surname>
+</string-name>. <year>2024</year>. “<part-title>Role of Microbes and Microbiomes in Human and Animal Health Security</part-title>.” In <source>Microbes as Agents of Change for Sustainable Development</source>. <publisher-name>Bentham Science Publishers</publisher-name>.</mixed-citation></ref><ref id="vms371356-bib-0056"><mixed-citation publication-type="book" id="vms371356-cite-0056">
+<string-name name-style="western">
+<surname>Prescott</surname>, <given-names>J. F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Sykes</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. B.</given-names>
+<surname>Daniels</surname>
+</string-name>. <year>2021</year>. “<part-title>Streptococcal and Enterococcal Infections</part-title>.” In <source>Greene's Infectious Diseases of the Dog and Cat</source>. <publisher-name>Elsevier</publisher-name>.</mixed-citation></ref><ref id="vms371356-bib-0057"><mixed-citation publication-type="journal" id="vms371356-cite-0057">
+<string-name name-style="western">
+<surname>Reichler</surname>, <given-names>I.</given-names>
+</string-name>
+<year>2009</year>. “<article-title>Gonadectomy in Cats and Dogs: A Review of Risks and Benefits</article-title>.” <source>Reproduction in Domestic Animals = Zuchthygiene</source>
+<volume>44</volume>, no. <issue>2</issue>: <fpage>29</fpage>–<lpage>35</lpage>. <pub-id pub-id-type="doi">10.1111/j.1439-0531.2009.01437.x</pub-id>.<pub-id pub-id-type="pmid">19754532</pub-id></mixed-citation></ref><ref id="vms371356-bib-0058"><mixed-citation publication-type="journal" id="vms371356-cite-0058">
+<string-name name-style="western">
+<surname>Ruiz‐Pino</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Foronda‐García‐Hidalgo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Alarcón‐Blanco</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Gutiérrez‐Fernández</surname>
+</string-name>. <year>2019</year>. “<article-title>Male Genitourinary Infections by <italic toggle="yes">Corynebacterium glucuronolyticum</italic>. A Review and Clinical Experience</article-title>.” <source>Revista Espanola De Quimioterapia</source>
+<volume>32</volume>, no. <issue>5</issue>: <fpage>479</fpage>–<lpage>484</lpage>.<pub-id pub-id-type="pmcid">PMC6790891</pub-id><pub-id pub-id-type="pmid">31515978</pub-id></mixed-citation></ref><ref id="vms371356-bib-0059"><mixed-citation publication-type="journal" id="vms371356-cite-0059">
+<string-name name-style="western">
+<surname>Sakhi</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Join‐Lambert</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Goujon</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Encrusted Urinary Tract Infections Due to <italic toggle="yes">Corynebacteria</italic> Species</article-title>.” <source>Kidney International Reports</source>
+<volume>6</volume>, no. <issue>1</issue>: <fpage>179</fpage>–<lpage>186</lpage>. <pub-id pub-id-type="doi">10.1016/j.ekir.2020.10.034</pub-id>.<pub-id pub-id-type="pmcid">PMC7783559</pub-id><pub-id pub-id-type="pmid">33426397</pub-id></mixed-citation></ref><ref id="vms371356-bib-0060"><mixed-citation publication-type="journal" id="vms371356-cite-0060">
+<string-name name-style="western">
+<surname>Samsing</surname>, <given-names>F.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Barnes</surname>
+</string-name>. <year>2024</year>. “<article-title>The Rise of the Opportunists: What Are the Drivers of the Increase in Infectious Diseases Caused by Environmental and Commensal Bacteria?</article-title>” <source>Reviews in Aquaculture</source>
+<volume>16</volume>, no. <issue>4</issue>: <fpage>1787</fpage>–<lpage>1797</lpage>. <pub-id pub-id-type="doi">10.1111/raq.12922</pub-id>.</mixed-citation></ref><ref id="vms371356-bib-0061"><mixed-citation publication-type="journal" id="vms371356-cite-0061">
+<string-name name-style="western">
+<surname>Shaheen</surname>, <given-names>M. N.</given-names>
+</string-name>
+<year>2022</year>. “<article-title>The Concept of One Health Applied to the Problem of Zoonotic Diseases</article-title>.” <source>Reviews in Medical Virology</source>
+<volume>32</volume>, no. <issue>4</issue>: <elocation-id>e2326</elocation-id>. <pub-id pub-id-type="doi">10.1002/rmv.2326</pub-id>.<pub-id pub-id-type="pmid">35060214</pub-id></mixed-citation></ref><ref id="vms371356-bib-0062"><mixed-citation publication-type="journal" id="vms371356-cite-0062">
+<string-name name-style="western">
+<surname>Sora</surname>, <given-names>V. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Meroni</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. A.</given-names>
+<surname>Martino</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Soggiu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Bonizzi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Zecconi</surname>
+</string-name>. <year>2021</year>. “<article-title>Extraintestinal Pathogenic <italic toggle="yes">Escherichia coli</italic>: Virulence Factors and Antibiotic Resistance</article-title>.” <source>Pathogens</source>
+<volume>10</volume>, no. <issue>11</issue>: <elocation-id>1355</elocation-id>. <pub-id pub-id-type="doi">10.3390/pathogens10111355</pub-id>.<pub-id pub-id-type="pmcid">PMC8618662</pub-id><pub-id pub-id-type="pmid">34832511</pub-id></mixed-citation></ref><ref id="vms371356-bib-0063"><mixed-citation publication-type="journal" id="vms371356-cite-0063">
+<string-name name-style="western">
+<surname>Soriano</surname>, <given-names>F.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Tauch</surname>
+</string-name>. <year>2008</year>. “<article-title>Microbiological and Clinical Features of <italic toggle="yes">Corynebacterium urealyticum</italic>: Urinary Tract Stones and Genomics as the Rosetta Stone</article-title>.” <source>CMI</source>
+<volume>14</volume>, no. <issue>7</issue>: <fpage>632</fpage>–<lpage>643</lpage>. <pub-id pub-id-type="doi">10.1111/j.1469-0691.2008.02023.x</pub-id>.<pub-id pub-id-type="pmid">18558935</pub-id></mixed-citation></ref><ref id="vms371356-bib-0064"><mixed-citation publication-type="journal" id="vms371356-cite-0064">
+<string-name name-style="western">
+<surname>Sroithongkham</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Nittayasut</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yindee</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Multidrug‐Resistant <italic toggle="yes">Escherichia coli</italic> Causing Canine Pyometra and Urinary Tract Infections Are Genetically Related but Distinct From Those Causing Prostatic Abscesses</article-title>.” <source>Scientific Reports</source>
+<volume>14</volume>, no. <issue>1</issue>: <elocation-id>11848</elocation-id>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org.org/10.1038/s41598-024-62028-9" ext-link-type="uri">https://doi.org.org/10.1038/s41598‐024‐62028‐9</ext-link>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-024-62028-9</pub-id><pub-id pub-id-type="pmcid">PMC11116460</pub-id><pub-id pub-id-type="pmid">38782931</pub-id></mixed-citation></ref><ref id="vms371356-bib-0065"><mixed-citation publication-type="journal" id="vms371356-cite-0065">
+<string-name name-style="western">
+<surname>Stokholm</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Schjørring</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Pedersen</surname>
+</string-name>, et al. <year>2012</year>. “<article-title>Living With Cat and Dog Increases Vaginal Colonization With <italic toggle="yes">E. coli</italic> in Pregnant Women</article-title>.” <source>PLoS ONE</source>
+<volume>7</volume>, no. <issue>9</issue>: <elocation-id>e46226</elocation-id>. <pub-id pub-id-type="doi">10.1371/journal.pone.0046226</pub-id>.<pub-id pub-id-type="pmcid">PMC3458003</pub-id><pub-id pub-id-type="pmid">23049986</pub-id></mixed-citation></ref><ref id="vms371356-bib-0066"><mixed-citation publication-type="journal" id="vms371356-cite-0066">
+<string-name name-style="western">
+<surname>Stratton</surname>, <given-names>P.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>N. J.</given-names>
+<surname>Alexander</surname>
+</string-name>. <year>1993</year>. “<article-title>Prevention of Sexually Transmitted Infections: Physical and Chemical Barrier Methods</article-title>.” <source>IDCAE</source>
+<volume>7</volume>, no. <issue>4</issue>: <fpage>841</fpage>–<lpage>860</lpage>.<pub-id pub-id-type="pmid">8106732</pub-id></mixed-citation></ref><ref id="vms371356-bib-0067"><mixed-citation publication-type="book" id="vms371356-cite-0067">
+<string-name name-style="western">
+<surname>Sykes</surname>, <given-names>J. E.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Westropp</surname>
+</string-name>. <year>2013</year>. “<part-title>Bacterial Infections of the Genitourinary Tract</part-title>.” In <source>Canine and Feline Infectious Diseases</source>. <publisher-name>Elsevier</publisher-name>. <pub-id pub-id-type="doi">10.1016/B978-1-4377-0795-3.00089-2</pub-id>.</mixed-citation></ref><ref id="vms371356-bib-0068"><mixed-citation publication-type="journal" id="vms371356-cite-0068">
+<string-name name-style="western">
+<surname>Szwabe</surname>, <given-names>K.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Błaszkowska</surname>
+</string-name>. <year>2017</year>. “<article-title>Stray Dogs and Cats as Potential Sources of Soil Contamination With Zoonotic Parasites</article-title>.” <source>AAEM</source>
+<volume>24</volume>, no. <issue>1</issue>: <fpage>39</fpage>–<lpage>43</lpage>. <pub-id pub-id-type="doi">10.5604/12321966.1234003</pub-id>.<pub-id pub-id-type="pmid">28378987</pub-id></mixed-citation></ref><ref id="vms371356-bib-0069"><mixed-citation publication-type="journal" id="vms371356-cite-0069">
+<string-name name-style="western">
+<surname>Termelioğlu</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kalender</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Erat</surname>
+</string-name>. <year>2022</year>. “<article-title>Comparison of Vaginal Flora, Vaginal Cytology, Blood Values and Hormone Level of Cats in Different Reproductive Periods</article-title>.” <source>IJVAR</source>
+<volume>5</volume>, no. <issue>1</issue>: <fpage>10</fpage>–<lpage>18</lpage>. <pub-id pub-id-type="doi">10.5281/zenodo.6371412</pub-id>.</mixed-citation></ref><ref id="vms371356-bib-0070"><mixed-citation publication-type="book" id="vms371356-cite-0070">
+<string-name name-style="western">
+<surname>Thrusfield</surname>, <given-names>M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Christley</surname>
+</string-name>. <year>2018</year>. <source>Veterinary Epidemiology</source>, <edition>3rd ed.</edition>
+<publisher-name>Wiley Blackwell Publication</publisher-name>.</mixed-citation></ref><ref id="vms371356-bib-0071"><mixed-citation publication-type="journal" id="vms371356-cite-0071">
+<string-name name-style="western">
+<surname>Tobias</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Tobias</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Abood</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hamor</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Ballam</surname>
+</string-name>. <year>1998</year>. “<article-title>Determination of Age in Dogs and Cats by Use of Changes in Lens Reflections and Transparency</article-title>.” <source>American Journal of Veterinary Research</source>
+<volume>59</volume>: <fpage>945</fpage>–<lpage>950</lpage>.<pub-id pub-id-type="pmid">9706196</pub-id></mixed-citation></ref><ref id="vms371356-bib-0072"><mixed-citation publication-type="book" id="vms371356-cite-0072">
+<string-name name-style="western">
+<surname>Toit</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Huch</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. S.</given-names>
+<surname>Cho</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Franz</surname>
+</string-name>. <year>2014</year>. “<part-title>The Genus Streptococcus</part-title>.” In <source>Lactic Acid Bacteria: Biodiversity and Taxonomy</source>. <publisher-name>Wiley Blackwell</publisher-name>. <pub-id pub-id-type="doi">10.1002/9781118655252.ch28</pub-id>.</mixed-citation></ref><ref id="vms371356-bib-0073"><mixed-citation publication-type="journal" id="vms371356-cite-0073">
+<string-name name-style="western">
+<surname>Tvrdá</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Benko</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ďuračka</surname>
+</string-name>. <year>2022</year>. “<article-title>Oxidative Stress as an Underlying Mechanism of Bacteria‐Inflicted Damage to Male Gametes</article-title>.” <source>Oxygen</source>
+<volume>2</volume>, no. <issue>4</issue>: <fpage>547</fpage>–<lpage>569</lpage>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org.org/10.3390/oxygen2040036" ext-link-type="uri">https://doi.org.org/10.3390/oxygen2040036</ext-link>.</mixed-citation></ref><ref id="vms371356-bib-0074"><mixed-citation publication-type="journal" id="vms371356-cite-0074">
+<string-name name-style="western">
+<surname>Van Gerwen</surname>, <given-names>O. T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Muzny</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Marrazzo</surname>
+</string-name>. <year>2022</year>. “<article-title>Sexually Transmitted Infections and Female Reproductive Health</article-title>.” <source>Nature Microbiology</source>
+<volume>7</volume>, no. <issue>8</issue>: <fpage>1116</fpage>–<lpage>1126</lpage>. <pub-id pub-id-type="doi">10.1038/s41564-022-01177-x</pub-id>.<pub-id pub-id-type="pmcid">PMC9362696</pub-id><pub-id pub-id-type="pmid">35918418</pub-id></mixed-citation></ref><ref id="vms371356-bib-0075"><mixed-citation publication-type="book" id="vms371356-cite-0075">
+<string-name name-style="western">
+<surname>Westropp</surname>, <given-names>J. L.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Sykes</surname>
+</string-name>. <year>2021</year>. “<part-title>Infections of the Genitourinary Tract</part-title>.” In <source>Greene's Infectious Diseases of the Dog and Cat</source>. <publisher-name>Elsevier</publisher-name>.</mixed-citation></ref><ref id="vms371356-bib-0076"><mixed-citation publication-type="journal" id="vms371356-cite-0076">
+<string-name name-style="western">
+<surname>Wiebe</surname>, <given-names>V. J.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Howard</surname>
+</string-name>. <year>2009</year>. “<article-title>Pharmacologic Advances in Canine and Feline Reproduction</article-title>.” <source>Topics in Companion Animal Medicine</source>
+<volume>24</volume>, no. <issue>2</issue>: <fpage>71</fpage>–<lpage>99</lpage>. <pub-id pub-id-type="doi">10.1053/j.tcam.2008.12.004</pub-id>.<pub-id pub-id-type="pmcid">PMC7104932</pub-id><pub-id pub-id-type="pmid">19501345</pub-id></mixed-citation></ref><ref id="vms371356-bib-0077"><mixed-citation publication-type="journal" id="vms371356-cite-0077">
+<string-name name-style="western">
+<surname>Zaidi</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bouam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bessas</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>Urinary Shedding of Pathogenic Leptospira in Stray Dogs and Cats, Algiers: A Prospective Study</article-title>.” <source>PLoS ONE</source>
+<volume>13</volume>, no. <issue>5</issue>: <elocation-id>e0197068</elocation-id>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org.org/10.1371/journal.pone.0197068" ext-link-type="uri">https://doi.org.org/10.1371/journal.pone.0197068</ext-link>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0197068</pub-id><pub-id pub-id-type="pmcid">PMC5955589</pub-id><pub-id pub-id-type="pmid">29768448</pub-id></mixed-citation></ref><ref id="vms371356-bib-0078"><mixed-citation publication-type="journal" id="vms371356-cite-0078">
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Nickerson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Zhang</surname>
+</string-name>, et al., <year>2024</year>. “<article-title>The impacts of animal agriculture on One Health—Bacterial zoonosis, antimicrobial resistance, and beyond</article-title>.” <source>One Health</source>
+<volume>18</volume>: <elocation-id>100748</elocation-id>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org.org/10.1016/j.onehlt.2024.100748" ext-link-type="uri">https://doi.org.org/10.1016/j.onehlt.2024.100748</ext-link>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.onehlt.2024.100748</pub-id><pub-id pub-id-type="pmcid">PMC11107239</pub-id><pub-id pub-id-type="pmid">38774301</pub-id></mixed-citation></ref></ref-list></back></article>

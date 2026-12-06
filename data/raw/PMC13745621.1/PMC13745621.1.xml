@@ -1,0 +1,515 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vco70097" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Comp Oncol</journal-id><journal-id journal-id-type="iso-abbrev">Vet Comp Oncol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">101185242</journal-id><journal-id journal-id-type="publisher-id">VCO</journal-id><journal-title-group><journal-title>Veterinary and Comparative Oncology</journal-title></journal-title-group><issn pub-type="ppub">1476-5810</issn><issn pub-type="epub">1476-5829</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13745621</article-id><article-id pub-id-type="pmcid-ver">PMC13745621.1</article-id><article-id pub-id-type="pmcaid">13745621</article-id><article-id pub-id-type="pmcaiid">13745621</article-id><article-id pub-id-type="pmid">42575716</article-id><article-id pub-id-type="doi">10.1111/vco.70097</article-id><article-id pub-id-type="publisher-id">VCO70097</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>Fluvastatin Plus Dipyridamole Suppresses Canine Hemangiosarcoma Growth in Patient‐Derived Xenograft Models Through Lactate Dehydrogenase‐Associated Cholesterol/Lipid Metabolism</article-title></title-group><contrib-group><contrib id="vco70097-cr-0001" contrib-type="author"><name name-style="western"><surname>Suzuki</surname><given-names initials="T">Tamami</given-names></name><xref rid="vco70097-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vco70097-cr-0002" contrib-type="author"><name name-style="western"><surname>Tanaka</surname><given-names initials="S">Suzune</given-names></name><xref rid="vco70097-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vco70097-cr-0003" contrib-type="author"><name name-style="western"><surname>Kishimoto</surname><given-names initials="K">Keika</given-names></name><xref rid="vco70097-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vco70097-cr-0004" contrib-type="author"><name name-style="western"><surname>Goto</surname><given-names initials="T">Takuma</given-names></name><xref rid="vco70097-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vco70097-cr-0005" contrib-type="author"><name name-style="western"><surname>Yamazaki</surname><given-names initials="J">Jumpei</given-names></name><xref rid="vco70097-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="vco70097-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="vco70097-cr-0006" contrib-type="author"><name name-style="western"><surname>Kimura</surname><given-names initials="T">Takashi</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7286-8365</contrib-id><xref rid="vco70097-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vco70097-cr-0007" contrib-type="author" corresp="yes"><name name-style="western"><surname>Aoshima</surname><given-names initials="K">Keisuke</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2987-0793</contrib-id><xref rid="vco70097-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="vco70097-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><address><email>k-aoshima@vetmed.hokudai.ac.jp</email></address></contrib></contrib-group><aff id="vco70097-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Laboratory of Comparative Pathology, Department of Clinical Sciences, Faculty of Veterinary Medicine</named-content>
+<institution>Hokkaido University</institution>
+<city>Sapporo</city>
+<named-content content-type="country-part">Hokkaido</named-content>
+<country country="JP">Japan</country>
+</aff><aff id="vco70097-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Translational Research Unit, Veterinary Teaching Hospital, Faculty of Veterinary Medicine</named-content>
+<institution>Hokkaido University</institution>
+<city>Sapporo</city>
+<named-content content-type="country-part">Hokkaido</named-content>
+<country country="JP">Japan</country>
+</aff><aff id="vco70097-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Cancer Research Unit, One Health Research Center</named-content>
+<institution>Hokkaido University</institution>
+<city>Sapporo</city>
+<named-content content-type="country-part">Hokkaido</named-content>
+<country country="JP">Japan</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Keisuke Aoshima (<email>k-aoshima@vetmed.hokudai.ac.jp</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>10</day><month>8</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>12</month><year>2026</year></pub-date><volume>24</volume><issue seq="110">4</issue><issue-id pub-id-type="pmc-issue-id">525037</issue-id><issue-id pub-id-type="doi">10.1111/vco.v24.4</issue-id><fpage>769</fpage><lpage>780</lpage><history><date date-type="rev-recd"><day>07</day><month>7</month><year>2026</year></date><date date-type="received"><day>05</day><month>3</month><year>2026</year></date><date date-type="accepted"><day>28</day><month>7</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>09</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>10</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-28 06:46:59.950"><day>28</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary and Comparative Oncology</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VCO-24-769.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VCO-24-769.pdf"/><abstract><title>ABSTRACT</title><p>Tumour cells commonly exhibit aerobic glycolysis and produce lactate despite oxygen availability. Lactate dehydrogenase (LDH) catalyses pyruvate‐lactate interconversion and regulates intracellular lactate levels. Endothelial cells also depend on glycolysis for ATP production, which prompted us to investigate LDH in canine hemangiosarcoma (HSA), a malignant endothelial tumour. We inhibited LDH with (R)‐GNE‐140 or sodium oxamate in two canine HSA cell lines (HU‐HSA‐2 and HU‐HSA‐3) and generated HU‐HSA‐3 clones with knockout of <italic toggle="no">LDHA</italic> or <italic toggle="no">LDHB</italic> to evaluate the effects of LDH perturbation. (R)‐GNE‐140 and sodium oxamate suppressed proliferation and reduced global histone lactylation levels in both cell lines. mRNA‐sequencing (mRNA‐seq) of (R)‐GNE‐140‐treated HU‐HSA‐2 cells identified cholesterol/lipid metabolism‐related gene sets among the top negatively enriched pathways. Representative cholesterol/lipid metabolism genes such as <italic toggle="no">SREBF2</italic>, <italic toggle="no">SQLE</italic> and <italic toggle="no">LDLR</italic> responded differently depending on cell lines and inhibitors. (R)‐GNE‐140 decreased these genes in HU‐HSA‐2 but not HU‐HSA‐3, whereas sodium oxamate decreased them in HU‐HSA‐3 with limited effects in HU‐HSA‐2. In HU‐HSA‐3, <italic toggle="no">LDHA</italic> and <italic toggle="no">LDHB</italic> knockout clones decreased SREBP2 expression and reduced the number of lipid droplets. Fluvastatin, a cholesterol metabolism inhibitor, inhibited HSA cell growth in vitro but did not significantly suppress tumour growth in two HSA patient‐derived xenograft (PDX) models. In contrast, combined fluvastatin and dipyridamole treatment inhibited proliferation in vitro and tumour growth in PDX models. Collectively, these results suggest a context‐dependent association between LDH and cholesterol/lipid metabolism in canine HSA cell lines and provide a rationale for further evaluation of combined cholesterol pathway inhibition.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vco70097-kwd-0001">combination</kwd><kwd id="vco70097-kwd-0002">drug therapy</kwd><kwd id="vco70097-kwd-0003">gene expression profiling</kwd><kwd id="vco70097-kwd-0004">histones</kwd><kwd id="vco70097-kwd-0005">neoplasms</kwd><kwd id="vco70097-kwd-0006">neoplasm transplantation</kwd><kwd id="vco70097-kwd-0007">vascular tissue</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Japan Society for the Promotion of Science</institution><institution-id institution-id-type="doi">10.13039/501100001691</institution-id></institution-wrap>
+</funding-source><award-id>22K06020</award-id><award-id>25K02164</award-id><award-id>23KJ0056</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>&gt;Faculty of Veterinary Medicine, Hokkaido University</institution></institution-wrap>
+</funding-source></award-group><award-group id="funding-0003"><funding-source>
+<institution-wrap><institution>Donations from the general public</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="6"/><table-count count="0"/><page-count count="12"/><word-count count="5900"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:08.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="vco70097-body-0001"><sec id="vco70097-sec-0001"><label>1</label><title>Introduction</title><p>Tumour cells exhibit altered metabolism, including aerobic glycolysis (the Warburg effect), which generates abundant lactate. High lactate concentrations in the tumour microenvironment are associated with aggressive behaviour and poor prognosis, and lactate can promote tumour progression through effects on tumour and stromal tissues [<xref rid="vco70097-bib-0001" ref-type="bibr">1</xref>]. Lactate levels are regulated by lactate dehydrogenase (LDH), which catalyses the interconversion of pyruvate and lactate while regenerating NAD<sup>+</sup> from NADH [<xref rid="vco70097-bib-0002" ref-type="bibr">2</xref>]. LDH functions as a tetramer composed of LDHA and LDHB subunits, and isoform composition and subcellular localization can vary across tissues and tumours. Notably, nuclear localization of LDHA has been reported in some contexts, supporting potential noncanonical roles linking metabolism to chromatin regulation [<xref rid="vco70097-bib-0003" ref-type="bibr">3</xref>]. Indeed, lactate is also associated with epigenetic regulation. Histone lactylation is a lactate‐derived posttranslational modification whose global level correlates with intracellular lactate concentration and can influence transcriptional programmes relevant to cancer biology [<xref rid="vco70097-bib-0004" ref-type="bibr">4</xref>, <xref rid="vco70097-bib-0005" ref-type="bibr">5</xref>, <xref rid="vco70097-bib-0006" ref-type="bibr">6</xref>].</p><p>Beyond glycolysis, tumour cells extensively reprogram lipid metabolism. Cholesterol uptake and biosynthesis support membrane biogenesis and oncogenic signalling [<xref rid="vco70097-bib-0007" ref-type="bibr">7</xref>], and tumour cells store excess cholesterol as cholesteryl esters within lipid droplets [<xref rid="vco70097-bib-0008" ref-type="bibr">8</xref>]. Nutrient‐sensing pathways such as the mechanistic target of rapamycin complex 1 (mTORC1) can promote the activation of sterol regulatory element‐binding proteins (SREBPs) and lipogenesis [<xref rid="vco70097-bib-0009" ref-type="bibr">9</xref>]. Statins inhibit HMG‐CoA reductase, but their efficacy is often limited by sterol‐regulated feedback mediated by SREBP2, a master transcription factor for cholesterol biosynthesis genes [<xref rid="vco70097-bib-0010" ref-type="bibr">10</xref>, <xref rid="vco70097-bib-0011" ref-type="bibr">11</xref>]. Dipyridamole, an anti‐platelet agent and vasodilator, inhibits SREBP2 maturation and can enhance the anti‐tumour effect of statins in human cancers [<xref rid="vco70097-bib-0010" ref-type="bibr">10</xref>, <xref rid="vco70097-bib-0011" ref-type="bibr">11</xref>, <xref rid="vco70097-bib-0012" ref-type="bibr">12</xref>].</p><p>Canine hemangiosarcoma (HSA) is a highly malignant vascular endothelial tumour with poor prognosis. Standard treatment consists of surgical resection followed by adjuvant chemotherapy, yet the reported 2‐year survival rate remains as low as 3.8% [<xref rid="vco70097-bib-0013" ref-type="bibr">13</xref>, <xref rid="vco70097-bib-0014" ref-type="bibr">14</xref>]. Visceral HSA is frequently diagnosed at an advanced stage because metastasis is often present at diagnosis or develops shortly thereafter [<xref rid="vco70097-bib-0013" ref-type="bibr">13</xref>, <xref rid="vco70097-bib-0015" ref-type="bibr">15</xref>]. Thus, multimodal treatment rarely achieves long‐term disease control in dogs with splenic HSA [<xref rid="vco70097-bib-0013" ref-type="bibr">13</xref>, <xref rid="vco70097-bib-0014" ref-type="bibr">14</xref>, <xref rid="vco70097-bib-0015" ref-type="bibr">15</xref>]. Although molecular profiling has identified candidate therapeutic targets, no molecularly targeted therapy has been established as a standard adjuvant treatment for canine HSA [<xref rid="vco70097-bib-0016" ref-type="bibr">16</xref>, <xref rid="vco70097-bib-0017" ref-type="bibr">17</xref>]. These limitations highlight the need to identify biological pathways that support HSA growth and progression. Given that HSA is an endothelial cell tumour and endothelial cells rely primarily on glycolysis even under aerobic conditions [<xref rid="vco70097-bib-0018" ref-type="bibr">18</xref>], lactate metabolism may be associated with HSA biology. However, the role of LDH in HSA remains largely unexplored.</p><p>In this study, we investigated whether LDH is involved in canine HSA biology. We first perturbed LDH using (R)‐GNE‐140, a dual inhibitor of LDHA and LDHB, and sodium oxamate, a pyruvate analogue and competitive LDH inhibitor, as well as LDHA/LDHB knockout in canine HSA cell lines. These analyses identified an association between LDH perturbation and cholesterol/lipid metabolism, which led us to evaluate cholesterol biosynthesis inhibition with fluvastatin in vitro and in patient‐derived xenograft (PDX) models. Since statin efficacy can be limited by SREBP2‐mediated feedback, we further tested fluvastatin in combination with dipyridamole to attenuate this feedback.</p></sec><sec sec-type="materials-and-methods" id="vco70097-sec-0002"><label>2</label><title>Materials and Methods</title><p>
+<xref rid="vco70097-supitem-0001" ref-type="supplementary-material">Supporting Information</xref> includes full methods, Figure <xref rid="vco70097-supitem-0001" ref-type="supplementary-material">S1</xref> and Tables <xref rid="vco70097-supitem-0001" ref-type="supplementary-material">S1–S5</xref>.</p><sec id="vco70097-sec-0003"><label>2.1</label><title>Cell Culture</title><p>Two canine HSA cell lines (HU‐HSA‐2 and HU‐HSA‐3) were previously established from dogs with splenic hemangiosarcoma [<xref rid="vco70097-bib-0006" ref-type="bibr">6</xref>]. 293T cells were obtained from RIKEN BioResource Research Center. Cells were cultured in Dulbecco's Modified Eagle Medium (DMEM; #044‐29765, FUJIFILM Wako Pure Chemical Corporation, Osaka, Japan) supplemented with 10% foetal bovine serum (FBS; #10270‐106, Thermo Fisher Scientific, Waltham, Massachusetts, USA) and penicillin–streptomycin (P/S; #168‐23191, FUJIFILM Wako) at 37°C with 5% CO<sub>2</sub>.</p></sec><sec id="vco70097-sec-0004"><label>2.2</label><title>Cell Line Authentication Statement</title><p>No additional authentication was performed in this study. HU‐HSA‐2 and HU‐HSA‐3 cells were established and authenticated in our previous study [<xref rid="vco70097-bib-0006" ref-type="bibr">6</xref>]. 293T cells were authenticated in RIKEN BioResource Research Center (RCB2202).</p></sec><sec id="vco70097-sec-0005"><label>2.3</label><title>
+<styled-content style="fixed-case" toggle="no">LDHA</styled-content> and <styled-content style="fixed-case" toggle="no">LDHB</styled-content> Knockout Cell Generation</title><p>293T cells were transfected with lentiCRISPRv2 containing designed single guide RNAs (sgRNAs), HIV‐gp and VSV‐G using Lipofectamine 3000 with P3000 reagent (#L300015, Thermo Fisher Scientific) in Opti‐MEM (#31985070, Thermo Fisher Scientific) according to the manufacturer's instructions. Forty‐eight hours after transfection, the medium was filtered and collected as viral solutions. Selection was done with medium containing puromycin. Cells were seeded into 96‐well plates at a density of 0.5 cells per well to obtain clones.</p></sec><sec id="vco70097-sec-0006"><label>2.4</label><title>Cell Proliferation Assay</title><p>The number of live cells was counted using Countess II (AMQAX1000, Thermo) or using Cell Counting Kit‐8 (CCK‐8; #343‐07623, Dojindo Laboratories, Kumamoto, Japan) according to the manufacturer's instructions. Relative viability was calculated by setting control samples as 100%. KyPlot 6.0 software (KyensLab Inc., Tokyo, Japan) was used to generate survival curves [<xref rid="vco70097-bib-0019" ref-type="bibr">19</xref>].</p></sec><sec id="vco70097-sec-0007"><label>2.5</label><title>Protein Extraction and Western Blotting</title><p>SDS lysis buffer was added to cultured cells after washing with phosphate‐buffered saline (PBS) twice. Protein concentrations were measured with TaKaRa BCA Protein Assay Kit (#T9300A, Takara Bio Inc., Kusatsu, Shiga, Japan). Proteins were separated on 8%–18% SDS‐polyacrylamide gels. Protein‐transferred membranes were blocked with 3% skim milk in Tris‐buffered saline with 0.05% Tween20 (TBST) for 1 h at room temperature (RT) and incubated with primary antibodies overnight at 4°C. Membranes were then incubated with the corresponding secondary antibodies. Antibodies used in this study are listed in Table <xref rid="vco70097-supitem-0001" ref-type="supplementary-material">S1</xref>.</p></sec><sec id="vco70097-sec-0008"><label>2.6</label><title>
+<styled-content style="fixed-case" toggle="no">mRNA</styled-content>‐Seq</title><p>HU‐HSA‐2 cells were treated with DMSO or 10 μM (R)‐GNE‐140 for 72 h in triplicate. Sequence reads were mapped to ROS_Cfam_1.0 (CanFam 4) using STAR [<xref rid="vco70097-bib-0020" ref-type="bibr">20</xref>], and expression levels were estimated using RSEM [<xref rid="vco70097-bib-0021" ref-type="bibr">21</xref>]. Differential expression analysis was performed using edgeR, and gene expression profiles were analysed by gene set enrichment analysis (GSEA) v4.1.0 [<xref rid="vco70097-bib-0022" ref-type="bibr">22</xref>, <xref rid="vco70097-bib-0023" ref-type="bibr">23</xref>]. Gene Ontology analysis was conducted using Metascape [<xref rid="vco70097-bib-0024" ref-type="bibr">24</xref>].</p></sec><sec id="vco70097-sec-0009"><label>2.7</label><title>
+<styled-content style="fixed-case" toggle="no">RNA</styled-content> Extraction and Reverse Transcription Quantitative Polymerase Chain Reaction (<styled-content style="fixed-case" toggle="no">RT</styled-content>‐<styled-content style="fixed-case" toggle="no">qPCR</styled-content>)</title><p>Total RNA was extracted by using TriPure Isolation Reagent (#11667157001, Roche, Basel, Switzerland), and reverse transcription was performed using PrimeScript Reverse Transcriptase II (#2690A, Takara Bio) according to the manufacturer's instructions. qPCR was performed using the cDNAs and primers listed in Table <xref rid="vco70097-supitem-0001" ref-type="supplementary-material">S2</xref>. Results were normalised based on the geometric mean of reference genes, which were selected from seven potential internal controls (<italic toggle="yes">RPL32, RPL13A, TBP, YWHAZ, HMBS, B2M</italic> and <italic toggle="yes">ACTB</italic>) using geNorm software [<xref rid="vco70097-bib-0025" ref-type="bibr">25</xref>]. Selected reference genes for each experiment are listed in Table <xref rid="vco70097-supitem-0001" ref-type="supplementary-material">S3</xref>.</p></sec><sec id="vco70097-sec-0010"><label>2.8</label><title>Lipid Droplet Staining</title><p>For visualisation of lipid droplets, scramble, <italic toggle="yes">LDHA</italic> and <italic toggle="yes">LDHB</italic> knockout HU‐HSA‐3 clones were fixed with 4% paraformaldehyde for 7.5 min at RT, and stained with Lipi‐Green (#LD02, Dojindo) diluted in PBS according to the manufacturer's instructions. Images were acquired using a confocal laser microscope (LSM 800, Carl Zeiss, Oberkochen, Germany). For quantification of lipid droplets, 30 confocal images (one cell per image) were analysed for each clone and quantified using ImageJ [<xref rid="vco70097-bib-0026" ref-type="bibr">26</xref>]. Individual cells were manually outlined as regions of interest. Images were converted to 8‐bit and thresholded using Li's method (dark background) [<xref rid="vco70097-bib-0027" ref-type="bibr">27</xref>]. A binary mask was generated, droplets were separated using the watershed algorithm, and particles were quantified with Analyze Particles (size: 0.0005–0.10; circularity: 0–1.00).</p></sec><sec id="vco70097-sec-0011"><label>2.9</label><title>Animal Studies</title><p>All mouse experiments were performed under the guidelines (protocol number: 20‐0083, 21‐0062, 25‐0062). Female 4‐ to 8‐week‐old KSN/Slc mice (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Mus musculus</italic>
+</styled-content>, Japan SLC Inc.) were used for experiments. PDX tumour fragments were transplanted subcutaneously in the right flank of mice. Tumour volumes were calculated using the formula: volume = (length × width<sup>2</sup>)/2. When the tumour volume reached 100 mm<sup>3</sup>, mice were allocated to groups, and treatments were started. For HU‐HSAPDX‐3 and HU‐HSAPDX‐5, mice received intraperitoneal fluvastatin (30 mg/kg) or PBS every other day for up to 30 days or until tumours reached 1 cm<sup>3</sup>. For HU‐HSAPDX‐6 and HU‐HSAPDX‐7, mice received oral fluvastatin (50 mg/kg) and/or intraperitoneal dipyridamole (120 mg/kg) daily for 2 weeks. PBS and dipyridamole solvent served as vehicle controls. Mice were euthanized with CO<sub>2</sub> at the end of treatment.</p></sec><sec id="vco70097-sec-0012"><label>2.10</label><title>Statistical Analysis</title><p>Statistical analyses were performed with Microsoft Excel (version 2019) and R software (version 4.2.0). For in vivo experiments, tumour growth was analysed with two‐way ANOVA. Cell proliferation was analysed with two‐way ANOVA and Dunnett's test. Statistical comparisons for lipid droplet quantification and qPCR among the three groups (scramble, LDHA knockout and LDHB knockout clones) were performed using the Kruskal‐Wallis test. Dunn's multiple comparison test with Benjamini–Hochberg correction was subsequently used for post hoc analysis.</p></sec></sec><sec sec-type="results" id="vco70097-sec-0013"><label>3</label><title>Results</title><sec id="vco70097-sec-0014"><label>3.1</label><title>
+<styled-content style="fixed-case" toggle="no">LDH</styled-content> Is Associated With Cholesterol/Lipid Metabolic Pathways in <styled-content style="fixed-case" toggle="no">HU</styled-content>‐<styled-content style="fixed-case" toggle="no">HSA</styled-content>‐2 and <styled-content style="fixed-case" toggle="no">HU</styled-content>‐<styled-content style="fixed-case" toggle="no">HSA</styled-content>‐3 Cell Lines</title><p>To investigate the role of LDH activity in HSA cells, we evaluated the effects of (R)‐GNE‐140, a dual inhibitor of LDHA and LDHB, on cell proliferation and global histone lactylation levels in two HSA cell lines (HU‐HSA‐2 and HU‐HSA‐3). Given that lactate can serve as a substrate for histone lactylation, we monitored global histone lactylation levels as a surrogate readout of the downstream effect of LDH inhibition. (R)‐GNE‐140 significantly suppressed proliferation of both HU‐HSA‐2 and HU‐HSA‐3 in vitro (Figure <xref rid="vco70097-fig-0001" ref-type="fig">1A</xref>). In HU‐HSA‐2, LDHA and LDHB protein levels were modestly increased after (R)‐GNE‐140 treatment, possibly reflecting compensatory upregulation, whereas no obvious change was observed in HU‐HSA‐3 (Figure <xref rid="vco70097-fig-0001" ref-type="fig">1B</xref>). Global histone lactylation levels were reduced in both cell lines (Figure <xref rid="vco70097-fig-0001" ref-type="fig">1B</xref>). Next, to identify gene expression changes associated with LDH inhibition, we performed mRNA‐seq on HU‐HSA‐2 cells treated with (R)‐GNE‐140 because HU‐HSA‐2 showed a more pronounced anti‐areproliferative response. GSEA revealed that multiple cholesterol/lipid metabolism gene sets were among the top 10 negatively enriched pathways (Figure <xref rid="vco70097-fig-0001" ref-type="fig">1C,D</xref>), and Gene Ontology enrichment analysis using Metascape of significantly downregulated genes (≥ 2‐fold; <italic toggle="yes">q</italic> &lt; 0.05) similarly highlighted terms related to cholesterol/lipid metabolism (Figure <xref rid="vco70097-fig-0001" ref-type="fig">1E</xref>). Furthermore, downregulation of representative cholesterol/lipid metabolism genes was validated by RT–qPCR in HU‐HSA‐2 (Figure <xref rid="vco70097-fig-0001" ref-type="fig">1F</xref>). In contrast, (R)‐GNE‐140 did not significantly reduce the expression levels of representative cholesterol/lipid metabolism genes in HU‐HSA‐3 (Figure <xref rid="vco70097-fig-0001" ref-type="fig">1F</xref>).</p><fig position="float" fig-type="FIGURE" id="vco70097-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>(R)‐GNE‐140 represses HSA cell proliferation and is associated with suppression of cholesterol/lipid metabolism in HU‐HSA‐2. (A) Cell proliferation curves of HU‐HSA‐2 and HU‐HSA‐3 treated with indicated concentrations of (R)‐GNE‐140. **<italic toggle="yes">p</italic> &lt; 0.01, ***<italic toggle="yes">p</italic> &lt; 0.001. Dunnett's test. Data are presented as average ± SD (<italic toggle="yes">n</italic> = 3). (B) Western blotting analysis for HU‐HSA‐2 and HU‐HSA‐3 cells 48 h after treatment with indicated concentrations of (R)‐GNE‐140 (0 μM is the DMSO control). (C–E) GSEA and Metascape analyses of HU‐HSA‐2 cells treated with 10 μM (R)‐GNE‐140 for 72 h compared to DMSO controls. (C) Dot plot of the top 10 negatively enriched pathways in GSEA. (D) GSEA enrichment plot (left) and heat map (right) of HALLMARK_CHOLESTEROL_HOMEOSTASIS gene set. (E) Gene Ontology enrichment analysis results generated using Metascape. (F) RT‐qPCR analysis of representative cholesterol/lipid metabolism genes in HU‐HSA‐2 cells treated with 10 μM (R)‐GNE‐140 or DMSO for 72 h and in HU‐HSA‐3 cells treated with DMSO or 30 μM (R)‐GNE‐140 for 48 h. <italic toggle="yes">B2M</italic> and <italic toggle="yes">TBP</italic> were used in HU‐HSA‐2, and <italic toggle="yes">RPL32</italic> and <italic toggle="yes">HMBS</italic> were used in HU‐HSA‐3 as reference genes. Data are shown relative to DMSO controls (DMSO = 1) and as average ± SD (<italic toggle="yes">n</italic> = 3).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VCO-24-769-g006.webp"/></fig><p>Alternatively, sodium oxamate, a pyruvate analogue and competitive inhibitor of LDH, suppressed the proliferation of both HU‐HSA‐2 and HU‐HSA‐3 in vitro in a dose‐dependent manner (Figure <xref rid="vco70097-fig-0002" ref-type="fig">2A</xref>). Although LDHA and LDHB protein levels were not altered, sodium oxamate decreased global histone lactylation levels in both cell lines (Figure <xref rid="vco70097-fig-0002" ref-type="fig">2B</xref>). The expression levels of representative cholesterol/lipid metabolism genes were markedly reduced in HU‐HSA‐3, whereas changes in HU‐HSA‐2 were limited (Figure <xref rid="vco70097-fig-0002" ref-type="fig">2C</xref>).</p><fig position="float" fig-type="FIGURE" id="vco70097-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Sodium oxamate represses HSA cell proliferation and is associated with suppression of cholesterol/lipid metabolism in HU‐HSA‐3. (A) Cell proliferation curves of HU‐HSA‐2 and HU‐HSA‐3 treated with indicated concentrations of sodium oxamate. **<italic toggle="yes">p</italic> &lt; 0.01, ***<italic toggle="yes">p</italic> &lt; 0.001. Dunnett's test. Data are presented as average ± SD (<italic toggle="yes">n</italic> = 3). (B) Western blotting analysis for HU‐HSA‐2 and HU‐HSA‐3 cells 48 h after treatment with indicated concentrations of sodium oxamate (0 mM is the DMEM control). (C) RT‐qPCR analysis of representative cholesterol/lipid metabolism genes in HU‐HSA‐2 and HU‐HSA‐3 cells treated with 10 mM sodium oxamate (SO) or DMEM (control) for 48 h. <italic toggle="yes">RPL32</italic> and <italic toggle="yes">YWHAZ</italic> were used as reference genes. Data are shown relative to DMEM controls (DMEM = 1) and as average ± SD (<italic toggle="yes">n</italic> = 3).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VCO-24-769-g002.webp"/></fig><p>To directly assess the contributions of LDHA and LDHB to cholesterol/lipid metabolism gene expression, we generated LDHA‐ and LDHB‐knockout HU‐HSA‐3 clones (LDHA KO #1–4, LDHB KO #1–4, Figure <xref rid="vco70097-fig-0003" ref-type="fig">3A</xref>). The expression levels of SREBP2 (<italic toggle="yes">SREBF2</italic>), a key regulator of cholesterol homeostasis, were reduced in both LDHA‐ and LDHB‐knockout clones (Figure <xref rid="vco70097-fig-0003" ref-type="fig">3A</xref>). Global histone lactylation levels were decreased in LDHA‐knockout clones but were not consistently altered across LDHB‐knockout clones (Figure <xref rid="vco70097-fig-0003" ref-type="fig">3A</xref>). Cholesterol/lipid metabolism genes were broadly downregulated in LDHA‐knockout clones, whereas LDHB‐knockout clones showed variable effects (Figure <xref rid="vco70097-fig-0003" ref-type="fig">3B</xref>). To assess the functional effects on intracellular lipid storage, we stained and quantified lipid droplets in HU‐HSA‐3 knockout clones. Both <italic toggle="yes">LDHA</italic> and <italic toggle="yes">LDHB</italic> knockout clones showed reduced lipid droplet numbers compared to scramble controls (Figure <xref rid="vco70097-fig-0004" ref-type="fig">4A–C</xref>).</p><fig position="float" fig-type="FIGURE" id="vco70097-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>
+<italic toggle="yes">LDHA</italic> knockout was associated with downregulation of cholesterol/lipid metabolism genes. (A) Western blot analysis for scramble (control), <italic toggle="yes">LDHA</italic> knockout (LDHA KO) and <italic toggle="yes">LDHB</italic> knockout (LDHB KO) HU‐HSA‐3 clones. (B) RT‐qPCR analysis of cholesterol metabolism/lipid metabolism genes in HU‐HSA‐3 clones. Gene expression was normalised to Scramble #1. Data are presented as average ± SD (<italic toggle="yes">n</italic> = 3). <italic toggle="yes">HMBS</italic> and <italic toggle="yes">B2M</italic> were used as reference genes. *<italic toggle="yes">p</italic> &lt; 0.05, **<italic toggle="yes">p</italic> &lt; 0.01, ***<italic toggle="yes">p</italic> &lt; 0.001. Dunnett's test.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VCO-24-769-g001.webp"/></fig><fig position="float" fig-type="FIGURE" id="vco70097-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>LDH knockout suppresses lipid droplet synthesis. (A) Representative images of HU‐HSA‐3 scramble control clones (#1 and #2), LDHA KO clones (#2 and #3) and LDHB KO clones (#1 and #3). Images show differential interference contrast (DIC), lipid droplet staining (Lipid) and merged images. Scale bars = 10 μm. (B) Box plots showing the number of lipid droplets per cell in individual clones (30 cells per clone). (C) Box plots showing the number of lipid droplets per cell in the pooled populations. (Scramble, <italic toggle="yes">n</italic> = 60; LDHA KO, <italic toggle="yes">n</italic> = 120; LDHB KO, <italic toggle="yes">n</italic> = 120). ***<italic toggle="yes">p</italic> &lt; 0.001. Kruskal–Wallis test followed by Dunn's multiple comparisons test.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="VCO-24-769-g003.webp"/></fig><p>Together, these results suggest that LDH inhibition and genetic loss are associated with changes in cholesterol/lipid metabolism gene expression, and that responsiveness to LDH inhibitors differs between HU‐HSA‐2 and HU‐HSA‐3 cell lines.</p></sec><sec id="vco70097-sec-0015"><label>3.2</label><title>Statins Inhibit <styled-content style="fixed-case" toggle="no">HU</styled-content>‐<styled-content style="fixed-case" toggle="no">HSA</styled-content> Cell Proliferation in Vitro, and Fluvastatin Plus Dipyridamole Suppresses <styled-content style="fixed-case" toggle="no">HSA PDX</styled-content> Tumour Growth</title><p>Given the observed association between LDH perturbation and cholesterol/lipid metabolism, together with reduced SREBP2 (<italic toggle="yes">SREBF2</italic>) levels, we assessed whether inhibition of the cholesterol biosynthesis pathway with statins suppresses HSA cell growth. Fluvastatin and rosuvastatin, HMG‐CoA reductase inhibitors, significantly reduced cell growth of both HU‐HSA‐2 and HU‐HSA‐3 cells in vitro (Figure <xref rid="vco70097-fig-0005" ref-type="fig">5A,B</xref>). Fluvastatin increased cleaved caspase‐3 levels, an apoptosis marker, in both cell lines, and it reduced phospho‐histone H3 (pH3S10) levels in HU‐HSA‐3 (Figure <xref rid="vco70097-fig-0005" ref-type="fig">5C</xref>). To assess its anti‐tumour activity in vivo, we treated canine HSA PDX models (HU‐HSAPDX‐3 and HU‐HSAPDX‐5) with fluvastatin intraperitoneally; however, no statistically significant suppression of tumour growth was observed in either model (Figure <xref rid="vco70097-fig-0005" ref-type="fig">5D</xref>).</p><fig position="float" fig-type="FIGURE" id="vco70097-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>Statins inhibit HSA cell proliferation in vitro. (A, B) Cell proliferation curves of HU‐HSA‐2 and HU‐HSA‐3 treated with indicated concentrations of fluvastatin (A) or rosuvastatin (B). *<italic toggle="yes">p</italic> &lt; 0.05, **<italic toggle="yes">p</italic> &lt; 0.01, ***<italic toggle="yes">p</italic> &lt; 0.001. Dunnett's test. Data are presented as mean ± SD (<italic toggle="yes">n</italic> = 3). (C) Western blot analysis for HU‐HSA‐2 and HU‐HSA‐3 treated with DMSO or 10 μM fluvastatin for 48 h. (D) Tumour growth curves of HU‐HSAPDX‐3 and HU‐HSAPDX‐5 treated with PBS or fluvastatin (Fv) intraperitoneally. <italic toggle="yes">n.s</italic>., not significant. Two‐way ANOVA.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="VCO-24-769-g004.webp"/></fig><p>To enhance the inhibitory effect on the cholesterol biosynthesis pathway, we evaluated fluvastatin in combination with dipyridamole. Dipyridamole reduced HU‐HSA‐2 and HU‐HSA‐3 cell viability in vitro in the micromolar range (Figure <xref rid="vco70097-fig-0006" ref-type="fig">6A</xref>), and co‐treatment with fluvastatin produced overall additive effects in both cell lines (ZIP synergy score: 7.656 ± 1.2 for HU‐HSA‐2 and 4.236 ± 0.96 for HU‐HSA‐3; Figure <xref rid="vco70097-fig-0006" ref-type="fig">6B</xref>). Finally, we treated canine HSA PDX models (HU‐HSAPDX‐6 and HU‐HSAPDX‐7) with fluvastatin (p.o.) and/or dipyridamole (i.p.). While dipyridamole monotherapy showed modest tumour growth inhibition, combination treatment resulted in greater tumour growth reduction in both PDX models (Figure <xref rid="vco70097-fig-0006" ref-type="fig">6C</xref>). Body weight remained stable across treatment groups (Figure <xref rid="vco70097-fig-0006" ref-type="fig">6D</xref>).</p><fig position="float" fig-type="FIGURE" id="vco70097-fig-0006" orientation="portrait"><label>FIGURE 6</label><caption><p>Co‐treatment with fluvastatin and dipyridamole suppresses PDX tumour growth. (A) Survival curves and IC<sub>50</sub> values for HU‐HSA‐2 (top) and HU‐HSA‐3 (bottom) cells treated with dipyridamole for 48 h. (B) Inhibition matrices (left) and synergy maps (right) for HU‐HSA‐2 (top) and HU‐HSA‐3 (bottom) cells treated with dipyridamole and fluvastatin. Values in the inhibition matrices are presented as mean ± SD (<italic toggle="yes">n</italic> = 3). Synergy was evaluated using the ZIP model. ZIP synergy scores are shown. The most synergistic area is boxed. (C) Tumour growth curves of HU‐HSAPDX‐6 and HU‐HSAPDX‐7 treated with vehicle (Ve) or dipyridamole (Dp) in combination with PBS or fluvastatin (Fv). **<italic toggle="yes">p</italic> &lt; 0.01, ***<italic toggle="yes">p</italic> &lt; 0.001. Two‐way ANOVA. Data are presented as mean ± SD (<italic toggle="yes">n</italic> = 6–8 per group). (D) Body weight plots of individual mice in the co‐treatment experiments for HU‐HSAPDX‐6 and HU‐HSAPDX‐7.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="VCO-24-769-g005.webp"/></fig><p>These results indicate that although fluvastatin monotherapy showed limited activity in vivo, co‐treatment with dipyridamole could enhance tumour growth inhibition in PDX models.</p></sec></sec><sec sec-type="discussion" id="vco70097-sec-0016"><label>4</label><title>Discussion</title><p>Given that canine HSA remains difficult to control, identifying biological pathways that support tumour growth and dissemination is important for developing new therapeutic strategies. Our results support a functional association between LDH and cholesterol/lipid metabolism in HSA cells and suggest that LDH‐associated cholesterol/lipid metabolism may represent a candidate therapeutic target, particularly when SREBP2‐mediated sterol‐regulated feedback is concurrently targeted.</p><p>Based on its canonical role, LDH perturbation would be expected primarily to affect lactate‐associated metabolism and glycolysis. It was therefore notable that transcriptome profiling of (R)‐GNE‐140 treated HU‐HSA‐2 cells identified cholesterol/lipid metabolism gene sets among the most negatively enriched pathways. However, our results indicate that the relationship between LDH perturbation and cholesterol/lipid metabolism is context dependent. In HU‐HSA‐2, (R)‐GNE‐140 suppressed representative cholesterol/lipid metabolism genes, whereas (R)‐GNE‐140 did not comparably suppress them in HU‐HSA‐3. Conversely, sodium oxamate reduced cholesterol/lipid metabolism gene expression in HU‐HSA‐3 but not HU‐HSA‐2. This difference may reflect biological heterogeneity at both the inter‐tumour level (patient‐to‐patient differences) and the intra‐tumour level (distinct subpopulations within a tumour tissue) [<xref rid="vco70097-bib-0028" ref-type="bibr">28</xref>]. Our knockout experiments further suggest that LDHA plays an important role in regulating cholesterol/lipid metabolism gene expression in HU‐HSA‐3. <italic toggle="yes">LDHA</italic> knockout clones showed consistent reductions in their expressions, whereas <italic toggle="yes">LDHB</italic> knockout clones showed variable effects. In parallel, global histone lactylation decreased robustly in LDHA knockout clones but was not consistently altered across LDHB knockout clones. These findings suggest that cholesterol/lipid metabolism gene regulation is more tightly coupled to LDHA than to LDHB alone, potentially reflecting isoform‐specific substrate preferences and compartmentalization (e.g., nuclear LDHA and mitochondrial‐associated LDHB in some contexts) [<xref rid="vco70097-bib-0002" ref-type="bibr">2</xref>, <xref rid="vco70097-bib-0003" ref-type="bibr">3</xref>, <xref rid="vco70097-bib-0029" ref-type="bibr">29</xref>]. However, <italic toggle="yes">LDHB</italic> knockout clones also showed reduced SREBP2 protein levels and decreased lipid droplet numbers. This suggests that LDHB also contributes to cholesterol biosynthesis, possibly through mechanisms different from LDHA. To define how broadly this LDH‐cholesterol/lipid metabolism relationship applies to HSA pathogenesis and to fully understand its mechanism, additional HSA models such as other primary cell lines, cell line‐derived xenografts and PDX models, should be studied.</p><p>Mechanistically, LDH inhibition may modulate cholesterol/lipid metabolism through coupled redox control and lactate‐linked chromatin regulation. The LDH reaction couples pyruvate‐lactate interconversion to the regeneration of cytosolic NAD<sup>+</sup> from NADH [<xref rid="vco70097-bib-0030" ref-type="bibr">30</xref>, <xref rid="vco70097-bib-0031" ref-type="bibr">31</xref>]. LDH inhibition can promote reductive stress (an increased cytosolic NADH/NAD<sup>+</sup> ratio), which can constrain glycolytic flux and downstream acetyl‐CoA production [<xref rid="vco70097-bib-0030" ref-type="bibr">30</xref>, <xref rid="vco70097-bib-0031" ref-type="bibr">31</xref>]. These metabolic changes potentially attenuate nutrient‐sensing pathways such as the mTORC1 pathway, which in turn suppresses SREBP activation and the subsequent transcriptional programme for cholesterol biosynthesis [<xref rid="vco70097-bib-0009" ref-type="bibr">9</xref>, <xref rid="vco70097-bib-0032" ref-type="bibr">32</xref>]. Consistent with this, our HU‐HSA‐2 transcriptome analysis showed coordinated downregulation of cholesterol/lipid gene sets with reduced mTORC1 signalling following (R)‐GNE‐140 exposure. In parallel, reduced intracellular lactate availability may limit the substrate for histone lactylation [<xref rid="vco70097-bib-0004" ref-type="bibr">4</xref>, <xref rid="vco70097-bib-0006" ref-type="bibr">6</xref>]. The concurrent reduction in global histone lactylation and lipid droplet accumulation observed in LDHA‐knockout HU‐HSA‐3 cells suggests the possibility that histone lactylation contributes to the transcriptional maintenance of cholesterol/lipid pathways. Establishing a direct causal link, however, requires demonstrating that lactylation marks are specifically enriched at the promoters or other regulatory regions of these metabolic genes.</p><p>The inhibitory effects on LDH exerted by small‐molecule inhibitors and genetic knockout should be interpreted with caution. (R)‐GNE‐140 is a potent small‐molecule LDH inhibitor whose binding is reported to be NADH‐dependent, likely reflecting preferential engagement of the NADH‐bound enzyme state [<xref rid="vco70097-bib-0033" ref-type="bibr">33</xref>]. By contrast, sodium oxamate is a pyruvate analogue that competitively inhibits the substrate‐binding site on the LDH‐NADH complex [<xref rid="vco70097-bib-0034" ref-type="bibr">34</xref>]. Given that sodium oxamate competes with intracellular pyruvate, its efficacy is expected to vary according to pyruvate abundance and the broader metabolic state. Specifically, HU‐HSA‐3 cells rely more heavily on glucose for ATP production than HU‐HSA‐2 [<xref rid="vco70097-bib-0006" ref-type="bibr">6</xref>]. Consequently, sodium oxamate might perturb pyruvate metabolism and redox homeostasis beyond simple LDH inhibition, potentially contributing to the observed decrease in cholesterol/lipid gene expression in HU‐HSA‐3 cells [<xref rid="vco70097-bib-0034" ref-type="bibr">34</xref>, <xref rid="vco70097-bib-0035" ref-type="bibr">35</xref>]. Furthermore, knocking out either LDHA or LDHB can induce compensatory remodelling of LDH tetramers, whereas small‐molecule inhibitors suppress the activity of all LDH tetramers regardless of their subunit composition [<xref rid="vco70097-bib-0036" ref-type="bibr">36</xref>, <xref rid="vco70097-bib-0037" ref-type="bibr">37</xref>]. Collectively, while these factors have to be carefully taken into account, our data indicate an association between LDH and cholesterol/lipid metabolism.</p><p>The enhanced anti‐tumour activity of the fluvastatin‐dipyridamole combination in our PDX models is consistent with prior human cancer studies [<xref rid="vco70097-bib-0010" ref-type="bibr">10</xref>, <xref rid="vco70097-bib-0011" ref-type="bibr">11</xref>]. Statin‐mediated inhibition of HMG‐CoA reductase can activate an SREBP2‐driven sterol‐regulated feedback response that limits statin cytotoxicity, whereas dipyridamole attenuates this response [<xref rid="vco70097-bib-0010" ref-type="bibr">10</xref>, <xref rid="vco70097-bib-0011" ref-type="bibr">11</xref>]. In both co‐treated HSA PDX models (HU‐HSAPDX‐6 and HU‐HSAPDX‐7), tumour growth was significantly delayed compared with either fluvastatin or dipyridamole monotherapy; however, co‐treatment did not induce overt tumour regression. This suggests that fluvastatin‐dipyridamole co‐treatment might be insufficient to shrink established tumours at least under the tested conditions. Nonetheless, a cytostatic effect may still have clinical utility in canine HSA, in which metastasis often occurs prior to or shortly after diagnosis, and systemic therapy is commonly conducted following surgical removal of primary tumours [<xref rid="vco70097-bib-0038" ref-type="bibr">38</xref>, <xref rid="vco70097-bib-0039" ref-type="bibr">39</xref>]. Although doxorubicin‐based adjuvant therapy is associated with longer survival than surgery alone, overall outcomes remain poor [<xref rid="vco70097-bib-0040" ref-type="bibr">40</xref>]. Accordingly, additional systemic strategies that delay metastatic/disseminating progression may improve patient prognosis. Therefore, it may be more clinically relevant to evaluate the efficacy of fluvastatin‐dipyridamole co‐treatment in metastatic or disseminating conditions. To this end, the development of HSA models such as cell‐line‐derived xenografts and PDX models capable of metastasis or dissemination is essential for future preclinical evaluations.</p><p>Several limitations should be considered. The LDH inhibitor experiments used high micromolar concentrations of (R)‐GNE‐140 and millimolar concentrations of sodium oxamate; therefore, these experiments should be interpreted as mechanistic perturbation studies. Fluvastatin and dipyridamole also inhibited HSA cell growth at micromolar concentrations in vitro, and the combination delayed PDX tumour growth only at relatively high doses. To identify an appropriate therapeutic window in dogs, further canine pharmacokinetic, pharmacodynamic and safety studies are required.</p><p>In conclusion, we identified a functional link between LDH and cholesterol/lipid metabolism in canine HSA cell lines and demonstrated that fluvastatin‐dipyridamole co‐treatment significantly delayed tumour growth in HSA PDX models. Further studies are warranted to elucidate the mechanisms by which LDH regulates transcription of genes involved in cholesterol/lipid metabolism and to define the clinical potential of combined statin‐dipyridamole therapy.</p></sec><sec id="vco70097-sec-0019"><title>Author Contributions</title><p>T.S., S.T. and K.A. designed the research. K.A. conceived and supervised the project. T.S. and S.T. performed most experiments. T.S., S.T., K.K., T.G. and K.A. performed the dual‐drug treatment experiments. K.A. conducted the bioinformatic analyses. T.S. and K.A. acquired funding. T.S., S.T. and K.A. wrote the original draft. All authors reviewed and edited the manuscript.</p></sec><sec id="vco70097-sec-0018"><title>Funding</title><p>This study was supported by the Japan Society for the Promotion of Science (JSPS) KAKENHI Grant‐in‐Aid for Scientific Research (C) 22K06020 (K.A.), Grant‐in‐Aid for Scientific Research (B) 25K02164 (K.A.) and Grant‐in‐Aid for JSPS Research Fellows 23KJ0056 (T.S.); the Clinical Research Promotion Research Grant, Faculty of Veterinary Medicine, Hokkaido University (K.A.); and donations from the general public.</p></sec><sec sec-type="COI-statement" id="vco70097-sec-0020"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="vco70097-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Data S1:</bold> Supporting Information.</p><p>
+<bold>Figure S1:</bold> Establishment of canine HSA patient‐derived xenograft (PDX) models. (A) Representative images of H&amp;E staining and IHC for the endothelial markers CD31 and vWF. Images compare the original patient tumour with the corresponding PDX models. Insets show magnified views. Scale bars = 50 μm. (B) STR profiles of the established PDX models.</p><p>
+<bold>Table S1:</bold> Antibody list.</p><p>
+<bold>Table S2:</bold> Primer sequences for RT‐qPCR.</p><p>
+<bold>Table S3:</bold> Selected reference genes for qPCR.</p><p>
+<bold>Table S4:</bold> sgRNA sequences.</p><p>
+<bold>Table S5:</bold> Patient information of HSA PDX models.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VCO-24-769-s001.pdf" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="vco70097-sec-0017"><title>Acknowledgements</title><p>We thank Dr. Hironobu Yasui (Faculty of Veterinary Medicine, Hokkaido University) for helpful advice and constructive discussions. We are grateful to Drs Kenji Hosoya, Sangho Kim and Ryohei Kinoshita (Veterinary Teaching Hospital, Faculty of Veterinary Medicine, Hokkaido University) for providing patient samples, and to all members of the Laboratory of Comparative Pathology (Faculty of Veterinary Medicine, Hokkaido University) for helpful discussions, encouragement and support. We sincerely thank the canine patients whose tumour tissues were used to generate cell lines and patient‐derived xenograft models for this study, and we are deeply grateful to their owners for their generous cooperation in supporting this research. We used OpenAI ChatGPT (model 5.2 Pro) and Google Gemini 2.5 Pro for English proofreading and methodological suggestions. All outputs were reviewed and edited by the authors. No AI‐generated data were used.</p></ack><sec sec-type="data-availability" id="vco70097-sec-0022"><title>Data Availability Statement</title><p>mRNA‐seq data are publicly available in the Gene Expression Omnibus (GEO) under accession <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-geo" xlink:href="GSE314239">GSE314239</ext-link>. All noncommercially available new materials, including constructs, cell lines and PDX models, that Hokkaido University has the right to provide will be made available to nonprofit or academic requesters upon completion of a standard material transfer agreement. Requests for materials should be addressed to K.A. (<email>k-aoshima@vetmed.hokudai.ac.jp</email>).</p></sec><ref-list content-type="cited-references" id="vco70097-bibl-0001"><title>References</title><ref id="vco70097-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vco70097-cit-0001">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Walenta</surname>
+</string-name> and <string-name name-style="western">
+<given-names>W. F.</given-names>
+<surname>Mueller‐Klieser</surname>
+</string-name>, “<article-title>Lactate: Mirror and Motor of Tumor Malignancy</article-title>,” <source>Seminars in Radiation Oncology</source>
+<volume>14</volume>, no. <issue>3</issue> (<year>2004</year>): <fpage>267</fpage>–<lpage>274</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.semradonc.2004.04.004</pub-id><pub-id pub-id-type="pmid">15254870</pub-id></mixed-citation></ref><ref id="vco70097-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vco70097-cit-0002">
+<string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Doherty</surname>
+</string-name> and <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Cleveland</surname>
+</string-name>, “<article-title>Targeting Lactate Metabolism for Cancer Therapeutics</article-title>,” <source>Journal of Clinical Investigation</source>
+<volume>123</volume>, no. <issue>9</issue> (<year>2013</year>): <fpage>3685</fpage>–<lpage>3692</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1172/JCI69741</pub-id><pub-id pub-id-type="pmcid">PMC3754272</pub-id><pub-id pub-id-type="pmid">23999443</pub-id></mixed-citation></ref><ref id="vco70097-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vco70097-cit-0003">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. Z.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liu</surname>
+</string-name>, et al., “<article-title>Nuclear Lactate Dehydrogenase A Senses ROS to Produce α‐Hydroxybutyrate for HPV‐Induced Cervical Tumor Growth</article-title>,” <source>Nature Communications</source>
+<volume>9</volume>, no. <issue>1</issue> (<year>2018</year>): <fpage>4429</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-018-06841-7</pub-id><pub-id pub-id-type="pmcid">PMC6200739</pub-id><pub-id pub-id-type="pmid">30356100</pub-id></mixed-citation></ref><ref id="vco70097-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vco70097-cit-0004">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Huang</surname>
+</string-name>, et al., “<article-title>Metabolic Regulation of Gene Expression by Histone Lactylation</article-title>,” <source>Nature</source>
+<volume>574</volume>, no. <issue>7779</issue> (<year>2019</year>): <fpage>575</fpage>–<lpage>580</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41586-019-1678-1</pub-id><pub-id pub-id-type="pmcid">PMC6818755</pub-id><pub-id pub-id-type="pmid">31645732</pub-id></mixed-citation></ref><ref id="vco70097-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vco70097-cit-0005">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Chai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Xie</surname>
+</string-name>, et al., “<article-title>Histone Lactylation Drives Oncogenesis by Facilitating m6A Reader Protein YTHDF2 Expression in Ocular Melanoma</article-title>,” <source>Genome Biology</source>
+<volume>22</volume>, no. <issue>1</issue> (<year>2021</year>): <fpage>85</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13059-021-02308-z</pub-id><pub-id pub-id-type="pmcid">PMC7962360</pub-id><pub-id pub-id-type="pmid">33726814</pub-id></mixed-citation></ref><ref id="vco70097-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vco70097-cit-0006">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Suzuki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Heishima</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yamazaki</surname>
+</string-name>, et al., “<article-title>Lysine Lactylation Regulates ATF4‐Mediated Stress Responses Under Glucose Starvation in Canine Hemangiosarcoma</article-title>,” <source>Frontiers in Veterinary Science</source>
+<volume>13</volume> (<year>2026</year>): <elocation-id>1734339</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fvets.2026.1734339</pub-id><pub-id pub-id-type="pmcid">PMC12936438</pub-id><pub-id pub-id-type="pmid">41767677</pub-id></mixed-citation></ref><ref id="vco70097-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vco70097-cit-0007">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Guillaumond</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Bidaut</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ouaissi</surname>
+</string-name>, et al., “<article-title>Cholesterol Uptake Disruption, in Association With Chemotherapy, Is a Promising Combined Metabolic Therapy for Pancreatic Adenocarcinoma</article-title>,” <source>Proceedings of the National Academy of Sciences of the United States of America</source>
+<volume>112</volume>, no. <issue>8</issue> (<year>2015</year>): <fpage>2473</fpage>–<lpage>2478</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1421601112</pub-id><pub-id pub-id-type="pmcid">PMC4345573</pub-id><pub-id pub-id-type="pmid">25675507</pub-id></mixed-citation></ref><ref id="vco70097-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vco70097-cit-0008">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Gu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. S. Y.</given-names>
+<surname>Lee</surname>
+</string-name>, et al., “<article-title>Abrogating Cholesterol Esterification Suppresses Growth and Metastasis of Pancreatic Cancer</article-title>,” <source>Oncogene</source>
+<volume>35</volume>, no. <issue>50</issue> (<year>2016</year>): <fpage>6378</fpage>–<lpage>6388</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/onc.2016.168</pub-id><pub-id pub-id-type="pmcid">PMC5093084</pub-id><pub-id pub-id-type="pmid">27132508</pub-id></mixed-citation></ref><ref id="vco70097-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vco70097-cit-0009">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Porstmann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. R.</given-names>
+<surname>Santos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Griffiths</surname>
+</string-name>, et al., “<article-title>SREBP Activity Is Regulated by mTORC1 and Contributes to Akt‐Dependent Cell Growth</article-title>,” <source>Cell Metabolism</source>
+<volume>8</volume>, no. <issue>3</issue> (<year>2008</year>): <fpage>224</fpage>–<lpage>236</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cmet.2008.07.007</pub-id><pub-id pub-id-type="pmcid">PMC2593919</pub-id><pub-id pub-id-type="pmid">18762023</pub-id></mixed-citation></ref><ref id="vco70097-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vco70097-cit-0010">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Longo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Mullen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Yu</surname>
+</string-name>, et al., “<article-title>An Actionable Sterol‐Regulated Feedback Loop Modulates Statin Sensitivity in Prostate Cancer</article-title>,” <source>Molecular Metabolism</source>
+<volume>25</volume> (<year>2019</year>): <fpage>119</fpage>–<lpage>130</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.molmet.2019.04.003</pub-id><pub-id pub-id-type="pmcid">PMC6600047</pub-id><pub-id pub-id-type="pmid">31023626</pub-id></mixed-citation></ref><ref id="vco70097-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vco70097-cit-0011">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Longo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Pandyra</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Stachura</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. D.</given-names>
+<surname>Minden</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. D.</given-names>
+<surname>Schimmer</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L. Z.</given-names>
+<surname>Penn</surname>
+</string-name>, “<article-title>Cyclic AMP‐Hydrolyzing Phosphodiesterase Inhibitors Potentiate Statin‐Induced Cancer Cell Death</article-title>,” <source>Molecular Oncology</source>
+<volume>14</volume>, no. <issue>10</issue> (<year>2020</year>): <fpage>2533</fpage>–<lpage>2545</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/1878-0261.12775</pub-id><pub-id pub-id-type="pmcid">PMC7530792</pub-id><pub-id pub-id-type="pmid">32749766</pub-id></mixed-citation></ref><ref id="vco70097-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vco70097-cit-0012">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Pandyra</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Mullen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kalkat</surname>
+</string-name>, et al., “<article-title>Immediate Utility of Two Approved Agents to Target Both the Metabolic Mevalonate Pathway and Its Restorative Feedback Loop</article-title>,” <source>Cancer Research</source>
+<volume>74</volume>, no. <issue>17</issue> (<year>2014</year>): <fpage>4772</fpage>–<lpage>4782</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1158/0008-5472.CAN-14-0130</pub-id><pub-id pub-id-type="pmid">24994712</pub-id></mixed-citation></ref><ref id="vco70097-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vco70097-cit-0013">
+<string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Clifford</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Mackin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. J.</given-names>
+<surname>Henry</surname>
+</string-name>, “<article-title>Treatment of Canine Hemangiosarcoma: 2000 and Beyond</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>14</volume>, no. <issue>5</issue> (<year>2000</year>): <fpage>479</fpage>–<lpage>485</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1892/0891-6640(2000)014&lt;0479:tochab&gt;2.3.co;2</pub-id><pub-id pub-id-type="pmid">11012108</pub-id></mixed-citation></ref><ref id="vco70097-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vco70097-cit-0014">
+<string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>Wendelburg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. L.</given-names>
+<surname>Price</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. E.</given-names>
+<surname>Burgess</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Lyons</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. H.</given-names>
+<surname>Lew</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Berg</surname>
+</string-name>, “<article-title>Survival Time of Dogs With Splenic Hemangiosarcoma Treated by Splenectomy With or Without Adjuvant Chemotherapy: 208 Cases (2001–2012)</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>247</volume>, no. <issue>4</issue> (<year>2015</year>): <fpage>393</fpage>–<lpage>403</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.247.4.393</pub-id><pub-id pub-id-type="pmid">26225611</pub-id></mixed-citation></ref><ref id="vco70097-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vco70097-cit-0015">
+<string-name name-style="western">
+<given-names>A. B.</given-names>
+<surname>De Nardi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>de Oliveira Massoco Salles Gomes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. E.</given-names>
+<surname>Fonseca‐Alves</surname>
+</string-name>, et al., “<article-title>Diagnosis, Prognosis, and Treatment of Canine Hemangiosarcoma: A Review Based on a Consensus Organized by the Brazilian Association of Veterinary Oncology, ABROVET</article-title>,” <source>Cancers</source>
+<volume>15</volume>, no. <issue>7</issue> (<year>2023</year>): <elocation-id>2025</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/cancers15072025</pub-id><pub-id pub-id-type="pmcid">PMC10093745</pub-id><pub-id pub-id-type="pmid">37046686</pub-id></mixed-citation></ref><ref id="vco70097-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vco70097-cit-0016">
+<string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>Kapturska</surname>
+</string-name> and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Pawlak</surname>
+</string-name>, “<article-title>New Molecular Targets in Canine Hemangiosarcoma—Comparative Review and Future of the Precision Medicine</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>21</volume>, no. <issue>3</issue> (<year>2023</year>): <fpage>357</fpage>–<lpage>377</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vco.12917</pub-id><pub-id pub-id-type="pmid">37308243</pub-id></mixed-citation></ref><ref id="vco70097-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vco70097-cit-0017">
+<string-name name-style="western">
+<given-names>P. A. B.</given-names>
+<surname>Pimentel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Giuliano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. M.</given-names>
+<surname>Bęczkowski</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. D. S.</given-names>
+<surname>Horta</surname>
+</string-name>, “<article-title>Molecular Profile of Canine Hemangiosarcoma and Potential Novel Therapeutic Targets</article-title>,” <source>Veterinary Sciences</source>
+<volume>10</volume>, no. <issue>6</issue> (<year>2023</year>): <elocation-id>387</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/vetsci10060387</pub-id><pub-id pub-id-type="pmcid">PMC10302982</pub-id><pub-id pub-id-type="pmid">37368773</pub-id></mixed-citation></ref><ref id="vco70097-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="vco70097-cit-0018">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>De Bock</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Georgiadou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Schoors</surname>
+</string-name>, et al., “<article-title>Role of PFKFB3‐Driven Glycolysis in Vessel Sprouting</article-title>,” <source>Cell</source>
+<volume>154</volume>, no. <issue>3</issue> (<year>2013</year>): <fpage>651</fpage>–<lpage>663</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cell.2013.06.037</pub-id><pub-id pub-id-type="pmid">23911327</pub-id></mixed-citation></ref><ref id="vco70097-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vco70097-cit-0019">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Yoshioka</surname>
+</string-name>, “<article-title>KyPlot—A User‐Oriented Tool for Statistical Data Analysis and Visualization</article-title>,” <source>Computational Statistics</source>
+<volume>17</volume>, no. <issue>3</issue> (<year>2002</year>): <fpage>425</fpage>–<lpage>437</lpage>.</mixed-citation></ref><ref id="vco70097-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vco70097-cit-0020">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Dobin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Schlesinger</surname>
+</string-name>, et al., “<article-title>STAR: Ultrafast Universal Rna‐Seq Aligner</article-title>,” <source>Bioinformatics</source>
+<volume>29</volume>, no. <issue>1</issue> (<year>2013</year>): <fpage>15</fpage>–<lpage>21</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/bioinformatics/bts635</pub-id><pub-id pub-id-type="pmcid">PMC3530905</pub-id><pub-id pub-id-type="pmid">23104886</pub-id></mixed-citation></ref><ref id="vco70097-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vco70097-cit-0021">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Li</surname>
+</string-name> and <string-name name-style="western">
+<given-names>C. N.</given-names>
+<surname>Dewey</surname>
+</string-name>, “<article-title>RSEM: Accurate Transcript Quantification From RNA‐Seq Data With or Without a Reference Genome</article-title>,” <source>BMC Bioinformatics</source>
+<volume>12</volume>, no. <issue>1</issue> (<year>2011</year>): <elocation-id>323</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/1471-2105-12-323</pub-id><pub-id pub-id-type="pmcid">PMC3163565</pub-id><pub-id pub-id-type="pmid">21816040</pub-id></mixed-citation></ref><ref id="vco70097-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vco70097-cit-0022">
+<string-name name-style="western">
+<given-names>M. D.</given-names>
+<surname>Robinson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>McCarthy</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G. K.</given-names>
+<surname>Smyth</surname>
+</string-name>, “<article-title>edgeR: A Bioconductor Package for Differential Expression Analysis of Digital Gene Expression Data</article-title>,” <source>Bioinformatics</source>
+<volume>26</volume>, no. <issue>1</issue> (<year>2010</year>): <fpage>139</fpage>–<lpage>140</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/bioinformatics/btp616</pub-id><pub-id pub-id-type="pmcid">PMC2796818</pub-id><pub-id pub-id-type="pmid">19910308</pub-id></mixed-citation></ref><ref id="vco70097-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="vco70097-cit-0023">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Subramanian</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Tamayo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. K.</given-names>
+<surname>Mootha</surname>
+</string-name>, et al., “<article-title>Gene Set Enrichment Analysis: A Knowledge‐Based Approach for Interpreting Genome‐Wide Expression Profiles</article-title>,” <source>Proceedings of the National Academy of Sciences of the United States of America</source>
+<volume>102</volume>, no. <issue>43</issue> (<year>2005</year>): <fpage>15545</fpage>–<lpage>15550</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.0506580102</pub-id><pub-id pub-id-type="pmcid">PMC1239896</pub-id><pub-id pub-id-type="pmid">16199517</pub-id></mixed-citation></ref><ref id="vco70097-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vco70097-cit-0024">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Pache</surname>
+</string-name>, et al., “<article-title>Metascape Provides a Biologist‐Oriented Resource for the Analysis of Systems‐Level Datasets</article-title>,” <source>Nature Communications</source>
+<volume>10</volume>, no. <issue>1</issue> (<year>2019</year>): <fpage>1523</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-019-09234-6</pub-id><pub-id pub-id-type="pmcid">PMC6447622</pub-id><pub-id pub-id-type="pmid">30944313</pub-id></mixed-citation></ref><ref id="vco70097-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="vco70097-cit-0025">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Vandesompele</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>De Preter</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Pattyn</surname>
+</string-name>, et al., “<article-title>Accurate Normalization of Real‐Time Quantitative RT‐PCR Data by Geometric Averaging of Multiple Internal Control Genes</article-title>,” <source>Genome Biology</source>
+<volume>3</volume> (<year>2002</year>): <elocation-id>research0034</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/gb-2002-3-7-research0034</pub-id><pub-id pub-id-type="pmcid">PMC126239</pub-id><pub-id pub-id-type="pmid">12184808</pub-id></mixed-citation></ref><ref id="vco70097-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="vco70097-cit-0026">
+<string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Schneider</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. S.</given-names>
+<surname>Rasband</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. W.</given-names>
+<surname>Eliceiri</surname>
+</string-name>, “<article-title>NIH Image to ImageJ: 25 Years of Image Analysis</article-title>,” <source>Nature Methods</source>
+<volume>9</volume>, no. <issue>7</issue> (<year>2012</year>): <fpage>671</fpage>–<lpage>675</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nmeth.2089</pub-id><pub-id pub-id-type="pmcid">PMC5554542</pub-id><pub-id pub-id-type="pmid">22930834</pub-id></mixed-citation></ref><ref id="vco70097-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="vco70097-cit-0027">
+<string-name name-style="western">
+<given-names>C. H.</given-names>
+<surname>Li</surname>
+</string-name> and <string-name name-style="western">
+<given-names>C. K.</given-names>
+<surname>Lee</surname>
+</string-name>, “<article-title>Minimum Cross Entropy Thresholding</article-title>,” <source>Pattern Recognition</source>
+<volume>26</volume>, no. <issue>4</issue> (<year>1993</year>): <fpage>617</fpage>–<lpage>625</lpage>.</mixed-citation></ref><ref id="vco70097-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="vco70097-cit-0028">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Xiao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Dai</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. W.</given-names>
+<surname>Locasale</surname>
+</string-name>, “<article-title>Metabolic Landscape of the Tumor Microenvironment at Single Cell Resolution</article-title>,” <source>Nature Communications</source>
+<volume>10</volume>, no. <issue>1</issue> (<year>2019</year>): <fpage>3763</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-019-11738-0</pub-id><pub-id pub-id-type="pmcid">PMC6704063</pub-id><pub-id pub-id-type="pmid">31434891</pub-id></mixed-citation></ref><ref id="vco70097-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="vco70097-cit-0029">
+<string-name name-style="western">
+<given-names>Y. J.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. G.</given-names>
+<surname>Mahieu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Huang</surname>
+</string-name>, et al., “<article-title>Lactate Metabolism Is Associated With Mammalian Mitochondria</article-title>,” <source>Nature Chemical Biology</source>
+<volume>12</volume>, no. <issue>11</issue> (<year>2016</year>): <fpage>937</fpage>–<lpage>943</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nchembio.2172</pub-id><pub-id pub-id-type="pmcid">PMC5069139</pub-id><pub-id pub-id-type="pmid">27618187</pub-id></mixed-citation></ref><ref id="vco70097-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="vco70097-cit-0030">
+<string-name name-style="western">
+<given-names>M. V.</given-names>
+<surname>Liberti</surname>
+</string-name> and <string-name name-style="western">
+<given-names>J. W.</given-names>
+<surname>Locasale</surname>
+</string-name>, “<article-title>The Warburg Effect: How Does It Benefit Cancer Cells?</article-title>,” <source>Trends in Biochemical Sciences</source>
+<volume>41</volume>, no. <issue>3</issue> (<year>2016</year>): <fpage>211</fpage>–<lpage>218</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tibs.2015.12.001</pub-id><pub-id pub-id-type="pmcid">PMC4783224</pub-id><pub-id pub-id-type="pmid">26778478</pub-id></mixed-citation></ref><ref id="vco70097-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="vco70097-cit-0031">
+<string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Vander Heiden</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. C.</given-names>
+<surname>Cantley</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. B.</given-names>
+<surname>Thompson</surname>
+</string-name>, “<article-title>Understanding the Warburg Effect: The Metabolic Requirements of Cell Proliferation</article-title>,” <source>Science</source>
+<volume>324</volume>, no. <issue>5930</issue> (<year>2009</year>): <fpage>1029</fpage>–<lpage>1033</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1160809</pub-id><pub-id pub-id-type="pmcid">PMC2849637</pub-id><pub-id pub-id-type="pmid">19460998</pub-id></mixed-citation></ref><ref id="vco70097-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="vco70097-cit-0032">
+<string-name name-style="western">
+<given-names>T. R.</given-names>
+<surname>Peterson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. S.</given-names>
+<surname>Sengupta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. E.</given-names>
+<surname>Harris</surname>
+</string-name>, et al., “<article-title>mTOR Complex 1 Regulates Lipin 1 Localization to Control the SREBP Pathway</article-title>,” <source>Cell</source>
+<volume>146</volume>, no. <issue>3</issue> (<year>2011</year>): <fpage>408</fpage>–<lpage>420</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cell.2011.06.034</pub-id><pub-id pub-id-type="pmcid">PMC3336367</pub-id><pub-id pub-id-type="pmid">21816276</pub-id></mixed-citation></ref><ref id="vco70097-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="vco70097-cit-0033">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Boudreau</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. E.</given-names>
+<surname>Purkey</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Hitz</surname>
+</string-name>, et al., “<article-title>Metabolic Plasticity Underpins Innate and Acquired Resistance to LDHA Inhibition</article-title>,” <source>Nature Chemical Biology</source>
+<volume>12</volume>, no. <issue>10</issue> (<year>2016</year>): <fpage>779</fpage>–<lpage>786</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nchembio.2143</pub-id><pub-id pub-id-type="pmid">27479743</pub-id></mixed-citation></ref><ref id="vco70097-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="vco70097-cit-0034">
+<string-name name-style="western">
+<given-names>N. G.</given-names>
+<surname>Bennett</surname>
+</string-name> and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Gutfreund</surname>
+</string-name>, “<article-title>The Kinetics of the Interconversion of Intermediates of the Reaction of Pig Muscle Lactate Dehydrogenase With Oxidized Nicotinamide‐Adenine Dinucleotide and Lactate</article-title>,” <source>Biochemical Journal</source>
+<volume>135</volume> (<year>1973</year>): <fpage>81</fpage>–<lpage>85</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1042/bj1350081</pub-id><pub-id pub-id-type="pmcid">PMC1165791</pub-id><pub-id pub-id-type="pmid">4359923</pub-id></mixed-citation></ref><ref id="vco70097-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="vco70097-cit-0035">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Moreno‐Sánchez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Á.</given-names>
+<surname>Marín‐Hernández</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Del Mazo‐Monsalvo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Saavedra</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Rodríguez‐Enríquez</surname>
+</string-name>, “<article-title>Assessment of the Low Inhibitory Specificity of Oxamate, Aminooxyacetate and Dichloroacetate on Cancer Energy Metabolism</article-title>,” <source>Biochimica et Biophysica Acta, General Subjects</source>
+<volume>1861</volume>, no. <issue>1</issue> (<year>2017</year>): <fpage>3221</fpage>–<lpage>3236</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bbagen.2016.08.006</pub-id><pub-id pub-id-type="pmid">27538376</pub-id></mixed-citation></ref><ref id="vco70097-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="vco70097-cit-0036">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ždralević</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Brand</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Di Ianni</surname>
+</string-name>, et al., “<article-title>Double Genetic Disruption of Lactate Dehydrogenases A and B Is Required to Ablate the “Warburg Effect” Restricting Tumor Growth to Oxidative Metabolism</article-title>,” <source>Journal of Biological Chemistry</source>
+<volume>293</volume>, no. <issue>41</issue> (<year>2018</year>): <fpage>15947</fpage>–<lpage>15961</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1074/jbc.RA118.004180</pub-id><pub-id pub-id-type="pmcid">PMC6187639</pub-id><pub-id pub-id-type="pmid">30158244</pub-id></mixed-citation></ref><ref id="vco70097-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="vco70097-cit-0037">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Gnanaprakasam</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Wang</surname>
+</string-name>, “<article-title>The Lactate Dehydrogenase (LDH) Isoenzyme Spectrum Enables Optimally Controlling T Cell Glycolysis and Differentiation</article-title>,” <source>Science Advances</source>
+<volume>9</volume>, no. <issue>12</issue> (<year>2023</year>): <elocation-id>eadd9554</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/sciadv.add9554</pub-id><pub-id pub-id-type="pmcid">PMC10038341</pub-id><pub-id pub-id-type="pmid">36961904</pub-id></mixed-citation></ref><ref id="vco70097-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="vco70097-cit-0038">
+<string-name name-style="western">
+<given-names>P. F.</given-names>
+<surname>Favaro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Stewart</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. R.</given-names>
+<surname>McDonald</surname>
+</string-name>, et al., “<article-title>Feasibility of Circulating Tumor DNA Analysis in Dogs With Naturally Occurring Malignant and Benign Splenic Lesions</article-title>,” <source>Scientific Reports</source>
+<volume>12</volume>, no. <issue>1</issue> (<year>2022</year>): <fpage>6337</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-022-09716-6</pub-id><pub-id pub-id-type="pmcid">PMC9012871</pub-id><pub-id pub-id-type="pmid">35428782</pub-id></mixed-citation></ref><ref id="vco70097-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="vco70097-cit-0039">
+<string-name name-style="western">
+<given-names>A. N.</given-names>
+<surname>Smith</surname>
+</string-name>, “<article-title>Hemangiosarcoma in Dogs and Cats</article-title>,” <source>Veterinary Clinics of North America. Small Animal Practice</source>
+<volume>33</volume>, no. <issue>3</issue> (<year>2003</year>): <fpage>533</fpage>–<lpage>552</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0195-5616(03)00002-0</pub-id><pub-id pub-id-type="pmid">12852235</pub-id></mixed-citation></ref><ref id="vco70097-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="vco70097-cit-0040">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Batschinski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Nobre</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Vargas‐Mendez</surname>
+</string-name>, et al., “<article-title>Canine Visceral Hemangiosarcoma Treated With Surgery Alone or Surgery and Doxorubicin: 37 Cases (2005–2014)</article-title>,” <source>Canadian Veterinary Journal</source>
+<volume>59</volume> (<year>2018</year>): <fpage>967</fpage>–<lpage>972</lpage>.<pub-id pub-id-type="pmcid">PMC6091137</pub-id><pub-id pub-id-type="pmid">30197439</pub-id></mixed-citation></ref></ref-list></back></article>

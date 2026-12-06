@@ -1,0 +1,568 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="tbed5920730" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Transbound Emerg Dis</journal-id><journal-id journal-id-type="iso-abbrev">Transbound Emerg Dis</journal-id><journal-id journal-id-type="pmc-domain-id">4732</journal-id><journal-id journal-id-type="pmc-domain">tbed</journal-id><journal-id journal-id-type="nlm-id">101319538</journal-id><journal-id journal-id-type="publisher-id">TBED</journal-id><journal-title-group><journal-title>Transboundary and Emerging Diseases</journal-title></journal-title-group><issn pub-type="ppub">1865-1674</issn><issn pub-type="epub">1865-1682</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13768924</article-id><article-id pub-id-type="pmcid-ver">PMC13768924.1</article-id><article-id pub-id-type="pmcaid">13768924</article-id><article-id pub-id-type="pmcaiid">13768924</article-id><article-id pub-id-type="pmid">43031537</article-id><article-id pub-id-type="doi">10.1155/tbed/5920730</article-id><article-id pub-id-type="publisher-id">TBED5920730</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>Antiviral Activity of <italic toggle="yes">Ganoderma lucidum</italic> Polysaccharide Against Pseudorabies Virus via Reducing Virus Adsorption and Replication In Vitro</article-title></title-group><contrib-group><contrib id="cr-0001" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="J">Jianbin</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="cr-0002" contrib-type="author"><name name-style="western"><surname>Cai</surname><given-names initials="X">Xinrui</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="cr-0003" contrib-type="author"><name name-style="western"><surname>Gao</surname><given-names initials="S">Song</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-4814-2353</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="cr-0004" contrib-type="author" corresp="yes"><name name-style="western"><surname>Huan</surname><given-names initials="C">Changchao</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9904-8893</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><address><email>changchaohuan@yzu.edu.cn</email></address></contrib></contrib-group><contrib-group><contrib id="cr-0005" contrib-type="editor"><name name-style="western"><surname>Wei</surname><given-names initials="J">Jianchao</given-names></name><address><email>jianchaowei@shvri.ac.cn</email></address></contrib></contrib-group><aff id="aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>College of Veterinary Medicine</institution>
+<institution>Yangzhou University</institution>
+<city>Yangzhou</city>
+<country country="CN">China</country>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://yzu.edu.cn" ext-link-type="uri">yzu.edu.cn</ext-link>
+</aff><aff id="aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Jiangsu Co-Innovation Center for Prevention and Control of Important Animal Infectious Diseases and Zoonoses</named-content>
+<institution>Yangzhou University</institution>
+<city>Yangzhou</city>
+<country country="CN">China</country>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://yzu.edu.cn" ext-link-type="uri">yzu.edu.cn</ext-link>
+</aff><aff id="aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Key Laboratory of Avian Bioproduct Development</named-content>
+<named-content content-type="organisation-division">Ministry of Agriculture and Rural Affairs</named-content>
+<institution>Yangzhou University</institution>
+<city>Yangzhou</city>
+<country country="CN">China</country>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://yzu.edu.cn" ext-link-type="uri">yzu.edu.cn</ext-link>
+</aff><aff id="aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<institution>Institutes of Agricultural Science and Technology Development</institution>
+<institution>Yangzhou University</institution>
+<city>Yangzhou</city>
+<country country="CN">China</country>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://yzu.edu.cn" ext-link-type="uri">yzu.edu.cn</ext-link>
+</aff><pub-date pub-type="epub"><day>14</day><month>11</month><year>2026</year></pub-date><pub-date pub-type="collection"><year>2026</year></pub-date><volume>2026</volume><issue-id pub-id-type="pmc-issue-id">503610</issue-id><elocation-id>5920730</elocation-id><history><date date-type="rev-recd"><day>09</day><month>10</month><year>2026</year></date><date date-type="received"><day>26</day><month>7</month><year>2026</year></date><date date-type="accepted"><day>26</day><month>10</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>14</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>15</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-29 06:27:10.843"><day>29</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">Copyright © 2026 Jianbin Wang et al. Transboundary and Emerging Diseases published by John Wiley &amp; Sons Ltd.</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="TBED-2026-5920730.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:TBED-2026-5920730.pdf"/><abstract><p>Since the emergence of highly virulent pseudorabies virus (PRV) strains in Chinese swine, outbreaks have resulted in considerable economic consequences for the livestock industry. The limited protective effect of current vaccination programs highlights the necessity of identifying alternative antiviral approaches. <italic toggle="yes">Ganoderma lucidum</italic> is one of the traditional Chinese medicines, and <italic toggle="yes">Ganoderma lucidum</italic> polysaccharide (GLP) is recognized as a key bioactive component. Although GLP exhibits multiple pharmacological properties, its antiviral activity specifically against PRV has not been previously documented. Our findings demonstrate that GLP suppresses PRV infection, as evidenced by western blot, indirect immunofluorescence assay (IFA), and 50% tissue culture infective dose (TCID<sub>50</sub>) analyses. Stage‐specific analyses revealed that GLP mainly affected the initial viral attachment process and subsequent intracellular amplification of PRV. Therefore, GLP could be a new therapeutic agent for preventing PRV infection.</p></abstract><kwd-group><title>Keywords</title><kwd id="kwd-0001">adsorption</kwd><kwd id="kwd-0002">
+<italic toggle="yes">Ganoderma lucidum</italic> polysaccharide</kwd><kwd id="kwd-0003">pseudorabies virus</kwd><kwd id="kwd-0004">replication</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Priority Academic Program Development of Jiangsu Higher Education Institutions</institution><institution-id institution-id-type="doi">10.13039/501100012246</institution-id></institution-wrap>
+</funding-source></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>111 Project</institution></institution-wrap>
+</funding-source><award-id>D18007</award-id></award-group><award-group id="funding-0003"><funding-source>
+<institution-wrap><institution>Top-level Talents Support Program of Yangzhou University</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="6"/><table-count count="0"/><ref-count count="33"/><page-count count="11"/><word-count count="4455"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:14.11.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="tbed5920730-cit-2001">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>Jianbin</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cai</surname>, <given-names>Xinrui</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gao</surname>, <given-names>Song</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Huan</surname>, <given-names>Changchao</given-names>
+</string-name>, 
+<article-title>Antiviral Activity of <italic toggle="yes">Ganoderma lucidum</italic> Polysaccharide Against Pseudorabies Virus via Reducing Virus Adsorption and Replication In Vitro</article-title>, 
+<source>Transboundary and Emerging Diseases</source>, <volume>2026</volume>, <elocation-id>5920730</elocation-id>, 11 pages, <year>2026</year>. 
+<pub-id pub-id-type="doi">10.1155/tbed/5920730</pub-id>
+<pub-id pub-id-type="pmcid">PMC13768924</pub-id><pub-id pub-id-type="pmid">43031537</pub-id></mixed-citation>
+</p><fn-group id="tbed5920730-ntgp-0001"><fn id="tbed5920730-note-0001"><p>
+<bold>Academic Editor:</bold> Jianchao Wei</p></fn></fn-group></notes></front><body><sec id="sec-0001"><title>1. Introduction</title><p>Aujeszky’s disease (AD), also known as pseudorabies, is caused by pseudorabies virus (PRV), which is part of the Herpesviridae family, Alphaherpesvirinae subfamily, and Varicellovirus genus [<xref rid="bib-0001" ref-type="bibr">1</xref>]. It consists of four main components, the nucleus (double‐stranded DNA), capsid, tegument, and envelope [<xref rid="bib-0002" ref-type="bibr">2</xref>]. PRV causes neurological disorders in newborn piglets and reproductive failure in sows [<xref rid="bib-0003" ref-type="bibr">3</xref>]. Beyond swine, PRV has demonstrated a broad host range among several mammalian species, including cattle, sheep, cats, dogs, mink, and rodents. In these nonnatural hosts, PRV infection is marked by intense itching, a brief disease course, and swift mortality [<xref rid="bib-0004" ref-type="bibr">4</xref>]. Historical records indicate that PRV was initially identified in domestic cats in eastern China during the late 1940s, followed by reports in pigs, cattle, goats, and other animals [<xref rid="bib-0005" ref-type="bibr">5</xref>]. Due to inadequate detection technology and insufficient biosafety protocols in the pig industry, PR was widespread in many parts of China during the early 1980s [<xref rid="bib-0005" ref-type="bibr">5</xref>]. From the 1990s to the end of 2011, over 80% of pigs in China received the Bartha‐K61 vaccine, originally brought from Hungary in the 1970s, effectively controlling pseudorabies. However, pseudorabies reemerged in late 2011 [<xref rid="bib-0006" ref-type="bibr">6</xref>]. Moreover, PRV was isolated from human cases of acute encephalitis [<xref rid="bib-0007" ref-type="bibr">7</xref>], and since 2017, China has reported 25 cases of PRV infections in humans, suggesting a major risk of PRV being transmitted from pigs to humans, thereby posing an increasing threat to human and public health [<xref rid="bib-0008" ref-type="bibr">8</xref>].</p><p>In recent years, natural polysaccharides have emerged as promising antiviral candidates, such as antiviral activities, making them an excellent alternative. They are crucial for the metabolic processes in diverse biological systems, including plants, microorganisms, and animals, and can be directly extracted. Polysaccharides have promoted interest in polysaccharide‐based antiviral development because of their therapeutic benefits, low toxicity, and accessibility, making them promising candidates for future antiviral drugs [<xref rid="bib-0009" ref-type="bibr">9</xref>]. Studies in pharmacology have demonstrated that the modified polysaccharide possesses a range of biological functions, such as antioxidant, antitumor, immune regulation, and antiviral, antibacterial, and anticoagulant effects in vitro. Over 300 types of natural polysaccharide compounds have been discovered so far. These compounds are found in plants, animals, and microorganisms, and they perform various physiological roles. During the 1950s, polysaccharides gained attention in pharmacological research, particularly in immunopharmacology, because of their immunoregulatory and antitumor properties [<xref rid="bib-0010" ref-type="bibr">10</xref>].</p><p>
+<italic toggle="yes">Ganoderma lucidum</italic>, recognized as a white‐rot fungus, has been traditionally valued in China for its health‐promoting and life‐extending properties [<xref rid="bib-0011" ref-type="bibr">11</xref>]. Around 400 unique bioactive substances are found in the mycelia, fungi, and <italic toggle="yes">Ganoderma lucidum</italic>, including polysaccharides, nucleotides, steroids, triterpenoids, fatty acids, sterols, proteins/peptides, and trace elements. Among them, <italic toggle="yes">Ganoderma lucidum</italic> polysaccharide (GLP) is the major bioactive component [<xref rid="bib-0012" ref-type="bibr">12</xref>], which has antioxidant activity, liver protection, anticancer activity, immune regulation, and antibacterial activity [<xref rid="bib-0013" ref-type="bibr">13</xref>]. In addition, GLP can act on several pathways, which can have a positive effect on cancer treatment. The application of GLP to cervical cancer cells caused the decline in phosphorylated‐JAK and phosphorylated‐STAT5 levels, highlighting its inhibitory role on the JAK/STAT5 pathways [<xref rid="bib-0014" ref-type="bibr">14</xref>]. GLP hinders lung cancer progression by promoting MDSC differentiation and reducing their accumulation through the CARD9‐NF‐κB‐IDO pathway [<xref rid="bib-0015" ref-type="bibr">15</xref>].</p><p>Although numerous bioactive compounds from <italic toggle="yes">Ganoderma lucidum</italic> (e.g., ganoderic acids, ganodermanondiol, and ganodermanontriol) exhibit broad‐spectrum antiviral activity against pathogens including enterovirus 71, dengue virus, HSV, HIV, H1N1, H5N1, and coronavirus [<xref rid="bib-0016" ref-type="bibr">16</xref>, <xref rid="bib-0017" ref-type="bibr">17</xref>], no studies have investigated the potential of GLP to inhibit PRV. Therefore, this study aims to be the first to investigate this activity. Thus, our study assessed the antiviral effects of GLP on PRV in vitro and demonstrated that GLP primarily inhibits PRV attachment and replication. Our results can provide insights for using GLP, particularly in antiviral applications.</p></sec><sec id="sec-0002"><title>2. Materials and Methods</title><sec id="sec-0003"><title>2.1. Cells and Virus</title><p>PK‐15 cells were cultured in Dulbecco’s Modified Eagle Medium (DMEM; Sigma) supplemented with 5% fetal bovine serum (FBS; Lonsa, Uruguay). All cells were propagated at 37°C in a humidified incubator with 5% CO<sub>2</sub>. The strain PRV XJ5, employed for the infections, was archived in the innovation team for prevention and control of swine and poultry important infectious diseases laboratory.</p></sec><sec id="sec-0004"><title>2.2. Chemicals, Reagents, and Antibodies</title><p>GLP (purity ≥98% as determined by UV) was from Yangling Ci Yuan Biotechnology Co., Ltd. (Shanxi, China). A stock solution of 50 mg/mL was prepared in phosphate‐buffered saline (PBS), aliquoted, and stored at −20°C. A citric acid solution (40 mM citric acid, 135 mM NaCl, and 10 mM KCl) was prepared, adjusted to pH 3.0, and stored at 4°C. The following reagents were obtained from Beyotime Biotechnology (Shanghai, China): 4′,6‐diamidino‐2‐phenylindole (DAPI; C1005), β‐actin mouse monoclonal antibody (AF5001), and HRP‐labeled goat anti‐mouse IgG (H + L) (A0216). Additionally, the PRV glycoprotein B (gB)‐specific antibody and PRV‐positive serum were generated in the innovation team for prevention and control of swine and poultry important infectious diseases laboratory.</p></sec><sec id="sec-0005"><title>2.3. Cell Viability Assay</title><p>Cell toxicity of GLP was assessed using the Enhanced Cell Counting Kit‐8 in PK‐15 and Vero cells (CCK‐8, Beyotime, Shanghai, China). Briefly, cells were seeded in a 96‐well plate and treated with various concentrations of GLP (600, 800, 1000, and 1200 μg/mL) for 24 h at 37°C. Subsequently, 10 μL of CCK‐8 solution was added to each well, and the plates were incubated for an additional 2 h at 37°C. The absorbance was measured at a wavelength of 450 nm, and cell viability was calculated as a percentage relative to the untreated control group.</p></sec><sec id="sec-0006"><title>2.4. Infectivity Assay</title><p>PK‐15 cells were cultured in 6‐well plates under standard conditions at 37°C. When a confluence of 70%–80% was achieved, the existing medium was discarded, and the cells were rinsed three times with PBS prior to infection. The cells were pretreated with GLP (600, 800, 1000, and 1200 μg/mL) in DMEM at 37°C for 1 h. Expose PK‐15 cells to PRV XJ5 with 0.1 multiplicity of infection (MOI) at 37°C for 1 h. 1 h postinfection, the cells were washed three times with PBS and then incubated in DMEM with 2% FBS and the appropriate GLP concentrations at 37°C for 24 h. The antiviral properties of GLP were evaluated through western blot, 50% tissue culture infective dose (TCID<sub>50</sub>), and indirect immunofluorescence assay (IFA).</p></sec><sec id="sec-0007"><title>2.5. Time‐of‐Addition Assays</title><p>Time‐of‐addition experiments were performed to investigate the stage‐specific antiviral effects of GLP. PK‐15 cells were treated with GLP (600, 800, 1000, and 1200 μg/mL) at different stages relative to PRV XJ5 (MOI = 0.1) infection. The specific protocols were as follows: (i) Pretreatment: cells were incubated with GLP at 37°C for 1 h, subsequently washed thrice with PBS to remove the compound, and then infected with PRV for 1 h. Following infection, cells were washed again with PBS to remove unabsorbed virions. (ii) Cotreatment: cells were simultaneously exposed to PRV and the corresponding concentrations of GLP for 1 h at 37°C, followed by three washes with PBS to remove both the compound and unbound viruses. (iii) Posttreatment: cells were first infected with PRV for 1 h at 37°C and washed with PBS. GLP was then added, and the incubation continued at 37°C. In all groups, the treated cells were finally incubated in a fresh medium for an additional 24 h at 37°C.</p></sec><sec id="sec-0008"><title>2.6. Viral Attachment, Penetration, and Replication Assays</title><p>To assess the effect of GLP on viral attachment, PK‐15 cells were exposed to PRV XJ5 (MOI = 0.1) in the presence of GLP (600–1200 μg/mL) for 1 h at 4°C. Following the binding period, the cells were washed extensively with ice‐cold PBS and subsequently maintained in DMEM with 2% FBS for 24 h at 37°C.</p><p>In the viral penetration assay, PK‐15 cells were infected with PRV XJ5 (MOI = 0.1) for a 1 h period at 4°C and subsequently rinsed thrice with ice‐cold PBS to remove unbound viruses. Subsequently, the infected cells were exposed to GLP at concentrations of 600, 800, 1000, and 1200 μg/mL at 37°C for 1 h to halt internalization. Following a 1 h interval, we rinsed the infected cells three times with citric acid and then with PBS to eliminate PRV attached to the cell surface. The cells were then incubated at 37°C in DMEM with 2% FBS for 24 h.</p><p>During the viral replication experiment, PK‐15 cells were infected with PRV XJ5 (MOI = 0.1) for 1 h at 37°C without GLP and then rinsed three times with PBS. Afterward, the infected cells were incubated with GLP at doses of 600, 800, 1000, and 1200 μg/mL at 37°C. To measure the viral DNA, the cells were collected at 4 and 6 h postinfection using quantitative PCR.</p></sec><sec id="sec-0009"><title>2.7. Western Blot</title><p>The harvested cells were broken down using 4 × SDS‐PAGE loading buffer and heated in a metal bath at 96°C for 15 min. The samples separated using 12% SDS‐PAGE were moved from the gel to a nitrocellulose (NC) membrane. Blocking of the NC membrane was performed using PBST supplemented with 5% nonfat milk at room temperature for 2 h. The NC membrane was rinsed three times with PBST and left to incubate overnight at 4°C with either anti‐PRV gB monoclonal antibodies at a 1:200 dilution or actin monoclonal antibodies at a 1:5000 dilution. After overnight incubation, the NC membrane was thoroughly washed three times with PBST to remove the unbound primary antibodies. It was then incubated with HRP‐conjugated secondary antibodies (1:5000 dilution) for 2 h at room temperature. For the final detection, the specific protein‐antibody complexes were visualized using an enhanced chemiluminescence (ECL) detection kit from Share Biotechnology (Shanghai, China).</p></sec><sec id="sec-0010"><title>2.8. Viral Titer Assay</title><p>The TCID<sub>50</sub> assay was employed to quantify viral titers. PK‐15 cells, prepared in 96‐well plates, were inoculated with serially diluted virus (10<sup>−1</sup> to 10<sup>−7</sup> in DMEM) for 1.5 h at 37°C to allow viral adsorption. The inoculum was then aspirated, and the cells were overlaid with fresh DMEM containing 2% FBS for a 72 h incubation period at 37°C. The resulting cytopathic effect (CPE) was scored, and the TCID<sub>50</sub> value was determined according to the Reed–Muench method.</p></sec><sec id="sec-0011"><title>2.9. IFA</title><p>Following fixation with 4% PFA (37°C, 30 min) and permeabilization with 0.1% Triton X‐100 (37°C, 10 min), cells were blocked overnight at 4°C with 5% BSA. The next day, cells were incubated with PRV‐positive serum (1:200) and the FITC‐labeled secondary antibody (rabbit anti‐pig IgG) for 1 h and 30 min at 37°C, respectively, with three PBS washes performed prior to each step. The nuclei were then stained with DAPI for 7 min, and images were acquired using a fluorescence microscope.</p></sec><sec id="sec-0012"><title>2.10. Q‐PCR</title><p>The phenol chloride method was used to extract total DNA from cells or cell supernatants [<xref rid="bib-0018" ref-type="bibr">18</xref>]. Viral DNA was measured using q‐PCR. In brief, gene level was assessed with the following specific primers: gB‐F: ACAAGTTCAAGGCCCACATCTAC (forward) and gB‐R: GTCCGTGAAGCGGTTCGTGAT (reverse). The procedure involved heating at 95°C for 60 s, then 45 cycles of 95°C for 10 s, and finally 62°C for 20 s.</p></sec><sec id="sec-0013"><title>2.11. Statistical Analysis</title><p>The results were derived from three separate experiments and are presented as the means ± SD. Each experimental group was compared to the group with 0 concentration. Using one‐way ANOVAs, all data were analyzed with GraphPad Prism software. Significance levels were as follows: ns, not significant;  <sup>∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.05;  <sup>∗∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.01; and  <sup>∗∗∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.001.</p></sec></sec><sec id="sec-0014"><title>3. Result</title><sec id="sec-0015"><title>3.1. Toxicity of GLP Toward PK‐15 and Vero Cells</title><p>The potential cytotoxicity of GLP (600, 800, 1000, and 1200 μg/mL) was first examined in PK‐15 and Vero cells using the enhanced CCK‐8 method to determine the appropriate treatment concentrations. Compared with the negative control group, results revealed no cytotoxic effects of GLP from 600 to 1200 μg/mL (Figure <xref rid="fig-0001" ref-type="fig">1</xref>A, B). Therefore, GLP concentrations of 600–1200 μg/mL were selected for the following experiments.</p><fig position="float" fig-type="Figure" id="fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>GLP’s cytotoxic effects on PK‐15 and Vero cells were identified using the enhanced CCK‐8. (A and B) PK‐15 and Vero cells were incubated with varying levels of GLP for 24 h, followed by the addition of 10 μL CCK‐8 solution for an additional 2 h. Absorbance was then read at OD<sub>450</sub> nm (ns, not significant).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="TBED-2026-5920730-g006.webp"/></fig></sec><sec id="sec-0016"><title>3.2. GLP Inhibits PRV Infection Within PK‐15 and Vero Cells</title><p>The antiviral activity of GLP against PRV infection was subsequently assessed by exposing infected PK‐15 cells to increasing concentrations of GLP for 1 h. The cells were subsequently infected with PRV XJ5 (MOI = 0.1) in the continued presence of GLP for another hour. Following infection, the cells were washed three times with PBS and then maintained in DMEM containing 2% FBS and the corresponding concentrations of GLP (600, 800, 1000, and 1200 μg/mL) at 37°C for 24 h. The western blot analysis showed that PRV gB protein expression decreased at GLP concentrations ranging from 600 to 1200 μg/mL (Figure <xref rid="fig-0002" ref-type="fig">2</xref>A, B). Additionally, the virus titer in the cell supernatant was assessed, revealing that GLP decreased virion production in a dose‐dependent manner (Figure <xref rid="fig-0002" ref-type="fig">2</xref>C). According to IFA results, an increase in GLP concentration led to the reduction in the number of infected cells (Figure <xref rid="fig-0002" ref-type="fig">2</xref>D). In addition, we found GLP inhibited PRV gB protein expression in Vero cells (Figure <xref rid="fig-0002" ref-type="fig">2</xref>E, F).</p><fig position="float" fig-type="Figure" id="fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>GLP inhibited PRV infection. (A) Protein levels of PRV gB protein and β‐actin analyzed by western blot in PK‐15 cells. (B) Ratio of PRV gB to β‐actin by densitometric analysis. (C) The viral titer in collected supernatants was quantified by TCID<sub>50</sub>. (D) The internalized virus was detected by immunofluorescence assay. (E) Protein levels of PRV gB protein and β‐actin analyzed by western blot in Vero cells. (F) Ratio of PRV gB to β‐actin by densitometric analysis. All results were obtained from three separate assays and were presented in means ± SD ( <sup>∗∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.01).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="TBED-2026-5920730-g005.webp"/></fig></sec><sec id="sec-0017"><title>3.3. GLP Affects PRV Attachment and Penetration Into PK‐15 and Vero Cells</title><p>To explore the antiviral effect of GLP at the initial stage of PRV infection, we treated cells with different GLP concentrations (600, 800, 1000, and 1200 μg/mL) in the presence of PRV XJ5 (MOI = 0.1) at 4°C for 1 h. The cells were rinsed three times with precooled PBS, followed by 1 h incubation with GLP at 37°C. Subsequently, they were washed three times with citric acid solution and PBS to eliminate uninternalized viral particles. Finally, we cultivated the cells with DMEM containing 2% FBS at 37°C. At 24 hpi, viral titers in the supernatants were measured using TCID<sub>50</sub>, while PRV gB protein expression was analyzed by western blot. Additionally, the number of infected cells were evaluated by IFA. The result showed that the protein level of PRV gB reduced, especially with 1000 and 1200 μg/mL GLP (Figure <xref rid="fig-0003" ref-type="fig">3</xref>A, B). The collected supernatants revealed that PRV titer decreased dose dependently (Figure <xref rid="fig-0003" ref-type="fig">3</xref>C). According to IFA assay, GLP decreased the number of infected cells (Figure <xref rid="fig-0003" ref-type="fig">3</xref>D). Q‐PCR revealed that GLP reduced PRV DNA levels (Figure <xref rid="fig-0003" ref-type="fig">3</xref>E). In addition, we found that GLP inhibited PRV gB protein levels in Vero cells (Figure <xref rid="fig-0003" ref-type="fig">3</xref>F, G). The findings indicate that GLP inhibits the initial phases of PRV infection.</p><fig position="float" fig-type="Figure" id="fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>GLP Affects PRV attachment and penetration into PK‐15 and Vero cells. (A and B) Western blot for detection of gB expression after treatment with GLP in PK‐15 cells. (C) TCID<sub>50</sub> for detection of viral titer after treatment with GLP. (D) Immunofluorescence assay for detection of internalized virus after treatment with GLP. (E) The copy numbers of PRV DNA were quantified by q‐PCR. (F and G) Western blot for detection of gB expression after treatment with GLP in Vero cells. All results were obtained from three separate assays and were presented in means ± SD ( <sup>∗∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.01).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="TBED-2026-5920730-g004.webp"/></fig></sec><sec id="sec-0018"><title>3.4. GLP Inhibits PRV Binding to PK‐15 and Vero Cells</title><p>To determine if GLP interferes with PRV attachment to the cell surface, cells were incubated with PRV XJ5 (MOI = 0.1) and GLP at 4°C for 1 h to allow binding while blocking internalization. Following incubation, the cells were thoroughly rinsed with ice‐cold PBS and then cultured at 37°C. The efficiency of viral binding was evaluated at 24 hpi by detecting PRV gB protein levels via western blot. The results revealed that the gB protein level of cells treated by GLP decreased, obviously indicating that GLP almost completely blocked the binding of PRV particles to the surface of host cell membranes (Figure <xref rid="fig-0004" ref-type="fig">4</xref>A, B). In the same way, according to the TCID<sub>50</sub> assay and IFA assay, GLP decreased the PRV titer and the numbers of infected cells (Figure <xref rid="fig-0004" ref-type="fig">4</xref>C, D). Q‐PCR reveled that GLP reduced PRV DNA levels (Figure <xref rid="fig-0004" ref-type="fig">4</xref>E). In addition, we found that GLP inhibited PRV gB protein levels in Vero cells (Figure <xref rid="fig-0004" ref-type="fig">4</xref>F, G).</p><fig position="float" fig-type="Figure" id="fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>GLP inhibits PRV binding to PK‐15 and Vero cells. (A and B) At 24 hpi, the expression levels of gB protein and actin were analyzed by western blot. (C) TCID<sub>50</sub> was used to detect virus titer. (D) The internalized virus was detected by immunofluorescence assay. (E) The copy numbers of PRV DNA were quantified by q‐PCR. (F and G) Western blot for detection of gB expression after treatment with GLP in Vero cells. All results were obtained from three separate assays and were presented in means ± SD ( <sup>∗∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.01).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="TBED-2026-5920730-g003.webp"/></fig></sec><sec id="sec-0019"><title>3.5. Effect of GLP on PRV Internalization</title><p>To investigate whether GLP inhibits PRV penetration into PK‐15 and Vero cells following viral attachment, we infected cells with DMEM containing PRV XJ5 (MOI = 0.1) only for 1 h at 4°C followed by washing thrice with cold PBS. Then, we treated them with the corresponding concentration of GLP (600, 800, 1000, and 1200 μg/mL) for 1 h at 37°C. To inactivate and remove virions that had not been internalized, the cells were treated with citric acid solution and washed with PBS before being maintained in 2% FBS‐DMEM. At 24 hpi, the western blot and IFA assays indicated that GLP had barely no effect on the penetration of PRV at 600, 800, and 1000 μg/mL, only decreased the penetration of PRV at 1200 μg/mL (Figure <xref rid="fig-0005" ref-type="fig">5</xref>A, B, D). The TCID<sub>50</sub> assay result showed that GLP decreased the viral titer after treatment by GLP (Figure <xref rid="fig-0005" ref-type="fig">5</xref>C). Q‐PCR reveled that GLP had no effect on PRV DNA levels (Figure <xref rid="fig-0005" ref-type="fig">5</xref>E). In addition, we found that GLP only inhibited PRV gB protein levels at 1200 μg/mL in Vero cells (Figure <xref rid="fig-0005" ref-type="fig">5</xref>F, G).</p><fig position="float" fig-type="Figure" id="fig-0005" orientation="portrait"><label>Figure 5</label><caption><p>Effect of GLP on PRV Internalization. (A and B) At 24 h postinfection, western blot was used to analyze the expression levels of gB protein and actin in PK‐15 cells. (C) The virus titer was determined using the TCID<sub>50</sub> method. (D) The internalized virus was detected by immunofluorescence assay. (E) The copy numbers of PRV DNA were quantified by q‐PCR. (F and G) Western blot for detection of gB expression after treatment with GLP in Vero cells. All data are representative of three independent experiments and are expressed as the mean ± standard deviation (SD). Statistical significance is denoted as follows:  <sup>∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.05;  <sup>∗∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.01.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="TBED-2026-5920730-g002.webp"/></fig></sec><sec id="sec-0020"><title>3.6. Effect of GLP on PRV Replication</title><p>To assess the effect of GLP on viral replication, PK‐15 and Vero cells were first infected with PRV XJ5 (MOI = 0.1) for 1 h at 37°C. The inoculum was then removed by washing the cells three times with PBS, and the infected cells were thereafter treated with specific concentrations of GLP in DMEM at 37°C. To evaluate viral DNA levels, the cells were washed and collected at 4 and 6 h postinfection for q‐PCR and western blot measurement. We found that the viral DNA copy level decreased at 4 and 6 hpi (Figure <xref rid="fig-0006" ref-type="fig">6</xref>A, B). Western blot revealed that GLP inhibited PRV gB protein levels at 4 and 6 hpi in PK‐15 (Figure <xref rid="fig-0006" ref-type="fig">6C–F</xref>) and Vero cells (Figure <xref rid="fig-0006" ref-type="fig">6G–J</xref>). These results indicating that GLP had the effect on PRV replication.</p><fig position="float" fig-type="Figure" id="fig-0006" orientation="portrait"><label>Figure 6</label><caption><p>GLP had an effect on PRV replication. PK‐15 cells were infected with PRV XJ5 (MOI = 0.1) at 37°C for 1 h, then incubated with GLP at 37°C. (A) At 4 hpi, the copy numbers of PRV DNA were quantified by q‐PCR. (B) At 6 hpi, the copy numbers of PRV DNA were quantified by q‐PCR. (C and D) At 4 hpi, PRV gB were checked by western blot at Pk‐15 cells. (E and F) At 6 hpi, PRV gB were checked by western blot at Pk‐15 cells. (G and I) At 4 hpi, PRV gB were checked by western blot at Vero cells. (H and J) At 6 hpi, PRV gB were checked by western blot at Vero cells. All results were obtained from three separate assays and were presented in means ± SD ( <sup>∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.05;  <sup>∗∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.01).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="TBED-2026-5920730-g001.webp"/></fig></sec></sec><sec id="sec-0021"><title>4. Discussion</title><p>In 2011, PRV variant appeared in numerous Bartha K61‐vaccinated pig herds in China, garnering increasing attention because of its significant threat to both domestic and wild animals, as well as humans [<xref rid="bib-0019" ref-type="bibr">19</xref>]. At present, the Bartha K61 live attenuated vaccine is employed globally to protect pigs from PRV infection [<xref rid="bib-0020" ref-type="bibr">20</xref>]. Nonetheless, increasing evidence suggests that these vaccines do not offer full protection against new PRV variants that have appeared since late 2011 [<xref rid="bib-0021" ref-type="bibr">21</xref>]. Chinese herbal medicine, with the history of thousands of years, has been widely used to treat various human diseases and has also shown potential in improving certain animal diseases [<xref rid="bib-0022" ref-type="bibr">22</xref>]. In previous studies, many herbs have been studied for their antiviral effects against PRV, such as (‐)‐epigallocatechin‐3‐gallate, which inhibits PRV infection by inhibiting virus replication and adsorption [<xref rid="bib-0018" ref-type="bibr">18</xref>]. Resveratrol, flos Lonicerae japonica extract, and luteolin inhibit PRV by targeting the NF‐κB signaling pathway [<xref rid="bib-0023" ref-type="bibr">23</xref>–<xref rid="bib-0025" ref-type="bibr">25</xref>]. Quercetin inhibits PRV infection by decreasing the binding activity of gD [<xref rid="bib-0026" ref-type="bibr">26</xref>]. Platycodon grandifloras polysaccharides inhibit PRV infection by targeting the Akt/mTOR signaling pathway [<xref rid="bib-0027" ref-type="bibr">27</xref>]. In a word, traditional Chinese herbal medicines hold significant potential in inhibiting PRV infection and require further research to become a viable option for combating PRV in animals or humans. This study provides the first demonstration that GLP effectively inhibits PRV infection in vitro.</p><p>
+<italic toggle="yes">Ganoderma lucidum</italic> is considered as a potential candidate for the development of various antiviral agents. Liposomes encapsulating GLP (Lip‐PS) were found to induce a more robust PCV‐II‐specific immune response compared to other single‐component formulations [<xref rid="bib-0028" ref-type="bibr">28</xref>]. A virtual screening approach followed by an in vitro assay predicted the functional triterpenoids from <italic toggle="yes">Ganoderma lucidum</italic> as potential inhibitors of DENV NS2B‐NS3 protease against dengue virus [<xref rid="bib-0029" ref-type="bibr">29</xref>]. <italic toggle="yes">Ganoderma lucidum</italic> can be used to help in the treatment of COVID‐19 infections by supplying patients with COVID‐19, and protective inflammatory responses were developed [<xref rid="bib-0030" ref-type="bibr">30</xref>]. Therefore, GLP was selected to explore its antiviral activity against PRV.</p><p>Membrane fusion is the method by which PRV infects cells, with the viral glycoprotein gD playing a role in the attachment of PRV to cells after the loose interaction between gC and the cell surface’s heparan sulfate [<xref rid="bib-0031" ref-type="bibr">31</xref>]. The integral membrane gH and anchorless gL form the heterodimeric complex, and along with the homotrimeric gB, they are involved in the core PRV envelope fusion with the cellular cytoplasmic membrane [<xref rid="bib-0032" ref-type="bibr">32</xref>]. Ultimately, the PRV genomic DNA inside the cell is released from the structurally intact capsid into the host nucleus, where it is replicated [<xref rid="bib-0033" ref-type="bibr">33</xref>]. Therefore, in this study, we made schedules to explore whether GLP has inhibition on these stages. Our study confirmed that GLP caused a decrease in PRV infectivity. It can strongly inhibit PRV binding to the surface of PK‐15 cells, but its intracellular entry remained largely unaffected.</p></sec><sec id="sec-0022"><title>5. Conclusion</title><p>In conclusion, this work identifies GLP as a previously unexplored inhibitor of PRV. The anti‐PRV activity of GLP is exerted through the disruption of two distinct early stages of infection: viral adsorption and genome replication. The research suggests a possible treatment option for combating PRV infection, though the in vivo antiviral effects of GLP need more investigation.</p></sec><sec id="sec-0023"><title>Funding</title><p>The project was funded by the Priority Academic Program Development of Jiangsu Higher Education Institutions (PAPD), and it was supported by the 111 Project (Grant D18007) and the Top‐level Talents Support Program of Yangzhou University.</p></sec><sec id="sec-0024"><title>Ethics Statement</title><p>This study involved only in vitro experiments using established animal cell lines maintained in our laboratory. No live animals or human participants were involved; therefore, ethical approval was not required.</p></sec><sec sec-type="COI-statement" id="sec-0025"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><sec sec-type="data-availability" id="sec-0027"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list><ref id="bib-0001"><label>1</label><mixed-citation publication-type="journal" id="cit-0001">
+<string-name name-style="western">
+<surname>Muller</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hahn</surname>
+<given-names>E. C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Tottewitz</surname>
+<given-names>F.</given-names>
+</string-name>, et al.<article-title>Pseudorabies Virus in Wild Swine: A Global Perspective</article-title>, <source>Archives of Virology</source>. (<year>2011</year>) <volume>156</volume>, no. 10, <fpage>1691</fpage>–<lpage>1705</lpage>, <pub-id pub-id-type="doi">10.1007/s00705-011-1080-2</pub-id>.<pub-id pub-id-type="pmid">21837416</pub-id></mixed-citation></ref><ref id="bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cit-0002">
+<string-name name-style="western">
+<surname>Shangguan</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sun</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Z.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Host-Virus Interactions in PK-15 Cells Infected With Pseudorabies Virus Becker Strain Based on RNA-Seq</article-title>, <source>Virus Research</source>. (<year>2022</year>) <volume>318</volume>, <pub-id pub-id-type="doi">10.1016/j.virusres.2022.198829</pub-id>, <elocation-id>198829</elocation-id>.<pub-id pub-id-type="pmid">35636585</pub-id></mixed-citation></ref><ref id="bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cit-0003">
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kuang</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Y.</given-names>
+</string-name>, et al.<article-title>The Epidemiology and Variation in Pseudorabies Virus: A Continuing Challenge to Pigs and Humans</article-title>, <source>Viruses</source>. (<year>2022</year>) <volume>14</volume>, no. 7, <pub-id pub-id-type="doi">10.3390/v14071463</pub-id>, <elocation-id>1463</elocation-id>.<pub-id pub-id-type="pmcid">PMC9325097</pub-id><pub-id pub-id-type="pmid">35891443</pub-id></mixed-citation></ref><ref id="bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cit-0004">
+<string-name name-style="western">
+<surname>Deng</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ji</surname>
+<given-names>Q.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ju</surname>
+<given-names>C.</given-names>
+</string-name>, <article-title>The Role of Latency-Associated Transcripts in the Latent Infection of Pseudorabies Virus</article-title>, <source>Viruses</source>. (<year>2022</year>) <volume>14</volume>, no. 7, <pub-id pub-id-type="doi">10.3390/v14071379</pub-id>, <elocation-id>1379</elocation-id>.<pub-id pub-id-type="pmcid">PMC9320458</pub-id><pub-id pub-id-type="pmid">35891360</pub-id></mixed-citation></ref><ref id="bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cit-0005">
+<string-name name-style="western">
+<surname>Tan</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yao</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>Y.</given-names>
+</string-name>, et al.<article-title>Current Status and Challenge of Pseudorabies Virus Infection in China</article-title>, <source>Virologica Sinica</source>. (<year>2021</year>) <volume>36</volume>, no. 4, <fpage>588</fpage>–<lpage>607</lpage>, <pub-id pub-id-type="doi">10.1007/s12250-020-00340-0</pub-id>.<pub-id pub-id-type="pmcid">PMC7897889</pub-id><pub-id pub-id-type="pmid">33616892</pub-id></mixed-citation></ref><ref id="bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cit-0006">
+<string-name name-style="western">
+<surname>An</surname>
+<given-names>T. Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Peng</surname>
+<given-names>J. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Tian</surname>
+<given-names>Z. J.</given-names>
+</string-name>, et al.<article-title>Pseudorabies Virus Variant in Bartha-K61-Vaccinated Pigs, China, 2012</article-title>, <source>Emerging Infectious Diseases</source>. (<year>2013</year>) <volume>19</volume>, no. 11, <fpage>1749</fpage>–<lpage>1755</lpage>, <pub-id pub-id-type="doi">10.3201/eid1911.130177</pub-id>.<pub-id pub-id-type="pmcid">PMC3837674</pub-id><pub-id pub-id-type="pmid">24188614</pub-id></mixed-citation></ref><ref id="bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cit-0007">
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>X.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Xie</surname>
+<given-names>C.</given-names>
+</string-name>, et al.<article-title>A Novel Human Acute Encephalitis Caused by Pseudorabies Virus Variant Strain</article-title>, <source>Clinical Infectious Diseases</source>. (<year>2021</year>) <volume>73</volume>, no. 11, <fpage>e3690</fpage>–<lpage>e3700</lpage>, <pub-id pub-id-type="doi">10.1093/cid/ciaa987</pub-id>.<pub-id pub-id-type="pmid">32667972</pub-id></mixed-citation></ref><ref id="bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cit-0008">
+<string-name name-style="western">
+<surname>Ye</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wan</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>J.</given-names>
+</string-name>, et al.<article-title>Cathelicidin CATH-B1 Inhibits Pseudorabies Virus Infection via Direct Interaction and TLR4/JNK/IRF3-Mediated Interferon Activation</article-title>, <source>Journal of Virology</source>. (<year>2023</year>) <volume>97</volume>, no. 7, <pub-id pub-id-type="doi">10.1128/jvi.00706-23</pub-id>.<pub-id pub-id-type="pmcid">PMC10373553</pub-id><pub-id pub-id-type="pmid">37314341</pub-id></mixed-citation></ref><ref id="bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cit-0009">
+<string-name name-style="western">
+<surname>Claus-Desbonnet</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nikly</surname>
+<given-names>E.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Nalbantova</surname>
+<given-names>V.</given-names>
+</string-name>, et al.<article-title>Polysaccharides and Their Derivatives as Potential Antiviral Molecules</article-title>, <source>Viruses</source>. (<year>2022</year>) <volume>14</volume>, no. 2, <pub-id pub-id-type="doi">10.3390/v14020426</pub-id>.<pub-id pub-id-type="pmcid">PMC8879384</pub-id><pub-id pub-id-type="pmid">35216019</pub-id></mixed-citation></ref><ref id="bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cit-0010">
+<string-name name-style="western">
+<surname>Yin</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>H.</given-names>
+</string-name>, <article-title>Advances in Research on Immunoregulation of Macrophages by Plant Polysaccharides</article-title>, <source>Frontiers in Immunology</source>. (<year>2019</year>) <volume>10</volume>, <pub-id pub-id-type="doi">10.3389/fimmu.2019.00145</pub-id>.<pub-id pub-id-type="pmcid">PMC6370632</pub-id><pub-id pub-id-type="pmid">30804942</pub-id></mixed-citation></ref><ref id="bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cit-0011">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cao</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Feng</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Emerging Roles of <italic toggle="yes">Ganoderma lucidum</italic> in Anti-Aging</article-title>, <source>Aging and Disease</source>. (<year>2017</year>) <volume>8</volume>, no. 6, <fpage>691</fpage>–<lpage>707</lpage>, <pub-id pub-id-type="doi">10.14336/AD.2017.0410</pub-id>.<pub-id pub-id-type="pmcid">PMC5758346</pub-id><pub-id pub-id-type="pmid">29344411</pub-id></mixed-citation></ref><ref id="bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cit-0012">
+<string-name name-style="western">
+<surname>Zeng</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Xing</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>
+<italic toggle="yes">Ganoderma lucidum</italic> Polysaccharide Used for Treating Physical Frailty in China</article-title>, <source>Progress in Molecular Biology and Translational Science</source>. (<year>2019</year>) <volume>163</volume>, <fpage>179</fpage>–<lpage>219</lpage>, <pub-id pub-id-type="doi">10.1016/bs.pmbts.2019.02.009</pub-id>.<pub-id pub-id-type="pmid">31030748</pub-id></mixed-citation></ref><ref id="bib-0013"><label>13</label><mixed-citation publication-type="journal" id="cit-0013">
+<string-name name-style="western">
+<surname>Pan</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Na</surname>
+<given-names>K.</given-names>
+</string-name>, et al.<article-title>Autophagic Flux Disruption Contributes to <italic toggle="yes">Ganoderma lucidum</italic> Polysaccharide-Induced Apoptosis in Human Colorectal Cancer Cells via MAPK/ERK Activation</article-title>, <source>Cell Death &amp; Disease</source>. (<year>2019</year>) <volume>10</volume>, no. 6, <pub-id pub-id-type="doi">10.1038/s41419-019-1653-7</pub-id>.<pub-id pub-id-type="pmcid">PMC6560101</pub-id><pub-id pub-id-type="pmid">31186406</pub-id></mixed-citation></ref><ref id="bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cit-0014">
+<string-name name-style="western">
+<surname>Jin</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Song</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>Z.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>G.</given-names>
+</string-name>, <article-title>
+<italic toggle="yes">Ganoderma lucidum</italic> Polysaccharide, an Extract From <italic toggle="yes">Ganoderma lucidum</italic>, Exerts Suppressive Effect on Cervical Cancer Cell Malignancy Through Mitigating Epithelial-Mesenchymal and JAK/STAT5 Signaling Pathway</article-title>, <source>Pharmacology</source>. (<year>2020</year>) <volume>105</volume>, no. 7-8, <fpage>461</fpage>–<lpage>470</lpage>, <pub-id pub-id-type="doi">10.1159/000505461</pub-id>.<pub-id pub-id-type="pmid">31995806</pub-id></mixed-citation></ref><ref id="bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cit-0015">
+<string-name name-style="western">
+<surname>Ahmad</surname>
+<given-names>M. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ahmad</surname>
+<given-names>F. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>M. I.</given-names>
+</string-name>, et al.<article-title>
+<italic toggle="yes">Ganoderma lucidum</italic>: A Potential Source to Surmount Viral Infections Through β-Glucans Immunomodulatory and Triterpenoids Antiviral Properties</article-title>, <source>International Journal of Biological Macromolecules</source>. (<year>2021</year>) <volume>187</volume>, <fpage>769</fpage>–<lpage>779</lpage>, <pub-id pub-id-type="doi">10.1016/j.ijbiomac.2021.06.122</pub-id>.<pub-id pub-id-type="pmid">34197853</pub-id></mixed-citation></ref><ref id="bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cit-0016">
+<string-name name-style="western">
+<surname>De Silva</surname>
+<given-names>D. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rapior</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Sudarman</surname>
+<given-names>E.</given-names>
+</string-name>, et al.<article-title>Bioactive Metabolites From Macrofungi: Ethnopharmacology, Biological Activities and Chemistry</article-title>, <source>Fungal Diversity</source>. (<year>2013</year>) <volume>62</volume>, no. 1, <fpage>1</fpage>–<lpage>40</lpage>, <pub-id pub-id-type="doi">10.1007/s13225-013-0265-2</pub-id>.</mixed-citation></ref><ref id="bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cit-0017">
+<string-name name-style="western">
+<surname>Eo</surname>
+<given-names>S. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>Y. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>C. K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Han</surname>
+<given-names>S. S.</given-names>
+</string-name>, <article-title>Antiviral Activities of Various Water and Methanol Soluble Substances Isolated From <italic toggle="yes">Ganoderma lucidum</italic>
+</article-title>, <source>Journal of Ethnopharmacology</source>. (<year>1999</year>) <volume>68</volume>, no. 1–3, <fpage>129</fpage>–<lpage>136</lpage>, <pub-id pub-id-type="doi">10.1016/S0378-8741(99)00067-7</pub-id>.<pub-id pub-id-type="pmid">10624872</pub-id></mixed-citation></ref><ref id="bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cit-0018">
+<string-name name-style="western">
+<surname>Huan</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>W.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Guo</surname>
+<given-names>T.</given-names>
+</string-name>, et al.<article-title>(-)-Epigallocatechin-3-Gallate Inhibits the Life Cycle of Pseudorabies Virus in Vitro and Protects Mice Against Fatal Infection</article-title>, <source>Frontiers in Cellular and Infection Microbiology</source>. (<year>2021</year>) <volume>10</volume>, <pub-id pub-id-type="doi">10.3389/fcimb.2020.616895</pub-id>, <elocation-id>616895</elocation-id>.<pub-id pub-id-type="pmcid">PMC7841300</pub-id><pub-id pub-id-type="pmid">33520741</pub-id></mixed-citation></ref><ref id="bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cit-0019">
+<string-name name-style="western">
+<surname>Bo</surname>
+<given-names>Z.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>X.</given-names>
+</string-name>, <article-title>A Review of Pseudorabies Virus Variants: Genomics, Vaccination, Transmission, and Zoonotic Potential</article-title>, <source>Viruses</source>. (<year>2022</year>) <volume>14</volume>, no. 5, <pub-id pub-id-type="doi">10.3390/v14051003</pub-id>, <elocation-id>1003</elocation-id>.<pub-id pub-id-type="pmcid">PMC9144770</pub-id><pub-id pub-id-type="pmid">35632745</pub-id></mixed-citation></ref><ref id="bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cit-0020">
+<string-name name-style="western">
+<surname>Delva</surname>
+<given-names>J. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nauwynck</surname>
+<given-names>H. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mettenleiter</surname>
+<given-names>T. C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Favoreel</surname>
+<given-names>H. W.</given-names>
+</string-name>, <article-title>The Attenuated Pseudorabies Virus Vaccine Strain Bartha K61: A Brief Review on the Knowledge Gathered During 60 Years of Research</article-title>, <source>Pathogens</source>. (<year>2020</year>) <volume>9</volume>, no. 11, <pub-id pub-id-type="doi">10.3390/pathogens9110897</pub-id>.<pub-id pub-id-type="pmcid">PMC7693725</pub-id><pub-id pub-id-type="pmid">33121171</pub-id></mixed-citation></ref><ref id="bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cit-0021">
+<string-name name-style="western">
+<surname>Nie</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>L.</given-names>
+</string-name>, et al.<article-title>Progress on Innate Immune Evasion and Live Attenuated Vaccine of Pseudorabies Virus</article-title>, <source>Frontiers in Microbiology</source>. (<year>2023</year>) <volume>14</volume>, <pub-id pub-id-type="doi">10.3389/fmicb.2023.1138016</pub-id>, <elocation-id>1138016</elocation-id>.<pub-id pub-id-type="pmcid">PMC10020201</pub-id><pub-id pub-id-type="pmid">36937252</pub-id></mixed-citation></ref><ref id="bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cit-0022">
+<string-name name-style="western">
+<surname>Zheng</surname>
+<given-names>H. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fu</surname>
+<given-names>P. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>H. Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Z. Y.</given-names>
+</string-name>, <article-title>Pseudorabies Virus: From Pathogenesis to Prevention Strategies</article-title>, <source>Viruses</source>. (<year>2022</year>) <volume>14</volume>, no. 8, <pub-id pub-id-type="doi">10.3390/v14081638</pub-id>, <elocation-id>1638</elocation-id>.<pub-id pub-id-type="pmcid">PMC9414054</pub-id><pub-id pub-id-type="pmid">36016260</pub-id></mixed-citation></ref><ref id="bib-0023"><label>23</label><mixed-citation publication-type="journal" id="cit-0023">
+<string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cui</surname>
+<given-names>Q.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Fu</surname>
+<given-names>Q.</given-names>
+</string-name>, et al.<article-title>Antiviral Properties of Resveratrol Against Pseudorabies Virus are Associated With the Inhibition of IκB Kinase Activation</article-title>, <source>Scientific Reports</source>. (<year>2017</year>) <volume>7</volume>, no. 1, <pub-id pub-id-type="doi">10.1038/s41598-017-09365-0</pub-id>, <elocation-id>8782</elocation-id>.<pub-id pub-id-type="pmcid">PMC5562710</pub-id><pub-id pub-id-type="pmid">28821840</pub-id></mixed-citation></ref><ref id="bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cit-0024">
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>H. W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>Y. J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>D. J.</given-names>
+</string-name>, et al.<article-title>Anti-Inflammatory Effects of <italic toggle="yes">Flos Lonicerae Japonicae</italic> Water Extract are Regulated by the STAT/NF-κB Pathway and HO-1 Expression in Virus-Infected RAW264.7 Cells</article-title>, <source>International Journal of Medical Sciences</source>. (<year>2021</year>) <volume>18</volume>, no. 11, <fpage>2285</fpage>–<lpage>2293</lpage>, <pub-id pub-id-type="doi">10.7150/ijms.56198</pub-id>.<pub-id pub-id-type="pmcid">PMC8100650</pub-id><pub-id pub-id-type="pmid">33967604</pub-id></mixed-citation></ref><ref id="bib-0025"><label>25</label><mixed-citation publication-type="journal" id="cit-0025">
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Y.</given-names>
+</string-name>, et al.<article-title>Luteolin Protects Chondrocytes From H<sub>2</sub>O<sub>2</sub>-Induced Oxidative Injury and Attenuates Osteoarthritis Progression by Activating AMPK-Nrf2 Signaling</article-title>, <source>Oxidative Medicine and Cellular Longevity</source>. (<year>2022</year>) <volume>2022</volume>, no. 1, <pub-id pub-id-type="doi">10.1155/2022/5635797</pub-id>, <elocation-id>5635797</elocation-id>.<pub-id pub-id-type="pmcid">PMC8825676</pub-id><pub-id pub-id-type="pmid">35154568</pub-id></mixed-citation></ref><ref id="bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cit-0026">
+<string-name name-style="western">
+<surname>Sun</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Z.</given-names>
+</string-name>, et al.<article-title>Quercetin as an Antiviral Agent Inhibits the Pseudorabies Virus in Vitro and in Vivo</article-title>, <source>Virus Research</source>. (<year>2021</year>) <volume>305</volume>, <pub-id pub-id-type="doi">10.1016/j.virusres.2021.198556</pub-id>, <elocation-id>198556</elocation-id>.<pub-id pub-id-type="pmid">34492238</pub-id></mixed-citation></ref><ref id="bib-0027"><label>27</label><mixed-citation publication-type="journal" id="cit-0027">
+<string-name name-style="western">
+<surname>Xing</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>G.</given-names>
+</string-name>, et al.<article-title>
+<italic toggle="yes">Platycodon grandiflorus</italic> Polysaccharides Inhibit Pseudorabies Virus Replication via Downregulating Virus-Induced Autophagy</article-title>, <source>Research in Veterinary Science</source>. (<year>2021</year>) <volume>140</volume>, <fpage>18</fpage>–<lpage>25</lpage>, <pub-id pub-id-type="doi">10.1016/j.rvsc.2021.08.004</pub-id>.<pub-id pub-id-type="pmid">34391058</pub-id></mixed-citation></ref><ref id="bib-0028"><label>28</label><mixed-citation publication-type="journal" id="cit-0028">
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>He</surname>
+<given-names>J.</given-names>
+</string-name>, et al.<article-title>Adjuvanticity of <italic toggle="yes">Ganoderma lucidum</italic> Polysaccharide Liposomes on Porcine Circovirus Type-II in Mice</article-title>, <source>International Journal of Biological Macromolecules</source>. (<year>2019</year>) <volume>141</volume>, no. 141, <fpage>1158</fpage>–<lpage>1164</lpage>, <pub-id pub-id-type="doi">10.1016/j.ijbiomac.2019.09.079</pub-id>.<pub-id pub-id-type="pmid">31520706</pub-id></mixed-citation></ref><ref id="bib-0029"><label>29</label><mixed-citation publication-type="journal" id="cit-0029">
+<string-name name-style="western">
+<surname>Bharadwaj</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>K. E.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Dwivedi</surname>
+<given-names>V. D.</given-names>
+</string-name>, et al.<article-title>Discovery of <italic toggle="yes">Ganoderma lucidum</italic> Triterpenoids as Potential Inhibitors Against Dengue Virus NS2B-NS3 Protease</article-title>, <source>Scientific Reports</source>. (<year>2019</year>) <volume>9</volume>, no. 1, <pub-id pub-id-type="doi">10.1038/s41598-019-55723-5</pub-id>, <elocation-id>19059</elocation-id>.<pub-id pub-id-type="pmcid">PMC6911040</pub-id><pub-id pub-id-type="pmid">31836806</pub-id></mixed-citation></ref><ref id="bib-0030"><label>30</label><mixed-citation publication-type="journal" id="cit-0030">
+<string-name name-style="western">
+<surname>Al-Jumaili</surname>
+<given-names>M. M. O.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Al-Dulaimi</surname>
+<given-names>F. K. Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ajeel</surname>
+<given-names>M. A.</given-names>
+</string-name>, <article-title>The Role of <italic toggle="yes">Ganoderma lucidum</italic> Uptake on Some Hematological and Immunological Response in Patients With Coronavirus (COVID-19)</article-title>, <source>Systematic Reviews in Pharmacy</source>. (<year>2020</year>) <volume>11</volume>, <fpage>537</fpage>–<lpage>541</lpage>.</mixed-citation></ref><ref id="bib-0031"><label>31</label><mixed-citation publication-type="journal" id="cit-0031">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>R.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Tang</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Evasion of I Interferon-Mediated Innate Immunity by Pseudorabies Virus</article-title>, <source>Frontiers in Microbiology</source>. (<year>2021</year>) <volume>12</volume>, <pub-id pub-id-type="doi">10.3389/fmicb.2021.801257</pub-id>, <elocation-id>801257</elocation-id>.<pub-id pub-id-type="pmcid">PMC8712723</pub-id><pub-id pub-id-type="pmid">34970252</pub-id></mixed-citation></ref><ref id="bib-0032"><label>32</label><mixed-citation publication-type="journal" id="cit-0032">
+<string-name name-style="western">
+<surname>Ye</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Feng</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fu</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tang</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zeng</surname>
+<given-names>Z.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>B.</given-names>
+</string-name>, <article-title>Membrane Fusion, Potential Threats, and Natural Antiviral Drugs of Pseudorabies Virus</article-title>, <source>Veterinary Research</source>. (<year>2023</year>) <volume>54</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s13567-023-01171-z</pub-id>.<pub-id pub-id-type="pmcid">PMC10152797</pub-id><pub-id pub-id-type="pmid">37131259</pub-id></mixed-citation></ref><ref id="bib-0033"><label>33</label><mixed-citation publication-type="journal" id="cit-0033">
+<string-name name-style="western">
+<surname>Ye</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Weng</surname>
+<given-names>C.</given-names>
+</string-name>, <article-title>A Tug of War: Pseudorabies Virus and Host Antiviral Innate Immunity</article-title>, <source>Viruses</source>. (<year>2022</year>) <volume>14</volume>, no. 3, <pub-id pub-id-type="doi">10.3390/v14030547</pub-id>.<pub-id pub-id-type="pmcid">PMC8949863</pub-id><pub-id pub-id-type="pmid">35336954</pub-id></mixed-citation></ref></ref-list></back></article>

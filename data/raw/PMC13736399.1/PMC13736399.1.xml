@@ -1,0 +1,604 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vsu70166" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Surg</journal-id><journal-id journal-id-type="iso-abbrev">Vet Surg</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8113214</journal-id><journal-id journal-id-type="publisher-id">VSU</journal-id><journal-title-group><journal-title>Veterinary Surgery</journal-title></journal-title-group><issn pub-type="ppub">0161-3499</issn><issn pub-type="epub">1532-950X</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13736399</article-id><article-id pub-id-type="pmcid-ver">PMC13736399.1</article-id><article-id pub-id-type="pmcaid">13736399</article-id><article-id pub-id-type="pmcaiid">13736399</article-id><article-id pub-id-type="pmid">42834597</article-id><article-id pub-id-type="doi">10.1111/vsu.70166</article-id><article-id pub-id-type="publisher-id">VSU70166</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Clinical Research</subject></subj-group><subj-group subj-group-type="heading"><subject>CLINICAL RESEARCH</subject><subj-group subj-group-type="heading"><subject>Research funding by the ACVS Foundation</subject></subj-group></subj-group></article-categories><title-group><article-title>Cervical articular process joint versus ventral cervical stabilization in horses: A biomechanical study</article-title><alt-title alt-title-type="left-running-head">Ysebaert et al.</alt-title></title-group><contrib-group><contrib id="vsu70166-cr-0001" contrib-type="author"><name name-style="western"><surname>Ysebaert</surname><given-names initials="MP">Machiel P.</given-names></name><degrees>BVetSci, MVetMed, MS</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0000-9974-7478</contrib-id><xref rid="vsu70166-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vsu70166-cr-0002" contrib-type="author"><name name-style="western"><surname>Foslien</surname><given-names initials="R">Ryan</given-names></name><degrees>BS</degrees><xref rid="vsu70166-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vsu70166-cr-0003" contrib-type="author"><name name-style="western"><surname>David</surname><given-names initials="DM">Donovan M.</given-names></name><degrees>DVM</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0002-1742-3707</contrib-id><xref rid="vsu70166-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vsu70166-cr-0004" contrib-type="author"><name name-style="western"><surname>Bonilla</surname><given-names initials="AF">Andres F.</given-names></name><degrees>MVZ, MSc, PhD</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-4593-3173</contrib-id><xref rid="vsu70166-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vsu70166-cr-0005" contrib-type="author"><name name-style="western"><surname>Gadomski</surname><given-names initials="BC">Ben C.</given-names></name><degrees>PhD</degrees><xref rid="vsu70166-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="vsu70166-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vsu70166-cr-0006" contrib-type="author"><name name-style="western"><surname>Easley</surname><given-names initials="JT">Jeremiah T.</given-names></name><degrees>DVM, DACVS (Large Animal)</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7294-6407</contrib-id><xref rid="vsu70166-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vsu70166-cr-0007" contrib-type="author" corresp="yes"><name name-style="western"><surname>Nelson</surname><given-names initials="BB">Brad B.</given-names></name><degrees>DVM, PhD, DACVS (Large Animal)</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-0205-418X</contrib-id><xref rid="vsu70166-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>brad.nelson@colostate.edu</email></address></contrib></contrib-group><aff id="vsu70166-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>Colorado State University, College of Veterinary Medicine and Biomedical Sciences</institution>
+<city>Fort Collins</city>
+<named-content content-type="country-part">Colorado</named-content>
+<country country="US">USA</country>
+</aff><aff id="vsu70166-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Orthopedic Bioengineering Research Laboratory</named-content>
+<institution>Colorado State University</institution>
+<city>Fort Collins</city>
+<named-content content-type="country-part">Colorado</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Brad B. Nelson, Colorado State University, College of Veterinary Medicine and Biomedical Sciences, 300 W Drake Road, Fort Collins, CO 80523, USA.<break/>
+Email: <email>brad.nelson@colostate.edu</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>05</day><month>10</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>11</month><year>2026</year></pub-date><volume>55</volume><issue seq="60">8</issue><issue-id pub-id-type="pmc-issue-id">524811</issue-id><issue-id pub-id-type="doi">10.1111/vsu.v55.8</issue-id><fpage>1340</fpage><lpage>1353</lpage><history><date date-type="rev-recd"><day>10</day><month>9</month><year>2026</year></date><date date-type="received"><day>05</day><month>5</month><year>2026</year></date><date date-type="accepted"><day>18</day><month>9</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>05</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>06</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-27 21:44:24.433"><day>27</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Surgery</italic> published by Wiley Periodicals LLC on behalf of American College of Veterinary Surgeons.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VSU-55-1340.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VSU-55-1340.pdf"/><abstract><title>Abstract</title><sec id="vsu70166-sec-0001"><title>Objective</title><p>To determine the biomechanical properties and modes of failure of a single level equine cervical spine immobilized with unilateral or bilateral articular process joint (APJ) stabilization, ventral cervical stabilization (VCS) and non‐stabilized controls.</p></sec><sec id="vsu70166-sec-0002"><title>Study design</title><p>Ex vivo experimental study.</p></sec><sec id="vsu70166-sec-0003"><title>Sample population</title><p>A total of 24 equine cadaver cervical spines.</p></sec><sec id="vsu70166-sec-0004"><title>Methods</title><p>Cervical spinal units (C4–C5) were randomly assigned to four groups (<italic toggle="no">n</italic> = 6/group): unilateral APJ stabilization, bilateral APJ stabilization, VCS using pedicle screws and rod constructs, or non‐stabilized. Non‐destructive testing assessed kinematic range of motion (ROM), neutral zone, and stiffness in flexion‐extension, axial rotation, and lateral bending. Specimens underwent four‐point bending to failure (0.1 mm/s). Radiographs and visual inspection characterized failure mode. Groups were compared using one‐way ANOVA or Kruskal‐Wallis tests. Significance was <italic toggle="no">p</italic> &lt; .05.</p></sec><sec id="vsu70166-sec-0005"><title>Results</title><p>Non‐destructive testing showed unilateral and bilateral APJ constructs were stiffer in flexion‐extension, axial rotation and lateral bending than non‐stabilized (<italic toggle="no">p</italic> &lt; .05). In destructive testing, bilateral APJ stabilization was 2.5× stiffer than VCS, with similar failure moments. Construct stiffness was higher with bilateral APJ stabilization (27.89 ± 5.11 Nm/°) versus non‐stabilized (6.92 ± 3.90 Nm/°, <italic toggle="no">p</italic> = .0037), unilateral APJ (14.06 ± 2.94 Nm/°, <italic toggle="no">p</italic> &lt; .0001) and VCS (11.28 ± 3.01 Nm/°, <italic toggle="no">p</italic> &lt; .0001) groups. Failure typically occurred as cranial articular process fracture in both bilateral and unilateral APJ constructs.</p></sec><sec id="vsu70166-sec-0006"><title>Conclusion</title><p>Bilateral APJ stabilization demonstrated greater stiffness than VCS with comparable failure moments.</p></sec><sec id="vsu70166-sec-0007"><title>Clinical significance</title><p>Bilateral APJ stabilization, with its higher stiffness than VCS, may be an alternative strategy to achieve spinal fusion in horses while avoiding a ventral surgical approach. Future investigations and development of this technique in vivo are warranted before implementation in clinical cases.</p></sec></abstract><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>American College of Veterinary Surgeons Foundation</institution><institution-id institution-id-type="doi">10.13039/100009961</institution-id></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="8"/><table-count count="1"/><page-count count="14"/><word-count count="7200"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>November 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:04.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="vsu70166-body-0001"><sec id="vsu70166-sec-0008"><label>1</label><title>INTRODUCTION</title><p>Cervical vertebral compressive myelopathy (CVCM) is the principal cause of equine non‐infectious spinal ataxia in horses with clinical signs ranging from subtle performance decline to severe neurologic deficits and recumbency.<xref rid="vsu70166-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="vsu70166-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vsu70166-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> Ventral cervical stabilization (VCS) has been the current standard of care to accomplish intervertebral fusion for over 45 years. Additionally, there is increasing evidence that VCS is a viable treatment for horses with other neck disorders (i.e., dynamic spinal nerve impingement) that result in neck pain, stiffness, and radiculopathy that can manifest as dangerous behavior.<xref rid="vsu70166-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> Current surgical implants used to achieve VCS include kerf cut cylinders (KCC), locking compression or three‐dimensional (3D) printed plates (with or without spacers), and pedicle screws and rods (PSR).<xref rid="vsu70166-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="vsu70166-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="vsu70166-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="vsu70166-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> Despite advancements in implants, all require a ventral surgical approach and deep dissection to access the cervical vertebrae.<xref rid="vsu70166-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> The ventral approach risks damage to critical neurovascular structures, the trachea and esophagus. Alternative approaches to stabilize the cervical spine beyond the conventional ventral approach are indicated.</p><p>In human spinal surgery, similar complications observed in horses have driven investigation to alternative strategies to accomplish vertebral stabilization including articular process joint (APJ) stabilization.<xref rid="vsu70166-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="vsu70166-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> There are three articulations between adjoining vertebra: ventrally through the intervertebral disc and dorsally by two APJ connections. APJ stabilization (referred to as the translaminar facet technique in human surgery) provides biomechanically equivalent resistance as the PSR construct,<xref rid="vsu70166-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> and translaminar facet stabilization showed improved patient pain scores.<xref rid="vsu70166-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> Biomechanical characterization of APJ stabilization, however, has been scarcely published in small animals,<xref rid="vsu70166-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="vsu70166-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="vsu70166-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+<sup>,</sup> and is under preliminary investigation in horses.<xref rid="vsu70166-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> Translating these methods to horses with cervical dysfunction is compelling. However, equine vertebral anatomy has notable differences from dogs and humans. Determining kinematic motion and stability after APJ stabilization and as it compares to conventional VCS is prudent prior to its investigation in horses with clinical disease.</p><p>The objective of this study was to investigate biomechanical features of APJ stabilization at a single cervical vertebral segment in the horse, specifically as it compares to VCS and non‐stabilized controls. We hypothesized that unilateral and bilateral APJ stabilization would have increased stiffness compared to non‐stabilized controls, and that bilateral cervical APJ stabilization would not have different stiffness compared to VCS.</p></sec><sec sec-type="materials-and-methods" id="vsu70166-sec-0009"><label>2</label><title>MATERIALS AND METHODS</title><sec id="vsu70166-sec-0010"><label>2.1</label><title>Study design and specimen preparation</title><p>Equine cervical vertebral columns were obtained postmortem from horses presenting to the Johnson Family Equine Hospital at Colorado State University that were euthanized for reasons unrelated to this study. Clients provided written consent for their horses to be used in research. A total of 25 cervical spines were collected within 24 h and stored at −20°C. One spine was used for a preliminary study, while 24 spines were used for the primary study. Cervical spines were disarticulated at the C3–C4 and C5–C6 levels: isolating C4–C5 for testing. The C4–5 level was chosen due to its standard use in biomechanical stabilization studies thereby enabling qualitative comparison to prior studies.<xref rid="vsu70166-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="vsu70166-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="vsu70166-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> The external musculature was removed (including the fibrous capsules of the APJs). The APJ cartilage and intervertebral disc remained intact. After soft tissue removal, the cervical spinal units were placed in sealed plastic bags and stored at −20°C until the time of implant placement and biomechanical testing. The specimens were thawed at room temperature for 12 h. Four freeze–thaw cycles from collection to completion of biomechanical testing occurred and specimens were not subjected to &gt;20 h at room temperature.</p></sec><sec id="vsu70166-sec-0011"><label>2.2</label><title>Surgical implantation</title><p>All surgical procedures were completed by the same surgical resident (MPY) under the direct supervision of a board‐certified equine surgeon (BBN). Each cervical spinal unit was randomly assigned after thawing to one of four groups (6/group): (1) Unilateral APJ stabilization, (2) bilateral APJ stabilization, (3) VCS using PSR, or (4) non‐stabilized. Radiographs were performed pre‐ and post‐implantation of each specimen to verify no pre‐existing disease or iatrogenic damage after implant placement. Radiographic projections included dorso‐ventral, lateral, left 45° ventro‐lateral right dorso‐lateral oblique and left 45° dorso‐lateral right ventro‐lateral oblique views (Figure <xref rid="vsu70166-fig-0001" ref-type="fig">1</xref>).</p><fig position="float" fig-type="FIGURE" id="vsu70166-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Radiographic images of the four experimental groups. Non‐stabilized group (A–C), unilateral articular process joint (APJ) stabilization group (D–F), bilateral APJ stabilization group (G–I), and ventral cervical stabilization group (J–L). Cranial is to the left and caudal to the right. Rows correspond to radiographic projections: First row, dorsoventral; second row, laterolateral; third row, 45° ventrolateral‐right dorsolateral oblique.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VSU-55-1340-g001.webp"/></fig></sec><sec id="vsu70166-sec-0012"><label>2.3</label><title>Preliminary study</title><p>Prior to testing experimental groups, a trial experiment was performed to optimize the biomechanical testing protocols and to corroborate the screw size used for unilateral and bilateral APJ stabilization. Two cervical spinal units (C2–C3 and C4–C5) from the same horse were isolated. The C2–3 segment was stabilized with four 5.5 × 38 mm cortex screws (2 screws/APJ), and the C4–C5 segment with four 4.5 × 38 mm cortex screws placed using lag technique perpendicularly across the APJs in 45° ventro‐abaxial‐caudal to dorso‐axial‐cranial direction. Once all four screws were placed, they were tightened using a 4 Nm torque limiting device (Synthes, Centennial, Colorado). Non‐destructive and destructive testing were performed to assess biomechanical features and failure modes between screw sizes.</p></sec><sec id="vsu70166-sec-0013"><label>2.4</label><title>Primary study</title><sec id="vsu70166-sec-0014"><label>2.4.1</label><title>Unilateral <styled-content style="fixed-case" toggle="no">APJ</styled-content> stabilization</title><p>Our rationale for including unilateral APJ stabilization was primarily investigatory. We sought to determine whether unilateral stabilization could provide sufficient stability while likely reducing anesthesia and procedure time of bilateral stabilization. For unilateral APJ stabilization, two 5.5 mm cortex screws were placed using lag technique across one APJ; the contralateral APJ was non‐stabilized. The side was randomly assigned by a coin toss, using a balanced design. The screw size was selected based on the results of the preliminary study. Two 5.5 mm glide holes were made 10 mm abaxial to the most axial aspect of the C5 cranial articular process and spaced at 1/3 of its total width (measured by ruler: 10–15 mm). The drilling trajectory was approximately 45° ventro‐abaxial‐caudal to dorso‐axial‐cranial direction to traverse the APJ surface perpendicularly. The process was repeated for the second glide hole. A 5.5 mm centering sleeve was placed into the first glide hole, and a 4.0 mm thread hole was drilled across the caudal C4 articular process. Routine countersinking (using 3 progressive quarter turns), depth gauging and tapping was performed prior to 5.5 mm cortex screw placement. The first screw was placed but not fully tightened to prevent uneven compression across the APJ. Then, the second thread hole was drilled, followed by countersinking, depth gauge measurement, tapping and the second screw placed. A bone reduction forceps was not used as it did not reliably provide even compression across the APJ. After both screws were placed, they were both tightened using a 4 Nm torque limiting device (Synthes, Centennial) (Figure <xref rid="vsu70166-fig-0001" ref-type="fig">1</xref>). Screw lengths ranged from 34 to 40 mm ensuring that threads engaged the far cortex of the APJ.</p></sec><sec id="vsu70166-sec-0015"><label>2.4.2</label><title>Bilateral <styled-content style="fixed-case" toggle="no">APJ</styled-content> stabilization</title><p>The same screw placement protocol was used for bilateral APJ stabilization as unilateral APJ stabilization, though both APJs were compressed with two 5.5 mm cortex screws on the left side before repeating the process on the right side (Figure <xref rid="vsu70166-fig-0001" ref-type="fig">1</xref>). After screws were placed across both APJs, all four screws were tightened using a 4 Nm torque limiting device (Synthes, Centennial). In the rare instance, screw heads were to sink into the bone prior to reaching 4 Nm, further tightening was stopped. Screw lengths also ranged from 34 to 40 mm.</p></sec><sec id="vsu70166-sec-0016"><label>2.4.3</label><title>Ventral cervical stabilization (<styled-content style="fixed-case" toggle="no">VCS</styled-content>) with pedicle screws and rods (<styled-content style="fixed-case" toggle="no">PSR</styled-content>)</title><p>For the VCS group, the polyaxial pedicle screws were placed under fluoroscopic guidance to ensure the intervertebral disc was not entered. Two 5.5 mm diameter × 30 mm length polyaxial titanium self‐tapping pedicle screws (ArteMedics) with dual core screw bodies were placed in the vertebral bodies caudally in C4, and two were placed cranially in C5. A 3.2 mm drill bit was used to create unicortical holes into the vertebral body. Then, the self‐tapping polyaxial pedicle screws were advanced into the pilot hole until the swiveling head of the screw reached the cortical surface but was still able to move multi‐directionally. After all four screws were placed, two 5.5 mm diameter titanium rods (80 mm length; ArteMedics) were placed into the pedicle screw heads, spanning the disc on either side of midline. Set screws were tightened, locking the rods and screw trajectories in place using a custom torque limiter (ArteMedics). Final radiographic images were taken to ensure proper pedicle screw placement (Figure <xref rid="vsu70166-fig-0001" ref-type="fig">1</xref>).</p></sec><sec id="vsu70166-sec-0017"><label>2.4.4</label><title>Non‐stabilized control</title><p>For the control group, the synovial capsule was bilaterally removed and no implants were placed.</p></sec></sec><sec id="vsu70166-sec-0018"><label>2.5</label><title>Non‐destructive testing</title><p>Non‐destructive biomechanical kinematic testing was performed to determine range of motion (ROM), neutral zone and stiffness at C4–C5 of each specimen. Methods were replicated from comparable ex vivo studies testing VCS stabilization methods.<xref rid="vsu70166-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="vsu70166-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> Each spinal unit was fixed in hard cast resin (SmoothCast 320, Smooth‐On, Macungie, Pennsylvania) on cranial C4 and caudal C5. Specimens were kept hydrated with 0.9% saline to prevent desiccation during testing. A custom‐built testing system applied 6.0 Newton meters (Nm) of force in three principal directions (flexion–extension, lateral bending, and axial rotation) using a 6 degrees of freedom load transducer (MC3‐6‐1K, Advanced Mechanical Technology, Inc., Waterton, Massachusetts) to measure applied moments. A four‐camera stereophotogrammetry system (Motion Analysis Corporation, Santa Rosa, California) tracked optical marker triads anchored to each spinal unit to measure relative spinal motion in three‐dimensions, and the related Euler angles for the relative motion were calculated. Five cycles of non‐destructive loading in flexion‐extension, lateral bending, and torsion provided preconditioning; The fifth data cycle collected from each testing direction was used for reported outcomes. Parameters were measured and calculated for each loading mode. The parameters of interest were ROM (°), elastic and neutral zone stiffness (Nm/°), and neutral zone (°). ROM was calculated as the absolute difference between the maximum and minimum angles measured during the last loading cycle. Elastic zone stiffness was calculated as the inverse of the slope of the moment‐ROM curve over the elastic region. Neutral zone was calculated as the magnitude of motion (in °) in the region of the relatively low stiffness with limits defined by maxima and minima of the second derivative of the ROM curve.<xref rid="vsu70166-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="vsu70166-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> Neutral zone stiffness was calculated as the inverse of the slope of the moment‐ROM curve over the neutral zone region.<xref rid="vsu70166-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>
+</p></sec><sec id="vsu70166-sec-0019"><label>2.6</label><title>Destructive testing</title><p>All specimens were examined after non‐destructive testing to ensure constructs were undamaged prior to destructive testing. The spinal units were then loaded until failure in flexion (MTS 370 Landmark, MTS Systems Corporation, Eden Prairie, Minneapolis, Minnesota). A steel four‐point bending fixture applied a controlled constant displacement at 0.1 mm/s to failure (Figure <xref rid="vsu70166-fig-0002" ref-type="fig">2</xref>).<xref rid="vsu70166-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> Actuator displacements and applied loads were recorded. Digital image analysis was used to measure the change in distance of the contact points, and force and distance data were used to calculate the peak moment at the point of failure. Stiffness was calculated as the peak moment divided by the change in angle during the test. Radiographs and visual inspection were performed after destructive testing to characterize the mode of failure.</p><fig position="float" fig-type="FIGURE" id="vsu70166-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Steel four‐point bending. Cervical spinal unit (C4–5) in flexion: Post‐destructive testing. Asterisk, left articular process joint; cranial is to the right.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VSU-55-1340-g006.webp"/></fig></sec><sec id="vsu70166-sec-0020"><label>2.7</label><title>Data and statistical analysis</title><p>All quantitative data are reported as mean ± SD. Shapiro–wilk testing and visual assessment of quantile‐quantile plots were used to assess data normality. A one‐way ANOVA was used to determine differences in measurement outcomes between the four groups for both non‐destructive and destructive testing outcome measures. Data that was not normally distributed, underwent non‐parametric testing using a Kruskal‐Wallis one‐way ANOVA. Model assumptions were verified. Unequal variances were accounted for using Welch's test. Multiple testing corrections were performed using Tukey's (ANOVA) or Dunn's (Kruskal Wallis ANOVA) adjustment. Statistical analyses were performed using GraphPad Prism (version 10.4.1., Boston, Massachusetts). Significance was defined at <italic toggle="yes">p</italic> &lt; .05.</p></sec><sec id="vsu70166-sec-0021"><label>2.8</label><title>Sample size and power calculation</title><p>The sample size calculations were generated from published papers and our unpublished biomechanical data using G*Power (version 3.1) using our primary outcome of interest (stiffness).<xref rid="vsu70166-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="vsu70166-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> Stiffness of the VCS explanted cervical spine using PSR is 29.5 ± 7.6 Nm/° and a non‐stabilized control is 17.4 ± 4.2 Nm/°. With an effect size of 2, and a type I error rate of 0.5 and 0.8 power, six samples per group were needed to detect a difference between groups.</p></sec></sec><sec sec-type="results" id="vsu70166-sec-0022"><label>3</label><title>RESULTS</title><sec id="vsu70166-sec-0023"><label>3.1</label><title>Specimen demographics</title><p>Breeds of the collected cervical spines for the primary study included Quarter Horse (<italic toggle="yes">n</italic> = 15), Thoroughbred (<italic toggle="yes">n</italic> = 5), Warmblood (<italic toggle="yes">n</italic> = 3), and Arabian (<italic toggle="yes">n</italic> = 1). The cadavers were composed of 13 geldings, nine mares and two stallions aged 15.5 ± 8.3 years old (range: 2–28 years) and weighed 471.5 ± 102.2 kg. Pre‐implantation radiographs and visual inspection confirmed no visible abnormalities to the intervertebral discs, vertebral bodies or APJs.</p></sec><sec id="vsu70166-sec-0024"><label>3.2</label><title>Preliminary study</title><p>Non‐destructive testing showed 1.5x higher stiffness for APJ stabilization using 5.5 mm screws compared with 4.5 mm screws. The 5.5 mm screws demonstrated higher ultimate failure point (i.e. peak moment) than 4.5 mm screws (Table <xref rid="vsu70166-tbl-0001" ref-type="table">1</xref>).</p><table-wrap position="float" id="vsu70166-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Preliminary study: Destructive testing: Higher ultimate failure point (peak moment) for bilaterally stabilized APJ with 5.5 mm cortex screws when compared with bilaterally 4.5 mm cortex screw stabilization.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th colspan="5" align="left" valign="bottom" rowspan="1">Destructive and non‐destructive testing</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Bilateral APJ stabilization</th><th align="left" valign="bottom" rowspan="1" colspan="1">Levels</th><th align="left" valign="bottom" rowspan="1" colspan="1">Peak moment (Nm)</th><th align="left" valign="bottom" rowspan="1" colspan="1">Stiffness (Nm/°)</th><th align="left" valign="bottom" rowspan="1" colspan="1">Compliance (°/Nm)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">4.5 mm cortex screw</td><td align="left" valign="top" rowspan="1" colspan="1">C4–C5</td><td align="char" char="." valign="top" rowspan="1" colspan="1">384</td><td align="char" char="." valign="top" rowspan="1" colspan="1">34</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.0294</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">5.5 mm cortex screw</td><td align="left" valign="top" rowspan="1" colspan="1">C2–C3</td><td align="char" char="." valign="top" rowspan="1" colspan="1">423</td><td align="char" char="." valign="top" rowspan="1" colspan="1">51</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.0196</td></tr></tbody></table><table-wrap-foot id="vsu70166-ntgp-0001"><fn id="vsu70166-note-0001"><p>
+<italic toggle="yes">Note</italic>: Non‐destructive testing: A higher stiffness (Nm/°) and lower compliance (°/Nm) for the bilaterally 5.5 mm stabilized APJs when compared to the bilaterally 4.5 mm APJ stabilization.</p></fn><fn id="vsu70166-note-0002"><p>Abbreviations: APJ, articular process joint; °, degrees; Nm, Newton meters.</p></fn></table-wrap-foot></table-wrap><p>The mode of failure when using 4.5 mm screws was a combination of screw bending and pullout (Figure <xref rid="vsu70166-fig-0003" ref-type="fig">3</xref>). The 5.5 mm screw group failed by fracture of the caudal articular process, and no bending or pullout of the screws was observed (Figure <xref rid="vsu70166-fig-0003" ref-type="fig">3</xref>).</p><fig position="float" fig-type="FIGURE" id="vsu70166-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Preliminary study. Radiograph and image of a bilaterally stabilized articular process joint (APJ) cervical unit (C4–5) post‐testing using four 4.5 × 38 mm cortex screws placed in lag (A and B, respectively). Radiograph and image of a bilaterally stabilized APJ cervical unit (C2–3) post‐testing using four 5.5 × 38 mm cortex screws placed in lag (C and D, respectively). Cranial is to the left and caudal to the right. Dorso‐ventral view: Implant failure (black arrow) (A). Dorsal view: 4.5 mm cortex screw pull‐out of the right caudal articular process of C4 (white arrow) (B). Left 45°ventro‐lateral‐right dorso‐lateral oblique view: Mode of failure (red arrows, fracture lines of the APJs) (C). Left APJ of C2–C3: The fracture line in the caudal articular process of C4 (arrowhead) (D).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VSU-55-1340-g007.webp"/></fig></sec><sec id="vsu70166-sec-0025"><label>3.3</label><title>Flexion‐extension</title><p>In flexion‐extension (Figure <xref rid="vsu70166-fig-0004" ref-type="fig">4</xref>), ROM was lowest in the bilateral APJ stabilization group (0.31 <italic toggle="yes">±</italic> 0.23°). The bilateral APJ group was lower than the non‐stabilized group (20.19 <italic toggle="yes">±</italic> 4.07°, <italic toggle="yes">p</italic> = .0001) and the VCS group (2.54 <italic toggle="yes">±</italic> 1.10°, <italic toggle="yes">p</italic> = .0374). ROM in the unilateral APJ group (0.67 <italic toggle="yes">±</italic> 0.35°) was lower than the non‐stabilized group (<italic toggle="yes">p</italic> = .0132). There was no difference in ROM between bilateral APJ and unilateral APJ stabilization groups (Figure <xref rid="vsu70166-fig-0004" ref-type="fig">4B</xref>).</p><fig position="float" fig-type="FIGURE" id="vsu70166-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Non‐destructive testing flexion‐extension. Illustration of testing, cervical spine viewed from left lateral (A). Boxplots show mean and SD with minimum/maximum values; circles are individual data points. Range of motion (ROM) (B), Neutral zone stiffness (C), Extension elastic zone stiffness (D), and Flexion elastic zone stiffness (E) results for non‐stabilized control, unilateral articular process joint (APJ) stabilization, bilateral APJ stabilization and ventral cervical stabilization (VCS) groups. *<italic toggle="yes">p</italic> &lt; .05, **<italic toggle="yes">p</italic> &lt; .001, ***<italic toggle="yes">p</italic> &lt; .0001. C4, fourth cervical vertebra; C5, fifth cervical vertebra; Nm, Newton meters.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="VSU-55-1340-g002.webp"/></fig><p>Neutral zone stiffness was highest in the bilateral APJ stabilization group (72.86 ± 54.94 Nm/°). The bilateral APJ stabilization group and unilateral APJ stabilization group (21.56 <italic toggle="yes">±</italic> 11.88 Nm/°) were higher than the non‐stabilized group (0.10 <italic toggle="yes">±</italic> 0.06 Nm/°) (<italic toggle="yes">p</italic> &lt; .0001 and <italic toggle="yes">p</italic> = .0151, respectively). The bilateral APJ stabilization group was stiffer in neutral zone than the VCS group (4.84 <italic toggle="yes">±</italic> 3.17 Nm/°, <italic toggle="yes">p</italic> = .0256). There was no difference in neutral zone stiffness between the bilateral APJ and unilateral APJ stabilization groups (Figure <xref rid="vsu70166-fig-0004" ref-type="fig">4C</xref>).</p><p>Elastic zone stiffness in extension was highest in the bilateral APJ stabilization group (46.31 <italic toggle="yes">±</italic> 31.00 Nm/°). Elastic zone stiffness in extension of the bilateral APJ stabilization group and unilateral APJ stabilization group (17.90 <italic toggle="yes">±</italic> 11.56 Nm/°) were higher than the non‐stabilized group (1.86 <italic toggle="yes">±</italic> 0.49 Nm/°) (<italic toggle="yes">p</italic> = .0003 and <italic toggle="yes">p</italic> = .0197, respectively). Elastic zone stiffness in extension of the VCS group (8.94 <italic toggle="yes">±</italic> 2.95 Nm/°) was not different than the other groups. There was no difference between bilateral APJ and unilateral APJ stabilization groups (Figure <xref rid="vsu70166-fig-0004" ref-type="fig">4D</xref>).</p><p>Elastic zone stiffness in flexion was highest in the bilateral APJ stabilization group (66.91 <italic toggle="yes">±</italic> 54.80 Nm/°). Elastic zone stiffness in flexion of the bilateral APJ stabilization group and unilateral APJ stabilization group (26.78 <italic toggle="yes">±</italic> 13.46 Nm/°) were higher than the non‐stabilized group (2.72 <italic toggle="yes">±</italic> 0.34 Nm/°) (<italic toggle="yes">p</italic> = .0007 and <italic toggle="yes">p</italic> = .0197, respectively). Elastic zone stiffness in flexion of the bilateral APJ stabilization group was higher than the VCS group (4.17 <italic toggle="yes">±</italic> 1.69 Nm/°, <italic toggle="yes">p</italic> = .0197) (Figure <xref rid="vsu70166-fig-0004" ref-type="fig">4E</xref>).</p></sec><sec id="vsu70166-sec-0026"><label>3.4</label><title>Axial rotation</title><p>In axial rotation (Figure <xref rid="vsu70166-fig-0005" ref-type="fig">5</xref>), ROM was lowest in the bilateral APJ stabilization group (0.14 <italic toggle="yes">±</italic> 0.11°). The bilateral APJ group had lower ROM than the non‐stabilized group (1.94 <italic toggle="yes">±</italic> 0.96°, <italic toggle="yes">p</italic> = .0002) (Figure <xref rid="vsu70166-fig-0005" ref-type="fig">5B</xref>). No difference was observed among the other groups.</p><fig position="float" fig-type="FIGURE" id="vsu70166-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>Non‐destructive testing axial rotation. Illustration of testing, cervical spine viewed from caudal (A). Boxplots show mean and SD with minimum/maximum values; circles are individual data points. Range of motion (ROM) (B), Neutral zone stiffness (C), and Extension elastic zone stiffness (D) results for non‐stabilized control, unilateral articular process joint (APJ) stabilization, bilateral APJ stabilization and ventral cervical stabilization (VCS) groups. *<italic toggle="yes">p</italic> &lt; .05, **<italic toggle="yes">p</italic> &lt; .001, ***<italic toggle="yes">p</italic> &lt; .0001. Caudal AP C4, caudal articular process of the fourth cervical vertebra; Nm, Newton meters.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="VSU-55-1340-g003.webp"/></fig><p>Neutral zone was lowest in the bilateral APJ stabilization group (0.03 ± 0.03°) (Figure <xref rid="vsu70166-fig-0005" ref-type="fig">5C</xref>). Neutral zone of the non‐stabilized group (0.6 <italic toggle="yes">±</italic> 0.23°) was higher when compared to all groups (bilateral APJ: <italic toggle="yes">p</italic> &lt; .0001; unilateral APJ: 0.14 ± 0.07°, <italic toggle="yes">p</italic> = .0003; VCS: 0.26 ± 0.19°, <italic toggle="yes">p</italic> = .0197). There was no difference in neutral zone among bilateral APJ stabilization, unilateral APJ stabilization and VCS groups.</p><p>Elastic zone stiffness was highest in the bilateral APJ stabilization group (119.21 ± 103.01 Nm/°). Elastic zone stiffness of the bilateral APJ stabilization group was higher than the non‐stabilized (9.59 ± 3.95 Nm/°) and the VCS (20.21 ± 10.68 Nm/°) group (<italic toggle="yes">p</italic> = .0003 and <italic toggle="yes">p</italic> = .0197, respectively). There was no difference in elastic zone stiffness between the unilateral (37.00 ± 11.37 Nm/°) and bilateral APJ groups (Figure <xref rid="vsu70166-fig-0005" ref-type="fig">5D</xref>).</p></sec><sec id="vsu70166-sec-0027"><label>3.5</label><title>Lateral bending</title><p>In lateral bending (Figure <xref rid="vsu70166-fig-0006" ref-type="fig">6</xref>), ROM was lowest in the bilateral APJ group (0.09 <italic toggle="yes">±</italic> 0.03°). ROM in the bilateral APJ stabilization group was lower than the VCS group (4.64 <italic toggle="yes">±</italic> 2.85°) and non‐stabilized group (21.31 <italic toggle="yes">±</italic> 3.07°) (<italic toggle="yes">p</italic> = .0305 and <italic toggle="yes">p</italic> = .0001, respectively). ROM in the unilateral APJ group (0.66 <italic toggle="yes">±</italic> 0.23°) was lower than the non‐stabilized group (<italic toggle="yes">p</italic> = .0130). There was no difference in ROM between bilateral APJ and unilateral APJ groups (Figure <xref rid="vsu70166-fig-0006" ref-type="fig">6B</xref>).</p><fig position="float" fig-type="FIGURE" id="vsu70166-fig-0006" orientation="portrait"><label>FIGURE 6</label><caption><p>Non‐destructive testing lateral bending. Illustration of testing, cervical spinal unit viewed from dorsal (A). Boxplots show mean and SD with minimum/maximum values; circles are individual data points. Range of motion (ROM) (B), Neutral zone stiffness (C), and Elastic zone stiffness (D) results for non‐stabilized control, unilateral articular process joint (APJ) stabilization, bilateral APJ stabilization and ventral cervical stabilization (VCS) groups. *<italic toggle="yes">p</italic> &lt; .05, **<italic toggle="yes">p</italic> &lt; .001. C4, fourth cervical vertebra; C5, fifth cervical vertebra; Nm, Newton meters.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="VSU-55-1340-g008.webp"/></fig><p>Neutral zone stiffness was highest in the bilateral APJ stabilization group (162.86 ± 70.45 Nm/°). Neutral zone stiffness of the bilateral APJ stabilization group was higher than non‐stabilized (0.14 <italic toggle="yes">±</italic> 0.05 Nm/°, <italic toggle="yes">p</italic> = .0001) and VCS groups (3.11 <italic toggle="yes">±</italic> 1.65 Nm/°, <italic toggle="yes">p</italic> = .0306). The unilateral APJ group (19.88 <italic toggle="yes">±</italic> 7.99 Nm/°, <italic toggle="yes">p</italic> &lt; .05) was stiffer than the non‐stabilized group (Figure <xref rid="vsu70166-fig-0006" ref-type="fig">6C</xref>). There was no difference between the bilateral and unilateral APJ stabilization groups.</p><p>Elastic zone stiffness was highest in the bilateral APJ stabilization group (135.55 ± 36.28 Nm/°). Elastic zone stiffness in the bilateral APJ stabilization group was higher than non‐stabilized (1.78 ± 0.42 Nm/°) and VCS groups (2.97 ± 1.09 Nm/°) (<italic toggle="yes">p</italic> = .0004 and <italic toggle="yes">p</italic> = .014, respectively). The unilateral APJ group (19.28 ± 5.46 Nm/°) was higher than non‐stabilized controls (<italic toggle="yes">p</italic> = .0298). There was no difference between bilateral APJ and unilateral APJ groups (Figure <xref rid="vsu70166-fig-0006" ref-type="fig">6D</xref>).</p></sec><sec id="vsu70166-sec-0028"><label>3.6</label><title>Destructive testing</title><p>Construct stiffness (Figure <xref rid="vsu70166-fig-0007" ref-type="fig">7</xref>), was higher in the bilateral APJ stabilization (27.89 ± 5.11 Nm/°) when compared with the non‐stabilized (6.92 ± 3.90 Nm/°, <italic toggle="yes">p</italic> = .0037), unilateral APJ (14.06 ± 2.94 Nm/°, <italic toggle="yes">p</italic> &lt; .0001) and VCS (11.28 ± 3.01 Nm/°, <italic toggle="yes">p</italic> &lt; .0001) groups. The unilateral APJ group was stiffer than the non‐stabilized group (<italic toggle="yes">p</italic> = 0.0205). There was no difference in construct stiffness between the unilateral APJ stabilization and VCS groups (Figure <xref rid="vsu70166-fig-0007" ref-type="fig">7B</xref>).</p><fig position="float" fig-type="FIGURE" id="vsu70166-fig-0007" orientation="portrait"><label>FIGURE 7</label><caption><p>Destructive testing. Illustration of four‐point bending to failure (A). Box plots show mean and SD with minimum/maximum values; circles are individual data points. Stiffness (B) and Peak moment to failure (C) results for non‐stabilized control, unilateral articular process joint (APJ) stabilization, bilateral APJ stabilization and ventral cervical stabilization (VCS) groups. *<italic toggle="yes">p</italic> &lt; .05, **<italic toggle="yes">p</italic> &lt; .001, ***<italic toggle="yes">p</italic> &lt; .0001. C4, fourth cervical vertebra; C5, fifth cervical vertebra. Arrowheads, forces applied; dashed arrow: movement of cervical vertebrae; Nm, Newton meters.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="VSU-55-1340-g004.webp"/></fig><p>The peak moment at failure of the bilateral APJ stabilization group (258.70 ± 48.04 Nm) was higher than the unilateral APJ stabilization group (141.79 ± 40.59 Nm) and the non‐stabilized group (105.9 ± 62.4 Nm) (<italic toggle="yes">p</italic> = .0006 and <italic toggle="yes">p</italic> = .0076, respectively). The peak moment at failure for the VCS group (233.03 ± 65.63 Nm), however, was not different when compared with the bilateral APJ stabilization group. The unilateral APJ group was lower than the bilateral APJ stabilization (<italic toggle="yes">p</italic> = .0076) and the VCS group (<italic toggle="yes">p</italic> = .0435) (Figure <xref rid="vsu70166-fig-0007" ref-type="fig">7C</xref>).</p></sec><sec id="vsu70166-sec-0029"><label>3.7</label><title>Mode of failure</title><p>All constructs in unilateral and bilateral APJ stabilization groups failed by bone fracture through the cranial or caudal articular process (AP). Fracture of the cranial AP of C5 was most often observed in the unilateral APJ stabilization group (5/6) and in the bilateral APJ stabilization group (5/6). Cranial AP fractures originated from the caudal glide hole propagating laterally with breakout at the lateral aspect of the AP (Figure <xref rid="vsu70166-fig-0008" ref-type="fig">8A,B</xref>). Additionally, the fracture line propagated towards the cranial glide hole with breakout laterally to the cranial glide hole creating a lateral osseous wedge fragment (Figure <xref rid="vsu70166-fig-0008" ref-type="fig">8C–E</xref>). One cervical unit in the unilateral APJ stabilization group failed by a fracture line originating from the cranial glide hole of the cranial AP of C5 and propagating laterally and cranially, creating a wedge fragment at the cranio‐lateral aspect. Additionally, one cervical unit in the bilateral APJ stabilization group fractured from the caudal glide hole of the cranial AP of C5, though propagated caudally, creating a wedge fragment at the caudal aspect. Failure through fracture of the caudal AP of C4 occurred in the unilateral APJ stabilization group (1/6) and bilateral APJ stabilization (1/6) groups.</p><fig position="float" fig-type="FIGURE" id="vsu70166-fig-0008" orientation="portrait"><label>FIGURE 8</label><caption><p>Mode of failure. Unilateral articular process joint (APJ) stabilization (A–B). Dorsal aspect of a cranial articular processes after disarticulation depicting the fracture line (white arrow) (A). Radiographic latero‐lateral view with fracture line (red arrows) (B). Bilateral APJ stabilization (C–E). Lateral view of the right APJ: Fracture line of the cranial articular process (white arrow) (C). Dorsal aspect cranial articular processes after disarticulation depicting the fracture line (black arrows) on the right cranial articular process (D). Radiographic latero‐lateral view with fracture line (red arrows) (E).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-15" orientation="portrait" xlink:href="VSU-55-1340-g005.webp"/></fig><p>The mode of failure for the non‐stabilized group (6/6) and the VCS group (5/6) was most often by dorsal luxation of the APJs. One cervical unit in the VCS group failed by fracturing through the vertebral body of C5. The fracture originated at the caudal screws of the construct; however, no overt fracture line could be observed on radiographic views.</p></sec></sec><sec sec-type="discussion" id="vsu70166-sec-0030"><label>4</label><title>DISCUSSION</title><p>These findings demonstrated that the unilateral and bilateral APJ stabilization groups had increased stiffness compared to non‐stabilized controls and thus supported our first hypothesis. Second, we hypothesized that bilateral APJ stabilization would not have a different stiffness than the VCS group. In non‐destructive testing, the neutral zone stiffness in flexion of the bilateral APJ stabilization group was higher, and the range of motion was lower when compared to the VCS group. Moreover, in destructive testing bilateral APJ stabilization was about 2.5× stiffer than VCS with a comparable but higher moment of failure. Thus, the bilateral APJ stabilization was stiffer than the VCS group, which did not support our second hypothesis.</p><p>With the advent of imaging‐guided and computer‐assisted surgery and emerging surgical implants, there may be new opportunities to revisit how cervical stabilization has been conventionally performed in horses.<xref rid="vsu70166-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> Application of bone plates on the ventral aspect of cervical vertebrae violates the ideal situation of placing bone plates on the tension side of a bone; however, it is still considered ideal for cervical stabilization due to inaccessibility of the dorsal surfaces of the cervical spine and their minimal bone stock.<xref rid="vsu70166-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> Previous biomechanical studies showed that ventral constructs show lower stiffness in flexion, compared to extension.<xref rid="vsu70166-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="vsu70166-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="vsu70166-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="vsu70166-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> The higher peak moment of failure observed in APJ stabilization could be due to implants placed on the dorsal tension surface. The VCS group had a stiffness twice as high in extension than flexion, whereas this is inversed for the APJ stabilization. In this APJ stabilization technique, the trajectory of APJ screw placement is lateral on the neck, circumventing the deep dissection that would be necessary with a direct dorsal approach. Moreover, soft tissue dilators for a minimally invasive lateral approach using computer tomography (CT)‐guidance or computer‐assisted surgery could be considered in clinical cases, reducing the invasiveness of the ventral approach and thus complications seen with the conventional techniques.<xref rid="vsu70166-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="vsu70166-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>
+</p><p>Direct comparison with previously performed biomechanical studies is challenging due to the multiple variables (different protocols, standardizations, specimens, biomechanical testing techniques, operators, load transducers, etc). However, this study mirrored comparably designed biomechanical studies.<xref rid="vsu70166-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="vsu70166-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> Biomechanical stiffness in flexion of the KCC construct (13.4–16 Nm/°), LCP (12.7–20 Nm/°) and 3D printed titanium plate and spacer (3DM) (11.9 Nm/°),<xref rid="vsu70166-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="vsu70166-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="vsu70166-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> are comparable to the PSR group in this study (11.3 Nm/°). Additionally, stiffness in extension using the KCC (18 Nm/°), LCP (19–26 Nm/°), 3DM (17 Nm/°), and PSR (22.3 Nm/°) are similar.<xref rid="vsu70166-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="vsu70166-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="vsu70166-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> Though destructive stiffness was not performed in extension in this study, the non‐destructive testing parameters showed that the bilateral APJ group had the highest stiffness in flexion and extension. In flexion, the peak moments to failure of the KCC (211 Nm), LCP (220–338 Nm), and 3DM (227 Nm) groups are comparable to the VCS group (233.03 Nm) as well as the bilateral APJ stabilization group (259 Nm). This demonstrates that bilateral APJ stabilization would likely withstand the forces seen with other implants currently used in clinical cases. The unilateral APJ stabilization group had a lower peak moment to failure than other implants,<xref rid="vsu70166-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="vsu70166-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="vsu70166-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> and was significantly lower than the VCS (i.e., PSR construct) group in this study. While exact comparisons cannot be made with historical data, in flexion and extension, the bilateral APJ group appears &gt;2x stiffer than implants currently in use.</p><p>This study was designed principally as a proof‐of‐concept and further adjustments to these methods will be necessary before implementing this technique in horses with clinical disease. Access to the surgical site was easier in these dissected specimens than it would be expected in clinical cases where neck musculature would increase the difficulty of placement. The screw placement, straight through the APJ, might be complicated in clinical cases. Additionally, the same ventral to dorsal trajectory in this study would likely need to be adjusted for C6–C7 to avoid the shoulder to be able to accommodate placing the implants perpendicular to the APJ. We have performed bilateral APJ stabilization with a horse in lateral recumbency, alternating to achieve bilateral stabilization and we hypothesize that dorsal recumbency could permit screw insertion trajectories. Ciulu‐Angelescu et al. reports a standing, sedated approach.<xref rid="vsu70166-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+</p><p>While cortical screws alone achieved stability in the APJs, cartilage removal and the use of spacers, bone grafting and other implant configurations require further investigation to determine ideal situations that optimize fusion prior to implementation of this technique in clinical cases.</p><p>In human medicine, clinical research of the use of facet wedges in lumbar degenerative instability has yielded successful outcomes.<xref rid="vsu70166-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref> A modified cage or spacer placed within the APJ in conjunction with stabilization could foster bony ingrowth providing bone bridging and conferring long term stability in clinical cases. Intervertebral cages have been described in horses,<xref rid="vsu70166-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="vsu70166-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> though require further investigation and adaptation to achieve APJ fusion.</p><p>Increased stiffness in non‐destructive testing of the bilateral APJ stabilization group could be due to anchoring the cervical spinal unit in two dorsal locations as opposed to a single ventral location used by other VCS implants. If the biomechanical increase in stiffness and ultimate strength of APJ stabilization can be replicated in vivo, it could improve postoperative comfort and reduce implant cycling, thereby expediting fusion and improving long‐term stability. Moreover, a combination of ventral and APJ stabilization may afford even additional stability, which could improve postoperative comfort and fusion rates, though requires further investigation.</p><p>A theoretical complication after single‐level vertebral stabilization is adjacent cervical segment deterioration through altered biomechanics and kinematics (i.e., Domino effect), though evidence of this effect occurring in horses is currently lacking. In an equine ex vivo biomechanical study, there was no increase or decrease in ROM in segments immediately cranial and caudal to the stabilized level.<xref rid="vsu70166-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> Further, in horses 4.4 ± 2.2 years after cervical interbody fusion with a KCC showed that there was no change in radiographic size or opacity in adjacent APJ segments after stabilization; the intervertebral disc was not evaluated.<xref rid="vsu70166-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>
+</p><p>Separate biomechanical studies of the PSR (including this study), LCP and 3DM have shown APJ disarticulation after VCS.<xref rid="vsu70166-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="vsu70166-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> APJ disarticulation has not been reported in vivo using any implant system, which might be explained by intact dorsal musculature removed in cadaveric biomechanical studies. Ventrally placed implants may act as a fulcrum and with tension at the intervertebral disc causes APJ distraction without catastrophic fracture. Unilateral and bilateral APJ stabilization constructs primarily failed by non‐catastrophic fracture of the cranial APJ of C5 with no cases of APJ disarticulation. If implant failure of APJ stabilization (by pull out or APJ fracture) were to occur in a clinical case, instability, discomfort, or delayed fusion could result as has been shown with VCS.<xref rid="vsu70166-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> However, potential complications in failure of APJ stabilization are hypothesized to be less disastrous than implant failure of the ventral stabilization and could still permit VCS techniques to be performed afterwards.<xref rid="vsu70166-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>
+</p><p>The limitations of this study include the nature of an ex vivo study, sample size and unidirectional continual force to failure directly predicting in vivo conditions. Additionally, direct comparison to other VCS techniques other than PSR (KCC, LCP and 3DM) were not performed in this study. Fusion rates and implantation in living tissue require further investigation. Although not detected, there may be breed variability in anatomy and bone/soft tissue characteristics. Specimens required freezing to conduct similar testing conditions as a large number of cadavers were not available at once. For the same reason, two different cervical spinal units from the same cervical spine were used in the preliminary study. Minimal effect of freeze–thaw cycles exits on bone and intervertebral disc.<xref rid="vsu70166-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref> Since the same number of freeze–thaw cycles were used, consistency among tested specimens would be expected.</p><p>Cyclic testing methods were not performed and thus failure modes may not represent cyclical loading that occurs in vivo. While avoiding complications directly associated with the ventral approach, a case report describing surgical repair of an articular process fracture reported transient ataxia and absence of ventilatory drive in recovery, triceps muscle swelling and suprascapular muscle atrophy and seemed to be principally caused by patient positioning.<xref rid="vsu70166-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> Future work will be necessary to assess the feasibility of APJ stabilization with intact external musculature, whether APJ cartilage removal is necessary to promote fusion and if periarticular callus formation occurs during fusion that could cause spinal cord compression in horses with clinical disease.</p></sec><sec sec-type="conclusions" id="vsu70166-sec-0031"><label>5</label><title>CONCLUSION</title><p>Bilateral APJ stabilization had higher biomechanical stiffness with comparable modes of failure when compared to VCS with PSR. These findings support further investigation of APJ stabilization in vivo, which may provide an alternative surgical approach to promote spinal fusion in horses.</p></sec><sec id="vsu70166-sec-0032"><title>AUTHOR CONTRIBUTIONS</title><p>Ysebaert MP, BVetSci, MVetMed, MS: Provided substantial contributions of the study design, collected the cadaveric specimens, prepared the cervical spinal units, performed the surgical procedures, performed data acquisition and analysis, drafted the manuscript and revised it critically and approved the final version. Foslien R, BS: Provided substantial contributions to biomechanical study design, collected and analyzed biomechanical data, revised the draft and approved the final version. David DM, DVM: Aided in collection and preparation of cervical spine units. Bonilla AF, MVZ, MSc, PhD: Provided contributions to the study design and acquisition of data, critically revised the draft and approved the final version. Gadomski BC, PhD: Aided in design of the study, provided scientific, in‐line editing of the manuscript. Easley JT, DVM, DACVS (Large Animal): Aided in interpretation of the results, provided scientific, in‐line editing of the manuscript. Nelson BB, DVM, PhD, DACVS (Large Animal): Contributed to design of the study, aided in surgical procedures, analyzed the data for statistical significance, and provided scientific, in‐line editing of the manuscript as the senior author. All authors provided a critical review of the manuscript and endorse the final version. All authors are aware of their respective contributions and have confidence in the integrity of all contributions.</p></sec><sec sec-type="COI-statement" id="vsu70166-sec-0033"><title>CONFLICT OF INTEREST STATEMENT</title><p>The authors declare no conflict of interest related to this report.</p></sec></body><back><sec sec-type="data-availability" id="vsu70166-sec-0035"><title>DATA AVAILABILITY STATEMENT</title><p>Study data is available upon request by contacting the corresponding author.</p></sec><ref-list id="vsu70166-bibl-0001" content-type="cited-references"><title>REFERENCES</title><ref id="vsu70166-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vsu70166-cit-0001">
+<string-name name-style="western">
+<surname>Levine</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scrivani</surname>
+<given-names>PV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Divers</surname>
+<given-names>TJ</given-names>
+</string-name>, et al. <article-title>Multicenter case‐control study of signalment, diagnostic features, and outcome associated with cervical vertebral malformation‐malarticulation in horses</article-title>. <source>J Am Vet Med Assoc</source>. <year>2010</year>;<volume>237</volume>(<issue>7</issue>):<fpage>812</fpage>‐<lpage>822</lpage>. doi:<pub-id pub-id-type="doi">10.2460/javma.237.7.812</pub-id>
+<pub-id pub-id-type="pmid">20919847</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vsu70166-cit-0002">
+<string-name name-style="western">
+<surname>Hoffman</surname>
+<given-names>CJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clark</surname>
+<given-names>CK</given-names>
+</string-name>. <article-title>Prognosis for racing with conservative management of cervical vertebral malformation in thoroughbreds: 103 cases (2002–2010)</article-title>. <source>J Vet Intern Med</source>. <year>2013</year>;<volume>27</volume>(<issue>2</issue>):<fpage>317</fpage>‐<lpage>323</lpage>. doi:<pub-id pub-id-type="doi">10.1111/jvim.12053</pub-id>
+<pub-id pub-id-type="pmid">23480718</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vsu70166-cit-0003">
+<string-name name-style="western">
+<surname>Nout</surname>
+<given-names>YS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reed</surname>
+<given-names>SM</given-names>
+</string-name>. <article-title>Cervical vertebral stenotic myelopathy</article-title>. <source>Equine Vet Educ</source>. <year>2003</year>;<volume>15</volume>(<issue>4</issue>):<fpage>212</fpage>‐<lpage>223</lpage>. doi:<pub-id pub-id-type="doi">10.1111/j.2042-3292.2003.tb00246.x</pub-id>
+</mixed-citation></ref><ref id="vsu70166-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vsu70166-cit-0004">
+<string-name name-style="western">
+<surname>Story</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haussler</surname>
+<given-names>KK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nout‐Lomas</surname>
+<given-names>YS</given-names>
+</string-name>, et al. <article-title>Equine cervical pain and dysfunction: pathology, diagnosis and treatment</article-title>. <source>Animals (Basel)</source>. <year>2021</year>;<volume>11</volume>(<issue>2</issue>):<fpage>422</fpage>. doi:<pub-id pub-id-type="doi">10.3390/ani11020422</pub-id>
+<pub-id pub-id-type="pmcid">PMC7915466</pub-id><pub-id pub-id-type="pmid">33562089</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vsu70166-cit-0005">
+<string-name name-style="western">
+<surname>Kühnle</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fürst</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ranninger</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suárez Sánchez‐Andrade</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kümmerle</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Outcome of ventral fusion of two or three cervical vertebrae with a locking compression plate for the treatment of cervical stenotic myelopathy in eight horses</article-title>. <source>Vet Comp Orthop Traumatol</source>. <year>2018</year>;<volume>31</volume>(<issue>05</issue>):<fpage>356</fpage>‐<lpage>363</lpage>. doi:<pub-id pub-id-type="doi">10.1055/s-0038-1666979</pub-id>
+<pub-id pub-id-type="pmid">30138950</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vsu70166-cit-0006">
+<string-name name-style="western">
+<surname>Aldrich</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nout‐Lomas</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seim</surname>
+<given-names>HB</given-names>
+<suffix>III</suffix>
+</string-name>, <string-name name-style="western">
+<surname>Easley</surname>
+<given-names>JT</given-names>
+</string-name>. <article-title>Cervical stabilization with polyaxial pedicle screw and rod construct in horses: a proof of concept study</article-title>. <source>Vet Surg</source>. <year>2018</year>;<volume>47</volume>(<issue>7</issue>):<fpage>932</fpage>‐<lpage>941</lpage>. doi:<pub-id pub-id-type="doi">10.1111/vsu.12938</pub-id>
+<pub-id pub-id-type="pmid">30198099</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vsu70166-cit-0007">
+<string-name name-style="western">
+<surname>Campos Schweitzer</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vercherin</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rossignol</surname>
+<given-names>F</given-names>
+</string-name>. <article-title>Intervertebral fusion for the repair of articular cervical fractures in three horses</article-title>. <source>Vet Surg</source>. <year>2025</year>;<volume>54</volume>(<issue>7</issue>):<fpage>1477</fpage>‐<lpage>1484</lpage>. doi:<pub-id pub-id-type="doi">10.1111/vsu.70000</pub-id>
+<pub-id pub-id-type="pmid">40767149</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vsu70166-cit-0008">
+<string-name name-style="western">
+<surname>Woodie</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>AL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grant</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>Cervical vertebral stenotic myelopathy</article-title>. <source>Vet Clin North Am Equine Pract</source>. <year>2022</year>;<volume>38</volume>(<issue>2</issue>):<fpage>225</fpage>‐<lpage>248</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.cveq.2022.05.002</pub-id>
+<pub-id pub-id-type="pmid">35953144</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vsu70166-cit-0009">
+<string-name name-style="western">
+<surname>Tucker</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Anderson</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schmidt</surname>
+<given-names>SM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stavisky</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Disorders of the cervical vertebral column part 2: update on current surgical techniques</article-title>. <source>Equine Vet Educ</source>. <year>2026</year>;<volume>38</volume>(<issue>1</issue>):<fpage>46</fpage>‐<lpage>57</lpage>. doi:<pub-id pub-id-type="doi">10.1111/eve.14192</pub-id>
+</mixed-citation></ref><ref id="vsu70166-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vsu70166-cit-0010">
+<string-name name-style="western">
+<surname>Hisey</surname>
+<given-names>MS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Courtois</surname>
+<given-names>EC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ohnmeiss</surname>
+<given-names>DD</given-names>
+</string-name>. <article-title>The use of cervical interfacet devices and related clinical outcomes</article-title>. <source>Eur Spine J</source>. <year>2025</year>;<volume>34</volume>(<issue>3</issue>):<fpage>1211</fpage>‐<lpage>1217</lpage>. doi:<pub-id pub-id-type="doi">10.1007/s00586-024-08626-7</pub-id>
+<pub-id pub-id-type="pmid">39841223</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vsu70166-cit-0011">
+<string-name name-style="western">
+<surname>Ham</surname>
+<given-names>CH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Choi</surname>
+<given-names>SJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kwon</surname>
+<given-names>WK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moon</surname>
+<given-names>HJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>JH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Park</surname>
+<given-names>YK</given-names>
+</string-name>. <article-title>Instrumented facet fusion in the lumbosacral spine: Long‐term clinical and radiographic results</article-title>. <source>World Neurosurg</source>. <year>2025</year>;<volume>196</volume>:<elocation-id>123730</elocation-id>. doi:<pub-id pub-id-type="doi">10.1016/j.wneu.2025.123730</pub-id>
+<pub-id pub-id-type="pmid">39880080</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vsu70166-cit-0012">
+<string-name name-style="western">
+<surname>Ferrara</surname>
+<given-names>LA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Secor</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jin</surname>
+<given-names>BH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wakefield</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Inceoglu</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Benzel</surname>
+<given-names>EC</given-names>
+</string-name>. <article-title>A biomechanical comparison of facet screw fixation and pedicle screw fixation: effects of short‐term and long‐term repetitive cycling</article-title>. <source>Spine (Phila Pa 1976)</source>. <year>2003</year>;<volume>28</volume>(<issue>12</issue>):<fpage>1226</fpage>‐<lpage>1234</lpage>. doi:<pub-id pub-id-type="doi">10.1097/01.BRS.0000065485.46539.17</pub-id>
+<pub-id pub-id-type="pmid">12811265</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vsu70166-cit-0013">
+<string-name name-style="western">
+<surname>Bochicchio</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aicale</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Romeo</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nardi</surname>
+<given-names>PV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maffulli</surname>
+<given-names>N</given-names>
+</string-name>. <article-title>Mini‐invasive bilateral transfacet screw fixation with reconstruction of the neural arch for lumbar stenosis: a two centre case series</article-title>. <source>Surgeon</source>. <year>2022</year>;<volume>20</volume>(<issue>4</issue>):<fpage>e122</fpage>‐<lpage>e128</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.surge.2021.05.006</pub-id>
+<pub-id pub-id-type="pmid">34187737</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vsu70166-cit-0014">
+<string-name name-style="western">
+<surname>Bösch</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hofstetter</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bürki</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vidondo</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davies</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Forterre</surname>
+<given-names>F</given-names>
+</string-name>. <article-title>Effect of facetectomy on the three‐dimensional biomechanical properties of the fourth canine cervical functional spinal unit: a cadaveric study</article-title>. <source>Vet Comp Orthop Traumatol</source>. <year>2017</year>;<volume>30</volume>(<issue>6</issue>):<fpage>430</fpage>‐<lpage>437</lpage>. doi:<pub-id pub-id-type="doi">10.3415/VCOT-17-03-0043</pub-id>
+<pub-id pub-id-type="pmid">29202506</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vsu70166-cit-0015">
+<string-name name-style="western">
+<surname>Reed</surname>
+<given-names>WR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Long</surname>
+<given-names>CR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pickar</surname>
+<given-names>JG</given-names>
+</string-name>. <article-title>Effects of unilateral facet fixation and Facetectomy on muscle spindle responsiveness during simulated spinal manipulation in an animal model</article-title>. <source>J Manipulative Physiol Ther</source>. <year>2013</year>;<volume>36</volume>(<issue>9</issue>):<fpage>585</fpage>‐<lpage>594</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.jmpt.2013.08.007</pub-id>
+<pub-id pub-id-type="pmcid">PMC3852908</pub-id><pub-id pub-id-type="pmid">24161386</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vsu70166-cit-0016">
+<string-name name-style="western">
+<surname>Jacqmin</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baldinger</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Combet‐Curt</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nectoux</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moissonnier</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Unusual caudal cervical fracture in a dog</article-title>. <source>Vet Rec Case Rep</source>. <year>2022</year>;<volume>10</volume>(<issue>1</issue>):<elocation-id>e220</elocation-id>. doi:<pub-id pub-id-type="doi">10.1002/vrc2.220</pub-id>
+</mixed-citation></ref><ref id="vsu70166-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vsu70166-cit-0017">
+<string-name name-style="western">
+<surname>Ciulu‐Angelescu</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morar</surname>
+<given-names>IA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tripon</surname>
+<given-names>MA</given-names>
+</string-name>, et al. <article-title>Neck stabilization in horses using facet joint arthrodesis – a case series. Scientific presentation abstracts</article-title>. <source>Vet Surg</source>. <year>2026</year>;<volume>55</volume>:<fpage>E158</fpage>‐<lpage>E209</lpage>. doi:<pub-id pub-id-type="doi">10.1111/vsu.14293</pub-id>
+<pub-id pub-id-type="pmid">40702722</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="vsu70166-cit-0018">
+<string-name name-style="western">
+<surname>Pezzanite</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nelson</surname>
+<given-names>BB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Downey</surname>
+<given-names>AC</given-names>
+</string-name>, et al. <article-title>Ex vivo biomechanical comparison of pedicle screw and rod constructs with and without interbody fusion devices for equine cervical vertebral stabilization</article-title>. <source>Vet Surg</source>. <year>2025</year>;<volume>54</volume>(<issue>3</issue>):<fpage>610</fpage>‐<lpage>620</lpage>. doi:<pub-id pub-id-type="doi">10.1111/vsu.14226</pub-id>
+<pub-id pub-id-type="pmid">39953786</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vsu70166-cit-0019">
+<string-name name-style="western">
+<surname>Reardon</surname>
+<given-names>RJM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bailey</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walmsley</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heller</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lischer</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>An in vitro biomechanical comparison of a locking compression plate fixation and kerf cut cylinder fixation for ventral arthrodesis of the fourth and the fifth equine cervical vertebrae</article-title>. <source>Vet Surg</source>. <year>2010</year>;<volume>39</volume>(<issue>8</issue>):<fpage>980</fpage>‐<lpage>990</lpage>. doi:<pub-id pub-id-type="doi">10.1111/j.1532-950X.2010.00733.x</pub-id>
+<pub-id pub-id-type="pmid">20880140</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vsu70166-cit-0020">
+<string-name name-style="western">
+<surname>Zedler</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jukic</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Eps</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stefanovski</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Genton</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rossignol</surname>
+<given-names>F</given-names>
+</string-name>. <article-title>Ex vivo biomechanical testing of a three‐dimensional printed titanium plate and spacer construct and 4.5 mm locking compression plate for ventral cervical fusion of C4–C5 in the horse</article-title>. <source>Vet Surg</source>. <year>2025</year>;<volume>54</volume>(<issue>7</issue>):<fpage>1344</fpage>‐<lpage>1352</lpage>. doi:<pub-id pub-id-type="doi">10.1111/vsu.70014</pub-id>
+<pub-id pub-id-type="pmcid">PMC12528816</pub-id><pub-id pub-id-type="pmid">41020599</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vsu70166-cit-0021">
+<string-name name-style="western">
+<surname>Reardon</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bailey</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walmsley</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heller</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lischer</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>A pilot in vitro biomechanical comparison of locking compression plate fixation and kerf‐cut cylinder fixation for ventral fusion of fourth and fifth equine cervical vertebrae</article-title>. <source>Vet Comp Orthop Traumatol</source>. <year>2009</year>;<volume>22</volume>(<issue>5</issue>):<fpage>371</fpage>‐<lpage>379</lpage>. doi:<pub-id pub-id-type="doi">10.3415/VCOT-08-10-0101</pub-id>
+<pub-id pub-id-type="pmid">19718487</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vsu70166-cit-0022">
+<string-name name-style="western">
+<surname>Smit</surname>
+<given-names>TH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Tunen</surname>
+<given-names>MS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van der Veen</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kingma</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Dieën</surname>
+<given-names>JH</given-names>
+</string-name>. <article-title>Quantifying intervertebral disc mechanics: a new definition of the neutral zone</article-title>. <source>BMC Musculoskelet Disord</source>. <year>2011</year>;<volume>12</volume>:<elocation-id>38</elocation-id>. doi:<pub-id pub-id-type="doi">10.1186/1471-2474-12-38</pub-id>
+<pub-id pub-id-type="pmcid">PMC3041726</pub-id><pub-id pub-id-type="pmid">21299900</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="vsu70166-cit-0023">
+<string-name name-style="western">
+<surname>McGilvray</surname>
+<given-names>KC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Easley</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seim</surname>
+<given-names>HB</given-names>
+</string-name>, et al. <article-title>Bony ingrowth potential of 3D‐printed porous titanium alloy: a direct comparison of interbody cage materials in an in vivo ovine lumbar fusion model</article-title>. <source>Spine J</source>. <year>2018</year>;<volume>18</volume>(<issue>7</issue>):<fpage>1250</fpage>‐<lpage>1260</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.spinee.2018.02.018</pub-id>
+<pub-id pub-id-type="pmcid">PMC6388616</pub-id><pub-id pub-id-type="pmid">29496624</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vsu70166-cit-0024">
+<string-name name-style="western">
+<surname>Wilke</surname>
+<given-names>HJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wenger</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Claes</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Testing criteria for spinal implants: recommendations for the standardization of in vitro stability testing of spinal implants</article-title>. <source>Eur Spine J</source>. <year>1998</year>;<volume>7</volume>(<issue>2</issue>):<fpage>148</fpage>‐<lpage>154</lpage>. doi:<pub-id pub-id-type="doi">10.1007/s005860050045</pub-id>
+<pub-id pub-id-type="pmcid">PMC3611233</pub-id><pub-id pub-id-type="pmid">9629939</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="vsu70166-cit-0025">
+<string-name name-style="western">
+<surname>Nelson</surname>
+<given-names>BB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Easley</surname>
+<given-names>JT</given-names>
+</string-name>. <article-title>Current and future central nervous system surgery—part 2</article-title>. <source>Vet Clin North Am Equine Pract</source>. <year>2026</year>;<volume>42</volume>(<issue>1</issue>):<fpage>185</fpage>‐<lpage>197</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.cveq.2025.12.007</pub-id>
+<pub-id pub-id-type="pmid">41654444</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0026"><label>26</label><mixed-citation publication-type="book" id="vsu70166-cit-0026">
+<string-name name-style="western">
+<surname>Nixon</surname>
+<given-names>AJ</given-names>
+</string-name>. <part-title>Fractures of the vertebrae</part-title>. In: <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Nixon</surname>
+<given-names>AJ</given-names>
+</string-name>
+</person-group>, ed. <source>Equine Fracture Repair</source>. <publisher-name>John Wiley &amp; Sons</publisher-name>; <year>2020</year>:<fpage>734</fpage>‐<lpage>769</lpage>.</mixed-citation></ref><ref id="vsu70166-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="vsu70166-cit-0027">
+<string-name name-style="western">
+<surname>Altorfer</surname>
+<given-names>FCS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Avrumova</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paschal</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burkhard</surname>
+<given-names>MD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lebl</surname>
+<given-names>DR</given-names>
+</string-name>. <article-title>Surgical technique of 3D computer‐assisted navigated posterior fixation of the upper cervical spine: illustration of three cases</article-title>. <source>J Spine Surg</source>. <year>2024</year>;<volume>10</volume>(<issue>3</issue>):<fpage>521</fpage>‐<lpage>539</lpage>. doi:<pub-id pub-id-type="doi">10.21037/jss-24-26</pub-id>
+<pub-id pub-id-type="pmcid">PMC11467279</pub-id><pub-id pub-id-type="pmid">39399079</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="vsu70166-cit-0028">
+<string-name name-style="western">
+<surname>Francaviglia</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Costantino</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Villa</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Preliminary experience with a novel system of facet fixation to treat patients with lumbar degenerative disease. A new perspective in minimally invasive spine surgery?</article-title>
+<source>J Neurol Surg A Cent Eur Neurosurg</source>. <year>2018</year>;<volume>79</volume>(<issue>4</issue>):<fpage>296</fpage>‐<lpage>301</lpage>. doi:<pub-id pub-id-type="doi">10.1055/s-0037-1607196</pub-id>
+<pub-id pub-id-type="pmid">29041031</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="vsu70166-cit-0029">
+<string-name name-style="western">
+<surname>Schulze</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ehrle</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weller</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>Computed tomographic evaluation of adjacent segment motion after ex vivo fusion of equine third and fourth cervical vertebrae</article-title>. <source>Vet Comp Orthop Traumatol</source>. <year>2020</year>;<volume>33</volume>(<issue>1</issue>):<fpage>1</fpage>‐<lpage>8</lpage>. doi:<pub-id pub-id-type="doi">10.1055/s-0039-1693665</pub-id>
+<pub-id pub-id-type="pmid">31387122</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="vsu70166-cit-0030">
+<string-name name-style="western">
+<surname>England</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Newsom</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>White</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McKenzie</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>Retrospective radiographic myelogram measurements and long‐term outcomes in horses undergoing cervical interbody fusion surgery: 22 cases</article-title>. <source>PLoS One</source>. <year>2025</year>;<volume>20</volume>(<issue>5</issue>):<elocation-id>e0323083</elocation-id>. doi:<pub-id pub-id-type="doi">10.1371/journal.pone.0323083</pub-id>
+<pub-id pub-id-type="pmcid">PMC12057888</pub-id><pub-id pub-id-type="pmid">40333898</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="vsu70166-cit-0031">
+<string-name name-style="western">
+<surname>Käfer‐Karrer</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Preux</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Van der Vekens</surname>
+<given-names>E</given-names>
+</string-name>, et al. <article-title>Internal fixation of a fractured cranial articular process of the sixth cervical vertebra by means of computer‐assisted surgery in a warmblood gelding</article-title>. <source>Vet Surg</source>. <year>2025</year>;<volume>54</volume>(<issue>5</issue>):<fpage>920</fpage>‐<lpage>929</lpage>. doi:<pub-id pub-id-type="doi">10.1111/vsu.14273</pub-id>
+<pub-id pub-id-type="pmcid">PMC12282041</pub-id><pub-id pub-id-type="pmid">40406914</pub-id></mixed-citation></ref><ref id="vsu70166-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="vsu70166-cit-0032">
+<string-name name-style="western">
+<surname>Panjabi</surname>
+<given-names>MM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Krag</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Summers</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Videman</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>Biomechanical time‐tolerance of fresh cadaveric human spine specimens</article-title>. <source>J Orthop Res</source>. <year>1985</year>;<volume>3</volume>(<issue>3</issue>):<fpage>292</fpage>‐<lpage>300</lpage>. doi:<pub-id pub-id-type="doi">10.1002/jor.1100030305</pub-id>
+<pub-id pub-id-type="pmid">4032102</pub-id></mixed-citation></ref></ref-list></back></article>

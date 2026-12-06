@@ -1,0 +1,812 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vco70106" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Comp Oncol</journal-id><journal-id journal-id-type="iso-abbrev">Vet Comp Oncol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">101185242</journal-id><journal-id journal-id-type="publisher-id">VCO</journal-id><journal-title-group><journal-title>Veterinary and Comparative Oncology</journal-title></journal-title-group><issn pub-type="ppub">1476-5810</issn><issn pub-type="epub">1476-5829</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13745618</article-id><article-id pub-id-type="pmcid-ver">PMC13745618.1</article-id><article-id pub-id-type="pmcaid">13745618</article-id><article-id pub-id-type="pmcaiid">13745618</article-id><article-id pub-id-type="pmid">42630097</article-id><article-id pub-id-type="doi">10.1111/vco.70106</article-id><article-id pub-id-type="publisher-id">VCO70106</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>Clinical Behaviour and Outcome of Pelvic Osteosarcoma in Dogs: A Retrospective Multicentre Analysis of 74 Cases (2007–2025)</article-title></title-group><contrib-group><contrib id="vco70106-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Fejös</surname><given-names initials="C">Csilla</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0101-0588</contrib-id><xref rid="vco70106-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>csilla.fejoes@uzh.ch</email></address></contrib><contrib id="vco70106-cr-0002" contrib-type="author"><name name-style="western"><surname>Czichon</surname><given-names initials="F">Felicitas</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-4854-9735</contrib-id><xref rid="vco70106-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vco70106-cr-0003" contrib-type="author"><name name-style="western"><surname>Griffin</surname><given-names initials="M">Maureen</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9714-1579</contrib-id><xref rid="vco70106-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vco70106-cr-0004" contrib-type="author"><name name-style="western"><surname>Grillo</surname><given-names initials="N">Natalie</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0004-0528-2120</contrib-id><xref rid="vco70106-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vco70106-cr-0005" contrib-type="author"><name name-style="western"><surname>Fournier</surname><given-names initials="Q">Quentin</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-3219-9459</contrib-id><xref rid="vco70106-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="vco70106-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="vco70106-cr-0006" contrib-type="author"><name name-style="western"><surname>Oblak</surname><given-names initials="ML">Michelle L.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8489-4643</contrib-id><xref rid="vco70106-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="vco70106-cr-0007" contrib-type="author"><name name-style="western"><surname>Eng‐Toogood</surname><given-names initials="M">Mikaela</given-names></name><xref rid="vco70106-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="vco70106-cr-0008" contrib-type="author"><name name-style="western"><surname>Kent</surname><given-names initials="M">Michael</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7703-7720</contrib-id><xref rid="vco70106-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="vco70106-cr-0009" contrib-type="author"><name name-style="western"><surname>Desmas‐Bazelle</surname><given-names initials="I">Isabelle</given-names></name><xref rid="vco70106-aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref></contrib><contrib id="vco70106-cr-0010" contrib-type="author"><name name-style="western"><surname>Kleiter</surname><given-names initials="M">Miriam</given-names></name><xref rid="vco70106-aff-0008" ref-type="aff">
+<sup>8</sup>
+</xref></contrib><contrib id="vco70106-cr-0011" contrib-type="author"><name name-style="western"><surname>Marconato</surname><given-names initials="L">Laura</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7843-615X</contrib-id><xref rid="vco70106-aff-0009" ref-type="aff">
+<sup>9</sup>
+</xref></contrib><contrib id="vco70106-cr-0012" contrib-type="author"><name name-style="western"><surname>McNaught</surname><given-names initials="K">Katie</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-3468-3148</contrib-id><xref rid="vco70106-aff-0010" ref-type="aff">
+<sup>10</sup>
+</xref></contrib><contrib id="vco70106-cr-0013" contrib-type="author"><name name-style="western"><surname>Vincenti</surname><given-names initials="S">Simona</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-3583-215X</contrib-id><xref rid="vco70106-aff-0011" ref-type="aff">
+<sup>11</sup>
+</xref></contrib><contrib id="vco70106-cr-0014" contrib-type="author"><name name-style="western"><surname>Chalfon</surname><given-names initials="C">Carmit</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3062-4303</contrib-id><xref rid="vco70106-aff-0012" ref-type="aff">
+<sup>12</sup>
+</xref></contrib><contrib id="vco70106-cr-0015" contrib-type="author"><name name-style="western"><surname>Odatzoglou</surname><given-names initials="P">Petros</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0008-5187-9795</contrib-id><xref rid="vco70106-aff-0013" ref-type="aff">
+<sup>13</sup>
+</xref></contrib><contrib id="vco70106-cr-0016" contrib-type="author"><name name-style="western"><surname>Rohrer Bley</surname><given-names initials="C">Carla</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5733-2722</contrib-id><xref rid="vco70106-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="vco70106-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Clinic for Radiation Oncology &amp; Medical Oncology, Small Animal Department</named-content>
+<institution>Vetsuisse Faculty, University of Zurich</institution>
+<city>Zurich</city>
+<country country="CH">Switzerland</country>
+</aff><aff id="vco70106-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Clinical Sciences</named-content>
+<institution>Colorado State University College of Veterinary Medicine and Biomedical Sciences</institution>
+<city>Fort Collins</city>
+<named-content content-type="country-part">Colorado</named-content>
+<country country="US">USA</country>
+</aff><aff id="vco70106-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>Aura Veterinary</institution>
+<city>Guildford</city>
+<country country="GB">UK</country>
+</aff><aff id="vco70106-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<institution>Lumbry Park Veterinary Specialists</institution>
+<city>Alton</city>
+<country country="GB">UK</country>
+</aff><aff id="vco70106-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<institution>Ontario Veterinary College, University of Guelph</institution>
+<city>Guelph</city>
+<country country="CA">Canada</country>
+</aff><aff id="vco70106-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">Department of Surgical and Radiological Sciences</named-content>
+<institution>School of Veterinary Medicine, University of California‐Davis</institution>
+<city>Davis</city>
+<country country="US">USA</country>
+</aff><aff id="vco70106-aff-0007">
+<label>
+<sup>7</sup>
+</label>
+<named-content content-type="organisation-division">Department of Clinical Science and Services</named-content>
+<institution>Royal Veterinary College, University of London</institution>
+<city>London</city>
+<country country="GB">UK</country>
+</aff><aff id="vco70106-aff-0008">
+<label>
+<sup>8</sup>
+</label>
+<named-content content-type="organisation-division">Clinical Department of Small Animals and Horses</named-content>
+<institution>University of Veterinary Medicine Vienna</institution>
+<city>Vienna</city>
+<country country="AT">Austria</country>
+</aff><aff id="vco70106-aff-0009">
+<label>
+<sup>9</sup>
+</label>
+<named-content content-type="organisation-division">Department of Veterinary Medical Sciences</named-content>
+<institution>University of Bologna</institution>
+<city>Bologna</city>
+<country country="IT">Italy</country>
+</aff><aff id="vco70106-aff-0010">
+<label>
+<sup>10</sup>
+</label>
+<institution>Small Animal Clinical Sciences, Small Animal Hospital, University of Glasgow</institution>
+<city>Glasgow</city>
+<country country="GB">UK</country>
+</aff><aff id="vco70106-aff-0011">
+<label>
+<sup>11</sup>
+</label>
+<named-content content-type="organisation-division">Department for Clinical Veterinary Science</named-content>
+<institution>Vetsuisse Faculty, University of Bern</institution>
+<city>Bern</city>
+<country country="CH">Switzerland</country>
+</aff><aff id="vco70106-aff-0012">
+<label>
+<sup>12</sup>
+</label>
+<institution>Centro Veterinario Torinese</institution>
+<city>Torino</city>
+<country country="IT">Italy</country>
+</aff><aff id="vco70106-aff-0013">
+<label>
+<sup>13</sup>
+</label>
+<named-content content-type="organisation-division">Queen's Veterinary School Hospital, Department of Veterinary Medicine</named-content>
+<institution>University of Cambridge</institution>
+<city>Cambridge</city>
+<country country="GB">UK</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Csilla Fejös (<email>csilla.fejoes@uzh.ch</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>22</day><month>8</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>12</month><year>2026</year></pub-date><volume>24</volume><issue seq="160">4</issue><issue-id pub-id-type="pmc-issue-id">525037</issue-id><issue-id pub-id-type="doi">10.1111/vco.v24.4</issue-id><fpage>819</fpage><lpage>829</lpage><history><date date-type="rev-recd"><day>04</day><month>8</month><year>2026</year></date><date date-type="received"><day>09</day><month>12</month><year>2025</year></date><date date-type="accepted"><day>07</day><month>8</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>09</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>10</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-28 06:46:54.013"><day>28</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary and Comparative Oncology</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VCO-24-819.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VCO-24-819.pdf"/><abstract><title>ABSTRACT</title><p>Although osteosarcoma is the most common primary bone tumour in dogs, involvement of the pelvic bones is rare. The aim of the present study was to describe clinical presentation, identify possible prognostic factors, and evaluate outcomes in dogs diagnosed with pelvic osteosarcoma. Seventy‐four dogs with cytologically or histologically diagnosed pelvic osteosarcoma were included in this multicentre retrospective study (2007–2025). The median progression‐free survival (PFS) and overall survival (OS) were estimated using the Kaplan–Meier method, with comparisons performed using log‐rank tests. Prognostic factors for PFS and OS were assessed using multivariable Cox proportional hazards regression analysis. Lameness (84%) was the most common presenting clinical sign, and the ilium (57%) was the most frequent intrapelvic tumour location. Thirty‐one percent of dogs had metastases at diagnosis, primarily affecting the lungs. The median PFS was 75 days, and the median OS was 79 days. Dogs receiving any treatment had significantly longer PFS (116 vs. 7 days, <italic toggle="no">p</italic> &lt; 0.001) and OS (145 vs. 8 days, <italic toggle="no">p</italic> &lt; 0.001) than untreated dogs. No factors were significantly associated with PFS. In contrast, dogs with higher body weight and shorter time to diagnosis tended to have more favourable survival, whereas chemotherapy and local progression were associated with poorer outcomes. Despite the overall poor prognosis associated with pelvic osteosarcoma, treatment may extend survival. An individualized, often multimodal approach may provide clinical benefit in selected dogs.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vco70106-kwd-0001">canine</kwd><kwd id="vco70106-kwd-0002">chemotherapy</kwd><kwd id="vco70106-kwd-0003">pelvis</kwd><kwd id="vco70106-kwd-0004">radiation therapy</kwd><kwd id="vco70106-kwd-0005">surgery</kwd></kwd-group><counts><fig-count count="2"/><table-count count="6"/><page-count count="11"/><word-count count="8000"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:08.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="vco70106-body-0001"><def-list list-content="abbreviations" id="vco70106-dl-0001"><title>Abbreviations</title><def-item><term id="vco70106-li-0001">ALP</term><def id="vco70106-li-0002"><p>alkaline phosphatase</p></def></def-item><def-item><term id="vco70106-li-0003">CI</term><def id="vco70106-li-0004"><p>confidence interval</p></def></def-item><def-item><term id="vco70106-li-0005">CT</term><def id="vco70106-li-0006"><p>computed tomography</p></def></def-item><def-item><term id="vco70106-li-0007">HPF</term><def id="vco70106-li-0008"><p>high‐power field</p></def></def-item><def-item><term id="vco70106-li-0009">HR</term><def id="vco70106-li-0010"><p>hazard ratio</p></def></def-item><def-item><term id="vco70106-li-0011">IQR</term><def id="vco70106-li-0012"><p>interquartile range</p></def></def-item><def-item><term id="vco70106-li-0013">LN</term><def id="vco70106-li-0014"><p>lymph node</p></def></def-item><def-item><term id="vco70106-li-0015">MC</term><def id="vco70106-li-0016"><p>mitotic count</p></def></def-item><def-item><term id="vco70106-li-0017">MRI</term><def id="vco70106-li-0018"><p>magnetic resonance imaging</p></def></def-item><def-item><term id="vco70106-li-0019">NK</term><def id="vco70106-li-0020"><p>natural killer</p></def></def-item><def-item><term id="vco70106-li-0021">OS</term><def id="vco70106-li-0022"><p>overall survival</p></def></def-item><def-item><term id="vco70106-li-0023">PFS</term><def id="vco70106-li-0024"><p>progression‐free survival</p></def></def-item><def-item><term id="vco70106-li-0025">RT</term><def id="vco70106-li-0026"><p>radiation therapy</p></def></def-item><def-item><term id="vco70106-li-0027">SBRT</term><def id="vco70106-li-0028"><p>stereotactic body radiation therapy</p></def></def-item><def-item><term id="vco70106-li-0029">SD</term><def id="vco70106-li-0030"><p>standard deviation</p></def></def-item><def-item><term id="vco70106-li-0031">TTDP</term><def id="vco70106-li-0032"><p>time to distant progression</p></def></def-item><def-item><term id="vco70106-li-0033">TTLP</term><def id="vco70106-li-0034"><p>time to local progression</p></def></def-item></def-list><sec id="vco70106-sec-0001"><label>1</label><title>Introduction</title><p>Osteosarcoma accounts for approximately 85% of all primary bone tumours in dogs and is characterized by aggressive biological behaviour and a high metastatic potential, particularly to the lungs [<xref rid="vco70106-bib-0001" ref-type="bibr">1</xref>, <xref rid="vco70106-bib-0002" ref-type="bibr">2</xref>]. While appendicular locations predominate, tumours originating from axial, flat, and irregular bones are less frequent. Osteosarcoma arising from the pelvic bones is particularly rare, representing only 1%–2% of all cases [<xref rid="vco70106-bib-0003" ref-type="bibr">3</xref>].</p><p>Although anatomically part of the appendicular skeleton, the pelvis is frequently classified as an axial location, a distinction likely linked to its structural and functional characteristics [<xref rid="vco70106-bib-0003" ref-type="bibr">3</xref>, <xref rid="vco70106-bib-0004" ref-type="bibr">4</xref>, <xref rid="vco70106-bib-0005" ref-type="bibr">5</xref>, <xref rid="vco70106-bib-0006" ref-type="bibr">6</xref>, <xref rid="vco70106-bib-0007" ref-type="bibr">7</xref>]. Pelvic bones lack a traditional medullary cavity and consist mainly of cortical plates surrounding the inner trabecular tissue, serving primarily as support structures rather than levers for locomotion [<xref rid="vco70106-bib-0006" ref-type="bibr">6</xref>, <xref rid="vco70106-bib-0007" ref-type="bibr">7</xref>]. These anatomic differences suggest that pelvic osteosarcoma may behave differently from those in more typical appendicular sites and share features with axial bone tumours.</p><p>In humans, osteosarcoma with a pelvic location is considered particularly aggressive, with high rates of metastases at diagnosis (26%–34%) and poorer outcomes than those of long bone tumours, attributed in part to the patient's older age, large tumour size, delayed diagnosis, difficulty of achieving wide surgical margins, and overall lower surgical resection rate [<xref rid="vco70106-bib-0008" ref-type="bibr">8</xref>, <xref rid="vco70106-bib-0009" ref-type="bibr">9</xref>, <xref rid="vco70106-bib-0010" ref-type="bibr">10</xref>]. In dogs, the metastatic prevalence at diagnosis appears to be lower (5%–15% for appendicular and 11%–18% for axial tumours) than in people; however, prognosis remains poor, as most dogs with pelvic or axial tumours, except for the mandibular cases, are euthanized due to complications related to the primary tumour [<xref rid="vco70106-bib-0003" ref-type="bibr">3</xref>, <xref rid="vco70106-bib-0004" ref-type="bibr">4</xref>, <xref rid="vco70106-bib-0011" ref-type="bibr">11</xref>, <xref rid="vco70106-bib-0012" ref-type="bibr">12</xref>, <xref rid="vco70106-bib-0013" ref-type="bibr">13</xref>, <xref rid="vco70106-bib-0014" ref-type="bibr">14</xref>, <xref rid="vco70106-bib-0015" ref-type="bibr">15</xref>, <xref rid="vco70106-bib-0016" ref-type="bibr">16</xref>, <xref rid="vco70106-bib-0017" ref-type="bibr">17</xref>, <xref rid="vco70106-bib-0018" ref-type="bibr">18</xref>]. As in humans, the extent of the disease and complex pelvic anatomy, including proximity to major neurovascular and visceral structures, make hemipelvectomy a demanding procedure [<xref rid="vco70106-bib-0019" ref-type="bibr">19</xref>].</p><p>Due to these challenges, radiation therapy (RT) – more often hypofractionated– has alternatively been recommended for axial, flat, and irregular bones, despite the known relative radioresistance of osteosarcoma [<xref rid="vco70106-bib-0003" ref-type="bibr">3</xref>, <xref rid="vco70106-bib-0004" ref-type="bibr">4</xref>, <xref rid="vco70106-bib-0018" ref-type="bibr">18</xref>].</p><p>Several prognostic factors have been investigated in canine appendicular and axial osteosarcoma, with elevated serum alkaline phosphatase (ALP) and the humeral location being consistently associated with poorer outcomes [<xref rid="vco70106-bib-0020" ref-type="bibr">20</xref>, <xref rid="vco70106-bib-0021" ref-type="bibr">21</xref>, <xref rid="vco70106-bib-0022" ref-type="bibr">22</xref>, <xref rid="vco70106-bib-0023" ref-type="bibr">23</xref>, <xref rid="vco70106-bib-0024" ref-type="bibr">24</xref>]. However, there is currently no robust evidence to suggest that pelvic bone involvement independently confers a distinct prognostic significance—favourable or unfavourable—in affected dogs [<xref rid="vco70106-bib-0016" ref-type="bibr">16</xref>, <xref rid="vco70106-bib-0020" ref-type="bibr">20</xref>, <xref rid="vco70106-bib-0021" ref-type="bibr">21</xref>, <xref rid="vco70106-bib-0022" ref-type="bibr">22</xref>, <xref rid="vco70106-bib-0023" ref-type="bibr">23</xref>, <xref rid="vco70106-bib-0024" ref-type="bibr">24</xref>].</p><p>Given the limited information available regarding pelvic osteosarcoma in dogs, this study aimed to retrospectively evaluate a larger, anatomic site‐specific cohort by describing dog characteristics, clinical presentation, treatment modalities, and outcomes.</p></sec><sec sec-type="materials-and-methods" id="vco70106-sec-0002"><label>2</label><title>Materials and Methods</title><sec id="vco70106-sec-0003"><label>2.1</label><title>Case Data</title><p>Medical records between 2007 and 2025 from 12 veterinary referral institutions were reviewed. Dogs were eligible for inclusion if they had cytologically suspected and/or histologically confirmed osteosarcoma involving any component of the pelvis.</p><p>Dogs with additional bony lesions were included when primary clinical signs and treatment were directed toward the pelvic lesion. Dogs were excluded if osteosarcoma was suspected based solely on diagnostic imaging.</p></sec><sec id="vco70106-sec-0004"><label>2.2</label><title>Data Collection</title><p>Data obtained from the medical records included signalment (age, breed, sex, body weight), presenting clinical signs and their duration, pelvic tumour location, the diagnostic modalities used for diagnosis and staging (radiography, ultrasound, computed tomography (CT), magnetic resonance imaging (MRI), cytology with or without ALP staining, and/or histology) and haematologic parameters and serum ALP when available. Information on local (surgery, RT), systemic (chemotherapy), and palliative (bisphosphonates, analgesics) treatments when performed, disease progression (local and/or distant), cause of death (tumour‐related, unrelated, or unknown), necropsy results when performed, and follow‐up were collected. Referring veterinarians were contacted when necessary to complete follow‐up.</p><p>When available, histology results included osteosarcoma subtype, mitotic count, histological margin status (complete or incomplete), and tumour grade [<xref rid="vco70106-bib-0025" ref-type="bibr">25</xref>].</p><p>Local progression was defined as worsening of initial clinical signs attributable to the primary tumour or radiologic evidence of tumour growth in dogs without treatment, systemic treatment, and RT, or as recurrence at the surgical site for surgically treated dogs. Distant progression was defined on imaging as newly detected distant lesions consistent with osteosarcoma metastasis, with or without cytologic/histologic confirmation.</p><p>Surgery‐based treatment was defined as surgical excision of the primary tumour, regardless of adjunctive therapy. RT‐based treatment included definitive‐ or palliative‐intent RT, as a local treatment, with or without additional therapy.</p></sec><sec id="vco70106-sec-0005"><label>2.3</label><title>Statistical Analysis</title><p>Descriptive statistics were used to characterize all variables. Categorical data were reported as numbers and percentages, and continuous variables were assessed for distribution using histograms and measures of skewness and kurtosis, then presented as means ± standard deviation (SD) or medians with ranges or interquartile ranges (IQR), as appropriate.</p><p>Progression‐free survival (PFS) was defined as the interval from diagnosis to the first documented disease progression or death from any cause, and overall survival (OS) was defined as the interval from diagnosis to death from any cause. Time to local progression (TTLP) and time to distant progression (TTDP) were defined as intervals from diagnosis to local tumour growth/recurrence and development of the first metastatic lesion, respectively. Kaplan–Meier methods were used to estimate all time‐to‐event endpoints. The log‐rank test was used to assess differences in PFS and OS between treated and untreated dogs. Dogs that died without documented progression were considered to have experienced a PFS event. Dogs still alive or lost to follow‐up were censored at last follow‐up.</p><p>PFS and OS were also evaluated within predefined treatment subgroups (surgery‐based treatment, RT‐based treatment, palliative RT, and SBRT). Furthermore, TTLP and TTDP were assessed for all dogs, all treated dogs, and the surgery‐based and RT‐based cohorts. These analyses were performed descriptively to provide clinical context; no statistical comparisons were performed due to small sample sizes and overlapping treatment categories.</p><p>Cox proportional hazards regression was performed for treated dogs to identify factors associated with PFS and OS.</p><p>Variables assessed included body weight, time to diagnosis, ALP activity, iliac tumour location, metastasis at diagnosis, and the use of RT, surgery, and chemotherapy. Local and distant progression were additionally included in the survival model. Variables were tested for multicollinearity, and manual backward selection was applied to the multivariable models by sequentially removing the variable with the highest <italic toggle="yes">p</italic>‐value to maintain approximately 10 events per variable and avoid overfitting; significance was set at <italic toggle="yes">p</italic> &lt; 0.05. Analyses were performed using R Core Team and IBM SPSS Statistics (Version 30).</p></sec></sec><sec id="vco70106-sec-0006"><label>3</label><title>Cell Line Validation Statement</title><p>No cell lines were used in the current study.</p></sec><sec sec-type="results" id="vco70106-sec-0007"><label>4</label><title>Results</title><sec id="vco70106-sec-0008"><label>4.1</label><title>Signalment, Clinical Signs, and Tumour Locations</title><p>A total of 74 dogs with pelvic osteosarcoma met the inclusion criteria (Table <xref rid="vco70106-tbl-0001" ref-type="table">1</xref>). The cohort consisted predominantly of older dogs, with a median age of 10 years (IQR, 8–11), and had a mean body weight of 32 ± 14 kg. Clinical signs had a median duration of 19 days (IQR, 14–57). Among the 11 dogs (15%) showing signs of pelvic compression, four presented with no other clinical signs, whereas the remaining dogs (<italic toggle="yes">n</italic> = 7) had additional findings.</p><table-wrap position="float" id="vco70106-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Baseline characteristics of 74 dogs with pelvic osteosarcoma.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Case demographics</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">n</italic>/<italic toggle="yes">N</italic> (%)</th></tr></thead><tbody valign="top"><tr><td align="left" colspan="2" valign="top" rowspan="1">
+<italic toggle="yes">Sex and neuter status</italic>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Male intact</td><td align="center" valign="top" rowspan="1" colspan="1">11/74 (15)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Male neutered</td><td align="center" valign="top" rowspan="1" colspan="1">35/74 (47)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Female intact</td><td align="center" valign="top" rowspan="1" colspan="1">4/74 (5)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Female spayed</td><td align="center" valign="top" rowspan="1" colspan="1">24/74 (32)</td></tr><tr><td align="left" colspan="2" valign="top" rowspan="1">
+<italic toggle="yes">Body weight categories</italic>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">&lt; 15 kg</td><td align="center" valign="top" rowspan="1" colspan="1">7/74 (9)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">15–39 kg</td><td align="center" valign="top" rowspan="1" colspan="1">46/74 (62)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">&gt; 40 kg</td><td align="center" valign="top" rowspan="1" colspan="1">21/74 (28)</td></tr><tr><td align="left" colspan="2" valign="top" rowspan="1">
+<italic toggle="yes">Breed</italic>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Mixed breed</td><td align="center" valign="top" rowspan="1" colspan="1">21/74 (28)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Labrador Retriever</td><td align="center" valign="top" rowspan="1" colspan="1">9/74 (12)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Golden Retriever</td><td align="center" valign="top" rowspan="1" colspan="1">5/74 (7)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Rottweiler</td><td align="center" valign="top" rowspan="1" colspan="1">5/74 (7)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Bernese Mountain Dog</td><td align="center" valign="top" rowspan="1" colspan="1">2/74 (3)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Rhodesian Ridgeback Chesapeake Bay</td><td align="center" valign="top" rowspan="1" colspan="1">2/74 (3)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Retriever</td><td align="center" valign="top" rowspan="1" colspan="1">2/74 (3)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Greyhound</td><td align="center" valign="top" rowspan="1" colspan="1">2/74 (3)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Cocker Spaniel</td><td align="center" valign="top" rowspan="1" colspan="1">2/74 (3)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">24 other breeds</td><td align="center" valign="top" rowspan="1" colspan="1">24/74 (32)</td></tr><tr><td align="left" colspan="2" valign="top" rowspan="1">
+<italic toggle="yes">Clinical signs at presentation</italic>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Lameness</td><td align="center" valign="top" rowspan="1" colspan="1">62/74 (84)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Dyschezia</td><td align="center" valign="top" rowspan="1" colspan="1">11/74 (15)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Pain</td><td align="center" valign="top" rowspan="1" colspan="1">7/74 (9)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Palpable mass</td><td align="center" valign="top" rowspan="1" colspan="1">4/74 (5)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Lethargy</td><td align="center" valign="top" rowspan="1" colspan="1">3/74 (4)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Rectal mass effect</td><td align="center" valign="top" rowspan="1" colspan="1">3/74 (4)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Dysuria</td><td align="center" valign="top" rowspan="1" colspan="1">3/74 (4)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Uncommon signs<xref rid="vco70106-note-0002" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">≤ 2/74 (&lt; 3)</td></tr><tr><td align="left" colspan="2" valign="top" rowspan="1">
+<italic toggle="yes">Pelvic location</italic>
+</td></tr><tr><td align="left" colspan="2" valign="top" rowspan="1">Single sites</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Ilium</td><td align="center" valign="top" rowspan="1" colspan="1">42/74 (57)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Ischium</td><td align="center" valign="top" rowspan="1" colspan="1">11/74 (15)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Sacrum</td><td align="center" valign="top" rowspan="1" colspan="1">5/74 (7)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Pubis</td><td align="center" valign="top" rowspan="1" colspan="1">3/74 (4)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Acetabulum</td><td align="center" valign="top" rowspan="1" colspan="1">2/74 (3)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Symphysis</td><td align="center" valign="top" rowspan="1" colspan="1">1/74 (1)</td></tr><tr><td align="left" colspan="2" valign="top" rowspan="1">Multifocal/combined sites</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Ilium and sacrum</td><td align="center" valign="top" rowspan="1" colspan="1">5/74 (7)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Ilium and soft tissue</td><td align="center" valign="top" rowspan="1" colspan="1">2/74 (3)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Ilium and acetabulum</td><td align="center" valign="top" rowspan="1" colspan="1">1/74 (1)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Acetabulum and pubis</td><td align="center" valign="top" rowspan="1" colspan="1">1/74 (1)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Unspecified</td><td align="center" valign="top" rowspan="1" colspan="1">1/74 (1)</td></tr></tbody></table><table-wrap-foot id="vco70106-ntgp-0001"><fn id="vco70106-note-0001"><p>Abbreviations: <italic toggle="yes">n</italic>, number; <italic toggle="yes">N</italic>, total number.</p></fn><fn id="vco70106-note-0002"><label>
+<sup>a</sup>
+</label><p>Uncommon clinical signs included polyuria and polydipsia (<italic toggle="yes">n</italic> = 2), urinary obstruction (<italic toggle="yes">n</italic> = 2), tremor (<italic toggle="yes">n</italic> = 1), muscle atrophy (<italic toggle="yes">n</italic> = 1), inappetence (<italic toggle="yes">n</italic> = 1), and vomiting (<italic toggle="yes">n</italic> = 1).</p></fn></table-wrap-foot></table-wrap></sec><sec id="vco70106-sec-0009"><label>4.2</label><title>Tumour Diagnosis and Staging</title><p>Pelvic imaging was available for 73/74 (99%) dogs. In 1/74 (1%) dog, imaging was not performed due to suspected lung metastasis; however, osteosarcoma was confirmed histologically at necropsy. CT was performed in 34/73 (47%), radiography in 16/73 (22%), both modalities in 17/73 (23%), and MRI in 5/73 (7%); two dogs (3%) had pelvic ultrasound in addition to other imaging. The diagnosis was suspected cytologically in 33/74 (45%), confirmed histologically in 28/74 (39%), and established by both methods in 13/74 (18%) cases. ALP staining was performed on 14/46 (30%) cytologic samples. Histological findings are summarized in Table <xref rid="vco70106-tbl-0002" ref-type="table">2</xref>. The median mitotic count was 14 mitoses per 10 high‐power fields (equivalent to 2.37 mm<sup>2</sup>).</p><table-wrap position="float" id="vco70106-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Histological results of dogs with pelvic osteosarcoma.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">n</italic>/<italic toggle="yes">N</italic> (%)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Histological subtype</td><td align="center" valign="top" rowspan="1" colspan="1">29/41 (71)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Osteoblastic</td><td align="center" valign="top" rowspan="1" colspan="1">16/29 (55)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Chondroblastic</td><td align="center" valign="top" rowspan="1" colspan="1">6/29 (21)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Fibroblastic</td><td align="center" valign="top" rowspan="1" colspan="1">2/29 (7)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Giant cell</td><td align="center" valign="top" rowspan="1" colspan="1">2/29 (7)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Mixed<xref rid="vco70106-note-0004" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">3/29 (10)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Histologic grade</td><td align="center" valign="top" rowspan="1" colspan="1">3/41 (7)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Grade II</td><td align="center" valign="top" rowspan="1" colspan="1">1/3 (33)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Grade III</td><td align="center" valign="top" rowspan="1" colspan="1">2/3 (67)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Mitotic count</td><td align="center" valign="top" rowspan="1" colspan="1">23/41 (56)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Surgical margins</td><td align="center" valign="top" rowspan="1" colspan="1">15/17 (88)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Complete</td><td align="center" valign="top" rowspan="1" colspan="1">5/15 (33)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Incomplete</td><td align="center" valign="top" rowspan="1" colspan="1">10/15 (67)</td></tr></tbody></table><table-wrap-foot id="vco70106-ntgp-0002"><fn id="vco70106-note-0003"><p>Abbreviations: <italic toggle="yes">n</italic>, number affected or assessed; <italic toggle="yes">N</italic>, total number.</p></fn><fn id="vco70106-note-0004"><label>
+<sup>a</sup>
+</label><p>Mixed subtypes included fibroblastic and giant cell (<italic toggle="yes">n</italic> = 1 each), osteoblastic and chondroblastic (<italic toggle="yes">n</italic> = 1), and osteoblastic and telangiectatic (<italic toggle="yes">n</italic> = 1).</p></fn></table-wrap-foot></table-wrap><p>Hematologic data were available for 63/74 (85%) dogs. Anaemia was present in 13/63 (21%; haematocrit range 29.7%–39%; reference interval (RI), 42%–55%), neutrophilia in 30/63 (48%; range, 7.7–22.4 × 10<sup>9</sup>/L; RI, 2.5–7.4 × 10<sup>9</sup>/L), monocytosis in 14/63 (22%; range, 1.1–2.3 × 10<sup>9</sup>/L, RI, 0.2–0.9 × 10<sup>9</sup>/L), and lymphopenia in 15/63 (24%; range 0.4–1.0 × 10<sup>9</sup>/L; RI, 1.2–3.4 × 10<sup>9</sup>/L). Serum ALP was available in 64/74 (86%) dogs and was increased in 26/64 (41%), with values ranging from 102 to 5594 U/L (RI, 20–98 U/L). Thoracic imaging was performed in 71/74 (96%) dogs, using radiography in 35 (49%), CT in 35 (49%), and both in 1 (1%). Abdominal imaging was available in 49/74 (66%) dogs, consisting of CT in 31 (63%), ultrasound in 6 (12%), and both in 2 (4%). Metastases were identified on initial presentation or staging in 23/74 (31%) dogs, most commonly in the lungs (15/23, 65%). Other sites included lymph nodes (LN; <italic toggle="yes">n</italic> = 8; medial iliac (<italic toggle="yes">n</italic> = 5), medial iliac and hypogastric (<italic toggle="yes">n</italic> = 2), and inguinal (<italic toggle="yes">n</italic> = 1)), vertebral body (<italic toggle="yes">n</italic> = 2), femoral diaphysis (<italic toggle="yes">n</italic> = 1), ilium (<italic toggle="yes">n</italic> = 1), radius (<italic toggle="yes">n</italic> = 1), rib (<italic toggle="yes">n</italic> = 1), intercostal space (<italic toggle="yes">n</italic> = 1), and kidney (<italic toggle="yes">n</italic> = 1). Multiple metastatic sites were present in 7 (30%) dogs. Metastases were cytologically confirmed in two dogs (9%; LNs, lungs, and kidney) and histologically confirmed in the lungs of an additional two dogs (9%).</p></sec><sec id="vco70106-sec-0010"><label>4.3</label><title>Treatment</title><p>Forty‐five of 74 (61%) dogs received definitive treatment, consisting of either single‐modality (28/45; 62%) or a multimodal approach (17/45; 38%) that included surgery, RT, and/or chemotherapy (Table <xref rid="vco70106-tbl-0003" ref-type="table">3</xref>). Twenty‐nine dogs (39%) received palliative care using bisphosphonates and/or analgesics. Fifteen of the 45 (33%) treated dogs had presumptive or confirmed metastases at diagnosis, compared with 8/29 (28%) untreated dogs.</p><table-wrap position="float" id="vco70106-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Overview of treatment modalities in dogs with pelvic osteosarcoma.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">n</italic>/<italic toggle="yes">N</italic> (%)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Local progression <italic toggle="yes">n</italic>/<italic toggle="yes">N</italic> (%)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Distant progression <italic toggle="yes">n</italic>/<italic toggle="yes">N</italic> (%)</th><th align="center" valign="bottom" rowspan="1" colspan="1">No known progression <italic toggle="yes">n</italic>/<italic toggle="yes">N</italic> (%)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Lost to follow‐up <italic toggle="yes">n</italic>/<italic toggle="yes">N</italic> (%)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Treatment</td><td align="center" valign="top" rowspan="1" colspan="1">45/74 (61)</td><td align="center" valign="top" rowspan="1" colspan="1">30/45 (65)</td><td align="center" valign="top" rowspan="1" colspan="1">13/45 (28)</td><td align="center" valign="top" rowspan="1" colspan="1">6/45 (13)</td><td align="center" valign="top" rowspan="1" colspan="1">2/45 (4)</td></tr><tr><td align="left" colspan="6" valign="top" rowspan="1">Single‐modality treatment</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">RT</td><td align="center" valign="top" rowspan="1" colspan="1">21/45 (46)</td><td align="center" valign="top" rowspan="1" colspan="1">15/21 (71)</td><td align="center" valign="top" rowspan="1" colspan="1">5/21 (24)</td><td align="center" valign="top" rowspan="1" colspan="1">1/21 (5)</td><td align="center" valign="top" rowspan="1" colspan="1">2/21 (10)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Surgery</td><td align="center" valign="top" rowspan="1" colspan="1">5/45 (11)</td><td align="center" valign="top" rowspan="1" colspan="1">1/5 (20)</td><td align="center" valign="top" rowspan="1" colspan="1">1/5 (20)</td><td align="center" valign="top" rowspan="1" colspan="1">3/5 (60)<xref rid="vco70106-note-0006" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">—</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Chemotherapy</td><td align="center" valign="top" rowspan="1" colspan="1">2/45 (4)</td><td align="center" valign="top" rowspan="1" colspan="1">2/2 (100)</td><td align="center" valign="top" rowspan="1" colspan="1">2/2 (100)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" colspan="6" valign="top" rowspan="1">Multimodal treatment</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Surgery and chemotherapy</td><td align="center" valign="top" rowspan="1" colspan="1">9/45 (22)</td><td align="center" valign="top" rowspan="1" colspan="1">7/9 (70)</td><td align="center" valign="top" rowspan="1" colspan="1">1/9 (20)</td><td align="center" valign="top" rowspan="1" colspan="1">1/9 (10)</td><td align="center" valign="top" rowspan="1" colspan="1">—</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">RT and chemotherapy</td><td align="center" valign="top" rowspan="1" colspan="1">5/45 (11)</td><td align="center" valign="top" rowspan="1" colspan="1">3/5 (60)</td><td align="center" valign="top" rowspan="1" colspan="1">3/5 (60)</td><td align="center" valign="top" rowspan="1" colspan="1">1/5 (20)</td><td align="center" valign="top" rowspan="1" colspan="1">—</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Surgery, RT, and chemotherapy</td><td align="center" valign="top" rowspan="1" colspan="1">2/45 (4)</td><td align="center" valign="top" rowspan="1" colspan="1">2/2 (100)</td><td align="center" valign="top" rowspan="1" colspan="1">—</td><td align="center" valign="top" rowspan="1" colspan="1">—</td><td align="center" valign="top" rowspan="1" colspan="1">—</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Surgery and RT</td><td align="center" valign="top" rowspan="1" colspan="1">1/45 (2)</td><td align="center" valign="top" rowspan="1" colspan="1">—</td><td align="center" valign="top" rowspan="1" colspan="1">—</td><td align="center" valign="top" rowspan="1" colspan="1">–<xref rid="vco70106-note-0006" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">—</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">No treatment</td><td align="center" valign="top" rowspan="1" colspan="1">29/74 (39)</td><td align="center" valign="top" rowspan="1" colspan="1">15/29 (50)</td><td align="center" valign="top" rowspan="1" colspan="1">1/29 (3)</td><td align="center" valign="top" rowspan="1" colspan="1">6/29 (23)<xref rid="vco70106-note-0007" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">8/29 (27)</td></tr></tbody></table><table-wrap-foot id="vco70106-ntgp-0003"><fn id="vco70106-note-0005"><p>Abbreviations: <italic toggle="yes">n</italic>, number affected or assessed; <italic toggle="yes">N</italic>, total number; RT, radiotherapy.</p></fn><fn id="vco70106-note-0006"><label>
+<sup>a</sup>
+</label><p>Alive and/or without known progression.</p></fn><fn id="vco70106-note-0007"><label>
+<sup>b</sup>
+</label><p>Six dogs euthanized at diagnosis.</p></fn></table-wrap-foot></table-wrap><sec id="vco70106-sec-0011"><label>4.3.1</label><title>Surgery</title><p>Seventeen out of 45 (38%) dogs underwent surgery: 12/17 (71%) external (removal of a pelvic segment along with the ipsilateral limb) and 2/17 (12%) internal (limb‐sparing, consisting of one cranial (iliac) and one caudal (ischial)) hemipelvectomies, and three (18%) cytoreductive surgeries. Three of 17 dogs (18%) were treated despite presumptive metastatic disease, including one that received postoperative dasatinib.</p><p>Of the dogs with metastases, two were euthanized due to local progression, and one due to widespread metastatic disease and local recurrence. Additionally, four dogs were euthanized shortly after surgery (range, 10–39 days) due to poor recovery or difficulty coping with amputation.</p></sec><sec id="vco70106-sec-0012"><label>4.3.2</label><title>Radiation Therapy</title><p>Twenty‐nine of 45 (64%) dogs received RT. Most (28/29, 97%) were treated with hypofractionated protocols: 20/29 (69%) palliative‐intent and 8/29 (28%) SBRT; RT details were unavailable for one dog.</p><p>For palliative RT, the median total dose was 20 Gy (range, 16–36 Gy) delivered in a median of 4 fractions (range, 2–8) with a median fraction size of 8 Gy (range, 3.5–10 Gy). One dog (5%) received 30 Gy (5 × 6 Gy) with a central boost of 36 Gy (5 × 7.2 Gy), and another (5%) underwent a quad‐shot protocol (4 fractions in 48 h); details were missing for two dogs (10%). For SBRT, the median total dose was 33 Gy (range, 30–36 Gy), delivered in a median of 3 fractions (range, 3–5), with a median fraction size of 11 Gy (range, 6–12 Gy).</p><p>Among the dogs with metastases at diagnosis (9/29, 31%), six received palliative RT and three SBRT, with one receiving additional chemotherapy (carboplatin). Four of these dogs were euthanized due to their local progression, and three to distant progression, while two dogs were lost to follow‐up.</p></sec><sec id="vco70106-sec-0013"><label>4.3.3</label><title>Systemic Treatment</title><p>Adjuvant maximal tolerated dose chemotherapy was administered to 14/18 (78%) dogs, consisting of carboplatin (<italic toggle="yes">n</italic> = 13) and cyclophosphamide (<italic toggle="yes">n</italic> = 1).</p><p>Seven received chemotherapy post‐operatively, four following SBRT, one following palliative RT, and two in conjunction with both surgery and palliative RT. Only 4/14 (29%) dogs completed the intended protocol (three with carboplatin and one with cyclophosphamide); 7/14 (50%) were euthanized after a median of one cycle (range, 1–4; seven receiving carboplatin) due to disease progression (6 with local progression, 1 with distant progression). Two dogs discontinued treatment after the first and third cycles of carboplatin, respectively, due to adverse effects. For one dog receiving carboplatin, records were unavailable. Additional systemic therapies included adjuvant dasatinib (1/18; 6%) and intratumoral autologous NK cell/IL‐15 immunotherapy (1/18, 6%), as well as metronomic chemotherapy (2/18, 11%; cyclophosphamide, thalidomide, and piroxicam) for lung metastases.</p></sec><sec id="vco70106-sec-0014"><label>4.3.4</label><title>Bisphosphonates</title><p>Sixteen of 74 (16/74; 22%) dogs received palliative treatment with bisphosphonates, specifically pamidronate (<italic toggle="yes">n</italic> = 8), zoledronate (<italic toggle="yes">n</italic> = 6), and alendronate (<italic toggle="yes">n</italic> = 2). Bisphosphonates were administered in combination with palliative RT in nine dogs (56%), used as monotherapy in six dogs (38%), and given to one dog (6%) using alendronate after surgery and chemotherapy, once carboplatin was discontinued due to adverse effects.</p></sec></sec><sec id="vco70106-sec-0015"><label>4.4</label><title>Disease Progression and Clinical Outcome</title><p>Progressive disease was documented in 51/74 (69%) dogs, including 38 (51%) with local progression, 6 (8%) with distant progression, and 7 (9%) with both (Table <xref rid="vco70106-tbl-0003" ref-type="table">3</xref>). Thirteen dogs developed new metastatic lesions; five of these already had metastases at diagnosis, with eight dogs (12%) developing <italic toggle="yes">de novo</italic> metastases. Combined with the 23 dogs that had metastases at diagnosis, this resulted in an overall metastatic rate of 42% (31/74). Newly affected sites included the lungs (<italic toggle="yes">n</italic> = 3), ribs (<italic toggle="yes">n</italic> = 2), sacrum (<italic toggle="yes">n</italic> = 1), subcutaneous tissue (<italic toggle="yes">n</italic> = 1), lungs and skin (<italic toggle="yes">n</italic> = 1), spleen and lung (<italic toggle="yes">n</italic> = 1), and abdominal LNs (<italic toggle="yes">n</italic> = 1). Pathologic fractures occurred in one dog with systemic treatment and three with palliative RT. Metastases were confirmed cytologically (<italic toggle="yes">n</italic> = 1, cutaneous lesions) or via necropsy (<italic toggle="yes">n</italic> = 2, lungs, abdominal LNs).</p><p>Among the 45 treated dogs, 36 (80%) developed progressive disease, including 25 (56%) with local, 6 (13%) with distant, and 5 (11%) with both (Table <xref rid="vco70106-tbl-0003" ref-type="table">3</xref>). When the five dogs with pre‐existing metastases were excluded, 7/40 (18%) developed <italic toggle="yes">de novo</italic> metastases post‐treatment.</p><p>Median PFS for all dogs was 75 days (95% CI, 50–100), with a longer median PFS observed in treated than untreated dogs (<italic toggle="yes">p</italic> &lt; 0.001) (Figure <xref rid="vco70106-fig-0001" ref-type="fig">1</xref>, Table <xref rid="vco70106-tbl-0004" ref-type="table">4</xref>).</p><fig position="float" fig-type="FIGURE" id="vco70106-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Progression‐free survival (PFS) for dogs with (solid line) and without (dotted line) treatment for pelvic osteosarcoma. Median PFS was 116 days (95% CI, 67–165) for treated dogs and 7 days (95% CI, 1–13; <italic toggle="yes">p</italic> &lt; 0.001) for untreated dogs. Tick marks indicate censoring.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VCO-24-819-g001.webp"/></fig><table-wrap position="float" id="vco70106-tbl-0004" content-type="TABLE" orientation="portrait"><label>TABLE 4</label><caption><p>Summary of time‐to‐event outcomes by treatment group.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Group</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">n</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">PFS (95% CI; range, days)</th><th align="center" valign="bottom" rowspan="1" colspan="1">TTLP (95% CI; range, days)</th><th align="center" valign="bottom" rowspan="1" colspan="1">TTDP (95% CI; range, days)</th><th align="center" valign="bottom" rowspan="1" colspan="1">OS (95% CI; range, days)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">All dogs</td><td align="center" valign="top" rowspan="1" colspan="1">74</td><td align="center" valign="top" rowspan="1" colspan="1">75 (50–100; 0–739)</td><td align="center" valign="top" rowspan="1" colspan="1">93 (46–140; 3–353)</td><td align="center" valign="top" rowspan="1" colspan="1">NE (−; 10–392)</td><td align="center" valign="top" rowspan="1" colspan="1">79 (44–114; 0–739)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Untreated</td><td align="center" valign="top" rowspan="1" colspan="1">29</td><td align="center" valign="top" rowspan="1" colspan="1">7 (1–13; 0–170)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">8 (0–19; 0–170)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Treated</td><td align="center" valign="top" rowspan="1" colspan="1">45</td><td align="center" valign="top" rowspan="1" colspan="1">116 (67–165; 10–739)</td><td align="center" valign="top" rowspan="1" colspan="1">135 (79–191; 22–353)</td><td align="center" valign="top" rowspan="1" colspan="1">NE (−; 30–392)</td><td align="center" valign="top" rowspan="1" colspan="1">145 (104–186; 10–739)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Surgery‐based</td><td align="center" valign="top" rowspan="1" colspan="1">17</td><td align="center" valign="top" rowspan="1" colspan="1">72 (32–112; 10–392)</td><td align="center" valign="top" rowspan="1" colspan="1">149 (10–288; 37–310)</td><td align="center" valign="top" rowspan="1" colspan="1">NE (−; 384–392)</td><td align="center" valign="top" rowspan="1" colspan="1">72 (48–96; 10–529)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">RT‐based</td><td align="center" valign="top" rowspan="1" colspan="1">29</td><td align="center" valign="top" rowspan="1" colspan="1">149 (112–183; 7–739)</td><td align="center" valign="top" rowspan="1" colspan="1">156 (122–190; 22–353)</td><td align="center" valign="top" rowspan="1" colspan="1">NE (−; 30–366)</td><td align="center" valign="top" rowspan="1" colspan="1">158 (113–203; 26–739)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Palliative RT</td><td align="center" valign="top" rowspan="1" colspan="1">20</td><td align="center" valign="top" rowspan="1" colspan="1">149 (92–205; 22–739)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">175 (138–212; 26–739)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">SBRT</td><td align="center" valign="top" rowspan="1" colspan="1">8</td><td align="center" valign="top" rowspan="1" colspan="1">158 (99–217; 30–385)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">158 (109–208; 38–385)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Chemotherapy alone</td><td align="center" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">105, 201<xref rid="vco70106-note-0010" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">114, 219<xref rid="vco70106-note-0010" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">All three modalities</td><td align="center" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">149, 239<xref rid="vco70106-note-0010" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">150, 239<xref rid="vco70106-note-0010" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr></tbody></table><table-wrap-foot id="vco70106-ntgp-0004"><fn id="vco70106-note-0008"><p>
+<italic toggle="yes">Note:</italic> Values are medians (95% CI, range) unless indicated. The median TTDP was not estimable across groups because fewer than 50% of dogs developed distant progression before local progression or death. No statistical comparison among treatment modalities was performed due to small and overlapping subgroup sizes.</p></fn><fn id="vco70106-note-0009"><p>Abbreviations: CI, confidence interval; <italic toggle="yes">n</italic>, number; NE, not estimable; OS, overall survival time; PFS, progression‐free survival; RT, radiotherapy; SBRT, stereotactic body radiotherapy; TTDP, time to distant progression; TTLP, time to local progression.</p></fn><fn id="vco70106-note-0010"><label>
+<sup>a</sup>
+</label><p>Individual times shown due to minimal sample size.</p></fn></table-wrap-foot></table-wrap><p>Median OS for all dogs was 79 days (95% CI, 44–114), and longer survival was observed in dogs receiving any form of treatment compared with untreated dogs (Figure <xref rid="vco70106-fig-0002" ref-type="fig">2</xref>, Table <xref rid="vco70106-tbl-0004" ref-type="table">4</xref>).</p><fig position="float" fig-type="FIGURE" id="vco70106-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Overall survival (OS) for dogs with (solid line) and without (dotted line) treatment for pelvic osteosarcoma. Median OS was 145 days (95% CI, 104–186; <italic toggle="yes">p</italic> &lt; 0.001) for treated and 8 days (95% CI, 0–19; <italic toggle="yes">p</italic> &lt; 0.001) for untreated dogs. Tick marks indicate censoring.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VCO-24-819-g002.webp"/></fig><p>Table <xref rid="vco70106-tbl-0004" ref-type="table">4</xref> summarizes the time‐to‐event outcomes. No statistical comparison among treatment modalities (except treated versus untreated dogs) was performed due to small and overlapping subgroup sizes.</p><p>Twelve dogs were censored, including two dogs that were still alive at 161 and 1971 days after diagnosis, and 10 were lost to follow‐up. Most dogs (56/74, 76%) were euthanized due to tumour‐related disease, including 8/56 (14%) within 10 days of diagnosis and six (11%) at the time of diagnosis.</p><p>The reason for euthanasia was unclear in five dogs (7%), and one (1%) was euthanized due to a concurrent tumour, suspected transitional cell carcinoma of the bladder. Median follow‐up for censored dogs was 49 days (range, 0–1971).</p><p>Of the eight factors evaluated, none were significantly associated with PFS (Table <xref rid="vco70106-tbl-0005" ref-type="table">5</xref>). Cox proportional hazards regression was performed to account for potential confounding among covariates. The final model included two variables (approximately 22 events per variable), neither of which reached statistical significance.</p><table-wrap position="float" id="vco70106-tbl-0005" content-type="TABLE" orientation="portrait"><label>TABLE 5</label><caption><p>Factors associated with progression‐free survival.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Variable</th><th align="center" valign="bottom" rowspan="1" colspan="1">HR</th><th align="center" valign="bottom" rowspan="1" colspan="1">95% CI</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Body weight</td><td align="center" valign="top" rowspan="1" colspan="1">0.97</td><td align="center" valign="top" rowspan="1" colspan="1">0.95–1.00</td><td align="center" valign="top" rowspan="1" colspan="1">0.065</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Time to diagnosis</td><td align="center" valign="top" rowspan="1" colspan="1">1.01</td><td align="center" valign="top" rowspan="1" colspan="1">1.00–1.02</td><td align="center" valign="top" rowspan="1" colspan="1">0.065</td></tr></tbody></table><table-wrap-foot id="vco70106-ntgp-0005"><fn id="vco70106-note-0011"><p>Abbreviations: CI, confidence interval; HR, hazard ratio.</p></fn></table-wrap-foot></table-wrap><p>Using the same approach, 10 potential prognostic variables were tested for OS, and the final model retained five (8.6 events per variable; Table <xref rid="vco70106-tbl-0006" ref-type="table">6</xref>). In this model, higher body weight was associated with improved survival, whereas the use of chemotherapy was associated with an increased hazard of death. Additionally, earlier diagnosis and iliac tumour location were associated with longer survival. Dogs that had local progression had significantly shorter survival.</p><table-wrap position="float" id="vco70106-tbl-0006" content-type="TABLE" orientation="portrait"><label>TABLE 6</label><caption><p>Factors associated with overall survival.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Variable</th><th align="center" valign="bottom" rowspan="1" colspan="1">HR</th><th align="center" valign="bottom" rowspan="1" colspan="1">95% CI</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Chemotherapy</td><td align="center" valign="top" rowspan="1" colspan="1">2.29</td><td align="center" valign="top" rowspan="1" colspan="1">1.14–4.60</td><td align="center" valign="top" rowspan="1" colspan="1">0.02</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Body weight</td><td align="center" valign="top" rowspan="1" colspan="1">0.97</td><td align="center" valign="top" rowspan="1" colspan="1">0.94–1.00</td><td align="center" valign="top" rowspan="1" colspan="1">0.022</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Iliac location</td><td align="center" valign="top" rowspan="1" colspan="1">0.43</td><td align="center" valign="top" rowspan="1" colspan="1">0.2–0.94</td><td align="center" valign="top" rowspan="1" colspan="1">0.035</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Time to diagnosis</td><td align="center" valign="top" rowspan="1" colspan="1">1.02</td><td align="center" valign="top" rowspan="1" colspan="1">1.00–1.03</td><td align="center" valign="top" rowspan="1" colspan="1">0.013</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Local progression</td><td align="center" valign="top" rowspan="1" colspan="1">3.59</td><td align="center" valign="top" rowspan="1" colspan="1">1.44–8.93</td><td align="center" valign="top" rowspan="1" colspan="1">0.006</td></tr></tbody></table><table-wrap-foot id="vco70106-ntgp-0006"><fn id="vco70106-note-0012"><p>Abbreviations: CI, confidence interval; HR, hazard ratio.</p></fn></table-wrap-foot></table-wrap></sec></sec><sec sec-type="discussion" id="vco70106-sec-0016"><label>5</label><title>Discussion</title><p>In dogs, osteosarcoma rarely affects the pelvis, and published information on this location remains limited [<xref rid="vco70106-bib-0003" ref-type="bibr">3</xref>, <xref rid="vco70106-bib-0004" ref-type="bibr">4</xref>, <xref rid="vco70106-bib-0026" ref-type="bibr">26</xref>, <xref rid="vco70106-bib-0027" ref-type="bibr">27</xref>]. Our findings indicate that pelvic osteosarcoma carries a poor prognosis, with a median OS of approximately 2.5 months. While longer survival times were observed in treated dogs compared with untreated dogs, the benefit appeared modest (approximately 5 months vs. 1 week; <italic toggle="yes">p</italic> &lt; 0.001). Unlike osteosarcoma of the long bones, where metastatic disease typically determines outcome, more than 50% of treated dogs in the present cohort succumbed to local tumour progression rather than distant metastasis [<xref rid="vco70106-bib-0028" ref-type="bibr">28</xref>].</p><p>Most dogs were middle‐aged to older (median, 10 years) and large‐sized (mean body weight 32 kg), consistent with previous reports [<xref rid="vco70106-bib-0003" ref-type="bibr">3</xref>, <xref rid="vco70106-bib-0017" ref-type="bibr">17</xref>, <xref rid="vco70106-bib-0029" ref-type="bibr">29</xref>]. Although higher body mass has been linked to an increased risk of developing osteosarcoma, and in several studies shorter survival in dogs &gt; 40 kg, greater body weight in our cohort was associated with a lower hazard ratio for survival (HR = 0.97), suggesting a modest survival benefit with increasing body size [<xref rid="vco70106-bib-0029" ref-type="bibr">29</xref>, <xref rid="vco70106-bib-0030" ref-type="bibr">30</xref>, <xref rid="vco70106-bib-0031" ref-type="bibr">31</xref>, <xref rid="vco70106-bib-0032" ref-type="bibr">32</xref>]. However, recently, similar survival times between small (&lt; 15 kg) and larger dogs, and no association between body weight and the occurrence of metastases at diagnosis, have been reported [<xref rid="vco70106-bib-0027" ref-type="bibr">27</xref>, <xref rid="vco70106-bib-0033" ref-type="bibr">33</xref>]. Given that only seven dogs (9%) weighed &lt; 15 kg, whereas 21 dogs (28%) weighed &gt; 40 kg, the observed association may be influenced by sampling bias. Nonetheless, the relationship is likely multifactorial and may reflect several study‐related factors rather than a true biological effect.</p><p>Lameness (84%) was the predominant clinical sign, although four dogs exhibited only signs consistent with pelvic compression (dyschezia, rectal mass effect, dysuria, or urinary obstruction). These findings emphasize the importance of including pelvic tumours among the differential diagnoses in dogs presenting with such signs. The median duration of clinical signs before diagnosis was 19 days, comparable to the 14–45 days previously described [<xref rid="vco70106-bib-0004" ref-type="bibr">4</xref>, <xref rid="vco70106-bib-0026" ref-type="bibr">26</xref>, <xref rid="vco70106-bib-0027" ref-type="bibr">27</xref>]. However, none of these previous studies were looking at pelvic osteosarcoma exclusively.</p><p>In the present cohort, longer time to diagnosis was associated with increased hazard of death, corresponding to an approximate 2% increase in hazard per day (HR = 1.02, <italic toggle="yes">p</italic> = 0.013), indicating that earlier diagnosis may improve outcomes. Complete staging was performed in approximately 70% of dogs, and suspected metastases were identified in 31% of dogs, most commonly in the lungs. This exceeded previously reported rates for appendicular (5%–15%) and axial (11%–18%) osteosarcoma in dogs, but was comparable to those for human pelvic osteosarcoma (26%–34%) [<xref rid="vco70106-bib-0003" ref-type="bibr">3</xref>, <xref rid="vco70106-bib-0004" ref-type="bibr">4</xref>, <xref rid="vco70106-bib-0009" ref-type="bibr">9</xref>, <xref rid="vco70106-bib-0010" ref-type="bibr">10</xref>, <xref rid="vco70106-bib-0011" ref-type="bibr">11</xref>, <xref rid="vco70106-bib-0012" ref-type="bibr">12</xref>, <xref rid="vco70106-bib-0013" ref-type="bibr">13</xref>, <xref rid="vco70106-bib-0014" ref-type="bibr">14</xref>, <xref rid="vco70106-bib-0015" ref-type="bibr">15</xref>]. These findings align with recent data showing that truncal tumours in both species have the highest odds of presenting with metastases, suggesting a shared underlying biological mechanism [<xref rid="vco70106-bib-0027" ref-type="bibr">27</xref>]. In humans, the higher metastatic rate has been associated with older age and delayed diagnosis, as pelvic tumours may remain clinically silent for prolonged periods [<xref rid="vco70106-bib-0009" ref-type="bibr">9</xref>, <xref rid="vco70106-bib-0010" ref-type="bibr">10</xref>, <xref rid="vco70106-bib-0034" ref-type="bibr">34</xref>].</p><p>Anatomical factors may further contribute to early metastatic spread: the axial skeleton contains red, highly vascular marrow, whereas other adult skeletal regions are composed predominantly of hypovascular yellow marrow [<xref rid="vco70106-bib-0035" ref-type="bibr">35</xref>, <xref rid="vco70106-bib-0036" ref-type="bibr">36</xref>]. Thus, truncal osteosarcomas may lie closer to vascular tissue, facilitating early vascular invasion and hematogenous spread [<xref rid="vco70106-bib-0027" ref-type="bibr">27</xref>]. Post‐treatment metastasis in the current cohort was considerably lower (18%) than that reported for long bones (~90%) or mandible (~60%), but this likely reflects the substantially shorter median OS of dogs with pelvic osteosarcoma (~5 months) relative to long‐bone (~1 year) or mandibular (~1.5 years) disease [<xref rid="vco70106-bib-0001" ref-type="bibr">1</xref>, <xref rid="vco70106-bib-0017" ref-type="bibr">17</xref>, <xref rid="vco70106-bib-0032" ref-type="bibr">32</xref>, <xref rid="vco70106-bib-0033" ref-type="bibr">33</xref>, <xref rid="vco70106-bib-0037" ref-type="bibr">37</xref>]. Additional dogs may have developed metastases had survival not been limited predominantly by local progression. The locally aggressive nature of pelvic osteosarcoma is further supported by the significantly increased risk of death associated with local progression (HR = 3.59; <italic toggle="yes">p</italic> = 0.006), emphasizing the importance of achieving adequate tumour control.</p><p>In addition, histological data were evaluated; however, due to the limited number of dogs with available data, findings are reported descriptively. Osteoblastic (<italic toggle="yes">n</italic> = 16) and chondroblastic (<italic toggle="yes">n</italic> = 6) osteosarcomas were the most common subtypes in the present cohort, consistent with reports in people. In a recent study of human pelvic osteosarcoma, osteoblastic tumours were more frequent in older individuals (median 53.5 years), whereas chondroblastic tumours predominated in younger patients (median 22 years). Although the latter group initially appeared to have a longer survival, this difference was not maintained after age stratification [<xref rid="vco70106-bib-0009" ref-type="bibr">9</xref>]. The relevance of subtype and age‐related differences in dogs remains unclear [<xref rid="vco70106-bib-0022" ref-type="bibr">22</xref>, <xref rid="vco70106-bib-0038" ref-type="bibr">38</xref>].</p><p>Long‐bone osteosarcoma is typically treated with limb amputation or limb‐sparing procedures (limb‐sparing surgery and SBRT) followed by adjuvant chemotherapy, while hemipelvectomy is generally the indicated surgical approach for the resection of pelvic tumours [<xref rid="vco70106-bib-0014" ref-type="bibr">14</xref>, <xref rid="vco70106-bib-0019" ref-type="bibr">19</xref>, <xref rid="vco70106-bib-0039" ref-type="bibr">39</xref>, <xref rid="vco70106-bib-0040" ref-type="bibr">40</xref>]. Although the complex regional anatomy, the difficulty in achieving wide margins, and the associated postoperative morbidity require careful planning, a study by Bray et al. describing hemipelvectomies in a large case series reported recovery and long‐term function comparable with conventional pelvic limb amputation [<xref rid="vco70106-bib-0019" ref-type="bibr">19</xref>, <xref rid="vco70106-bib-0026" ref-type="bibr">26</xref>]. Hemipelvectomy can be categorized as total or subtotal (removal of the entire hemipelvis or a portion thereof), and as external (removal of a pelvic segment along with the ipsilateral limb) or internal (limb‐sparing) [<xref rid="vco70106-bib-0019" ref-type="bibr">19</xref>, <xref rid="vco70106-bib-0026" ref-type="bibr">26</xref>, <xref rid="vco70106-bib-0041" ref-type="bibr">41</xref>]. External hemipelvectomy is traditionally recommended but may be less suitable in dogs with osteoarthritis, neuromuscular disease, or obesity [<xref rid="vco70106-bib-0042" ref-type="bibr">42</xref>, <xref rid="vco70106-bib-0043" ref-type="bibr">43</xref>]. Moreover, owner perception, public attitude, and concerns regarding postoperative adaptation may also influence decision‐making [<xref rid="vco70106-bib-0042" ref-type="bibr">42</xref>, <xref rid="vco70106-bib-0044" ref-type="bibr">44</xref>].</p><p>Limb‐sparing techniques have been described for cranial (iliac), caudal (ischial), and modified subtotal hemipelvectomies, with good functional outcomes and acceptable complication rates in appropriately selected cases [<xref rid="vco70106-bib-0041" ref-type="bibr">41</xref>, <xref rid="vco70106-bib-0042" ref-type="bibr">42</xref>, <xref rid="vco70106-bib-0045" ref-type="bibr">45</xref>, <xref rid="vco70106-bib-0046" ref-type="bibr">46</xref>].</p><p>In the present cohort, surgical resection was performed in 38% of dogs, including 12 external and two internal hemipelvectomies, and three cytoreductive surgeries. In this group, the median PFS and OS remained short (72 days), likely reflecting the challenges in achieving complete surgical margins, which were obtained in only one‐third of the cases. Consistent with this, local recurrence was 47%, indicating limited durable local control. These findings differ from those of Bray et al., in which most osteosarcomas could be excised with complete margins, and recurrence occurred in 21% (6/28) of cases; that cohort, however, included a substantial number of proximal femoral osteosarcomas (19/28), in which wider margins are more readily attainable with hemipelvectomy. Similar challenges are reported in human pelvic osteosarcoma, where − although the longest survival times are achieved in surgically treated patients − the proportion of patients who undergo the procedure (~50%) is markedly lower compared to appendicular sites (~80%–90%). This has been attributed to older patient age, higher metastatic burden, extensive local tumour invasion, and greater surgical morbidity [<xref rid="vco70106-bib-0009" ref-type="bibr">9</xref>]. Despite these limitations, hemipelvectomy remains a viable treatment option for selected cases. In our cohort, the ilium (57%) was the most common tumour location, followed by the ischium (15%), consistent with previous veterinary and human reports [<xref rid="vco70106-bib-0003" ref-type="bibr">3</xref>, <xref rid="vco70106-bib-0004" ref-type="bibr">4</xref>, <xref rid="vco70106-bib-0026" ref-type="bibr">26</xref>]. Thus, limb‐sparing techniques may be appropriate in carefully chosen cases relative to disease location and extent, particularly in larger or older dogs, or when owners prefer limb preservation. Only three dogs in the present cohort received postoperative RT, limiting the ability to draw meaningful conclusions. However, in humans, adjuvant RT has been associated with improved survival; therefore, it may be considered when margins are incomplete or narrow to improve local control [<xref rid="vco70106-bib-0009" ref-type="bibr">9</xref>].</p><p>Tumour location also appeared to influence outcome: iliac tumours were modestly associated with improved survival in treated dogs (HR = 0.43, <italic toggle="yes">p</italic> = 0.035). The basis for this finding is unclear but may reflect earlier detection, as iliac tumours, being part of the weight‐bearing axis, may produce orthopaedic signs earlier than tumours in non‐weight‐bearing regions. Additionally, pubic or ischial tumours, which are positioned more ventrally and medially, may more commonly compress the rectal and urinary outflow tract. In our cohort, 11 dogs showed signs of pelvic canal obstruction; nevertheless, only four had iliac tumours, supporting that the more dorsal and lateral position of the ilium may less often compromise pelvic canal structures, potentially contributing to the better outcomes observed in this subgroup.</p><p>For dogs with inoperable pelvic osteosarcoma, palliative‐intent RT or SBRT (with definitive intent and limb‐sparing potential) may represent feasible alternatives to surgery. In the present cohort, RT represented the most common primary treatment modality, applied to 64% of the treated dogs, predominantly with palliative intent, while eight dogs received SBRT. Although the specific reasons were not investigated in the present study, this preference for RT is likely multifactorial, involving factors such as older age, pre‐existing comorbidities, feasibility of resection, presence of metastases at diagnosis, or owners' perception of postoperative recovery.</p><p>Although RT was not statistically associated with progression or survival in our study, the median OS was numerically longer with both palliative RT (175 days) and SBRT (158 days) than with surgery‐based treatment (72 days). This may represent a Type 2 error due to the small sample size. The OS observed with palliative RT was consistent with reports for long‐bone osteosarcoma (~4–10 months) [<xref rid="vco70106-bib-0039" ref-type="bibr">39</xref>, <xref rid="vco70106-bib-0047" ref-type="bibr">47</xref>]. In contrast, survival following SBRT was shorter than expected based on recent studies (~8–12 months) [<xref rid="vco70106-bib-0039" ref-type="bibr">39</xref>, <xref rid="vco70106-bib-0048" ref-type="bibr">48</xref>]. In our relatively small group, half (4/8) of the dogs received adjuvant chemotherapy, and only one of these dogs finished the intended protocol. In a recent study, the combination of SBRT and chemotherapy improved the outcome for dogs with appendicular osteosarcoma [<xref rid="vco70106-bib-0048" ref-type="bibr">48</xref>]. Bisphosphonates were administered to 22% of dogs, most often in conjunction with palliative RT, but their impact on outcome could not be determined within this study. Overall, these findings suggest that RT may represent a treatment option and should be considered, particularly when surgical resection is not feasible or declined.</p><p>Systemic therapy was administered to 40% of the treated dogs, most commonly carboplatin. Chemotherapy was associated with increased risk of death (HR = 2.29; <italic toggle="yes">p</italic> &lt; 0.02). These results parallel the clinical course: only four dogs completed therapy, seven were euthanized for rapid progression (five after the first cycle), and two discontinued treatment because of adverse effects. This apparent negative association could reflect treatment‐selection bias rather than a true negative effect, given the small sample size and insufficient treatment duration. Conversely, two dogs that presented with metastatic disease survived 114 and 219 days, respectively, with metronomic chemotherapy. Given the aggressive biological behaviour of pelvic osteosarcoma, adjuvant chemotherapy should still be considered in dogs receiving definitive‐intent treatment, as micrometastases are likely present. Local tumour control, however, remains the more immediate challenge, emphasizing the need to optimize surgical procedure or combine it with RT when feasible. For dogs with metastatic disease, palliative RT—with or without metronomic chemotherapy and/or bisphosphonates—appears reasonable to improve quality of life.</p><p>This study has several limitations related to its retrospective design and potential inaccuracies in medical documentation. The study period of almost two decades could have influenced management and outcome, due to advances in diagnostic imaging and treatment approaches. In dogs presenting with multiple osseous lesions, definitive distinction between primary and metastatic pelvic lesions was not always possible. Dogs that were euthanised at diagnosis or shortly thereafter were also included in this study. While this reflects real‐world clinical practice, it may have introduced a negative survival bias, potentially underestimating survival times, particularly in the untreated group. Some tumours were diagnosed by cytology, raising the possibility of soft tissue sarcoma misclassification for osteosarcoma. Staging was incomplete in a subset of dogs, and metastatic disease may have been under‐detected. Most of the metastases were presumptive, as cytologic or histologic confirmation was rarely obtained. Treatment protocols were heterogeneous, and group sizes were small, limiting statistical power and increasing the potential for Type 2 errors or selection bias. Follow‐ups were inconsistent, and assessment of local progression was partly based on clinical deterioration when imaging was unavailable.</p></sec><sec sec-type="conclusions" id="vco70106-sec-0017"><label>6</label><title>Conclusion</title><p>Pelvic osteosarcoma in dogs is an uncommon and locally aggressive tumour. In the present cohort, metastatic disease at presentation was frequently observed, and overall survival was poor. Management of this disease remains challenging, and while surgery may provide local disease control, its feasibility can be limited by tumour extent and anatomic constraints. RT, palliative or stereotactic, may represent a treatment option in cases where resection is not feasible or declined. An individualized and multimodal treatment approach may be considered in dogs with pelvic osteosarcoma.</p></sec><sec id="vco70106-sec-0018"><title>Funding</title><p>The authors have nothing to report.</p></sec><sec id="vco70106-sec-0019"><title>Ethics Statement</title><p>This retrospective multicentre study included client‐owned dogs with naturally occurring cancer and used secondary clinical data collected during routine veterinary care. Ethical review was not required by the coordinating institution or by most participating institutions under their respective institutional regulations. Where required by local regulations, ethical approval was obtained from the relevant institutional committees.</p></sec><sec sec-type="COI-statement" id="vco70106-sec-0020"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="vco70106-sec-23"><title>Acknowledgements</title><p>Open access publishing facilitated by Universitat Zurich, as part of the Wiley ‐ Universitat Zurich agreement via the Consortium Of Swiss Academic Libraries.</p></ack><sec sec-type="data-availability" id="vco70106-sec-0022"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list content-type="cited-references" id="vco70106-bibl-0001"><title>References</title><ref id="vco70106-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vco70106-cit-0001">
+<string-name name-style="western">
+<given-names>L. E.</given-names>
+<surname>Selmic</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. H.</given-names>
+<surname>Burton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>Thamm</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Withrow</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. E.</given-names>
+<surname>Lana</surname>
+</string-name>, “<article-title>Comparison of Carboplatin and Doxorubicin‐Based Chemotherapy Protocols in 470 Dogs After Amputation for Treatment of Appendicular Osteosarcoma</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>28</volume>, no. <issue>2</issue> (<year>2014</year>): <fpage>554</fpage>–<lpage>563</lpage>, <pub-id pub-id-type="doi">10.1111/jvim.12313</pub-id>.<pub-id pub-id-type="pmcid">PMC4857984</pub-id><pub-id pub-id-type="pmid">24512451</pub-id></mixed-citation></ref><ref id="vco70106-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vco70106-cit-0002">
+<string-name name-style="western">
+<given-names>K. P.</given-names>
+<surname>Anfinsen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Grotmol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O. S.</given-names>
+<surname>Bruland</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Jonasdottir</surname>
+</string-name>, “<article-title>Breed‐Specific Incidence Rates of Canine Primary Bone Tumors — A Population Based Survey of Dogs in Norway</article-title>,” <source>Canadian Journal of Veterinary Research</source>
+<volume>75</volume>, no. <issue>3</issue> (<year>2011</year>): <fpage>209</fpage>–<lpage>215</lpage>.<pub-id pub-id-type="pmcid">PMC3122972</pub-id><pub-id pub-id-type="pmid">22210997</pub-id></mixed-citation></ref><ref id="vco70106-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vco70106-cit-0003">
+<string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Heyman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. L.</given-names>
+<surname>Diefenderfer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. H.</given-names>
+<surname>Goldschmidt</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. D.</given-names>
+<surname>Newton</surname>
+</string-name>, “<article-title>Canine Axial Skeletal Osteosarcoma A Retrospective Study of 116 Cases (1986 to 1989)</article-title>,” <source>Veterinary Surgery</source>
+<volume>21</volume>, no. <issue>4</issue> (<year>1992</year>): <fpage>304</fpage>–<lpage>310</lpage>, <pub-id pub-id-type="doi">10.1111/j.1532-950X.1992.tb00069.x</pub-id>.<pub-id pub-id-type="pmid">1455640</pub-id></mixed-citation></ref><ref id="vco70106-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vco70106-cit-0004">
+<string-name name-style="western">
+<given-names>M. E.</given-names>
+<surname>Dickerson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. L.</given-names>
+<surname>Page</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. A.</given-names>
+<surname>LaDue</surname>
+</string-name>, et al., “<article-title>Retrospective Analysis of Axial Skeleton Osteosarcoma in 22 Large‐Breed Dogs</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>15</volume>, no. <issue>2</issue> (<year>2001</year>): <fpage>120</fpage>–<lpage>124</lpage>, <pub-id pub-id-type="doi">10.1111/j.1939-1676.2001.tb01242.x</pub-id>.<pub-id pub-id-type="pmid">11300594</pub-id></mixed-citation></ref><ref id="vco70106-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vco70106-cit-0005">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Oramas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. E.</given-names>
+<surname>Boston</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>O. T.</given-names>
+<surname>Skinner</surname>
+</string-name>, “<article-title>Iliectomy With Limb Preservation for a Dog With Ilial Osteosarcoma: Surgical Description and Case Report</article-title>,” <source>Veterinary Surgery</source>
+<volume>49</volume>, no. <issue>3</issue> (<year>2020</year>): <fpage>607</fpage>–<lpage>613</lpage>, <pub-id pub-id-type="doi">10.1111/vsu.13329</pub-id>.<pub-id pub-id-type="pmid">31605496</pub-id></mixed-citation></ref><ref id="vco70106-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vco70106-cit-0006">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Dalstra</surname>
+</string-name> and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Huiskes</surname>
+</string-name>, “<article-title>Load Transfer Across the Pelvic Bone</article-title>,” <source>Journal of Biomechanics</source>
+<volume>28</volume>, no. <issue>6</issue> (<year>1995</year>): <fpage>715</fpage>–<lpage>724</lpage>, <pub-id pub-id-type="doi">10.1016/0021-9290(94)00125-N</pub-id>.<pub-id pub-id-type="pmid">7601870</pub-id></mixed-citation></ref><ref id="vco70106-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vco70106-cit-0007">
+<string-name name-style="western">
+<given-names>D. T.</given-names>
+<surname>Zaharie</surname>
+</string-name> and <string-name name-style="western">
+<given-names>A. T. M.</given-names>
+<surname>Phillips</surname>
+</string-name>, “<article-title>A Comparative Study of Continuum and Structural Modelling Approaches to Simulate Bone Adaptation in the Pelvic Construct</article-title>,” <source>Applied Sciences</source>
+<volume>9</volume>, no. <issue>16</issue> (<year>2019</year>): <fpage>3320</fpage>, <pub-id pub-id-type="doi">10.3390/app9163320</pub-id>.</mixed-citation></ref><ref id="vco70106-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vco70106-cit-0008">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Fuchs</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Hoekzema</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. R.</given-names>
+<surname>Larson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. Y.</given-names>
+<surname>Inwards</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F. H.</given-names>
+<surname>Sim</surname>
+</string-name>, “<article-title>Osteosarcoma of the Pelvis: Outcome Analysis of Surgical Treatment</article-title>,” <source>Clinical Orthopaedics</source>
+<volume>467</volume>, no. <issue>2</issue> (<year>2009</year>): <fpage>510</fpage>–<lpage>518</lpage>, <pub-id pub-id-type="doi">10.1007/s11999-008-0495-x</pub-id>.<pub-id pub-id-type="pmcid">PMC2628496</pub-id><pub-id pub-id-type="pmid">18855090</pub-id></mixed-citation></ref><ref id="vco70106-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vco70106-cit-0009">
+<string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Brown</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Matichak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Rakoczy</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Groundland</surname>
+</string-name>, “<article-title>Osteosarcoma of the Pelvis: Clinical Presentation and Overall Survival</article-title>,” <source>Sarcoma</source>
+<volume>2021</volume> (<year>2021</year>): <fpage>8027314</fpage>, <pub-id pub-id-type="doi">10.1155/2021/8027314</pub-id>.<pub-id pub-id-type="pmcid">PMC8668338</pub-id><pub-id pub-id-type="pmid">34912177</pub-id></mixed-citation></ref><ref id="vco70106-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vco70106-cit-0010">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Takenaka</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Tamiya</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Wakamatsu</surname>
+</string-name>, et al., “<article-title>Impact of Surgical Resection and Reasons for Poor Prognosis of Pelvic Osteosarcoma Based on the Bone Tumor Registry in Japan</article-title>,” <source>Cancers</source>
+<volume>13</volume>, no. <issue>13</issue> (<year>2021</year>): <fpage>3320</fpage>, <pub-id pub-id-type="doi">10.3390/cancers13133320</pub-id>.<pub-id pub-id-type="pmcid">PMC8268378</pub-id><pub-id pub-id-type="pmid">34282764</pub-id></mixed-citation></ref><ref id="vco70106-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vco70106-cit-0011">
+<string-name name-style="western">
+<given-names>R. S.</given-names>
+<surname>Brodey</surname>
+</string-name> and <string-name name-style="western">
+<given-names>W. H.</given-names>
+<surname>Riser</surname>
+</string-name>, “<article-title>Canine osteosarcoma. A Clinicopathologic Study of 194 Cases</article-title>,” <source>Clinical Orthopaedics and Related Research</source>
+<volume>62</volume> (<year>1969</year>): <fpage>54</fpage>–<lpage>64</lpage>.<pub-id pub-id-type="pmid">5251443</pub-id></mixed-citation></ref><ref id="vco70106-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vco70106-cit-0012">
+<string-name name-style="western">
+<given-names>M. K.</given-names>
+<surname>Jankowski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. F.</given-names>
+<surname>Steyn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. E.</given-names>
+<surname>Lana</surname>
+</string-name>, et al., “<article-title>Nuclear Scanning with<sup>99m</sup> Tc‐HDP for the Initial Evaluation of Osseous Metastasis in Canine Osteosarcoma</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>1</volume>, no. <issue>3</issue> (<year>2003</year>): <fpage>152</fpage>–<lpage>158</lpage>, <pub-id pub-id-type="doi">10.1111/j.1476-5829.2003.00021.x</pub-id>.<pub-id pub-id-type="pmid">19379314</pub-id></mixed-citation></ref><ref id="vco70106-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vco70106-cit-0013">
+<string-name name-style="western">
+<given-names>S. E.</given-names>
+<surname>Boston</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. P.</given-names>
+<surname>Ehrhart</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. S.</given-names>
+<surname>Dernell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Lafferty</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Withrow</surname>
+</string-name>, “<article-title>Evaluation of Survival Time in Dogs With Stage III Osteosarcoma That Undergo Treatment: 90 Cases (1985–2004)</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>228</volume>, no. <issue>12</issue> (<year>2006</year>): <fpage>1905</fpage>–<lpage>1908</lpage>, <pub-id pub-id-type="doi">10.2460/javma.228.12.1905</pub-id>.<pub-id pub-id-type="pmid">16784383</pub-id></mixed-citation></ref><ref id="vco70106-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vco70106-cit-0014">
+<string-name name-style="western">
+<given-names>N. J.</given-names>
+<surname>Bacon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. P.</given-names>
+<surname>Ehrhart</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. S.</given-names>
+<surname>Dernell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Lafferty</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Withrow</surname>
+</string-name>, “<article-title>Use of Alternating Administration of Carboplatin and Doxorubicin in Dogs With Microscopic Metastases After Amputation for Appendicular Osteosarcoma: 50 Cases (1999–2006)</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>232</volume>, no. <issue>10</issue> (<year>2008</year>): <fpage>1504</fpage>–<lpage>1510</lpage>, <pub-id pub-id-type="doi">10.2460/javma.232.10.1504</pub-id>.<pub-id pub-id-type="pmid">18479240</pub-id></mixed-citation></ref><ref id="vco70106-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vco70106-cit-0015">
+<string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Poon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Matsuyama</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Mutsaers</surname>
+</string-name>, “<article-title>Recent and Current Clinical Trials in Canine Appendicular Osteosarcoma</article-title>,” <source>Canadian Veterinary Journal, La Revue Vétérinaire Canadienne</source>
+<volume>61</volume>, no. <issue>3</issue> (<year>2020</year>): <fpage>301</fpage>–<lpage>308</lpage>.<pub-id pub-id-type="pmcid">PMC7020630</pub-id><pub-id pub-id-type="pmid">32165755</pub-id></mixed-citation></ref><ref id="vco70106-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vco70106-cit-0016">
+<string-name name-style="western">
+<given-names>A. S.</given-names>
+<surname>Hammer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. R.</given-names>
+<surname>Weeren</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. E.</given-names>
+<surname>Weisbrode</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. L.</given-names>
+<surname>Padgett</surname>
+</string-name>, “<article-title>Prognostic Factors in Dogs With Osteosarcomas of the Flat or Irregular Bones</article-title>,” <source>Journal of the American Animal Hospital Association</source>
+<volume>31</volume>, no. <issue>4</issue> (<year>1995</year>): <fpage>321</fpage>–<lpage>326</lpage>, <pub-id pub-id-type="doi">10.5326/15473317-31-4-321</pub-id>.<pub-id pub-id-type="pmid">7552665</pub-id></mixed-citation></ref><ref id="vco70106-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vco70106-cit-0017">
+<string-name name-style="western">
+<given-names>V. J.</given-names>
+<surname>Coyle</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>Rassnick</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. B.</given-names>
+<surname>Borst</surname>
+</string-name>, et al., “<article-title>Biological Behaviour of Canine Mandibular Osteosarcoma. A Retrospective Study of 50 Cases (1999–2007)</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>13</volume>, no. <issue>2</issue> (<year>2015</year>): <fpage>89</fpage>–<lpage>97</lpage>, <pub-id pub-id-type="doi">10.1111/vco.12020</pub-id>.<pub-id pub-id-type="pmid">23410097</pub-id></mixed-citation></ref><ref id="vco70106-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="vco70106-cit-0018">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Dixon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. H.</given-names>
+<surname>Rossmeisl</surname>
+</string-name>, et al., “<article-title>Surgical Decompression, With or Without Adjunctive Therapy, for Palliative Treatment of Primary Vertebral Osteosarcoma in Dogs</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>17</volume>, no. <issue>4</issue> (<year>2019</year>): <fpage>472</fpage>–<lpage>478</lpage>, <pub-id pub-id-type="doi">10.1111/vco.12508</pub-id>.<pub-id pub-id-type="pmid">31099165</pub-id></mixed-citation></ref><ref id="vco70106-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vco70106-cit-0019">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kramer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Walsh</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Seguin</surname>
+</string-name>, “<article-title>Hemipelvectomy in Dogs and Cats: Technique Overview, Variations, and Description</article-title>,” <source>Veterinary Surgery</source>
+<volume>37</volume>, no. <issue>5</issue> (<year>2008</year>): <fpage>413</fpage>–<lpage>419</lpage>, <pub-id pub-id-type="doi">10.1111/j.1532-950X.2008.00405.x</pub-id>.<pub-id pub-id-type="pmid">18986307</pub-id></mixed-citation></ref><ref id="vco70106-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vco70106-cit-0020">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Ehrhart</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. S.</given-names>
+<surname>Dernell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. E.</given-names>
+<surname>Hoffmann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. M.</given-names>
+<surname>Weigel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. E.</given-names>
+<surname>Powers</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Withrow</surname>
+</string-name>, “<article-title>Prognostic Importance of Alkaline Phosphatase Activity in Serum From Dogs With Appendicular Osteosarcoma: 75 Cases (1990‐1996)</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>213</volume>, no. <issue>7</issue> (<year>1998</year>): <fpage>1002</fpage>–<lpage>1006</lpage>, <pub-id pub-id-type="doi">10.2460/javma.1998.213.07.1002</pub-id>.<pub-id pub-id-type="pmid">9776998</pub-id></mixed-citation></ref><ref id="vco70106-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vco70106-cit-0021">
+<string-name name-style="western">
+<given-names>C. K.</given-names>
+<surname>Garzotto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Berg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. E.</given-names>
+<surname>Hoffmann</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W. M.</given-names>
+<surname>Rand</surname>
+</string-name>, “<article-title>Prognostic Significance of Serum Alkaline Phosphatase Activity in Canine Appendicular Osteosarcoma</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>14</volume>, no. <issue>6</issue> (<year>2000</year>): <fpage>587</fpage>–<lpage>592</lpage>, <pub-id pub-id-type="doi">10.1111/j.1939-1676.2000.tb02281.x</pub-id>.<pub-id pub-id-type="pmid">11110379</pub-id></mixed-citation></ref><ref id="vco70106-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vco70106-cit-0022">
+<string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Boerman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. T.</given-names>
+<surname>Selvarajah</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Nielen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Kirpensteijn</surname>
+</string-name>, “<article-title>Prognostic Factors in Canine Appendicular Osteosarcoma – A Meta‐Analysis</article-title>,” <source>BMC Veterinary Research</source>
+<volume>8</volume>, no. <issue>1</issue> (<year>2012</year>): <fpage>56</fpage>, <pub-id pub-id-type="doi">10.1186/1746-6148-8-56</pub-id>.<pub-id pub-id-type="pmcid">PMC3482154</pub-id><pub-id pub-id-type="pmid">22587466</pub-id></mixed-citation></ref><ref id="vco70106-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="vco70106-cit-0023">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>McMahon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Mathie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Stingle</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Romansik</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Vail</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>London</surname>
+</string-name>, “<article-title>Adjuvant Carboplatin and Gemcitabine Combination Chemotherapy Postamputation in Canine Appendicular Osteosarcoma</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>25</volume>, no. <issue>3</issue> (<year>2011</year>): <fpage>511</fpage>–<lpage>517</lpage>, <pub-id pub-id-type="doi">10.1111/j.1939-1676.2011.0697.x</pub-id>.<pub-id pub-id-type="pmcid">PMC3807042</pub-id><pub-id pub-id-type="pmid">21488959</pub-id></mixed-citation></ref><ref id="vco70106-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vco70106-cit-0024">
+<string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Kruse</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. S.</given-names>
+<surname>Holmes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Balko</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Fernandez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. C.</given-names>
+<surname>Brown</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. H.</given-names>
+<surname>Goldschmidt</surname>
+</string-name>, “<article-title>Evaluation of Clinical and Histopathologic Prognostic Factors for Survival in Canine Osteosarcoma of the Extracranial Flat and Irregular Bones</article-title>,” <source>Veterinary Pathology</source>
+<volume>50</volume>, no. <issue>4</issue> (<year>2013</year>): <fpage>704</fpage>–<lpage>708</lpage>, <pub-id pub-id-type="doi">10.1177/0300985812471542</pub-id>.<pub-id pub-id-type="pmid">23269349</pub-id></mixed-citation></ref><ref id="vco70106-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="vco70106-cit-0025">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Loukopoulos</surname>
+</string-name> and <string-name name-style="western">
+<given-names>W. F.</given-names>
+<surname>Robinson</surname>
+</string-name>, “<article-title>Clinicopathological Relevance of Tumour Grading in Canine Osteosarcoma</article-title>,” <source>Journal of Comparative Pathology</source>
+<volume>136</volume>, no. <issue>1</issue> (<year>2007</year>): <fpage>65</fpage>–<lpage>73</lpage>, <pub-id pub-id-type="doi">10.1016/j.jcpa.2006.11.005</pub-id>.<pub-id pub-id-type="pmid">17270206</pub-id></mixed-citation></ref><ref id="vco70106-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="vco70106-cit-0026">
+<string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Bray</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. R.</given-names>
+<surname>Worley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Henderson</surname>
+</string-name>, et al., “<article-title>Hemipelvectomy: Outcome in 84 Dogs and 16 Cats. A Veterinary Society of Surgical Oncology Retrospective Study</article-title>,” <source>Veterinary Surgery</source>
+<volume>43</volume>, no. <issue>1</issue> (<year>2014</year>): <fpage>27</fpage>–<lpage>37</lpage>, <pub-id pub-id-type="doi">10.1111/j.1532-950X.2013.12080.x</pub-id>.<pub-id pub-id-type="pmid">24256297</pub-id></mixed-citation></ref><ref id="vco70106-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="vco70106-cit-0027">
+<string-name name-style="western">
+<given-names>B. J.</given-names>
+<surname>Diessner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. A.</given-names>
+<surname>Marko</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. M.</given-names>
+<surname>Scott</surname>
+</string-name>, et al., “<article-title>A Comparison of Risk Factors for Metastasis at Diagnosis in Humans and Dogs With Osteosarcoma</article-title>,” <source>Cancer Medicine</source>
+<volume>8</volume>, no. <issue>6</issue> (<year>2019</year>): <fpage>3216</fpage>–<lpage>3226</lpage>, <pub-id pub-id-type="doi">10.1002/cam4.2177</pub-id>.<pub-id pub-id-type="pmcid">PMC6558582</pub-id><pub-id pub-id-type="pmid">31006987</pub-id></mixed-citation></ref><ref id="vco70106-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="vco70106-cit-0028">
+<string-name name-style="western">
+<given-names>K. I.</given-names>
+<surname>Silver</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Patkar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Mazcko</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. P.</given-names>
+<surname>Berger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Beck</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. K.</given-names>
+<surname>LeBlanc</surname>
+</string-name>, “<article-title>Patterns of Metastatic Progression and Association With Clinical Outcomes in Canine Osteosarcoma: A Necropsy Study of 83 Dogs</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>21</volume>, no. <issue>4</issue> (<year>2023</year>): <fpage>646</fpage>–<lpage>655</lpage>, <pub-id pub-id-type="doi">10.1111/vco.12927</pub-id>.<pub-id pub-id-type="pmcid">PMC10842475</pub-id><pub-id pub-id-type="pmid">37592810</pub-id></mixed-citation></ref><ref id="vco70106-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="vco70106-cit-0029">
+<string-name name-style="western">
+<given-names>G. L.</given-names>
+<surname>Edmunds</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Smalley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Beck</surname>
+</string-name>, et al., “<article-title>Dog Breeds and Body Conformations With Predisposition to Osteosarcoma in the UK: A Case‐Control Study</article-title>,” <source>Canine Medicine and Genetics</source>
+<volume>8</volume>, no. <issue>1</issue> (<year>2021</year>): <fpage>2</fpage>, <pub-id pub-id-type="doi">10.1186/s40575-021-00100-7</pub-id>.<pub-id pub-id-type="pmcid">PMC7944903</pub-id><pub-id pub-id-type="pmid">33750475</pub-id></mixed-citation></ref><ref id="vco70106-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="vco70106-cit-0030">
+<string-name name-style="western">
+<given-names>P. M.</given-names>
+<surname>Amsellem</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. E.</given-names>
+<surname>Selmic</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Wypij</surname>
+</string-name>, et al., “<article-title>Appendicular Osteosarcoma in Small‐Breed Dogs: 51 Cases (1986–2011)</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>245</volume>, no. <issue>2</issue> (<year>2014</year>): <fpage>203</fpage>–<lpage>210</lpage>, <pub-id pub-id-type="doi">10.2460/javma.245.2.203</pub-id>.<pub-id pub-id-type="pmid">24984131</pub-id></mixed-citation></ref><ref id="vco70106-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="vco70106-cit-0031">
+<string-name name-style="western">
+<given-names>A. S.</given-names>
+<surname>Moore</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. S.</given-names>
+<surname>Dernell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. K.</given-names>
+<surname>Ogilvie</surname>
+</string-name>, et al., “<article-title>Doxorubicin and BAY 12–9566 for the Treatment of Osteosarcoma in Dogs: A Randomized, Double‐Blind, Placebo‐Controlled Study</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>21</volume>, no. <issue>4</issue> (<year>2007</year>): <fpage>783</fpage>–<lpage>790</lpage>, <pub-id pub-id-type="doi">10.1111/j.1939-1676.2007.tb03022.x</pub-id>.<pub-id pub-id-type="pmid">17708400</pub-id></mixed-citation></ref><ref id="vco70106-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="vco70106-cit-0032">
+<string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Bergman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. G.</given-names>
+<surname>MacEwen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. D.</given-names>
+<surname>Kurzman</surname>
+</string-name>, et al., “<article-title>Amputation and Carboplatin for Treatment of Dogs With Osteosarcoma: 48 Cases (1991 to 1993)</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>10</volume>, no. <issue>2</issue> (<year>1996</year>): <fpage>76</fpage>–<lpage>81</lpage>, <pub-id pub-id-type="doi">10.1111/j.1939-1676.1996.tb02031.x</pub-id>.<pub-id pub-id-type="pmid">8683484</pub-id></mixed-citation></ref><ref id="vco70106-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="vco70106-cit-0033">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zanardi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sabattini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Rossi</surname>
+</string-name>, et al., “<article-title>Adjuvant Chemotherapy Is Associated With Prolonged Survival Time in Small‐Breed Dogs Undergoing Amputation for Appendicular Osteosarcoma</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>23</volume>, no. <issue>2</issue> (<year>2025</year>): <fpage>161</fpage>–<lpage>167</lpage>, <pub-id pub-id-type="doi">10.1111/vco.13041</pub-id>.<pub-id pub-id-type="pmcid">PMC12082752</pub-id><pub-id pub-id-type="pmid">39797571</pub-id></mixed-citation></ref><ref id="vco70106-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="vco70106-cit-0034">
+<string-name name-style="western">
+<given-names>B. J.</given-names>
+<surname>Miller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Cram</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. F.</given-names>
+<surname>Lynch</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Buckwalter</surname>
+</string-name>, “<article-title>Risk Factors for Metastatic Disease at Presentation With Osteosarcoma: An Analysis of the SEER Database</article-title>,” <source>Journal of Bone and Joint Surgery. American Volume</source>
+<volume>95</volume>, no. <issue>13</issue> (<year>2013</year>): <fpage>e89</fpage>, <pub-id pub-id-type="doi">10.2106/JBJS.L.01189</pub-id>.<pub-id pub-id-type="pmcid">PMC3689260</pub-id><pub-id pub-id-type="pmid">23824394</pub-id></mixed-citation></ref><ref id="vco70106-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="vco70106-cit-0035">
+<string-name name-style="western">
+<given-names>L. J.</given-names>
+<surname>Armbrust</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ostmeyer</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Mcmurphy</surname>
+</string-name>, “<article-title>Magnetic Resonance Imaging of Bone Marrow in the Pelvis and Femur of Young Dogs</article-title>,” <source>Veterinary Radiology &amp; Ultrasound</source>
+<volume>49</volume>, no. <issue>5</issue> (<year>2008</year>): <fpage>432</fpage>–<lpage>437</lpage>, <pub-id pub-id-type="doi">10.1111/j.1740-8261.2008.00402.x</pub-id>.<pub-id pub-id-type="pmid">18833949</pub-id></mixed-citation></ref><ref id="vco70106-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="vco70106-cit-0036">
+<string-name name-style="western">
+<given-names>J. B.</given-names>
+<surname>Vogler</surname>
+</string-name> and <string-name name-style="western">
+<given-names>W. A.</given-names>
+<surname>Murphy</surname>
+</string-name>, “<article-title>Bone Marrow Imaging</article-title>,” <source>Radiology</source>
+<volume>168</volume>, no. <issue>3</issue> (<year>1988</year>): <fpage>679</fpage>–<lpage>693</lpage>, <pub-id pub-id-type="doi">10.1148/radiology.168.3.3043546</pub-id>.<pub-id pub-id-type="pmid">3043546</pub-id></mixed-citation></ref><ref id="vco70106-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="vco70106-cit-0037">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Phillips</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. E.</given-names>
+<surname>Powers</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. S.</given-names>
+<surname>Dernell</surname>
+</string-name>, et al., “<article-title>Use of Single‐Agent Carboplatin as Adjuvant or Neoadjuvant Therapy in Conjunction With Amputation for Appendicular Osteosarcoma in Dogs</article-title>,” <source>Journal of the American Animal Hospital Association</source>
+<volume>45</volume>, no. <issue>1</issue> (<year>2009</year>): <fpage>33</fpage>–<lpage>38</lpage>, <pub-id pub-id-type="doi">10.5326/0450033</pub-id>.<pub-id pub-id-type="pmid">19122062</pub-id></mixed-citation></ref><ref id="vco70106-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="vco70106-cit-0038">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Miyagi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Coutermarsh‐Ott</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. E.</given-names>
+<surname>Selmic</surname>
+</string-name>, et al., “<article-title>Histological prognostic factors in canine appendicular osteosarcoma: 57 cases (2014–2022)</article-title>,” <source>Scientific Reports</source>
+<volume>16</volume>, no. <issue>1</issue> (<year>2025</year>): <fpage>542</fpage>, <pub-id pub-id-type="doi">10.1038/s41598-025-29917-z</pub-id>.<pub-id pub-id-type="pmcid">PMC12775486</pub-id><pub-id pub-id-type="pmid">41318771</pub-id></mixed-citation></ref><ref id="vco70106-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="vco70106-cit-0039">
+<string-name name-style="western">
+<given-names>T. W.</given-names>
+<surname>Martin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Griffin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Custis</surname>
+</string-name>, et al., “<article-title>Outcome and Prognosis for Canine Appendicular Osteosarcoma Treated With Stereotactic Body Radiation Therapy in 123 Dogs</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>19</volume>, no. <issue>2</issue> (<year>2021</year>): <fpage>284</fpage>–<lpage>294</lpage>, <pub-id pub-id-type="doi">10.1111/vco.12674</pub-id>.<pub-id pub-id-type="pmcid">PMC8356246</pub-id><pub-id pub-id-type="pmid">33403752</pub-id></mixed-citation></ref><ref id="vco70106-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="vco70106-cit-0040">
+<string-name name-style="western">
+<given-names>K. A.</given-names>
+<surname>Skorupski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Uhl</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Szivek</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Allstadt Frazier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. B.</given-names>
+<surname>Rebhun</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. O.</given-names>
+<surname>Rodriguez</surname>
+</string-name>, “<article-title>Carboplatin Versus Alternating Carboplatin and Doxorubicin for the Adjuvant Treatment of Canine Appendicular Osteosarcoma: A Randomized, Phase <sc>iii</sc> Trial</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>14</volume>, no. <issue>1</issue> (<year>2016</year>): <fpage>81</fpage>–<lpage>87</lpage>, <pub-id pub-id-type="doi">10.1111/vco.12069</pub-id>.<pub-id pub-id-type="pmcid">PMC5012431</pub-id><pub-id pub-id-type="pmid">24118677</pub-id></mixed-citation></ref><ref id="vco70106-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="vco70106-cit-0041">
+<string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Griffin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Altwal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. T. N.</given-names>
+<surname>Culp</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Seguin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Wustefeld‐Janssens</surname>
+</string-name>, “<article-title>Modified Hemipelvectomy Techniques in Dogs and Cats Appear Well Tolerated With Good Functional Outcomes</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>261</volume>, no. <issue>10</issue> (<year>2023</year>): <fpage>1</fpage>–<lpage>9</lpage>, <pub-id pub-id-type="doi">10.2460/javma.22.12.0592</pub-id>.<pub-id pub-id-type="pmid">37257825</pub-id></mixed-citation></ref><ref id="vco70106-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="vco70106-cit-0042">
+<string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Downey</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. G.</given-names>
+<surname>Mathews</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Borst</surname>
+</string-name>, “<article-title>Cranial Internal Hemipelvectomy (Iliectomy) With Limb Sparing for a Dog With Ilial Chondrosarcoma: A Case Report</article-title>,” <source>Clinical Case Reports</source>
+<volume>10</volume>, no. <issue>1</issue> (<year>2022</year>): <elocation-id>e05262</elocation-id>, <pub-id pub-id-type="doi">10.1002/ccr3.5262</pub-id>.<pub-id pub-id-type="pmcid">PMC8752459</pub-id><pub-id pub-id-type="pmid">35035961</pub-id></mixed-citation></ref><ref id="vco70106-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="vco70106-cit-0043">
+<string-name name-style="western">
+<given-names>V. M.</given-names>
+<surname>Dickerson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. D.</given-names>
+<surname>Coleman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ogawa</surname>
+</string-name>, et al., “<article-title>Outcomes of Dogs Undergoing Limb Amputation, Owner Satisfaction With Limb Amputation Procedures, and Owner Perceptions Regarding Postsurgical Adaptation: 64 Cases (2005–2012)</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>247</volume>, no. <issue>7</issue> (<year>2015</year>): <fpage>786</fpage>–<lpage>792</lpage>, <pub-id pub-id-type="doi">10.2460/javma.247.7.786</pub-id>.<pub-id pub-id-type="pmid">26383755</pub-id></mixed-citation></ref><ref id="vco70106-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="vco70106-cit-0044">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Kirpensteijn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Van Den Bos</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Endenburg</surname>
+</string-name>, “<article-title>Adaptation of Dogs to the Amputation of a Limb and Their Owners' Satisfaction With the Procedure</article-title>,” <source>Veterinary Record</source>
+<volume>144</volume>, no. <issue>5</issue> (<year>1999</year>): <fpage>115</fpage>–<lpage>118</lpage>, <pub-id pub-id-type="doi">10.1136/vr.144.5.115</pub-id>.<pub-id pub-id-type="pmid">10070700</pub-id></mixed-citation></ref><ref id="vco70106-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="vco70106-cit-0045">
+<string-name name-style="western">
+<given-names>R. C.</given-names>
+<surname>Straw</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Withrow</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B. E.</given-names>
+<surname>Powers</surname>
+</string-name>, “<article-title>Partial or Total Hemipelvectomy in the Management of Sarcomas in Nine Dogs and Two Cats</article-title>,” <source>Veterinary Surgery</source>
+<volume>21</volume>, no. <issue>3</issue> (<year>1992</year>): <fpage>183</fpage>–<lpage>188</lpage>, <pub-id pub-id-type="doi">10.1111/j.1532-950X.1992.tb00043.x</pub-id>.<pub-id pub-id-type="pmid">1626392</pub-id></mixed-citation></ref><ref id="vco70106-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="vco70106-cit-0046">
+<string-name name-style="western">
+<given-names>M. L.</given-names>
+<surname>Oblak</surname>
+</string-name> and <string-name name-style="western">
+<given-names>S. E.</given-names>
+<surname>Boston</surname>
+</string-name>, “<article-title>Ischiectomy With Limb Preservation for a Dog With Ischial Chondrosarcoma: Case Report and Surgical Technique</article-title>,” <source>Veterinary Surgery</source>
+<volume>44</volume>, no. <issue>5</issue> (<year>2015</year>): <fpage>571</fpage>–<lpage>575</lpage>, <pub-id pub-id-type="doi">10.1111/j.1532-950X.2014.12296.x</pub-id>.<pub-id pub-id-type="pmid">25323202</pub-id></mixed-citation></ref><ref id="vco70106-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="vco70106-cit-0047">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Ringdahl‐Mayland</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>Thamm</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T. W.</given-names>
+<surname>Martin</surname>
+</string-name>, “<article-title>Retrospective Evaluation of Outcome in Dogs With Appendicular Osteosarcoma Following Hypofractionated Palliative Radiation Therapy With or Without Bisphosphonates: 165 Cases (2010–2019)</article-title>,” <source>Frontiers in Veterinary Science</source>
+<volume>9</volume> (<year>2022</year>): <elocation-id>892297</elocation-id>, <pub-id pub-id-type="doi">10.3389/fvets.2022.892297</pub-id>.<pub-id pub-id-type="pmcid">PMC9128609</pub-id><pub-id pub-id-type="pmid">35619604</pub-id></mixed-citation></ref><ref id="vco70106-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="vco70106-cit-0048">
+<string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Nolan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. A.</given-names>
+<surname>Green</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. M.</given-names>
+<surname>DiVito</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. D. X.</given-names>
+<surname>Lascelles</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Haney</surname>
+</string-name>, “<article-title>Impact of Radiation Dose and Pre‐Treatment Pain Levels on Survival in Dogs Undergoing Radiotherapy With or Without Chemotherapy for Presumed Extremity Osteosarcoma</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>18</volume>, no. <issue>4</issue> (<year>2020</year>): <fpage>538</fpage>–<lpage>547</lpage>, <pub-id pub-id-type="doi">10.1111/vco.12576</pub-id>.<pub-id pub-id-type="pmid">32048435</pub-id></mixed-citation></ref></ref-list></back></article>

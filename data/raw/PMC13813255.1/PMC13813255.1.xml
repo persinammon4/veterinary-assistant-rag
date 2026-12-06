@@ -1,0 +1,790 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vetr70732" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Rec</journal-id><journal-id journal-id-type="iso-abbrev">Vet Rec</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">0031164</journal-id><journal-id journal-id-type="publisher-id">VETR</journal-id><journal-title-group><journal-title>The Veterinary Record</journal-title></journal-title-group><issn pub-type="ppub">0042-4900</issn><issn pub-type="epub">2042-7670</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13813255</article-id><article-id pub-id-type="pmcid-ver">PMC13813255.1</article-id><article-id pub-id-type="pmcaid">13813255</article-id><article-id pub-id-type="pmcaiid">13813255</article-id><article-id pub-id-type="pmid">42144798</article-id><article-id pub-id-type="doi">10.1002/vetr.70732</article-id><article-id pub-id-type="publisher-id">VETR70732</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research</subject></subj-group><subj-group subj-group-type="heading"><subject>Research</subject><subj-group subj-group-type="heading"><subject>Original Research</subject></subj-group></subj-group></article-categories><title-group><article-title>Thrombocytosis and tumour distribution predict outcome in dogs with hepatocellular carcinoma: A multi‐institutional retrospective analysis</article-title><alt-title alt-title-type="left-running-head">Veterinary record</alt-title></title-group><contrib-group><contrib id="vetr70732-cr-0001" contrib-type="author"><name name-style="western"><surname>Janik</surname><given-names initials="EA">Emily A.</given-names></name><xref rid="vetr70732-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="vetr70732-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="vetr70732-cr-0002" contrib-type="author"><name name-style="western"><surname>Pellin</surname><given-names initials="MA">MacKenzie A.</given-names></name><xref rid="vetr70732-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vetr70732-cr-0003" contrib-type="author" corresp="yes"><name name-style="western"><surname>Clarke</surname><given-names initials="DM">Dawn M.</given-names></name><xref rid="vetr70732-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>dmclarke@uga.edu</email></address></contrib></contrib-group><aff id="vetr70732-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Small Animal Medicine and Surgery, College of Veterinary Medicine</named-content>
+<institution>University of Georgia</institution>
+<city>Athens</city>
+<named-content content-type="country-part">Georgia</named-content>
+<country country="US">USA</country>
+</aff><aff id="vetr70732-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Medical Sciences, School of Veterinary Medicine</named-content>
+<institution>University of Wisconsin‐Madison</institution>
+<city>Madison</city>
+<named-content content-type="country-part">Wisconsin</named-content>
+<country country="US">USA</country>
+</aff><aff id="vetr70732-aff-0003"><label>
+<sup>3</sup>
+</label>Present address:
+<institution>Four Seasons Veterinary Specialists</institution>
+<city>Loveland</city>
+<named-content content-type="country-part">Colorado</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>Dawn M. Clarke, Department of Small Animal Medicine and Surgery, College of Veterinary Medicine, University of Georgia, Athens, GA, USA.<break/> Email:<email>dmclarke@uga.edu</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>17</day><month>5</month><year>2026</year></pub-date><pub-date pub-type="ppub"><season>Nov-Dec</season><year>2026</year></pub-date><volume>199</volume><issue seq="240">11</issue><issue-id pub-id-type="pmc-issue-id">526084</issue-id><issue-id pub-id-type="doi">10.1002/vetr.v199.11</issue-id><fpage>e493</fpage><lpage>e501</lpage><history><date date-type="rev-recd"><day>23</day><month>2</month><year>2026</year></date><date date-type="received"><day>04</day><month>6</month><year>2025</year></date><date date-type="accepted"><day>25</day><month>2</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>27</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>28</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-28 09:57:12.750"><day>28</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Record</italic> published by John Wiley &amp; Sons Ltd on behalf of British Veterinary Association.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VETR-199-.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VETR-199-.pdf"/><abstract><title>Abstract</title><sec id="vetr70732-sec-0010"><title>Background</title><p>Hepatocellular carcinoma (HCC) is the most common canine hepatobiliary tumour. This study aimed to determine which criteria influenced outcome of HCC in a modern population of dogs across eight institutions.</p></sec><sec id="vetr70732-sec-0020"><title>Methods</title><p>The medical records of 106 dogs with HCC were retrospectively reviewed. Inclusion criteria included histopathologic diagnosis of HCC and adequate follow‐up. Prognostic factors were evaluated for their effect on median survival time (MST).</p></sec><sec id="vetr70732-sec-0030"><title>Results</title><p>Massive HCCs (80%) were most common and had the longest MST (1000 days), which was significantly longer than nodular or diffuse forms. Bloodwork abnormalities at diagnosis included elevated liver enzymes (94%), thrombocytosis (26%) and neutrophilia (15%). Thrombocytosis and neutrophilia were associated with shorter median survival compared to dogs with normal values (629 vs. 1000 days; 583 vs. 976 days, respectively). MST for 104 dogs treated surgically was longer than medically treated dogs (945 vs. 265 days). Chemotherapy administered in 14 dogs did not improve outcome.</p></sec><sec id="vetr70732-sec-0040"><title>Limitations</title><p>The retrospective nature and multi‐institutional study design limited the standardisation of diagnostics, treatment and follow‐up.</p></sec><sec id="vetr70732-sec-0050"><title>Conclusions</title><p>Consistent with previous studies, massive HCC carries a better prognosis than nodular or diffuse forms. Surgery remains the mainstay of treatment for massive HCC. Thrombocytosis or neutrophilia at diagnosis may predict worse outcomes.</p></sec></abstract><counts><fig-count count="3"/><table-count count="3"/><ref-count count="39"/><page-count count="10"/><word-count count="6679"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>28 November/5 December 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:27.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="vetr70732-sec-0060"><title>INTRODUCTION</title><p>Hepatocellular carcinomas (HCCs) are the most common hepatobiliary tumours in dogs, accounting for up to 77% of all primary liver tumours.<xref rid="vetr70732-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="vetr70732-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70732-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> HCCs are classified morphologically as massive, nodular and diffuse.<xref rid="vetr70732-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> Massive tumours are morphologically described as a large, solitary mass confined to a single liver lobe; nodular tumours are multifocal and involve multiple liver lobes; and diffuse tumours involve multifocal or coalescing nodules in all lobes or effacement of the hepatic parenchyma.<xref rid="vetr70732-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70732-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> The majority of dogs diagnosed with HCC have the massive form, accounting for 55%–83% of HCCs, while approximately 16%–25% are nodular, and up to 19% are diffuse.<xref rid="vetr70732-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70732-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> The left liver lobes, which include the left lateral, medial lobes, and papillary process of the caudate lobe, are most often affected.<xref rid="vetr70732-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="vetr70732-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70732-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="vetr70732-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> The most common sites of metastasis include the regional lymph nodes, peritoneum and, rarely, the lungs.<xref rid="vetr70732-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="vetr70732-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70732-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> Metastasis is more common in dogs with nodular or diffuse morphologies, with reported metastatic rates varying from 0% to 37% for dogs with massive HCC and from 93% to 100% for dogs with nodular and diffuse HCC.<xref rid="vetr70732-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>
+</p><p>HCC most commonly affects dogs over 10 years of age, and in some reports, males are over‐represented.<xref rid="vetr70732-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="vetr70732-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> Certain breeds have been over‐represented in some studies, including the Scottish Terrier (which is also prone to progressive vacuolar hepatopathies), Miniature Schnauzer, Shih Tzu, Welsh Corgi and Beagle.<xref rid="vetr70732-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="vetr70732-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="vetr70732-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="vetr70732-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Clinical signs reported at the time of diagnosis are non‐specific and include inappetence, weight loss, lethargy, vomiting, polydipsia, polyuria and ascites.<xref rid="vetr70732-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="vetr70732-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70732-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="vetr70732-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="vetr70732-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> Previously described negative prognostic factors include comorbidities that increase anaesthetic risk, elevated liver enzymes (alanine aminotransferase [ALT], alkaline phosphatase [ALP] and aspartate aminotransferase), large size, diffuse morphology, right‐sided location, incomplete surgical margins and presence of a lymphopaenia.<xref rid="vetr70732-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="vetr70732-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="vetr70732-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="vetr70732-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="vetr70732-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="vetr70732-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+</p><p>Surgery remains the mainstay of treatment for massive HCC in dogs and carries a good prognosis, with survival times reported from 707 to 1836 days.<xref rid="vetr70732-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="vetr70732-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> In contrast, dogs with nodular or diffuse HCCs are thought to carry a poor long‐term prognosis, as surgical resection of multiple affected liver lobes is usually not possible.<xref rid="vetr70732-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> Traditional systemic chemotherapy for treatment of nonresectable HCC has rarely been reported in dogs.<xref rid="vetr70732-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> However, it is expected that the response to treatment in dogs would be as poor as that observed in people with HCC. This is likely due to the development of chemotherapy resistance within the hepatocytes, either through their inherent role in detoxification or through the expression of P‐glycoprotein, mechanisms that are similarly seen in people.<xref rid="vetr70732-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> In one study evaluating the use of five weekly doses of gemcitabine chemotherapy, the overall MST for dogs with massive HCC was 1339 days, compared with 983 days for nodular HCC and 113 days for diffuse HCC.<xref rid="vetr70732-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> Radiation therapy has also been used in a limited number of dogs with nonresectable HCC.<xref rid="vetr70732-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="vetr70732-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> While minimally invasive tumour ablation techniques, such as transarterial chemoembolisation and microwave ablation, are widely used in people with nonresectable disease, data regarding their efficacy and outcomes are limited in dogs.<xref rid="vetr70732-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="vetr70732-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>
+</p><p>The objective of this retrospective study was to evaluate the impact of clinical, diagnostic and pathological criteria on the outcome of dogs with histopathologically confirmed HCC.</p></sec><sec id="vetr70732-sec-0070"><title>MATERIALS AND METHODS</title><sec id="vetr70732-sec-0080"><title>Case selection</title><p>A call for cases was submitted to board‐certified veterinary oncologists at academic and private practice referral hospitals via the American College of Veterinary Internal Medicine list serve on 2 October 2017. Cases were eligible for submission if they had histopathological diagnosis of HCC with any form of the disease (diffuse, nodular or massive) and underwent any form of treatment, including supportive care only. Exclusion criteria included death within 14 days of surgery, no confirmation of HCC, or no available data on outcome.</p></sec><sec id="vetr70732-sec-0090"><title>Clinical data</title><p>Data collected from medical records included signalment, clinical signs at diagnosis, comorbidities, clinical pathological abnormalities at the time of diagnosis, initial imaging findings, method of diagnosis, type of surgery, adjuvant chemotherapy, radiation therapy, date of death and cause of death (if reported). Medical records, imaging reports and surgical reports were used to collect data on tumour location, tumour size, histological margins (when available), presence of lymph node or distant metastasis, local control, presence of multiple masses and recurrence status. For the purposes of analysis, age and weight were both categorised into two categories based on whether the values were above or below the mean.</p><p>Tumours were morphologically characterised as massive, nodular or diffuse based on data available from imaging or surgical reports. Massive tumours were defined as a large, solitary mass confined to a single liver lobe; nodular tumours were defined as multifocal and involving several liver lobes; and diffuse involvement was defined as multifocal to coalescing nodules in all liver lobes or diffuse effacement of the hepatic parenchyma based on the morphological description of canine liver tumours described by Patnaik et al.<xref rid="vetr70732-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70732-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> Liver masses were also categorised based on location within the liver: left (left lateral lobe, left medial lobe or papillary process of the caudate lobe), right (right lateral lobe or caudate process of the caudate lobe), middle (right medial or quadrate) or multifocal locations.</p><p>Cases were defined as having haematological abnormalities (i.e., lymphopaenia, thrombocytosis, neutrophilia) if their values were outside of their hospital's given reference ranges. Due to the differences in laboratory normal values between hospitals, haematological abnormalities were categorised based on their fold increase above the upper limit of normal (ULN) or below the lower limit of normal (LLN). Values were classified as elevated (i.e., &gt;1 × ULN), within reference interval, or decreased (i.e., &lt;1 × LLN). Cases were defined as having disease progression if follow‐up imaging demonstrated nodular disease within the liver and there was high clinical suspicion of recurrence or metastasis. Due to difficulties in accurately localising the disease and because histopathological confirmation was rarely performed, clinical suspicion was primarily used to distinguish disease progression.</p></sec><sec id="vetr70732-sec-0100"><title>Statistical analysis</title><p>Descriptive statistics were recorded for patient, tumour and treatment variables. Kolmogorov‒Smirnov and Shapiro‒Wilk tests for normality were used. For any variables with a non‐normal distribution, non‐parametric tests were used. Continuous age and weight variables were categorised for statistical analysis by separating cases above and below the median. Mann‒Whitney <italic toggle="yes">U</italic>‐test, Fisher's exact test or chi‐squared test were used to compare variables. Fisher's exact tests were used to analyse 2 × 2 tables when one or more of the values were less than 5.</p><p>Overall survival time was recorded as the time from date of diagnosis to the date of death from any cause. Dogs were censored from survival analysis if they were lost to follow‐up or still alive at the end of the study. Tumour‐specific survival was not assessed because cause of death was rarely documented in medical records and few necropsies were performed. Progression‐free interval was not able to be analysed due to inconsistent monitoring.</p><p>Variables evaluated as predictors of survival included age, body weight, sex, haematological and biochemical abnormalities, thoracic imaging abnormalities, tumour morphology, location of tumour, surgery and use of chemotherapy (Table <xref rid="vetr70732-tbl-0001" ref-type="table">1</xref>). Comparisons between chemotherapy drugs used were not performed due to low numbers of each type. Kaplan‒Meier survival curves were created, and log‐rank was used to assess prognostic factors for influence on survival time. The results are presented as median survival time (MST) (95% confidence interval [CI]). Cox proportional hazards analysis was used in univariate analysis to obtain hazard ratios (HRs) and results are presented as HR (95% CI). Prognostic variables with a <italic toggle="yes">p</italic>‐value of less than 0.1 in univariate analysis and clinically important variables were evaluated in multivariate analysis using Cox proportional hazards analysis using a stepwise approach.</p><p>A <italic toggle="yes">p</italic>‐value of less than 0.05 was considered significant. All statistics were performed using SPSS (v.29.0.0.0, IBM).</p></sec></sec><sec id="vetr70732-sec-0110"><title>RESULTS</title><sec id="vetr70732-sec-0120"><title>Population</title><p>Data were obtained from 133 dogs across eight veterinary specialty institutions between 2007 and 2017. Adequate medical records and follow‐up data were available from 106 dogs for analysis from eight veterinary specialty hospitals throughout the United States and Spain. Cases were excluded if they failed to survive the perioperative period, which was defined as death within 14 days of surgery (<italic toggle="yes">n</italic> = 5). Dogs were excluded if they lacked histopathological confirmation of HCC (<italic toggle="yes">n</italic> = 10 dogs). Dogs were also excluded if there were inadequate outcome data (<italic toggle="yes">n</italic> = 12).</p><p>The median age at diagnosis was 11 years (range 5.6‒17.5 years) and the median weight was 19.5 kg (range 3.2‒55 kg) (Table <xref rid="vetr70732-tbl-0001" ref-type="table">1</xref>). There were no apparent sex or breed predilections in the population. Clinical signs at diagnosis were present in 56 (53%) dogs, with the most common sign being lethargy. Additional clinical signs included hyporexia to anorexia and weight loss.</p><table-wrap position="float" id="vetr70732-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Patient characteristics, diagnostics, tumour characteristics and treatment in 106 dogs with hepatocellular carcinoma (HCC).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><tbody><tr><td colspan="2" align="left" rowspan="1">
+<bold>Patient characteristics</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Age (years), median (range)</td><td align="left" rowspan="1" colspan="1">11 (5.6‒17.5)</td></tr><tr><td align="left" rowspan="1" colspan="1">Weight (kg), median (range)</td><td align="left" rowspan="1" colspan="1">19.5 (3.2‒55.5)</td></tr><tr><td colspan="2" align="left" rowspan="1">Breed</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Mix</td><td align="left" rowspan="1" colspan="1">20 (19%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Labrador Retriever</td><td align="left" rowspan="1" colspan="1">10 (10%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Golden Retriever</td><td align="left" rowspan="1" colspan="1">5 (5%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">West Highland White Terrier</td><td align="left" rowspan="1" colspan="1">4 (4%)</td></tr><tr><td colspan="2" align="left" rowspan="1">Sex</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Female</td><td align="left" rowspan="1" colspan="1">5 (5%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Neutered female</td><td align="left" rowspan="1" colspan="1">59 (55%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Male</td><td align="left" rowspan="1" colspan="1">3 (3%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Neutered male</td><td align="left" rowspan="1" colspan="1">39 (37%)</td></tr><tr><td colspan="2" align="left" rowspan="1">Clinical signs at diagnosis</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Lethargy</td><td align="left" rowspan="1" colspan="1">21 (25%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Hyporexia/anorexia</td><td align="left" rowspan="1" colspan="1">15 (14%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Weight loss</td><td align="left" rowspan="1" colspan="1">8 (8%)</td></tr><tr><td colspan="2" align="left" rowspan="1">Haematological findings</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Thrombocytosis</td><td align="left" rowspan="1" colspan="1">27 (26%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Anaemia</td><td align="left" rowspan="1" colspan="1">21 (20%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Neutrophilia</td><td align="left" rowspan="1" colspan="1">15 (15%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Lymphopaenia</td><td align="left" rowspan="1" colspan="1">6 (6%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Thrombocytopaenia</td><td align="left" rowspan="1" colspan="1">2 (2%)</td></tr><tr><td colspan="2" align="left" rowspan="1">Liver enzyme fold increase, median (range)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">ALP (<italic toggle="yes">n</italic> = 74 dogs)</td><td align="left" rowspan="1" colspan="1">7.5 (1.1‒112.0 × ULN)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">ALT (<italic toggle="yes">n</italic> = 76 dogs)</td><td align="left" rowspan="1" colspan="1">4.8 (1.1‒80.5 × ULN)</td></tr><tr><td align="left" rowspan="1" colspan="1">Urinalysis</td><td align="left" rowspan="1" colspan="1">33 (31%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Proteinuria</td><td align="left" rowspan="1" colspan="1">12/33 (36%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Glucosuria</td><td align="left" rowspan="1" colspan="1">1/33 (3%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Isosthenuria</td><td align="left" rowspan="1" colspan="1">1/33 (3%)</td></tr><tr><td align="left" rowspan="1" colspan="1">Initial diagnostics</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Thoracic imaging</td><td align="left" rowspan="1" colspan="1">79 (75%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Abdominal ultrasound</td><td align="left" rowspan="1" colspan="1">98 (93%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Abdominal CT</td><td align="left" rowspan="1" colspan="1">45 (43%)</td></tr><tr><td colspan="2" align="left" rowspan="1">Initial thoracic imaging changes</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Lung</td><td align="left" rowspan="1" colspan="1">1 (1%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Sternal lymphadenopathy</td><td align="left" rowspan="1" colspan="1">3 (4%)</td></tr><tr><td colspan="2" align="left" rowspan="1">Comorbidities</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">47 (44%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Other cancer</td><td align="left" rowspan="1" colspan="1">13 (12%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Cushing's disease</td><td align="left" rowspan="1" colspan="1">3 (3%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Others and multiple</td><td align="left" rowspan="1" colspan="1">31 (29%)</td></tr><tr><td colspan="2" align="left" rowspan="1">
+<bold>Tumour characteristics</bold>
+</td></tr><tr><td colspan="2" align="left" rowspan="1">HCC distribution</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Massive</td><td align="left" rowspan="1" colspan="1">85 (80%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Nodular</td><td align="left" rowspan="1" colspan="1">17 (16%)</td></tr><tr><td align="left" rowspan="1" colspan="1">Diffuse</td><td align="left" rowspan="1" colspan="1">4 (4%)</td></tr><tr><td colspan="2" align="left" rowspan="1">Liver location</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Left</td><td align="left" rowspan="1" colspan="1">50 (47%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Right</td><td align="left" rowspan="1" colspan="1">20 (19%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Middle</td><td align="left" rowspan="1" colspan="1">14 (13%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Multiple</td><td align="left" rowspan="1" colspan="1">19 (18%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Unknown</td><td align="left" rowspan="1" colspan="1">3 (3%)</td></tr><tr><td align="left" rowspan="1" colspan="1">Largest tumour diameter (cm), mean (range)</td><td align="left" rowspan="1" colspan="1">9.2 (3.4‒18.7)</td></tr><tr><td colspan="2" align="left" rowspan="1">
+<bold>Treatment</bold>
+</td></tr><tr><td colspan="2" align="left" rowspan="1">Surgery</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Yes</td><td align="left" rowspan="1" colspan="1">104 (98%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">No</td><td align="left" rowspan="1" colspan="1">2 (2%)</td></tr><tr><td colspan="2" align="left" rowspan="1">Adjuvant chemotherapy</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Yes</td><td align="left" rowspan="1" colspan="1">17 (16%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">No</td><td align="left" rowspan="1" colspan="1">89 (84%)</td></tr><tr><td colspan="2" align="left" rowspan="1">Chemotherapy (first protocol)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Chlorambucil</td><td align="left" rowspan="1" colspan="1">8 (47%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Cyclophosphamide</td><td align="left" rowspan="1" colspan="1">3 (17%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Carboplatin/chlorambucil</td><td align="left" rowspan="1" colspan="1">2 (12%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Doxorubicin</td><td align="left" rowspan="1" colspan="1">2 (12%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Palladia</td><td align="left" rowspan="1" colspan="1">1 (6%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Carboplatin</td><td align="left" rowspan="1" colspan="1">1 (6%)</td></tr><tr><td colspan="2" align="left" rowspan="1">
+<bold>Outcome</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Alive</td><td align="left" rowspan="1" colspan="1">4 (4%)</td></tr><tr><td align="left" rowspan="1" colspan="1">Lost to follow‐up</td><td align="left" rowspan="1" colspan="1">14 (13%)</td></tr><tr><td align="left" rowspan="1" colspan="1">Dead</td><td align="left" rowspan="1" colspan="1">88 (93%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Suspected or confirmed HCC</td><td align="left" rowspan="1" colspan="1">19/88 (22%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Other cause</td><td align="left" rowspan="1" colspan="1">27/88 (30%)</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Unknown</td><td align="left" rowspan="1" colspan="1">42/88 (48%)</td></tr></tbody></table><table-wrap-foot><fn id="vetr70732-tbl1-note-0001"><p>Abbreviations: ALP, alkaline phosphatase; ALT, alanine aminotransferase; ULN, upper limit of normal.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vetr70732-sec-0130"><title>Haematological and biochemical characteristics</title><p>Haematological abnormalities were noted in most dogs, with the most common being thrombocytosis in 27 (26%) dogs (Table <xref rid="vetr70732-tbl-0001" ref-type="table">1</xref>). Given the variation in normal reference intervals across hospitals, thrombocytosis was defined as a platelet count over the reference interval (&gt;1 × ULN) of the hospital where treatment occurred. The median fold increase in platelet count for those dogs who had thrombocytosis was 1.3 × ULN (range 1.1‒2.1 × ULN). Thrombocytopaenia was rare and was noted in only two (2%) dogs. Anaemia was noted in 21 (20%) dogs. Neutrophilia was present in 15 (15%) dogs, with a median fold increased neutrophil count of 1.4 × ULN (range 1.1‒2.2 × ULN). Lymphopaenia was noted in six (6%) dogs. Liver enzyme elevations were reported in approximately 94% of cases. The median fold increase in ALP was 7.5 × ULN (range 1.1‒112.0 × ULN). The median fold increase in ALT was 4.8 × ULN (range 1.1‒80.5 × ULN). No other biochemical abnormalities were commonly reported.</p><p>Medical records were thoroughly reviewed to identify concurrent diagnoses. More than half of the dogs (53%) were diagnosed with at least one additional condition besides HCC, and 10 dogs had multiple comorbidities. Hyperadrenocorticism was diagnosed in three dogs (3%), while other cancers were diagnosed in 13 dogs (12%), including soft tissue sarcoma, mast cell tumour and various carcinomas (mammary, perianal and anal sac). No associations were identified between haematological and biochemical abnormalities and the presence of these concurrent conditions.</p></sec><sec id="vetr70732-sec-0140"><title>Tumour characteristics and metastasis</title><p>Staging was performed at the discretion of the attending clinician. Thoracic imaging (CT or thoracic radiographs) at the time of diagnosis was performed in 74.5% of cases. One dog had pulmonary metastasis on thoracic imaging, and three dogs had sternal lymphadenopathy. One dog had thoracic ultrasonography of a suspected enlarged sternal lymph node that was found to be normal in size on ultrasound. Sampling was not performed in any dog with sternal lymphadenopathy. Abdominal ultrasound was performed in 98 dogs (93%), and 45 (43%) dogs had an abdominal CT scan.</p><p>HCC was defined as massive in most cases (80%) (Table <xref rid="vetr70732-tbl-0001" ref-type="table">1</xref>). Nodular distribution was the second most common morphological subtype, seen in 17 (16%) dogs. The left liver lobes were most often affected (47%). Multiple liver lobes were affected in 19 (18%) dogs. Tumour measurements were available for 88 (83%) dogs, and the largest tumour diameter was recorded for each case. The mean largest tumour diameter was 9.2 cm (range 3.4‒18.7 cm) (Table <xref rid="vetr70732-tbl-0001" ref-type="table">1</xref>). Histopathology reports were available from all cases; however, the level of detail regarding tumour characteristics varied among reports. The median reported mitotic count was 1 (range 0‒5). Surgical excision was considered complete in over 50% of cases. No evidence of lymphovascular invasion was reported. Parameters such as degree of differentiation, histological margin measurements and presence of necrosis could not be uniformly assessed across cases.</p></sec><sec id="vetr70732-sec-0150"><title>Treatment</title><p>Surgical excision of the liver mass was performed in 104 (98%) dogs (Table <xref rid="vetr70732-tbl-0001" ref-type="table">1</xref>), and a histological diagnosis of HCC was confirmed. Surgical complications were noted in 27 (26%) dogs. Haemorrhage was the most common complication in nine (8%) dogs, necessitating a transfusion in six. Other surgical complications included cardiac arrhythmias, hypotension and pancreatitis. In two dogs that did not undergo surgical excision, biopsy confirming HCC was performed as part of the initial workup. Adjuvant chemotherapy was used in 14 (13%) dogs. Carboplatin, doxorubicin, chlorambucil, cyclophosphamide and toceranib phosphate were used in various combinations. Metronomic cyclophosphamide with or without piroxicam was used in four dogs. Metronomic chlorambucil with or without piroxicam was used in nine dogs. The two dogs that did not undergo surgery were not treated with chemotherapy.</p><p>Chemotherapy was used in seven dogs after surgery; however, response to treatment was not consistently reported. Therefore, response to chemotherapy in the macroscopic and microscopic disease settings was not evaluated. Chemotherapy was used in the relapse setting for macroscopic disease in three dogs. Comparisons between the specific types of chemotherapy used and survival were not performed due to low numbers of each treatment protocol. No dogs had radiation therapy for treatment of their HCC.</p></sec><sec id="vetr70732-sec-0160"><title>Survival analysis</title><p>Post‐treatment evaluations were performed at the discretion of the attending clinician, and disease progression was noted in 29 dogs, with a median time to progression of 398 days (95% CI: 339‒610). Progression was attributed to multifocal liver nodules in 10 of 29 (34%) dogs. Cytological or histological confirmation of recurrence or metastasis was available for only eight dogs. At the time of analysis, 88 dogs had died or were euthanased, 14 were lost to follow‐up and four were still alive (Table <xref rid="vetr70732-tbl-0001" ref-type="table">1</xref>). MST was 937 days for all the dogs (95% CI: 77‒1102) (Figure <xref rid="vetr70732-fig-0001" ref-type="fig">1</xref>). Cause of death was reported in 46 dogs, with only two dogs undergoing necropsy. HCC was suspected or confirmed to be the cause of death in 19 (22%) dogs. Their MST did not differ from that of those dying of other causes (836 vs. 916 days; <italic toggle="yes">p</italic> = 0.74). Disease‐specific survival was not analysed due to cause of death not being clearly HCC related in the majority of dogs.</p><fig position="float" fig-type="FIGURE" id="vetr70732-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Survival curve of 106 dogs with hepatocellular carcinoma.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VETR-199--g002.webp"/></fig><p>Patient and tumour factors were evaluated to determine their influence on overall survival (Table <xref rid="vetr70732-tbl-0002" ref-type="table">2</xref>). Dogs older than 11.1 years had a 2.3 times increased risk of death on univariate analysis (<italic toggle="yes">p</italic> &lt; 0.001) and a 2.1 times increased risk of death on multivariable analysis (<italic toggle="yes">p</italic> = 0.002) (Table <xref rid="vetr70732-tbl-0003" ref-type="table">3</xref>). Dogs with thrombocytosis had a shorter survival compared to dogs with normal or low platelet counts (629 vs. 1000 days; <italic toggle="yes">p</italic> &lt; 0.001; Figure <xref rid="vetr70732-fig-0002" ref-type="fig">2a</xref>). The presence of a thrombocytosis was associated with a 2.5 times greater risk of death compared to dogs with a normal platelet count on univariate analysis (<italic toggle="yes">p</italic> &lt; 0.001; Table <xref rid="vetr70732-tbl-0002" ref-type="table">2</xref>) and a 2.8 times increased risk of death on multivariable analysis (<italic toggle="yes">p</italic> &lt; 0.001; Table <xref rid="vetr70732-tbl-0003" ref-type="table">3</xref>). The presence of a neutrophilia was also associated with a 1.9 times increased risk of death on univariate analysis (<italic toggle="yes">p</italic> = 0.03; Table <xref rid="vetr70732-tbl-0002" ref-type="table">2</xref> and Figure <xref rid="vetr70732-fig-0002" ref-type="fig">2b</xref>) and a 1.9 times increased risk of death on multivariable analysis (<italic toggle="yes">p</italic> = 0.03; Table <xref rid="vetr70732-tbl-0003" ref-type="table">3</xref>) compared to dogs with normal or low neutrophil counts. Elevations in ALT or ALP were not associated with survival (<italic toggle="yes">p</italic> = 0.47 and 0.51, respectively).</p><table-wrap position="float" id="vetr70732-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Prognostic factors associated with survival in dogs with hepatocellular carcinoma.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1"/><th align="left" rowspan="1" colspan="1">Number of dogs</th><th align="left" rowspan="1" colspan="1">Median survival time (95% CI) (days)</th><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐value</th><th align="left" rowspan="1" colspan="1">Hazard ratio (95% CI)</th><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Age</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">&lt;0.001</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">≤11.1 years</td><td align="left" rowspan="1" colspan="1">56</td><td align="left" rowspan="1" colspan="1">1138 (996‒1280)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">1.0</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">&gt;11.1 years</td><td align="left" rowspan="1" colspan="1">50</td><td align="left" rowspan="1" colspan="1">906 (551‒776)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">2.3 (1.5‒3.5)</td><td align="left" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">Weight</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">0.94</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">≤19.5 kg</td><td align="left" rowspan="1" colspan="1">54</td><td align="left" rowspan="1" colspan="1">880 (646‒1114)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">1.0</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">&gt;19.5 kg</td><td align="left" rowspan="1" colspan="1">52</td><td align="left" rowspan="1" colspan="1">945 (550‒1339)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">0.98 (0.64‒1.5)</td><td align="left" rowspan="1" colspan="1">0.94</td></tr><tr><td align="left" rowspan="1" colspan="1">Sex</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">0.83</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Female</td><td align="left" rowspan="1" colspan="1">64</td><td align="left" rowspan="1" colspan="1">937 (759‒1114)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">1.0</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Male</td><td align="left" rowspan="1" colspan="1">42</td><td align="left" rowspan="1" colspan="1">986 (682‒1290)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">1.0 (0.68‒1.6)</td><td align="left" rowspan="1" colspan="1">0.83</td></tr><tr><td align="left" rowspan="1" colspan="1">Anaemia</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">0.06</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">No</td><td align="left" rowspan="1" colspan="1">84</td><td align="left" rowspan="1" colspan="1">958 (759‒1157)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">1.0</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Yes</td><td align="left" rowspan="1" colspan="1">21</td><td align="left" rowspan="1" colspan="1">811 (612‒1010)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">1.6 (0.9‒2.7)</td><td align="left" rowspan="1" colspan="1">0.06</td></tr><tr><td align="left" rowspan="1" colspan="1">Neutrophilia</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">0.02</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">No</td><td align="left" rowspan="1" colspan="1">90</td><td align="left" rowspan="1" colspan="1">976 (767‒1184)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">1.0</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Yes</td><td align="left" rowspan="1" colspan="1">16</td><td align="left" rowspan="1" colspan="1">583 (216‒949)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">1.9 (1.1‒3.3)</td><td align="left" rowspan="1" colspan="1">0.03</td></tr><tr><td align="left" rowspan="1" colspan="1">Thrombocytosis</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">&lt;0.001</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">No</td><td align="left" rowspan="1" colspan="1">78</td><td align="left" rowspan="1" colspan="1">1000 (802‒1197)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">1.0</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Yes</td><td align="left" rowspan="1" colspan="1">27</td><td align="left" rowspan="1" colspan="1">629 (431‒827)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">2.5 (1.5‒4.1)</td><td align="left" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">Thoracic imaging</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">0.01</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">No</td><td align="left" rowspan="1" colspan="1">75</td><td align="left" rowspan="1" colspan="1">835 (559‒1110)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">1.0</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Pulmonary</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">243</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">11.0 (1.4‒90)</td><td align="left" rowspan="1" colspan="1">0.03</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Lymphadenopathy</td><td align="left" rowspan="1" colspan="1">3</td><td align="left" rowspan="1" colspan="1">593 (170‒1015)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">2.1 (0.5‒8.8)</td><td align="left" rowspan="1" colspan="1">0.32</td></tr><tr><td align="left" rowspan="1" colspan="1">Morphology</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">0.003</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Massive</td><td align="left" rowspan="1" colspan="1">85</td><td align="left" rowspan="1" colspan="1">1000 (848‒1152)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">1.0</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Nodular</td><td align="left" rowspan="1" colspan="1">17</td><td align="left" rowspan="1" colspan="1">710 (355‒1065)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">2.4 (1.4‒4.3)</td><td align="left" rowspan="1" colspan="1">0.002</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Diffuse</td><td align="left" rowspan="1" colspan="1">4</td><td align="left" rowspan="1" colspan="1">583 (0‒1294)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">2.8 (0.9‒9.0)</td><td align="left" rowspan="1" colspan="1">0.09</td></tr><tr><td align="left" rowspan="1" colspan="1">Liver location</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">0.002</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Left</td><td align="left" rowspan="1" colspan="1">50</td><td align="left" rowspan="1" colspan="1">1076 (837‒1314)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">1.0</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Middle</td><td align="left" rowspan="1" colspan="1">14</td><td align="left" rowspan="1" colspan="1">986 (701‒1270)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">1.2 (0.6‒2.3)</td><td align="left" rowspan="1" colspan="1">0.67</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Right</td><td align="left" rowspan="1" colspan="1">20</td><td align="left" rowspan="1" colspan="1">958 (583‒1332)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">0.9 (0.5‒1.7)</td><td align="left" rowspan="1" colspan="1">0.86</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Multiple</td><td align="left" rowspan="1" colspan="1">19</td><td align="left" rowspan="1" colspan="1">583 (376‒790)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">2.9 (1.6‒5.3)</td><td align="left" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">Surgery</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">0.05</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">No</td><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">265 (not reached)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">3.8 (0.9‒15.9)</td><td align="left" rowspan="1" colspan="1">0.07</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Yes</td><td align="left" rowspan="1" colspan="1">104</td><td align="left" rowspan="1" colspan="1">945 (770‒1120)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">1.0</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">Chemotherapy</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">0.71</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">No</td><td align="left" rowspan="1" colspan="1">92</td><td align="left" rowspan="1" colspan="1">937 (731‒1142)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">1.0</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Yes</td><td align="left" rowspan="1" colspan="1">14</td><td align="left" rowspan="1" colspan="1">849 (415‒1002)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">1.12 (0.62‒2.0)</td><td align="left" rowspan="1" colspan="1">0.71</td></tr></tbody></table><table-wrap-foot><fn id="vetr70732-tbl2-note-0001"><p>Abbreviation: CI, confidence interval.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><table-wrap position="float" id="vetr70732-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Results of multivariable analysis to identify factors associated with survival in dogs with hepatocellular carcinoma.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1"/><th align="left" rowspan="1" colspan="1">Hazard ratio (95% CI)</th><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Age &gt;11.1 years</td><td align="left" rowspan="1" colspan="1">2.1 (1.3‒3.3)</td><td align="left" rowspan="1" colspan="1">0.002</td></tr><tr><td align="left" rowspan="1" colspan="1">Nodular/diffuse distribution</td><td align="left" rowspan="1" colspan="1">1.9 (1.1‒3.4)</td><td align="left" rowspan="1" colspan="1">0.02</td></tr><tr><td align="left" rowspan="1" colspan="1">Thrombocytosis</td><td align="left" rowspan="1" colspan="1">2.8 (1.7‒4.7)</td><td align="left" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">Neutrophilia</td><td align="left" rowspan="1" colspan="1">1.9 (1.1‒3.4)</td><td align="left" rowspan="1" colspan="1">0.03</td></tr></tbody></table><table-wrap-foot><fn id="vetr70732-tbl3-note-0001"><p>Abbreviation: CI, confidence interval.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><fig position="float" fig-type="FIGURE" id="vetr70732-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Haematopoetic abnormalities were associated with a shorter survival in dogs with hepatocellular carcinoma: (A) thrombocytosis and (B) neutrophilia.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VETR-199--g001.webp"/></fig><p>Dogs with massive HCC had a longer MST than those with nodular or diffuse forms (1000, 710 and 583 days, respectively; <italic toggle="yes">p</italic> = 0.003) (Figure <xref rid="vetr70732-fig-0003" ref-type="fig">3</xref>). Dogs with nodular or diffuse HCC had a significantly higher risk of death compared to those with the massive form on multivariate analysis (Table <xref rid="vetr70732-tbl-0003" ref-type="table">3</xref>). Left, medial or right liver locations did not affect survival; however, dogs with multiple lobes affected had a 2.9 times higher risk of death (<italic toggle="yes">p</italic> &lt; 0.001). Weight, sex, anaemia and elevated liver enzymes were not significant associated with survival.</p><fig position="float" fig-type="FIGURE" id="vetr70732-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Morphologic distribution of hepatocellular carcinoma influences survival in dogs.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VETR-199--g003.webp"/></fig><p>Surgical removal was associated with a longer survival (945 vs. 265 days; <italic toggle="yes">p</italic> = 0.05) (Table <xref rid="vetr70732-tbl-0002" ref-type="table">2</xref>). However, the use of chemotherapy was not associated with improved survival (849 vs. 937 days; <italic toggle="yes">p</italic> = 0.71) (Table <xref rid="vetr70732-tbl-0002" ref-type="table">2</xref>).</p></sec></sec><sec id="vetr70732-sec-0170"><title>DISCUSSION</title><p>Our results confirmed that HCC is more commonly diagnosed in older dogs<xref rid="vetr70732-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="vetr70732-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> and revealed no sex or breed predispositions. Similar to previous studies, the most common clinical signs at the time of diagnosis included hyporexia to anorexia, lethargy and weight loss.<xref rid="vetr70732-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="vetr70732-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70732-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="vetr70732-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="vetr70732-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> Clinicopathological abnormalities were found in most dogs presenting with HCC. Elevation of liver enzymes was found in 94% of dogs, supporting the results of previous studies. These elevations are likely secondary to hepatocellular damage or bile stasis.<xref rid="vetr70732-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70732-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="vetr70732-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="vetr70732-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> Liver enzyme elevations, specifically ALT and ALP, were not prognostic in this study. This differs from a study by Liptak et al., which showed that elevated ALT was associated with a worse outcome, and that the degree of elevation was proportional to the extent of hepatocellular injury and may be associated with a more aggressive biological behaviour.<xref rid="vetr70732-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> However, in a recent study by Moyer et al., ALT was not identified as a negative prognostic indicator, similar to our study.<xref rid="vetr70732-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>
+</p><p>Thrombocytosis was associated with decreased survival in univariate and multivariable analysis in the present study. In previous studies of dogs with HCC, thrombocytosis was present in approximately 30%‒50% of dogs with massive HCC.<xref rid="vetr70732-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="vetr70732-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> Paraneoplastic thrombocytosis occurs in many human solid tumours, including ovarian, breast and HCC.<xref rid="vetr70732-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> In human HCC, thrombocytosis is a negative prognostic indicator, although it is a rare paraneoplastic syndrome occurring in approximately 2.7% of people with HCC.<xref rid="vetr70732-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="vetr70732-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="vetr70732-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> The proposed mechanism of paraneoplastic thrombocytosis is overexpression of thrombopoietin (TPO), which is stimulated by the production of inflammatory mediators, specifically interleukin‐6 (IL‐6), which promotes megakaryocytic production of platelets.<xref rid="vetr70732-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>, <xref rid="vetr70732-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> In one study of 63 dogs with carcinoma and 53 healthy controls, TPO was found to be significantly higher in dogs with carcinoma when compared to controls regardless of platelet count, although the one dog with HCC in the study had a normal platelet count. IL‐6 concentrations did not differ between controls and dogs with carcinoma.<xref rid="vetr70732-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> Other potential causes of thrombocytosis include endocrine disease (e.g., hyperadrenocorticism), anaemia due to chronic blood loss, splenic contraction or previous splenectomy, and inflammation from another disease or cytokine release.<xref rid="vetr70732-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>
+</p><p>The role of platelets in driving cancer progression is thought to be multifactorial. Paraneoplastic thrombocytosis may aid in metastasis, tumour angiogenesis and tumour evasion of the immune system.<xref rid="vetr70732-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> Platelets promote tumour metastasis through various mechanisms, including facilitating tumour cell extravasation by disrupting endothelial integrity, enhancing the invasiveness of the tumour cell by degrading the extracellular matrix, and by recruiting leukocytes to form premetastatic niches. Additionally, platelets play a role in angiogenesis by secreting both pro‐angiogenic factors such as vascular endothelial growth factor, basic fibroblast growth factor and platelet derived growth factor, as well as anti‐angiogenic factors such as endostatin. Platelets also shield circulating tumour cells (CTCs) from immune surveillance through mechanisms such as down‐regulating natural killer (NK) cell‐activating receptors and coating extravasated CTCs. They may also promote CTC survival by preventing anoikis, further aiding in tumour metastasis.<xref rid="vetr70732-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>
+</p><p>The presence of a neutrophilia was also associated with an increased risk of death on univariate and multivariable analyses in the present study. In a previous study by Patnaik et al., neutrophilic leukocytosis was reported in 66% of dogs with HCC.<xref rid="vetr70732-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> Neutrophilia has been associated with poor outcomes in canine cancers including lymphoma and mammary carcinoma.<xref rid="vetr70732-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>, <xref rid="vetr70732-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> Possible mechanisms for worse outcomes in dogs with neutrophilic leukocytosis in HCC include inflammation and necrosis that occur secondary to massive liver tumours, as well as increased inflammation secondary to higher tumour burden. In people, neutrophilic leukocytosis secondary to HCC is a rare entity, with few case reports described.<xref rid="vetr70732-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>, <xref rid="vetr70732-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>, <xref rid="vetr70732-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>
+</p><p>Dogs with nodular and diffuse HCC had significantly worse outcomes compared to those with the massive form on both univariate and multivariate analysis in this study. In previous reports, dogs with nodular and diffuse HCC carry a worse prognosis, likely due to limited treatment options; however, little information is available in the literature.<xref rid="vetr70732-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70732-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="vetr70732-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref> However, these findings differ from those reported in a study by Moyer et al., which showed no difference in survival between different morphological subtypes.<xref rid="vetr70732-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> In the present study, 27% of dogs experienced progression, at a median of 398 days (95% CI: 339‒610) after surgery. In a recent multicenter case‒control study, Lapsley et al. reported a similar median time to recurrence or disease progression (367 days).<xref rid="vetr70732-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> Notably, their study also found that dogs undergoing routine postoperative surveillance had recurrence detected more than 130 days earlier compared to those without regular follow‐up.<xref rid="vetr70732-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> This highlights the importance of postoperative disease monitoring in dogs surgically treated for HCC. Further studies evaluating the course of progression of disease after initial disease progression are needed.</p><p>HCC involving the right side of the liver has also been associated with worse outcomes secondary to increased perioperative death, with Liptak et al. reporting increased intraoperative death secondary to caudal vena cava trauma during surgical dissection for right‐sided tumours.<xref rid="vetr70732-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="vetr70732-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> The influence of tumour location within the liver on survival was not observed in the present study; however, it is important to note that dogs who died in the perioperative period (&gt;14 days after surgery) were excluded from analysis. Other possible reasons for this variability among studies may be due to improved case selection with the use of advanced imaging and improved surgical techniques.</p><p>The use of chemotherapy did not improve survival in the present study. This lack of improved outcome may be attributable to clinician selection bias, wherein dogs receiving chemotherapy were perceived to have a more aggressive disease. Alternatively, the absence of benefit could reflect the inherent chemotherapy resistance of HCC, the choice of chemotherapy protocol—particularly as many dogs received metronomic chemotherapy—or a type II (beta) error resulting from the small number of patients treated with chemotherapy.<xref rid="vetr70732-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="vetr70732-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> Improved outcomes for dogs with unresectable nodular and diffuse forms of HCC were previously found in dogs receiving a targeted agent (sorafenib) compared to dogs receiving metronomic chemotherapy.<xref rid="vetr70732-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref> Additionally, a partial response to toceranib was noted in three dogs and stable disease in one dog in a case series of six dogs with inoperable HCCs.<xref rid="vetr70732-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> The use of targeted chemotherapy agents warrants further research in this disease.</p><p>This study had several limitations inherent to its multicenter retrospective design. Diagnostic procedures, treatments and follow‐up protocols lacked standardisation. Additionally, the multicenter nature of the study introduced heterogeneity in follow‐up and treatment approaches across veterinary hospitals. Because restaging was inconsistently performed prior to euthanasia/death, the number of dogs that died or were euthanased due to progression of HCC was likely underestimated. While primary tumours were confirmed with histopathology, metastatic disease was infrequently observed and, when present, was typically not confirmed through cytology or histopathology. The absence of histopathologic slide review by a single pathologist represents a limitation of this retrospective study, as diagnoses were based on original pathology reports generated during routine clinical care. Additionally, necropsy was not performed in the majority of patients, further underestimating the presence of metastases and death due to HCC, as well as the presence of concurrent disease that could also explain the haematological changes noted in these patients. Because many dogs were determined to die from a cause other than their liver tumours, disease‐specific survival times were not able to be assessed. It is possible that more significant factors would have been detected if more follow‐up data and determination of cause of death were available. Additionally, we could not compare the effect of different chemotherapy protocols on survival due to low case numbers and inconsistent protocols.</p></sec><sec id="vetr70732-sec-0180"><title>CONCLUSION</title><p>Consistent with previously reported literature, this study illustrated that dogs with massive HCC have a more favourable prognosis compared to those with nodular or diffuse forms. Surgery remains the mainstay of treatment for dogs with massive HCC. Interestingly, the presence of neutrophilia or thrombocytosis may be associated with poorer outcomes, suggesting a potential prognostic role for these haematologic parameters. This observation warrants further investigation in prospective studies to explore possible underlying mechanisms. Future research should also focus on evaluating the efficacy of targeted chemotherapy and other non‐surgical treatments in unresectable canine HCC.</p></sec><sec id="vetr70732-sec-0190"><title>AUTHOR CONTRIBUTIONS</title><p>The project idea was originated by Emily A. Janik and MacKenzie A. Pellin. The records for all included dogs were retrospectively examined by all the authors. Patient data necessary for the preparation of the manuscript were collected by MacKenzie A. Pellin and Emily A. Janik, along with the help of collaborators from the other institutions mentioned in the acknowledgements. Dawn M. Clarke performed the statistical analysis. Emily A. Janik and Dawn M. Clarke wrote the first draft of the manuscript. MacKenzie A. Pellin participated in the revision and final edits of the manuscript. All the authors read, commented on and approved the final version of the manuscript.</p></sec><sec sec-type="COI-statement" id="vetr70732-sec-0210"><title>CONFLICT OF INTEREST STATEMENT</title><p>The authors declare they have no conflicts of interest.</p></sec><sec id="vetr70732-sec-0240"><title>ETHICS STATEMENT</title><p>Formal ethical approval was not required as this was a retrospective study using data collected during routine clinical practice. Informed consent for participation in the study was not specifically obtained due to its retrospective design. However, veterinarians at the participating practices provided consent for the use of their clinical records for research purposes. All the clients consented to medical treatment of their dogs following consultation with the attending clinician. No owner or patient names were included in the manuscript or data analysis.</p></sec></body><back><ack id="vetr70732-sec-0200"><title>ACKNOWLEDGEMENTS</title><p>The authors wish to thank Juan Borrego (Department of Medical Oncology, Hospital Aúna Especialidades Veterinarias, Valencia, Spain), Kaitlin Curran (Carlson College of Veterinary Medicine, Oregon State University, Corvallis, OR), Shawna Klahn (Department of Small Animal Clinical Sciences, Virginia‐Maryland College of Veterinary Medicine, Blacksburg, VA), Catherine Goorsky, Zach Wright (VCA Animal Diagnostic Clinic, Dallas, TX), Kate Vickery (Department of Clinical Sciences, Colorado State University, Ft. Collins, CO), Rachel Rasmussen (BluePearl Pet Hospital Rockville, MD) and Candace Pagano (Summit Veterinary Referral Center, Tacoma, WA) for their contribution of case material for this study.</p></ack><sec sec-type="data-availability" id="vetr70732-sec-0230"><title>DATA AVAILABILITY STATEMENT</title><p>The original contributions presented in the study are included in the article, and further inquiries regarding the raw data can be directed to the corresponding author.</p></sec><ref-list id="vetr70732-bibl-0001"><title>REFERENCES</title><ref id="vetr70732-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vetr70732-cite-0001">
+<string-name name-style="western">
+<surname>Patnaik</surname>
+<given-names>AK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hurvitz</surname>
+<given-names>AI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lieberman</surname>
+<given-names>PH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>GF</given-names>
+</string-name>. <article-title>Canine hepatocellular carcinoma</article-title>. <source>Vet Pathol</source>. <year>1981</year>;<volume>18</volume>:<fpage>427</fpage>‒<lpage>438</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/030098588101800402</pub-id><pub-id pub-id-type="pmid">6266116</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vetr70732-cite-0002">
+<string-name name-style="western">
+<surname>Patnaik</surname>
+<given-names>AK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hurvitz</surname>
+<given-names>AI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lieberman</surname>
+<given-names>PH</given-names>
+</string-name>. <article-title>Canine hepatic neoplasms: a clinicopathologic study</article-title>. <source>Vet Pathol</source>. <year>1980</year>;<volume>17</volume>:<fpage>553</fpage>‒<lpage>564</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/030098588001700504</pub-id><pub-id pub-id-type="pmid">7404966</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0003"><label>3</label><mixed-citation publication-type="book" id="vetr70732-cite-0003">
+<string-name name-style="western">
+<surname>Vail</surname>
+<given-names>DM</given-names>
+</string-name>. <source>Withrow and MacEwen's small animal clinical oncology</source>. <edition>6th ed</edition>. <publisher-loc>Edinburgh, New York</publisher-loc>: <publisher-name>Elsevier</publisher-name>; <year>2020</year>.</mixed-citation></ref><ref id="vetr70732-bib-0004"><label>4</label><mixed-citation publication-type="book" id="vetr70732-cite-0004">
+<string-name name-style="western">
+<surname>Cullen</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Popp</surname>
+<given-names>JA</given-names>
+</string-name>. <part-title>Tumours of the liver and gall bladder</part-title>. In: <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>DJ</given-names>
+<surname>Meuten</surname>
+</string-name>
+</person-group> editor. <source>Tumours in Domestic Animals</source>. <publisher-loc>Ames, IA</publisher-loc>: <publisher-name>Iowa State Press</publisher-name>; <year>2002</year>. p. <fpage>483</fpage>–<lpage>508</lpage>.</mixed-citation></ref><ref id="vetr70732-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vetr70732-cite-0005">
+<string-name name-style="western">
+<surname>Košovský</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marretta</surname>
+<given-names>SM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Matthiesen</surname>
+<given-names>DT</given-names>
+</string-name>, Patnaik AK. <article-title>Results of partial hepatectomy in 18 dogs with hepatocellular carcinoma</article-title>. <source>J Am Anim Hosp Assoc</source>. <year>1989</year>;<volume>25</volume>:<fpage>203</fpage>‒<lpage>206</lpage>.</mixed-citation></ref><ref id="vetr70732-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vetr70732-cite-0006">
+<string-name name-style="western">
+<surname>Liptak</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dernell</surname>
+<given-names>WS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Monnet</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Powers</surname>
+<given-names>BE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bachand</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kenney</surname>
+<given-names>JG</given-names>
+</string-name>, et al. <article-title>Massive hepatocellular carcinoma in dogs: 48 cases (1992‒2002)</article-title>. <source>J Am Vet Med Assoc</source>. <year>2004</year>;<volume>225</volume>:<fpage>1225</fpage>‒<lpage>1230</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.2004.225.1225</pub-id><pub-id pub-id-type="pmid">15521445</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vetr70732-cite-0007">
+<string-name name-style="western">
+<surname>Selmic</surname>
+<given-names>LE</given-names>
+</string-name>. <article-title>Hepatobiliary neoplasia</article-title>. <source>Vet Clin North Am Small Anim Pract</source>. <year>2017</year>;<volume>47</volume>:<fpage>725</fpage>‒<lpage>735</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2016.11.016</pub-id><pub-id pub-id-type="pmid">28063743</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vetr70732-cite-0008">
+<string-name name-style="western">
+<surname>Lapsley</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wavreille</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barry</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dornbusch</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leeper</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>Risk factors and outcome in dogs with recurrent massive hepatocellular carcinoma: a Veterinary Society of Surgical Oncology case‒control study</article-title>. <source>Vet Comp Oncol</source>. <year>2022</year>;<volume>20</volume>:<fpage>697</fpage>‒<lpage>709</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vco.12824</pub-id><pub-id pub-id-type="pmcid">PMC9546275</pub-id><pub-id pub-id-type="pmid">35488436</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vetr70732-cite-0009">
+<string-name name-style="western">
+<surname>Cortright</surname>
+<given-names>CC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Center</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Randolph</surname>
+<given-names>JF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McDonough</surname>
+<given-names>SP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fecteau</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Warner</surname>
+<given-names>KL</given-names>
+</string-name>, et al. <article-title>Clinical features of progressive vacuolar hepatopathy in Scottish Terriers with and without hepatocellular carcinoma: 114 cases (1980‒2013)</article-title>. <source>J Am Vet Med Assoc</source>. <year>2014</year>;<volume>245</volume>:<fpage>797</fpage>‒<lpage>808</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.245.7.797</pub-id><pub-id pub-id-type="pmid">25229531</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vetr70732-cite-0010">
+<string-name name-style="western">
+<surname>Leela‐Arporn</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ohta</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nagata</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sasaoka</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tamura</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dermlim</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Epidemiology of massive hepatocellular carcinoma in dogs: a 4‐year retrospective study</article-title>. <source>Vet J</source>. <year>2019</year>;<volume>248</volume>:<fpage>74</fpage>‒<lpage>78</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2019.04.011</pub-id><pub-id pub-id-type="pmid">31113567</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vetr70732-cite-0011">
+<string-name name-style="western">
+<surname>Hirose</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Uchida</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kanemoto</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ohno</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chambers</surname>
+<given-names>JK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nakayama</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>A retrospective histopathological survey on canine and feline liver diseases at the University of Tokyo between 2006 and 2012</article-title>. <source>J Vet Med Sci</source>. <year>2014</year>;<volume>76</volume>:<fpage>1015</fpage>‒<lpage>1020</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1292/jvms.14-0083</pub-id><pub-id pub-id-type="pmcid">PMC4143642</pub-id><pub-id pub-id-type="pmid">24717415</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vetr70732-cite-0012">
+<string-name name-style="western">
+<surname>Strombeck</surname>
+<given-names>DR</given-names>
+</string-name>. <article-title>Clinicopathologic features of primary and metastatic neoplastic disease of the liver in dogs</article-title>. <source>J Am Vet Med Assoc</source>. <year>1978</year>;<volume>173</volume>:<fpage>267</fpage>‒<lpage>269</lpage>.<pub-id pub-id-type="pmid">211107</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vetr70732-cite-0013">
+<string-name name-style="western">
+<surname>Moyer</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lopez</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Balkman</surname>
+<given-names>CE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sumner</surname>
+<given-names>JP</given-names>
+</string-name>. <article-title>Factors associated with survival in dogs with a histopathological diagnosis of hepatocellular carcinoma: 94 cases (2007‒2018)</article-title>. <source>Open Vet J</source>. <year>2021</year>;<volume>11</volume>:<fpage>144</fpage>‒<lpage>153</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.4314/ovj.v11i1.21</pub-id><pub-id pub-id-type="pmcid">PMC8057222</pub-id><pub-id pub-id-type="pmid">33898296</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vetr70732-cite-0014">
+<string-name name-style="western">
+<surname>Magne</surname>
+<given-names>ML</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Withrow</surname>
+<given-names>SJ</given-names>
+</string-name>. <article-title>Hepatic neoplasia</article-title>. <source>Vet Clin North Am Small Anim Pract</source>. <year>1985</year>;<volume>15</volume>:<fpage>243</fpage>‒<lpage>256</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0195-5616(85)50014-5</pub-id><pub-id pub-id-type="pmid">2984827</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vetr70732-cite-0015">
+<string-name name-style="western">
+<surname>Kinsey</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gilson</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hauptman</surname>
+<given-names>J</given-names>
+</string-name>, Mehler SJ, May LR. <article-title>Factors associated with long‐term survival in dogs undergoing liver lobectomy as treatment for liver tumours</article-title>. <source>Can Vet J</source>. <year>2015</year>;<volume>56</volume>:<fpage>598</fpage>‒<lpage>604</lpage>.<pub-id pub-id-type="pmcid">PMC4431158</pub-id><pub-id pub-id-type="pmid">26028682</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vetr70732-cite-0016">
+<string-name name-style="western">
+<surname>Suarez‐Rodriguez</surname>
+<given-names>JI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>C‐C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dehghanpir</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnston</surname>
+<given-names>AN</given-names>
+</string-name>. <article-title>Lymphopenia predicts reduced survival in canine hepatocellular carcinoma</article-title>. <source>J Vet Sci</source>. <year>2023</year>;<volume>24</volume>:<elocation-id>e36</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.4142/jvs.22266</pub-id><pub-id pub-id-type="pmcid">PMC10244132</pub-id><pub-id pub-id-type="pmid">37271504</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vetr70732-cite-0017">
+<string-name name-style="western">
+<surname>Matsuyama</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Takagi</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hosoya</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kagawa</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nakamura</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Deguchi</surname>
+<given-names>T</given-names>
+</string-name>, et al. <article-title>Impact of surgical margins on survival of 37 dogs with massive hepatocellular carcinoma</article-title>. <source>N Z Vet J</source>. <year>2017</year>;<volume>65</volume>:<fpage>227</fpage>‒<lpage>231</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/00480169.2017.1319304</pub-id><pub-id pub-id-type="pmid">28441916</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="vetr70732-cite-0018">
+<string-name name-style="western">
+<surname>Guo</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guo</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shi</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Mechanisms of resistance to chemotherapy and radiotherapy in hepatocellular carcinoma</article-title>. <source>Translational Cancer Res</source>. <year>2018</year>;<volume>7</volume>:<fpage>765</fpage>‒<lpage>781</lpage>.</mixed-citation></ref><ref id="vetr70732-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vetr70732-cite-0019">
+<string-name name-style="western">
+<surname>Elpiner</surname>
+<given-names>AK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brodsky</surname>
+<given-names>EM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hazzah</surname>
+<given-names>TN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Post</surname>
+<given-names>GS</given-names>
+</string-name>. <article-title>Single‐agent gemcitabine chemotherapy in dogs with hepatocellular carcinomas</article-title>. <source>Vet Comp Oncol</source>. <year>2011</year>;<volume>9</volume>:<fpage>260</fpage>‒<lpage>268</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1476-5829.2011.00262.x</pub-id><pub-id pub-id-type="pmid">22077406</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vetr70732-cite-0020">
+<string-name name-style="western">
+<surname>Mori</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ito</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kawabe</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Iwasaki</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sakai</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Murakami</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Three‐dimensional conformal radiation therapy for inoperable massive hepatocellular carcinoma in six dogs</article-title>. <source>J Small Anim Pract</source>. <year>2015</year>;<volume>56</volume>:<fpage>441</fpage>‒<lpage>445</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jsap.12352</pub-id><pub-id pub-id-type="pmid">25816781</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vetr70732-cite-0021">
+<string-name name-style="western">
+<surname>Chan</surname>
+<given-names>QYP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morrow</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lurie</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Canine primary liver tumours treated with stereotactic body radiation therapy: a case series</article-title>. <source>Vet Radiol Ultrasound</source>. <year>2024</year>;<volume>65</volume>:<fpage>121</fpage>‒<lpage>129</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vru.13336</pub-id><pub-id pub-id-type="pmid">38279767</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vetr70732-cite-0022">
+<string-name name-style="western">
+<surname>Locatelli</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Treggiari</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Innocenti</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Romanelli</surname>
+<given-names>G</given-names>
+</string-name>. <article-title>Percutaneous ultrasound‐guided microwave ablation for treatment of hepatocellular carcinomas in dogs: four cases (2019‒2020)</article-title>. <source>J Small Anim Pract</source>. <year>2022</year>;<volume>63</volume>:<fpage>897</fpage>‒<lpage>903</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jsap.13546</pub-id><pub-id pub-id-type="pmid">36000486</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="vetr70732-cite-0023">
+<string-name name-style="western">
+<surname>Kawamura</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Itou</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kida</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sunakawa</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suzuki</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kawamura</surname>
+<given-names>K</given-names>
+</string-name>. <article-title>Therapeutic response and prognostic factors of 14 dogs undergoing transcatheter arterial embolization for hepatocellular masses: a retrospective study</article-title>. <source>J Vet Intern Med</source>. <year>2023</year>;<volume>37</volume>(<issue>4</issue>):<fpage>1455</fpage>‒<lpage>1465</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.16746</pub-id><pub-id pub-id-type="pmcid">PMC10365048</pub-id><pub-id pub-id-type="pmid">37224273</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vetr70732-cite-0024">
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>RJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Afshar‐Kharghan</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schafer</surname>
+<given-names>AI</given-names>
+</string-name>. <article-title>Paraneoplastic thrombocytosis: the secrets of tumour self‐promotion</article-title>. <source>Blood</source>. <year>2014</year>;<volume>124</volume>:<fpage>184</fpage>‒<lpage>187</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1182/blood-2014-03-562538</pub-id><pub-id pub-id-type="pmcid">PMC4093679</pub-id><pub-id pub-id-type="pmid">24868077</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="vetr70732-cite-0025">
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>P‐H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hsu</surname>
+<given-names>C‐Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Su</surname>
+<given-names>C‐W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huang</surname>
+<given-names>Y‐H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hou</surname>
+<given-names>M‐C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rich</surname>
+<given-names>NE</given-names>
+</string-name>, et al. <article-title>Thrombocytosis is associated with worse survival in patients with hepatocellular carcinoma</article-title>. <source>Liver Int</source>. <year>2020</year>;<volume>40</volume>:<fpage>2522</fpage>‒<lpage>2534</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/liv.14560</pub-id><pub-id pub-id-type="pmcid">PMC9023184</pub-id><pub-id pub-id-type="pmid">32511831</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="vetr70732-cite-0026">
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>C‐C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chang</surname>
+<given-names>J‐Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>K‐J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chan</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ho</surname>
+<given-names>C‐H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>S‐C</given-names>
+</string-name>, et al. <article-title>Hepatocellular carcinoma associated with acquired von Willebrand disease and extreme thrombocytosis</article-title>. <source>Ann Oncol</source>. <year>2005</year>;<volume>16</volume>:<fpage>988</fpage>‒<lpage>989</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/annonc/mdi171</pub-id><pub-id pub-id-type="pmid">15879160</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="vetr70732-cite-0027">
+<string-name name-style="western">
+<surname>Hwang</surname>
+<given-names>S‐J</given-names>
+</string-name>. <article-title>Thrombocytosis: a paraneoplastic syndrome in patients with hepatocellular carcinoma</article-title>. <source>World J Gastroenterol</source>. <year>2004</year>;<volume>10</volume>:<fpage>2472</fpage>‒<lpage>2477</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3748/wjg.v10.i17.2472</pub-id><pub-id pub-id-type="pmcid">PMC4572144</pub-id><pub-id pub-id-type="pmid">15300887</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="vetr70732-cite-0028">
+<string-name name-style="western">
+<surname>Kaser</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brandacher</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steurer</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaser</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Offner</surname>
+<given-names>FA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zoller</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>Interleukin‐6 stimulates thrombopoiesis through thrombopoietin: role in inflammatory thrombocytosis</article-title>. <source>Blood</source>. <year>2001</year>;<volume>98</volume>:<fpage>2720</fpage>‒<lpage>2725</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1182/blood.v98.9.2720</pub-id><pub-id pub-id-type="pmid">11675343</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="vetr70732-cite-0029">
+<string-name name-style="western">
+<surname>Blay</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Favrot</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rossi</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wijdenes</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Role of interleukin‐6 in paraneoplastic thrombocytosis</article-title>. <source>Blood</source>. <year>1993</year>;<volume>82</volume>:<fpage>2261</fpage>‒<lpage>2262</lpage>.<pub-id pub-id-type="pmid">8400277</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="vetr70732-cite-0030">
+<string-name name-style="western">
+<surname>Cheney</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Woolcock</surname>
+<given-names>AD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mukhopadhyay</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Knapp</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moore</surname>
+<given-names>GE</given-names>
+</string-name>. <article-title>Interleukin‐6 and thrombopoietin concentrations in dogs with carcinoma with and without thrombocytosis</article-title>. <source>J Vet Intern Med</source>. <year>2022</year>;<volume>36</volume>:<fpage>227</fpage>‒<lpage>233</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.16317</pub-id><pub-id pub-id-type="pmcid">PMC8783347</pub-id><pub-id pub-id-type="pmid">34881459</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="vetr70732-cite-0031">
+<string-name name-style="western">
+<surname>Athanasiou</surname>
+<given-names>LV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Polizopoulou</surname>
+<given-names>ZS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Papavasileiou</surname>
+<given-names>EG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mpairamoglou</surname>
+<given-names>EL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kantere</surname>
+<given-names>MC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rousou</surname>
+<given-names>XA</given-names>
+</string-name>. <article-title>Magnitude of reactive thrombocytosis and associated clinical conditions in dogs</article-title>. <source>Vet Rec</source>. <year>2017</year>;<volume>181</volume>(<issue>10</issue>):<fpage>267</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.104042</pub-id><pub-id pub-id-type="pmid">28780529</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="vetr70732-cite-0032">
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tian</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>The critical role of platelet in cancer progression and metastasis</article-title>. <source>Eur J Med Res</source>. <year>2023</year>;<volume>28</volume>:<fpage>385</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s40001-023-01342-w</pub-id><pub-id pub-id-type="pmcid">PMC10537080</pub-id><pub-id pub-id-type="pmid">37770941</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="vetr70732-cite-0033">
+<string-name name-style="western">
+<surname>Veluvolu</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pellin</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vos</surname>
+<given-names>N</given-names>
+</string-name>. <article-title>Evaluation of neutrophilia as a prognostic factor in dogs with multicentric lymphoma treated with a cyclophosphamide, doxorubicin, vincristine, and prednisone‐based chemotherapy protocol</article-title>. <source>J Am Vet Med Assoc</source>. <year>2021</year>;<volume>259</volume>:<fpage>494</fpage>‒<lpage>502</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.259.5.494</pub-id><pub-id pub-id-type="pmid">34388019</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="vetr70732-cite-0034">
+<string-name name-style="western">
+<surname>Uribe‐Querol</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Romero‐Romero</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Govezensky</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosales</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Neutrophil to lymphocyte ratio and principal component analysis offer prognostic advantage for dogs with mammary tumours</article-title>. <source>Front Vet Sci</source>. <year>2023</year>;<volume>10</volume>:<elocation-id>1187271</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fvets.2023.1187271</pub-id><pub-id pub-id-type="pmcid">PMC10312309</pub-id><pub-id pub-id-type="pmid">37396996</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="vetr70732-cite-0035">
+<string-name name-style="western">
+<surname>Tilak</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rai</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Singh</surname>
+<given-names>VP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rai</surname>
+<given-names>AK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Raman</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Hepatocellular carcinoma presenting as neutrophilic leukaemoid reaction—a rare entity</article-title>. <source>J Indian Med Assoc</source>. <year>2007</year>;<volume>105</volume>:<issue>462</issue>:<fpage>464</fpage>‒<lpage>465</lpage>.<pub-id pub-id-type="pmid">18236911</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="vetr70732-cite-0036">
+<string-name name-style="western">
+<surname>Shin</surname>
+<given-names>HP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jeon</surname>
+<given-names>JW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Park</surname>
+<given-names>JJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cha</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Joo</surname>
+<given-names>KR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>JI</given-names>
+</string-name>, et al. <article-title>A case of leukemoid reaction in a patient with sarcomatous hepatocellular carcinoma</article-title>. <source>Korean J Hepatol</source>. <year>2011</year>;<volume>17</volume>:<fpage>226</fpage>‒<lpage>228</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3350/kjhep.2011.17.3.226</pub-id><pub-id pub-id-type="pmcid">PMC3304658</pub-id><pub-id pub-id-type="pmid">22102390</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="vetr70732-cite-0037">
+<string-name name-style="western">
+<surname>Abukhiran</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mott</surname>
+<given-names>SL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bellizzi</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boukhar</surname>
+<given-names>SA</given-names>
+</string-name>. <article-title>Paraneoplastic leukemoid reaction: case report and review of the literature</article-title>. <source>Pathol Res Pract</source>. <year>2021</year>;<volume>217</volume>:<elocation-id>153295</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.prp.2020.153295</pub-id><pub-id pub-id-type="pmid">33341546</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="vetr70732-cite-0038">
+<string-name name-style="western">
+<surname>Marconato</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sabattini</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marisi</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rossi</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leone</surname>
+<given-names>VF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Casadei‐Gardini</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Sorafenib for the treatment of unresectable hepatocellular carcinoma: preliminary toxicity and activity data in dogs</article-title>. <source>Cancers</source>. <year>2020</year>;<volume>12</volume>:<fpage>1272</fpage>–<lpage>1285</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/cancers12051272</pub-id><pub-id pub-id-type="pmcid">PMC7281367</pub-id><pub-id pub-id-type="pmid">32443457</pub-id></mixed-citation></ref><ref id="vetr70732-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="vetr70732-cite-0039">
+<string-name name-style="western">
+<surname>Heishima</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Iwasaki</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kawabe</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Murakami</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sakai</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maruo</surname>
+<given-names>K</given-names>
+</string-name>, et al. <article-title>Short‐term administration of single‐agent toceranib in six cases of inoperable massive canine hepatocellular carcinoma</article-title>. <source>J Am Anim Hosp Assoc</source>. <year>2018</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.5326/JAAHA-MS-6788</pub-id><pub-id pub-id-type="pmid">30427710</pub-id></mixed-citation></ref></ref-list></back></article>

@@ -1,0 +1,597 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vop70301" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Ophthalmol</journal-id><journal-id journal-id-type="iso-abbrev">Vet Ophthalmol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">100887377</journal-id><journal-id journal-id-type="publisher-id">VOP</journal-id><journal-title-group><journal-title>Veterinary Ophthalmology</journal-title></journal-title-group><issn pub-type="ppub">1463-5216</issn><issn pub-type="epub">1463-5224</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13746066</article-id><article-id pub-id-type="pmcid-ver">PMC13746066.1</article-id><article-id pub-id-type="pmcaid">13746066</article-id><article-id pub-id-type="pmcaiid">13746066</article-id><article-id pub-id-type="pmid">43001013</article-id><article-id pub-id-type="doi">10.1111/vop.70301</article-id><article-id pub-id-type="publisher-id">VOP70301</article-id><article-id pub-id-type="other">8142045</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Report</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Report</subject></subj-group></article-categories><title-group><article-title>Tear Ferning Test in Sheep: Scale‐Based Analysis, <styled-content style="fixed-case" toggle="no">STEPanizer</styled-content> Method, and Correlation With Conjunctival Histological Findings</article-title></title-group><contrib-group><contrib id="vop70301-cr-0001" contrib-type="author"><name name-style="western"><surname>Carvalho</surname><given-names initials="ASS">Aline Stephanie Silva</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0153-1762</contrib-id><xref rid="vop70301-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vop70301-cr-0002" contrib-type="author"><name name-style="western"><surname>Ferreira</surname><given-names initials="BM">Brendha Mendes</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-2484-8148</contrib-id><xref rid="vop70301-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vop70301-cr-0003" contrib-type="author"><name name-style="western"><surname>Terra</surname><given-names initials="JP">Juliano Pereira</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-5338-2274</contrib-id><xref rid="vop70301-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vop70301-cr-0004" contrib-type="author"><name name-style="western"><surname>Borges</surname><given-names initials="JVV">João Vitor Viana</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0003-7970-7841</contrib-id><xref rid="vop70301-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vop70301-cr-0005" contrib-type="author"><name name-style="western"><surname>Sant'Ana</surname><given-names initials="FJF">Fabiano José Ferreira</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3956-1329</contrib-id><xref rid="vop70301-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vop70301-cr-0006" contrib-type="author"><name name-style="western"><surname>Silva</surname><given-names initials="PHS">Paulo Henrique Sampaio</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0197-5566</contrib-id><xref rid="vop70301-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vop70301-cr-0007" contrib-type="author" corresp="yes"><name name-style="western"><surname>Galera</surname><given-names initials="PD">Paula Diniz</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6496-2538</contrib-id><xref rid="vop70301-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>paulaeye@unb.br</email></address></contrib></contrib-group><aff id="vop70301-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Faculty of Agronomy and Veterinary Medicine</named-content>
+<institution>University of Brasília</institution>
+<city>Brasília</city>
+<country country="BR">Brazil</country>
+</aff><aff id="vop70301-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>Self‐Employed Veterinarian</institution>
+<city>Brasília</city>
+<country country="BR">Brazil</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Paula Diniz Galera (<email>paulaeye@unb.br</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>09</day><month>11</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>11</month><year>2026</year></pub-date><volume>29</volume><issue seq="300">6</issue><issue-id pub-id-type="pmc-issue-id">525037</issue-id><issue-id pub-id-type="doi">10.1111/vop.v29.6</issue-id><elocation-id>e70301</elocation-id><history><date date-type="rev-recd"><day>13</day><month>10</month><year>2026</year></date><date date-type="received"><day>05</day><month>1</month><year>2026</year></date><date date-type="accepted"><day>28</day><month>10</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>09</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>10</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-28 07:06:14.363"><day>28</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Ophthalmology</italic> published by Wiley Periodicals LLC on behalf of American College of Veterinary Ophthalmologists.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VOP-29-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VOP-29-0.pdf"/><abstract><title>ABSTRACT</title><sec id="vop70301-sec-0001"><title>Objective</title><p>To evaluate the precorneal tear film (PTF) of clinically healthy sheep using the tear ferning test (TFT) and investigate its association with conjunctival histological parameters.</p></sec><sec id="vop70301-sec-0002"><title>Animals Studied</title><p>One hundred and thirty‐four eyes from 67 adult sheep.</p></sec><sec id="vop70301-sec-0003"><title>Procedures</title><p>Tear samples were collected and graded by three evaluators using the Rolando and Masmali grading scales. Digital stereological analysis of tear ferning patterns was performed using STEPanizer to quantify crystalline points. Conjunctival histology included assessment of inflammatory cell infiltration and goblet cell (GC) density. Data were analyzed using descriptive statistics, Spearman's correlation, Kendall's coefficient of concordance, and simple linear regression.</p></sec><sec id="vop70301-sec-0004"><title>Results</title><p>Rolando and Masmali grading scales showed strong positive correlations between right and left eyes (<italic toggle="no">r</italic> = 0.922 and 0.886, respectively; <italic toggle="no">p</italic> &lt; 0.0001), demonstrating high consistency between eyes. STEPanizer crystal point counts were strongly and negatively correlated with TFT grades on both scales (<italic toggle="no">r</italic> = −0.826 to −0.890; <italic toggle="no">p</italic> &lt; 0.0001). Linear regression showed that stereological measurements explained 66%–83% of the variation in TFT grades (<italic toggle="no">R</italic>
+<sup>2</sup> = 0.66–0.83). Interobserver agreement was acceptable (Kendall's W = 0.69; <italic toggle="no">p</italic> &lt; 0.05). No significant correlations were found between TFT grades and histological parameters. Mild lymphocytic infiltration predominated (83.96%), while only weak negative associations were observed between TFT grades, GC density, and inflammatory infiltrate.</p></sec><sec id="vop70301-sec-0005"><title>Conclusions</title><p>In clinically healthy sheep, TFT patterns appear to be influenced primarily by tear film physicochemical characteristics rather than routine conjunctival histological findings. Combining TFT with digital stereological analysis provides an objective and feasible approach for PTF characterization in veterinary ophthalmology.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vop70301-kwd-0001">conjunctival inflammation</kwd><kwd id="vop70301-kwd-0002">goblet cells</kwd><kwd id="vop70301-kwd-0003">sheep</kwd><kwd id="vop70301-kwd-0004">STEPanizer</kwd><kwd id="vop70301-kwd-0005">tear ferning test</kwd><kwd id="vop70301-kwd-0006">tear film</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Coordenação de Aperfeiçoamento de Pessoal de Nível Superior – Brasil (CAPES) – Finance Code 001.</institution><institution-id institution-id-type="doi">10.13039/501100002322</institution-id></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="7"/><table-count count="4"/><page-count count="10"/><word-count count="6000"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>November 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:09.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="vop70301-body-0001"><sec id="vop70301-sec-0006"><label>1</label><title>Introduction</title><p>The ocular surface (OS) is composed of several structures that, in perfect balance, maintain the health of the cornea, eyelids, conjunctiva, third eyelid, and lacrimal system. The precorneal tear film (PTF), an essential component of the OS, consists of a superficial aqueous‐lipid layer and an inner mucin layer [<xref rid="vop70301-bib-0001" ref-type="bibr">1</xref>]. The tear film is produced by the main and accessory lacrimal glands, conjunctival goblet cells (GC), and the meibomian glands located in the upper and lower tarsal plates [<xref rid="vop70301-bib-0002" ref-type="bibr">2</xref>].</p><p>The bilaminar structure of the PTF is essential for ocular surface homeostasis [<xref rid="vop70301-bib-0003" ref-type="bibr">3</xref>]. The lipid component of the aqueous‐lipid layer is secreted mainly by the meibomian glands, reduces evaporation, stabilizes the air‐tear interface, and facilitates smooth eyelid motion [<xref rid="vop70301-bib-0004" ref-type="bibr">4</xref>]. The aqueous component, produced by the main and accessory lacrimal glands, provides nutrients, antimicrobial factors, and bulk fluid necessary for debris removal. The inner mucin layer, derived primarily from conjunctival goblet cells, promotes wettability of the corneal epithelium, anchors the tear film to the ocular surface, and contributes to its optical regularity [<xref rid="vop70301-bib-0005" ref-type="bibr">5</xref>].</p><p>A high‐quality PTF supports the health of the OS structures and, conversely, OS integrity influences PTF stability. A stable tear film ensures an effective refractive medium and ocular comfort [<xref rid="vop70301-bib-0002" ref-type="bibr">2</xref>]. Alterations in any of these layers, age‐related changes [<xref rid="vop70301-bib-0006" ref-type="bibr">6</xref>] and environmental stressors such as high temperature and low humidity [<xref rid="vop70301-bib-0007" ref-type="bibr">7</xref>] have been associated with increased tear osmolarity and ocular surface inflammation in both humans and experimental animal models [<xref rid="vop70301-bib-0008" ref-type="bibr">8</xref>, <xref rid="vop70301-bib-0009" ref-type="bibr">9</xref>].</p><p>The Tear Ferning Test (TFT) is a qualitative tear evaluation method that has recently gained attention in veterinary medicine but is not yet widely applied in routine clinical practice. TFT has been described in several animal species, often in correlation with other tear film tests, including dogs [<xref rid="vop70301-bib-0010" ref-type="bibr">10</xref>], cats [<xref rid="vop70301-bib-0011" ref-type="bibr">11</xref>], horses [<xref rid="vop70301-bib-0012" ref-type="bibr">12</xref>], rabbits [<xref rid="vop70301-bib-0013" ref-type="bibr">13</xref>], capuchin monkeys [<xref rid="vop70301-bib-0014" ref-type="bibr">14</xref>], birds and reptiles [<xref rid="vop70301-bib-0015" ref-type="bibr">15</xref>]. In sheep, the effect of electrolyte addition on TFT has been reported [<xref rid="vop70301-bib-0016" ref-type="bibr">16</xref>].</p><p>Two main grading systems have been described for the classification of the TFT. Rolando's original grading system classifies ferning patterns into four types (I–IV) according to branch density, homogeneity and the presence of amorphous areas, with Types I–II representing normal tears and Types III–IV indicating tear film disturbance [<xref rid="vop70301-bib-0017" ref-type="bibr">17</xref>]. In Types I–II patterns, densely packed, long and regularly branching ferns cover most of the dried droplet, whereas Types III–IV show shorter, fragmented branches with large amorphous or crystal‐free areas, reflecting impaired crystallization. In contrast, Masmali et al. proposed a 0–4 grading scale with more detailed morphological criteria, which has shown higher repeatability and inter‐observer agreement in human studies and has been increasingly adopted in veterinary species. In this system, grades 0–1 display uniform, well‐branched ferns with minimal spaces between crystals, while grades 3–4 are characterized by sparse, non‐uniform aggregates, disrupted branching and extensive amorphous zones [<xref rid="vop70301-bib-0018" ref-type="bibr">18</xref>]. Using both grading systems in parallel may therefore improve comparability with previous human and veterinary studies and allow a more nuanced characterization of ferning patterns in sheep.</p><p>The TFT is a low‐cost, rapid, and highly accurate method for diagnosing tear film disorders such as DED and has also been proposed as a predictive factor for tolerance and successful contact lens wear [<xref rid="vop70301-bib-0019" ref-type="bibr">19</xref>, <xref rid="vop70301-bib-0020" ref-type="bibr">20</xref>]. Tear sample collection methods vary from pipette aspiration, Schirmer Tear Test (STT) strips, and spatulas to capillary tubes, the latter being preferred for better repeatability and less variation in sample volume [<xref rid="vop70301-bib-0018" ref-type="bibr">18</xref>, <xref rid="vop70301-bib-0021" ref-type="bibr">21</xref>, <xref rid="vop70301-bib-0022" ref-type="bibr">22</xref>]. The ferning pattern is influenced by tear film composition and environmental factors such as temperature and humidity [<xref rid="vop70301-bib-0018" ref-type="bibr">18</xref>, <xref rid="vop70301-bib-0021" ref-type="bibr">21</xref>, <xref rid="vop70301-bib-0022" ref-type="bibr">22</xref>, <xref rid="vop70301-bib-0023" ref-type="bibr">23</xref>, <xref rid="vop70301-bib-0024" ref-type="bibr">24</xref>]. Classification is performed using grading scales that assess the density and branching of the ferns, thus reducing subjectivity [<xref rid="vop70301-bib-0017" ref-type="bibr">17</xref>, <xref rid="vop70301-bib-0025" ref-type="bibr">25</xref>].</p><p>The STEPanizer software applies stereological principles to microscopic and macroscopic images, enabling three‐dimensional quantitative analysis from two‐dimensional images, reducing the subjectivity of visual evaluation and increasing reproducibility across experimental groups [<xref rid="vop70301-bib-0026" ref-type="bibr">26</xref>, <xref rid="vop70301-bib-0027" ref-type="bibr">27</xref>, <xref rid="vop70301-bib-0028" ref-type="bibr">28</xref>, <xref rid="vop70301-bib-0029" ref-type="bibr">29</xref>].</p><p>The objective of the study was to describe TFT in sheep, correlating it with the temperature and humidity conditions of the Central‐West region of Brazil, the animals' age, and employing a technological approach. This approach based on the combined use of the Rolando [<xref rid="vop70301-bib-0017" ref-type="bibr">17</xref>] and Masmali [<xref rid="vop70301-bib-0018" ref-type="bibr">18</xref>] scales in conjunction with digital stereological analysis provided by the STEPanizer software. Additionally, the study aimed to correlate the TFT with the histological characteristics of the palpebral conjunctiva, including inflammatory cell infiltration and GC counts, as well as to explore its influence on PTF dynamics.</p></sec><sec sec-type="materials-and-methods" id="vop70301-sec-0007"><label>2</label><title>Materials and Methods</title><sec id="vop70301-sec-0008"><label>2.1</label><title>Animals</title><p>All animals underwent an ophthalmic examination before inclusion in the study. The examination was performed by a trained veterinary ophthalmologist in a shaded area of the pen using a head‐mounted magnifying loupe and a focal light source. The evaluation included assessment of menace response, dazzle reflex, and pupillary light reflexes, as well as inspection of the eyelids, conjunctiva, third eyelid, and cornea. Particular attention was given to the presence of discharge, conjunctival hyperemia, chemosis, corneal opacity, or neovascularization. No Schirmer Tear Test (STT) was performed in order to avoid interference with subsequent tear sampling for TFT.</p><p>Sheep with any ophthalmic or systemic disease and environmental temperature and humidity fluctuations that compromised tear samples were excluded. Therefore, a total of 134 eyes from 67 sheep were included in the analysis. The animals were crossbreeds of Morada Nova, Santa Inês, Dorper and White Dorper, from the Água Limpa Farm, University of Brasília, housed in covered pens under identical management and feeding conditions, with regional standard temperature and humidity.</p><p>Owner consent was not applicable because all sheep belonged to the institutional experimental flock and were managed under the approved animal use protocol. This study was approved by the Institutional Animal Care and Use Committee of the University of Brasília (Protocol no. 23106.068874/2024‐67).</p></sec><sec id="vop70301-sec-0009"><label>2.2</label><title>Tear Ferning Test (<styled-content style="fixed-case" toggle="no">TFT</styled-content>)</title><p>Tear film collection and ferning pattern analysis were performed as previously described [<xref rid="vop70301-bib-0012" ref-type="bibr">12</xref>] and were performed by a single examiner in the same environment. Sampling took place in the animals' pen, with gentle physical restraint in a chute by a trained technician. Tears were collected from the lower palpebral meniscus of both eyes using a capillary tube and deposited onto identified and pre‐marked glass slides (3 mm diameter circle) to standardize location and volume. Slides were stored in a climate‐controlled room until complete drying, then examined under a light microscope with a coupled camera for image acquisition. Ambient temperature and humidity were recorded using a digital thermo‐hygrometer (Incoterm Thermometer Industry Ltd., Porto Alegre, RS, Brazil).</p><p>Images were analyzed using STEPanizer stereology software to quantify crystalline points (36‐point standardized grid). Points coinciding with crystals were scored positive. Ferning patterns were graded independently by three trained veterinary ophthalmologists using Rolando's [<xref rid="vop70301-bib-0017" ref-type="bibr">17</xref>] and Masmali's [<xref rid="vop70301-bib-0018" ref-type="bibr">18</xref>] scales, at 200× magnification. All three examiners had previously undergone standardized training for TFT grading in dogs prior to this study.</p></sec><sec id="vop70301-sec-0010"><label>2.3</label><title>Goblet Cell Analysis of the Palpebral Conjunctiva</title><p>Biopsies of the nasal inferior conjunctival fornix were performed as previously described [<xref rid="vop70301-bib-0012" ref-type="bibr">12</xref>], by the same examiner, on three separate days within one month, under similar environmental conditions, always in the morning. Prior to sampling, the conjunctiva was treated with 1% povidone–iodine for 15 s [<xref rid="vop70301-bib-0030" ref-type="bibr">30</xref>]. This was followed by instillation of one drop of topical anesthetic (tetracaine hydrochloride 1% with phenylephrine hydrochloride 0.1%; Allergan, SP, Brazil), which was considered sufficient to achieve surface anesthesia for the brief biopsy procedure and to reduce handling stress. No clinically relevant conjunctival reactions, such as hyperemia, chemosis, or discharge, were observed following the application of either agent. Samples (~2 mm) were fixed in 10% neutral‐buffered formalin and processed using routine protocols. Sections were stained with hematoxylin–eosin (HE) and periodic acid‐Schiff (PAS).</p><p>Histological evaluation included GC counts in five consecutive epithelial fields at 400× magnification. Inflammatory infiltrates were graded on a three‐point scale by two independent examiners: mild [<xref rid="vop70301-bib-0001" ref-type="bibr">1</xref>], defined as a small number of inflammatory cells scattered throughout the stroma, without aggregate formation or architectural disruption of the epithelium; moderate [<xref rid="vop70301-bib-0002" ref-type="bibr">2</xref>], characterized by a moderate number of cells with small focal aggregates in the superficial stroma and possible mild epithelial thickening; and severe [<xref rid="vop70301-bib-0003" ref-type="bibr">3</xref>], defined as dense, diffuse inflammatory infiltrates or large aggregates, potentially accompanied by lymphoid follicles, epithelial erosion or goblet cell loss [<xref rid="vop70301-bib-0012" ref-type="bibr">12</xref>, <xref rid="vop70301-bib-0031" ref-type="bibr">31</xref>]. The predominant inflammatory cell type was also identified in each sample.</p><p>Analyses were performed independently by two veterinary ophthalmologists, both of whom underwent standardized training in conjunctival histological evaluation at the Veterinary Pathology Diagnostic Laboratory (LDPV/UnB) prior to the study. Mean values between examiners were used for final analysis.</p></sec><sec id="vop70301-sec-0011"><label>2.4</label><title>Statistical Analysis</title><p>Data was analyzed using GraphPad Prism (v.10, GraphPad Software, MacOS, 2023). Frequency analysis was used to describe TFT grades according to Rolando [<xref rid="vop70301-bib-0017" ref-type="bibr">17</xref>] and Masmali [<xref rid="vop70301-bib-0018" ref-type="bibr">18</xref>] scales. The Shapiro–Wilk test assessed data normality. The Wilcoxon test compared STEPanizer point counts between right and left eye. Spearman's correlation assessed relationships between STEPanizer counts, TFT grades, and between grading scales. Linear regression modeled the association between point counts and TFT grades. Interobserver agreement was assessed using Kendall's coefficient of concordance. Statistical significance was set at <italic toggle="yes">p</italic> &lt; 0.05.</p></sec></sec><sec sec-type="results" id="vop70301-sec-0012"><label>3</label><title>Results</title><p>A total of 134 eyes from 67 sheep were analyzed, comprising 88% females and 12% males, with a mean age of 2 years and 10 months (±1 year and 11 months) (Table <xref rid="vop70301-tbl-0001" ref-type="table">1</xref>). The animals were crossbreeds of Morada Nova, White Dorper, Dorper, and Santa Ines, which are among the most common breeds in Brazil [<xref rid="vop70301-bib-0032" ref-type="bibr">32</xref>]. TFT samples were dried under controlled temperature and humidity conditions, with mean values of 21.5°C and 49.5%, respectively.</p><table-wrap position="float" id="vop70301-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Distribution of sheep according to sex and age (years).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Sex</th><th align="center" valign="bottom" rowspan="1" colspan="1">Age (years)</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">n</italic> animals</th><th align="center" valign="bottom" rowspan="1" colspan="1">% of total</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">F</td><td align="center" valign="top" rowspan="1" colspan="1">2–8</td><td align="center" valign="top" rowspan="1" colspan="1">59</td><td align="center" valign="top" rowspan="1" colspan="1">88.1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">M</td><td align="center" valign="top" rowspan="1" colspan="1">1–2</td><td align="center" valign="top" rowspan="1" colspan="1">8</td><td align="center" valign="top" rowspan="1" colspan="1">11.9</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Total</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">67</td><td align="center" valign="top" rowspan="1" colspan="1">100.0</td></tr></tbody></table><table-wrap-foot id="vop70301-ntgp-0001"><fn id="vop70301-note-0001"><p>
+<italic toggle="yes">Note:</italic> Age refers to full years at the time of sampling.</p></fn><fn id="vop70301-note-0002"><p>Abbreviations: F, female; M, male.</p></fn></table-wrap-foot></table-wrap><p>According to Rolando's scale [<xref rid="vop70301-bib-0017" ref-type="bibr">17</xref>], the most frequently observed types were I and III (Table <xref rid="vop70301-tbl-0002" ref-type="table">2</xref>). In the right eye (OD), Type I accounted for 33.33% and Type III for 31.75%, whereas in the left eye (OS), Type III accounted for 35.56% and Type I for 29.63%. Type IV was the least observed in both eyes. Using Masmali's scale [<xref rid="vop70301-bib-0018" ref-type="bibr">18</xref>], Grade 3 predominated in both eyes, with frequencies of 32.56% (OD) and 44.78% (OS). Grade 4 was the least frequent, with 4.25% (OD) and 5.97% (OS). In OD, Grades 2, 1, and 0 occurred in 30.19%, 23.40%, and 9.43% of eyes, respectively; in OS, these grades occurred in 19.40%, 16.42%, and 13.43%, respectively. A strong positive correlation was found between the Rolando [<xref rid="vop70301-bib-0017" ref-type="bibr">17</xref>] and Masmali [<xref rid="vop70301-bib-0018" ref-type="bibr">18</xref>] scales for OD (<italic toggle="yes">r</italic> = 0.922; <italic toggle="yes">p</italic> &lt; 0.0001) and OS (r = 0.886; <italic toggle="yes">p</italic> &lt; 0.0001) (Table <xref rid="vop70301-tbl-0002" ref-type="table">2</xref>) [<xref rid="vop70301-bib-0033" ref-type="bibr">33</xref>, <xref rid="vop70301-bib-0034" ref-type="bibr">34</xref>], supporting the reliability of the classifications and validating the concurrent use of both scales. Finally, the crystalline morphology observed in sheep (Figures <xref rid="vop70301-fig-0001" ref-type="fig">1</xref> and <xref rid="vop70301-fig-0002" ref-type="fig">2</xref>) resembled that previously reported in dogs [<xref rid="vop70301-bib-0010" ref-type="bibr">10</xref>], cats [<xref rid="vop70301-bib-0011" ref-type="bibr">11</xref>] and horses [<xref rid="vop70301-bib-0012" ref-type="bibr">12</xref>]. Interobserver agreement was evaluated using Kendall's coefficient of concordance and was considered acceptable (W = 0.69; <italic toggle="yes">p</italic> &lt; 0.05).</p><table-wrap position="float" id="vop70301-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Frequency comparison of tear ferning test scores in each eye according to Rolando [<xref rid="vop70301-bib-0017" ref-type="bibr">17</xref>] and Masmali [<xref rid="vop70301-bib-0018" ref-type="bibr">18</xref>] scales and Spearman's correlation (<italic toggle="no">r</italic>) between scales.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Classification</th><th align="center" colspan="2" valign="bottom" rowspan="1">Rolando scale</th><th align="center" colspan="2" valign="bottom" rowspan="1">Masmali scale</th><th align="center" valign="bottom" rowspan="1" colspan="1">Correlation (<italic toggle="yes">r</italic>)<xref rid="vop70301-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</th></tr></thead><tbody valign="top"><tr><td align="left" rowspan="5" valign="top" colspan="1">Right Eye (OD)</td><td align="center" valign="top" rowspan="1" colspan="1">I</td><td align="center" valign="top" rowspan="1" colspan="1">33.33%</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">9.43%</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>0.922</p>
+<p>(<italic toggle="yes">p</italic> &lt; 0.0001)</p>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">II</td><td align="center" valign="top" rowspan="1" colspan="1">20.63%</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">23.40%</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">III</td><td align="center" valign="top" rowspan="1" colspan="1">31.75%</td><td align="center" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">30.19%</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">IV</td><td align="center" valign="top" rowspan="1" colspan="1">10.94%</td><td align="center" valign="top" rowspan="1" colspan="1">3</td><td align="center" valign="top" rowspan="1" colspan="1">32.56%</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">4</td><td align="center" valign="top" rowspan="1" colspan="1">4.25%</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="5" valign="top" colspan="1">Left Eye (OS)</td><td align="center" valign="top" rowspan="1" colspan="1">I</td><td align="center" valign="top" rowspan="1" colspan="1">29.63%</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">13.43%</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>0.886</p>
+<p>(<italic toggle="yes">p</italic> &lt; 0.0001)</p>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">II</td><td align="center" valign="top" rowspan="1" colspan="1">22.22%</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">16.42%</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">III</td><td align="center" valign="top" rowspan="1" colspan="1">35.56%</td><td align="center" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">19.40%</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">IV</td><td align="center" valign="top" rowspan="1" colspan="1">12.96%</td><td align="center" valign="top" rowspan="1" colspan="1">3</td><td align="center" valign="top" rowspan="1" colspan="1">44.78%</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">4</td><td align="center" valign="top" rowspan="1" colspan="1">5.97%</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr></tbody></table><table-wrap-foot id="vop70301-ntgp-0002"><fn id="vop70301-note-0003"><label>
+<sup>a</sup>
+</label><p>
+<italic toggle="yes">r</italic> = Spearman's correlation coefficient quantifying the association between Rolando and Masmali tear ferning scale scores for each eye.</p></fn></table-wrap-foot></table-wrap><fig position="float" fig-type="FIGURE" id="vop70301-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Tear crystal ferning patterns in sheep graded according to the Rolando and Masmali scales, respectively: (A) Type I and Grade 0; (B) Type I and Grade 1; (C) Type II and Grade 2; (D) Type III and Grade 3; (E) Type IV and Grade 4. Magnification 100×.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VOP-29-0-g001.webp"/></fig><fig position="float" fig-type="FIGURE" id="vop70301-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Tear crystal ferning pattern of a sheep graded as Type I and Grade 0 according to the Rolando and Masmali scales, respectively. Magnification 100×.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VOP-29-0-g002.webp"/></fig><p>The STEPanizer analysis revealed a median point count of 22.30 (95% CI: 20.00–24.60) for the right eye (OD) and 20.87 (95% CI: 18.47–23.26) for the left eye (OS) (Table <xref rid="vop70301-tbl-0003" ref-type="table">3</xref>). No significant difference was found between eyes for STEPanizer point counts (<italic toggle="yes">p</italic> = 0.2495). Significant negative correlations were observed between STEPanizer point counts and TFT grades on Rolando's scale for OD (<italic toggle="yes">r</italic> = −0.862; <italic toggle="yes">p</italic> &lt; 0.0001) and OS (<italic toggle="yes">r</italic> = −0.826; <italic toggle="yes">p</italic> &lt; 0.0001), and on Masmali's scale for OD (<italic toggle="yes">r</italic> = −0.890; <italic toggle="yes">p</italic> &lt; 0.0001) and OS (<italic toggle="yes">r</italic> = −0.889; <italic toggle="yes">p</italic> &lt; 0.0001). Linear regression models further demonstrated that STEPanizer point counts explained a large proportion of the variance in TFT grades, yielding the following equations: TFT ROL OD = 4.350–0.09334 × POINTS (<italic toggle="yes">R</italic>
+<sup>2</sup> = 0.76; <italic toggle="yes">p</italic> &lt; 0.0001); TFT ROL OS = 4.183–0.08317 × POINTS (<italic toggle="yes">R</italic>
+<sup>2</sup> = 0.66; <italic toggle="yes">p</italic> &lt; 0.0001); TFT MAS OD = 4.522–0.1124 × POINTS (<italic toggle="yes">R</italic>
+<sup>2</sup> = 0.83; <italic toggle="yes">p</italic> &lt; 0.0001); and TFT MAS OS = 4.337–0.1055 × POINTS (<italic toggle="yes">R</italic>
+<sup>2</sup> = 0.77; <italic toggle="yes">p</italic> &lt; 0.0001) (Table <xref rid="vop70301-tbl-0003" ref-type="table">3</xref>; Figure <xref rid="vop70301-fig-0003" ref-type="fig">3</xref>). No statistically significant associations were found between age and TFT grading scales or STEPanizer analysis (Figure <xref rid="vop70301-fig-0004" ref-type="fig">4</xref>).</p><table-wrap position="float" id="vop70301-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Correlation between Rolando and Masmali tear ferning scales and median STEPanizer point counts in right (OD) and left (OS) eyes.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Scale</th><th align="center" valign="bottom" rowspan="1" colspan="1">Eye</th><th align="center" valign="bottom" rowspan="1" colspan="1">Correlation (<italic toggle="yes">r</italic>)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Linear regression (TFT = a + b × POINTS)</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">R</italic>
+<sup>2</sup>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr></thead><tbody valign="top"><tr><td align="left" rowspan="2" valign="top" colspan="1">Rolando</td><td align="center" valign="top" rowspan="1" colspan="1">OD</td><td align="center" valign="top" rowspan="1" colspan="1">−0.862</td><td align="center" valign="top" rowspan="1" colspan="1">TFT ROL OD = 4.350–0.09334 × POINTS</td><td align="center" valign="top" rowspan="1" colspan="1">0.7600</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> &lt; 0.0001</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">OS</td><td align="center" valign="top" rowspan="1" colspan="1">−0.826</td><td align="center" valign="top" rowspan="1" colspan="1">TFT ROL OS = 4.183–0.08317 × POINTS</td><td align="center" valign="top" rowspan="1" colspan="1">0.6634</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> &lt; 0.0001</td></tr><tr><td align="left" rowspan="2" valign="top" colspan="1">Masmali</td><td align="center" valign="top" rowspan="1" colspan="1">OD</td><td align="center" valign="top" rowspan="1" colspan="1">−0.890</td><td align="center" valign="top" rowspan="1" colspan="1">TFT MAS OD = 4.522–0.1124 × POINTS</td><td align="center" valign="top" rowspan="1" colspan="1">0.8300</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> &lt; 0.0001</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">OS</td><td align="center" valign="top" rowspan="1" colspan="1">−0.889</td><td align="center" valign="top" rowspan="1" colspan="1">TFT MAS OS = 4.337–0.1055 × POINTS</td><td align="center" valign="top" rowspan="1" colspan="1">0.7700</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> &lt; 0.0001</td></tr><tr><td align="left" rowspan="2" valign="top" colspan="1">Correlation between scales</td><td align="center" valign="top" rowspan="1" colspan="1">OD</td><td align="center" valign="top" rowspan="1" colspan="1">0.922</td><td align="center" valign="top" rowspan="1" colspan="1">—</td><td align="center" valign="top" rowspan="1" colspan="1">—</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> &lt; 0.0001</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">OS</td><td align="center" valign="top" rowspan="1" colspan="1">0.886</td><td align="center" valign="top" rowspan="1" colspan="1">—</td><td align="center" valign="top" rowspan="1" colspan="1">—</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> &lt; 0.0001</td></tr></tbody></table><table-wrap-foot id="vop70301-ntgp-0003"><fn id="vop70301-note-0004"><p>
+<italic toggle="yes">Note:</italic> Positive values of <italic toggle="yes">r</italic> indicate direct correlations; negative values indicate inverse correlations.</p></fn><fn id="vop70301-note-0005"><p>Abbreviations: POINTS, median number of STEPanizer points; <italic toggle="yes">r</italic>, Spearman's correlation coefficient; TFT, tear ferning test.</p></fn></table-wrap-foot></table-wrap><fig position="float" fig-type="FIGURE" id="vop70301-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Linear regression between STEPanizer point counts and tear ferning grades according to the Rolando scale in OD (A) and OS (B), and the Masmali scale in OD (C) and OS (D).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VOP-29-0-g004.webp"/></fig><fig position="float" fig-type="FIGURE" id="vop70301-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Heatmaps showing the correlations between Rolando and Masmali tear ferning grades, STEPanizer point counts and age in OD (A) and OS (B).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="VOP-29-0-g007.webp"/></fig><p>No significant correlation was observed between TFT and histological findings (Table <xref rid="vop70301-tbl-0004" ref-type="table">4</xref>). Spearman's correlation showed a weak negative association between Rolando's grades [<xref rid="vop70301-bib-0017" ref-type="bibr">17</xref>] and GC count (<italic toggle="yes">r</italic> = −0.176; <italic toggle="yes">p</italic> = 0.167) and inflammatory infiltrate (<italic toggle="yes">r</italic> = −0.024; <italic toggle="yes">p</italic> = 0.849), and between Masmali's scale [<xref rid="vop70301-bib-0018" ref-type="bibr">18</xref>] and GC count (<italic toggle="yes">r</italic> = −0.059; <italic toggle="yes">p</italic> = 0.644) and inflammatory infiltrate (<italic toggle="yes">r</italic> = −0.058; <italic toggle="yes">p</italic> = 0.652). No significant correlation was observed between GC count and inflammatory infiltrate (<italic toggle="yes">r</italic> = 0.182; <italic toggle="yes">p</italic> = 0.152). A predominance of lymphocytic inflammatory infiltrate was found in 83.96% of samples, with lymphoplasmacytic infiltrate as the second most frequent type (Figure <xref rid="vop70301-fig-0005" ref-type="fig">5</xref>).</p><table-wrap position="float" id="vop70301-tbl-0004" content-type="TABLE" orientation="portrait"><label>TABLE 4</label><caption><p>Spearman correlation between Rolando and Masmali tear ferning grades, goblet cell counts and inflammatory infiltrate of the palpebral conjunctiva in sheep.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Correlation</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">r</italic> (Spearman's ρ)</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">Significance</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Rolando versus Masmali</td><td align="center" valign="top" rowspan="1" colspan="1">0.720</td><td align="center" valign="top" rowspan="1" colspan="1">&lt; 0.0001</td><td align="center" valign="top" rowspan="1" colspan="1">Significant</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Rolando versus CGs</td><td align="center" valign="top" rowspan="1" colspan="1">−0.176</td><td align="center" valign="top" rowspan="1" colspan="1">0.167</td><td align="center" valign="top" rowspan="1" colspan="1">NS</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Rolando versus inflammatory infiltrate</td><td align="center" valign="top" rowspan="1" colspan="1">−0.024</td><td align="center" valign="top" rowspan="1" colspan="1">0.849</td><td align="center" valign="top" rowspan="1" colspan="1">NS</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Masmali versus CGs</td><td align="center" valign="top" rowspan="1" colspan="1">−0.059</td><td align="center" valign="top" rowspan="1" colspan="1">0.644</td><td align="center" valign="top" rowspan="1" colspan="1">NS</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Masmali versus inflammatory infiltrate</td><td align="center" valign="top" rowspan="1" colspan="1">−0.058</td><td align="center" valign="top" rowspan="1" colspan="1">0.652</td><td align="center" valign="top" rowspan="1" colspan="1">NS</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CGs versus inflammatory infiltrate</td><td align="center" valign="top" rowspan="1" colspan="1">0.182</td><td align="center" valign="top" rowspan="1" colspan="1">0.152</td><td align="center" valign="top" rowspan="1" colspan="1">NS</td></tr></tbody></table><table-wrap-foot id="vop70301-ntgp-0004"><fn id="vop70301-note-0006"><p>Abbreviations: CGs, goblet cells; NS, not significant; <italic toggle="yes">r</italic>, Spearman's correlation coefficient.</p></fn></table-wrap-foot></table-wrap><fig position="float" fig-type="FIGURE" id="vop70301-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>Histological sections of the palpebral conjunctiva classified according to the intensity of inflammatory infiltrate: (A) mild; (B) moderate; (C) marked. Arrows indicate representative areas of inflammatory cell infiltration. H&amp;E staining. Magnification 400×.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="VOP-29-0-g003.webp"/></fig></sec><sec sec-type="discussion" id="vop70301-sec-0013"><label>4</label><title>Discussion</title><p>The strong positive correlation between Rolando's [<xref rid="vop70301-bib-0017" ref-type="bibr">17</xref>] and Masmali's [<xref rid="vop70301-bib-0018" ref-type="bibr">18</xref>] scales supports the reliability of both classifications and validates their concurrent use, consistent with previous reports in other species [<xref rid="vop70301-bib-0010" ref-type="bibr">10</xref>, <xref rid="vop70301-bib-0011" ref-type="bibr">11</xref>, <xref rid="vop70301-bib-0012" ref-type="bibr">12</xref>]. The decision to use both scales was based on Masmali's greater inter‐observer reproducibility, while Rolando's scale remains the most widely used reference for TFT assessment in humans [<xref rid="vop70301-bib-0018" ref-type="bibr">18</xref>]. Additionally, STEPanizer has been validated as a valuable tool to reduce subjectivity in quantitative TFT evaluations [<xref rid="vop70301-bib-0012" ref-type="bibr">12</xref>].</p><p>TFT analyses in different domestic species and humans have revealed interspecies variations. In Masmali's scale, healthy humans are most frequently classified as grade 1 (mean 1.5 ± 0.57), whereas individuals with DED are most often classified as grade 2 (mean 2.5 ± 0.52) [<xref rid="vop70301-bib-0025" ref-type="bibr">25</xref>]. In dogs, Type I and grade 1 were most prevalent [<xref rid="vop70301-bib-0010" ref-type="bibr">10</xref>]; in cats, 50% of eyes were classified as Type I [<xref rid="vop70301-bib-0011" ref-type="bibr">11</xref>]; and in horses, 30% as Type I and 51.7% as Type II [<xref rid="vop70301-bib-0012" ref-type="bibr">12</xref>]. The higher prevalence of Types III–IV observed in sheep suggests comparatively lower tear film quality, which may be related to both biological and environmental factors.</p><p>Environmental influence is a highly relevant factor for the TFT, especially relative humidity and temperature [<xref rid="vop70301-bib-0024" ref-type="bibr">24</xref>]. Based on the climatic characteristics of the Central‐West region, marked by alternating dry, humid, and high‐temperature periods, tear film instability due to excessive evaporation is expected, potentially impairing ocular surface immune defenses and favoring bacterial proliferation [<xref rid="vop70301-bib-0007" ref-type="bibr">7</xref>, <xref rid="vop70301-bib-0035" ref-type="bibr">35</xref>, <xref rid="vop70301-bib-0036" ref-type="bibr">36</xref>]. The combined influence of climate, pen dust exposure, and grazing habits may further contribute to less defined ferning patterns. The temperature (21.5°C) and humidity (49.5%) conditions during sample collection were within the non‐deteriorating range described for ferning patterns [<xref rid="vop70301-bib-0024" ref-type="bibr">24</xref>], minimizing their direct impact on results.</p><p>Biological and metabolic differences in the sheep tear film, including lipid, electrolyte, and mucin composition, may also have contributed to interspecies variation. Shamsi et al. [<xref rid="vop70301-bib-0037" ref-type="bibr">37</xref>] identified species‐specific proteins—such as vitelline membrane outer layer protein 1 (VMO‐1) homolog—in sheep and camels but not in humans or cattle, while lipocalin, lysozyme, lactoferrin, immunoglobulins, and serum albumin were common to all species. These differences likely reflect evolutionary adaptations to arid climates [<xref rid="vop70301-bib-0037" ref-type="bibr">37</xref>]. Although age was not statistically correlated with ferning patterns in this study (Figure <xref rid="vop70301-fig-0004" ref-type="fig">4</xref>), suboptimal patterns in older animals may suggest a trend toward age‐related tear film instability, warranting investigation in studies with broader age distributions [<xref rid="vop70301-bib-0005" ref-type="bibr">5</xref>, <xref rid="vop70301-bib-0006" ref-type="bibr">6</xref>, <xref rid="vop70301-bib-0038" ref-type="bibr">38</xref>, <xref rid="vop70301-bib-0039" ref-type="bibr">39</xref>].</p><p>In sheep, the only previous study specifically addressing tear ferning patterns evaluated the effect of adding various electrolyte solutions to ovine tears in vitro. In that study, baseline TF grades in clinically healthy sheep ranged from approximately 1.7–1.4 on a 0–4 scale and improved to 1.3–0.3 after the addition of divalent electrolytes such as calcium chloride or magnesium chloride, with smaller improvements observed after sodium dihydrogen phosphate or potassium chloride and minimal changes with sodium chloride [<xref rid="vop70301-bib-0016" ref-type="bibr">16</xref>]. In contrast, the present study found a predominance of higher ferning grades (Rolando Types III–IV and Masmali Grades 2–3) in sheep under field conditions, suggesting comparatively lower tear film quality and greater ferning disruption in vivo. These differences may reflect not only environmental factors, including temperature, humidity, and dust exposure, but also species‐ and context‐specific variations in tear electrolyte and protein composition, which can modulate ferning behavior even in clinically healthy animals.</p><p>The absence of a significant correlation between TFT and conjunctival histological findings may be explained by the mild intensity of the inflammatory alterations observed. In humans, the GC population can tolerate moderate inflammation without significant functional loss, and tear film stability may be maintained in the presence of low‐to‐moderate inflammatory processes [<xref rid="vop70301-bib-0040" ref-type="bibr">40</xref>, <xref rid="vop70301-bib-0041" ref-type="bibr">41</xref>]. The predominantly mild lymphocytic infiltrate observed in sheep was likely insufficient to alter conjunctival morphology and tear film composition to a degree detectable by TFT (Figure <xref rid="vop70301-fig-0006" ref-type="fig">6</xref>). Furthermore, HE and PAS staining do not detect subtle molecular alterations or changes in mucin secretion quality, and GC counts may have been underestimated as PAS preferentially marks mucous content, leaving already‐discharged cells uncounted [<xref rid="vop70301-bib-0012" ref-type="bibr">12</xref>, <xref rid="vop70301-bib-0042" ref-type="bibr">42</xref>]. Representative PAS‐positive goblet cells are shown in Figure <xref rid="vop70301-fig-0007" ref-type="fig">7</xref>.</p><fig position="float" fig-type="FIGURE" id="vop70301-fig-0006" orientation="portrait"><label>FIGURE 6</label><caption><p>Slides from the same sheep: (A) tear crystal ferning pattern classified as Type II on the Rolando scale and Grade 1 on the Masmali scale (100×); (B) histological section of palpebral conjunctiva stained with PAS, with asterisks (*) indicating goblet cells in the field (400×).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="VOP-29-0-g006.webp"/></fig><fig position="float" fig-type="FIGURE" id="vop70301-fig-0007" orientation="portrait"><label>FIGURE 7</label><caption><p>Histological section of palpebral conjunctiva stained with PAS, with asterisk (*) indicating a goblet cell. Magnification 400×.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="VOP-29-0-g005.webp"/></fig><p>These results are consistent with findings in horses [<xref rid="vop70301-bib-0012" ref-type="bibr">12</xref>] and healthy dogs [<xref rid="vop70301-bib-0010" ref-type="bibr">10</xref>], where no significant correlations were found between TFT and conjunctival histological parameters. In contrast, human studies have associated tear film deficiency with increased interferon‐γ expression, decreased GC density, and greater conjunctival inflammation [<xref rid="vop70301-bib-0043" ref-type="bibr">43</xref>]. Chronic conjunctival inflammation in humans has been linked to GC reduction [<xref rid="vop70301-bib-0021" ref-type="bibr">21</xref>, <xref rid="vop70301-bib-0043" ref-type="bibr">43</xref>, <xref rid="vop70301-bib-0044" ref-type="bibr">44</xref>], predisposing to PTF instability and DED through a dynamic cycle involving cytokine imbalance and GC differentiation [<xref rid="vop70301-bib-0045" ref-type="bibr">45</xref>, <xref rid="vop70301-bib-0046" ref-type="bibr">46</xref>]. These differences suggest that the relationship between TFT and conjunctival histology may be species‐dependent and influenced by the severity and chronicity of inflammation.</p><p>Limitations of this study include its cross‐sectional design, the absence of complementary quantitative tests such as STT and BUT, and data collection restricted to a single season. The temporal restriction reflected strict animal management constraints—sampling had to occur before the breeding season to avoid compromising reproductive performance and to minimize stress in pregnant or lactating ewes. No distinction was made between clinically dry and non‐dry eyes, limiting extrapolation to pathological conditions. Histological analysis also lacked immunohistochemical markers and molecular mucin assessment, which could have detected more subtle tissue alterations.</p></sec><sec sec-type="conclusions" id="vop70301-sec-0014"><label>5</label><title>Conclusions</title><p>This study applied a modern methodological approach combining morphological assessment of tear ferning patterns with stereological quantification, providing reliable and reproducible data for the evaluation of the tear film in sheep. The findings reinforce the potential of the tear ferning test as a practical tool for ocular physiology studies in tropical environments. Future research should expand temporal coverage, include complementary diagnostic methods, and establish species‐specific reference values to enhance the diagnostic applicability of this technique in veterinary ophthalmology.</p></sec><sec id="vop70301-sec-0021"><title>Author Contributions</title><p>
+<bold>Aline Stephanie Silva Carvalho:</bold> investigation, writing – original draft, writing – review and editing, methodology, formal analysis, conceptualization, data curation. <bold>Brendha Mendes Ferreira:</bold> investigation, methodology, formal analysis. <bold>Juliano Pereira Terra:</bold> investigation, methodology. <bold>João Vitor Viana Borges:</bold> methodology, investigation. <bold>Fabiano José Ferreira Sant'Ana:</bold> investigation, writing – review and editing, methodology, data curation. <bold>Paulo Henrique Sampaio Silva:</bold> investigation, methodology, formal analysis, data curation. <bold>Paula Diniz Galera:</bold> conceptualization, funding acquisition, methodology, validation, writing – review and editing, project administration, supervision, investigation, data curation.</p></sec><sec id="vop70301-sec-0016"><title>Funding</title><p>This study was financed in part by the Coordenação de Aperfeiçoamento de Pessoal de Nível Superior—Brasil (CAPES)—Finance Code 001.</p></sec><sec id="vop70301-sec-0017"><title>Ethics Statement</title><p>This study was reviewed and approved by the Brasília's University Animal Use Ethics Committee (Protocol No. 23106.068874/2024–67). All procedures complied with national animal welfare regulations and followed the Guidelines for Ethical Research in Veterinary Ophthalmology (GERVO). Tear collection was performed using non‐invasive methods, and animal handling was conducted to minimize stress and ensure welfare throughout the study.</p></sec><sec sec-type="COI-statement" id="vop70301-sec-0018"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="vop70301-sec-0015"><title>Acknowledgments</title><p>We extend our thanks to the team at Fazenda Água Limpa (FAL/UnB) for logistical assistance and animal management throughout the study, and to the Veterinary Pathology Diagnostic Laboratory (LDPV/UnB) for providing laboratory infrastructure and technical expertise for histological analysis.</p><p>Artificial Intelligence Statement: Generative AI tools were used exclusively for language revision and translation support during manuscript preparation. No AI tool was used to generate scientific content, perform analyses, interpret data, or develop original ideas. All content, interpretations, and conclusions were produced entirely by the authors, who take full responsibility for the accuracy and integrity of the manuscript. The Article Processing Charge for the publication of this research was funded by the Coordenação de Aperfeiçoamento de Pessoal de Nível Superior ‐ Brasil (CAPES) (ROR identifier: 00x0ma614).</p></ack><sec sec-type="data-availability" id="vop70301-sec-0020"><title>Data Availability Statement</title><p>The datasets generated and analyzed during the current study are available from the corresponding author upon reasonable request.</p></sec><ref-list content-type="cited-references" id="vop70301-bibl-0001"><title>References</title><ref id="vop70301-bib-0001"><label>1</label><mixed-citation publication-type="book" id="vop70301-cit-0001">
+<string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Meekins</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Rankin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. A.</given-names>
+<surname>Samuelson</surname>
+</string-name>, “<part-title>Ophthalmic Anatomy</part-title>,” in <source>Veterinary Ophthalmology</source> (<publisher-name>Wiley</publisher-name>, <year>2021</year>), <fpage>41</fpage>–<lpage>123</lpage>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://books.google.com.br/books?hl=pt-BR&amp;lr=&amp;id=g80cEAAAQBAJ&amp;oi=fnd&amp;pg=PP1&amp;dq=veterinary+ophthalmology&amp;ots=yY6o6u2loO&amp;sig=lUvoIKAwdbCGSgm8uDkP45alAwA&amp;redir_esc=y#v=onepage&amp;q=veterinary%20ophthalmology&amp;f=false" ext-link-type="uri">https://books.google.com.br/books?hl=pt‐BR&amp;lr=&amp;id=g80cEAAAQBAJ&amp;oi=fnd&amp;pg=PP1&amp;dq=veterinary+ophthalmology&amp;ots=yY6o6u2loO&amp;sig=lUvoIKAwdbCGSgm8uDkP45alAwA&amp;redir_esc=y#v=onepage&amp;q=veterinary%20ophthalmology&amp;f=false</ext-link>.</mixed-citation></ref><ref id="vop70301-bib-0002"><label>2</label><mixed-citation publication-type="book" id="vop70301-cit-0002">
+<string-name name-style="western">
+<given-names>D. V. H.</given-names>
+<surname>Hendrix</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Thomasy</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G. G.</given-names>
+<surname>Gum</surname>
+</string-name>, “<part-title>Physiology of the Eye</part-title>,” in <source>Veterinary Ophthalmology</source> (<publisher-name>Wiley</publisher-name>, <year>2021</year>), <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://books.google.com.br/books?hl=pt-BR&amp;lr=&amp;id=g80cEAAAQBAJ&amp;oi=fnd&amp;pg=PP1&amp;dq=veterinary+ophthalmology&amp;ots=yY6o6u2loO&amp;sig=lUvoIKAwdbCGSgm8uDkP45alAwA&amp;redir_esc=y#v=onepage&amp;q=veterinary%20ophthalmology&amp;f=false" ext-link-type="uri">https://books.google.com.br/books?hl=pt‐BR&amp;lr=&amp;id=g80cEAAAQBAJ&amp;oi=fnd&amp;pg=PP1&amp;dq=veterinary+ophthalmology&amp;ots=yY6o6u2loO&amp;sig=lUvoIKAwdbCGSgm8uDkP45alAwA&amp;redir_esc=y#v=onepage&amp;q=veterinary%20ophthalmology&amp;f=false</ext-link>.</mixed-citation></ref><ref id="vop70301-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vop70301-cit-0003">
+<string-name name-style="western">
+<given-names>M. D.</given-names>
+<surname>Willcox</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Argüeso</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. A.</given-names>
+<surname>Georgiev</surname>
+</string-name>, et al., “<article-title>TFOS DEWS II Tear Film Report</article-title>,” <source>Ocular Surface</source>
+<volume>15</volume>, no. <issue>3</issue> (<year>2017</year>): <fpage>366</fpage>–<lpage>403</lpage>, <pub-id pub-id-type="doi">10.1016/j.jtos.2017.03.006</pub-id>.<pub-id pub-id-type="pmcid">PMC6035753</pub-id><pub-id pub-id-type="pmid">28736338</pub-id></mixed-citation></ref><ref id="vop70301-bib-0004"><label>4</label><mixed-citation publication-type="book" id="vop70301-cit-0004">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Kopacz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Ł.</given-names>
+<surname>Niezgoda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Fudalej</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Nowak</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Maciejewicz</surname>
+</string-name>, “<part-title>Tear Film–Physiology and Disturbances in Various Diseases and Disorders</part-title>,” in <source>Ocular Surface Diseases‐Some Current Date on Tear Film Problem and Keratoconic Diagnosis</source> (<publisher-name>IntechOpen</publisher-name>, <year>2020</year>), <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.intechopen.com/chapters/73710" ext-link-type="uri">https://www.intechopen.com/chapters/73710</ext-link>.</mixed-citation></ref><ref id="vop70301-bib-0005"><label>5</label><mixed-citation publication-type="book" id="vop70301-cit-0005">
+<string-name name-style="western">
+<given-names>A. Y.</given-names>
+<surname>Chang</surname>
+</string-name> and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Purt</surname>
+</string-name>, <source>Biochemistry, Tear Film</source> (<publisher-name>StatPearls Publishing</publisher-name>, <year>2021</year>), <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://europepmc.org/books/nbk572136" ext-link-type="uri">https://europepmc.org/books/nbk572136</ext-link>.<pub-id pub-id-type="pmid">34283502</pub-id></mixed-citation></ref><ref id="vop70301-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vop70301-cit-0006">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Micera</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Di Zazzo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Esposito</surname>
+</string-name>, et al., “<article-title>Age‐Related Changes to Human Tear Composition</article-title>,” <source>Investigative Ophthalmology &amp; Visual Science</source>
+<volume>59</volume>, no. <issue>5</issue> (<year>2018</year>): <fpage>2024</fpage>–<lpage>2031</lpage>, <pub-id pub-id-type="doi">10.1167/iovs.17-23358</pub-id>.<pub-id pub-id-type="pmid">29677365</pub-id></mixed-citation></ref><ref id="vop70301-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vop70301-cit-0007">
+<string-name name-style="western">
+<given-names>E. J.</given-names>
+<surname>Berg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. s.</given-names>
+<surname>Ying</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Maguire</surname>
+</string-name>, et al., “<article-title>Climatic and Environmental Correlates of Dry Eye Disease Severity: A Report From the Dry Eye Assessment and Management (DREAM) Study</article-title>,” <source>Translational Vision Science &amp; Technology</source>
+<volume>9</volume>, no. <issue>5</issue> (<year>2020</year>): <elocation-id>25</elocation-id>, <pub-id pub-id-type="doi">10.1167/tvst.9.5.25</pub-id>.<pub-id pub-id-type="pmcid">PMC7401914</pub-id><pub-id pub-id-type="pmid">32821497</pub-id></mixed-citation></ref><ref id="vop70301-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vop70301-cit-0008">
+<string-name name-style="western">
+<given-names>D. L.</given-names>
+<surname>Marques</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Alves</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Modulo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. E. C. M.</given-names>
+<surname>da Silva</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Reinach</surname>
+</string-name>, “<article-title>Lacrimal Osmolarity and Ocular Surface in Experimental Model of Dry Eye Caused by Toxicity</article-title>,” <source>Revista Brasileira de Oftalmologia</source>
+<volume>74</volume> (<year>2015</year>): <fpage>68</fpage>–<lpage>72</lpage>.</mixed-citation></ref><ref id="vop70301-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vop70301-cit-0009">
+<string-name name-style="western">
+<given-names>J. G.</given-names>
+<surname>Galletti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Miglio</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Guzmán</surname>
+</string-name>, et al., “<article-title>Tear Hyperosmolarity Acts as a Disruptor of Ocular Surface Immune Tolerance in the Context of Dry Eye Disease</article-title>,” <source>Investigative Ophthalmology &amp; Visual Science</source>
+<volume>61</volume>, no. <issue>7</issue> (<year>2020</year>): <fpage>4366</fpage>.</mixed-citation></ref><ref id="vop70301-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vop70301-cit-0010">
+<string-name name-style="western">
+<given-names>A. P.</given-names>
+<surname>Oriá</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. C. S.</given-names>
+<surname>Raposo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. L. L. C.</given-names>
+<surname>Araújo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. B.</given-names>
+<surname>Lima</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Masmali</surname>
+</string-name>, “<article-title>Tear Ferning Test in Healthy Dogs</article-title>,” <source>Veterinary Ophthalmology</source>
+<volume>21</volume>, no. <issue>4</issue> (<year>2018</year>): <fpage>391</fpage>–<lpage>398</lpage>, <pub-id pub-id-type="doi">10.1111/vop.12524</pub-id>.<pub-id pub-id-type="pmid">29111585</pub-id></mixed-citation></ref><ref id="vop70301-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vop70301-cit-0011">
+<string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Veloso</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. P.</given-names>
+<surname>Oriá</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. C. S.</given-names>
+<surname>Raposo</surname>
+</string-name>, et al., “<article-title>The Use of Tear Ferning Test in Cats for Evaluation of Ocular Surface</article-title>,” <source>Acta Veterinaria Scandinavica</source>
+<volume>62</volume>, no. <issue>1</issue> (<year>2020</year>): <elocation-id>23</elocation-id>, <pub-id pub-id-type="doi">10.1186/s13028-020-00523-5</pub-id>.<pub-id pub-id-type="pmcid">PMC7248460</pub-id><pub-id pub-id-type="pmid">32456655</pub-id></mixed-citation></ref><ref id="vop70301-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vop70301-cit-0012">
+<string-name name-style="western">
+<given-names>L. R.</given-names>
+<surname>Silva</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. F.</given-names>
+<surname>Gouveia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. J. T.</given-names>
+<surname>de Fátima</surname>
+</string-name>, et al., “<article-title>Tear Ferning Test in Horses and Its Correlation With Ocular Surface Evaluation</article-title>,” <source>Veterinary Ophthalmology</source>
+<volume>19</volume>, no. <issue>2</issue> (<year>2016</year>): <fpage>117</fpage>–<lpage>123</lpage>, <pub-id pub-id-type="doi">10.1111/vop.12268</pub-id>.<pub-id pub-id-type="pmid">25818834</pub-id></mixed-citation></ref><ref id="vop70301-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vop70301-cit-0013">
+<string-name name-style="western">
+<given-names>N. L.</given-names>
+<surname>Lantyer‐Araujo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. d. J.</given-names>
+<surname>Lacerda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Mendonça</surname>
+</string-name>, et al., “<article-title>Rabbit as an Animal Model for Ocular Surface Disease, Tear Osmolarity, Electrolyte, and Tear Ferning Profiles</article-title>,” <source>Optometry and Vision Science</source>
+<volume>97</volume>, no. <issue>10</issue> (<year>2020</year>): <fpage>847</fpage>, <pub-id pub-id-type="doi">10.1097/OPX.0000000000001583</pub-id>.<pub-id pub-id-type="pmid">33055509</pub-id></mixed-citation></ref><ref id="vop70301-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vop70301-cit-0014">
+<string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Raposo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. D.</given-names>
+<surname>Portela</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Masmali</surname>
+</string-name>, et al., “<article-title>Evaluation of Lacrimal Production, Osmolarity, Crystallization, Proteomic Profile, and Biochemistry of Capuchin Monkeys' Tear Film</article-title>,” <source>Journal of Medical Primatology</source>
+<volume>47</volume>, no. <issue>6</issue> (<year>2018</year>): <fpage>371</fpage>–<lpage>378</lpage>, <pub-id pub-id-type="doi">10.1111/jmp.12368</pub-id>.<pub-id pub-id-type="pmid">30039860</pub-id></mixed-citation></ref><ref id="vop70301-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vop70301-cit-0015">
+<string-name name-style="western">
+<given-names>A. P.</given-names>
+<surname>Oriá</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. d. J.</given-names>
+<surname>Lacerda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. C. S.</given-names>
+<surname>Raposo</surname>
+</string-name>, et al., “<article-title>Comparison of Electrolyte Composition and Crystallization Patterns in Bird and Reptile Tears</article-title>,” <source>Frontiers in Veterinary Science</source>
+<volume>7</volume> (<year>2020</year>): <elocation-id>574</elocation-id>, <pub-id pub-id-type="doi">10.3389/fvets.2020.00574</pub-id>.<pub-id pub-id-type="pmcid">PMC7438592</pub-id><pub-id pub-id-type="pmid">32903625</pub-id></mixed-citation></ref><ref id="vop70301-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vop70301-cit-0016">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Fagehi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. A.</given-names>
+<surname>El‐Hiti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. M.</given-names>
+<surname>Alqarni</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Alanazi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Masmali</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Almubrad</surname>
+</string-name>, “<article-title>Improvement in Tear Ferning Patterns of Sheep Tears After Addition of Various Electrolyte Solutions</article-title>,” <source>Frontiers in Medicine (Lausanne)</source>
+<volume>8</volume> (<year>2021</year>): <elocation-id>721969</elocation-id>, <pub-id pub-id-type="doi">10.3389/fmed.2021.721969</pub-id>.<pub-id pub-id-type="pmcid">PMC8639650</pub-id><pub-id pub-id-type="pmid">34869419</pub-id></mixed-citation></ref><ref id="vop70301-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vop70301-cit-0017">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Rolando</surname>
+</string-name>, “<article-title>Tear Mucus Ferning Test in Normal and Keratoconjunctivitis Sicca Eyes</article-title>,” <source>Chibret International Journal of Ophthalmology</source>
+<volume>2</volume>, no. <issue>4</issue> (<year>1984</year>): <fpage>32</fpage>–<lpage>41</lpage>.</mixed-citation></ref><ref id="vop70301-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="vop70301-cit-0018">
+<string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Masmali</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Murphy</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Purslow</surname>
+</string-name>, “<article-title>Development of a New Grading Scale for Tear Ferning</article-title>,” <source>Contact Lens &amp; Anterior Eye</source>
+<volume>37</volume>, no. <issue>3</issue> (<year>2014</year>): <fpage>178</fpage>–<lpage>184</lpage>, <pub-id pub-id-type="doi">10.1016/j.clae.2013.09.011</pub-id>.<pub-id pub-id-type="pmid">24814055</pub-id></mixed-citation></ref><ref id="vop70301-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vop70301-cit-0019">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Felberg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Cordeiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. H.</given-names>
+<surname>Sato</surname>
+</string-name>, et al., “<article-title>Reprodutibilidade na Classificação do Teste de Cristalização do Filme Lacrimal em Pacientes Com Síndrome de Sjögren</article-title>,” <source>Arquivos Brasileiros de Oftalmologia</source>
+<volume>71</volume> (<year>2008</year>): <fpage>228</fpage>–<lpage>233</lpage>, <pub-id pub-id-type="doi">10.1590/S0004-27492008000200017</pub-id>.<pub-id pub-id-type="pmid">18516423</pub-id></mixed-citation></ref><ref id="vop70301-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vop70301-cit-0020">
+<string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Masmali</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Al‐Bahlal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. A.</given-names>
+<surname>El‐Hiti</surname>
+</string-name>, et al., “<article-title>Repeatability and Diurnal Variation of Tear Ferning Test</article-title>,” <source>Eye &amp; Contact Lens</source>
+<volume>41</volume>, no. <issue>5</issue> (<year>2015</year>): <fpage>262</fpage>, <pub-id pub-id-type="doi">10.1097/ICL.0000000000000116</pub-id>.<pub-id pub-id-type="pmid">25603440</pub-id></mixed-citation></ref><ref id="vop70301-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vop70301-cit-0021">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Norn</surname>
+</string-name>, “<article-title>Quantitative Tear Ferning Methodologic and Experimental Investigations</article-title>,” <source>Acta Ophthalmologica</source>
+<volume>66</volume>, no. <issue>2</issue> (<year>1988</year>): <fpage>201</fpage>–<lpage>205</lpage>, <pub-id pub-id-type="doi">10.1111/j.1755-3768.1988.tb04012.x</pub-id>.<pub-id pub-id-type="pmid">3389095</pub-id></mixed-citation></ref><ref id="vop70301-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vop70301-cit-0022">
+<string-name name-style="western">
+<given-names>T. R.</given-names>
+<surname>Golding</surname>
+</string-name> and <string-name name-style="western">
+<given-names>N. A.</given-names>
+<surname>Brennan</surname>
+</string-name>, “<article-title>The Basis of Tear Ferning</article-title>,” <source>Clinical and Experimental Optometry</source>
+<volume>72</volume>, no. <issue>4</issue> (<year>1989</year>): <fpage>102</fpage>–<lpage>112</lpage>, <pub-id pub-id-type="doi">10.1111/j.1444-0938.1989.tb03069.x</pub-id>.</mixed-citation></ref><ref id="vop70301-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="vop70301-cit-0023">
+<string-name name-style="western">
+<given-names>Y. J.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. H.</given-names>
+<surname>Chang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. Y.</given-names>
+<surname>Tsai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. Y.</given-names>
+<surname>Chen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. P. C.</given-names>
+<surname>Lin</surname>
+</string-name>, “<article-title>Establishment of a Tear Ferning Test Protocol in the Mouse Model</article-title>,” <source>Translational Vision Science &amp; Technology</source>
+<volume>9</volume>, no. <issue>13</issue> (<year>2020</year>): <elocation-id>1</elocation-id>, <pub-id pub-id-type="doi">10.1167/tvst.9.13.1</pub-id>.<pub-id pub-id-type="pmcid">PMC7718818</pub-id><pub-id pub-id-type="pmid">33344045</pub-id></mixed-citation></ref><ref id="vop70301-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vop70301-cit-0024">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Horwath</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Ettinger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bachernegg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Bodner</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Schmut</surname>
+</string-name>, “<article-title>Ocular Ferning Test—Effect of Temperature and Humidity on Tear Ferning Patterns</article-title>,” <source>Ophthalmologica</source>
+<volume>215</volume>, no. <issue>2</issue> (<year>2001</year>): <fpage>102</fpage>–<lpage>107</lpage>, <pub-id pub-id-type="doi">10.1159/000050838</pub-id>.<pub-id pub-id-type="pmid">11244339</pub-id></mixed-citation></ref><ref id="vop70301-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="vop70301-cit-0025">
+<string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Masmali</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Al‐Qhtani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. M.</given-names>
+<surname>Al‐Gasham</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. A.</given-names>
+<surname>El‐Hiti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Purslow</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Murphy</surname>
+</string-name>, “<article-title>Application of a New Grading Scale for Tear Ferning in Non‐Dry Eye and Dry Eye Subjects</article-title>,” <source>Contact Lens &amp; Anterior Eye</source>
+<volume>38</volume>, no. <issue>1</issue> (<year>2015</year>): <fpage>39</fpage>–<lpage>43</lpage>, <pub-id pub-id-type="doi">10.1016/j.clae.2014.09.007</pub-id>.<pub-id pub-id-type="pmid">25305710</pub-id></mixed-citation></ref><ref id="vop70301-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="vop70301-cit-0026">
+<string-name name-style="western">
+<given-names>S. a.</given-names>
+<surname>Tschanz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. h.</given-names>
+<surname>Burri</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E. r.</given-names>
+<surname>Weibel</surname>
+</string-name>, “<article-title>A Simple Tool for Stereological Assessment of Digital Images: The STEPanizer</article-title>,” <source>Journal of Microscopy</source>
+<volume>243</volume>, no. <issue>1</issue> (<year>2011</year>): <fpage>47</fpage>–<lpage>59</lpage>, <pub-id pub-id-type="doi">10.1111/j.1365-2818.2010.03481.x</pub-id>.<pub-id pub-id-type="pmid">21375529</pub-id></mixed-citation></ref><ref id="vop70301-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="vop70301-cit-0027">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Elias</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Hennig</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. E.</given-names>
+<surname>Schwartz</surname>
+</string-name>, “<article-title>Stereology: Applications to Biomedicalresearch</article-title>,” <source>Physiological Reviews</source>
+<volume>51</volume>, no. <issue>1</issue> (<year>1971</year>): <fpage>158</fpage>–<lpage>200</lpage>, <pub-id pub-id-type="doi">10.1152/physrev.1971.51.1.158</pub-id>.<pub-id pub-id-type="pmid">4924033</pub-id></mixed-citation></ref><ref id="vop70301-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="vop70301-cit-0028">
+<string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>West</surname>
+</string-name>, “<article-title>Introduction to Stereology</article-title>,” <source>Cold Spring Harbor Protocols</source>
+<volume>2012</volume>, no. <issue>8</issue> (<year>2012</year>): <elocation-id>pdb.top070623</elocation-id>, <pub-id pub-id-type="doi">10.1101/pdb.top070623</pub-id>.<pub-id pub-id-type="pmid">22854572</pub-id></mixed-citation></ref><ref id="vop70301-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="vop70301-cit-0029">
+<string-name name-style="western">
+<given-names>A. C. D.</given-names>
+<surname>Moraes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. B.</given-names>
+<surname>Andrade</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Salata</surname>
+</string-name>, et al., “<article-title>A Combination of Stereological Methods, Biochemistry and Electron Microscopy for the Investigation of Drug Treatment Effects in Experimental Animals</article-title>,” <source>Journal of Microscopy</source>
+<volume>261</volume>, no. <issue>3</issue> (<year>2016</year>): <fpage>267</fpage>–<lpage>276</lpage>, <pub-id pub-id-type="doi">10.1111/jmi.12329</pub-id>.<pub-id pub-id-type="pmid">26484626</pub-id></mixed-citation></ref><ref id="vop70301-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="vop70301-cit-0030">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Soleimani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Haydar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Cheraqpour</surname>
+</string-name>, et al., “<article-title>In Praise of Povidone‐Iodine Application in Ophthalmology</article-title>,” <source>Survey of Ophthalmology</source>
+<volume>69</volume>, no. <issue>2</issue> (<year>2024</year>): <fpage>211</fpage>–<lpage>223</lpage>, <pub-id pub-id-type="doi">10.1016/j.survophthal.2023.11.002</pub-id>.<pub-id pub-id-type="pmcid">PMC10978307</pub-id><pub-id pub-id-type="pmid">37944600</pub-id></mixed-citation></ref><ref id="vop70301-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="vop70301-cit-0031">
+<string-name name-style="western">
+<given-names>A. E.</given-names>
+<surname>Anghelache‐Dobrescu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. E.</given-names>
+<surname>Toma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. G.</given-names>
+<surname>Bucșan</surname>
+</string-name>, et al., “<article-title>Grading Scales of Conjunctival Inflammation</article-title>,” <source>Diagnostics</source>
+<volume>15</volume>, no. <issue>24</issue> (<year>2025</year>): <elocation-id>3200</elocation-id>, <pub-id pub-id-type="doi">10.3390/diagnostics15243200</pub-id>.<pub-id pub-id-type="pmcid">PMC12731698</pub-id><pub-id pub-id-type="pmid">41464200</pub-id></mixed-citation></ref><ref id="vop70301-bib-0032"><label>32</label><mixed-citation publication-type="book" id="vop70301-cit-0032">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>McManus</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Hermuche</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. R.</given-names>
+<surname>Paiva</surname>
+</string-name>, et al., <source>Distribuição Geográfica de Raças de Ovinos no Brasil e Sua Relação Com Fatores Ambientais e Climáticos, Como a Classificação de Risco Para a Conservação</source> (<publisher-name>ARCO</publisher-name>, <year>2014</year>), <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.bibliotecaagptea.org.br/zootecnia/ovinocultura/livros/DISTRIBUICAO%20GEOGRAFICA%20DE%20RACAS%20DE%20OVINOS%20NO%20BRASIL.pdf" ext-link-type="uri">https://www.bibliotecaagptea.org.br/zootecnia/ovinocultura/livros/DISTRIBUICAO%20GEOGRAFICA%20DE%20RACAS%20DE%20OVINOS%20NO%20BRASIL.pdf</ext-link>.</mixed-citation></ref><ref id="vop70301-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="vop70301-cit-0033">
+<string-name name-style="western">
+<given-names>H. A.</given-names>
+<surname>Miot</surname>
+</string-name>, “<article-title>Análise de Correlação em Estudos Clínicos e Experimentais</article-title>,” <source>Jornal Vascular Brasileiro</source>
+<volume>17</volume> (<year>2018</year>): <fpage>275</fpage>–<lpage>279</lpage>, <pub-id pub-id-type="doi">10.1590/1677-5449.174118</pub-id>.</mixed-citation></ref><ref id="vop70301-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="vop70301-cit-0034">
+<string-name name-style="western">
+<given-names>M. M.</given-names>
+<surname>Mukaka</surname>
+</string-name>, “<article-title>A Guide to Appropriate Use of Correlation Coefficient in Medical Research</article-title>,” <source>Malawi Medical Journal</source>
+<volume>24</volume>, no. <issue>3</issue> (<year>2012</year>): <fpage>69</fpage>–<lpage>71</lpage>.<pub-id pub-id-type="pmcid">PMC3576830</pub-id><pub-id pub-id-type="pmid">23638278</pub-id></mixed-citation></ref><ref id="vop70301-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="vop70301-cit-0035">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Schlegel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Brehm</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W. M.</given-names>
+<surname>Amselgruber</surname>
+</string-name>, “<article-title>IgA and Secretory Component (SC) in the Third Eyelid of Domestic Animals: A Comparative Study</article-title>,” <source>Veterinary Ophthalmology</source>
+<volume>6</volume>, no. <issue>2</issue> (<year>2003</year>): <fpage>157</fpage>–<lpage>161</lpage>, <pub-id pub-id-type="doi">10.1046/j.1463-5224.2003.00284.x</pub-id>.<pub-id pub-id-type="pmid">12753619</pub-id></mixed-citation></ref><ref id="vop70301-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="vop70301-cit-0036">
+<string-name name-style="western">
+<given-names>E. S.</given-names>
+<surname>Almutleb</surname>
+</string-name>, “<article-title>Assessing the Structure of Tear Ferning in a Group of Healthy Young Subjects: A Pilot Study</article-title>,” <source>Open Ophthalmology Journal</source>
+<volume>17</volume>, no. <issue>1</issue> (<year>2023</year>): <elocation-id>e187436412301130</elocation-id>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.openophthalmologyjournal.com/VOLUME/17/ELOCATOR/e187436412301130/FULLTEXT/" ext-link-type="uri">https://www.openophthalmologyjournal.com/VOLUME/17/ELOCATOR/e187436412301130/FULLTEXT/</ext-link>.</mixed-citation></ref><ref id="vop70301-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="vop70301-cit-0037">
+<string-name name-style="western">
+<given-names>F. A.</given-names>
+<surname>Shamsi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Liang</surname>
+</string-name>, et al., “<article-title>Analysis and Comparison of Proteomic Profiles of Tear Fluid From Human, Cow, Sheep, and Camel Eyes</article-title>,” <source>Investigative Ophthalmology &amp; Visual Science</source>
+<volume>52</volume>, no. <issue>12</issue> (<year>2011</year>): <fpage>9156</fpage>–<lpage>9165</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1167/iovs.11-8301</pub-id><pub-id pub-id-type="pmid">22025569</pub-id></mixed-citation></ref><ref id="vop70301-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="vop70301-cit-0038">
+<string-name name-style="western">
+<given-names>J. H.</given-names>
+<surname>Hou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. L.</given-names>
+<surname>Gong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Ma</surname>
+</string-name>, et al., “<article-title>Comparative Clinical Outcomes of Different Therapies for Traumatic Meniscal Tears in Adults: A Protocol for Systematic Review and Network Meta‐Analysis</article-title>,” <source>Medicine</source>
+<volume>101</volume>, no. <issue>2</issue> (<year>2022</year>): <elocation-id>e28557</elocation-id>, <pub-id pub-id-type="doi">10.1097/MD.0000000000028557</pub-id>.<pub-id pub-id-type="pmcid">PMC8757970</pub-id><pub-id pub-id-type="pmid">35029222</pub-id></mixed-citation></ref><ref id="vop70301-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="vop70301-cit-0039">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Burgos‐Blasco</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Vidal‐Villegas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Saenz‐Frances</surname>
+</string-name>, et al., “<article-title>Cytokine Profile in Tear and Aqueous Humor of Primary Open‐Angle Patients as a Prognostic Factor for Trabeculectomy Outcome</article-title>,” <source>European Journal of Ophthalmology</source>
+<volume>32</volume>, no. <issue>5</issue> (<year>2022</year>): <fpage>2994</fpage>–<lpage>3004</lpage>, <pub-id pub-id-type="doi">10.1177/11206721211055965</pub-id>.<pub-id pub-id-type="pmid">34812085</pub-id></mixed-citation></ref><ref id="vop70301-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="vop70301-cit-0040">
+<string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Moore</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. T.</given-names>
+<surname>Vasey</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. A.</given-names>
+<surname>Dartt</surname>
+</string-name>, et al., “<article-title>Effect of Tear Hyperosmolarity and Signs of Clinical Ocular Surface Pathology Upon Conjunctival Goblet Cell Function in the Human Ocular Surface</article-title>,” <source>Investigative Ophthalmology &amp; Visual Science</source>
+<volume>52</volume>, no. <issue>9</issue> (<year>2011</year>): <fpage>6174</fpage>–<lpage>6180</lpage>, <pub-id pub-id-type="doi">10.1167/iovs.10-7022</pub-id>.<pub-id pub-id-type="pmid">21519030</pub-id></mixed-citation></ref><ref id="vop70301-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="vop70301-cit-0041">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Kosina‐Hagyó</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Veres</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Fodor</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Mezei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Csákány</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Németh</surname>
+</string-name>, “<article-title>Tear Film Function in Patients With Seasonal Allergic Conjunctivitis Outside the Pollen Season</article-title>,” <source>International Archives of Allergy and Immunology</source>
+<volume>157</volume>, no. <issue>1</issue> (<year>2012</year>): <fpage>81</fpage>–<lpage>88</lpage>, <pub-id pub-id-type="doi">10.1159/000324657</pub-id>.<pub-id pub-id-type="pmid">21912177</pub-id></mixed-citation></ref><ref id="vop70301-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="vop70301-cit-0042">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Julio</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Lluch</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Pujol</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. D.</given-names>
+<surname>Merindano</surname>
+</string-name>, “<article-title>Effects of Tear Hyperosmolarity on Conjunctival Cells in Mild to Moderate Dry Eye</article-title>,” <source>Ophthalmic and Physiological Optics</source>
+<volume>32</volume>, no. <issue>4</issue> (<year>2012</year>): <fpage>317</fpage>–<lpage>323</lpage>, <pub-id pub-id-type="doi">10.1111/j.1475-1313.2012.00915.x</pub-id>.<pub-id pub-id-type="pmid">22620852</pub-id></mixed-citation></ref><ref id="vop70301-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="vop70301-cit-0043">
+<string-name name-style="western">
+<given-names>S. C.</given-names>
+<surname>Pflugfelder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. S.</given-names>
+<surname>De Paiva</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q. L.</given-names>
+<surname>Moore</surname>
+</string-name>, et al., “<article-title>Aqueous Tear Deficiency Increases Conjunctival Interferon‐γ (IFN‐γ) Expression and Goblet Cell Loss</article-title>,” <source>Investigative Ophthalmology &amp; Visual Science</source>
+<volume>56</volume>, no. <issue>12</issue> (<year>2015</year>): <fpage>7545</fpage>–<lpage>7550</lpage>, <pub-id pub-id-type="doi">10.1167/iovs.15-17627</pub-id>.<pub-id pub-id-type="pmcid">PMC4669202</pub-id><pub-id pub-id-type="pmid">26618646</pub-id></mixed-citation></ref><ref id="vop70301-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="vop70301-cit-0044">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ren</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Tian</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Shi</surname>
+</string-name>, et al., “<article-title>Evaluation of Ocular Surface Inflammation and Systemic Conditions in Patients With Systemic Lupus Erythematosus: A Cross‐Sectional Study</article-title>,” <source>BMC Ophthalmology</source>
+<volume>24</volume>, no. <issue>1</issue> (<year>2024</year>): <elocation-id>492</elocation-id>, <pub-id pub-id-type="doi">10.1186/s12886-024-03760-8</pub-id>.<pub-id pub-id-type="pmcid">PMC11556210</pub-id><pub-id pub-id-type="pmid">39533209</pub-id></mixed-citation></ref><ref id="vop70301-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="vop70301-cit-0045">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Duan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yuan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Xiao</surname>
+</string-name>, “<article-title>Imaging Assessment of Conjunctival Goblet Cells in Dry Eye Disease</article-title>,” <source>Clinical &amp; Experimental Ophthalmology</source>
+<volume>52</volume>, no. <issue>5</issue> (<year>2024</year>): <fpage>576</fpage>–<lpage>588</lpage>, <pub-id pub-id-type="doi">10.1111/ceo.14379</pub-id>.<pub-id pub-id-type="pmid">38553944</pub-id></mixed-citation></ref><ref id="vop70301-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="vop70301-cit-0046">
+<string-name name-style="western">
+<given-names>C. S.</given-names>
+<surname>De Paiva</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Raince</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>McClellan</surname>
+</string-name>, et al., “<article-title>Homeostatic Control of Conjunctival Mucosal Goblet Cells by NKT‐Derived IL‐13</article-title>,” <source>Mucosal Immunology</source>
+<volume>4</volume>, no. <issue>4</issue> (<year>2011</year>): <fpage>397</fpage>–<lpage>408</lpage>, <pub-id pub-id-type="doi">10.1038/mi.2010.82</pub-id>.<pub-id pub-id-type="pmcid">PMC3577073</pub-id><pub-id pub-id-type="pmid">21178983</pub-id></mixed-citation></ref></ref-list></back></article>

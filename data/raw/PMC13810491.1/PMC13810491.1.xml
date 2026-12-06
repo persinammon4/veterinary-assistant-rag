@@ -1,0 +1,609 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="jbt71182" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Biochem Mol Toxicol</journal-id><journal-id journal-id-type="iso-abbrev">J Biochem Mol Toxicol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">9717231</journal-id><journal-id journal-id-type="publisher-id">JBT</journal-id><journal-title-group><journal-title>Journal of Biochemical and Molecular Toxicology</journal-title></journal-title-group><issn pub-type="ppub">1095-6670</issn><issn pub-type="epub">1099-0461</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13810491</article-id><article-id pub-id-type="pmcid-ver">PMC13810491.1</article-id><article-id pub-id-type="pmcaid">13810491</article-id><article-id pub-id-type="pmcaiid">13810491</article-id><article-id pub-id-type="pmid">43096074</article-id><article-id pub-id-type="doi">10.1002/jbt.71182</article-id><article-id pub-id-type="publisher-id">JBT71182</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Astaxanthin Alleviates Polystyrene Nanoplastic–Induced Intestinal Epithelial Cell Senescence by Modulating Oxidative Stress and Telomere Homeostasis</article-title></title-group><contrib-group><contrib id="jbt71182-cr-0001" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="C">Chenhui</given-names></name><xref rid="jbt71182-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jbt71182-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jbt71182-cr-0002" contrib-type="author"><name name-style="western"><surname>Zhu</surname><given-names initials="C">Cuipeng</given-names></name><xref rid="jbt71182-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jbt71182-cr-0003" contrib-type="author"><name name-style="western"><surname>Zhu</surname><given-names initials="C">Chuyang</given-names></name><xref rid="jbt71182-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jbt71182-cr-0004" contrib-type="author"><name name-style="western"><surname>Yuan</surname><given-names initials="L">Long</given-names></name><xref rid="jbt71182-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jbt71182-cr-0005" contrib-type="author"><name name-style="western"><surname>Meng</surname><given-names initials="F">Fanfan</given-names></name><xref rid="jbt71182-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="jbt71182-cr-0006" contrib-type="author" corresp="yes"><name name-style="western"><surname>Cai</surname><given-names initials="D">Demin</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0500-5292</contrib-id><xref rid="jbt71182-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jbt71182-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="jbt71182-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><address><email>demincai@yzu.edu.cn</email></address></contrib></contrib-group><aff id="jbt71182-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>Guangling College, Yangzhou University</institution>
+<city>Yangzhou</city>
+<country country="CN">China</country>
+</aff><aff id="jbt71182-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>College of Animal Science and Technology, Yangzhou University</institution>
+<city>Yangzhou</city>
+<country country="CN">China</country>
+</aff><aff id="jbt71182-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>College of Veterinary Medicine, Yangzhou University</institution>
+<city>Yangzhou</city>
+<country country="CN">China</country>
+</aff><aff id="jbt71182-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<institution>Jiangsu Interdisciplinary Center for Zoonoses and Biosafety, Yangzhou University</institution>
+<city>Yangzhou</city>
+<country country="CN">China</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold> Demin Cai (<email>demincai@yzu.edu.cn</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>26</day><month>11</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>12</month><year>2026</year></pub-date><volume>40</volume><issue seq="20">12</issue><issue-id pub-id-type="pmc-issue-id">526018</issue-id><issue-id pub-id-type="doi">10.1002/jbt.v40.12</issue-id><elocation-id>e71182</elocation-id><history><date date-type="rev-recd"><day>18</day><month>9</month><year>2026</year></date><date date-type="received"><day>14</day><month>3</month><year>2026</year></date><date date-type="accepted"><day>16</day><month>10</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>26</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>27</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-12-01 02:26:17.420"><day>01</day><month>12</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Journal of Biochemical and Molecular Toxicology</italic> published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made. All other rights reserved, including rights for text and data mining and training of artificial intelligence technologies or similar technologies.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="JBT-40-e71182.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:JBT-40-e71182.pdf"/><abstract><title>ABSTRACT</title><p>Microplastics and nanoplastics are widespread environmental contaminants that may threaten intestinal health. Polystyrene nanoplastics (PS), due to their small size and high cellular uptake, exhibit high bioavailability in intestinal epithelial cells. However, their role in telomere dysfunction–mediated cellular senescence remains unclear. In this study, porcine ileal epithelial IPI‐2I cells were used to investigate the effects of PS on oxidative stress, telomere function, and cellular senescence, as well as the protective role of astaxanthin (AST). PS exposure significantly reduced cell viability and induced oxidative stress. Transcriptomic analysis revealed alterations in pathways related to oxidative stress, DNA damage response (DDR), and telomere maintenance. PS treatment induced oxidative DNA damage, telomere dysfunction, and cellular senescence. AST co‐treatment markedly alleviated these adverse effects. Importantly, N‐acetyl‐l‐cysteine (NAC)‐mediated ROS scavenging confirmed the critical role of oxidative stress in PS‐induced telomere dysfunction and cellular senescence. These findings suggest that oxidative stress is an important contributor to PS‐induced telomere dysfunction and cellular senescence and further support the potential of AST as a protective nutritional strategy against microplastic‐induced intestinal toxicity.</p></abstract><abstract abstract-type="graphical"><p>Polystyrene nanoplastics trigger oxidative stress and telomere dysfunction, promoting senescence in intestinal epithelial cells. Astaxanthin mitigates these toxic effects by reducing oxidative stress and restoring telomere homeostasis, suggesting its potential role in protecting against nanoplastic‐induced intestinal toxicity.<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="JBT-40-e71182-g007.webp"/></boxed-text>
+</p></abstract><kwd-group><kwd id="jbt71182-kwd-0001">astaxanthin</kwd><kwd id="jbt71182-kwd-0002">cellular senescence</kwd><kwd id="jbt71182-kwd-0003">oxidative stress</kwd><kwd id="jbt71182-kwd-0004">polystyrene nanoplastics</kwd><kwd id="jbt71182-kwd-0005">telomere dysfunction</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>National Key R&amp;D Program of China</institution></institution-wrap>
+</funding-source><award-id>2023YFD1301200</award-id><award-id>2026YFE0160600</award-id><award-id>2023YFD1801100</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>National Natural Science Foundation of China</institution><institution-id institution-id-type="doi">10.13039/501100001809</institution-id></institution-wrap>
+</funding-source><award-id>32202717</award-id></award-group><award-group id="funding-0003"><funding-source>
+<institution-wrap><institution>Natural Science Foundation of Jiangsu Province</institution><institution-id institution-id-type="doi">10.13039/501100004608</institution-id></institution-wrap>
+</funding-source><award-id>BK20220582</award-id></award-group></funding-group><counts><fig-count count="8"/><table-count count="1"/><page-count count="15"/><word-count count="8153"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:26.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="jbt71182-sec-0010"><label>1</label><title>Introduction</title><p>Plastic products are widely used in modern society owing to their low cost, stable performance, and broad range of applications [<xref rid="jbt71182-bib-0001" ref-type="bibr">1</xref>]. However, plastics are difficult to completely degrade in the environment, and prolonged weathering and mechanical fragmentation can gradually generate microplastics and nanoplastics [<xref rid="jbt71182-bib-0002" ref-type="bibr">2</xref>]. In recent years, numerous studies have confirmed the widespread presence of microplastics and nanoplastics in marine, freshwater, terrestrial, and atmospheric environments, and their potential ecological and health risks have become a major research focus in the fields of environmental science and biomedicine. Compared with micrometer‐sized particles, nanoplastics, due to their smaller size, are more likely to cross biological barriers and be internalized by cells, and are therefore considered to possess higher bioavailability and potential toxicity [<xref rid="jbt71182-bib-0003" ref-type="bibr">3</xref>].</p><p>Polystyrene is one of the most common types of plastics detected in the environment, and its nanoscale particles are frequently identified in both environmental and biological systems. Compared with conventional soluble toxicants, nanoplastics exhibit distinct biological behaviors due to their nanoscale size and surface properties [<xref rid="jbt71182-bib-0004" ref-type="bibr">4</xref>]. They can be internalized via endocytic pathways, followed by intracellular trafficking and accumulation in specific subcellular compartments [<xref rid="jbt71182-bib-0005" ref-type="bibr">5</xref>]. Due to their limited degradability, nanoplastics may persist within cells, resulting in sustained and spatially localized cellular stress. These features may contribute to differences in their biological effects compared with transient exposure to traditional toxicants [<xref rid="jbt71182-bib-0006" ref-type="bibr">6</xref>]. Previous studies have demonstrated that PS can enter organisms through ingestion and accumulate in the intestinal tract [<xref rid="jbt71182-bib-0007" ref-type="bibr">7</xref>]. Intestinal epithelial cells serve as the first line of defense between the host and the external environment and play a critical role in nutrient absorption, immune defense, and maintenance of intestinal homeostasis [<xref rid="jbt71182-bib-0008" ref-type="bibr">8</xref>]. Therefore, elucidating the potential toxicity of PS toward intestinal epithelial cells and the underlying mechanisms is of great importance for assessing microplastic‐associated health risks.</p><p>Accumulating evidence indicates that PS exposure can induce oxidative stress, inflammatory responses, mitochondrial dysfunction, and cell death in various cellular models [<xref rid="jbt71182-bib-0009" ref-type="bibr">9</xref>]. However, most existing studies have primarily focused on acute toxicity or changes in cell viability, while insufficient attention has been paid to whether PS exposure induces cellular senescence and to the associated molecular mechanisms. Cellular senescence is a stable state of cell cycle arrest triggered by multiple stressors and is characterized by alterations in cell cycle regulatory factors, metabolic reprogramming, and functional decline [<xref rid="jbt71182-bib-0010" ref-type="bibr">10</xref>]. Increasing evidence suggests that cellular senescence plays a critical role in intestinal dysfunction and barrier impairment [<xref rid="jbt71182-bib-0011" ref-type="bibr">11</xref>]. Therefore, investigating whether microplastics contribute to intestinal injury through the induction of cellular senescence is of significant scientific interest.</p><p>Telomeres are specialized structures located at the ends of chromosomes, consisting of repetitive DNA sequences and associated binding proteins, and play a crucial role in protecting chromosomal integrity and maintaining genomic stability. Telomere shortening and dysfunction of telomere maintenance are considered key driving factors of cellular senescence [<xref rid="jbt71182-bib-0012" ref-type="bibr">12</xref>]. Telomeres are highly sensitive to oxidative stress, as reactive oxygen species can directly damage telomeric DNA, leading to accelerated telomere shortening and activation of DDR signaling pathways [<xref rid="jbt71182-bib-0013" ref-type="bibr">13</xref>]. Although emerging evidence suggests that environmental pollutants may disrupt cellular homeostasis through telomere‐related mechanisms, whether PS impair telomere homeostasis in intestinal epithelial cells and the role of this process in cellular senescence remain poorly understood.</p><p>AST is a natural carotenoid widely distributed in algae, crustaceans, and fish. Its molecular structure contains multiple conjugated double bonds and polar end groups, conferring strong free radical scavenging capacity [<xref rid="jbt71182-bib-0014" ref-type="bibr">14</xref>]. Due to its lipophilic nature, AST can readily incorporate into biological membranes and may localize to mitochondria, enhancing its ability to eliminate intracellular reactive oxygen species (ROS) and protect cellular components from oxidative damage [<xref rid="jbt71182-bib-0015" ref-type="bibr">15</xref>, <xref rid="jbt71182-bib-0016" ref-type="bibr">16</xref>]. Numerous studies have shown that AST exerts antioxidant, anti‐inflammatory, and cytoprotective effects in various disease and stress models. For example, in models of neurotoxicity, liver injury, and intestinal inflammation associated with oxidative stress, AST improves cellular function by regulating redox balance and related signaling pathways [<xref rid="jbt71182-bib-0017" ref-type="bibr">17</xref>, <xref rid="jbt71182-bib-0018" ref-type="bibr">18</xref>, <xref rid="jbt71182-bib-0019" ref-type="bibr">19</xref>, <xref rid="jbt71182-bib-0020" ref-type="bibr">20</xref>]. However, it remains unclear whether AST can alleviate microplastic‐induced intestinal epithelial cell injury, especially through mechanisms involving telomere homeostasis and cellular senescence.</p><p>Based on this background, the present study employed porcine ileal epithelial IPI‐2I cells as an in vitro model. Porcine intestinal epithelial cells share high physiological and morphological similarity with human intestinal epithelium and are widely used as a relevant in vitro model for studying intestinal barrier function and xenobiotic responses. The effects of PS exposure on oxidative stress, telomere homeostasis, and cellular senescence were systematically investigated, and the protective effects of AST were evaluated. Furthermore, the involvement of oxidative stress in PS‐induced telomere dysfunction and senescence was validated using the ROS scavenger NAC. By integrating cellular functional assays, biochemical analyses, transcriptomic approaches, and telomere‐related experiments, this study identifies oxidative stress‐mediated telomere dysfunction as a potential mechanism underlying PS‐induced cellular senescence.</p></sec><sec sec-type="materials-and-methods" id="jbt71182-sec-0020"><label>2</label><title>Materials and Methods</title><sec id="jbt71182-sec-0030"><label>2.1</label><title>Polystyrene Nanoplastics and Astaxanthin</title><p>PS with a nominal diameter of 100 nm were purchased from the Base Line Chrom Technology Research Center (Cat. No.6‐1‐0010). The PS used in this study consisted of nanoscale particles without any surface functionalization. Prior to use, the PS suspension was thoroughly vortexed and sonicated for 10 min to minimize particle aggregation and ensure homogeneous dispersion in the culture medium. All PS suspensions were freshly prepared before each experiment.</p><p>AST, a naturally derived carotenoid, was obtained from ChemFaces (purity ≥ 98%; Product No. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="CFN90096">CFN90096</ext-link>; CAS No. 472‐61‐7). AST was dissolved in anhydrous dimethyl sulfoxide (DMSO) to prepare a high‐concentration stock solution, which was aliquoted and stored at −20°C under light‐protected conditions. Before use, the stock solution was serially diluted with complete culture medium to the desired working concentrations, ensuring that the final concentration of DMSO was consistent across all treatment groups and did not exceed 0.1%.</p></sec><sec id="jbt71182-sec-0040"><label>2.2</label><title>Cell Culture and Experimental Design</title><p>The porcine ileal epithelial cell line IPI‐2I (official cell line name: IPI‐2I; <italic toggle="yes">Sus scrofa</italic>, male; tissue of origin: small intestine, ileum; RRID: CVCL_3826; ECACC Cat. No. 93100622) was purchased from the European Collection of Authenticated Cell Cultures (ECACC) in August 2022. During routine cell culture, the cells were monitored before each experiment for their morphological characteristics, growth status, and overall culture condition. Experiments were conducted only when the cells exhibited normal growth characteristics and no apparent signs of contamination were observed. Cells were cultured in DMEM (Cytiva, Sweden; Cat. No. SH30243.01) supplemented with 10% fetal bovine serum (Ozfan, China; Cat. No. FBSKM0503) and 1% penicillin–streptomycin solution (Solarbio, China; Cat. No. P7630) and maintained in a humidified incubator at 37°C with 5% CO<sub>2</sub>. Experiments were conducted when cell confluence reached approximately 70%–80%.</p><p>Cells were divided into four groups: vehicle control group, an AST‐alone treatment group (10 μM), a PS‐treated group (2000 μg/mL), and an AST + PS co‐treatment group. Different concentrations of PS (1000–3000 μg/mL) were initially evaluated to determine an appropriate exposure dose, and 2000 μg/mL was selected for subsequent experiments based on the cell viability results. The AST‐alone experiments were performed to evaluate the effects of AST on the growth status of IPI‐2I cells at different concentrations (5 and 10 μM) and exposure durations (24, 48, and 72 h). In the mitigation experiments, cells were co‐treated with AST and PS according to the experimental design for 48 h. Each experiment was conducted with at least three independent biological replicates.</p><p>To further investigate the role of oxidative stress in PS‐induced telomere dysfunction and cellular senescence, an additional mechanistic validation experiment was performed using NAC (MedChemExpress, USA; Cat. No. HY‐B0215), a well‐established ROS scavenger. Cells were divided into five groups: vehicle, NAC (2 mM), PS (2000 μg/mL), NAC + PS, and AST + PS + NAC. Cells were pretreated with NAC for 1 h prior to PS and/or AST exposure and subsequently incubated for 48 h under the same culture conditions. ROS levels, oxidative DNA damage, telomere length, telomerase activity, and cellular senescence were subsequently assessed.</p></sec><sec id="jbt71182-sec-0050"><label>2.3</label><title>Cell Counting and Assessment of Growth Status</title><p>Changes in cell number were evaluated by microscopic observation combined with image analysis. Cells were seeded in 12‐well plates at a density of 1.5 × 10<sup>5</sup> cells per well and allowed to adhere overnight. Images of randomly selected fields were captured at 24 and 48 h post‐treatment using an inverted microscope. Cell numbers were quantified using ImageJ software and normalized to the vehicle. In addition, overall cell growth status was assessed based on cell density and morphological characteristics to support subsequent analyses of cell viability and survival.</p></sec><sec id="jbt71182-sec-0060"><label>2.4</label><title>Cell Viability Assay (CCK‐8)</title><p>Cell viability was assessed using the Cell Counting Kit‐8 (CCK‐8; GLPBio, USA; Cat. No. GK10001) assay. Briefly, cells were seeded into 96‐well plates at a density of 1 × 10<sup>4</sup> cells per well and allowed to adhere overnight prior to treatment. After treatment, 10 μL of CCK‐8 working solution was added to each well, followed by incubation at 37°C for 2 h. Absorbance was measured at 450 nm using a microplate reader. Blank wells were included to correct for background signals, and the results were normalized to the vehicle.</p></sec><sec id="jbt71182-sec-0070"><label>2.5</label><title>Cell Morphology Observation and Calcein‐AM Live Cell Staining</title><p>Cell morphology was observed and recorded using an inverted phase‐contrast microscope, with particular attention to cell density, arrangement, and morphological changes such as cell shrinkage or detachment.</p><p>For Calcein‐AM staining, cells were seeded in 12‐well plates at a density of 1.5 × 10<sup>5</sup> cells per well and allowed to adhere overnight prior to treatment. Calcein‐AM (Beyotime Biotechnology, China; Cat. No. C2012) was diluted with serum‐free culture medium to a final working concentration of 2 μM before use.</p><p>After treatment, cells were gently washed with PBS and incubated with freshly prepared Calcein‐AM working solution at 37°C for 40 min in the dark. The staining solution was then removed and replaced with pre‐warmed culture medium, followed by an additional incubation at 37°C for 30 min to allow intracellular de‐esterification of Calcein‐AM. Cells were subsequently washed three times with PBS and maintained in serum‐free culture medium.</p><p>Fluorescence images were captured using an inverted fluorescence microscope. Multiple random fields were selected, and the proportion of Calcein‐AM–positive cells was quantified using ImageJ software.</p></sec><sec id="jbt71182-sec-0080"><label>2.6</label><title>Measurement of Intracellular ROS Levels and Oxidative Stress–Related Parameters</title><p>Intracellular ROS levels were measured using a ROS detection kit (Solarbio, China; Cat. No. CA1410). Cells were seeded in 6‐well plates at a density of 2.5 × 10<sup>5</sup> cells per well and allowed to adhere overnight prior to treatment. After treatment, cells were incubated with a ROS probe working solution at a final concentration of 10 μM at 37°C for 30 min in the dark. Following incubation, cells were washed three times with PBS to remove excess probe.</p><p>Fluorescence images were captured using an inverted fluorescence microscope, and intracellular ROS levels were quantified based on fluorescence intensity using ImageJ software.</p><p>In addition, oxidative stress–related biochemical parameters were measured using commercial assay kits, including superoxide dismutase (T‐SOD) activity (Nanjing Jiancheng Bioengineering Institute, China; Cat. No. A001‐1), glutathione peroxidase (GSH‐Px) activity (Nanjing Jiancheng Bioengineering Institute, China; Cat. No. A005‐1), and malondialdehyde (MDA) content (Nanjing Jiancheng Bioengineering Institute, China; Cat. No. A003‐1). All assays were performed according to the manufacturers' instructions, and the results were normalized to total protein concentration.</p></sec><sec id="jbt71182-sec-0090"><label>2.7</label><title>RNA Extraction and Transcriptomic Sequencing Analysis</title><p>Total RNA was extracted from IPI‐2I cells in each treatment group according to the manufacturer's instructions. After quality assessment, sequencing libraries were constructed and subjected to paired‐end sequencing on an Illumina platform by Wuhan Yingzi Gene Technology Co. Ltd. RNA‐seq analysis was performed using three independent biological replicates per group.</p><p>The raw sequencing data were processed by quality control and filtering before downstream bioinformatics analysis. Differential expression analysis was performed using DESeq. 2 software, with differentially expressed genes (DEGs) defined as those with |log<sub>2</sub> fold change | ≥ 1 and adjusted p‐value (false discovery rate, FDR) &lt; 0.05. The identified DEGs were subjected to Gene Ontology (GO) functional annotation to characterize transcriptional alterations under different treatment conditions.</p><p>In addition, Gene Set Enrichment Analysis (GSEA) was conducted based on the entire gene expression matrix to evaluate global changes in specific biological pathways across treatment groups. Statistical analysis and data visualization were mainly performed using an online bioinformatics analysis platform (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.bioinformatics.com.cn" ext-link-type="uri">http://www.bioinformatics.com.cn</ext-link>).</p></sec><sec id="jbt71182-sec-0100"><label>2.8</label><title>Telomere Length Measurement</title><p>Genomic DNA was extracted from cells using a commercial DNA extraction kit (TIANGEN, China; Cat. No. A0223A). Telomere repeat sequences (<italic toggle="yes">Telomere</italic>) and the single‐copy reference gene <italic toggle="yes">36B4</italic> were amplified using specific primers, as listed in Table <xref rid="jbt71182-tbl-0001" ref-type="table">1</xref>. Quantitative PCR reactions were performed using SYBR Green Master Mix (TransGen Biotech, China; Cat. No. AQ602), forward and reverse primers, and template DNA. The amplification protocol consisted of an initial denaturation at 94°C for 30 s, followed by 40 cycles of 94°C for 5 s and 60°C for 30 s, with subsequent melt curve analysis to confirm amplification specificity. Telomere length was expressed as the telomere‐to‐single‐copy gene (T/S) ratio, and the mean T/S values were compared among different groups. All samples were analyzed in replicates to ensure reliability.</p><table-wrap position="float" id="jbt71182-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Primer sequences for telomere length measurement by qPCR.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Gene name</th><th align="center" valign="bottom" rowspan="1" colspan="1">Primer sequence (5'–3')</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Telomere</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Forward: CGGTTTGTTTGGGTTTGGGTTTGGGTTTGGGTTTGGGTT</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Reverse: GGCTTGCCTTACCCTTACCCTTACCCTTACCCTTACCCT</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">36B4</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Forward: TGAAGTGCTTGACATCACCGAGGA</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Reverse: CTGCAGACATACGCTGGCAACATT</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="jbt71182-sec-0110"><label>2.9</label><title>Telomerase Activity Assay</title><p>Telomerase activity was measured using a commercial ELISA kit (Hengyuan Biotechnology, China; Cat. No. HB284X‐Pg) according to the manufacturer's instructions. Briefly, cells were collected, washed with phosphate‐buffered saline (PBS), and resuspended in cold PBS. Cell lysis was achieved by three repeated freeze–thaw cycles (− 80°C to room temperature) to ensure complete disruption. The lysates were then centrifuged at 10,000<italic toggle="yes">g</italic> for 10 min at 4°C to remove cell debris, and the supernatants were collected for subsequent analysis.</p><p>For the assay, standards were prepared by serial dilution, and samples were added to enzyme‐linked immunosorbent assay plates. The plates were incubated at 37°C for 30 min, followed by washing steps and the addition of enzyme‐linked reagents, with further incubation at 37°C for 30 min. After additional washing, chromogenic substrates were added and incubated at 37°C in the dark for 20 min for color development. The reaction was terminated by adding stop solution, and absorbance was measured at 450 nm using a microplate reader within 15 min. Telomerase activity was calculated based on the standard curve.</p></sec><sec id="jbt71182-sec-0120"><label>2.10</label><title>Western Blot Analysis</title><p>Total protein was extracted from IPI‐2I cells, and protein concentrations were determined using a BCA protein assay kit (Phygene, China; Cat. No. PH0326). Equal amounts of protein samples (30 μg) were separated by SDS–PAGE and subsequently transferred onto PVDF membranes. After transfer, the membranes were blocked with 5% non‐fat milk for 1 h at room temperature.</p><p>The membranes were then incubated overnight at 4°C on a shaker with the following primary antibodies: anti‐TERF1 (ABclonal; Cat. No. A0137; 1:1000), anti‐TERF2 (ABclonal; Cat. No. A16316; 1:1000), anti‐POT1 (Zenbio; Cat. No. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="R25421">R25421</ext-link>; 1:1000), anti‐p21 (Zenbio; Cat. No. R381102; 1:1000), anti‐p53 (Absea; Cat. No. 2401264419 G; 1:1000), anti‐γ‐H2AX (ABclonal; Cat. No. AP0687; 1:7000), and anti‐β‐actin (Proteintech; Cat. No. 66009‐1‐Ig; 1:20,000), which was used as the internal loading control.</p><p>Following primary antibody incubation, the PVDF membranes were washed three times with TBST at room temperature for 10 min each. The membranes were then incubated with the appropriate HRP‐conjugated secondary antibodies for 1 h at room temperature on a shaker. After additional washing, protein bands were visualized using an enhanced chemiluminescence (ECL) detection reagent (Theorell, China; Cat. No. ATYH28134). Band intensities were quantified using ImageJ software.</p></sec><sec id="jbt71182-sec-0130"><label>2.11</label><title>Immunofluorescence Staining</title><p>Cells were seeded in 6‐well plates at a density of 2.5 × 10<sup>5</sup> cells per well and allowed to adhere overnight prior to treatment. After treatment, cells were fixed with 4% paraformaldehyde, permeabilized with 0.1% Triton X‐100, and blocked with 5% bovine serum albumin (BSA) at room temperature. Cells were then incubated overnight at 4°C with primary antibodies against γ‐H2AX (ABclonal; Cat. No. AP0687; 1:1000) and TERF2 (Zenbio; Cat. No. R382367; 1:50). After washing with PBS, cells were incubated with fluorescence‐labeled secondary antibodies at room temperature for 1 h in the dark. Nuclei were counterstained with DAPI. Images were acquired using a confocal microscope, and the distribution and colocalization of fluorescence signals were analyzed.</p></sec><sec id="jbt71182-sec-0140"><label>2.12</label><title>Senescence‐Associated β‐Galactosidase (SA‐β‐gal) Staining</title><p>Cellular senescence was evaluated using a SA‐β‐gal staining kit (Beyotime, China; Cat. No. C0602). Cells were seeded in 6‐well plates at a density of 2.5 × 10<sup>5</sup> cells per well and allowed to adhere overnight prior to treatment. After treatment, cells were washed with PBS, fixed, and stained according to the manufacturer's protocol.</p><p>Following staining, cells were incubated overnight at 37°C in a CO<sub>2</sub>‐free incubator under light‐protected conditions. Cells were then observed and imaged using a light microscope. Three random fields were selected, and blue‐stained positive cells were counted. The percentage of SA‐β‐gal–positive cells relative to the total cell number was calculated to assess the degree of cellular senescence.</p></sec><sec id="jbt71182-sec-0150"><label>2.13</label><title>Determination of 8‐Hydroxy‐2′‐Deoxyguanosine (8‐OHdG) Levels</title><p>Intracellular 8‐OHdG levels were measured using a commercial ELISA kit (Jinhengnuo Biotechnology, China; Cat. No. JHN92543) according to the manufacturer's instructions. Briefly, treated IPI‐2I cells were collected, washed with cold PBS, and lysed by repeated freeze–thaw cycles. After centrifugation (3000<italic toggle="yes">g</italic>, 15 min), the supernatants were collected for analysis. Samples and standards were added to ELISA plates and incubated with detection antibody and SABC working solution sequentially. After TMB color development, the reaction was terminated and absorbance was measured at 450 nm using a microplate reader. The 8‐OHdG levels were calculated according to the standard curve and expressed relative to the vehicle.</p></sec><sec id="jbt71182-sec-0160"><label>2.14</label><title>Statistical Analysis</title><p>All experimental data are presented as mean ± standard deviation (SD). Statistical analyses were performed using GraphPad Prism software. Differences among groups were analyzed using one‐way analysis of variance (ANOVA), followed by Tukey's multiple comparison test for post hoc analysis.</p><p>Prior to parametric analysis, data were assessed for normality using the Shapiro–Wilk test and for homogeneity of variance using Levene's test, where applicable. A value of <italic toggle="yes">p</italic> &lt; 0.05 was considered statistically significant. All experiments were performed with at least three independent biological replicates.</p></sec></sec><sec sec-type="results" id="jbt71182-sec-0170"><label>3</label><title>Results</title><sec id="jbt71182-sec-0180"><label>3.1</label><title>AST Improves Cell Growth Status and Viability in PS‐Treated IPI‐2I Cells</title><p>To determine an appropriate PS exposure concentration for subsequent experiments, IPI‐2I cells were treated with increasing concentrations of PS (1000–3000 μg/mL) for 48 h. Calcein‐AM staining showed a gradual reduction in viable cell numbers with increasing PS concentration (Figure <xref rid="jbt71182-fig-0001" ref-type="fig">1A</xref>). Consistently, CCK‐8 analysis revealed a concentration‐dependent decrease in cell viability, with significant reductions observed at 2000 μg/mL and higher concentrations compared with the vehicle (Figure <xref rid="jbt71182-fig-0001" ref-type="fig">1B</xref>). Based on these results, 2000 μg/mL PS was selected for subsequent experiments because it induced evident cytotoxicity while maintaining sufficient cell survival.</p><fig position="float" fig-type="Figure" id="jbt71182-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Determination of PS exposure concentration and evaluation of AST cytocompatibility in IPI‐2I cells. (A) Representative Calcein‐AM staining images of IPI‐2I cells exposed to different concentrations of PS (0, 1000, 1500, 2000, 2500, and 3000 μg/mL) for 48 h. Scale bar = 200 μm. (B) Cell viability of IPI‐2I cells following exposure to different concentrations of PS, measured by CCK‐8 assay. (C) Effects of AST (5 and 10 μM) on the cell number of IPI‐2I cells at different time points. (D) Effects of AST (5 and 10 μM) on cell viability measured by CCK‐8 assay at different time points. Data are presented as mean ± SD (<italic toggle="yes">n</italic> = 3). Statistical analysis was performed using one‐way ANOVA followed by Tukey's multiple comparison test. Comparisons between groups are indicated in the figure. **<italic toggle="yes">p</italic> &lt; 0.01.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="JBT-40-e71182-g004.webp"/></fig><p>To evaluate the potential cytotoxicity of AST, IPI‐2I cells were treated with 5 or 10 μM AST for up to 72 h. Cell counting and CCK‐8 assays demonstrated that AST treatment did not significantly affect cell proliferation or viability compared with the vehicle (Figure <xref rid="jbt71182-fig-0001" ref-type="fig">1C,D</xref>), indicating that AST at these concentrations was well tolerated by IPI‐2I cells.</p><p>The protective effect of AST against PS‐induced cytotoxicity was further evaluated. Morphological observation showed that AST treatment alone did not alter cell growth (Figure <xref rid="jbt71182-fig-0002" ref-type="fig">2A</xref>).</p><fig position="float" fig-type="Figure" id="jbt71182-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>AST alleviates PS‐induced cytotoxicity in IPI‐2I cells. (A) Representative images showing cell morphology and density of IPI‐2I cells under different treatments. Scale bar = 100 μm. (B) Cell viability of IPI‐2I cells under different treatments measured by CCK‐8 assay. (C) Representative Calcein‐AM staining images showing viable cells under different treatments. Scale bar = 200 μm. (D) Quantitative analysis of Calcein‐AM–positive cells using ImageJ software. Data are presented as mean ± SD (<italic toggle="yes">n</italic> = 3). Statistical analysis was performed using one‐way ANOVA followed by Tukey's multiple comparison test. Comparisons between groups are indicated in the figure. **<italic toggle="yes">p</italic> &lt; 0.01, ***<italic toggle="yes">p</italic> &lt; 0.001, ****<italic toggle="yes">p</italic> &lt; 0.0001; <italic toggle="yes">ns</italic>, not significant.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="JBT-40-e71182-g002.webp"/></fig><p>Consistent with the morphological observations, CCK‐8 analysis demonstrated that PS exposure significantly decreased cell viability, while AST co‐treatment partially restored cell viability compared with the PS group (Figure <xref rid="jbt71182-fig-0002" ref-type="fig">2B</xref>). Furthermore, Calcein‐AM staining revealed a marked reduction in viable cells following PS exposure, whereas AST treatment increased the number of live cells relative to the PS group (Figure <xref rid="jbt71182-fig-0002" ref-type="fig">2C,D</xref>). These results indicate that AST effectively attenuates PS‐induced cytotoxicity in IPI‐2I cells.</p></sec><sec id="jbt71182-sec-0190"><label>3.2</label><title>AST Attenuates PS‐Induced Oxidative Stress in IPI‐2I Cells</title><p>To further elucidate the regulatory effects of AST on oxidative stress under PS exposure conditions, intracellular ROS levels and several classical oxidative stress–related biochemical parameters were examined, including T‐SOD activity, GSH‐Px activity, and MDA content.</p><p>The results showed that PS treatment significantly altered multiple oxidative stress–related indicators in IPI‐2I cells, whereas AST co‐treatment markedly ameliorated these changes compared with the PS group (Figure <xref rid="jbt71182-fig-0003" ref-type="fig">3A</xref>). ROS fluorescent probe analysis demonstrated that PS exposure significantly enhanced intracellular ROS fluorescence intensity relative to the vehicle, while AST co‐treatment markedly reduced ROS fluorescence intensity (Figure <xref rid="jbt71182-fig-0003" ref-type="fig">3B</xref>). Quantitative analysis further confirmed that AST co‐treatment significantly decreased ROS‐associated fluorescence intensity compared with PS treatment alone (Figure <xref rid="jbt71182-fig-0003" ref-type="fig">3C</xref>).</p><fig position="float" fig-type="Figure" id="jbt71182-fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>AST alleviates PS‐induced oxidative stress in IPI‐2I cells. (A) Relative levels of oxidative stress–related indicators, including T‐SOD activity, GSH‐Px activity, and MDA content, in IPI‐2I cells under different treatments. (B) Representative fluorescence images of intracellular ROS production (green) in IPI‐2I cells. Scale bar = 200 μm. (C) Quantification of intracellular ROS levels based on DCF fluorescence intensity. (D) GSEA of differentially expressed genes in the response to oxidative stress pathway between the PS and AST + PS groups. (E) Heatmap showing mRNA expression profiles (RNA‐seq, log<sub>2</sub>‐transformed) of oxidative stress–related genes in IPI‐2I cells under different treatments. Data are presented as mean ± SD (<italic toggle="yes">n</italic> = 3). Statistical analysis was performed using one‐way ANOVA followed by Tukey's multiple comparison test. Comparisons between groups are indicated in the figure. *<italic toggle="yes">p</italic> &lt; 0.05, **<italic toggle="yes">p</italic> &lt; 0.01, ***<italic toggle="yes">p</italic> &lt; 0.001.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="JBT-40-e71182-g006.webp"/></fig><p>To further investigate the effects of AST on oxidative stress–related gene expression at the transcriptional level, GSEA was performed based on RNA‐seq data. The results revealed that the response to oxidative stress pathway was significantly positively enriched in the PS‐treated group, whereas the degree of enrichment was markedly attenuated in the AST co‐treatment group (Figure <xref rid="jbt71182-fig-0003" ref-type="fig">3D</xref>). Heatmap analysis of oxidative stress–related genes further showed that AST co‐treatment substantially altered the overall expression pattern of these genes compared with the PS group, exhibiting a trend toward that of the vehicle (Figure <xref rid="jbt71182-fig-0003" ref-type="fig">3E</xref>). Together, these findings indicate that AST effectively alleviates PS‐induced oxidative stress responses in IPI‐2I cells at both functional and transcriptional levels.</p></sec><sec id="jbt71182-sec-0200"><label>3.3</label><title>AST Alleviates PS‐Induced Telomere Dysfunction in IPI‐2I Cells</title><p>To systematically elucidate the molecular mechanisms by which PS exposure affects IPI‐2I cells, differential gene expression analysis based on RNA‐seq data was performed, with a particular focus on biological processes closely related to genomic stability and cellular senescence. GO biological process enrichment analysis showed that differentially expressed genes after PS treatment were significantly enriched in DNA repair, DDR, telomere maintenance, and cellular response to hydrogen peroxide. Notably, the term telomere maintenance, which is closely associated with telomere homeostasis, was significantly enriched among the differentially expressed genes (Figure <xref rid="jbt71182-fig-0004" ref-type="fig">4A</xref>), indicating that PS may disrupt the normal regulation of telomere‐related molecular networks, thereby affecting telomere structure and functional stability. To further verify changes in telomere‐related regulation at the pathway level, GSEA was conducted using transcriptomic data. The results showed that the telomere maintenance pathway was significantly negatively enriched in the PS‐treated group, indicating an overall downregulation of telomere maintenance–related gene expression. In contrast, in the AST + PS co‐treatment group, the enrichment trend of this telomere maintenance pathway was markedly improved compared with the PS group, suggesting that AST intervention partially reversed the inhibitory effect of PS on telomere‐related transcriptional programs (Figure <xref rid="jbt71182-fig-0004" ref-type="fig">4B</xref>).</p><fig position="float" fig-type="Figure" id="jbt71182-fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>AST alleviates PS‐induced telomere dysfunction in IPI‐2I cells. (A) GO biological process enrichment analysis of differentially expressed genes in IPI‐2I cells under different treatments. (B) GSEA of the telomere maintenance pathway between the Vehicle and PS, as well as between the AST + PS and PS. (C) Heatmap showing mRNA expression profiles (RNA‐seq, log<sub>2</sub>‐transformed) of telomere maintenance–related genes in IPI‐2I cells under different treatments. (D) Relative telomere length of IPI‐2I cells under different treatments. (E) Telomerase activity of IPI‐2I cells under different treatments. (F) Representative western blot images showing the expression of telomere‐associated proteins (TERF1, TERF2, and POT1) in IPI‐2I cells. (G) Quantitative analysis of TERF1, TERF2, and POT1 protein expression normalized to β‐actin. Data are presented as mean ± SD (<italic toggle="yes">n</italic> = 3). Statistical analysis was performed using one‐way ANOVA followed by Tukey's multiple comparison test. Comparisons between groups are indicated in the figure. *<italic toggle="yes">p</italic> &lt; 0.05, **<italic toggle="yes">p</italic> &lt; 0.01; <italic toggle="yes">ns</italic>, not significant.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="JBT-40-e71182-g001.webp"/></fig><p>The expression profiles of genes related to telomere maintenance and DDR were further visualized. Heatmap analysis showed that PS treatment significantly downregulated the expression of multiple genes associated with telomeres and genomic stability. In the AST co‐treatment group, the expression levels of these genes were restored to varying degrees compared with the PS group, and the overall expression pattern was closer to that of the control group, suggesting that AST may exert protective effects by regulating the transcription of telomere maintenance– and DDR–related genes (Figure <xref rid="jbt71182-fig-0004" ref-type="fig">4C</xref>).</p><p>To validate the functional changes indicated by transcriptomic analysis, telomere length and telomerase activity in IPI‐2I cells were measured. The results showed that, compared with the vehicle, PS treatment significantly reduced telomere length (T/S ratio), indicating that PS exposure induced telomere shortening. Meanwhile, telomerase activity was markedly decreased in the PS group, further demonstrating impaired telomere maintenance capacity. In contrast, AST + PS co‐treatment significantly ameliorated telomere shortening and the reduction in telomerase activity. Although some parameters were not fully restored to control levels, a clear protective effect was observed (Figure <xref rid="jbt71182-fig-0004" ref-type="fig">4D,E</xref>).</p><p>The expression of telomere maintenance–related factors was further examined at the protein level. Western blot analysis showed that PS treatment significantly downregulated the protein expression of TERF1, TERF2, and POT1. In comparison, AST co‐treatment markedly upregulated the expression of these telomere maintenance proteins, with more pronounced recovery observed for TERF1 and TERF2 (Figure <xref rid="jbt71182-fig-0004" ref-type="fig">4F</xref>). Densitometric analysis of protein bands revealed that the TERF1/β‐actin and TERF2/β‐actin ratios were significantly increased in the AST co‐treatment group compared with the PS group, while the decreasing trend of POT1 was also partially attenuated (Figure <xref rid="jbt71182-fig-0004" ref-type="fig">4G</xref>), further supporting the telomere‐protective role of AST under PS exposure.</p></sec><sec id="jbt71182-sec-0210"><label>3.4</label><title>AST Attenuates PS‐Induced Telomere‐Associated DNA Damage</title><p>To further evaluate whether PS treatment induces telomere‐associated DNA damage and the regulatory effect of AST, DNA damage–related markers were examined. Western blot analysis showed that PS treatment significantly upregulated the expression of the DNA damage marker protein γ‐H2AX, whereas AST co‐treatment markedly reduced γ‐H2AX expression (Figure <xref rid="jbt71182-fig-0005" ref-type="fig">5A,B</xref>). Immunofluorescence analysis was further performed to assess the colocalization of the DNA damage marker γ‐H2AX with the telomere‐binding protein TERF2. The results showed that γ‐H2AX fluorescence intensity was markedly increased in PS‐treated cells, while the fluorescence signal of the telomere‐protective protein TERF2 was relatively decreased, indicating the accumulation of DNA damage accompanied by reduced telomere protection. Meanwhile, no obvious changes in nuclear morphology were observed based on DAPI staining, suggesting that the observed DNA damage was not accompanied by prominent nuclear condensation or fragmentation. In contrast, AST treatment reduced intracellular γ‐H2AX fluorescence intensity and enhanced TERF2 fluorescence compared with the PS group (Figure <xref rid="jbt71182-fig-0005" ref-type="fig">5C</xref>). These results suggest that AST can alleviate PS‐induced DNA damage accompanied by impaired telomere protection.</p><fig position="float" fig-type="Figure" id="jbt71182-fig-0005" orientation="portrait"><label>Figure 5</label><caption><p>Effects of AST on PS‐induced DNA damage and telomere protection impairment in IPI‐2I cells. (A) Representative western blot images showing γ‐H2AX expression in IPI‐2I cells under different treatments. (B) Quantitative analysis of γ‐H2AX protein expression normalized to β‐actin. (C) Immunofluorescence staining showing γ‐H2AX (red), TERF2 (green), and nuclei (DAPI, blue) in IPI‐2I cells. Scale bar = 10 μm. Data are presented as mean ± SD (<italic toggle="yes">n</italic> = 3). Statistical analysis was performed using one‐way ANOVA followed by Tukey's multiple comparison test. Comparisons between groups are indicated in the figure. **<italic toggle="yes">p</italic> &lt; 0.01.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="JBT-40-e71182-g003.webp"/></fig></sec><sec id="jbt71182-sec-0220"><label>3.5</label><title>AST Suppresses PS‐Induced Premature Senescence Phenotypes in IPI‐2I Cells</title><p>To further assess the effect of AST on PS‐induced premature cellular senescence, multiple senescence‐related indicators were examined. Western blot results showed that PS treatment significantly upregulated the expression of the senescence‐related proteins p53 and p21, whereas their expression levels were markedly reduced in the AST co‐treatment group (Figure <xref rid="jbt71182-fig-0006" ref-type="fig">6A,B</xref>). Meanwhile, SA‐β‐gal staining showed that PS treatment significantly increased the proportion of SA‐β‐gal–positive cells, while AST co‐treatment significantly reduced the proportion of senescent cells (Figure <xref rid="jbt71182-fig-0006" ref-type="fig">6C,D</xref>). These results indicate that AST can alleviate PS‐induced premature senescence phenotypes in IPI‐2I cells at multiple levels.</p><fig position="float" fig-type="Figure" id="jbt71182-fig-0006" orientation="portrait"><label>Figure 6</label><caption><p>Effects of AST on PS‐induced premature senescence in IPI‐2I cells. (A) Representative western blot images showing p53 and p21 expression in IPI‐2I cells under different treatments. (B) Quantitative analysis of p53 and p21 protein expression normalized to β‐actin. (C) Representative images of SA‐β‐gal staining in IPI‐2I cells. Scale bar = 100 μm. (D) Quantitative analysis of the percentage of SA‐β‐gal–positive cells. Data are presented as mean ± SD (<italic toggle="yes">n</italic> = 3). Statistical analysis was performed using one‐way ANOVA followed by Tukey's multiple comparison test. Comparisons between groups are indicated in the figure. *<italic toggle="yes">p</italic> &lt; 0.05, **<italic toggle="yes">p</italic> &lt; 0.01.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="JBT-40-e71182-g008.webp"/></fig></sec><sec id="jbt71182-sec-0230"><label>3.6</label><title>NAC Attenuates PS‐Induced Telomere Dysfunction and Cellular Senescence by Suppressing Oxidative Stress</title><p>To further verify the involvement of oxidative stress in PS‐induced telomere dysfunction and cellular senescence, NAC was used as a ROS scavenger. As shown in Figure <xref rid="jbt71182-fig-0007" ref-type="fig">7A,B</xref>, NAC markedly reduced the elevated intracellular ROS levels induced by PS exposure. Consistently, PS‐induced accumulation of 8‐OHdG, a representative marker of oxidative DNA damage, was significantly decreased following NAC treatment (Figure <xref rid="jbt71182-fig-0007" ref-type="fig">7C</xref>). Moreover, NAC partially restored telomere length and telomerase activity that had been impaired by PS exposure (Figure <xref rid="jbt71182-fig-0007" ref-type="fig">7D,E</xref>). In parallel, SA‐β‐gal staining revealed that NAC markedly reduced the proportion of senescent cells compared with the PS group (Figure <xref rid="jbt71182-fig-0007" ref-type="fig">7F,G</xref>). Notably, the combined treatment of AST and NAC produced a greater protective effect than NAC alone. These findings indicate that oxidative stress is involved in PS‐induced telomere dysfunction and cellular senescence, and further support that AST alleviates cellular senescence, at least in part, through suppressing ROS accumulation.</p><fig position="float" fig-type="Figure" id="jbt71182-fig-0007" orientation="portrait"><label>Figure 7</label><caption><p>Effects of NAC on PS‐induced oxidative stress, oxidative DNA damage, telomere dysfunction, and cellular senescence in IPI‐2I cells. (A) Representative DCFH‐DA fluorescence images showing intracellular ROS levels in Vehicle, NAC, PS, NAC + PS, and AST + PS + NAC. Scale bar = 200 μm. (B) Quantitative analysis of intracellular ROS levels. (C) Effects of NAC on cellular 8‐OHdG levels determined by ELISA. (D) Effects of NAC on relative telomere length (T/S ratio). (E) Effects of NAC on telomerase activity. (F) Representative SA‐β‐gal staining images showing senescent cells in different treatment groups. Scale bar = 100 μm. (G) Quantitative analysis of SA‐β‐gal‐positive cells. Data are presented as mean ± SD (<italic toggle="yes">n</italic> = 3). Statistical analysis was performed using one‐way ANOVA followed by Tukey's multiple comparison test. Comparisons between groups are indicated in the figure. *<italic toggle="yes">p</italic> &lt; 0.05, **<italic toggle="yes">p</italic> &lt; 0.01, ***<italic toggle="yes">p</italic> &lt; 0.001, ****<italic toggle="yes">p</italic> &lt; 0.0001.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-15" orientation="portrait" xlink:href="JBT-40-e71182-g005.webp"/></fig></sec></sec><sec sec-type="discussion" id="jbt71182-sec-0240"><label>4</label><title>Discussion</title><p>With the continuous accumulation of microplastics and nanoplastics in the environment, their potential health risks have attracted increasing attention [<xref rid="jbt71182-bib-0021" ref-type="bibr">21</xref>]. Due to their small particle size and high bioavailability, PS can readily interact with intestinal epithelial cells and disrupt cellular homeostasis [<xref rid="jbt71182-bib-0022" ref-type="bibr">22</xref>, <xref rid="jbt71182-bib-0023" ref-type="bibr">23</xref>]. As the intestine represents a major route of exposure to environmental microplastics, intestinal epithelial cells are particularly susceptible to nanoplastic‐induced injury [<xref rid="jbt71182-bib-0024" ref-type="bibr">24</xref>]. In the present study, porcine ileal epithelial IPI‐2I cells were used to investigate the effects of PS on oxidative stress, telomere homeostasis, and cellular senescence, as well as the protective role of AST.</p><p>AST exhibited good cytocompatibility in IPI‐2I cells, consistent with previous reports demonstrating minimal cytotoxicity in various cell models [<xref rid="jbt71182-bib-0025" ref-type="bibr">25</xref>]. In contrast, PS exposure significantly impaired cell viability and growth status, in agreement with previous studies showing that nanosized PS induces cytotoxicity in intestinal epithelial cells through disruption of cellular homeostasis and oxidative stress [<xref rid="jbt71182-bib-0026" ref-type="bibr">26</xref>, <xref rid="jbt71182-bib-0027" ref-type="bibr">27</xref>, <xref rid="jbt71182-bib-0028" ref-type="bibr">28</xref>, <xref rid="jbt71182-bib-0029" ref-type="bibr">29</xref>]. AST co‐treatment partially restored cell viability, indicating a protective effect against PS‐induced cellular injury and providing the basis for subsequent mechanistic investigations.</p><p>Oxidative stress is widely recognized as a central mechanism underlying nanoplastic toxicity [<xref rid="jbt71182-bib-0030" ref-type="bibr">30</xref>]. Numerous studies in mammalian cells, fish, and rodent models have demonstrated that PS exposure promotes excessive ROS generation and impairs antioxidant defense systems [<xref rid="jbt71182-bib-0031" ref-type="bibr">31</xref>, <xref rid="jbt71182-bib-0032" ref-type="bibr">32</xref>, <xref rid="jbt71182-bib-0033" ref-type="bibr">33</xref>]. Consistent with these reports, PS treatment significantly increased intracellular ROS levels, reduced antioxidant capacity, and elevated lipid peroxidation products in the present study. Transcriptomic analysis further revealed that differentially expressed genes were significantly enriched in oxidative stress‐related biological processes, providing molecular evidence that PS induces oxidative stress. Excessive ROS generation is known to cause oxidative damage to cellular macromolecules, among which DNA is particularly vulnerable [<xref rid="jbt71182-bib-0034" ref-type="bibr">34</xref>]. In this study, PS exposure resulted in increased accumulation of 8‐OHdG and elevated γ‐H2AX expression, indicating oxidative DNA damage and activation of the DDR. Collectively, these findings suggest that excessive ROS generation contributes to genomic instability in PS‐treated cells. Supporting this interpretation, NAC treatment effectively suppressed ROS accumulation and attenuated oxidative DNA damage, further indicating the involvement of oxidative stress in PS‐induced cellular injury.</p><p>Telomeres are particularly susceptible to oxidative damage because of their guanine‐rich sequences and limited DNA repair capacity. Previous studies have demonstrated that chronic oxidative stress accelerates telomere shortening and telomere dysfunction in aging‐related diseases [<xref rid="jbt71182-bib-0035" ref-type="bibr">35</xref>]. However, studies investigating the impact of nanoplastic exposure on telomere homeostasis remain limited, particularly in intestinal epithelial cells [<xref rid="jbt71182-bib-0036" ref-type="bibr">36</xref>]. Consequently, whether telomere dysfunction contributes to nanoplastic‐induced cellular senescence remains largely unclear. In the present study, transcriptomic analysis revealed significant suppression of telomere maintenance‐related pathways following PS exposure. Consistent with these findings, PS treatment induced significant telomere shortening, decreased telomerase activity, and downregulated the expression of telomere‐associated proteins TERF1, TERF2, and POT1. These proteins are key components of the shelterin complex and are essential for preventing chromosome ends from being misrecognized as DNA damage sites; downregulation of these proteins compromises telomere protection and promotes telomere dysfunction [<xref rid="jbt71182-bib-0037" ref-type="bibr">37</xref>]. Collectively, these results suggest that PS may disrupt telomere homeostasis and impair telomere maintenance capacity in intestinal epithelial cells. Previous nanoplastic studies have primarily focused on oxidative stress and generalized DNA damage [<xref rid="jbt71182-bib-0038" ref-type="bibr">38</xref>], whereas the present study further suggests that telomere dysfunction may represent an important downstream consequence of PS exposure.</p><p>To further investigate the relationship between oxidative stress and telomere dysfunction, NAC was employed as a pharmacological ROS scavenger. NAC treatment partially restored telomere length and telomerase activity while reducing the proportion of SA‐β‐gal‐positive cells. Similar findings have been reported in studies examining oxidative stress‐induced aging, demonstrating that ROS scavenging can attenuate telomere attrition and delay cellular senescence [<xref rid="jbt71182-bib-0039" ref-type="bibr">39</xref>]. Consistent with these observations, our results suggest that oxidative stress contributes to PS‐induced telomere dysfunction and subsequent cellular senescence. Although further studies employing genetic manipulation are required to establish a definitive causal pathway, the NAC intervention results provide supporting evidence that ROS‐mediated damage is an important contributor to telomere homeostasis disruption following PS exposure.</p><p>Importantly, AST intervention effectively alleviated PS‐induced telomere dysfunction, as evidenced by increased telomere length, enhanced telomerase activity, and upregulated expression of telomere maintenance‐related proteins. In addition, AST suppressed activation of the p53/p21 signaling pathway and reduced the proportion of SA‐β‐gal‐positive cells. Previous studies have shown that antioxidant interventions can attenuate oxidative DNA damage, preserve telomere integrity, and delay cellular senescence under conditions of persistent oxidative stress. Notably, reports regarding the ability of AST to mitigate nanoplastic‐induced telomere dysfunction remain extremely limited [<xref rid="jbt71182-bib-0040" ref-type="bibr">40</xref>]. Therefore, the present study provides novel experimental evidence that AST alleviates PS‐induced premature senescence, which is accompanied by preservation of telomere homeostasis.</p><p>Persistent oxidative stress and genomic instability are well‐established drivers of cellular senescence [<xref rid="jbt71182-bib-0041" ref-type="bibr">41</xref>]. In the present study, PS exposure induced typical senescence‐associated phenotypes, including activation of the p53/p21 pathway and increased SA‐β‐gal positivity. The p53/p21 signaling pathway is a major downstream effector of the DNA damage response and plays a central regulatory role in stress‐induced premature senescence (SIPS) [<xref rid="jbt71182-bib-0042" ref-type="bibr">42</xref>]. Combined with the observed oxidative DNA damage, telomere shortening, and reduced expression of telomere‐protective proteins, these findings suggest that PS‐induced oxidative stress is associated with cellular senescence accompanied by disruption of telomere homeostasis. AST treatment significantly reversed these pathological alterations, further supporting its protective effects against PS‐induced cellular senescence.</p><p>Several limitations should be considered when interpreting the present findings. Telomere length was assessed using a qPCR‐based method, and additional validation using complementary approaches such as terminal restriction fragment (TRF) analysis or quantitative fluorescence in situ hybridization (Q‐FISH) would further strengthen the evidence for telomere dysfunction. Although NAC intervention supported the involvement of oxidative stress in PS‐induced telomere impairment and cellular senescence, the molecular mechanisms linking oxidative stress to telomere dysfunction require further investigation. In addition, while preliminary experiments demonstrated concentration‐dependent cytotoxic effects of PS, the subsequent mechanistic analyses were performed using a single exposure concentration. Furthermore, the present study was conducted in an in vitro cell model, and future studies in animal models and other physiologically relevant systems are needed to validate the biological relevance of these findings.</p><p>In conclusion, the present study demonstrates that PS exposure induces oxidative stress, oxidative DNA damage, telomere dysfunction, and cellular senescence in porcine intestinal epithelial cells. AST effectively alleviated all of these pathological alterations, while NAC‐mediated ROS scavenging further supported the involvement of oxidative stress in this toxicological process. More importantly, our findings suggest that disruption of telomere homeostasis may represent an important molecular event linking oxidative stress and PS‐induced premature cellular senescence. These results identify telomere homeostasis as a potential target of nanoplastic toxicity and provide experimental evidence supporting the application of AST in mitigating microplastic‐associated intestinal injury.</p></sec><sec sec-type="conclusions" id="jbt71182-sec-0250"><label>5</label><title>Conclusion</title><p>This study demonstrates that exposure to PS induces pronounced oxidative stress in porcine ileal epithelial IPI‐2I cells, accompanied by oxidative DNA damage, disruption of telomere homeostasis, and enhanced cellular senescence phenotypes. These findings suggest that oxidative stress and telomere dysfunction are involved in PS‐induced intestinal epithelial cell injury. AST showed no apparent cytotoxicity to IPI‐2I cells within the selected concentration range and, under PS exposure conditions, effectively reduced oxidative stress and oxidative DNA damage, partially restored telomere length and telomerase activity, and regulated the expression of telomere maintenance‐related genes and proteins, thereby alleviating PS‐induced cellular senescence. Furthermore, NAC‐mediated ROS scavenging attenuated oxidative DNA damage, improved telomere function, and reduced cellular senescence, providing additional evidence that oxidative stress contributes to PS‐induced telomere dysfunction and senescence.</p><p>In summary, AST improved the functional status of intestinal epithelial cells under PS exposure and mitigated nanoplastic‐induced cellular injury responses. From the perspective of telomere homeostasis, this study provides additional evidence linking oxidative stress, telomere dysfunction, and cellular senescence during nanoplastic exposure, and highlights the potential value of natural antioxidants such as AST in mitigating the biological risks associated with environmental pollutants.</p></sec><sec id="jbt71182-sec-0260"><title>Author Contributions</title><p>
+<bold>Chenhui Li:</bold> methodology, writing—review and editing, writing—original draft, data curation. <bold>Cuipeng Zhu:</bold> data curation, formal analysis, methodology. <bold>Chuyang Zhu:</bold> writing—original draft, methodology. <bold>Long Yuan:</bold> writing—original draft, data curation. <bold>Fanfan Meng:</bold> writing—original draft, data curation. <bold>Demin Cai:</bold> writing—review and editing, data curation, investigation, funding acquisition, conceptualization, supervision.</p></sec><sec sec-type="COI-statement" id="jbt71182-sec-0280"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="jbt71182-sec-0270"><title>Acknowledgments</title><p>This work was supported by the National Key R&amp;D Program of China (Grant Nos. 2023YFD1301200, 2026YFE0160600, and 2023YFD1801100), the National Natural Science Foundation of China (Grant No. 32202717), and the Natural Science Foundation of Jiangsu Province (Grant No. BK20220582). ChatGPT (OpenAI, GPT‐5.6 Luna) was used for language editing to improve the clarity and readability of selected portions of this manuscript. It was not used for data analysis, interpretation, or the formulation of scientific conclusions. All AI‐assisted content was reviewed and verified by the authors. No sensitive, confidential, proprietary, or identifiable human subject data were entered into the tool. The authors take full responsibility for the final article.</p></ack><sec sec-type="data-availability" id="jbt71182-sec-0300"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list content-type="cited-references" id="jbt71182-bibl-0001"><title>References</title><ref id="jbt71182-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="jbt71182-cit-0001">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Stanley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Culliton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.‐J.</given-names>
+<surname>Jovani‐Sancho</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Neves</surname>
+</string-name>, “<article-title>The Journey of Plastics: Historical Development, Environmental Challenges, and the Emergence of Bioplastics for Single‐Use Products</article-title>,” <source>Eng</source>
+<volume>6</volume>, no. <issue>1</issue> (<year>2025</year>): <elocation-id>17</elocation-id>, <pub-id pub-id-type="doi">10.3390/eng6010017</pub-id>.</mixed-citation></ref><ref id="jbt71182-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="jbt71182-cit-0002">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Cole</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Lindeque</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Halsband</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T. S.</given-names>
+<surname>Galloway</surname>
+</string-name>, “<article-title>Microplastics as Contaminants in the Marine Environment: A Review</article-title>,” <source>Marine Pollution Bulletin</source>
+<volume>62</volume>, no. <issue>12</issue> (<year>2011</year>): <fpage>2588</fpage>–<lpage>2597</lpage>, <pub-id pub-id-type="doi">10.1016/j.marpolbul.2011.09.025</pub-id>.<pub-id pub-id-type="pmid">22001295</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="jbt71182-cit-0003">
+<string-name name-style="western">
+<given-names>K. H. D.</given-names>
+<surname>Tang</surname>
+</string-name>, “<article-title>Toxic Effects of Nanoplastics on Animals: Comparative Insights Into Microplastic Toxicity</article-title>,” <source>Environments</source>
+<volume>12</volume>, no. <issue>11</issue> (<year>2025</year>): <elocation-id>429</elocation-id>, <pub-id pub-id-type="doi">10.3390/environments12110429</pub-id>.</mixed-citation></ref><ref id="jbt71182-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="jbt71182-cit-0004">
+<string-name name-style="western">
+<given-names>D. M.</given-names>
+<surname>Mitrano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Wick</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Nowack</surname>
+</string-name>, “<article-title>Placing Nanoplastics in the Context of Global Plastic Pollution</article-title>,” <source>Nature Nanotechnology</source>
+<volume>16</volume>, no. <issue>5</issue> (<year>2021</year>): <fpage>491</fpage>–<lpage>500</lpage>, <pub-id pub-id-type="doi">10.1038/s41565-021-00888-2</pub-id>.<pub-id pub-id-type="pmid">33927363</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="jbt71182-cit-0005">
+<string-name name-style="western">
+<given-names>F. M.</given-names>
+<surname>Arellano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. G. L. A.</given-names>
+<surname>Arcadio</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.‐T.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Hsieh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. P.</given-names>
+<surname>Bacosa</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.‐L.</given-names>
+<surname>Hsieh</surname>
+</string-name>, “<article-title>Nanoplastics in Biological Systems: What Laboratory Mechanisms Reveal about Real‐World Toxicity</article-title>,” <source>Journal of Hazardous Materials</source>
+<volume>505</volume> (<year>2026</year>): <elocation-id>141464</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.jhazmat.2026.141464</pub-id>.<pub-id pub-id-type="pmid">41734556</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="jbt71182-cit-0006">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Khan</surname>
+</string-name> and <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Jia</surname>
+</string-name>, “<article-title>Recent Insights into Uptake, Toxicity, and Molecular Targets of Microplastics and Nanoplastics Relevant to Human Health Impacts</article-title>,” <source>iScience</source>
+<volume>26</volume>, no. <issue>2</issue> (<year>2023</year>): <elocation-id>106061</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.isci.2023.106061</pub-id>.<pub-id pub-id-type="pmcid">PMC9929686</pub-id><pub-id pub-id-type="pmid">36818296</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="jbt71182-cit-0007">
+<string-name name-style="western">
+<given-names>W.‐H.</given-names>
+<surname>Hsu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.‐Z.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.‐T.</given-names>
+<surname>Chiang</surname>
+</string-name>, et al., “<article-title>Polystyrene Nanoplastics Disrupt the Intestinal Microenvironment by Altering Bacteria‐Host Interactions Through Extracellular Vesicle‐Delivered MicroRNAs</article-title>,” <source>Nature Communications</source>
+<volume>16</volume>, no. <issue>1</issue> (<year>2025</year>): <fpage>5026</fpage>, <pub-id pub-id-type="doi">10.1038/s41467-025-59884-y</pub-id>.<pub-id pub-id-type="pmcid">PMC12152142</pub-id><pub-id pub-id-type="pmid">40494850</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="jbt71182-cit-0008">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Rescigno</surname>
+</string-name>, “<article-title>The Intestinal Epithelial Barrier in the Control of Homeostasis and Immunity</article-title>,” <source>Trends in Immunology</source>
+<volume>32</volume>, no. <issue>6</issue> (<year>2011</year>): <fpage>256</fpage>–<lpage>264</lpage>, <pub-id pub-id-type="doi">10.1016/j.it.2011.04.003</pub-id>.<pub-id pub-id-type="pmid">21565554</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="jbt71182-cit-0009">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Liang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Huang</surname>
+</string-name>, et al., “<article-title>Underestimated Health Risks: Polystyrene Micro‐ and Nanoplastics Jointly Induce Intestinal Barrier Dysfunction by ROS‐Mediated Epithelial Cell Apoptosis</article-title>,” <source>Particle and Fibre Toxicology</source>
+<volume>18</volume>, no. <issue>1</issue> (<year>2021</year>): <fpage>20</fpage>, <pub-id pub-id-type="doi">10.1186/s12989-021-00414-1</pub-id>.<pub-id pub-id-type="pmcid">PMC8186235</pub-id><pub-id pub-id-type="pmid">34098985</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="jbt71182-cit-0010">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Campisi</surname>
+</string-name> and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>d'Adda di Fagagna</surname>
+</string-name>, “<article-title>Cellular Senescence: When Bad Things Happen to Good Cells</article-title>,” <source>Nature Reviews Molecular Cell Biology</source>
+<volume>8</volume>, no. <issue>9</issue> (<year>2007</year>): <fpage>729</fpage>–<lpage>740</lpage>, <pub-id pub-id-type="doi">10.1038/nrm2233</pub-id>.<pub-id pub-id-type="pmid">17667954</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="jbt71182-cit-0011">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>He</surname>
+</string-name> and <string-name name-style="western">
+<given-names>N. E.</given-names>
+<surname>Sharpless</surname>
+</string-name>, “<article-title>Senescence in Health and Disease</article-title>,” <source>Cell</source>
+<volume>169</volume>, no. <issue>6</issue> (<year>2017</year>): <fpage>1000</fpage>–<lpage>1011</lpage>, <pub-id pub-id-type="doi">10.1016/j.cell.2017.05.015</pub-id>.<pub-id pub-id-type="pmcid">PMC5643029</pub-id><pub-id pub-id-type="pmid">28575665</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="jbt71182-cit-0012">
+<string-name name-style="western">
+<given-names>C. B.</given-names>
+<surname>Harley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. B.</given-names>
+<surname>Futcher</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. W.</given-names>
+<surname>Greider</surname>
+</string-name>, “<article-title>Telomeres Shorten During Ageing of Human Fibroblasts</article-title>,” <source>Nature</source>
+<volume>345</volume>, no. <issue>6274</issue> (<year>1990</year>): <fpage>458</fpage>–<lpage>460</lpage>, <pub-id pub-id-type="doi">10.1038/345458a0</pub-id>.<pub-id pub-id-type="pmid">2342578</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="jbt71182-cit-0013">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>von Zglinicki</surname>
+</string-name>, “<article-title>Oxidative Stress Shortens Telomeres</article-title>,” <source>Trends in Biochemical Sciences</source>
+<volume>27</volume>, no. <issue>7</issue> (<year>2002</year>): <fpage>339</fpage>–<lpage>344</lpage>, <pub-id pub-id-type="doi">10.1016/S0968-0004(02)02110-2</pub-id>.<pub-id pub-id-type="pmid">12114022</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="jbt71182-cit-0014">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Guerin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. E.</given-names>
+<surname>Huntley</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Olaizola</surname>
+</string-name>, “<article-title>Haematococcus Astaxanthin: Applications for Human Health and Nutrition</article-title>,” <source>Trends in Biotechnology</source>
+<volume>21</volume>, no. <issue>5</issue> (<year>2003</year>): <fpage>210</fpage>–<lpage>216</lpage>, <pub-id pub-id-type="doi">10.1016/S0167-7799(03)00078-7</pub-id>.<pub-id pub-id-type="pmid">12727382</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="jbt71182-cit-0015">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Xiong</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Huang</surname>
+</string-name>, “<article-title>Astaxanthin: A Comprehensive Review of Synthesis, Biological Activities and Applications</article-title>,” <source>Food Chemistry</source>
+<volume>488</volume> (<year>2025</year>): <elocation-id>144847</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.foodchem.2025.144847</pub-id>.<pub-id pub-id-type="pmid">40440841</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0016"><label>16</label><mixed-citation publication-type="book" id="jbt71182-cit-0016">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Vinuba</surname>
+</string-name> and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Thomas</surname>
+</string-name>, “<part-title>Astaxanthin from Haematococcus pluvialis: A Natural Key to Future Therapeutics and Functional Foods</part-title>,” in <source>Advances in Algal Research</source>, eds. <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Mohanty</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>S. V.</given-names>
+<surname>Mohan</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Vurimindi</surname>
+</string-name>
+</person-group>, and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>S. S.</given-names>
+<surname>Mohanty</surname>
+</string-name>
+</person-group> (<publisher-name>Springer Nature Singapore</publisher-name>, <year>2026</year>), <fpage>101</fpage>–<lpage>121</lpage>).</mixed-citation></ref><ref id="jbt71182-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="jbt71182-cit-0017">
+<string-name name-style="western">
+<given-names>Y.‐P.</given-names>
+<surname>Lu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.‐Y.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐M.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐J.</given-names>
+<surname>Li</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Zhu</surname>
+</string-name>, “<article-title>Neuroprotective Effect of Astaxanthin on H2O2‐induced Neurotoxicity In Vitro and on Focal Cerebral Ischemia In Vivo</article-title>,” <source>Brain Research</source>
+<volume>1360</volume> (<year>2010</year>): <fpage>40</fpage>–<lpage>48</lpage>, <pub-id pub-id-type="doi">10.1016/j.brainres.2010.09.016</pub-id>.<pub-id pub-id-type="pmid">20846510</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="jbt71182-cit-0018">
+<string-name name-style="western">
+<given-names>X. S.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Lu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Li</surname>
+</string-name>, et al., “<article-title>Astaxanthin Ameliorates Oxidative Stress and Neuronal Apoptosis via SIRT1/NRF2/Prx2/ASK1/p38 After Traumatic Brain Injury in Mice</article-title>,” <source>British Journal of Pharmacology</source>
+<volume>178</volume>, no. <issue>5</issue> (<year>2021</year>): <fpage>1114</fpage>–<lpage>1132</lpage>, <pub-id pub-id-type="doi">10.1111/bph.15346</pub-id>.<pub-id pub-id-type="pmid">33326114</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="jbt71182-cit-0019">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Bi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Gu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Deng</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Liu</surname>
+</string-name>, “<article-title>Astaxanthin Pretreatment Attenuates Acetaminophen‐Induced Liver Injury in Mice</article-title>,” <source>International Immunopharmacology</source>
+<volume>45</volume> (<year>2017</year>): <fpage>26</fpage>–<lpage>33</lpage>, <pub-id pub-id-type="doi">10.1016/j.intimp.2017.01.028</pub-id>.<pub-id pub-id-type="pmid">28152447</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="jbt71182-cit-0020">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Shen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Xu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Yang</surname>
+</string-name>, “<article-title>Astaxanthin Mitigates Dextran Sulfate Sodium‐Induced Colitis in Mice by Repairing the Intestinal Barrier, Regulating Specific Intestinal Flora, and Reducing Inflammatory Cell Infiltration</article-title>,” <source>Journal of Immunology Research</source>
+<volume>2025</volume>, no. <issue>1</issue> (<year>2025</year>): <elocation-id>3381950</elocation-id>, <pub-id pub-id-type="doi">10.1155/jimr/3381950</pub-id>.<pub-id pub-id-type="pmcid">PMC12393947</pub-id><pub-id pub-id-type="pmid">40896793</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="jbt71182-cit-0021">
+<string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Prata</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>da Costa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Lopes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Duarte</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Rocha‐Santos</surname>
+</string-name>, “<article-title>Environmental Exposure to Microplastics: An Overview on Possible Human Health Effects</article-title>,” <source>Science of the Total Environment</source>
+<volume>702</volume> (<year>2020</year>): <elocation-id>134455</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.scitotenv.2019.134455</pub-id>.<pub-id pub-id-type="pmid">31733547</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="jbt71182-cit-0022">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Lalrinfela</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Vanlalsangi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Lalrinzuali</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Babu</surname>
+</string-name>, “<article-title>Microplastics: Their Effects on the Environment, Human Health, and Plant Ecosystems</article-title>,” <source>Environmental Pollution and Management</source>
+<volume>1</volume> (<year>2024</year>): <fpage>248</fpage>–<lpage>259</lpage>, <pub-id pub-id-type="doi">10.1016/j.epm.2024.11.004</pub-id>.</mixed-citation></ref><ref id="jbt71182-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="jbt71182-cit-0023">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Hwang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Choi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Han</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. Y.</given-names>
+<surname>Jung</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Choi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Hong</surname>
+</string-name>, “<article-title>Potential Toxicity of Polystyrene Microplastic Particles</article-title>,” <source>Scientific Reports</source>
+<volume>10</volume>, no. <issue>1</issue> (<year>2020</year>): <fpage>7391</fpage>, <pub-id pub-id-type="doi">10.1038/s41598-020-64464-9</pub-id>.<pub-id pub-id-type="pmcid">PMC7193629</pub-id><pub-id pub-id-type="pmid">32355311</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="jbt71182-cit-0024">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Lei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Xiao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Shi</surname>
+</string-name>, “<article-title>Impact of Microplastics on Human Health: A Critical Role of Gut Microbiota</article-title>,” <source>Ecotoxicology and Environmental Safety</source>
+<volume>316</volume> (<year>2026</year>): <elocation-id>120184</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.ecoenv.2026.120184</pub-id>.<pub-id pub-id-type="pmid">42034591</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="jbt71182-cit-0025">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Ambati</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.‐M.</given-names>
+<surname>Phang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ravi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Aswathanarayana</surname>
+</string-name>, “<article-title>Astaxanthin: Sources, Extraction, Stability, Biological Activities and its Commercial Applications—A Review</article-title>,” <source>Marine Drugs</source>
+<volume>12</volume>, no. <issue>1</issue> (<year>2014</year>): <fpage>128</fpage>–<lpage>152</lpage>, <pub-id pub-id-type="doi">10.3390/md12010128</pub-id>.<pub-id pub-id-type="pmcid">PMC3917265</pub-id><pub-id pub-id-type="pmid">24402174</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="jbt71182-cit-0026">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Ding</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Leng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Gao</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Huang</surname>
+</string-name>, “<article-title>Polystyrene Microplastics With Absorbed Nonylphenol Induce Intestinal Dysfunction in Human Caco‐2 Cells</article-title>,” <source>Environmental Toxicology and Pharmacology</source>
+<volume>107</volume> (<year>2024</year>): <elocation-id>104426</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.etap.2024.104426</pub-id>.<pub-id pub-id-type="pmid">38527597</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="jbt71182-cit-0027">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Jedlička</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Tůmová</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bludovská</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Dejmek</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Kuncová</surname>
+</string-name>, “<article-title>Polystyrene Micro‐ and Nanoparticles Cellular Uptake, Toxicological Effects, and Exocytosis. Short Review of In Vitro Studies</article-title>,” <source>Toxicology In Vitro</source>
+<volume>116</volume> (<year>2026</year>): <elocation-id>106269</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.tiv.2026.106269</pub-id>.<pub-id pub-id-type="pmid">42297056</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="jbt71182-cit-0028">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hu</surname>
+</string-name> and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Palić</surname>
+</string-name>, “<article-title>Micro‐ and Nano‐Plastics Activation of Oxidative and Inflammatory Adverse Outcome Pathways</article-title>,” <source>Redox Biology</source>
+<volume>37</volume> (<year>2020</year>): <elocation-id>101620</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.redox.2020.101620</pub-id>.<pub-id pub-id-type="pmcid">PMC7767742</pub-id><pub-id pub-id-type="pmid">32863185</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="jbt71182-cit-0029">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Lv</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>He</surname>
+</string-name>, et al., “<article-title>Chronic Exposure to Polystyrene Nanoplastics Induces Intestinal Mechanical and Immune Barrier Dysfunction in Mice</article-title>,” <source>Ecotoxicology and Environmental Safety</source>
+<volume>269</volume> (<year>2024</year>): <elocation-id>115749</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.ecoenv.2023.115749</pub-id>.<pub-id pub-id-type="pmid">38039854</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="jbt71182-cit-0030">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Banerjee</surname>
+</string-name> and <string-name name-style="western">
+<given-names>W. L.</given-names>
+<surname>Shelver</surname>
+</string-name>, “<article-title>Micro‐ and Nanoplastic Induced Cellular Toxicity in Mammals: A Review</article-title>,” <source>Science of the Total Environment</source>
+<volume>755</volume> (<year>2021</year>): <elocation-id>142518</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.scitotenv.2020.142518</pub-id>.<pub-id pub-id-type="pmid">33065507</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="jbt71182-cit-0031">
+<string-name name-style="western">
+<given-names>H.‐W.</given-names>
+<surname>Chiu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.‐W.</given-names>
+<surname>Chu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.‐C.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.‐C.</given-names>
+<surname>Chia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.‐L.</given-names>
+<surname>Wang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.‐H.</given-names>
+<surname>Lee</surname>
+</string-name>, “<article-title>Polystyrene Microplastics Induce Hepatic Lipid Metabolism and Energy Disorder by Upregulating the NR4A1‐AMPK Signaling Pathway</article-title>,” <source>Environmental Pollution</source>
+<volume>369</volume> (<year>2025</year>): <elocation-id>125850</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.envpol.2025.125850</pub-id>.<pub-id pub-id-type="pmid">39956511</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="jbt71182-cit-0032">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Lv</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zhang</surname>
+</string-name>, et al., “<article-title>Toxic Effects of Co‐Exposure to Polystyrene Nanoplastics and Arsenic in Zebrafish (Danio Rerio): Oxidative Stress, Physiological and Biochemical Responses</article-title>,” <source>Ecotoxicology and Environmental Safety</source>
+<volume>298</volume> (<year>2025</year>): <elocation-id>118286</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.ecoenv.2025.118286</pub-id>.<pub-id pub-id-type="pmid">40378726</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="jbt71182-cit-0033">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Yan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Lin</surname>
+</string-name>, et al., “<article-title>Polystyrene Nanoplastics Promote the Apoptosis in Caco‐2 Cells Induced by Okadaic Acid More Than Microplastics</article-title>,” <source>Ecotoxicology and Environmental Safety</source>
+<volume>249</volume> (<year>2023</year>): <elocation-id>114375</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.ecoenv.2022.114375</pub-id>.<pub-id pub-id-type="pmid">36508836</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="jbt71182-cit-0034">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Luo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Mills</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>le Cessie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Noordam</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>van Heemst</surname>
+</string-name>, “<article-title>Ageing, Age‐Related Diseases and Oxidative Stress: What to do Next?</article-title>,” <source>Ageing Research Reviews</source>
+<volume>57</volume> (<year>2020</year>): <elocation-id>100982</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.arr.2019.100982</pub-id>.<pub-id pub-id-type="pmid">31733333</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="jbt71182-cit-0035">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Yong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Valiyaveettil</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Tang</surname>
+</string-name>, “<article-title>Toxicity of Microplastics and Nanoplastics in Mammalian Systems</article-title>,” <source>International Journal of Environmental Research and Public Health</source>
+<volume>17</volume>, no. <issue>5</issue> (<year>2020</year>): <elocation-id>1509</elocation-id>, <pub-id pub-id-type="doi">10.3390/ijerph17051509</pub-id>.<pub-id pub-id-type="pmcid">PMC7084551</pub-id><pub-id pub-id-type="pmid">32111046</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="jbt71182-cit-0036">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Thapliyal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Negi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Nagarkoti</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Daverey</surname>
+</string-name>, “<article-title>Mechanistic Insight Into Potential Toxic Effects of Microplastics and Nanoplastics on Human Health</article-title>,” <source>Discover Applied Sciences</source>
+<volume>7</volume>, no. <issue>6</issue> (<year>2025</year>): <fpage>645</fpage>, <pub-id pub-id-type="doi">10.1007/s42452-025-07214-8</pub-id>.</mixed-citation></ref><ref id="jbt71182-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="jbt71182-cit-0037">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Shiekh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Feldt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Jack</surname>
+</string-name>, et al., “<article-title>Protection of the Telomeric Junction by the Shelterin Complex</article-title>,” <source>Journal of the American Chemical Society</source>
+<volume>146</volume>, no. <issue>36</issue> (<year>2024</year>): <fpage>25158</fpage>–<lpage>25165</lpage>, <pub-id pub-id-type="doi">10.1021/jacs.4c08649</pub-id>.<pub-id pub-id-type="pmcid">PMC11404488</pub-id><pub-id pub-id-type="pmid">39207958</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="jbt71182-cit-0038">
+<string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Sadique</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Konarova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Niu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Szilagyi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Nirmal</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Li</surname>
+</string-name>, “<article-title>Impact of Microplastics and Nanoplastics on Human Health: Emerging Evidence and Future Directions</article-title>,” <source>Emerging Contaminants</source>
+<volume>11</volume>, no. <issue>3</issue> (<year>2025</year>): <elocation-id>100545</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.emcon.2025.100545</pub-id>.</mixed-citation></ref><ref id="jbt71182-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="jbt71182-cit-0039">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lin</surname>
+</string-name> and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Epel</surname>
+</string-name>, “<article-title>Stress and Telomere Shortening: Insights From Cellular Mechanisms</article-title>,” <source>Ageing Research Reviews</source>
+<volume>73</volume> (<year>2022</year>): <elocation-id>101507</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.arr.2021.101507</pub-id>.<pub-id pub-id-type="pmcid">PMC8920518</pub-id><pub-id pub-id-type="pmid">34736994</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="jbt71182-cit-0040">
+<string-name name-style="western">
+<given-names>R. P.</given-names>
+<surname>Barnes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Fouquerel</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. L.</given-names>
+<surname>Opresko</surname>
+</string-name>, “<article-title>The Impact of Oxidative DNA Damage and Stress on Telomere Homeostasis</article-title>,” <source>Mechanisms of Ageing and Development</source>
+<volume>177</volume> (<year>2019</year>): <fpage>37</fpage>–<lpage>45</lpage>, <pub-id pub-id-type="doi">10.1016/j.mad.2018.03.013</pub-id>.<pub-id pub-id-type="pmcid">PMC6162185</pub-id><pub-id pub-id-type="pmid">29604323</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="jbt71182-cit-0041">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Campisi</surname>
+</string-name>, “<article-title>Cellular Senescence as a Tumor‐Suppressor Mechanism</article-title>,” <source>Trends in Cell Biology</source>
+<volume>11</volume> (<year>2001</year>): <fpage>S27</fpage>–<lpage>S31</lpage>, <pub-id pub-id-type="doi">10.1016/S0962-8924(01)82148-6</pub-id>.<pub-id pub-id-type="pmid">11684439</pub-id></mixed-citation></ref><ref id="jbt71182-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="jbt71182-cit-0042">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>d'Adda di Fagagna</surname>
+</string-name>, “<article-title>Living on a Break: Cellular Senescence as a DNA‐Damage Response</article-title>,” <source>Nature Reviews Cancer</source>
+<volume>8</volume>, no. <issue>7</issue> (<year>2008</year>): <fpage>512</fpage>–<lpage>522</lpage>, <pub-id pub-id-type="doi">10.1038/nrc2440</pub-id>.<pub-id pub-id-type="pmid">18574463</pub-id></mixed-citation></ref></ref-list></back></article>

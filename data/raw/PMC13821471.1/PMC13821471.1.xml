@@ -1,0 +1,591 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="avj70159" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Aust Vet J</journal-id><journal-id journal-id-type="iso-abbrev">Aust Vet J</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">0370616</journal-id><journal-id journal-id-type="publisher-id">AVJ</journal-id><journal-title-group><journal-title>Australian Veterinary Journal</journal-title></journal-title-group><issn pub-type="ppub">0005-0423</issn><issn pub-type="epub">1751-0813</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13821471</article-id><article-id pub-id-type="pmcid-ver">PMC13821471.1</article-id><article-id pub-id-type="pmcaid">13821471</article-id><article-id pub-id-type="pmcaiid">13821471</article-id><article-id pub-id-type="pmid">42977263</article-id><article-id pub-id-type="doi">10.1111/avj.70159</article-id><article-id pub-id-type="publisher-id">AVJ70159</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Production Animals</subject></subj-group></article-categories><title-group><article-title>Abattoir surveillance of pneumonia and pleurisy in Western Australian sheep for 2016–2024</article-title></title-group><contrib-group><contrib id="avj70159-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Haslin</surname><given-names initials="E">E</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-1907-9962</contrib-id><xref rid="avj70159-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>emmanuelle.haslin@murdoch.edu.au</email></address></contrib><contrib id="avj70159-cr-0002" contrib-type="author"><name name-style="western"><surname>Hutchinson</surname><given-names initials="K">K</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0007-9476-3795</contrib-id><xref rid="avj70159-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="avj70159-cr-0003" contrib-type="author"><name name-style="western"><surname>Barwell</surname><given-names initials="R">R</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0003-4320-5313</contrib-id><xref rid="avj70159-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="avj70159-cr-0004" contrib-type="author"><name name-style="western"><surname>Erickson</surname><given-names initials="A">A</given-names></name><xref rid="avj70159-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="avj70159-cr-0005" contrib-type="author"><name name-style="western"><surname>Lloyd</surname><given-names initials="JB">JB</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0003-0088-0765</contrib-id><xref rid="avj70159-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="avj70159-cr-0006" contrib-type="author"><name name-style="western"><surname>Bruce</surname><given-names initials="M">M</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-3176-2094</contrib-id><xref rid="avj70159-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="avj70159-cr-0007" contrib-type="author"><name name-style="western"><surname>Jacobson</surname><given-names initials="C">C</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9427-1941</contrib-id><xref rid="avj70159-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="avj70159-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">School of Agricultural Science</named-content>
+<institution>Murdoch University</institution>
+<city>Murdoch</city>
+<named-content content-type="country-part">Western Australia</named-content>
+<country country="AU">Australia</country>
+</aff><aff id="avj70159-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>Animal Health Australia</institution>
+<city>Canberra</city>
+<named-content content-type="country-part">Australian Capital Territory</named-content>
+<country country="AU">Australia</country>
+</aff><aff id="avj70159-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>Department of Primary Industries and Regional Development</institution>
+<city>Narrogin</city>
+<named-content content-type="country-part">Western Australia</named-content>
+<country country="AU">Australia</country>
+</aff><aff id="avj70159-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<institution>Joan Lloyd Consulting Pty Ltd</institution>
+<city>West Ryde</city>
+<named-content content-type="country-part">New South Wales</named-content>
+<country country="AU">Australia</country>
+</aff><aff id="avj70159-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">School of Veterinary Medicine, Centre for Biosecurity and One Health</named-content>
+<institution>Harry Butler Institute, Murdoch University</institution>
+<city>Murdoch</city>
+<named-content content-type="country-part">Western Australia</named-content>
+<country country="AU">Australia</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+Corresponding author.<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>03</day><month>11</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>12</month><year>2026</year></pub-date><volume>104</volume><issue seq="30">12</issue><issue-id pub-id-type="pmc-issue-id">526258</issue-id><issue-id pub-id-type="doi">10.1111/avj.v104.12</issue-id><fpage>834</fpage><lpage>843</lpage><history><date date-type="rev-recd"><day>11</day><month>9</month><year>2026</year></date><date date-type="received"><day>12</day><month>6</month><year>2026</year></date><date date-type="accepted"><day>22</day><month>10</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>01</day><month>12</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>01</day><month>12</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-12-02 23:41:39.943"><day>02</day><month>12</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Australian Veterinary Journal</italic> published by John Wiley &amp; Sons Australia, Ltd on behalf of Australian Veterinary Association.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="AVJ-104-834.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:AVJ-104-834.pdf"/><abstract><p>The ovine respiratory complex (ORC) is an important contributor to production losses and welfare concerns in sheep worldwide. This study examined trends in the detection of pneumonia and pleurisy in sheep from Western Australia, utilising abattoir surveillance data collected for the National Sheep Health Monitoring Project between 2016 and 2024. Trained meat inspectors inspected carcases and viscera from over 10 million sheep from 3989 farms and 4353 indirect consignments over the 9 years. Pneumonia was detected in 0.99 sheep per 1000 sheep inspected (95% confidence interval [CI] 0.96 to 1.01) and 41.0% of farms (95% CI 39.5 to 42.5). Pneumonia detection increased each year from 2021 (P &lt; 0.05), with a 6.4‐fold increase in animal‐level detection and a 3.0‐fold increase in farm‐level pneumonia detection observed between 2021 and 2024 (P &lt; 0.001). Pneumonia detection was higher during spring and summer and for sheep aged 2 years or older but did not differ between regions or consignment types. Pleurisy was detected in 12.4 cases per 1000 sheep (95% CI 12.3 to 12.5) and 87.3% of farms (95% CI 86.3 to 88.4). Pleurisy detection was 12.6‐fold higher at the animal level and 2.1‐fold higher at the farm level compared to pneumonia (P &lt; 0.001). There was no increase in the detection of pleurisy between 2021 and 2024. Pleurisy detection was more common for sheep aged at least 2 years old and some regional differences were observed. This study demonstrates that ORC is widespread on Western Australian farms, underscoring the value of abattoir surveillance in identifying disease trends that can inform targeted interventions to improve sheep health, productivity and welfare.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="avj70159-kwd-0001">disease surveillance</kwd><kwd id="avj70159-kwd-0002">lamb</kwd><kwd id="avj70159-kwd-0003">ovine respiratory complex</kwd><kwd id="avj70159-kwd-0004">respiratory disease</kwd><kwd id="avj70159-kwd-0005">ruminant</kwd><kwd id="avj70159-kwd-0006">sheep meat</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Animal Health Australia</institution><institution-id institution-id-type="doi">10.13039/501100015891</institution-id></institution-wrap>
+</funding-source></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>Sheep Producers Australia</institution></institution-wrap>
+</funding-source></award-group><award-group id="funding-0003"><funding-source>
+<institution-wrap><institution>Wool Producers Australia</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="4"/><table-count count="3"/><page-count count="10"/><word-count count="8100"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:01.12.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="avj70159-body-0001"><def-list list-content="abbreviations" id="avj70159-dl-0001"><title>Abbreviations</title><def-item><term id="avj70159-li-0001">AU$</term><def id="avj70159-li-0002"><p>Australian dollar</p></def></def-item><def-item><term id="avj70159-li-0003">CI</term><def id="avj70159-li-0004"><p>confidence interval</p></def></def-item><def-item><term id="avj70159-li-0005">NSHMP</term><def id="avj70159-li-0006"><p>National Sheep Health Monitoring Project</p></def></def-item><def-item><term id="avj70159-li-0007">NZ$</term><def id="avj70159-li-0008"><p>New Zealand dollar</p></def></def-item><def-item><term id="avj70159-li-0009">ORC</term><def id="avj70159-li-0010"><p>ovine respiratory complex</p></def></def-item><def-item><term id="avj70159-li-0011">PIC</term><def id="avj70159-li-0012"><p>Property Identification Code</p></def></def-item><def-item><term id="avj70159-li-0013">WA</term><def id="avj70159-li-0014"><p>Western Australia</p></def></def-item></def-list><p>Respiratory diseases are an important cause of morbidity, production loss and welfare concern in sheep worldwide, including Australia.<xref rid="avj70159-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="avj70159-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> Ovine respiratory complex (ORC) is the term used to describe a multifactorial disease syndrome associated with the interactions among bacterial and viral pathogens, host and environmental factors.<xref rid="avj70159-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="avj70159-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> The ORC encompasses a spectrum of lesions including pneumonia located within the lung parenchyma and pleurisy involving the pleural membranes. Pneumonia typically manifests as acute fibrinous or chronic non‐progressive forms.<xref rid="avj70159-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="avj70159-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="avj70159-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> Pleurisy develops when inflammation extends to the pleural lining, leading to fibrous adhesions between the lung and the thoracic wall.<xref rid="avj70159-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> A wide variety of infectious and environmental agents have been identified as contributing to ORC in Australian sheep.<xref rid="avj70159-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="avj70159-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="avj70159-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="avj70159-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+</p><p>Despite the widespread nature and potential impact on health, productivity and welfare, there is limited information reported on regional and temporal trends for ORC in Australian sheep. The economic cost of pneumonia was estimated at AU$26 million per annum for Australian sheep in 2022, noting uncertainty for this estimate due to a lack of prevalence data and the extent of subclinical production losses.<xref rid="avj70159-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> Annual losses from pneumonia and pleurisy due to carcase trimming, downgrades and reduced growth rates in New Zealand sheep for 2003–2004 was estimated at NZ$53 million per annum.<xref rid="avj70159-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> An improved understanding of ORC epidemiology in Australian sheep would enable the determination of the scale of economic and welfare impacts on the sheep meat and wool industry, to inform regional recommendations for managing these impacts.</p><p>Abattoir surveillance offers a cost‐effective option for disease surveillance at scale, complementing on‐farm studies that may be constrained by cost and logistics.<xref rid="avj70159-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> The National Sheep Health Monitoring Project (NSHMP) collects data on up to 20 conditions in Australian sheep at slaughter. More than 100 million sheep have been inspected at Australian abattoirs since 2007, with approximately one third of sheep processed in Australia inspected for the NSHMP in 2023–2024.<xref rid="avj70159-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> Pleurisy was reported for 1.8% of inspected sheep and pneumonia in 0.6% of inspected sheep for 2023–24, making ORC one of the most common syndromes detected in slaughter sheep.<xref rid="avj70159-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> Pneumonia and pleurisy detection in sheep slaughtered in Western Australia (WA) has been reported annually since 2017 for the NSHMP, including the overall rate of detection (animal prevalence) and the proportion of sheep properties that consigned sheep to slaughter with at least one case detected (farm prevalence). However, the NSHMP dataset has not been used to describe regional and temporal trends for pneumonia and pleurisy detection in Western Australian sheep.</p><p>Understanding trends in ORC detection can inform control strategies for reducing the impacts on sheep productivity and welfare. This study aimed to investigate trends in pneumonia and pleurisy in Western Australian sheep at slaughter using abattoir surveillance data at both the animal‐ and farm‐level to assess variation over time, between regions, by animal age and season.</p><sec sec-type="materials-and-methods" id="avj70159-sec-0002"><title>Materials and methods</title><sec id="avj70159-sec-0003"><title>
+Study design and population
+</title><p>Data were collected for pneumonia and pleurisy detection from abattoir surveillance of sheep conducted over a 10‐year period in WA from 2015 to 2024 by the NSHMP. De‐identified data from the NSHMP database were extracted for sheep that were consigned from farms in WA and slaughtered at participating abattoirs in WA (Table <xref rid="avj70159-supitem-0001" ref-type="supplementary-material">S1</xref>). A total of 34,973 lines that included 10,233,423 sheep from 4116 Western Australian farms were inspected for evidence of pneumonia and pleurisy during the 10‐year period (2015–2024) (Table <xref rid="avj70159-supitem-0001" ref-type="supplementary-material">S1</xref>). The number of sheep inspected represented 99.8% of the sheep slaughtered for consignments included in the dataset. Three participating abattoirs were located in the Great Southern region of WA (Great Southern 1, Great Southern 2 and Great Southern 3) and one abattoir was located in the Goldfields‐Esperance region. Data for three abattoirs (Great Southern 2, Great Southern 3 and Goldfields‐Esperance) were only available for 2015 and/or 2016. Data for lines of sheep slaughtered at Great Southern 1 represented 97.8% of sheep inspected.</p><p>The Property Identification Code (PIC) was used to create a unique identifier to ensure properties could not be reidentified in the dataset and are referred to as ‘farm’ in this study. Farming enterprises may choose to register multiple sites (locations) under a single PIC where this meets jurisdictional regulations. The location of each farm was determined at the Local Government Area (shire) level and used to determine the region. The registered farms were located across 10 regions in WA. There were 32 farms with more than one region reported, for which analysis was based on the farm's nominated postcode in the database.</p></sec><sec id="avj70159-sec-0004"><title>
+Measurements – Animal data
+</title><p>Data for lines were based on information provided by the vendor consigning the line for sale or slaughter in the National Vendor Declaration and killsheet description. A ‘line’ of sheep was defined as a consignment of sheep from a single vendor and processed consecutively through the abattoir. Lines of sheep were typically processed on the same day. Data were reported by lines of sheep based on the source of the consignment. Lines of sheep consigned directly from a farm were classified as ‘direct consignment’. Mixed lines of sheep sourced by the vendor from saleyards or multiple farms of origin were classified as ‘indirect consignment’. All indirect lines were assigned to a single unique farm code for analyses. Sheep age was categorised as either less than 2 years old or greater than 2 years old. In Western Australia, sheep that do not have permanent incisor teeth in wear are classified as ‘lamb’ and sheep with incisor teeth in wear are categorised as ‘sheep’.<xref rid="avj70159-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> All sheep in a line were the same age category, except where the line was recorded as ‘mixed age’ (Table <xref rid="avj70159-supitem-0001" ref-type="supplementary-material">S2</xref>).</p></sec><sec id="avj70159-sec-0005"><title>
+Measurements – Pneumonia and pleurisy
+</title><p>Accredited meat inspectors (Australian Government Authorised Officers) inspected the carcase and offal. Meat inspectors received initial training to identify diseases included in the NSHMP, along with annual refresher training that included descriptions and photographs of lesions, including pneumonia and pleurisy.<xref rid="avj70159-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> Pneumonia and pleurisy were defined as ‘pneumonia is infection and inflammation of the lungs caused by bacterial, viral or environmental agents. In severe cases, it can extend to the outer layer of the lung, causing pleurisy’.<xref rid="avj70159-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> An annual validation exercise was conducted to assess the accuracy of meat inspectors in detecting lesions against a ‘gold standard’ inspector with extensive experience in animal health surveillance (more than 20 years).</p><p>Pneumonia was recorded by inspectors at the offal trays, whereas pleurisy was recorded during inspection of the eviscerated carcase as thickened parietal pleura with adhesions to the visceral pleura. The number of sheep inspected and the number of pneumonia and pleurisy cases detected were reported for each line. The individual carcase (animal) identification for pneumonia and pleurisy cases was not recorded; therefore, it was not possible to identify cases that had both pneumonia and pleurisy detected for the same animal.</p></sec><sec id="avj70159-sec-0006"><title>
+Data management
+</title><p>Pneumonia and pleurisy were recorded as a single syndrome in 2015, then reported separately from 2016 onwards. Individual animal data were not available, so it was not possible to convert the data from 2016 to 2024 to single‐syndrome reporting. Therefore, data for 2015 were removed from the study (725 lines including 202,822 sheep inspected).</p><p>Regions with low numbers of lines and sheep inspected were merged with geographically close regions: Perth and Peel were combined as the Perth‐Peel region, and the regions of Gascoyne, Kimberley and Pilbara were combined as the North region. A season variable was created from the consignment date, based on the timing of seasons in the Southern Hemisphere: summer (December–February), autumn (March–May), winter (June–August) and spring (September–November). The Great Southern 1 abattoir had an annual shutdown of approximately 2–3 weeks to allow for facility maintenance and/or upgrades, usually during July.</p></sec><sec id="avj70159-sec-0007"><title>
+Disease outcome definitions
+</title><p>Animal prevalence was calculated as the proportion of sheep with disease detected relative to the total number of sheep inspected for the relevant period. Farm‐level disease detection was determined annually. A binary farm‐level disease status variable (positive/negative) was created for each farm each year. A farm was considered positive for a given year if one or more positive cases were detected among animals from that farm during that year, irrespective of the number of lines consigned within the same year. Farm‐level disease detection was calculated as the proportion of positive farms relative to the total number of farms that consigned sheep for the relevant period. Within‐farm detection was defined as the proportion of sheep with pneumonia or pleurisy detected relative to the total inspected from these farms. Within‐farm detection was categorised as low (&lt;10% of sheep), moderate (10%–30% of sheep), or high (&gt;30% of sheep).</p></sec><sec id="avj70159-sec-0008"><title>
+Statistical analysis
+</title><p>Overall animal prevalence and overall farm‐level disease detection were calculated as crude proportions. The animal prevalence and farm‐level disease detection 95% confidence intervals (95% CI) were calculated using Wilson's method with the OpenEpi calculator.<xref rid="avj70159-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> Statistical analyses were conducted using SAS v9.4 (SAS Institute Inc., Carry, NC, USA) and R version 4.5.2. Statistical significance was set at P &lt; 0.05, and non‐significant interactions (P ≥ 0.10) were removed from the final models.</p><p>The animal prevalence was analysed using generalised linear mixed models with negative binomial distributions and log links. An offset term for the log of the number of animals inspected was included to model prevalence. The models included variables for year (2016 to 2024), season (summer, autumn, winter and spring), region (North, Goldfields, Great Southern, Mid‐West, Wheatbelt, Perth‐Peel, Southwest and Unknown WA), age of sheep (&lt;2 years old, &gt;2 years old and mixed age), consignment type (direct lines and indirect lines) and the two‐way interaction between year and region as fixed effects, and farm was included as a random effect. For pneumonia, despite a high proportion of zero‐count consignments, model diagnostics indicated that the negative binomial generalised linear mixed models adequately accounted for overdispersion (Pearson <italic toggle="yes">χ</italic>
+<sup>2</sup>/df = 1.13), with additional variation explained by the farm random effect. Zero‐inflated models were, therefore, not considered necessary. Model parameters were estimated using the Laplace approximation. Tukey adjustments were applied for multiple comparisons. Model convergence was facilitated by increasing the maximum number of iterations and using the quasi‐Newton optimisation technique.</p><p>The farm‐level disease detection (i.e. farm with at least one case detected) was analysed using generalised linear models with binomial distribution and a logit link function. The models included year, region and their two‐way interactions as the fixed effects. Tukey adjustments were applied for multiple comparisons.</p></sec></sec><sec sec-type="results" id="avj70159-sec-0009"><title>Results</title><sec id="avj70159-sec-0010"><title>
+Data summary
+</title><p>The final dataset included 34,242 lines of sheep, with 10,027,987 sheep inspected for evidence of pneumonia and pleurisy between 2016 and 2024 (Table <xref rid="avj70159-tbl-0001" ref-type="table">1</xref>). This included 8,474,232 sheep originating from 3989 farms, plus 1,553,755 sheep in indirect consignments. Most sheep were consigned from the Wheatbelt region (46% of sheep inspected) and the Great Southern region (25% of sheep inspected). Two‐thirds of the sheep inspected (67% of sheep) were 2 years of age or older. Direct consignments accounted for 85% of the inspected sheep. Over the study period, 9884 cases of pneumonia and 124,398 cases of pleurisy were detected.</p><table-wrap position="float" id="avj70159-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Data for sheep that underwent health monitoring inspections in Western Australia (2016–2024)</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th rowspan="2" align="char" char="." valign="top" colspan="1">Parameters</th><th colspan="3" align="center" valign="top" rowspan="1">Inspections</th><th colspan="2" align="center" valign="top" rowspan="1">Disease detection (n animals)</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" valign="top" rowspan="1" colspan="1">Lines (n)<xref rid="avj70159-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</th><th align="center" valign="top" rowspan="1" colspan="1">Animals (n)</th><th align="center" valign="top" rowspan="1" colspan="1">Farms (n)<xref rid="avj70159-note-0002" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</th><th align="center" valign="top" rowspan="1" colspan="1">Pneumonia (n)</th><th align="center" valign="top" rowspan="1" colspan="1">Pleurisy (n)</th></tr></thead><tbody valign="top"><tr><td colspan="6" align="left" valign="top" rowspan="1">Year</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">2016</td><td align="char" char="." valign="top" rowspan="1" colspan="1">2016</td><td align="char" char="." valign="top" rowspan="1" colspan="1">632,459</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1130</td><td align="char" char="." valign="top" rowspan="1" colspan="1">262</td><td align="char" char="." valign="top" rowspan="1" colspan="1">9953</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">2017</td><td align="char" char="." valign="top" rowspan="1" colspan="1">2987</td><td align="char" char="." valign="top" rowspan="1" colspan="1">994,193</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1356</td><td align="char" char="." valign="top" rowspan="1" colspan="1">220</td><td align="char" char="." valign="top" rowspan="1" colspan="1">12,418</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">2018</td><td align="char" char="." valign="top" rowspan="1" colspan="1">3726</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1,071,496</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1421</td><td align="char" char="." valign="top" rowspan="1" colspan="1">323</td><td align="char" char="." valign="top" rowspan="1" colspan="1">15,484</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">2019</td><td align="char" char="." valign="top" rowspan="1" colspan="1">4518</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1,390,451</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1663</td><td align="char" char="." valign="top" rowspan="1" colspan="1">302</td><td align="char" char="." valign="top" rowspan="1" colspan="1">13,957</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">2020</td><td align="char" char="." valign="top" rowspan="1" colspan="1">4271</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1,246,920</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1616</td><td align="char" char="." valign="top" rowspan="1" colspan="1">415</td><td align="char" char="." valign="top" rowspan="1" colspan="1">15,135</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">2021</td><td align="char" char="." valign="top" rowspan="1" colspan="1">3626</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1,013,714</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1344</td><td align="char" char="." valign="top" rowspan="1" colspan="1">609</td><td align="char" char="." valign="top" rowspan="1" colspan="1">12,673</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">2022</td><td align="char" char="." valign="top" rowspan="1" colspan="1">3983</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1,057,315</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1510</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1637</td><td align="char" char="." valign="top" rowspan="1" colspan="1">13,637</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">2023</td><td align="char" char="." valign="top" rowspan="1" colspan="1">4421</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1,273,259</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1700</td><td align="char" char="." valign="top" rowspan="1" colspan="1">2123</td><td align="char" char="." valign="top" rowspan="1" colspan="1">14,334</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">2024</td><td align="char" char="." valign="top" rowspan="1" colspan="1">4694</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1,348,180</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1836</td><td align="char" char="." valign="top" rowspan="1" colspan="1">3993</td><td align="char" char="." valign="top" rowspan="1" colspan="1">16,807</td></tr><tr><td colspan="6" align="left" valign="top" rowspan="1">Region</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Goldfields</td><td align="char" char="." valign="top" rowspan="1" colspan="1">962</td><td align="char" char="." valign="top" rowspan="1" colspan="1">321,662</td><td align="char" char="." valign="top" rowspan="1" colspan="1">159</td><td align="char" char="." valign="top" rowspan="1" colspan="1">200</td><td align="char" char="." valign="top" rowspan="1" colspan="1">2977</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Great Southern</td><td align="char" char="." valign="top" rowspan="1" colspan="1">9830</td><td align="char" char="." valign="top" rowspan="1" colspan="1">2,538,313</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1243</td><td align="char" char="." valign="top" rowspan="1" colspan="1">3162</td><td align="char" char="." valign="top" rowspan="1" colspan="1">26,273</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Mid‐West</td><td align="char" char="." valign="top" rowspan="1" colspan="1">2177</td><td align="char" char="." valign="top" rowspan="1" colspan="1">567,130</td><td align="char" char="." valign="top" rowspan="1" colspan="1">308</td><td align="char" char="." valign="top" rowspan="1" colspan="1">440</td><td align="char" char="." valign="top" rowspan="1" colspan="1">5397</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">North</td><td align="char" char="." valign="top" rowspan="1" colspan="1">11</td><td align="char" char="." valign="top" rowspan="1" colspan="1">3111</td><td align="char" char="." valign="top" rowspan="1" colspan="1">5</td><td align="char" char="." valign="top" rowspan="1" colspan="1">2</td><td align="char" char="." valign="top" rowspan="1" colspan="1">16</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Perth‐Peel</td><td align="char" char="." valign="top" rowspan="1" colspan="1">246</td><td align="char" char="." valign="top" rowspan="1" colspan="1">100,113</td><td align="char" char="." valign="top" rowspan="1" colspan="1">51</td><td align="char" char="." valign="top" rowspan="1" colspan="1">43</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1340</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Southwest</td><td align="char" char="." valign="top" rowspan="1" colspan="1">991</td><td align="char" char="." valign="top" rowspan="1" colspan="1">276,968</td><td align="char" char="." valign="top" rowspan="1" colspan="1">238</td><td align="char" char="." valign="top" rowspan="1" colspan="1">157</td><td align="char" char="." valign="top" rowspan="1" colspan="1">3035</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Unknown WA</td><td align="char" char="." valign="top" rowspan="1" colspan="1">4426</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1,562,778</td><td align="char" char="." valign="top" rowspan="1" colspan="1">21</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1028</td><td align="char" char="." valign="top" rowspan="1" colspan="1">25,942</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Wheatbelt</td><td align="char" char="." valign="top" rowspan="1" colspan="1">15,599</td><td align="char" char="." valign="top" rowspan="1" colspan="1">4,657,912</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1978</td><td align="char" char="." valign="top" rowspan="1" colspan="1">4852</td><td align="char" char="." valign="top" rowspan="1" colspan="1">59,418</td></tr><tr><td colspan="6" align="left" valign="top" rowspan="1">Season</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Spring</td><td align="char" char="." valign="top" rowspan="1" colspan="1">11,486</td><td align="char" char="." valign="top" rowspan="1" colspan="1">3,428,124</td><td align="char" char="." valign="top" rowspan="1" colspan="1">2673</td><td align="char" char="." valign="top" rowspan="1" colspan="1">3256</td><td align="char" char="." valign="top" rowspan="1" colspan="1">43,278</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Summer</td><td align="char" char="." valign="top" rowspan="1" colspan="1">8896</td><td align="char" char="." valign="top" rowspan="1" colspan="1">2,681,347</td><td align="char" char="." valign="top" rowspan="1" colspan="1">2387</td><td align="char" char="." valign="top" rowspan="1" colspan="1">3459</td><td align="char" char="." valign="top" rowspan="1" colspan="1">33,561</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Autumn</td><td align="char" char="." valign="top" rowspan="1" colspan="1">8136</td><td align="char" char="." valign="top" rowspan="1" colspan="1">2,257,423</td><td align="char" char="." valign="top" rowspan="1" colspan="1">2079</td><td align="char" char="." valign="top" rowspan="1" colspan="1">2306</td><td align="char" char="." valign="top" rowspan="1" colspan="1">25,941</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Winter</td><td align="char" char="." valign="top" rowspan="1" colspan="1">5724</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1,661,093</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1648</td><td align="char" char="." valign="top" rowspan="1" colspan="1">863</td><td align="char" char="." valign="top" rowspan="1" colspan="1">21,618</td></tr><tr><td colspan="6" align="left" valign="top" rowspan="1">Age group</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">&lt;2 years old</td><td align="char" char="." valign="top" rowspan="1" colspan="1">11,953</td><td align="char" char="." valign="top" rowspan="1" colspan="1">3,193,078</td><td align="char" char="." valign="top" rowspan="1" colspan="1">2113</td><td align="char" char="." valign="top" rowspan="1" colspan="1">3920</td><td align="char" char="." valign="top" rowspan="1" colspan="1">11,799</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">&gt;2 years old</td><td align="char" char="." valign="top" rowspan="1" colspan="1">22,058</td><td align="char" char="." valign="top" rowspan="1" colspan="1">6,734,114</td><td align="char" char="." valign="top" rowspan="1" colspan="1">3676</td><td align="char" char="." valign="top" rowspan="1" colspan="1">5933</td><td align="char" char="." valign="top" rowspan="1" colspan="1">111,427</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Mixed ages</td><td align="char" char="." valign="top" rowspan="1" colspan="1">231</td><td align="char" char="." valign="top" rowspan="1" colspan="1">100,795</td><td align="char" char="." valign="top" rowspan="1" colspan="1">189</td><td align="char" char="." valign="top" rowspan="1" colspan="1">31</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1172</td></tr><tr><td colspan="6" align="left" valign="top" rowspan="1">Consignment type</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Direct</td><td align="char" char="." valign="top" rowspan="1" colspan="1">29,889</td><td align="char" char="." valign="top" rowspan="1" colspan="1">8,474,232</td><td align="char" char="." valign="top" rowspan="1" colspan="1">3989</td><td align="char" char="." valign="top" rowspan="1" colspan="1">8876</td><td align="char" char="." valign="top" rowspan="1" colspan="1">98,597</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Indirect</td><td align="char" char="." valign="top" rowspan="1" colspan="1">4353</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1,553,755</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1008</td><td align="char" char="." valign="top" rowspan="1" colspan="1">25,801</td></tr></tbody></table><table-wrap-foot id="avj70159-ntgp-0001"><fn id="avj70159-note-0001"><label>
+<sup>a</sup>
+</label><p>Consignment of animals from a single vendor and processed consecutively through the abattoir.</p></fn><fn id="avj70159-note-0002"><label>
+<sup>b</sup>
+</label><p>32 farms reported location in more than one region.</p></fn></table-wrap-foot></table-wrap></sec><sec id="avj70159-sec-0011"><title>
+Pneumonia – Animal prevalence
+</title><p>The overall crude animal prevalence of pneumonia was 0.99 cases per 1000 sheep inspected (95% CI 0.96 to 1.01) over the 9‐year study period. Model‐adjusted mean animal prevalence ranged between 0.13 and 0.26 cases per 1000 sheep for the first 6 years of the study (2016–2021), with differences observed among some years within this period (P &lt; 0.05; Figures <xref rid="avj70159-fig-0001" ref-type="fig">1</xref> and <xref rid="avj70159-supitem-0001" ref-type="supplementary-material">S1</xref>). The adjusted animal prevalence for pneumonia detection increased in 2022 and each year thereafter (P &lt; 0.05; Figure <xref rid="avj70159-fig-0001" ref-type="fig">1</xref>). The difference in pneumonia detection in 2024 (1.66 cases per 1000 sheep inspected; 95% CI 0.71 to 3.89) compared to 2021 (0.26 cases per 1000 sheep inspected; 95% CI 0.11 to 0.61) represents an additional 1.40 cases per 1000 sheep inspected, or a 6.4‐fold increase in animal prevalence over the 3‐year period (Figure <xref rid="avj70159-fig-0001" ref-type="fig">1</xref>).</p><fig position="float" fig-type="Figure" id="avj70159-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Annual animal prevalence (least square mean ± SEM) for pneumonia (cases per 1000 sheep inspected) in sheep in Western Australia from 2016 to 2024. Main effect determined with generalised linear mixed models (negative binomial distributions) adjusted for regions, seasons, age categories and consignment types. Years with different letters are different (P &lt; 0.05).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="AVJ-104-834-g001.webp"/></fig><p>The adjusted animal prevalence for pneumonia did not differ between regions of WA over the 9‐year period (P &gt; 0.05; Table <xref rid="avj70159-tbl-0002" ref-type="table">2</xref>). The effect of the interaction between year and region (P &lt; 0.01) on animal prevalence of pneumonia is presented in Figure <xref rid="avj70159-supitem-0001" ref-type="supplementary-material">S2</xref>.</p><table-wrap position="float" id="avj70159-tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Animal prevalence for pneumonia and pleurisy detection in different regions, seasons, consignment types and age categories at abattoir surveillance sheep health monitoring inspections in Western Australia 2016–2024 (least square means [95% confidence intervals])</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th rowspan="2" align="left" valign="top" colspan="1"/><th rowspan="2" align="center" valign="top" colspan="1">Inspected (n)</th><th colspan="2" align="center" valign="top" rowspan="1">Animal prevalence (cases detected per 1000 sheep inspected)<xref rid="avj70159-note-0003" ref-type="table-fn">
+<sup>1</sup>
+</xref>
+</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" valign="top" rowspan="1" colspan="1">Pneumonia</th><th align="center" valign="top" rowspan="1" colspan="1">Pleurisy</th></tr></thead><tbody valign="top"><tr><td colspan="4" align="left" valign="top" rowspan="1">Region</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Goldfields</td><td align="char" char="." valign="top" rowspan="1" colspan="1">321,662</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">0.24 (0.10–0.58)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">6.99 (4.87–10.0)<sup>a,b</sup>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Great Southern</td><td align="char" char="." valign="top" rowspan="1" colspan="1">2,538,313</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">0.28 (0.12–0.64)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">7.92 (5.59–11.2)<sup>b,c</sup>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Mid‐West</td><td align="char" char="." valign="top" rowspan="1" colspan="1">567,130</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">0.28 (0.12–0.66)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">8.47 (5.95–12.1)<sup>c,d</sup>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">North</td><td align="char" char="." valign="top" rowspan="1" colspan="1">3111</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">0.55 (0.05–5.69)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">3.08 (1.26–7.53)<sup>a,b,c,d</sup>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Perth‐Peel</td><td align="char" char="." valign="top" rowspan="1" colspan="1">100,113</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">0.25 (0.09–0.69)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">7.99 (5.42–11.8)<sup>a,b,c,d</sup>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Southwest</td><td align="char" char="." valign="top" rowspan="1" colspan="1">276,968</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">0.20 (0.08–0.50)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">6.71 (4.69–9.60)<sup>a</sup>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Unknown WA</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1,562,778</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">0.62 (0.27–1.44)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">10.1 (7.14–14.3)<sup>a,b,c,d</sup>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Wheatbelt</td><td align="char" char="." valign="top" rowspan="1" colspan="1">4,657,912</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">0.33 (0.14–0.76)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">9.28 (6.56–13.1)<sup>d</sup>
+</td></tr><tr><td colspan="4" align="left" valign="top" rowspan="1">Season</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Spring</td><td align="char" char="." valign="top" rowspan="1" colspan="1">3,428,124</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">0.37 (0.16–0.86)<sup>a</sup>
+</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">6.71 (4.75–9.49)<sup>a</sup>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Summer</td><td align="char" char="." valign="top" rowspan="1" colspan="1">2,681,347</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">0.37 (0.16–0.87)<sup>a</sup>
+</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">7.18 (5.08–10.2)<sup>b</sup>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Autumn</td><td align="char" char="." valign="top" rowspan="1" colspan="1">2,257,423</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">0.31 (0.13–0.71)<sup>b</sup>
+</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">7.62 (5.39–10.8)<sup>c</sup>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Winter</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1,661,093</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">0.24 (0.10–0.56)<sup>c</sup>
+</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">7.33 (5.18–10.4)<sup>b,c</sup>
+</td></tr><tr><td colspan="4" align="left" valign="top" rowspan="1">Consignment type</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Direct</td><td align="char" char="." valign="top" rowspan="1" colspan="1">8,474,232</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">0.39 (0.27–0.58)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">7.36 (6.50–8.33)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Indirect</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1,553,755</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">0.26 (0.05–1.31)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">7.05 (3.58–13.9)</td></tr><tr><td colspan="4" align="left" valign="top" rowspan="1">Age category</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Less than 2 years</td><td align="char" char="." valign="top" rowspan="1" colspan="1">3,193,078</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">0.29 (0.13–0.66)<sup>a</sup>
+</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">2.84 (2.02–4.01)<sup>a</sup>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">2 years and older</td><td align="char" char="." valign="top" rowspan="1" colspan="1">6,734,114</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">0.36 (0.16–0.83)<sup>b</sup>
+</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">14.1 (10.0–19.9)<sup>b</sup>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Mixed age</td><td align="char" char="." valign="top" rowspan="1" colspan="1">100,795</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">0.30 (0.11–0.80)<sup>ab</sup>
+</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">9.31 (6.43–13.5)<sup>c</sup>
+</td></tr></tbody></table><table-wrap-foot id="avj70159-ntgp-0002"><fn id="avj70159-note-0003"><label>
+<sup>1</sup>
+</label><p>Main effect determined with generalised linear mixed models using negative binomial distributions adjusted for years, regions, seasons, age categories and consignment types.</p></fn><fn id="avj70159-note-0004"><p>
+<sup>abcd</sup> Within column, least square means with different superscripts are different (P &lt; 0.05).</p></fn></table-wrap-foot></table-wrap><p>Adjusted animal prevalence for pneumonia was highest in spring and summer (P &gt; 0.05) and lowest in winter (P &gt; 0.05; Table <xref rid="avj70159-tbl-0002" ref-type="table">2</xref>). Animal prevalence for pneumonia detection was higher in sheep aged 2 years and older compared to sheep younger than 2 years old (P &lt; 0.01; Table <xref rid="avj70159-tbl-0002" ref-type="table">2</xref>). Lines recorded as ‘mixed age’ did not differ from other age categories (P &gt; 0.05; Table <xref rid="avj70159-tbl-0002" ref-type="table">2</xref>), noting this was a smaller subset of the inspected sheep. There was no difference in adjusted animal prevalence for pneumonia detection between lines of sheep that were direct or indirect consignments over the 9‐year period (P &gt; 0.05; Table <xref rid="avj70159-tbl-0002" ref-type="table">2</xref>).</p></sec><sec id="avj70159-sec-0012"><title>
+Pneumonia – Farm‐level detection
+</title><p>The crude proportion of farms in the dataset with at least one pneumonia case detected over the 9‐year period was 41.0% (95% CI 39.5 to 42.5). As observed for animal prevalence, adjusted farm‐level detection also increased each year from 2021 to 2024 (P &lt; 0.05), after ranging from 8.8% to 14.7% of farms during the previous 5‐year period (2016–2021), during which smaller differences were observed between some years (P &lt; 0.05; Figure <xref rid="avj70159-fig-0002" ref-type="fig">2</xref>). The difference in farm‐level detection for pneumonia in 2024 (44.5% of farms; 95% CI 37.2 to 52.0) compared to 2021 (14.7% of farms; 95% CI 11.1 to 19.3) represents a 3.0‐fold increase in the proportion of farms with pneumonia detected at slaughter (Figure <xref rid="avj70159-fig-0002" ref-type="fig">2</xref>).</p><fig position="float" fig-type="Figure" id="avj70159-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Annual farm‐level detection for pneumonia (least square means for percentage of farms that consigned sheep in that period with at least one pneumonia case detected ± SEM) in Western Australia from 2016 to 2024. Main effect determined with generalised linear model (binomial distribution and a logit function) adjusted for regions. Years with different letters are different (P &lt; 0.05).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="AVJ-104-834-g004.webp"/></fig><p>Some differences in adjusted farm‐level pneumonia detection were observed between regions (Table <xref rid="avj70159-tbl-0003" ref-type="table">3</xref>). The percentage of farms with detected pneumonia was higher in the Wheatbelt region than in the Great Southern and Southwest regions (P &lt; 0.05; Table <xref rid="avj70159-tbl-0003" ref-type="table">3</xref>). Farm‐level pneumonia detection was higher when the region of origin was unknown than in the Southwest region (P &lt; 0.05; Table <xref rid="avj70159-tbl-0003" ref-type="table">3</xref>).</p><table-wrap position="float" id="avj70159-tbl-0003" content-type="Table" orientation="portrait"><label>Table 3</label><caption><p>Farm‐level disease detection (farms with at least one case detected) in different regions for pneumonia and pleurisy at sheep health monitoring inspections for abattoirs in Western Australia 2016–2024 (least square means [95% confidence interval])</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th rowspan="2" align="left" valign="top" colspan="1">Farm location (region)</th><th rowspan="2" align="center" valign="top" colspan="1">Inspected (n)</th><th colspan="2" align="center" valign="top" rowspan="1">Disease detection (% farms)<xref rid="avj70159-note-0005" ref-type="table-fn">
+<sup>1</sup>
+</xref>
+</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" valign="top" rowspan="1" colspan="1">Pneumonia</th><th align="center" valign="top" rowspan="1" colspan="1">Pleurisy</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Goldfields</td><td align="char" char="." valign="top" rowspan="1" colspan="1">159</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">13.4 (10.7–19.7)<sup>a,b,c</sup>
+</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">78.9 (74.9–82.5)<sup>b</sup>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Great Southern</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1243</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">13.9 (12.9–15.0)<sup>a,c</sup>
+</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">71.0 (69.5–72.3)<sup>a</sup>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Mid‐West</td><td align="char" char="." valign="top" rowspan="1" colspan="1">308</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">16.0 (13.8–18.5)<sup>a,b,c</sup>
+</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">76.8 (74.0–79.4)<sup>b</sup>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">North</td><td align="char" char="." valign="top" rowspan="1" colspan="1">5</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">18.0 (2.5–65.1)<sup>a,b,c</sup>
+</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">86.5 (43.5–98.2)<sup>a,b,c</sup>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Perth‐Peel</td><td align="char" char="." valign="top" rowspan="1" colspan="1">51</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">21.7 (15.0–30.3)<sup>a,b,c</sup>
+</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">83.0 (75.3–88.7)<sup>a,b,c</sup>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Southwest</td><td align="char" char="." valign="top" rowspan="1" colspan="1">238</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">12.2 (9.8–15.0)<sup>a</sup>
+</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">73.7 (70.0–77.1)<sup>a,b</sup>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Unknown WA</td><td align="char" char="." valign="top" rowspan="1" colspan="1">21</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">30.1 (18.4–45.2)<sup>b,c</sup>
+</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">80.1 (65.1–89.7)<sup>a,b,c</sup>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Wheatbelt</td><td align="char" char="." valign="top" rowspan="1" colspan="1">1978</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">18.2 (17.3–19.2)<sup>b</sup>
+</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">84.6 (83.8–85.4)<sup>c</sup>
+</td></tr></tbody></table><table-wrap-foot id="avj70159-ntgp-0003"><fn id="avj70159-note-0005"><label>
+<sup>1</sup>
+</label><p>Main effect determined with generalised linear model (binomial distribution and a logit function) adjusted for years.</p></fn><fn id="avj70159-note-0006"><p>
+<sup>abcd</sup> Within column, least square means with different alphabets are different (P &lt; 0.05).</p></fn></table-wrap-foot></table-wrap></sec><sec id="avj70159-sec-0013"><title>
+Pneumonia – Within‐farm detection
+</title><p>The mean proportion of animals with pneumonia detected was low (4.5 cases per 1000 sheep inspected; 95% CI 0.41 to 0.49) for the farms with at least one detected case of pneumonia across the 9‐year study period (‘positive farms’; Figure <xref rid="avj70159-supitem-0001" ref-type="supplementary-material">S3</xref>). Over the 9‐year period, 99.7% of positive farms had low within‐farm pneumonia detection (&lt;10% of sheep inspected), 0.3% of positive farms had a moderate within‐farm pneumonia detection (10% to 30% of sheep inspected) and 0% of positive farms presented high within‐farm pneumonia detection (&gt;30% of sheep inspected). All farms (100% of farms) had low within‐farm pneumonia detection during 4 years of the study (2017, 2018, 2019 and 2020). For the other 5 years of the study (2016, 2021, 2022, 2023 and 2024), more than 99% of farms had low within‐farm pneumonia detection, and less than 1% of farms had moderate within‐farm pneumonia detection.</p></sec><sec id="avj70159-sec-0014"><title>
+Pleurisy – Animal prevalence
+</title><p>The crude animal prevalence for pleurisy detection was 12.4 cases of pleurisy per 1000 sheep (95% CI 12.3 to 12.5) over the 9‐year period, which was 12.6‐fold higher compared to pneumonia detection (0.99 cases of pneumonia per 1000 sheep; 95% CI 0.96 to 1.01; P &lt; 0.001). The adjusted annual animal prevalence for pleurisy detection ranged between 0.5% and 1.1% of animals, with some between‐year differences observed (P &lt; 0.05; Figures <xref rid="avj70159-fig-0003" ref-type="fig">3</xref> and <xref rid="avj70159-supitem-0001" ref-type="supplementary-material">S4</xref>). In contrast to pneumonia, there was no detectable increase in adjusted prevalence of pleurisy detection between 2021 and 2024 (P &gt; 0.05; Figure <xref rid="avj70159-fig-0003" ref-type="fig">3</xref>).</p><fig position="float" fig-type="Figure" id="avj70159-fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>Least square mean annual animal prevalence (± SEM) for pleurisy in sheep in Western Australia expressed per 1000 sheep inspected from 2016 to 2024. Main effect determined with generalised linear mixed models (negative binomial distributions) adjusted for regions, seasons, age categories and consignment types. Years with different letters were different (P &lt; 0.05).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="AVJ-104-834-g002.webp"/></fig><p>There were differences between regions for adjusted animal prevalence of pleurisy detection (Table <xref rid="avj70159-tbl-0002" ref-type="table">2</xref>). Sheep consigned from the Wheatbelt region had a higher (P &lt; 0.05) animal prevalence of pleurisy than those from the Goldfields, Great Southern and Southwest regions (Table <xref rid="avj70159-tbl-0002" ref-type="table">2</xref>). Sheep consigned from the Mid‐West region had a higher prevalence of pleurisy detection than sheep from the Goldfields and Southwest regions (P &lt; 0.05; Table <xref rid="avj70159-tbl-0002" ref-type="table">2</xref>). The effect of the interaction between year and region (P &lt; 0.01) on animal prevalence for pleurisy detection is presented in Figure <xref rid="avj70159-supitem-0001" ref-type="supplementary-material">S5</xref>.</p><p>The adjusted animal prevalence of pleurisy was lower in spring than in other seasons (P &lt; 0.05; Table <xref rid="avj70159-tbl-0002" ref-type="table">2</xref>). The animal prevalence of pleurisy was higher in autumn than in summer (P &lt; 0.05; Table <xref rid="avj70159-tbl-0002" ref-type="table">2</xref>) but did not differ between summer and winter over the 9‐year period (P &gt; 0.05; Table <xref rid="avj70159-tbl-0002" ref-type="table">2</xref>). Animal prevalence for pleurisy detection did not differ between direct and indirect consignments (P &gt; 0.05; Table <xref rid="avj70159-tbl-0002" ref-type="table">2</xref>).</p></sec><sec id="avj70159-sec-0015"><title>
+Pleurisy – Farm‐level detection
+</title><p>The crude proportion of farms with at least one pleurisy detection over the 9‐year period was 87.3% of farms (95% CI 86.3 to 88.4), 2.1‐fold higher than pneumonia detection (41.0% of farms; 95% CI 39.5 to 42.5; P &lt; 0.001). The adjusted annual farm‐level detection for pleurisy ranged from 74.4% to 83.2% of farms with some differences between years (Figure <xref rid="avj70159-fig-0004" ref-type="fig">4</xref>). Unlike pneumonia, the farm‐level detection for pleurisy did not change between 2021 and 2024 (P &gt; 0.05; Figure <xref rid="avj70159-fig-0004" ref-type="fig">4</xref>).</p><fig position="float" fig-type="Figure" id="avj70159-fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>Least square means for annual farm‐level detection for pleurisy (% farms that consigned sheep in that period with at least one pleurisy case detected ± SEM) in Western Australia from 2016 to 2024. Main effect determined with generalised linear model (binomial distribution and a logit function) and adjusted for regions. Years with different letters are different (P &lt; 0.05).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="AVJ-104-834-g003.webp"/></fig><p>The adjusted proportion of farms with pleurisy detected was higher in the Wheatbelt region than in the Goldfields, Mid‐West and South‐West regions (P &lt; 0.05; Table <xref rid="avj70159-tbl-0003" ref-type="table">3</xref>), and lower in the Great Southern region than in the Goldfields, Mid‐West and Wheatbelt regions (P &lt; 0.05; Table <xref rid="avj70159-tbl-0003" ref-type="table">3</xref>).</p></sec><sec id="avj70159-sec-0016"><title>
+Pleurisy – Within‐farm detection
+</title><p>The within‐farm detection of pleurisy was low among the farms with at least one detected case of pleurisy (‘positive farms’) across the 9‐year study period (21 cases per 1000 sheep inspected; 95% CI 2.03 to 2.13). Over the 9‐year period, 99.5% of the positive farms had a low within‐farm pleurisy detection, 0.4% of positive farms had a moderate level of pleurisy detection and 0.1% of positive farms had a high level of pleurisy detection. Across years, more than 97% of the positive farms had a low level of detection. A high level of pleurisy detection was only observed in 2016 (0.6% of positive farms) and 2021 (0.1% of positive farms). The highest percentage of farms with moderate pleurisy detection was observed in 2016 (1.7% of positive farms).</p></sec></sec><sec sec-type="discussion" id="avj70159-sec-0017"><title>Discussion</title><p>This study demonstrated that ORC is common and widespread in slaughter sheep in Western Australia. Whilst pneumonia and pleurisy are likely manifestations of the same ORC disease process,<xref rid="avj70159-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="avj70159-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> pleurisy was detected 12 times more frequently than pneumonia using abattoir animal health surveillance by trained meat inspectors. Pleurisy is more likely to be detected at abattoir inspections because the lesions in the pleural space are chronic, reflecting ORC that occurred weeks or months prior to slaughter. Consequently, lesions observed at slaughter may represent different points along the same disease continuum, with pneumonia detection reflecting recent active disease, whereas pleurisy lesions may also reflect cumulative exposure to infectious agents and environmental factors over a longer timeframe.<xref rid="avj70159-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> This assumption is consistent with the markedly higher detection of pleurisy in sheep aged 2 years or older compared to younger sheep.</p><p>The increase in pneumonia detection over the last 5 years of the sampling period was notable. The reasons for this increase could not be determined with the available data. The complex, multifactorial nature of ORC suggests that a sustained trend of increased detection likely reflects multiple interacting factors rather than a single cause. Factors that may contribute to increased detection of pneumonia include changing demographics (breed or age) of sheep slaughtered at the study abattoir, especially during spring and summer, which were the highest‐risk periods, and seasonal (between‐year) variation.<xref rid="avj70159-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="avj70159-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="avj70159-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="avj70159-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> Other factors that could contribute to the increased detection of pneumonia may include variable seasonal conditions, changes in management practices (e.g. yarding and confinement feeding practices), changes in post‐farm management (e.g. transport and lairage practices), changes in the epidemiology of infectious agents, or changes in methodology for detection of lesions.<xref rid="avj70159-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="avj70159-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="avj70159-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> These warrant further investigation to determine risk factors for pneumonia detection in slaughter sheep.</p><p>Despite this increase in pneumonia detection, pleurisy detection did not follow a comparable increase. The year‐on‐year increase in pneumonia detection was observed at both animal‐ and farm‐level. This suggests that the increased detection was occurring at the industry level rather than limited to a small number of farms. The pattern of high farm prevalence with generally low within‐farm detection indicates widely distributed, but mostly low‐level exposure to aetiological agents, consistent with endemic disease rather than large outbreaks or point‐source infections. This pattern may also reflect background exposure to infectious and environmental risk factors influenced by management and environment, rather than simple failure of disease control. The lack of an accompanying rise in pleurisy suggests that the observed increase in pneumonia detection reflects changes in risk exposure closer to the time of slaughter, rather than a progressive worsening of lifetime respiratory burden.</p><p>Higher pneumonia prevalence has been reported for non‐Merino and composite ewes in New Zealand, and reduced resistance of some sheep breeds to opportunistic pathogens has previously been reported.<xref rid="avj70159-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> Data on sheep breed were not available in our study. It was therefore not possible to determine whether changes in sheep breed were contributing to the increased detection of pneumonia. Similarly, data for management (on‐farm and pre‐slaughter) and aetiological diagnosis were not available for this study. Pneumonia detection was higher for older sheep (2 years and older). However, the proportion of inspected sheep aged 2 years or older was not different between 2016–2019 (66.8%) and 2020–2024 (67.3%), suggesting that changes in sheep age alone were unlikely to explain the observed increase in pneumonia detection. Lastly, improved detection and reporting efficacy by meat inspectors could also contribute to changes in reporting. It is possible that detection may have improved after multiple training and validation visits. Data on the inspector assessing each line and the duration of tenure were not available for this study.</p><p>The regional and seasonal (monthly) variation observed in this study was consistent with that reported in studies from New Zealand.<xref rid="avj70159-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> The farm‐level prevalence for pneumonia (41% of farms) and pleurisy (87% of farms) reported in this study was higher than that reported in a New Zealand study using abattoir surveillance (26%) over a 1‐year period,<xref rid="avj70159-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> but the animal‐level prevalence (approximately one case per 1000 animals inspected for pneumonia and 12 cases per 1,000 sheep inspected for pleurisy) was lower than that reported in New Zealand,<xref rid="avj70159-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="avj70159-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> and other countries including Ethiopia<xref rid="avj70159-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="avj70159-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> and India.<xref rid="avj70159-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref> The publicly available NSHMP Annual Reports do not include statistical significance for animal or farm (PIC) disease prevalence between states, making it challenging to compare WA to other Australian regions.</p><p>One difference between the methodology used in this study and the reporting of disease conditions in the NSHMP Annual Reports is that the Annual Reports exclude data for indirect consignments. Indirect consignments may include agency consignments (sold by a stock agent) or mixed lots from multiple farms. This has the potential to introduce data quality bias into the analysis of regional prevalence. We addressed this by including the consignment (line) type as a fixed effect in the generalised linear mixed models and including any significant main effects or interactions. As it turned out, there was no main effect or significant interactions for line type (direct or indirect consignments) for either pneumonia or pleurisy. Further studies exploring risk factors for ORC in slaughter sheep should evaluate factors such as consignments via sale yards, mixing during transport and lairage, and pre‐slaughter management to determine how these factors impact ORC prevalence and severity.</p><sec id="avj70159-sec-0018"><title>
+Limitations for this study and generalisability of findings
+</title><p>The trends reported in this study must be interpreted within the constraints of abattoir surveillance, where inspection protocols may influence which lesions are detected and recorded. Firstly, the nature of the ORC lesions may impact detection. Inspectors are trained to detect pneumonic lesions in lungs with red and/or purple consolidation of the cranial lung lobes. More subtle cases of consolidation, as well as abnormalities of the caudal and dorsal lung lobes, may be missed using abattoir inspections where the viscera are moving past inspectors at ‘chain speed’. A chain speed of 10–12 carcases per minute allows only 5–6 s for inspection of each carcase or set of offal. This was typical for Australian sheep export processing plants during the study period, including Great Southern 1, with some plants targeting chain speeds of up to 16 carcases per minute. Secondly, the timing and location of inspection relative to the evisceration process may impact detection. Inspection for pneumonia is usually performed by inspectors at the offal trays, whereas pleurisy inspection is performed at the carcase (hanging on the chain). The carcase is eviscerated prior to the point of inspection. Cases where the combined condition (pneumonia and pleurisy) is severe enough that lungs cannot be eviscerated at chain speed can result in the carcase being diverted to the retain rail for trimming. In severe cases, cranial lung lobes may be torn off and remain stuck to the inside of the ribs during evisceration. This can result in cases being recorded as pleurisy but not pneumonia because the cranial lung lobes are missing at the point where pneumonia is recorded. Finally, the inspection of lungs generally involved external inspection in the offal tray. Inspectors did not routinely incise lung tissue (except trachea and primary bronchi) and may miss subtle consolidation. These three factors may result in underreporting of pneumonic lesions, which is consistent with a validation study conducted at New Zealand abattoir that indicated routine abattoir inspection underestimates the prevalence of respiratory lesions.<xref rid="avj70159-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> Thus, interpretation of pleurisy and pneumonia trends should consider surveillance sensitivity, chain‐speed constraints and lesion misclassification, which may differentially bias detection toward pleurisy.</p><p>A key limitation of this study was that ORC prevalence could not be determined because the number of pneumonia and pleurisy cases were reported at the consignment‐line level rather than for individual animals. Consequently, it was not possible to identify which sheep had detection for pneumonia lesions only, pleurisy lesions only, or both pneumonia and pleurisy lesions detected at slaughter. Linking abattoir detections to individual animal data (e.g. age, breed, sex) and pre‐slaughter management records would enable determination of ORC prevalence, clearer identification of risk factors for ORC, and associated impacts on carcase value.<xref rid="avj70159-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>, <xref rid="avj70159-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> Linking lesion detection to animal identification should be prioritised in future studies.</p><p>There are limitations for generalising data from abattoir surveillance to on‐farm prevalence for ORC.<xref rid="avj70159-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> Firstly, all of the sheep inspected for this study had passed pre‐slaughter inspection and were considered fit for slaughter. As such, the animal‐ and farm‐level prevalence reported reflects detection of lesions in animals without overt evidence of disease.<xref rid="avj70159-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> The animal prevalence of pneumonia and pleurisy reported in this study may underestimate the true ORC prevalence in on‐farm populations, as sheep with acute or chronic clinical disease are less likely to be presented for slaughter. Conversely, abattoir surveillance may also overestimate ORC prevalence for on‐farm populations if transport and lairage are important risk factors for acute and sub‐acute pneumonia. Secondly, indirect lines were assigned to a single ‘farm’ code, which precluded analyses for risk factors within these lines associated with disease detection. Further studies are needed to determine the prevalence of ORC and specific aetiological causes in sheep on‐farm and pre‐slaughter to inform effective interventions for Australian sheep production systems.</p><p>We were unable to quantify the financial impact of ORC on sheep producers and sheep meat processors in this study. Trimming of pleurisy lesions slows down carcase processing (reduced chain speed) and may cause the loss of valuable long‐shaft rib racks. In contrast, pneumonic lesions occur in low‐value offal (lung). Quantifying costs related to ORC for processors should include impacts for carcase value (from rib trimming), reduced chain speed and processing efficiency, meat quality and food safety (e.g. microbial contamination, antimicrobial residues). Financial costs for sheep producers should consider impacts for growth rate, feed conversion, wool growth and quality, treatment costs and on‐farm mortality. Improved understanding of the costs along the supply chain will better inform processes that prioritise animal health conditions to inform research and extension.<xref rid="avj70159-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>
+</p><p>Whilst there were some important limitations, this study highlighted the value of abattoir surveillance for identifying trends in disease detection at scale and for informing further research, development and extension that improve sheep productivity and welfare.<xref rid="avj70159-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>, <xref rid="avj70159-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref> Participation in sheep health surveillance programs, such as NSHMP, enables meat processors to provide farmers with feedback that informs evidence‐based strategies to improve animal health, productivity, and welfare.</p></sec><sec id="avj70159-sec-0019"><title>
+Implications
+</title><p>The widespread detection of ORC in WA slaughter sheep has important implications for the sheep meat and wool industries. For sheep producers, ORC can result in hidden productivity and welfare costs even in clinically normal animals.<xref rid="avj70159-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="avj70159-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="avj70159-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref> For animal health professionals, surveillance signals from abattoir surveillance programs may help prioritise flock investigations and regional extension programs aimed at raising awareness regarding strategies that can reduce impacts at the farm level. For sheep meat processors, understanding and addressing risk factors for ORC can reduce costs associated with trimming protocols and hygiene risks. For retailers, demonstrating adoption of practices that optimise animal health and welfare can improve consumer confidence.</p><p>From an industry perspective, the widespread detection of ORC presents opportunities to improve both animal welfare and supply‐chain efficiency through targeted risk‐reduction strategies. Whilst more information is needed to provide evidence‐based recommendations for control and management of ORC in Western Australian sheep, there are general principles that could be expected to reduce impacts. This may include implementation of biosecurity practices that reduce disease spread (both between and within farms), targeted vaccination strategies (where these are available),<xref rid="avj70159-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> minimising dust, managing stress associated with handling and husbandry,<xref rid="avj70159-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> optimising lamb and ewe nutrition, monitoring sheep for evidence of ORC, and interventions during outbreaks to manage morbidity and mortality.<xref rid="avj70159-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> At present, no registered vaccines are available for pathogens associated with ORC in Australian sheep. Research gaps that will inform best practice include investigation protocols that determine aetiology (pathogen typing) to inform evidence‐based vaccination and antimicrobial strategies, quantification of risk factors (including impact of sheep breed, yarding frequency, confinement feeding, seasonal conditions, feeding practices), transport and lairage practices, and quantification of the processor‐level economic costs associated with rib trimming, reduced processing efficiency (chain‐speed) and contamination risk.</p><p>In conclusion, this study demonstrates that lesions consistent with the ORC are common and widespread in Western Australian slaughter sheep, with pleurisy detected far more frequently than pneumonia. While pleurisy lesions typically reflect chronic respiratory insults accumulated over time, the increase in pneumonia detections since 2021 suggests emerging or changing risk factors influencing disease expression closer to the time of slaughter. Importantly, the combination of high farm‐level disease detection and generally low within‐farm detection indicates a widespread, endemic pattern of exposure to ORC disease agents rather than discrete outbreaks. Despite the increase in pneumonia detection, prevalence in slaughter sheep remained generally low (less than 3 cases per 1000 sheep slaughtered), and there was no evidence that acute pneumonia represents a serious welfare issue in Western Australian sheep at the point of slaughter.</p><p>This study highlights both the value and limitations of abattoir surveillance, which provides cost‐effective insight into population‐level disease trends but cannot establish causal pathways. An investigation integrating slaughter surveillance with on‐farm epidemiology, pathogen investigation and economic modelling is warranted to quantify the true health, productivity and welfare costs of ORC in Australian sheep and to inform practical, effective management strategies that reduce impacts across the sheep supply chain.</p></sec></sec><sec sec-type="COI-statement" id="avj70159-sec-0021"><title>Conflicts of interest and sources of funding</title><p>This study was supported by Animal Health Australia, Sheep Producers Australia and Wool Producers Australia. The authors declare no conflicts of interest for the work presented here.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="avj70159-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S1.</bold> Abattoir sheep health monitoring inspections for abattoirs in Western Australia 2015–2024.</p><p>
+<bold>Table S2.</bold> Sheep health inspections by age category.</p><p>
+<bold>Figure S1.</bold> Animal prevalence for detection of pneumonia in lines of slaughter sheep at a Western Australian abattoir from 2016 to 2024 using (a) y‐axis scale 0%–2% to demonstrate trend, and (b) full y‐axis scale to include all lines of sheep included in the dataset. The smoothed line (blue) represents a weighted quasibinomial GLM fit (with 95% confidence interval), with batch size used as a weighting variable to account for variable inspection counts across sampling dates. Batch size: number of sheep in the consignment.</p><p>
+<bold>Figure S2.</bold> Annual animal prevalence of pneumonia in sheep (per 1000 sheep) across Western Australian regions from 2016 to 2024, with overall annual prevalence (± SEM) shown as a solid line.</p><p>
+<bold>Figure S3.</bold> Animal prevalence detection of pneumonia for lines of slaughter sheep with at least one pneumonia case detected at a Western Australian abattoir from 2016 to 2024. Batch size: number of sheep in the consignment. The smoothed line (blue) represents a weighted quasi‐binomial GLM fit (with 95% confidence interval), with batch size used as a weighting variable to account for variable inspection counts across sampling dates. Batch size: number of sheep in the consignment.</p><p>
+<bold>Figure S4.</bold> Animal prevalence for detection of pleurisy in lines of slaughter sheep at a Western Australian abattoir from 2016 to 2024 using (a) y‐axis scale 0%–2% to demonstrate trend, and (b) full y‐axis scale to include all lines of sheep included in the dataset. The smoothed line (blue) represents a weighted quasi‐binomial GLM fit (with 95% confidence interval), with batch size used as a weighting variable to account for variable inspection counts across sampling dates. Batch size: number of sheep in the consignment.</p><p>
+<bold>Figure S5.</bold> Annual animal prevalence of pleurisy in sheep (per 1000 sheep) across Western Australian regions from 2016 to 2024, with overall annual prevalence (± SEM) shown as a solid line.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="AVJ-104-834-s001.pdf" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="avj70159-sec-0020"><title>Acknowledgments</title><p>We thank Animal Health Australia for collating, extracting and anonymising the NSHMP data used in this study, and for providing important context about the data to inform the study design and data interpretation. We thank the staff at the participating abattoirs for their contribution to collecting the abattoir surveillance data used in this study, providing feedback that informed interpretation of the findings, and for their contribution to the NSHMP. Open access publishing facilitated by Murdoch University, as part of the Wiley ‐ Murdoch University agreement via the Council of Australasian University Librarians</p></ack><sec sec-type="data-availability" id="avj70159-sec-0023"><title>Data availability statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list id="avj70159-bibl-0001" content-type="cited-references"><title>References</title><ref id="avj70159-bib-0001"><label>1</label><mixed-citation publication-type="book" id="avj70159-cit-0001">
+<string-name name-style="western">
+<surname>Abbott</surname>
+<given-names>KA</given-names>
+</string-name>. <part-title>Diseases of the respiratory system</part-title>. In: <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>KA</given-names>
+</string-name>
+</person-group>
+<person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Abbott</surname>
+</string-name>
+</person-group>, editor. <source>Sheep veterinary practice</source>. <publisher-name>CRC Press</publisher-name>, <publisher-loc>Boca Raton, FL</publisher-loc>, <year>2024</year>;<fpage>483</fpage>–<lpage>508</lpage>.</mixed-citation></ref><ref id="avj70159-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="avj70159-cit-0002">
+<string-name name-style="western">
+<surname>Lacasta</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>González</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Navarro</surname>
+<given-names>T</given-names>
+</string-name> et al. <article-title>Significance of respiratory diseases in the health management of sheep</article-title>. <source>Small Rumin Res</source>
+<year>2019</year>;<volume>181</volume>:<fpage>99</fpage>–<lpage>102</lpage>. <pub-id pub-id-type="doi">10.1016/j.smallrumres.2019.03.004</pub-id>.</mixed-citation></ref><ref id="avj70159-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="avj70159-cit-0003">
+<string-name name-style="western">
+<surname>Goodwin</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jackson</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brown</surname>
+<given-names>C</given-names>
+</string-name> et al. <article-title>Pneumonic lesions in lambs in New Zealand: patterns of prevalence and effects on production</article-title>. <source>N Z Vet J</source>
+<year>2004</year>;<volume>52</volume>:<fpage>175</fpage>–<lpage>179</lpage>. <pub-id pub-id-type="doi">10.1080/00480169.2004.36425</pub-id>.<pub-id pub-id-type="pmid">15726127</pub-id></mixed-citation></ref><ref id="avj70159-bib-0004"><label>4</label><mixed-citation publication-type="book" id="avj70159-cit-0004">
+<string-name name-style="western">
+<surname>Goodwin‐Ray</surname>
+<given-names>KA</given-names>
+</string-name>. <source>Pneumonia and pleurisy in sheep: studies of prevalence, risk factors, vaccine efficacy and economic impact</source>. <publisher-loc>Palmerston North</publisher-loc>, <publisher-name>Massey University</publisher-name>, <year>2006</year>.</mixed-citation></ref><ref id="avj70159-bib-0005"><label>5</label><mixed-citation publication-type="book" id="avj70159-cit-0005">
+<string-name name-style="western">
+<surname>Abbott</surname>
+<given-names>K</given-names>
+</string-name>. <source>The practice of sheep veterinary medicine</source>. <publisher-loc>Adelaide</publisher-loc>, <publisher-name>University of Adelaide Press</publisher-name>, <year>2018</year>.</mixed-citation></ref><ref id="avj70159-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="avj70159-cit-0006">
+<string-name name-style="western">
+<surname>Lloyd</surname>
+<given-names>JB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clune</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jacobson</surname>
+<given-names>C</given-names>
+</string-name> et al. <article-title>Detection of ovine respiratory syncytial virus in pneumonic lungs from apparently healthy sheep slaughtered at 5 abattoirs in Australia</article-title>. <source>Can J Vet Res</source>
+<year>2023</year>;<volume>87</volume>:<fpage>303</fpage>–<lpage>305</lpage>.<pub-id pub-id-type="pmcid">PMC10542950</pub-id><pub-id pub-id-type="pmid">37790264</pub-id></mixed-citation></ref><ref id="avj70159-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="avj70159-cit-0007">
+<string-name name-style="western">
+<surname>Lloyd</surname>
+<given-names>JB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cotton</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Establishing the role of <italic toggle="yes">Mycoplasma</italic> (<italic toggle="yes">Mesomycoplasma</italic>) <italic toggle="yes">ovipneumoniae</italic> in the ovine respiratory complex and a holistic approach to disease control</article-title>. <source>Anim Prod Sci</source>
+<year>2025</year>;<volume>65</volume>:<elocation-id>AN25005</elocation-id>. <pub-id pub-id-type="doi">10.1071/an25005</pub-id>.</mixed-citation></ref><ref id="avj70159-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="avj70159-cit-0008">
+<string-name name-style="western">
+<surname>Hanks</surname>
+<given-names>JE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Campbell</surname>
+<given-names>AJD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Larsen</surname>
+<given-names>JWA</given-names>
+</string-name>. <article-title>Severity and prevalence of small lungworm infection on three South Australian farms and associations with sheep carcass characteristics</article-title>. <source>Vet Parasitol</source>
+<year>2021</year>;<volume>296</volume>:<elocation-id>109503</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.vetpar.2021.109503</pub-id>.<pub-id pub-id-type="pmid">34237518</pub-id></mixed-citation></ref><ref id="avj70159-bib-0009"><label>9</label><mixed-citation publication-type="book" id="avj70159-cit-0009">
+<string-name name-style="western">
+<surname>Shephard</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Webb‐Ware</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blomfield</surname>
+<given-names>B</given-names>
+</string-name> et al. <source>Priority list of endemic diseases for the red meat industry — 2022 update (final report B.AHE.0327)</source>. <publisher-loc>North Sydney</publisher-loc>, <publisher-name>Meat and Livestock Australia</publisher-name>, <year>2022</year>.</mixed-citation></ref><ref id="avj70159-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="avj70159-cit-0010">
+<string-name name-style="western">
+<surname>Goodwin‐Ray</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stevenson</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heuer</surname>
+<given-names>C</given-names>
+</string-name> et al. <article-title>Economic effect of pneumonia and pleurisy in lambs in New Zealand</article-title>. <source>N Z Vet J</source>
+<year>2008</year>;<volume>56</volume>:<fpage>107</fpage>–<lpage>114</lpage>. <pub-id pub-id-type="doi">10.1080/00480169.2008.36818</pub-id>.<pub-id pub-id-type="pmid">18536769</pub-id></mixed-citation></ref><ref id="avj70159-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="avj70159-cit-0011">
+<string-name name-style="western">
+<surname>García‐Díez</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Saraiva</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moura</surname>
+<given-names>D</given-names>
+</string-name> et al. <article-title>The importance of the slaughterhouse in surveilling animal and public health: a systematic review</article-title>. <source>Vet Sci</source>
+<year>2023</year>;<volume>10</volume>:<fpage>167</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/vetsci10020167</pub-id><pub-id pub-id-type="pmcid">PMC9959654</pub-id><pub-id pub-id-type="pmid">36851472</pub-id></mixed-citation></ref><ref id="avj70159-bib-0012"><label>12</label><mixed-citation publication-type="miscellaneous" id="avj70159-cit-0012">
+<string-name name-style="western">
+<surname>Barwell</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>
+Over 100 million sheep inspected in Australian abattoir disease monitoring program
+</article-title>. Australian Veterinary Journal, 11th International Sheep Veterinary Congress, Wollongong, Australia, 2025.</mixed-citation></ref><ref id="avj70159-bib-0013"><label>13</label><mixed-citation publication-type="book" id="avj70159-cit-0013">
+<string-name name-style="western">
+<surname>Lloyd</surname>
+<given-names>JB</given-names>
+</string-name>. <source>National sheep health monitoring project annual report 2023–24</source>. <publisher-name>Animal Health Australia</publisher-name>, <publisher-loc>Canberra, Australia</publisher-loc>
+<year>2025</year>.</mixed-citation></ref><ref id="avj70159-bib-0014"><label>14</label><mixed-citation publication-type="miscellaneous" id="avj70159-cit-0014">
+<collab collab-type="authors">Australian Meat Industry Council, Sheep Producers Australia</collab>
+. <article-title>Australia's new definition of lamb – what you need to know</article-title>. 2019. Available at: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://amic.org.au/wp-content/uploads/2019/06/Factsheet-Lamb-Definition.pdf" ext-link-type="uri">https://amic.org.au/wp-content/uploads/2019/06/Factsheet-Lamb-Definition.pdf</ext-link>. Accessed 10 December 2025.</mixed-citation></ref><ref id="avj70159-bib-0015"><label>15</label><mixed-citation publication-type="miscellaneous" id="avj70159-cit-0015">
+<collab collab-type="authors">MINTRAC</collab>
+. <article-title>National sheep health monitoring – meat inspector course</article-title>. 2025. Available at: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://onlinetraining.mintrac.com.au/course/index.php?categoryid=25" ext-link-type="uri">https://onlinetraining.mintrac.com.au/course/index.php?categoryid=25</ext-link>. Accessed 9 December 2025.</mixed-citation></ref><ref id="avj70159-bib-0016"><label>16</label><mixed-citation publication-type="miscellaneous" id="avj70159-cit-0016">
+<string-name name-style="western">
+<surname>Dean</surname>
+<given-names>AG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sullivan</surname>
+<given-names>KM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Soe</surname>
+<given-names>MM</given-names>
+</string-name>. <article-title>OpenEpi: open source epidemiologic statistics for public health</article-title>. 2025. Available at: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.openepi.com/Proportion/Proportion.htm" ext-link-type="uri">https://www.openepi.com/Proportion/Proportion.htm</ext-link>. Accessed 8 December 2025.</mixed-citation></ref><ref id="avj70159-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="avj70159-cit-0017">
+<string-name name-style="western">
+<surname>Pfeffer</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>The pathology and pathogenesis of pleural adhesions in sheep</article-title>. <source>N Z Vet J</source>
+<year>1986</year>;<volume>34</volume>:<fpage>85</fpage>–<lpage>93</lpage>. <pub-id pub-id-type="doi">10.1080/00480169.1986.35306</pub-id>.<pub-id pub-id-type="pmid">16031289</pub-id></mixed-citation></ref><ref id="avj70159-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="avj70159-cit-0018">
+<string-name name-style="western">
+<surname>Alley</surname>
+<given-names>MR</given-names>
+</string-name>. <article-title>Pneumonia in sheep in New Zealand: an overview</article-title>. <source>N Z Vet J</source>
+<year>2002</year>;<volume>50</volume>:<fpage>99</fpage>–<lpage>101</lpage>. <pub-id pub-id-type="doi">10.1080/00480169.2002.36281</pub-id>.<pub-id pub-id-type="pmid">16032251</pub-id></mixed-citation></ref><ref id="avj70159-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="avj70159-cit-0019">
+<string-name name-style="western">
+<surname>Navarro</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ramos</surname>
+<given-names>JJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Figueras</surname>
+<given-names>L</given-names>
+</string-name> et al. <article-title>Epidemiology of ovine respiratory complex in lambs</article-title>. <source>Small Rumin Res</source>
+<year>2019</year>;<volume>179</volume>:<fpage>70</fpage>–<lpage>74</lpage>. <pub-id pub-id-type="doi">10.1016/j.smallrumres.2019.09.002</pub-id>.</mixed-citation></ref><ref id="avj70159-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="avj70159-cit-0020">
+<string-name name-style="western">
+<surname>Fernández</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Galapero</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rey</surname>
+<given-names>J</given-names>
+</string-name> et al. <article-title>Investigations into the seasonal presence of <italic toggle="yes">Mycoplasma</italic> species in fattening lambs</article-title>. <source>Vet J</source>
+<year>2016</year>;<volume>212</volume>:<fpage>80</fpage>–<lpage>82</lpage>. <pub-id pub-id-type="doi">10.1016/j.tvjl.2016.04.006</pub-id>.<pub-id pub-id-type="pmid">27256030</pub-id></mixed-citation></ref><ref id="avj70159-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="avj70159-cit-0021">
+<string-name name-style="western">
+<surname>Lacasta</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferrer</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ramos</surname>
+<given-names>JJ</given-names>
+</string-name> et al. <article-title>Influence of climatic factors on the development of pneumonia in lambs</article-title>. <source>Small Rumin Res</source>
+<year>2008</year>;<volume>80</volume>:<fpage>28</fpage>–<lpage>32</lpage>. <pub-id pub-id-type="doi">10.1016/j.smallrumres.2008.08.004</pub-id>.</mixed-citation></ref><ref id="avj70159-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="avj70159-cit-0022">
+<string-name name-style="western">
+<surname>Galapero</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fernández</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pérez</surname>
+<given-names>CJ</given-names>
+</string-name> et al. <article-title>Identifying risk factors for ovine respiratory processes by using Bayesian networks</article-title>. <source>Small Rumin Res</source>
+<year>2016</year>;<volume>136</volume>:<fpage>113</fpage>–<lpage>120</lpage>. <pub-id pub-id-type="doi">10.1016/j.smallrumres.2016.01.017</pub-id>.</mixed-citation></ref><ref id="avj70159-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="avj70159-cit-0023">
+<string-name name-style="western">
+<surname>Zomborszky</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Horn</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tuboly</surname>
+<given-names>S</given-names>
+</string-name> et al. <article-title>T‐cell deficiency in Suffolk lambs</article-title>. <source>Acta Vet Hung</source>
+<year>1993</year>;<volume>41</volume>:<fpage>427</fpage>–<lpage>436</lpage>.<pub-id pub-id-type="pmid">8017245</pub-id></mixed-citation></ref><ref id="avj70159-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="avj70159-cit-0024">
+<string-name name-style="western">
+<surname>Goodwin‐Ray</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stevenson</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heuer</surname>
+<given-names>C</given-names>
+</string-name> et al. <article-title>Hierarchical and spatial analyses of pneumonia‐lesion prevalence at slaughter in New Zealand lambs</article-title>. <source>Prev Vet Med</source>
+<year>2008</year>;<volume>83</volume>:<fpage>144</fpage>–<lpage>155</lpage>. <pub-id pub-id-type="doi">10.1016/j.prevetmed.2007.07.001</pub-id>.<pub-id pub-id-type="pmid">17689764</pub-id></mixed-citation></ref><ref id="avj70159-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="avj70159-cit-0025">
+<string-name name-style="western">
+<surname>McRae</surname>
+<given-names>KM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baird</surname>
+<given-names>HJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dodds</surname>
+<given-names>KG</given-names>
+</string-name> et al. <article-title>Incidence and heritability of ovine pneumonia, and the relationship with production traits in New Zealand sheep</article-title>. <source>Small Rumin Res</source>
+<year>2016</year>;<volume>145</volume>:<fpage>136</fpage>–<lpage>141</lpage>. <pub-id pub-id-type="doi">10.1016/j.smallrumres.2016.11.003</pub-id>.</mixed-citation></ref><ref id="avj70159-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="avj70159-cit-0026">
+<string-name name-style="western">
+<surname>Mekibib</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mikir</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fekadu</surname>
+<given-names>A</given-names>
+</string-name> et al. <article-title>Prevalence of pneumonia in sheep and goats slaughtered at Elfora Bishoftu export abattoir, Ethiopia: a pathological investigation</article-title>. <source>J Vet Med</source>
+<year>2019</year>;<volume>2019</volume>:<elocation-id>5169040</elocation-id>. <pub-id pub-id-type="doi">10.1155/2019/5169040</pub-id>.<pub-id pub-id-type="pmcid">PMC6668555</pub-id><pub-id pub-id-type="pmid">31396540</pub-id></mixed-citation></ref><ref id="avj70159-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="avj70159-cit-0027">
+<string-name name-style="western">
+<surname>Teshale</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Amare</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Feyisa</surname>
+<given-names>A</given-names>
+</string-name> et al. <article-title>Pathological characterization of pulmonary lesion and identification of associated bacteria and parasite infection in sheep and goat slaughtered at Dessie municipal abattoir, North‐East Ethiopia</article-title>. <source>Surg Exp Pathol</source>
+<year>2024</year>;<volume>7</volume>:<elocation-id>3</elocation-id>. <pub-id pub-id-type="doi">10.1186/s42047-024-00147-3</pub-id>.</mixed-citation></ref><ref id="avj70159-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="avj70159-cit-0028">
+<string-name name-style="western">
+<surname>Dar</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Darzi</surname>
+<given-names>MM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mir</surname>
+<given-names>MS</given-names>
+</string-name> et al. <article-title>Prevalence of lung affections in sheep in northern temperate regions of India: a postmortem study</article-title>. <source>Small Rumin Res</source>
+<year>2013</year>;<volume>110</volume>:<fpage>57</fpage>–<lpage>61</lpage>. <pub-id pub-id-type="doi">10.1016/j.smallrumres.2012.08.006</pub-id>.</mixed-citation></ref><ref id="avj70159-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="avj70159-cit-0029">
+<string-name name-style="western">
+<surname>Goodwin‐Ray</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stevenson</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heuer</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Flock‐level case–control study of slaughter‐lamb pneumonia in New Zealand</article-title>. <source>Prev Vet Med</source>
+<year>2008</year>;<volume>85</volume>:<fpage>136</fpage>–<lpage>149</lpage>. <pub-id pub-id-type="doi">10.1016/j.prevetmed.2008.01.010</pub-id>.<pub-id pub-id-type="pmid">18336937</pub-id></mixed-citation></ref><ref id="avj70159-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="avj70159-cit-0030">
+<string-name name-style="western">
+<surname>Guy</surname>
+<given-names>SZY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brown</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Banks</surname>
+<given-names>RG</given-names>
+</string-name>. <article-title>Data capture through Australian beef cattle and meat sheep value chains: opportunities for enhanced feedback to commercial producers</article-title>. <source>Anim Prod Sci</source>
+<year>2018</year>;<volume>58</volume>:<fpage>1497</fpage>–<lpage>1503</lpage>. <pub-id pub-id-type="doi">10.1071/an17807</pub-id>.</mixed-citation></ref><ref id="avj70159-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="avj70159-cit-0031">
+<string-name name-style="western">
+<surname>Green</surname>
+<given-names>LE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berriatua</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morgan</surname>
+<given-names>KL</given-names>
+</string-name>. <article-title>The relationship between abnormalities detected in live lambs on farms and those detected at post mortem meat inspection</article-title>. <source>Epidemiol Infect</source>
+<year>1997</year>;<volume>118</volume>:<fpage>267</fpage>–<lpage>273</lpage>. <pub-id pub-id-type="doi">10.1017/s0950268897007401</pub-id>.<pub-id pub-id-type="pmcid">PMC2808812</pub-id><pub-id pub-id-type="pmid">9207738</pub-id></mixed-citation></ref><ref id="avj70159-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="avj70159-cit-0032">
+<string-name name-style="western">
+<surname>Green</surname>
+<given-names>LE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berriatua</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cripps</surname>
+<given-names>PJ</given-names>
+</string-name> et al. <article-title>Lesions in finished early born lambs in southwest England and their relationship with age at slaughter</article-title>. <source>Prev Vet Med</source>
+<year>1995</year>;<volume>22</volume>:<fpage>115</fpage>–<lpage>126</lpage>. <pub-id pub-id-type="doi">10.1016/0167-5877(94)00392-V</pub-id>.</mixed-citation></ref><ref id="avj70159-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="avj70159-cit-0033">
+<string-name name-style="western">
+<surname>Besser</surname>
+<given-names>TE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Levy</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ackerman</surname>
+<given-names>M</given-names>
+</string-name> et al. <article-title>A pilot study of the effects of <italic toggle="yes">Mycoplasma ovipneumoniae</italic> exposure on domestic lamb growth and performance</article-title>. <source>PLoS One</source>
+<year>2019</year>;<volume>14</volume>:<elocation-id>e0207420</elocation-id>. <pub-id pub-id-type="doi">10.1371/journal.pone.0207420</pub-id>.<pub-id pub-id-type="pmcid">PMC6366759</pub-id><pub-id pub-id-type="pmid">30730893</pub-id></mixed-citation></ref><ref id="avj70159-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="avj70159-cit-0034">
+<string-name name-style="western">
+<surname>González</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Navarro</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lacasta</surname>
+<given-names>D</given-names>
+</string-name> et al. <article-title>Prevention of ovine respiratory complex in lambs based on vaccination</article-title>. <source>Small Rumin Res</source>
+<year>2019</year>;<volume>180</volume>:<fpage>127</fpage>–<lpage>130</lpage>. <pub-id pub-id-type="doi">10.1016/j.smallrumres.2019.07.010</pub-id>.</mixed-citation></ref></ref-list></back></article>

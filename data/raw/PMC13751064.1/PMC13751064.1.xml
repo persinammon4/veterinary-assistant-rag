@@ -1,0 +1,474 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vde70123" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Dermatol</journal-id><journal-id journal-id-type="iso-abbrev">Vet Dermatol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">9426187</journal-id><journal-id journal-id-type="publisher-id">VDE</journal-id><journal-title-group><journal-title>Veterinary Dermatology</journal-title></journal-title-group><issn pub-type="ppub">0959-4493</issn><issn pub-type="epub">1365-3164</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13751064</article-id><article-id pub-id-type="pmcid-ver">PMC13751064.1</article-id><article-id pub-id-type="pmcaid">13751064</article-id><article-id pub-id-type="pmcaiid">13751064</article-id><article-id pub-id-type="pmid">42677807</article-id><article-id pub-id-type="doi">10.1111/vde.70123</article-id><article-id pub-id-type="publisher-id">VDE70123</article-id><article-id pub-id-type="other">8698560</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Diagnostic methods</subject><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></subj-group></article-categories><title-group><article-title>Comparison Between Colorimetric and Subjective Evaluation of Intradermally Injected Histamine‐Induced Erythema in Healthy Dogs</article-title></title-group><contrib-group><contrib id="vde70123-cr-0001" contrib-type="author"><name name-style="western"><surname>Petak</surname><given-names initials="A">Ana</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2367-5364</contrib-id><xref rid="vde70123-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="vde70123-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vde70123-cr-0002" contrib-type="author"><name name-style="western"><surname>Samuel</surname><given-names initials="E">Elisa</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-4478-3591</contrib-id><xref rid="vde70123-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="vde70123-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="vde70123-cr-0003" contrib-type="author"><name name-style="western"><surname>Aleksandrova</surname><given-names initials="S">Svetlina</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5140-3032</contrib-id><xref rid="vde70123-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="vde70123-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="vde70123-cr-0004" contrib-type="author"><name name-style="western"><surname>Sofou</surname><given-names initials="EI">Evi I.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8600-8385</contrib-id><xref rid="vde70123-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vde70123-cr-0005" contrib-type="author"><name name-style="western"><surname>Chatzis</surname><given-names initials="MK">Manolis K.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8451-3708</contrib-id><xref rid="vde70123-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vde70123-cr-0006" contrib-type="author" corresp="yes"><name name-style="western"><surname>Saridomichelakis</surname><given-names initials="MN">Manolis N.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8308-3371</contrib-id><xref rid="vde70123-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>msarido@vet.uth.gr</email></address></contrib></contrib-group><aff id="vde70123-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Clinic of Medicine, Faculty of Veterinary Science</named-content>
+<institution>University of Thessaly</institution>
+<city>Karditsa</city>
+<country country="GR">Greece</country>
+</aff><aff id="vde70123-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>Veterinary Clinic Buba</institution>
+<city>Zagreb</city>
+<country country="HR">Croatia</country>
+</aff><aff id="vde70123-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>Artvetderm</institution>
+<city>Bucharest</city>
+<country country="RO">Romania</country>
+</aff><aff id="vde70123-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Veterinary Clinical Sciences, School of Veterinary Medicine</named-content>
+<institution>Louisiana State University</institution>
+<city>Baton Rouge</city>
+<named-content content-type="country-part">Louisiana</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Manolis N. Saridomichelakis (<email>msarido@vet.uth.gr</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>01</day><month>9</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>12</month><year>2026</year></pub-date><volume>37</volume><issue seq="60">6</issue><issue-id pub-id-type="pmc-issue-id">525095</issue-id><issue-id pub-id-type="doi">10.1111/vde.v37.6</issue-id><fpage>933</fpage><lpage>940</lpage><history><date date-type="rev-recd"><day>31</day><month>7</month><year>2026</year></date><date date-type="received"><day>30</day><month>5</month><year>2026</year></date><date date-type="accepted"><day>12</day><month>8</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>10</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>11</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-11 16:22:26.077"><day>11</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Dermatology</italic> published by John Wiley &amp; Sons Ltd on behalf of ESVD and ACVD.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VDE-37-933.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VDE-37-933.pdf"/><abstract><title>ABSTRACT</title><sec id="vde70123-sec-0001"><title>Background</title><p>Currently used methods for the interpretation of intradermal allergen test results either ignore the erythema of the wheals (objective method) or evaluate it subjectively (subjective method, and global wheal score [GWS]).</p></sec><sec id="vde70123-sec-0002"><title>Objectives</title><p>To compare the efficacy of GWSs in differentiating between wheals induced by intradermal injection of a negative control and histamine at three different concentrations, using either the objective colorimetric measurement of erythema or the subjective evaluation of erythema as absent, weak, or strong.</p></sec><sec id="vde70123-sec-0003"><title>Animals</title><p>Seven clinically healthy dogs.</p></sec><sec id="vde70123-sec-0004"><title>Materials and Methods</title><p>Duplicate intradermal injections of a negative control, histamine 0.0001%, histamine 0.001%, and histamine 0.01% were administered on the lateral thorax of the dogs. A colorimeter was used to measure erythema before and 15 min after the injection and, at the same time, three blinded investigators scored erythema subjectively.</p></sec><sec id="vde70123-sec-0005"><title>Results</title><p>The subtraction of the first colorimetric measurement of erythema obtained before intradermal injection from the first postinjection objective measurement (<italic toggle="no">Δ</italic>Efirst) outperformed three other objective measurement methods and yielded GWSs capable of differentiation among the four solutions with efficiencies comparable to those of GWSs based on subjective erythema assessment. However, the stronger correlation between the later and wheal diameters may indicate bias in the subjective evaluation of erythema.</p></sec><sec id="vde70123-sec-0006"><title>Conclusions and Clinical Relevance</title><p>A single colorimetric measurement of erythema before and after intradermal injection of a negative control and histamine at three different concentrations, followed by calculation of their difference, can replace the subjective evaluation of erythema for the calculation of GWSs and avoid possible bias.</p></sec></abstract><abstract abstract-type="graphical"><p>Background: Currently used methods for the interpretation of intradermal allergen test results either ignore the erythema of the wheals (objective method) or evaluate it subjectively (subjective method, and global wheal score [GWS]). Objectives: To compare the efficacy of GWSs in differentiating between wheals induced by intradermal injection of a negative control and histamine at three different concentrations, using either the objective colorimetric measurement of erythema or the subjective evaluation of erythema as absent, weak, or strong. Conclusions and Clinical Relevance: A single colorimetric measurement of erythema before and after intradermal injection of a negative control and histamine at three different concentrations, followed by calculation of their difference, can replace the subjective evaluation of erythema for the calculation of GWSs and avoid possible bias.<boxed-text position="anchor" content-type="graphic" id="vde70123-blkfxd-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VDE-37-933-g001.webp"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vde70123-kwd-0001">atopic dermatitis</kwd><kwd id="vde70123-kwd-0002">colorimetry</kwd><kwd id="vde70123-kwd-0003">erythema</kwd><kwd id="vde70123-kwd-0004">global wheal score</kwd><kwd id="vde70123-kwd-0005">histamine</kwd><kwd id="vde70123-kwd-0006">intradermal allergen test</kwd></kwd-group><counts><fig-count count="1"/><table-count count="3"/><page-count count="8"/><word-count count="5900"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:10.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="vde70123-body-0001"><sec id="vde70123-sec-0007"><label>1</label><title>Introduction</title><p>The intradermal allergen test (IDAT) is commonly performed in dogs with atopic dermatitis (AD) to identify immunoglobulin (Ig)E‐mediated sensitisation to environmental allergens, with the aim of avoiding exposure and using them in allergen immunotherapy [<xref rid="vde70123-bib-0001" ref-type="bibr">1</xref>]. Test results are scored, typically from 0 to +4, either subjectively or objectively. Subjective scoring is based on the size, erythema (E) and firmness (F) of allergen‐induced wheals in comparison to those of the negative control (NC) and the positive control (PC). Objective scoring is based on the comparison of the mean diameter (D) of allergen‐induced wheals to those of the NC and PC [<xref rid="vde70123-bib-0002" ref-type="bibr">2</xref>, <xref rid="vde70123-bib-0003" ref-type="bibr">3</xref>]. With both methods, the repeatability and reproducibility of the test are suboptimal for multiple reasons [<xref rid="vde70123-bib-0003" ref-type="bibr">3</xref>]. These include, among others, the subjective evaluation of E or the lack of E evaluation, with the subjective and the objective method, respectively. An alternative method for the evaluation of test results, that combines the previous two, is the calculation of global wheal score (GWS). Global wheal score is the product of D (in mm), E and F. Erythema is scored as 1 for no erythema, 2 for weak erythema or 3 for strong erythema. Firmness is scored as 1 for flaccid, 2 for moderately firm or 3 for firm wheals [<xref rid="vde70123-bib-0004" ref-type="bibr">4</xref>, <xref rid="vde70123-bib-0005" ref-type="bibr">5</xref>, <xref rid="vde70123-bib-0006" ref-type="bibr">6</xref>, <xref rid="vde70123-bib-0007" ref-type="bibr">7</xref>]. However, the subjective evaluation of E may still be a drawback of this method.</p><p>Colorimeters measure skin surface colour and, in human dermatology, are considered accurate instruments for the assessment of erythema [<xref rid="vde70123-bib-0008" ref-type="bibr">8</xref>]. In veterinary dermatology, they have been used to evaluate the melanin and erythema indices of normal canine skin [<xref rid="vde70123-bib-0009" ref-type="bibr">9</xref>], skin colour changes following ultraviolet radiation exposure in Mexican hairless dogs [<xref rid="vde70123-bib-0010" ref-type="bibr">10</xref>, <xref rid="vde70123-bib-0011" ref-type="bibr">11</xref>], and skin colour in dogs with AD [<xref rid="vde70123-bib-0012" ref-type="bibr">12</xref>, <xref rid="vde70123-bib-0013" ref-type="bibr">13</xref>]. In the latter study, high intraobserver repeatability for erythema measurements was demonstrated [<xref rid="vde70123-bib-0013" ref-type="bibr">13</xref>].</p><p>More recently, objective measurement of E (Eobj) with a colorimeter (CL‐400 connected to the MPA580 Cutometer; Courage‐Khazaka) has been shown to accurately differentiate the wheals induced by 0.01% histamine from those induced by 0.0001% histamine and by the NC [<xref rid="vde70123-bib-0014" ref-type="bibr">14</xref>]. To obtain these results, Eobj was measured at the centre of the wheals. The change of E (<italic toggle="yes">Δ</italic>E) was calculated by subtracting the positive a* axis value obtained before the injection from the value obtained 15 min postinjection [<xref rid="vde70123-bib-0014" ref-type="bibr">14</xref>]. Either the first positive a* axis value (Efirst) or the mean of the first seven positive values after excluding the highest and the lowest one (Emean) can be used [<xref rid="vde70123-bib-0014" ref-type="bibr">14</xref>]. However, the impact of Eobj, compared with subjective evaluation of E (Esubj), on the overall interpretation of histamine‐induced wheals remains unknown.</p><p>The aim of this study was to compare the use of Eobj and Esubj for calculating GWS, with respect to the ability of GWS to differentiate between intradermally (ID) injected NC‐ and histamine‐induced wheals.</p></sec><sec sec-type="materials-and-methods" id="vde70123-sec-0008"><label>2</label><title>Materials and Methods</title><sec id="vde70123-sec-0009"><label>2.1</label><title>Ethics</title><p>The study protocol was approved by the Animal Ethics Committee of our Faculty (licence no. 47/24‐5‐2022). Handling of dogs complied with the European Communities Council directive 2010/63/EU and state legislation. Written informed consent was obtained from all dog owners.</p></sec><sec id="vde70123-sec-0010"><label>2.2</label><title>Study Design</title><p>Seven clinically healthy dogs belonging to personnel and students of the Faculty were enrolled. They had to be ≥ 6 months old, not pregnant or lactating, with no clinical evidence of cutaneous or systemic disease, and no recent administration of systemic or topical medications that affect their skin's response to IDAT [<xref rid="vde70123-bib-0015" ref-type="bibr">15</xref>].</p><p>All procedures were performed in a dermatology consultation room with two windows, adequate artificial illumination and a temperature of 19°C–25°C [<xref rid="vde70123-bib-0009" ref-type="bibr">9</xref>, <xref rid="vde70123-bib-0014" ref-type="bibr">14</xref>, <xref rid="vde70123-bib-0016" ref-type="bibr">16</xref>]. The skin of lateral thorax was atraumatically clipped using an electric clipper with a 1 mm blade midway between the spine and sternum. Medetomidine (Domitor; Pfizer‐Orion Corp.) was administered intramuscularly at 20–40 μg/kg. Skin colour measurements and ID injections started once adequate sedation was achieved.</p><p>Solutions for ID injections included the diluent of allergen extracts provided by Nextmune which served as the NC, and the histamine phosphate solution from the same company at three concentrations. The original concentration, recommended by the manufacturer as the PC for IDAT (0.01%) was designated H1. A 10‐fold dilution in NC (0.001%) was designated H2, and a 100‐fold dilution in NC (0.0001%) was designated H3. All injections were performed by the same experienced investigator, using 0.5 mL disposable insulin syringes with 30G needles. Each syringe was preloaded with 0.05 mL of solution to ensure consistent injection volume. Injections were disqualified in cases of visible haemorrhage or escape of the solution onto the skin surface. All injections were delivered above the ribs, precisely 1 cm dorsally to a dot, drawn with an atraumatic pen. Each dog received two ID injections of each solution (NC, H1, H2 and H3), for a total of eight injections per dog. Injection sites were randomised separately for each dog using a random number generator (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.calculator.net/random-number-generator.html" ext-link-type="uri">https://www.calculator.net/random‐number‐generator.html</ext-link>). A 3 min interval was allowed between successive ID injections.</p><p>Exactly 3 min before the first injection, the colorimeter (CL‐400 connected to the MPA580 Cutometer; Courage‐Khazaka) was held perpendicular to the skin surface. The probe was positioned with moderate pressure 1 cm dorsal to the horizontal line, corresponding to the expected centre of the wheal [<xref rid="vde70123-bib-0014" ref-type="bibr">14</xref>, <xref rid="vde70123-bib-0016" ref-type="bibr">16</xref>]. It was then lifted a few mm and repositioned until seven positive a* axis values were obtained (Video <xref rid="vde70123-supitem-0003" ref-type="supplementary-material">S1</xref> in <xref rid="vde70123-supitem-0001" ref-type="supplementary-material">Supporting Information</xref>). The recordings were displayed on a computer screen and were based on the CIE L*a*b* system (software MPA CT <sc>plus</sc> v1.1.6.9.), where a* axis positive values represent E [<xref rid="vde70123-bib-0017" ref-type="bibr">17</xref>]. All measurements were done by the same European College of Veterinary Dermatology (ECVD) resident, Subsequently the randomly selected solution (NC, H1, H2 or H3) was injected. The same procedure was repeated for the remaining seven injection sites.</p><p>Exactly 15 min after the first injection, skin colour was measured at the centre of the wheal. Immediately afterwards, the same investigator measured the maximum diameter of the wheal and its midpoint orthogonal diameter to calculate D, and the same plus two more ECVD residents scored independently of each other and at random order the Esubj (1, no; 2, weak; or 3, strong) and F (1, flaccid; 2, moderately firm; 3, firm) of the wheal. The same procedure was repeated for the remaining seven wheals, at 3 min time intervals. All three investigators were blinded to the identity of the solution injected at each site.</p><p>All abbreviations used in the text are presented in Table <xref rid="vde70123-tbl-0001" ref-type="table">1</xref>.</p><table-wrap position="float" id="vde70123-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Explanations of the abbreviations used in the text.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Abbreviation</th><th align="center" valign="bottom" rowspan="1" colspan="1">Explanation</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Δ</italic>E</td><td align="center" valign="top" rowspan="1" colspan="1">Change of erythema after intradermal injection</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">%<italic toggle="yes">Δ</italic>E</td><td align="center" valign="top" rowspan="1" colspan="1">Percentage change of erythema after intradermal injection</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Δ</italic>Efirst</td><td align="center" valign="top" rowspan="1" colspan="1">Change of erythema after intradermal injection, measured using the first positive a* values</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">%<italic toggle="yes">Δ</italic>Efirst</td><td align="center" valign="top" rowspan="1" colspan="1">Percentage change of erythema after intradermal injection, measured using the first positive a* values</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Δ</italic>Emean</td><td align="center" valign="top" rowspan="1" colspan="1">Change of erythema after intradermal injection, measured using the mean of the first seven positive a* axis values after excluding the highest and the lowest one</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">%<italic toggle="yes">Δ</italic>Emean</td><td align="center" valign="top" rowspan="1" colspan="1">Percentage change of erythema after intradermal injection, measured using the mean of the first seven positive a* axis values after excluding the highest and the lowest one</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">D</td><td align="center" valign="top" rowspan="1" colspan="1">Mean diameter</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">E</td><td align="center" valign="top" rowspan="1" colspan="1">Erythema</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">ECVD</td><td align="center" valign="top" rowspan="1" colspan="1">European College of Veterinary Dermatology</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Efirst</td><td align="center" valign="top" rowspan="1" colspan="1">Measurement of erythema using the first positive a* axis value</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Emean</td><td align="center" valign="top" rowspan="1" colspan="1">Measurement of erythema using the mean of the first seven positive a* axis values after excluding the highest and the lowest one</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Eobj</td><td align="center" valign="top" rowspan="1" colspan="1">Objective measurement of E</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Esubj</td><td align="center" valign="top" rowspan="1" colspan="1">Subjective evaluation of erythema</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Esubj/1</td><td align="center" valign="top" rowspan="1" colspan="1">Subjective evaluation of erythema by the first investigator</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Esubj/2</td><td align="center" valign="top" rowspan="1" colspan="1">Subjective evaluation of erythema by the second investigator</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Esubj/3</td><td align="center" valign="top" rowspan="1" colspan="1">Subjective evaluation of erythema by the third investigator</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">F</td><td align="center" valign="top" rowspan="1" colspan="1">Firmness</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">GWS</td><td align="center" valign="top" rowspan="1" colspan="1">Global wheal score</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">GWS<italic toggle="yes">Δ</italic>Efirst</td><td align="center" valign="top" rowspan="1" colspan="1">Global wheal score using the change of erythema after intradermal injection, measured using the first positive a* values</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">GWS%<italic toggle="yes">Δ</italic>Efirst</td><td align="center" valign="top" rowspan="1" colspan="1">Global wheal score using the percentage change of erythema after intradermal injection, measured using the first positive a* values</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">GWS<italic toggle="yes">Δ</italic>Emean</td><td align="center" valign="top" rowspan="1" colspan="1">Global wheal score using the change of erythema after intradermal injection, measured using the mean of the first seven positive a* axis values after excluding the highest and the lowest one</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">GWS%<italic toggle="yes">Δ</italic>Emean</td><td align="center" valign="top" rowspan="1" colspan="1">Global wheal score using the percentage change of erythema after intradermal injection, measured using the mean of the first seven positive a* axis values after excluding the highest and the lowest one</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">GWSsubj/1</td><td align="center" valign="top" rowspan="1" colspan="1">Global wheal score using the subjective score of erythema and firmness by the first investigator</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">GWSsubj/2</td><td align="center" valign="top" rowspan="1" colspan="1">Global wheal score using the subjective score of erythema and firmness by the second investigator</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">GWSsubj/3</td><td align="center" valign="top" rowspan="1" colspan="1">Global wheal score using the subjective score of erythema and firmness by the third investigator</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">H1</td><td align="center" valign="top" rowspan="1" colspan="1">Histamine phosphate at a concentration of 0.01%</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">H2</td><td align="center" valign="top" rowspan="1" colspan="1">Histamine phosphate at a concentration of 0.001%</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">H3</td><td align="center" valign="top" rowspan="1" colspan="1">Histamine phosphate at a concentration of 0.0001%</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">ID</td><td align="center" valign="top" rowspan="1" colspan="1">Intradermally</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">IDAT</td><td align="center" valign="top" rowspan="1" colspan="1">Intradermal allergen test</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">NC</td><td align="center" valign="top" rowspan="1" colspan="1">Negative control</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">PC</td><td align="center" valign="top" rowspan="1" colspan="1">Positive control</td></tr></tbody></table></table-wrap></sec><sec id="vde70123-sec-0011"><label>2.3</label><title>Statistical Analysis</title><p>Categorical data are presented as frequencies (%). The Shapiro–Wilk test was used to examine the distribution of continuous data. Normally distributed data are presented as mean ± standard deviation (SD), while non‐normally distributed data are presented as median and range.</p><p>Visual inspection of the raw data suggested that Eobj values were much lower for one of the dogs compared to the remaining six. To determine whether this dog represented an outlier, boxplots of Eobj values obtained before and after injection of each solution were examined.</p><p>Using Eobj values, the following variables were calculated for each wheal of each dog. First, change of erythema (<italic toggle="yes">Δ</italic>E) and the percentage change of erythema (%<italic toggle="yes">Δ</italic>E) were calculated using Efirst, resulting in <italic toggle="yes">Δ</italic>Efirst and %<italic toggle="yes">Δ</italic>Efirst, respectively. Second, the <italic toggle="yes">Δ</italic>E and %<italic toggle="yes">Δ</italic>E were calculated using Emean, resulting in <italic toggle="yes">Δ</italic>Emean and %<italic toggle="yes">Δ</italic>Emean, respectively.</p><p>The D was compared among the four solutions (NC, H3, H2, and H1) using a linear mixed‐effects model with solution as fixed effect and dog as random effect. <italic toggle="yes">Post hoc</italic> pairwise comparisons were performed after Bonferroni adjustment.</p><p>The correlations between D and each of the seven E values were examined using Spearman's rank correlation coefficient. The seven E values were <italic toggle="yes">Δ</italic>Efirst, %<italic toggle="yes">Δ</italic>Efirst, <italic toggle="yes">Δ</italic>Emean, %<italic toggle="yes">Δ</italic>Emean, Esubj/1, Esubj/2 and Esubj/3. Outliers were excluded from this analysis [<xref rid="vde70123-bib-0018" ref-type="bibr">18</xref>]. Correlations were considered very weak when <italic toggle="yes">r</italic> ≤ 0.19, weak when 0.2 ≤ <italic toggle="yes">r</italic> ≤ 0.39, moderate when 0.4 ≤ <italic toggle="yes">r</italic> ≤ 0.59, strong when 0.6 ≤ <italic toggle="yes">r</italic> ≤ 0.79 and very strong when <italic toggle="yes">r</italic> ≥ 0.8 [<xref rid="vde70123-bib-0019" ref-type="bibr">19</xref>].</p><p>Employing the Eobj values, GWSs were calculated as D × E × F. Separate GWSs were calculated using <italic toggle="yes">Δ</italic>Efirst (GWS<italic toggle="yes">Δ</italic>Efirst), %<italic toggle="yes">Δ</italic>Efirst (GWS%<italic toggle="yes">Δ</italic>Efirst), <italic toggle="yes">Δ</italic>Emean (GWS<italic toggle="yes">Δ</italic>Emean) and %<italic toggle="yes">Δ</italic>Emean (GWS%<italic toggle="yes">Δ</italic>Emean) using the F scores of each of the three investigators, resulting in 12 GWSs: GWS<italic toggle="yes">Δ</italic>Efirst/1, GWS%<italic toggle="yes">Δ</italic>Efirst/1, GWS<italic toggle="yes">Δ</italic>Emean/1 and GWS%<italic toggle="yes">Δ</italic>Emean/1 for the F scores of the first investigator; GWS<italic toggle="yes">Δ</italic>Efirst/2, GWS%<italic toggle="yes">Δ</italic>Efirst/2, GWS<italic toggle="yes">Δ</italic>Emean/2 and GWS%<italic toggle="yes">Δ</italic>Emean/2 for the F scores of the second investigator; and GWS<italic toggle="yes">Δ</italic>Efirst/3, GWS%<italic toggle="yes">Δ</italic>Efirst/3, GWS<italic toggle="yes">Δ</italic>Emean/3 and GWS%<italic toggle="yes">Δ</italic>Emean/3 for the F scores of the third investigator. Each one of these 12 GWSs was compared among the four solutions using linear mixed‐effects models with solution as fixed effect and dog as random effect, followed by Bonferroni‐adjusted <italic toggle="yes">post hoc</italic> pairwise comparisons. The aim was to identify the <italic toggle="yes">Δ</italic>E or %<italic toggle="yes">Δ</italic>E measurement(s) that discriminated the greatest number of solution pairs: NC versus H3, NC versus H2, NC versus H1, H3 versus H2, H3 versus H1, and H2 versus H1. The GWS(s) based on the best <italic toggle="yes">Δ</italic>E or %<italic toggle="yes">Δ</italic>E measurement were used in the subsequent analyses.</p><p>Likewise, Esubj scores were used to calculate the GWSs for each wheal of each dog using D × Esubj × F. Separate GWSs were calculated for each investigator (GWSsubj/1, GWSsubj/2, GWSsubj/3). Each GWS was compared among the four solutions with the same approach.</p><p>The classification of H3 and H2 wheals as positive or negative was examined for the Eobj‐based GWS(s) and the three GWSsub. First, the average D, average <italic toggle="yes">Δ</italic>E or Esubj, and average F were calculated separately for the two NC wheals and the two H1 wheals for each dog. Next, the cut‐off GWS separating negative from positive reactions was calculated as the product of the mean D, mean E, and mean F of the NC and PC wheals.</p><p>For H3 and H2 separately, the prevalence of positive (≥ cut‐off) and negative (&lt; cut‐off) results was compared between each pair of Eobj‐based and Esubj‐based GWSs using Fischer's exact test. Agreement between Eobj‐based and Esubj‐based GWSs was examined using Cohen's kappa coefficient. Agreement was considered poor if <italic toggle="yes">k</italic> ≤ 0.2, fair if 0.21 ≤ <italic toggle="yes">k</italic> ≤ 0.4, moderate if 0.41 ≤ <italic toggle="yes">k</italic> ≤ 0.6, substantial if 0.61 ≤ <italic toggle="yes">k</italic> ≤ 0.8 and good if <italic toggle="yes">k</italic> &gt; 0.8 [<xref rid="vde70123-bib-0018" ref-type="bibr">18</xref>]. To further interpret these results, correlations between H3 or H2 D and the corresponding Eobj value(s), as well as between H3 or H2 D and the three Esubj values, were examined using Spearman's rank correlation.</p><p>Based on the results of a previous study [<xref rid="vde70123-bib-0014" ref-type="bibr">14</xref>], a sample size of seven dogs was sufficient to achieve 80% statistical power to detect significant differences in <italic toggle="yes">Δ</italic>E measured using Eobj between H1, and NC, H3 or H2. Analyses were performed using IBM <sc>spss statistics</sc> 31.0.0.0 for Windows. Statistical significance was set at 5%.</p></sec></sec><sec sec-type="results" id="vde70123-sec-0012"><label>3</label><title>Results</title><p>The seven dogs consisted of five males (two neutered) and two neutered females. Their mean age was 3.97 ± 1.51 years, and their median body weight was 11.2 kg (range 6.9–28.8 kg). They included five cross‐breeds, one border collie and one English cocker spaniel.</p><p>No wheals had to be disqualified owing to visible haemorrhage or injection failure.</p><p>In one dog, it was impossible to obtain even a single positive a* axis value before the injection of one solution, specifically the first H2 injection, despite constant attempts during the designated 3 min time slot. Furthermore, 85.7% of the remaining Efirst and Emean values were outliers or extreme outliers. This dog was a neutered male, 1‐year‐old border collie with a peculiar uniform dark bluish‐to‐grey skin colour that was considered to be a likely explanation for these results. The results (except correlation analyses) were analysed excluding and including the outlier.</p><p>The D was significantly different among the four solutions (<italic toggle="yes">p</italic> &lt; 0.001). <italic toggle="yes">Post hoc</italic> analyses showed that there was no difference between NC and H3 (<italic toggle="yes">p</italic> = 1), while D differed significantly among all remaining solution pairs (<italic toggle="yes">p</italic> &lt; 0.001 for all comparisons). The same results and <italic toggle="yes">p</italic>‐values were obtained when the outlier was included in the analyses.</p><p>There was a significant positive linear correlation between D and all seven E values (<italic toggle="yes">p</italic> &lt; 0.001). The correlation was strong for the four Eobj measurements (<italic toggle="yes">r</italic> = 0.692–0.718) and the Esubj/1 (<italic toggle="yes">r</italic> = 0.761). It was very strong for Esubj/2 (<italic toggle="yes">r</italic> = 0.816) and Esubj/3 (<italic toggle="yes">r</italic> = 0.866).</p><p>All GWSs using Eobj measurements differed significantly among the four solutions. <italic toggle="yes">Post hoc</italic> analyses showed that none of them could differentiate between NC and H3. Only the GWS<italic toggle="yes">Δ</italic>Efirst could differentiate all remaining pairs of solutions: NC versus H2, NC versus H1, H3 versus H2, H3 versus H1 and H2 versus H1. All GWSsub (GWSsub/1, GWSsub/2 and GWSsub/3) differed significantly among the four solutions and could differentiate all pairs of solutions except between NC and H3 (Table <xref rid="vde70123-tbl-0002" ref-type="table">2</xref>). The same results were obtained when the outlier was included in the analyses (Appendix <xref rid="vde70123-supitem-0001" ref-type="supplementary-material">S1</xref>).</p><table-wrap position="float" id="vde70123-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>
+<italic toggle="no">p</italic>‐values of the comparisons of global wheal scores among the four solutions and between each pair of solutions. Significant <italic toggle="no">p‐</italic>values (&lt; 0.05%) appear in bold (explanations of abbreviations appear in Table <xref rid="vde70123-tbl-0001" ref-type="table">1</xref>).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Investigator no<xref rid="vde70123-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">Overall</th><th align="center" valign="bottom" rowspan="1" colspan="1">NC versus H3</th><th align="center" valign="bottom" rowspan="1" colspan="1">NC versus H2</th><th align="center" valign="bottom" rowspan="1" colspan="1">NC versus H1</th><th align="center" valign="bottom" rowspan="1" colspan="1">H3 versus H2</th><th align="center" valign="bottom" rowspan="1" colspan="1">H3versus H1</th><th align="center" valign="bottom" rowspan="1" colspan="1">H2 versus H1</th></tr></thead><tbody valign="top"><tr><td align="left" colspan="8" valign="top" rowspan="1">
+<italic toggle="yes">GWSΔEfirst</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.020</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.027</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.038</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.041</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">3</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.039</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.040</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="left" colspan="8" valign="top" rowspan="1">
+<italic toggle="yes">GWSs%ΔEfirst</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">0.08</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.098</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">0.086</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.091</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">3</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">0.135</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.142</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="left" colspan="8" valign="top" rowspan="1">
+<italic toggle="yes">GWSΔEmean</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.046</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.069</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">0.073</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.091</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">3</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">0.082</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.099</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="left" colspan="8" valign="top" rowspan="1">
+<italic toggle="yes">GWS%ΔEmean</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">0.275</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.340</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">0.251</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.290</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">3</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">0.396</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.448</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="left" colspan="8" valign="top" rowspan="1">
+<italic toggle="yes">GWSsubj</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">3</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr></tbody></table><table-wrap-foot id="vde70123-ntgp-0001"><fn id="vde70123-note-0001"><label>
+<sup>a</sup>
+</label><p>Global wheal scores calculated using the evaluation of firmness (± the subjective evaluation of erythema) by the investigator no.</p></fn></table-wrap-foot></table-wrap><p>All except one H3 GWSs, based on Eobj measurements or Esubj evaluations, were below the cut‐offs of positivity and were therefore classified as negative. The only exception was the GWS based on Esubj evaluation of the second investigator having the same value as the cut‐off. Subsequently, no statistical analysis of the positive/negative H3 GWSs was undertaken.</p><p>The H2 GWSs based on Esubj evaluations were more frequently positive than those based on Eobj measurements, yet these differences were not significant. Agreement between the two methods was significant and moderate or substantial (Table <xref rid="vde70123-tbl-0003" ref-type="table">3</xref>). The same results were obtained when the outlier was included in the analyses, except that the agreement was always moderate (Appendix <xref rid="vde70123-supitem-0002" ref-type="supplementary-material">S2</xref>).</p><table-wrap position="float" id="vde70123-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Number of histamine phosphate 0.001% (H<sub>2</sub>) wheals below or above the cut‐off of positivity for global wheal scores (GWSs) based on the objective measurement of erythema with a colorimeter (Eobj) and subjective evaluation of firmness by three independent investigators compared to GWSs based on subjective evaluation of erythema (Esubj) and firmness by each investigator. The <italic toggle="no">p</italic>‐values of the comparisons of the prevalence of positive GWSs (Fisher's exact test) and the <italic toggle="no">k</italic>‐values of Cohen's kappa coefficient are presented.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Investigator no.</th><th align="center" valign="bottom" rowspan="1" colspan="1">GWS based on</th><th align="center" valign="bottom" rowspan="1" colspan="1">Negative GWSs</th><th align="center" valign="bottom" rowspan="1" colspan="1">Positive GWSs</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">k</italic>‐<italic toggle="yes">value</italic>
+</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">Eobj</td><td align="center" valign="top" rowspan="1" colspan="1">6/12 (50%)</td><td align="center" valign="top" rowspan="1" colspan="1">6/12 (50%)</td><td align="center" rowspan="2" valign="top" colspan="1">0.182</td><td align="center" rowspan="2" valign="top" colspan="1">0.5</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Esubj</td><td align="center" valign="top" rowspan="1" colspan="1">3/12 (25%)</td><td align="center" valign="top" rowspan="1" colspan="1">9/12 (75%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">Eobj</td><td align="center" valign="top" rowspan="1" colspan="1">6/12 (50%)</td><td align="center" valign="top" rowspan="1" colspan="1">6/12 (50%)</td><td align="center" rowspan="2" valign="top" colspan="1">0.061</td><td align="center" rowspan="2" valign="top" colspan="1">0.667</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Esubj</td><td align="center" valign="top" rowspan="1" colspan="1">4/12 (33.3%)</td><td align="center" valign="top" rowspan="1" colspan="1">8/12 (66.7%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">3</td><td align="center" valign="top" rowspan="1" colspan="1">Eobj</td><td align="center" valign="top" rowspan="1" colspan="1">7/12 (58.3%)</td><td align="center" valign="top" rowspan="1" colspan="1">5/12 (41.7%)</td><td align="center" rowspan="2" valign="top" colspan="1">0.081</td><td align="center" rowspan="2" valign="top" colspan="1">0.526</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Esubj</td><td align="center" valign="top" rowspan="1" colspan="1">4/12 (33.3%)</td><td align="center" valign="top" rowspan="1" colspan="1">8/12 (66.7%)</td></tr></tbody></table></table-wrap><p>There was no significant correlation between H3 D and Eobj (<italic toggle="yes">p</italic> = 0.481) or between H3 D and the three Esubj evaluations (<italic toggle="yes">p</italic> ≥ 0.416). All <italic toggle="yes">r</italic>‐values were positive and in the weak range (0.225 ≤ <italic toggle="yes">r</italic> ≤ 0.265). The correlations between H2 D and E values also were nonsignificant (<italic toggle="yes">p</italic> ≥ 0.19). However, the positive <italic toggle="yes">values</italic> were numerically lower for Eobj (<italic toggle="yes">r</italic> = 0.238) compared to Esubj (0.348 ≤ <italic toggle="yes">r</italic> ≤ 0.451) with two of the three values (Esubj/2 and Esubj/3) being in the moderate positive correlation range.</p></sec><sec sec-type="discussion" id="vde70123-sec-0013"><label>4</label><title>Discussion</title><p>The results of this study show that objective (colorimetric) measurements of erythema (Eobj) before and after intradermal injections of allergen diluent (NC) and three different histamine solutions (H3, H2 and H1) produce GWSs that can differentiate between the solutions and classify wheals as positive or negative as effectively as Esubj.</p><p>In human skin, colorimetric measurements of erythema can be influenced by variations in melanin content [<xref rid="vde70123-bib-0020" ref-type="bibr">20</xref>, <xref rid="vde70123-bib-0021" ref-type="bibr">21</xref>]. Likewise, in our study this shortcoming of the colorimetric measurement of erythema became evident thanks to the border collie with the uniformly dark skin colour. In addition to the inability to obtain positive a* axis values at one injection site, almost all remaining measurements were significantly lower compared to those of the other six dogs and were classified as outliers or extreme outliers. Although the results of the study were the same, irrespective of including or not this dog in the analyses, further studies are needed to evaluate the accuracy of Eobj in dogs with dark skin coloration.</p><p>As expected, wheal diameter increased progressively from NC to the two more concentrated histamine solutions (H2 and H1), yet there was no difference between NC and H3. This finding, along with the lack of difference in Eobj between NC and H3, recorded in a previous study [<xref rid="vde70123-bib-0014" ref-type="bibr">14</xref>], implies that at this low concentration (0.0001%) the intradermal injection of histamine does not increase vascular permeability and does not cause sufficient vasodilation to produce a larger and more erythematous wheal than that of the NC.</p><p>A previous study showed that <italic toggle="yes">Δ</italic>Efirst and <italic toggle="yes">Δ</italic>Emean were significantly higher for H1 compared to NC and H3 and for H2 compared to H3, while %<italic toggle="yes">Δ</italic>Efirst did not differ between NC and H1 and %<italic toggle="yes">Δ</italic>Emean did not differ between H2 and H1 [<xref rid="vde70123-bib-0014" ref-type="bibr">14</xref>]. Also, the efficacy of <italic toggle="yes">Δ</italic>Efirst to differentiate between NC and H1 and between H3 and H1 seemed to be better compared to <italic toggle="yes">Δ</italic>Emean, based on the numerically higher areas under the curve [<xref rid="vde70123-bib-0014" ref-type="bibr">14</xref>]. Thus, it was not a surprise that <italic toggle="yes">Δ</italic>Efirst outperformed the three other Eobj measurements (%<italic toggle="yes">Δ</italic>Efirst, <italic toggle="yes">Δ</italic>Emean and %<italic toggle="yes">Δ</italic>Emean) in terms of the ability of GWSs to differentiate among NC/H3, H2 and H1 (Table <xref rid="vde70123-tbl-0002" ref-type="table">2</xref>). This is fortunate because it simplifies measurements of Eobj; a single positive a* axis value before and after the injection is sufficient to calculate <italic toggle="yes">Δ</italic>Efirst.</p><p>In the previous study, <italic toggle="yes">Δ</italic>Efirst could not differentiate NC from H2 and H2 from H1 [<xref rid="vde70123-bib-0014" ref-type="bibr">14</xref>], while in the present study GWSs were significantly different for both of these pairs. This is because GWSs are the product of three domains and D (as well as F; data not shown) differed among all pairs of solutions (except between NC and H3).</p><p>A cursory interpretation of the results presented in Table <xref rid="vde70123-tbl-0002" ref-type="table">2</xref> could conclude that the use of <italic toggle="yes">Δ</italic>Efirst to calculate GWSs does not offer any appreciable benefit over the use of Esubj. However, the data should be interpreted in the context of possible bias in Esubj evaluations. Although the investigators were not aware of the injection site of each solution, they knew that two NC, two H3, two H2 and two H1 solutions had been injected into each dog. Therefore, the progressively increasing D from NC/H3 towards H1 could bias them to assign higher E scores to larger wheals. We interpret the numerically (and on two of three occasions, the categorically) higher correlation coefficient between D and Esubj compared to D and Eobj as an indirect indication of this possible bias. This is further supported by the lack of significant association between H3 D and Esubj (the D of H3 wheals were like those of NC, and this may have made it more likely for the investigators to assign to an Esubj score of 1) and the numerically (and in two of three occasions, the categorically) higher correlation coefficient between H2 D and Esubj compared to H2 D and Eobj. This possible bias also may explain the numerically higher number of positive H2 wheals based on the three GWS/subj scores compared to the GWS<italic toggle="yes">Δ</italic>Efirst (Table <xref rid="vde70123-tbl-0003" ref-type="table">3</xref>).</p><p>Subsequently, we conclude that the use of <italic toggle="yes">Δ</italic>Efirst to calculate GWSs may be advantageous compared to the use of Esubj and may be prudent to replace it in the research setting (e.g., studies on the effects of various medications on GWSs) and, perhaps, also in the clinical setting (classification of IDAT results as positive or negative). In both cases, caution is advised in case of visible haemorrhage at the injection site because the colorimeter is unable to differentiate the red colour of erythema from that of haemorrhage and will give an erroneously high measurement; in these cases, injection should be repeated. Also, if GWS<italic toggle="yes">Δ</italic>Efirst will be used to classify wheals as positive or negative, the cut‐off value is not the average of the GWS of NC and the GWS of PC and instead is numerically much closer to the GWS of NC; hence it should be calculated using the formula cut‐off = ([D PC—D NC]/2) × ([DΕfirst PC—DΕfirst NC]/2) × ([F PC—F NC]/2) or, more simply with the formula cut‐off = ([D PC—D NC] × [DΕfirst PC—DΕfirst NC] × [F PC—F NC])/8. The assumption behind these formulas that we used in this study is that a positive wheal should have at least the average D, the average E and the average F of those of NC and PC. A potential disadvantage of using Eobj to calculate GWSs is that Efirst must be measured both before and after each intradermal injection. However, each measurement takes &lt; 1 s, and the values are automatically stored by the software, allowing <italic toggle="yes">Δ</italic>Efirst values and the corresponding GWS<italic toggle="yes">Δ</italic>Efirst cut‐offs can be calculated after the end of IDAT.</p><p>Even if <italic toggle="yes">Δ</italic>Efirst is used for the calculation, GWSs still include the subjective evaluation of F. Further studies are needed to investigate objective ways to measure F, such as the tonometers that are used for the measurement of intraocular pressure or similar devices and subsequently to evaluate the application of this methodology to the interpretation of IDAT results in dogs with AD.</p><p>The major shortcomings of this study were the limited number of dogs and the lack of blinding of the investigators to the D of the wheals. The minimum number of seven dogs to reach meaningful conclusions was based on a previous study [<xref rid="vde70123-bib-0014" ref-type="bibr">14</xref>], yet may have resulted in a type II statistical error when we compared the number of positive/negative H2 wheals between GWS<italic toggle="yes">Δ</italic>Efirst and GWSsubj of each investigator. Blinding the investigators to the diameter of the wheals was technically impossible because, in addition to the subjective evaluation of E, they had to palpate them to score F. A further limitation of the present study is that this methodology has not yet been compared with the traditional subjective assessment of erythema (Esubj) for interpreting IDAT results in dogs with AD.</p></sec><sec sec-type="conclusions" id="vde70123-sec-0014"><label>5</label><title>Conclusions</title><p>A single measurement of erythema (Efirst) before and after the injection of NC, H3, H2, and H1 followed by the calculation of their difference (<italic toggle="yes">Δ</italic>Efirst) produces GWSs that can differentiate the wheals produced by the four solutions as effectively as the subjective evaluation of erythema (Esubj) by three experienced investigators, while it is not influenced by the differences in the D of the wheals.</p></sec><sec id="vde70123-sec-0019"><title>Author Contributions</title><p>
+<bold>Ana Petak:</bold> conceptualization, data curation, formal analysis, investigation, methodology, writing – original draft. <bold>Evi I. Sofou:</bold> methodology, investigation, data curation, writing – review and editing. <bold>Elisa Samuel:</bold> formal analysis, data curation, investigation, methodology, writing – review and editing. <bold>Manolis K. Chatzis:</bold> data curation, investigation, writing – review and editing, resources. <bold>Svetlina Aleksandrova:</bold> data curation, investigation, methodology, visualization, resources, writing – review and editing. <bold>Manolis N. Saridomichelakis:</bold> conceptualization, methodology, validation, formal analysis, supervision, visualization, project administration, resources, writing – original draft.</p></sec><sec id="vde70123-sec-0016"><title>Funding</title><p>The authors have nothing to report.</p></sec><sec sec-type="COI-statement" id="vde70123-sec-0015"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="vde70123-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Appendix S1:</bold> vde70123‐sup‐0001‐AppendixS1.docx. <italic toggle="yes">p</italic> values of the comparisons of global wheal scores among the four solutions and between each pair of solutions, when the outlier was included in the analyses. Significant <italic toggle="yes">p</italic> values (&lt; 0.05%) appear in bold (explanations of abbreviations appear in Table <xref rid="vde70123-tbl-0001" ref-type="table">1</xref>).</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VDE-37-933-s001.docx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="vde70123-supitem-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Appendix S2:</bold> Number of histamine phosphate 0.001% (H2) wheals below or above the cut‐off of positivity, for global wheal scores (GWSs) based on the objective measurement of erythema with a colorimeter (Eobj) and on the subjective evaluation of erythema (Esubj) by three independent investigators and the evaluation of firmness by each investigator, when the outlier was included in the analyses. The <italic toggle="yes">p</italic>‐values of the comparisons of the prevalence of positive GWSs (Fisher's exact test) and the <italic toggle="yes">k</italic>‐values of Cohen's kappa coefficient are presented.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VDE-37-933-s003.docx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="vde70123-supitem-0003" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Video S1:</bold> Use of colorimeter CL‐400 to measure skin colour at the centre of the wheal induced by intradermal injection of histamine.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VDE-37-933-s002.mov" mimetype="video" mime-subtype="quicktime" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="vde70123-sec-20"><title>Acknowledgements</title><p>The publication of this article in OA mode was financially supported by HEAL‐Link.</p></ack><sec sec-type="data-availability" id="vde70123-sec-0018"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list content-type="cited-references" id="vde70123-bibl-0001"><title>References</title><ref id="vde70123-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vde70123-cit-0001">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Olivry</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. D. J.</given-names>
+<surname>DeBoer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Favrot</surname>
+</string-name>, et al., “<article-title>Treatment of Canine Atopic Dermatitis: 2015 Updated Guidelines From the International Committee on Allergic Diseases of Animals (ICADA)</article-title>,” <source>BMC Veterinary Research</source>
+<volume>11</volume> (<year>2015</year>): <fpage>210</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12917-015-0514-6</pub-id><pub-id pub-id-type="pmcid">PMC4537558</pub-id><pub-id pub-id-type="pmid">26276051</pub-id></mixed-citation></ref><ref id="vde70123-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vde70123-cit-0002">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Hillier</surname>
+</string-name> and <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>DeBoer</surname>
+</string-name>, “<article-title>The ACVD Task Force on Canine Atopic Dermatitis (XVII): Intradermal Testing</article-title>,” <source>Veterinary Immunology and Immunopathology</source>
+<volume>81</volume> (<year>2001</year>): <fpage>289</fpage>–<lpage>304</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0165-2427(01)00313-0</pub-id><pub-id pub-id-type="pmid">11553391</pub-id></mixed-citation></ref><ref id="vde70123-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vde70123-cit-0003">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Aleksandrova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. I.</given-names>
+<surname>Sofou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Badulescu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Chatzis</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. N.</given-names>
+<surname>Saridomichelakis</surname>
+</string-name>, “<article-title>Repeatability and Reproducibility of the Interpretation of Intradermal Test Results in Dogs With Atopic Dermatitis</article-title>,” <source>Veterinary Dermatology</source>
+<volume>33</volume> (<year>2022</year>): <fpage>527</fpage>–<lpage>533</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.13107</pub-id><pub-id pub-id-type="pmid">36336575</pub-id></mixed-citation></ref><ref id="vde70123-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vde70123-cit-0004">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Bizikova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Papich</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Olivry</surname>
+</string-name>, “<article-title>Hydroxyzine and Cetirizine Pharmacokinetics and Pharmacodynamics After Oral and Intravenous Administration of Hydroxyzine to Healthy Dogs</article-title>,” <source>Veterinary Dermatology</source>
+<volume>19</volume> (<year>2008</year>): <fpage>348</fpage>–<lpage>357</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1365-3164.2008.00697.x</pub-id><pub-id pub-id-type="pmid">18980631</pub-id></mixed-citation></ref><ref id="vde70123-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vde70123-cit-0005">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Canning</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Brame</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Stefanovski</surname>
+</string-name>, et al., “<article-title>Multivariable Analysis of the Influence of Cross‐Reactive Carbohydrate Determinant Inhibition and Other Factors on Intradermal and Serological Allergen Test Results: A Prospective, Multicentre Study</article-title>,” <source>Veterinary Dermatology</source>
+<volume>32</volume> (<year>2021</year>): <elocation-id>347‐e96</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.12974</pub-id><pub-id pub-id-type="pmid">34105194</pub-id></mixed-citation></ref><ref id="vde70123-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vde70123-cit-0006">
+<string-name name-style="western">
+<given-names>S. R.</given-names>
+<surname>McKenzie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Chiavaccini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Moura</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Santoro</surname>
+</string-name>, “<article-title>Comparison Between Dexmedetomidine and a Combination of Medetomidine‐Vatinoxan on Muscle Tissue Saturation in Privately‐Owned Adult Dogs Undergoing Intradermal Testing</article-title>,” <source>Research in Veterinary Science</source>
+<volume>171</volume> (<year>2024</year>): <elocation-id>105207</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.rvsc.2024.105207</pub-id><pub-id pub-id-type="pmid">38460204</pub-id></mixed-citation></ref><ref id="vde70123-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vde70123-cit-0007">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Santoro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Moura</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. R.</given-names>
+<surname>McKenzie</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Chiavaccini</surname>
+</string-name>, “<article-title>Equivalence in Intradermal Reactions to Histamine and Compound 48/80 in Dogs Before and After Sedation With Dexmedetomidine or a 1:20 Combination of Medetomidine and Vatinoxan</article-title>,” <source>Veterinary Dermatology</source>
+<volume>36</volume> (<year>2025</year>): <fpage>43</fpage>–<lpage>51</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.13306</pub-id><pub-id pub-id-type="pmid">39400922</pub-id></mixed-citation></ref><ref id="vde70123-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vde70123-cit-0008">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Fullerton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Fischer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Lahti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. P.</given-names>
+<surname>Wilhelm</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Takiwaki</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Serup</surname>
+</string-name>, “<article-title>Guidelines for Measurement of Skin Colour and Erythema. A Report From the Standardization Group of the European Society of Contact Dermatitis</article-title>,” <source>Contact Dermatitis</source>
+<volume>35</volume> (<year>1996</year>): <fpage>1</fpage>–<lpage>10</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1600-0536.1996.tb02258.x</pub-id><pub-id pub-id-type="pmid">8896947</pub-id></mixed-citation></ref><ref id="vde70123-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vde70123-cit-0009">
+<string-name name-style="western">
+<given-names>S. T.</given-names>
+<surname>Rosenblum</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. A.</given-names>
+<surname>McCarthy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. L.</given-names>
+<surname>Millis</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Odoi</surname>
+</string-name>, “<article-title>Use of a Colorimeter Is a Viable Method to Measure Melanin and Erythema Content in the Context of Laser Beam Attenuation by Use of a Class IV Laser in Different Tissues in Dogs</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>261</volume> (<year>2023</year>): <fpage>1</fpage>–<lpage>8</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.22.11.0493</pub-id><pub-id pub-id-type="pmid">36884382</pub-id></mixed-citation></ref><ref id="vde70123-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vde70123-cit-0010">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kimura</surname>
+</string-name> and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Doi</surname>
+</string-name>, “<article-title>Protective Effects of Sunscreens on Sunburn and Suntan Reactions in Cross‐Bred Mexican Hairless Dogs</article-title>,” <source>Veterinary Dermatology</source>
+<volume>5</volume> (<year>1994</year>): <fpage>175</fpage>–<lpage>187</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1365-3164.1994.tb00029.x</pub-id><pub-id pub-id-type="pmid">34644963</pub-id></mixed-citation></ref><ref id="vde70123-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vde70123-cit-0011">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kimura</surname>
+</string-name> and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Doi</surname>
+</string-name>, “<article-title>Effects of Indomethacin on Sunburn and Suntan Reactions in Hairless Descendants of Mexican Hairless Dogs</article-title>,” <source>Histology and Histopathology</source>
+<volume>13</volume> (<year>1998</year>): <fpage>29</fpage>–<lpage>36</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.14670/HH-13.29</pub-id><pub-id pub-id-type="pmid">9476631</pub-id></mixed-citation></ref><ref id="vde70123-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vde70123-cit-0012">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zając</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. P.</given-names>
+<surname>Szczepanik</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. M.</given-names>
+<surname>Wilkołek</surname>
+</string-name>, et al., “<article-title>Assessment of a Correlation Between Canine Atopic Dermatitis Extent and Severity Index (CADESI‐03) and Selected Biophysical Skin Measures (Skin Hydration, pH, and Erythema Intensity) in Dogs With Naturally Occurring Atopic Dermatitis</article-title>,” <source>Canadian Journal of Veterinary Research</source>
+<volume>79</volume> (<year>2015</year>): <fpage>136</fpage>–<lpage>140</lpage>.<pub-id pub-id-type="pmcid">PMC4365705</pub-id><pub-id pub-id-type="pmid">25852229</pub-id></mixed-citation></ref><ref id="vde70123-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vde70123-cit-0013">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Cobiella</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Archer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bohannon</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Santoro</surname>
+</string-name>, “<article-title>Pilot Study Using Five Methods to Evaluate Skin Barrier Function in Healthy Dogs and in Dogs With Atopic Dermatitis</article-title>,” <source>Veterinary Dermatology</source>
+<volume>30</volume> (<year>2019</year>): <elocation-id>121‐e34</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.12723</pub-id><pub-id pub-id-type="pmid">30644144</pub-id></mixed-citation></ref><ref id="vde70123-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vde70123-cit-0014">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Petak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Samuel Badulescu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Aleksandrova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. I.</given-names>
+<surname>Sofou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. K.</given-names>
+<surname>Chatzis</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. N.</given-names>
+<surname>Saridomichelakis</surname>
+</string-name>, “<article-title>Use of Colorimetry for the Measurement of Intradermally Injected Histamine‐Induced Erythema in Healthy Dogs: A Proof‐Of‐Concept Study</article-title>,” <source>Veterinary Sciences</source>
+<volume>12</volume> (<year>2025</year>): <elocation-id>590</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/vetsci12060590</pub-id><pub-id pub-id-type="pmcid">PMC12197380</pub-id><pub-id pub-id-type="pmid">40559827</pub-id></mixed-citation></ref><ref id="vde70123-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vde70123-cit-0015">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Olivry</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Saridomichelakis</surname>
+</string-name>, and <collab collab-type="authors">ICADA</collab>
+, “<article-title>Evidence‐Based Guidelines for Anti‐Allergic Drug Withdrawal Times Before Allergen‐Specific Intradermal and IgE Serological Tests in Dogs</article-title>,” <source>Veterinary Dermatology</source>
+<volume>24</volume> (<year>2013</year>): <elocation-id>225‐e49</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.12016</pub-id><pub-id pub-id-type="pmid">23402664</pub-id></mixed-citation></ref><ref id="vde70123-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vde70123-cit-0016">
+<string-name name-style="western">
+<given-names>K. L.</given-names>
+<surname>Bau Chao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. B.</given-names>
+<surname>Dyer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Feig</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Chien</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Del Bino</surname>
+</string-name>, “<article-title>Research Techniques Made Simple: Cutaneous Colorimetry: A Reliable Technique for Objective Skin Color Measurement</article-title>,” <source>Journal of Investigative Dermatology</source>
+<volume>140</volume> (<year>2020</year>): <fpage>3</fpage>–<lpage>12.e1</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jid.2019.11.003</pub-id><pub-id pub-id-type="pmid">31864431</pub-id></mixed-citation></ref><ref id="vde70123-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vde70123-cit-0017">
+<string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Robertson</surname>
+</string-name>, “<article-title>The CIE 1976 Color‐Difference Formulae</article-title>,” <source>Color Research &amp; Application</source>
+<volume>2</volume> (<year>1977</year>): <fpage>7</fpage>–<lpage>11</lpage>.</mixed-citation></ref><ref id="vde70123-bib-0018"><label>18</label><mixed-citation publication-type="book" id="vde70123-cit-0018">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Petrie</surname>
+</string-name> and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Watson</surname>
+</string-name>, <source>Statistics for Veterinary and Animal Science</source>, <edition designator="3">3rd ed.</edition> (<publisher-name>Wiley‐Blackwell</publisher-name>, <year>2013</year>).</mixed-citation></ref><ref id="vde70123-bib-0019"><label>19</label><mixed-citation publication-type="book" id="vde70123-cit-0019">
+<string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Evans</surname>
+</string-name>, <source>Straightforward Statistics for the Behavioral Sciences</source> (<publisher-name>Brooks/Cole Publishing</publisher-name>, <year>1996</year>).</mixed-citation></ref><ref id="vde70123-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vde70123-cit-0020">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Baquié</surname>
+</string-name> and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Kasraee</surname>
+</string-name>, “<article-title>Discrimination Between Cutaneous Pigmentation and Erythema: Comparison of the Skin Colorimeters Dermacatch and Mexameter</article-title>,” <source>Skin Research and Technology</source>
+<volume>20</volume> (<year>2014</year>): <fpage>218</fpage>–<lpage>227</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/srt.12109</pub-id><pub-id pub-id-type="pmid">24033842</pub-id></mixed-citation></ref><ref id="vde70123-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vde70123-cit-0021">
+<string-name name-style="western">
+<given-names>C. Y.</given-names>
+<surname>Wright</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. E.</given-names>
+<surname>Karsten</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Wilkes</surname>
+</string-name>, et al., “<article-title>Diffuse Reflectance Spectroscopy Versus Mexameter MX18 Measurements of Melanin and Erythema in an African Population</article-title>,” <source>Photochemistry and Photobiology</source>
+<volume>92</volume> (<year>2016</year>): <fpage>632</fpage>–<lpage>636</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/php.12607</pub-id><pub-id pub-id-type="pmid">27276188</pub-id></mixed-citation></ref></ref-list></back></article>

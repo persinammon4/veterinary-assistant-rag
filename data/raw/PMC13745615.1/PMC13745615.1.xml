@@ -1,0 +1,399 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vco70110" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Comp Oncol</journal-id><journal-id journal-id-type="iso-abbrev">Vet Comp Oncol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">101185242</journal-id><journal-id journal-id-type="publisher-id">VCO</journal-id><journal-title-group><journal-title>Veterinary and Comparative Oncology</journal-title></journal-title-group><issn pub-type="ppub">1476-5810</issn><issn pub-type="epub">1476-5829</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13745615</article-id><article-id pub-id-type="pmcid-ver">PMC13745615.1</article-id><article-id pub-id-type="pmcaid">13745615</article-id><article-id pub-id-type="pmcaiid">13745615</article-id><article-id pub-id-type="pmid">42680555</article-id><article-id pub-id-type="doi">10.1111/vco.70110</article-id><article-id pub-id-type="publisher-id">VCO70110</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>Combination of Hypofractionated Radiation Therapy and Gilvetmab for the Treatment of Cutaneous or Subcutaneous Mast Cell Tumours in Dogs</article-title></title-group><contrib-group><contrib id="vco70110-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Martin</surname><given-names initials="TW">Tiffany W.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9258-4861</contrib-id><xref rid="vco70110-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>tiffany.martin@colostate.edu</email></address></contrib><contrib id="vco70110-cr-0002" contrib-type="author"><name name-style="western"><surname>Thamm</surname><given-names initials="DH">Douglas H.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8914-7767</contrib-id><xref rid="vco70110-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vco70110-cr-0003" contrib-type="author"><name name-style="western"><surname>Weishaar</surname><given-names initials="KM">Kristen M.</given-names></name><xref rid="vco70110-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="vco70110-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Clinical Sciences, College of Veterinary Medicine and Biomedical Sciences</named-content>
+<institution>Colorado State University</institution>
+<city>Fort Collins</city>
+<named-content content-type="country-part">Colorado</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Tiffany W. Martin (<email>tiffany.martin@colostate.edu</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>01</day><month>9</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>12</month><year>2026</year></pub-date><volume>24</volume><issue seq="190">4</issue><issue-id pub-id-type="pmc-issue-id">525037</issue-id><issue-id pub-id-type="doi">10.1111/vco.v24.4</issue-id><fpage>851</fpage><lpage>858</lpage><history><date date-type="rev-recd"><day>13</day><month>8</month><year>2026</year></date><date date-type="received"><day>06</day><month>5</month><year>2026</year></date><date date-type="accepted"><day>26</day><month>8</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>09</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>10</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-28 06:46:52.310"><day>28</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary and Comparative Oncology</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VCO-24-851.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VCO-24-851.pdf"/><abstract><title>ABSTRACT</title><p>Gilvetmab is a caninised monoclonal antibody against canine PD‐1. Concurrent or sequential administration of anti‐PD‐1 antibodies and radiation therapy (RT) improves survival time in various species. Eighteen dogs with mast cell tumours (MCTs) were prospectively treated with 24 Gy of RT over Days 0, 7 and 21 and gilvetmab every 2 weeks beginning on the second fraction of RT (Day 7) for up to 10 doses. Best tumour response was complete in one (6%), partial in eight (44%) and stable disease in nine dogs (50%) for an ORR of 50%. Median time to best response was 7 days after the first fraction of RT. Thirteen dogs (72%) developed progressive disease with a median progression free interval (PFI) of 116 days after the first fraction of RT. Nine adverse events (AEs) attributed to gilvetmab were recorded in seven dogs (39%) consisting of infusion reactions in four, metabolic changes in three and gastrointestinal signs and pancreatitis in one each. Overall, five dogs (28%) experienced Grade 3 AEs. Radiation AEs were limited to Grade 1 for both acute and late effects in seven dogs (39%). There was a significant difference in PFI and MST for dogs with and without lymph node metastasis with a median PFI of 64 versus 292 days and MST of 103 versus 587 days (<italic toggle="no">p</italic> = 0.02 and 0.005, respectively). This sequence, or combination, of therapies did not provide durable tumour control for canine MCT and the AE profile warrants further evaluation.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vco70110-kwd-0001">canine</kwd><kwd id="vco70110-kwd-0002">immunotherapy</kwd><kwd id="vco70110-kwd-0003">toxicity</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Dr. Larry and Ann Laiks Charitable Trust</institution></institution-wrap>
+</funding-source></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>Merck Animal Health</institution><institution-id institution-id-type="doi">10.13039/100022822</institution-id></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="5"/><table-count count="1"/><page-count count="8"/><word-count count="6400"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:08.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="vco70110-body-0001"><sec id="vco70110-sec-0001"><label>1</label><title>Introduction</title><p>Ionising radiation therapy (RT) has been shown to upregulate programmed death‐ligand 1 (PD‐L1) in tumour cells [<xref rid="vco70110-bib-0001" ref-type="bibr">1</xref>, <xref rid="vco70110-bib-0002" ref-type="bibr">2</xref>]. Concurrent or sequential administration of anti‐PD‐1 antibodies and RT has been shown to improve outcomes in mice, people and dogs [<xref rid="vco70110-bib-0003" ref-type="bibr">3</xref>, <xref rid="vco70110-bib-0004" ref-type="bibr">4</xref>, <xref rid="vco70110-bib-0005" ref-type="bibr">5</xref>]. In a colonic carcinoma mouse model, a significant improvement in overall survival was seen in mice administered PD‐1 blockade on Day 1 or Day 5, but not those given the blockade on Day 7 (which was considered sequential) [<xref rid="vco70110-bib-0006" ref-type="bibr">6</xref>].</p><p>Mast cell tumours (MCTs) are common cutaneous tumours in dogs and, when not amenable to surgical excision, can present a therapeutic challenge. Radiation therapy is an effective option for non‐resectable tumours, but its greatest benefit is observed in the microscopic disease setting [<xref rid="vco70110-bib-0007" ref-type="bibr">7</xref>]. New treatment protocols for unresectable MCT are needed. Gilvetmab is a caninised monoclonal antibody against canine PD‐1 that has been assessed in dogs with macroscopic MCT. The objective response rate alone is reportedly 46%, with most dogs with macroscopic MCT experiencing a partial response (PR) [<xref rid="vco70110-bib-0008" ref-type="bibr">8</xref>]. Gilvetmab appears to be well tolerated, with only five Grade 3–5 adverse reactions reported from 26 dogs, resulting in a total of three dogs being withdrawn from the study [<xref rid="vco70110-bib-0008" ref-type="bibr">8</xref>]. The combination of gilvetmab and hypofractionated RT has not yet been evaluated for MCT in dogs.</p><p>The objectives of this prospective study were (1) to determine the overall response rate (ORR; complete response and partial response), (2) evaluate the time to best response and duration of response and (3) evaluate adverse effects associated with combined therapy of gilvetmab with hypofractionated RT. Our hypothesis was that dogs receiving combination hypofractionated RT and gilvetmab would experience an ORR of 70% or greater with fewer than 15% of patients experiencing Grade 3–5 adverse reactions.</p></sec><sec sec-type="materials-and-methods" id="vco70110-sec-0002"><label>2</label><title>Materials and Methods</title><sec id="vco70110-sec-0003"><label>2.1</label><title>Case Recruitment</title><p>Patients for this prospective clinical trial were recruited from dogs presenting to the Flint Animal Cancer Centre at Colorado State University between May 2024 and June 2025 for evaluation of measurable MCT. Owners were presented with standard of care surgical options or RT outside of the clinical trial. All owners gave informed consent for their dogs to participate in this study and all methods were approved by the University Clinical Review Board responsible for assessing animal usage (#5430). Dogs with previous RT to the primary tumour or those with disseminated visceral metastatic disease were excluded from enrolment. Dogs with focal visceral metastasis were eligible to enrol. Additionally, dogs that could not undergo general anaesthesia for any reason or those that received chemotherapy in the previous 3 weeks were ineligible for enrolment.</p><p>All dogs were required to have a cytologically or histologically confirmed diagnosis of cutaneous or subcutaneous MCT with measurable disease present that was considered amenable to hypofractionated RT. Locoregional lymph node aspirates were performed prior to enrolment (if feasible). Dogs with lymph node metastasis were eligible to enrol. Thoracic and abdominal imaging were required within 1 month of starting the trial. This could be via thoracic radiographs or computed tomography (CT) and abdominal ultrasound or CT. CT was performed with a Siemens Somaton Force 128‐slice scanner (Siemens Medical Solutions, Malvern, Pennsylvania). Any concerning areas on imaging required sampling via fine needle aspirate and cytology. Additionally, all dogs were required to have adequate organ function based on complete blood count (CBC) and biochemistry profile including an absolute neutrophil count of &gt; 2000/μL, haematocrit &gt; 30%, platelets &gt; 75 000/μL, creatinine &lt; 2 times the upper normal limit, bilirubin ≤ 0.2 mg/dL and serum transaminases ≤ 3 times the upper normal limit. Dogs were grouped into high and low neutrophil to lymphocyte ratio (NLR) categories based on the median value for dogs in this study. Dogs presenting on an immunosuppressive dose of corticosteroids were required to have a reduction of their dose at least 7 days prior to administration of gilvetmab. All dogs were placed on an anti‐inflammatory dose of prednisone (0.5 mg/kg PO daily), omeprazole (0.7 mg/kg PO daily) and cetirizine (1 mg/kg PO daily) at initial presentation if not already started.</p><p>Adverse radiation effects were graded according to the Veterinary Radiation Therapy Oncology Group Toxicity Criteria version 2 (VRTOG v2) with acute effects occurring within the first 90 days and late effects occurring after 90 days [<xref rid="vco70110-bib-0009" ref-type="bibr">9</xref>]. Dogs were also assessed for toxicity using the Veterinary Cooperative Oncology Group—Common Terminology Criteria for Adverse Events version 2 (VCOG‐CTCAE v2) [<xref rid="vco70110-bib-0010" ref-type="bibr">10</xref>]. Adverse events were recorded at each presentation to the hospital.</p></sec><sec id="vco70110-sec-0004"><label>2.2</label><title>Radiation Therapy</title><p>The prescribed radiation protocol was 24 Gy in three fractions delivered on Days 0, 7 and 21. Plans were created via intensity modulated radiation therapy (IMRT) or manually calculated plans. For IMRT plans, Eclipse version 15 was utilised for treatment planning with a heterogeneity correction utilising two partial arcs for volumetric modulated arc therapy (VMAT). Beams were modulated using the sliding‐window technique with the goal of delivering 100% of the prescription to 99% of the GTV and 95% of the PTV with the Acuros algorithm.</p><p>Patients were treated with either 6 or 10 MV photons or 6, 9 or 15 MeV electrons depending on the mass and clinician discretion. A 5 mm, 8 mm or 1 cm bolus was used in all patients except one. Manually calculated plans utilising photons were delivered with parallel opposed fields and a fixed source to axis distance (SAD) while manually calculated electron plans were delivered with a single field with a source to skin distance (SSD) technique. The calculation point for photons was the isocentre and for electrons was the 95%–100% isodose line of the specific electron energy. For manually calculated photon plans, a megavoltage (MV) portal image was captured and evaluated prior to treatment each day to ensure appropriate patient positioning. For IMRT plans, a kilovoltage cone beam computed tomography (kv‐CBCT) scan was performed prior to treatment to assure appropriate positioning. For both manually calculated plans and IMRT, the palpable tumour or tumour identified on CT was identified as the gross tumour volume (GTV). A 1 cm planning target volume (PTV) was used for manually calculated plans while a 5 mm PTV was used for IMRT plans. No clinical target volume was used in any case.</p><p>A quality assurance (QA) plan was created for IMRT plans and measured via gamma analysis using the Varian portal dosimetry system on each arc prior to treatment. A minimum of 95% gamma at a 3 mm distance to agreement and a 3% absolute dose difference was required to pass.</p><p>All patients were anaesthetised for their RT. While the anaesthetic protocol varied for each patient, most included no pre‐medication drugs and induction with diazepam and propofol. After intubation, patients were maintained on an isoflurane and oxygen admixture. Patients were positioned so that their tumour was as isolated as possible for treatment for manual calculations. For IMRT, lateral recumbency was utilised in a mouldable bag (Vac‐Lock Cushions; CIVCO Medical Solutions, Coralville, IA). The mouldable bag was indexed to the CT and radiation therapy couches. Therapy was delivered using a Varian Trilogy linear accelerator.</p></sec><sec id="vco70110-sec-0005"><label>2.3</label><title>Gilvetmab</title><p>Patients were administered 10 mg/kg of gilvetmab IV as an infusion over 30 min every 2 weeks beginning on the day of the second fraction of RT (Day 7) for up to 10 doses, as long as their disease was assessed as stable or better.</p></sec><sec id="vco70110-sec-0006"><label>2.4</label><title>Follow up</title><p>The longest tumour diameter was recorded at initial presentation (Day 0), prior to RT. At each subsequent recheck timepoint and administration of gilvetmab, tumour measurements were performed to assess for response consistent with veterinary response evaluation criteria for solid tumours (RECIST) criteria [<xref rid="vco70110-bib-0011" ref-type="bibr">11</xref>]. The best RECIST response and duration of response were recorded. Dogs were required to maintain stable disease (SD) for at least 3 weeks for this designation. After completion of the 10 doses of gilvetmab, follow‐up visits occurred every 2 months for tumour measurement until the patient was a year out from RT or until disease progression. At that point, visits were scheduled every 4 months.</p><p>Dogs were withdrawn from the trial if there was progression of disease, if there were medically significant Grade 3–5 adverse effects or any condition where immediate treatment was required outside of the trial, or if hospitalisation was required due to anaesthetic or drug complications.</p></sec><sec id="vco70110-sec-0007"><label>2.5</label><title>Statistical Analysis</title><p>A Simon's two‐stage design was used for power calculation [<xref rid="vco70110-bib-0012" ref-type="bibr">12</xref>]. The null hypothesis, that the true response rate is 40% was tested against a one‐sided alternative. A total of 18 patients were recruited and it was determined that the null hypothesis would be rejected if 11 or more responses were observed in 18 patients. This design yielded a Type I error rate of 0.0495 and power of 0.8226 when the true response rate was 70%.</p><p>Patients were included on an intent to treat basis. Progression free survival (PFS) was calculated as the time between the first day of treatment and progressive disease (PD) or death. Progression free interval (PFI) was calculated as the time between the first day of treatment and PD. Dogs were censored from progression at the date of analysis if they maintained a response to treatment. Survival time was calculated as the time between the first day of treatment and death. Dogs were censored from survival at the date of analysis if they were still alive or at the date when they were lost to follow up. Kaplan–Meier survival curves were created and overall median survival time (MST), PFI and PFS determined. Log‐rank testing was used to compare survival curves from different variables. Fisher's exact test was used to compare categorical groups, and a Cox regression analysis was used to compare continuous variables and PFI or survival time. A <italic toggle="yes">p</italic> value of &lt; 0.05 was considered statistically significant. All statistical tests were performed with Prism v10.4.1 (Graphpad, San Diego, CA).</p></sec></sec><sec sec-type="results" id="vco70110-sec-0008"><label>3</label><title>Results</title><p>A total of 18 patients were enrolled in the study. Patient characteristics can be found in Table <xref rid="vco70110-tbl-0001" ref-type="table">1</xref>. Breeds included five American Pitbull Terriers or Pitbull mixes, two Labrador Retriever or Labrador mixes, two Cattle Dog mixes and one each of the following: Japanese Chin, Bull Mastiff, Shih Tsu mix, German Shepherd mix, Bernese Mountain Dog, Swiss Mountain Dog, Border Collie mix, French Bulldog and Dachshund. The diagnosis of MCT was based on cytology in all cases. Clinical signs related to the MCT included lameness in three, scooting the hind end in one, pawing at the face in one and a suspected degranulation event in one. The remaining 12 dogs had evidence of a mass with no other clinical signs. The MCT was located on a hindlimb in six, the head in two, forelimb in two, tail base in two, thorax in two, perianal in one, cervical region in one, medial retropharyngeal lymph node in one and at the level of a hindlimb amputation site in one.</p><table-wrap position="float" id="vco70110-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Patient demographics.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Characteristics</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">%</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Median age, years (range)</td><td align="center" valign="top" rowspan="1" colspan="1">9 (2–13)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Median weight, kg (range)</td><td align="center" valign="top" rowspan="1" colspan="1">28.5 (2–59.8)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" colspan="3" valign="top" rowspan="1">Sex</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Castrated males</td><td align="center" valign="top" rowspan="1" colspan="1">11</td><td align="center" valign="top" rowspan="1" colspan="1">61%</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Intact males</td><td align="center" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">11%</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Spayed females</td><td align="center" valign="top" rowspan="1" colspan="1">4</td><td align="center" valign="top" rowspan="1" colspan="1">22%</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Intact females</td><td align="center" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">6%</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Time between diagnosis and enrolment, months (range)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (0–6.2)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Prior surgery</td><td align="center" valign="top" rowspan="1" colspan="1">7</td><td align="center" valign="top" rowspan="1" colspan="1">39%</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Prior chemotherapy*</td><td align="center" valign="top" rowspan="1" colspan="1">5</td><td align="center" valign="top" rowspan="1" colspan="1">28%</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Lymph node metastasis</td><td align="center" valign="top" rowspan="1" colspan="1">8</td><td align="center" valign="top" rowspan="1" colspan="1">53%</td></tr></tbody></table><table-wrap-foot id="vco70110-ntgp-0001"><fn id="vco70110-note-0001"><p>
+<italic toggle="yes">Note:</italic> Characteristics of dogs included in the study. *One dog received two doses of vinblastine without previous surgery prior to developing progressive disease. At that time, was prescribed toceranib phosphate prior to presenting for enrolment in the clinical trial.</p></fn></table-wrap-foot></table-wrap><sec id="vco70110-sec-0009"><label>3.1</label><title>Staging</title><p>Fine needle aspirate and cytology were performed for locoregional lymph nodes in 15 dogs (83%). Of those 15, 8 (53%) were cytologically consistent with metastatic MCT, 4 (26%) were reactive or had no abnormalities, 2 (13%) were consistent with mastocytosis and in 1 (7%) the lymph node was the target lesion.</p><p>All patients had three‐view thoracic radiographs at enrolment. Fourteen (78%) had normal thoracic radiographs with no abnormalities. Two (11%) had evidence of mild left atrial enlargement and two (11%) had evidence of intervertebral disc disease and disc space narrowing. Seventeen (94%) had an abdominal ultrasound and one (6%) had an abdominal CT for staging for enrolment. Four dogs (22%) had evidence of lymphadenopathy, three dogs (17%) each had evidence of splenic or liver changes, two dogs (11%) had both splenic and liver changes, two (11%) had lymphadenopathy and splenic changes and two (11%) had hepatosplenic changes and lymphadenopathy. One dog (6%) had an adrenal mass with caudal vena cava invasion with lymphadenopathy and one dog (6%) had no abnormalities on abdominal ultrasound. Fine needle aspirate of the spleen was performed in 11 dogs (61%) and cytology was consistent with extramedullary haematopoiesis in five (50%) and normal in five (50%). One dog had cytology consistent with low numbers of mast cells with increased atypia and aggregation most compatible with metastatic neoplasia. The liver was sampled via fine needle aspirate in four dogs (22%) and was normal in two (50%), inconclusive due to low cellularity in one (25%) and mild vacuolar hepatopathy in one (25%). No dogs had evidence of hepatic metastasis at the time of enrolment.</p><p>All dogs had a CBC and chemistry profile performed for enrolment. The most common relevant abnormality on the CBC was lymphopenia in five dogs (28%) and monocytosis and eosinophilia in four dogs each (22%). The most common abnormality on the chemistry profile was elevated alkaline phosphatase (ALP) in seven dogs (39%) and elevated globulin in four dogs (22%). The median neutrophil‐to‐lymphocyte ratio (NLR) was 5.75 (2.24–49.8). Four dogs (22%) had a urinalysis (UA) at enrolment with hyposthenuria noted in two (50%), a subclinical urinary tract infection in one (25%) and a normal UA in one (25%). Prior to enrolment in the clinical trial, five dogs (28%) had histopathology performed on the MCT that was treated. Three were cutaneous and one was a High‐Grade 3 and two were Low‐Grade 2. Two were subcutaneous and one each was described as low and high grade. At the time of enrolment, the largest median diameter of the target lesion was 4.9 cm (range 1.4–14 cm). Three dogs (17%) had multiple cutaneous MCTs and all MCTs were treated with RT in two of those dogs.</p></sec><sec id="vco70110-sec-0010"><label>3.2</label><title>Radiation Therapy</title><p>Dogs were scheduled to receive 24 Gy in three fractions on Days 0, 7 and 21. Sixteen dogs (89%) completed the protocol and two dogs (11%) received two fractions prior to PD and withdrawal from the trial. One dog was treated on Days 0, 7 and 28 due to a linear accelerator malfunction and two dogs were treated on Days 0, 8 and 22 due to owner constraints. Five dogs (28%) were treated using electrons and 13 (72%) were treated with photons. The metastatic lymph node was included in the RT plan for all nine dogs with cytologically confirmed metastatic disease. All dogs, except for one, were treated using a manual plan and one was treated with an IMRT plan. The median anaesthesia time for the first, second and third fractions was 30, 15 and 10 min, respectively (range 10–75 min). One dog experienced mild hypotension during the third fraction and one dog experienced a delayed anaesthetic recovery during the first fraction; otherwise, no anaesthetic complications were noted.</p></sec><sec id="vco70110-sec-0011"><label>3.3</label><title>Gilvetmab Administration</title><p>Five dogs (28%) completed 10 doses of gilvetmab. Ten dogs (56%) were withdrawn from the study due to PD with three dogs prior to Dose 2, two dogs prior to Dose 3, two dogs prior to Dose 4, two dogs prior to dose 10 and one dog prior to Dose 5. One additional dog was withdrawn prior to Dose 7 due to PD and a delay in administration of Dose 7 due to adverse events. One dog was withdrawn from the study after the mass ruptured and was subsequently removed by the primary care veterinarian prior to administration of Dose 3. One owner elected to remove a dog from the trial prior to Dose 6 for non‐medical reasons.</p></sec><sec id="vco70110-sec-0012"><label>3.4</label><title>Adverse Events</title><p>Throughout the trial period, 16 adverse events (AEs) were recorded in 12 dogs (67%). Adverse events were categorised as infusion reaction in four, metabolic in three and gastrointestinal signs and pancreatitis in one each. RT AEs occurred in seven dogs (39%). Overall, five dogs (28%) experienced Grade 3 AEs. Dogs with a high NLR (greater than the median of 5.75) were not at a higher risk of developing AEs (<italic toggle="yes">p</italic> &gt; 0.99).</p><p>All dogs with infusion reactions were attributed as likely due to gilvetmab. One dog had two separate Grade 2 infusion reaction events at Doses 2 and 3 which included vocalising, thrashing and body rigidity prior to becoming lax and cyanotic during the infusion. The event lasted for 5–10 s and resolved without medical intervention. The second episode included dry heaving and vomiting five times with diarrhoea and tenesmus during the final minutes of the infusion. This also resolved within 15–30 min. This patient was pre‐treated with maropitant for all subsequent gilvetmab infusions. Another dog had a Grade 1 infusion reaction during the infusion including lip smacking and panting during Dose 3. The rate of infusion was reduced and the signs resolved without incident. One additional dog had a Grade 3 infusion reaction during the 3rd infusion which included becoming laterally recumbent and seemingly unresponsive. Diphenhydramine was administered and the patient became more alert and stable; however, the remainder of the 3rd dose was not completed resulting in the patient receiving 71% of the intended prescribed dose. Diphenhydramine was administered prior to all subsequent gilvetmab infusions.</p><p>Dogs with metabolic AEs were all attributed as possibly due to gilvetmab. These included a Grade 3 elevation in ALP in all three. One of these dogs also had a Grade 3 elevation in alanine aminotransferase (ALT) and gamma‐glutamyl transferase (GGT) with concern for diffuse metastatic disease to the spleen, liver, lymph nodes, peritoneum and body wall on ultrasound. This patient was withdrawn from the trial for PD prior to Dose 2. Another of the dogs with Grade 3 ALP elevation also had a Grade 2 ALT elevation (previously Grade 1 at enrolment), unchanged Grade 1 aspartate aminotransferase (AST) elevation and mild GGT elevation (previously normal) at Dose 4. The final dog with a Grade 3 ALP elevation also had a Grade 2 ALT elevation and mild GGT elevation, which were both previously normal at Dose 3. This patient was clinically asymptomatic.</p><p>One dog developed Grade 2 gastrointestinal signs which included 2–3 days of hyporexia, along with lethargy and an increased respiratory rate and effort after Dose 1. The final dog developed Grade 3 pancreatitis 8 days after Dose 6 with vomiting and regurgitation, progressively worsening appetite to complete anorexia, hyperthermia and ultimately required hospitalisation with supportive care for 4 days. Both of these events were considered possibly attributable to gilvetmab.</p><p>Radiation AEs were limited to Grade 1 for both acute and late effects. One dog (6%) developed a possible acute Grade 1 skin effect consisting of mild erythema. Six dogs (33%) developed definite Grade 1 late skin effects consisting of hypotrichia or leukotrichia in the RT field.</p></sec><sec id="vco70110-sec-0013"><label>3.5</label><title>Follow up and Survival</title><p>The best tumour response was complete response (CR) in one (6%), partial response (PR) in eight (44%) and SD in nine (50%). The ORR was 50%. The median time to best response was 7 days (7–36 days) after the first fraction of RT. Figure <xref rid="vco70110-fig-0001" ref-type="fig">1</xref> shows a representative patient with a PR and the progression of response over time. Thirteen dogs (72%) had PD with eight (62%) experiencing local progression of the target lesion and five (38%) experiencing systemic progression outside of the target lesion. The median PFS was 97 days (21–580 days) and the median PFI was 116 days (21–292 days; Figure <xref rid="vco70110-fig-0002" ref-type="fig">2</xref>) after the first fraction of RT. There was no significant difference between RECIST groups and development of PD with the one dog with a CR developing progression at 140 days and median PFS of 196 (range 35–580 days) and 49 (21–257 days) days for PR and SD, respectively (<italic toggle="yes">p</italic> = 0.2). There was a significant difference in PFI for dogs with and without lymph node metastasis with a median PFI of 64 days versus 292 days, respectively (<italic toggle="yes">p</italic> = 0.02; Figure <xref rid="vco70110-fig-0003" ref-type="fig">3</xref>). The overall MST was 238 days (21–600 days; Figure <xref rid="vco70110-fig-0004" ref-type="fig">4</xref>). Dogs diagnosed with lymph node metastasis prior to treatment had a MST of 103 days (range 21–279 days) compared to 587 days (51–600 days) for those without lymph node metastasis (<italic toggle="yes">p</italic> = 0.005).</p><fig position="float" fig-type="FIGURE" id="vco70110-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Representative patient with a partial response of a MCT in the perianal region. Partial response was recorded at Day 35 and maintained until 196 days after the start of RT when a new ulcerated MCT appeared ventral to the original target lesion.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VCO-24-851-g005.webp"/></fig><fig position="float" fig-type="FIGURE" id="vco70110-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>(a) Progression free survival curve depicting a median PFS of 97 days after the first fraction of RT. (b) Median progression free interval was 116 days. Tick marks represent censored patients.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VCO-24-851-g004.webp"/></fig><fig position="float" fig-type="FIGURE" id="vco70110-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Kaplan–Meier survival curves comparing dogs with and without lymph node metastasis at the time of treatment to PFI. Dogs without lymph node metastasis had a median PFI of 292 days compared to 64 days for dogs with lymph node metastasis (<italic toggle="yes">p</italic> = 0.02). Tick marks represent censored patients.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VCO-24-851-g002.webp"/></fig><fig position="float" fig-type="FIGURE" id="vco70110-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Kaplan–Meier survival curve representing overall survival for all patients. Median survival time was 238 days. Tick marks represent censored patients.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="VCO-24-851-g001.webp"/></fig><p>There was a trend toward significance with RECIST groups and dogs in high versus low NLR groups (<italic toggle="yes">p</italic> = 0.057; Figure <xref rid="vco70110-fig-0005" ref-type="fig">5</xref>) with dogs in the high NLR group more likely to develop SD. The NLR was not significantly associated with PFI or OST on Cox regression analysis (<italic toggle="yes">p</italic> = 0.64 and 0.12, respectively).</p><fig position="float" fig-type="FIGURE" id="vco70110-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>Bar graph depicting patients in either high (&gt; 5.75) versus low (&lt; 5.74) neutrophil to lymphocyte ratio groups and their response with respect to RECIST categorisation (<italic toggle="yes">p</italic> = 0.057).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="VCO-24-851-g003.webp"/></fig><p>At the time of analysis, three dogs were still alive, three were lost to follow up after study withdrawal and 12 dogs were euthanised. Cause of death was related to mast cell disease in nine dogs (75%) and unrelated in three dogs (27%).</p></sec></sec><sec sec-type="discussion" id="vco70110-sec-0014"><label>4</label><title>Discussion</title><p>This study is the first to look at a combination of hypofractionated RT and concurrent gilvetmab for the treatment of MCT in dogs. Our hypothesis was that the ORR would be 70% and the Grade 3–5 AEs would be less than 15%. The data from this study indicate a 50% ORR and Grade 3 AEs in 28% of patients, resulting in a rejection of the hypothesis.</p><p>The ORR was lower than hypothesised with a median time to best response of 7 days after the first fraction of RT. This is prior to the first dose of gilvetmab and can only be reflective of the tumour's response to RT. Unfortunately, there are limited studies that evaluate response to hypofractionated RT alone without combination of medical therapy for MCT in dogs [<xref rid="vco70110-bib-0013" ref-type="bibr">13</xref>]. Because of this, it is challenging to determine if the response seen in this cohort of dogs is comparable, better or worse than performing RT alone. Further investigation into response rate, time to best response and duration of response with hypofractionated RT alone is warranted to be used as a monotherapy baseline to compare future combination protocols.</p><p>Grade 3–5 AEs with gilvetmab alone are reportedly rare with the most common AE being Grade 1–2 lethargy and fatigue [<xref rid="vco70110-bib-0008" ref-type="bibr">8</xref>]. Here, the most common AE was an allergic reaction or infusion reaction which is not reported by the manufacturer for dogs with MCT; however, it was noted in 6% of normal beagles receiving the infusion [<xref rid="vco70110-bib-0008" ref-type="bibr">8</xref>]. The manufacturer does recommend pre‐medicating with diphenhydramine either orally or intramuscularly 15–30 min prior to each treatment which was not done in this study. Diphenhydramine has poor bioavailability in dogs when administered orally with less than 10% of the administered dose detected systemically [<xref rid="vco70110-bib-0014" ref-type="bibr">14</xref>]. Alternatively, cetirizine has good bioavailability with a plasma terminal half‐life of 10 h [<xref rid="vco70110-bib-0015" ref-type="bibr">15</xref>]. Additionally, when the two drugs were compared, cetirizine outperformed diphenhydramine in preventing cutaneous allergic reactions in dogs [<xref rid="vco70110-bib-0016" ref-type="bibr">16</xref>]. Because of this, it was elected to start and keep dogs on cetirizine throughout the study period; however, this change in antihistamine administration could be the cause of the increase in allergic reactions that were noted here.</p><p>Infusion reactions to ICIs occur in 3%–17% of people receiving therapy [<xref rid="vco70110-bib-0017" ref-type="bibr">17</xref>, <xref rid="vco70110-bib-0018" ref-type="bibr">18</xref>]. Immune‐related adverse events (irAEs) due to ICIs are likely due to activation of the immune response from the very function that improves survival and the antitumour response [<xref rid="vco70110-bib-0018" ref-type="bibr">18</xref>]. The effect is enhanced by nonspecific T cell activation resulting in systemic inflammatory responses [<xref rid="vco70110-bib-0019" ref-type="bibr">19</xref>]. Allergic or infusion reactions in 16.6% of patients in the current study can likely be attributed to the drug itself and its mechanism of action.</p><p>Three dogs (17%) in this study had a Grade 3 elevation in ALP which was seen in 3.8% of patients from the manufacturer with 11.6% having a lower grade ALP elevation [<xref rid="vco70110-bib-0008" ref-type="bibr">8</xref>]. One theory for the increase in ALP elevations is the use of prednisone in all patients in this study, while the manufacturer safety and efficacy study did not include this. The use of prednisone caused an increase in ALP of 130% of baseline values in a study with normal beagles [<xref rid="vco70110-bib-0020" ref-type="bibr">20</xref>]. The incidence of liver toxicity in people receiving immune checkpoint inhibitors (ICI) is higher with combination therapy compared to monotherapy; however, this combination therapy typically refers to other ICI or tyrosine kinase inhibitors (TKI) [<xref rid="vco70110-bib-0021" ref-type="bibr">21</xref>]. It is possible that the combination of the therapies used in this study are a direct cause of the increase in Grade 3 metabolic changes rather than one of the therapies alone.</p><p>The NLR is a potentially valuable prognostic that is obtained with routine blood work prior to initiation of therapy. In particular, several studies have shown that an elevated NLR is reflective of an immunosuppressive phenotype and supports a negative prognosis for patients treated with immunotherapy [<xref rid="vco70110-bib-0021" ref-type="bibr">21</xref>, <xref rid="vco70110-bib-0022" ref-type="bibr">22</xref>]. When we categorised patients into high and low NLR using the median NLR of 5.75, we noted a trend toward significance with RECIST response. With more patients, this may have ultimately resulted in significance and should be reported in future work with ICI in veterinary medicine to determine if there is an inexpensive biomarker that can predict outcomes prior to initiation of therapy that may ultimately be ineffective for a specific cohort and require substantial financial investment.</p><p>Lymph node metastasis significantly impacted both survival time and PFI. Regional lymph node involvement categorises patients into a higher stage of disease [<xref rid="vco70110-bib-0023" ref-type="bibr">23</xref>]. Stage has previously shown to impact outcome and, thus, should not be surprising for this cohort of patients [<xref rid="vco70110-bib-0024" ref-type="bibr">24</xref>]. This does raise the question of whether dogs with Stage I disease would typically be treated with systemic therapy in addition to local therapy or if the Stage I dogs were potentially overtreated in this study. Comparing this cohort to the historical data using RT and toceranib, a similar number of dogs in that study also had lymph node metastasis and appeared to outperform the dogs reported here [<xref rid="vco70110-bib-0025" ref-type="bibr">25</xref>]. Future studies could consider sentinel lymph node mapping and lymph node extirpation for metastatic lymph nodes to determine lymph node staging and the potential impact on tumour control and outcome with treatment with gilvetmab [<xref rid="vco70110-bib-0026" ref-type="bibr">26</xref>].</p><p>Immunotherapies are becoming increasingly available within veterinary oncology; however, no widely accepted, validated veterinary equivalent to immunotherapy Response Evaluation Criteria in Solid Tumours (iRECIST) exists to help recognise and identify pseudoprogression after immunotherapy [<xref rid="vco70110-bib-0027" ref-type="bibr">27</xref>, <xref rid="vco70110-bib-0028" ref-type="bibr">28</xref>, <xref rid="vco70110-bib-0029" ref-type="bibr">29</xref>]. Pseudoprogression is an increase in the size or number of lesions prior to a possibly durable response to treatment [<xref rid="vco70110-bib-0029" ref-type="bibr">29</xref>]. Possible pseudoprogression was reported for two dogs with melanoma treated with gilvetmab and in one dog with a glioma treated with radiation therapy in recent studies [<xref rid="vco70110-bib-0028" ref-type="bibr">28</xref>, <xref rid="vco70110-bib-0030" ref-type="bibr">30</xref>]. Because of the limited data and reports in the literature in veterinary medicine, pseudoprogression was not considered for the eight patients who had local progression here. Validation of a veterinary‐specific iRECIST should be created to help guide veterinary oncologists on how to manage possible pseudoprogression for future patients and studies.</p><p>Limitations to this study include the small sample size, lack of histologic grading of the primary MCT and lymph nodes, possible under recognition of pseudoprogression and the lack of a control arm. Lymph node metastasis appeared to play a significant factor in outcome for both disease control and survival. The NLR might represent a biomarker for response and outcome and should be reported in future ICI work. Additionally, future studies defining the effect of RT on PD‐L1 expression in canine MCT cells may be an informative approach to help guide additional studies regarding radiation dose and timing of this combination of therapies. From the results gathered here, this sequence or combination, of therapies did not provide durable tumour control for canine MCT and the AE profile warrants further evaluation.</p></sec><sec id="vco70110-sec-0015"><title>Author Contributions</title><p>Conception and design: Tiffany W. Martin, Douglas H. Thamm and Kristen M. Weishaar. Acquisition of data: Tiffany W. Martin and Kristen M. Weishaar. Analysis and interpretation of data: Tiffany W. Martin, Douglas H. Thamm and Kristen M. Weishaar. Drafting the article: Tiffany W. Martin. Reviewing article for intellectual content: Tiffany W. Martin, Douglas H. Thamm and Kristen M. Weishaar. Final approval of the completed article: Tiffany W. Martin, Douglas H. Thamm and Kristen M. Weishaar. Agreement to be accountable for all aspects of the work in ensuring that questions related to the accuracy or integrity of any part of the work are appropriately investigated and resolved: Tiffany W. Martin, Douglas H. Thamm and Kristen M. Weishaar.</p></sec><sec id="vco70110-sec-0016"><title>Funding</title><p>This study was funded by the Dr. Larry and Ann Laiks Charitable Trust. Gilvetmab was provided by the Merck Animal Health Gilvetmab Grant Programme.</p></sec><sec id="vco70110-sec-0017"><title>Ethics Statement</title><p>The dogs reported in this study were client‐owned pets with naturally occurring cancer. In all cases, informed consent was obtained from the clients to treat their dogs with the reported protocol. All dogs were treated according to the principles and practises of specialty medicine prevailing at the time of their treatment.</p></sec><sec sec-type="COI-statement" id="vco70110-sec-0018"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><sec sec-type="data-availability" id="vco70110-sec-0020"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list content-type="cited-references" id="vco70110-bibl-0001"><title>References</title><ref id="vco70110-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vco70110-cit-0001">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Deng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Liang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Burnette</surname>
+</string-name>, et al., “<article-title>Irradiation and Anti‐PD‐L1 Treatment Synergistically Promote Antitumor Immunity in Mice</article-title>,” <source>Journal of Clinical Investigation</source>
+<volume>124</volume>, no. <issue>2</issue> (<year>2014</year>): <fpage>687</fpage>–<lpage>695</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1172/JCI67313</pub-id><pub-id pub-id-type="pmcid">PMC3904601</pub-id><pub-id pub-id-type="pmid">24382348</pub-id></mixed-citation></ref><ref id="vco70110-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vco70110-cit-0002">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Sato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Okonogi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Nakano</surname>
+</string-name>, “<article-title>Rationale of Combination of Anti‐PD‐1/PD‐L1 Antibody Therapy and Radiotherapy for Cancer Treatment</article-title>,” <source>International Journal of Clinical Oncology</source>
+<volume>25</volume>, no. <issue>5</issue> (<year>2020</year>): <fpage>801</fpage>–<lpage>809</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10147-020-01666-1</pub-id><pub-id pub-id-type="pmcid">PMC7192886</pub-id><pub-id pub-id-type="pmid">32246277</pub-id></mixed-citation></ref><ref id="vco70110-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vco70110-cit-0003">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Deguchi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Maekawa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Konnai</surname>
+</string-name>, et al., “<article-title>Enhanced Systemic Antitumour Immunity by Hypofractionated Radiotherapy and Anti‐PD‐L1 Therapy in Dogs With Pulmonary Metastatic Oral Malignant Melanoma</article-title>,” <source>Cancers (Basel)</source>
+<volume>15</volume>, no. <issue>11</issue> (<year>2023</year>): <elocation-id>3013</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/cancers15113013</pub-id><pub-id pub-id-type="pmcid">PMC10252299</pub-id><pub-id pub-id-type="pmid">37296981</pub-id></mixed-citation></ref><ref id="vco70110-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vco70110-cit-0004">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zeng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. P.</given-names>
+<surname>See</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Phallen</surname>
+</string-name>, et al., “<article-title>Anti‐PD‐1 Blockade and Stereotactic Radiation Produce Long‐Term Survival in Mice With Intracranial Gliomas</article-title>,” <source>International Journal of Radiation Oncology, Biology, Physics</source>
+<volume>86</volume>, no. <issue>2</issue> (<year>2013</year>): <fpage>343</fpage>–<lpage>349</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ijrobp.2012.12.025</pub-id><pub-id pub-id-type="pmcid">PMC3963403</pub-id><pub-id pub-id-type="pmid">23462419</pub-id></mixed-citation></ref><ref id="vco70110-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vco70110-cit-0005">
+<string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Antonia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Villegas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Daniel</surname>
+</string-name>, et al., “<article-title>Durvalumab After Chemoradiotherapy in Stage III Non‐Small‐Cell Lung Cancer</article-title>,” <source>New England Journal of Medicine</source>
+<volume>377</volume>, no. <issue>20</issue> (<year>2017</year>): <fpage>1919</fpage>–<lpage>1929</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1056/NEJMoa1709937</pub-id><pub-id pub-id-type="pmid">28885881</pub-id></mixed-citation></ref><ref id="vco70110-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vco70110-cit-0006">
+<string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Dovedi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Adlard</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Lipowska‐Bhalla</surname>
+</string-name>, et al., “<article-title>Acquired Resistance to Fractionated Radiotherapy Can Be Overcome by Concurrent PD‐L1 Blockade</article-title>,” <source>Cancer Research</source>
+<volume>74</volume>, no. <issue>19</issue> (<year>2014</year>): <fpage>5458</fpage>–<lpage>5468</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1158/0008-5472.CAN-14-1258</pub-id><pub-id pub-id-type="pmid">25274032</pub-id></mixed-citation></ref><ref id="vco70110-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vco70110-cit-0007">
+<string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Turrel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. E.</given-names>
+<surname>Kitchell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. M.</given-names>
+<surname>Miller</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Théon</surname>
+</string-name>, “<article-title>Prognostic Factors for Radiation Treatment of Mast Cell Tumor in 85 Dogs</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>193</volume>, no. <issue>8</issue> (<year>1988</year>): <fpage>936</fpage>–<lpage>940</lpage>.<pub-id pub-id-type="pmid">3142828</pub-id></mixed-citation></ref><ref id="vco70110-bib-0008"><label>8</label><mixed-citation publication-type="miscellaneous" id="vco70110-cit-0008">
+<article-title>“Compendium of Veterinary Products—Gilvetmab (MERCK ANIMAL HEALTH), 2013,”</article-title>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://merckusa.cvpservice.com/product/basic/view/1047586" ext-link-type="uri">https://merckusa.cvpservice.com/product/basic/view/1047586</ext-link>.</mixed-citation></ref><ref id="vco70110-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vco70110-cit-0009">
+<string-name name-style="western">
+<given-names>V. J.</given-names>
+<surname>Poirier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Keyerleber</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. K.</given-names>
+<surname>Gordon</surname>
+</string-name>, et al., “<article-title>ACVR and ECVDI Consensus Statement: Reporting Elements for Toxicity Criteria of the Veterinary Radiation Therapy Oncology Group v2.0</article-title>,” <source>Veterinary Radiology and Ultrasound</source>
+<volume>64</volume>, no. <issue>5</issue> (<year>2023</year>): <fpage>789</fpage>–<lpage>797</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vru.13291</pub-id><pub-id pub-id-type="pmid">37582508</pub-id></mixed-citation></ref><ref id="vco70110-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vco70110-cit-0010">
+<string-name name-style="western">
+<given-names>A. K.</given-names>
+<surname>LeBlanc</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Atherton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. T.</given-names>
+<surname>Bentley</surname>
+</string-name>, et al., “<article-title>Veterinary Cooperative Oncology Group‐Common Terminology Criteria for Adverse Events (VCOG‐CTCAE v2) Following Investigational Therapy in Dogs and Cats</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>19</volume>, no. <issue>2</issue> (<year>2021</year>): <fpage>311</fpage>–<lpage>352</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vco.12677</pub-id><pub-id pub-id-type="pmcid">PMC8248125</pub-id><pub-id pub-id-type="pmid">33427378</pub-id></mixed-citation></ref><ref id="vco70110-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vco70110-cit-0011">
+<string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Nguyen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>Thamm</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. M.</given-names>
+<surname>Vail</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>London</surname>
+</string-name>, “<article-title>Response Evaluation Criteria for Solid Tumours in Dogs (v1.0): A Veterinary Cooperative Oncology Group (VCOG) Consensus Document</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>13</volume>, no. <issue>3</issue> (<year>2015</year>): <fpage>176</fpage>–<lpage>183</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vco.12032</pub-id><pub-id pub-id-type="pmid">23534501</pub-id></mixed-citation></ref><ref id="vco70110-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vco70110-cit-0012">
+<string-name name-style="western">
+<given-names>P. F.</given-names>
+<surname>Thall</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Simon</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. S.</given-names>
+<surname>Ellenberg</surname>
+</string-name>, “<article-title>A Two‐Stage Design for Choosing Among Several Experimental Treatments and a Control in Clinical Trials</article-title>,” <source>Biometrics</source>
+<volume>45</volume>, no. <issue>2</issue> (<year>1989</year>): <fpage>537</fpage>–<lpage>547</lpage>.<pub-id pub-id-type="pmid">2765637</pub-id></mixed-citation></ref><ref id="vco70110-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vco70110-cit-0013">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Dobson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Cohen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Gould</surname>
+</string-name>, “<article-title>Treatment of Canine Mast Cell Tumours With Prednisolone and Radiotherapy</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>2</volume>, no. <issue>3</issue> (<year>2004</year>): <fpage>132</fpage>–<lpage>141</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1476-5810.2004.00048.x</pub-id><pub-id pub-id-type="pmid">19379301</pub-id></mixed-citation></ref><ref id="vco70110-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vco70110-cit-0014">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ehling</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Bäumer</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Papich</surname>
+</string-name>, “<article-title>Diphenhydramine Pharmacokinetics After Oral and Intravenous Administration of Diphenhydramine and Oral Administration of Dimenhydrinate to Healthy Dogs, and Pharmacodynamic Effect on Histamine‐Induced Wheal Formation: A Pilot Study</article-title>,” <source>Veterinary Dermatology</source>
+<volume>30</volume>, no. <issue>2</issue> (<year>2019</year>): <fpage>91</fpage>–<lpage>e24</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.12727</pub-id><pub-id pub-id-type="pmid">30779257</pub-id></mixed-citation></ref><ref id="vco70110-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vco70110-cit-0015">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Ekstrand</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Ingvast‐Larsson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Bondesson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hedeland</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Olsén</surname>
+</string-name>, “<article-title>Cetirizine Per Os: Exposure and Antihistamine Effect in the Dog</article-title>,” <source>Acta Veterinaria Scandinavica</source>
+<volume>60</volume>, no. <issue>1</issue> (<year>2018</year>): <fpage>77</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13028-018-0431-3</pub-id><pub-id pub-id-type="pmcid">PMC6258303</pub-id><pub-id pub-id-type="pmid">30477556</pub-id></mixed-citation></ref><ref id="vco70110-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vco70110-cit-0016">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Banovic</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Denley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Blubaugh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Scheibe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Lemo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Papich</surname>
+</string-name>, “<article-title>Effect of Diphenhydramine and Cetirizine on Immediate and Late‐Phase Cutaneous Allergic Reactions in Healthy Dogs: A Randomized, Double‐Blinded Crossover Study</article-title>,” <source>Veterinary Dermatology</source>
+<volume>31</volume>, no. <issue>4</issue> (<year>2020</year>): <fpage>256</fpage>–<lpage>e258</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.12840</pub-id><pub-id pub-id-type="pmid">31899570</pub-id></mixed-citation></ref><ref id="vco70110-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vco70110-cit-0017">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Noori</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Azizi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Mahjoubfar</surname>
+</string-name>, et al., “<article-title>Efficacy and Safety of Immune Checkpoint Inhibitors for Patients With Prostate Cancer: A Systematic Review and Meta‐Analysis</article-title>,” <source>Frontiers in Immunology</source>
+<volume>14</volume> (<year>2023</year>): <fpage>1181051</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fimmu.2023.1181051</pub-id><pub-id pub-id-type="pmcid">PMC10644317</pub-id><pub-id pub-id-type="pmid">38022569</pub-id></mixed-citation></ref><ref id="vco70110-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="vco70110-cit-0018">
+<string-name name-style="western">
+<given-names>S. Q.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. L.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. P.</given-names>
+<surname>Mao</surname>
+</string-name>, et al., “<article-title>The Pattern of Time to Onset and Resolution of Immune‐Related Adverse Events Caused by Immune Checkpoint Inhibitors in Cancer: A Pooled Analysis of 23 Clinical Trials and 8,436 Patients</article-title>,” <source>Cancer Research and Treatment</source>
+<volume>53</volume>, no. <issue>2</issue> (<year>2021</year>): <fpage>339</fpage>–<lpage>354</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.4143/crt.2020.790</pub-id><pub-id pub-id-type="pmcid">PMC8053869</pub-id><pub-id pub-id-type="pmid">33171025</pub-id></mixed-citation></ref><ref id="vco70110-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vco70110-cit-0019">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Yan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Wang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Yang</surname>
+</string-name>, “<article-title>Safety and Efficacy of Immune Checkpoint Inhibitors in Patients With Triple‐Negative Breast Cancer: A Systematic Review and Meta‐Analysis</article-title>,” <source>BMC Cancer</source>
+<volume>25</volume>, no. <issue>1</issue> (<year>2025</year>): <fpage>1804</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12885-025-15127-3</pub-id><pub-id pub-id-type="pmcid">PMC12639917</pub-id><pub-id pub-id-type="pmid">41272529</pub-id></mixed-citation></ref><ref id="vco70110-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vco70110-cit-0020">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Pettersson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Ekstrand</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Hillström</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Lilliehöök</surname>
+</string-name>, “<article-title>Effect of 1 mg/kg Oral Prednisolone on Biochemical Analytes in Ten Dogs: A Cross‐Over Study</article-title>,” <source>Comparative Clinical Pathology</source>
+<volume>30</volume>, no. <issue>3</issue> (<year>2021</year>): <fpage>519</fpage>–<lpage>528</lpage>.</mixed-citation></ref><ref id="vco70110-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vco70110-cit-0021">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>De Martin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Michot</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Rosmorduc</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Guettier</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Samuel</surname>
+</string-name>, “<article-title>Liver Toxicity as a Limiting Factor to the Increasing Use of Immune Checkpoint Inhibitors</article-title>,” <source>JHEP Reports</source>
+<volume>2</volume>, no. <issue>6</issue> (<year>2020</year>): <elocation-id>100170</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jhepr.2020.100170</pub-id><pub-id pub-id-type="pmcid">PMC7648167</pub-id><pub-id pub-id-type="pmid">33205034</pub-id></mixed-citation></ref><ref id="vco70110-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vco70110-cit-0022">
+<string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Park</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Mezquita</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Okabe</surname>
+</string-name>, et al., “<article-title>Association of the Prognostic Model iSEND With PD‐1/L1 Monotherapy Outcome in Non‐Small‐Cell Lung Cancer</article-title>,” <source>British Journal of Cancer</source>
+<volume>122</volume>, no. <issue>3</issue> (<year>2020</year>): <fpage>340</fpage>–<lpage>347</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41416-019-0643-y</pub-id><pub-id pub-id-type="pmcid">PMC7000664</pub-id><pub-id pub-id-type="pmid">31761899</pub-id></mixed-citation></ref><ref id="vco70110-bib-0023"><label>23</label><mixed-citation publication-type="book" id="vco70110-cit-0023">
+<string-name name-style="western">
+<given-names>L. N.</given-names>
+<surname>Owen</surname>
+</string-name>, World Health Organization. Veterinary Public Health Unit &amp; WHO Collaborating Center for Comparative Oncology (<year>1980</year>). <source>TNM Classification of Tumours in Domestic Animals/ edited by L.N. Owen. World Health Organization</source>.</mixed-citation></ref><ref id="vco70110-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vco70110-cit-0024">
+<string-name name-style="western">
+<given-names>S. E.</given-names>
+<surname>Mendez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. J.</given-names>
+<surname>Drobatz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. E.</given-names>
+<surname>Duda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>White</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Kubicek</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. U.</given-names>
+<surname>Sorenmo</surname>
+</string-name>, “<article-title>Treating the Locoregional Lymph Nodes With Radiation and/or Surgery Significantly Improves Outcome in Dogs With High‐Grade Mast Cell Tumours</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>18</volume>, no. <issue>2</issue> (<year>2020</year>): <fpage>239</fpage>–<lpage>246</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vco.12541</pub-id><pub-id pub-id-type="pmid">31509648</pub-id></mixed-citation></ref><ref id="vco70110-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="vco70110-cit-0025">
+<string-name name-style="western">
+<given-names>K. S.</given-names>
+<surname>Carlsten</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>London</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Haney</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Burnett</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Avery</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>Thamm</surname>
+</string-name>, “<article-title>Multicenter Prospective Trial of Hypofractionated Radiation Treatment, Toceranib, and Prednisone for Measurable Canine Mast Cell Tumors</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>26</volume>, no. <issue>1</issue> (<year>2012</year>): <fpage>135</fpage>–<lpage>141</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1939-1676.2011.00851.x</pub-id><pub-id pub-id-type="pmcid">PMC3837098</pub-id><pub-id pub-id-type="pmid">22176473</pub-id></mixed-citation></ref><ref id="vco70110-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="vco70110-cit-0026">
+<string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>Weishaar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>Thamm</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. R.</given-names>
+<surname>Worley</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. A.</given-names>
+<surname>Kamstock</surname>
+</string-name>, “<article-title>Correlation of Nodal Mast Cells With Clinical Outcome in Dogs With Mast Cell Tumour and a Proposed Classification System for the Evaluation of Node Metastasis</article-title>,” <source>Journal of Comparative Pathology</source>
+<volume>151</volume>, no. <issue>4</issue> (<year>2014</year>): <fpage>329</fpage>–<lpage>338</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcpa.2014.07.004</pub-id><pub-id pub-id-type="pmid">25172053</pub-id></mixed-citation></ref><ref id="vco70110-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="vco70110-cit-0027">
+<string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Pellin</surname>
+</string-name>, “<article-title>The Use of Oncept Melanoma Vaccine in Veterinary Patients: A Review of the Literature</article-title>,” <source>Veterinary Sciences</source>
+<volume>9</volume>, no. <issue>11</issue> (<year>2022</year>): <elocation-id>597</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/vetsci9110597</pub-id><pub-id pub-id-type="pmcid">PMC9693055</pub-id><pub-id pub-id-type="pmid">36356074</pub-id></mixed-citation></ref><ref id="vco70110-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="vco70110-cit-0028">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Chon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Morsey</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Katz</surname>
+</string-name>, et al., “<article-title>Efficacy and Safety Evaluation of Gilvetmab in Dogs With Melanoma and Mast Cell Tumor</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>40</volume>, no. <issue>3</issue> (<year>2026</year>): <elocation-id>aalag098</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/jvimsj/aalag098</pub-id><pub-id pub-id-type="pmcid">PMC13240851</pub-id><pub-id pub-id-type="pmid">42247661</pub-id></mixed-citation></ref><ref id="vco70110-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="vco70110-cit-0029">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Seymour</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Bogaerts</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Perrone</surname>
+</string-name>, et al., “<article-title>iRECIST: Guidelines for Response Criteria for Use in Trials Testing Immunotherapeutics</article-title>,” <source>Lancet Oncology</source>
+<volume>18</volume>, no. <issue>3</issue> (<year>2017</year>): <fpage>e143</fpage>–<lpage>e152</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S1470-2045(17)30074-8</pub-id><pub-id pub-id-type="pmcid">PMC5648544</pub-id><pub-id pub-id-type="pmid">28271869</pub-id></mixed-citation></ref><ref id="vco70110-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="vco70110-cit-0030">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Rancilio</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Drozd</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Donaldson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Harm</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Murakami</surname>
+</string-name>, “<article-title>Oligodendroglioma Pseudoprogression After Radiotherapy in a Dog: A Case Report</article-title>,” <source>Frontiers in Veterinary Science</source>
+<volume>12</volume> (<year>2025</year>): <elocation-id>1572808</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fvets.2025.1572808</pub-id><pub-id pub-id-type="pmcid">PMC12100751</pub-id><pub-id pub-id-type="pmid">40417366</pub-id></mixed-citation></ref></ref-list></back></article>

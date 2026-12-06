@@ -1,0 +1,1028 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vms371312" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Med Sci</journal-id><journal-id journal-id-type="iso-abbrev">Vet Med Sci</journal-id><journal-id journal-id-type="pmc-domain-id">3144</journal-id><journal-id journal-id-type="pmc-domain">vetmedsci</journal-id><journal-id journal-id-type="nlm-id">101678837</journal-id><journal-id journal-id-type="publisher-id">VMS3</journal-id><journal-title-group><journal-title>Veterinary Medicine and Science</journal-title></journal-title-group><issn pub-type="epub">2053-1095</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13731726</article-id><article-id pub-id-type="pmcid-ver">PMC13731726.1</article-id><article-id pub-id-type="pmcaid">13731726</article-id><article-id pub-id-type="pmcaiid">13731726</article-id><article-id pub-id-type="pmid">42977702</article-id><article-id pub-id-type="doi">10.1002/vms3.71312</article-id><article-id pub-id-type="publisher-id">VMS371312</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject><subj-group subj-group-type="heading"><subject>Ruminants</subject></subj-group></subj-group></article-categories><title-group><article-title>Growth Performance, Haematobiochemical Profile and Enteric Methane Emission of Goats Supplemented With <italic toggle="yes">Terminalia brownii</italic> Dried Leaves</article-title></title-group><contrib-group><contrib id="vms371312-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Kibret</surname><given-names initials="B">Berihun</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7944-969X</contrib-id><xref rid="vms371312-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>berihun2947@gmail.com</email></address></contrib><contrib id="vms371312-cr-0002" contrib-type="author"><name name-style="western"><surname>Asmare</surname><given-names initials="B">Bimrew</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5065-6476</contrib-id><xref rid="vms371312-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vms371312-cr-0003" contrib-type="author"><name name-style="western"><surname>Yeheyis</surname><given-names initials="L">Likawent</given-names></name><xref rid="vms371312-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="vms371312-cr-0004" contrib-type="author"><name name-style="western"><surname>Mekuriaw</surname><given-names initials="S">Shigdaf</given-names></name><xref rid="vms371312-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib></contrib-group><aff id="vms371312-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Animal Science</named-content>
+<institution>College of Agriculture and Natural Resources</institution>
+<institution>Mekdela Amba University</institution>
+<city>Tulu Awulia</city>
+<country country="ET">Ethiopia</country>
+</aff><aff id="vms371312-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Animal Science</named-content>
+<institution>College of Agriculture and Environmental Science</institution>
+<institution>Bahir Dar University</institution>
+<city>Bahir Dar</city>
+<country country="ET">Ethiopia</country>
+</aff><aff id="vms371312-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>Amhara Agricultural Research Institute</institution>
+<city>Bahir Dar</city>
+<country country="ET">Ethiopia</country>
+</aff><aff id="vms371312-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Unique land use GmbH</named-content>
+<institution>ILRI Campus</institution>
+<city>Addis Ababa</city>
+<country country="ET">Ethiopia</country>
+</aff><pub-date pub-type="epub"><day>03</day><month>11</month><year>2026</year></pub-date><pub-date pub-type="collection"><month>11</month><year>2026</year></pub-date><volume>12</volume><issue seq="590">6</issue><issue-id pub-id-type="pmc-issue-id">522433</issue-id><issue-id pub-id-type="doi">10.1002/vms3.v12.6</issue-id><elocation-id>e71312</elocation-id><history><date date-type="rev-recd"><day>07</day><month>10</month><year>2026</year></date><date date-type="received"><day>20</day><month>7</month><year>2026</year></date><date date-type="accepted"><day>24</day><month>10</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>03</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>05</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-27 17:05:03.747"><day>27</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Medicine and Science</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VMS3-12-e71312.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VMS3-12-e71312.pdf"/><abstract><title>ABSTRACT</title><sec id="vms371312-sec-0010"><title>Background</title><p>Goats are vital for livelihoods and food security in tropical regions such as Ethiopia. However, poor‐quality feed, especially during dry seasons, limits their growth, health and overall productivity.</p></sec><sec id="vms371312-sec-0020"><title>Objective</title><p>To evaluate the effect of supplementing <italic toggle="yes">Terminalia brownii</italic> tree leaves on growth performance, hematobiochemical profile and methane (CH<sub>4</sub>) emission of goats.</p></sec><sec id="vms371312-sec-0030"><title>Methods</title><p>Twenty‐five male goats with an average initial weight of 19.1 ± 1.6 kg were randomly assigned to five dietary treatments, each with five replicates. The treatments included a control group fed 100% concentrate mix (CM) (T<sub>1</sub>), 85% CM + 15% <italic toggle="yes">Terminalia brownii</italic> (T<sub>2</sub>), 70% CM + 30% <italic toggle="yes">Terminalia brownii</italic> (T<sub>3</sub>), 55% CM + 45% <italic toggle="yes">Terminalia brownii</italic> (T<sub>4</sub>) and 40% CM + 60% <italic toggle="yes">Terminalia brownii</italic> (T<sub>5</sub>). All goats were provided with natural pasture hay as a basal diet. After 90 days of feeding, a seven‐day digestibility trial was conducted to assess nutrient digestibility. CH<sub>4</sub> emission was measured by laser methane detector tool. The data of nutrient content, nutrient intake, digestibility, body weight gain, feed conversion efficiency (FCE), blood profile and CH<sub>4</sub> emission were recorded. Data were analysed using SAS (version 9.4) software.</p></sec><sec id="vms371312-sec-0040"><title>Result</title><p>The result showed that goats that received the T<sub>5</sub> treatment consumed significantly more DM (779.24 g) and CP (181.06 g) than other treatment groups. The digestibility of NDF and ADF was not statistically different among the treatments. The average daily weight gain of goats reared in T<sub>5</sub> (63.4 g and T<sub>4</sub> (59.0) was higher than T<sub>1</sub>, T<sub>2</sub> and T<sub>3</sub>. Goats fed T<sub>5</sub> recorded the highest count of lymphocytes (LYM) (61%) followed by animals fed T<sub>3</sub> (58.17%) while the least (36.5%) was observed in T<sub>4</sub> treatment. Besides, goats fed T<sub>4</sub> diet had the highest neutrophil count (56.9). Goats fed on T<sub>5</sub> diet had the highest haemoglobin levels as compared to other treatments. The CH<sub>4</sub> value was lower in T<sub>5</sub> (34.84 ppm‐m), where goats were fed with 60% <italic toggle="yes">Terminalia brownii</italic> leaves, in comparison to the other treatments.</p></sec><sec id="vms371312-sec-0050"><title>Conclusion</title><p>This indicates that <italic toggle="yes">Terminalia brownii</italic> leaves could potentially act as a viable alternative to concentrate feeds while also reducing methane emissions. This suggests that the T<sub>4</sub> and T<sub>5</sub> treatments effectively promoted both growth and feed intake in the goats. In addition, substituting <italic toggle="yes">Terminalia brownii</italic> leaves with concentrate feed had no adverse effect on the blood profile of goats. Future studies should incorporate a comprehensive cost‐benefit analysis to determine whether the potential improvements in goat performance and environmental benefits offset the costs of harvesting and processing <italic toggle="yes">Terminalia brownii</italic> leaves.</p></sec></abstract><abstract id="vms371312-abs-0001" abstract-type="graphical"><p>
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VMS3-12-e71312-g005.webp"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vms371312-kwd-0001">average daily gain</kwd><kwd id="vms371312-kwd-0002">digestibility</kwd><kwd id="vms371312-kwd-0003">supplementation</kwd><kwd id="vms371312-kwd-0004"><italic toggle="yes">Terminalia brownii</italic></kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Ethiopian Ministry of Education</institution><institution-id institution-id-type="doi">10.13039/501100003081</institution-id></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="5"/><table-count count="7"/><page-count count="13"/><word-count count="10171"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>November 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:03.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="vms371312-sec-0060"><label>1</label><title>Introduction</title><p>In Ethiopia, low‐quality roughages, such as natural pastures and crop residues, are the primary sources of livestock feed (Gashaw and Defar <xref rid="vms371312-bib-0031" ref-type="bibr">2017</xref>; Begna and Masho <xref rid="vms371312-bib-0010" ref-type="bibr">2024</xref>). However, these feed resources are low in nutrients with poor digestibility. Of these limitations, the most prevalent is protein deficit from such feeds, and this intron can be compromised with a straightforward source of nitrogen supplements (Chen et al. <xref rid="vms371312-bib-0017" ref-type="bibr">2022</xref>). Besides, low‐quality feed contributes substantially to CH<sub>4</sub> emissions from livestock digestive systems (Vargas et al. <xref rid="vms371312-bib-0064" ref-type="bibr">2022</xref>). Ruminant animals lose between 2% and 12% of their consumed energy through CH<sub>4</sub> gas production, negatively impacting their overall productivity (Johnson and Johnson <xref rid="vms371312-bib-0035" ref-type="bibr">1995</xref>). This energetic loss is particularly relevant in the tropics, where natural pasture and crop residues are the main source of ruminant feeds. Dietary supplementation of poor‐quality diets is known to improve intake by increasing nitrogen supply to rumen microorganisms (Karimi et al. <xref rid="vms371312-bib-0036" ref-type="bibr">2021</xref>; Morales et al. <xref rid="vms371312-bib-0050" ref-type="bibr">2021</xref>). This in turn has a positive effect on increasing the microbial population and digestion rate of feed. As the rate of breakdown of digested feed increases, intake is accordingly increased (Cammack et al. <xref rid="vms371312-bib-0014" ref-type="bibr">2018</xref>; Liu et al. <xref rid="vms371312-bib-0043" ref-type="bibr">2019</xref>).</p><p>Conventional concentrate supplements are accessible at a high price in developing countries (Dey et al. <xref rid="vms371312-bib-0023" ref-type="bibr">2022</xref>; Melesse et al. <xref rid="vms371312-bib-0047" ref-type="bibr">2023</xref>). Among these, by product feeds such as oil seed meals, sugarcane bagasse and brans from the edible oil, sugar and flour processing units could help to address the feed challenges in Ethiopia (Begna et al. <xref rid="vms371312-bib-0011" ref-type="bibr">2023</xref>). However, those concentrated feeds are expensive and not reasonable for smallholder farmers of the tropics. The foliage of trees and shrubs appears to be a sustainable alternative to supply economically affordable supplements for smallholder livestock producers without negatively affecting the health of the animal and environment (Kholif et al. <xref rid="vms371312-bib-0038" ref-type="bibr">2022</xref>). Browse species have been reported to increase protein supply in roughage feeds and improve digestibility by optimising rumen fermentation (Ebrahim and Negussie <xref rid="vms371312-bib-0026" ref-type="bibr">2020</xref>; Singh et al. <xref rid="vms371312-bib-0055" ref-type="bibr">2023</xref>). Besides, improving nutritive values of low‐quality feeds, the inclusion of tree and shrub leaf meal may help reduce CH<sub>4</sub> gas emission. CH<sub>4</sub> gas emission from ruminants is a global concern. Subsequently, the browse species is recommended for supplementing low‐quality roughages. Furthermore, haematobiochemical examination is among the methods, which may contribute to the detection of some changes in health status, which may not be apparent during physical examination but which affect the fitness of the animal (Vorobyov et al. <xref rid="vms371312-bib-0065" ref-type="bibr">2019</xref>). For instance, fodder trees and shrubs have been found to have a good crude protein (CP) content and are used as supplements for ruminant animals in different parts of the world (Sisay et al. <xref rid="vms371312-bib-0056" ref-type="bibr">2018</xref>; Almaz et al. <xref rid="vms371312-bib-0006" ref-type="bibr">2021</xref>; Abraham et al. <xref rid="vms371312-bib-0002" ref-type="bibr">2023</xref>).</p><p>One of the browse fodder used as a protein source is <italic toggle="yes">Terminalia brownii</italic>. It is a native tree of tropical Africa. The leaves of the tree are a good source of protein for livestock production. Its leaves are rich in protein, with levels ranging from 12.27 % to 16.94 % (Milkias and Derrebe <xref rid="vms371312-bib-0028" ref-type="bibr">2022</xref>; Adane et al. <xref rid="vms371312-bib-0004" ref-type="bibr">2023</xref>). This substantial amount of CP makes valuable feed resources for animal production. In line with this, in the current study area, typically in the lowlands of Ebinat district, Northwest Ethiopia, <italic toggle="yes">Terminalia brownii</italic> tree is widely available and found to be a source of succulent fodder, especially in the dry season when pastures and crop residues deplete in their nutritive values. However, there was no documented information on <italic toggle="yes">Terminalia brownii</italic> leaves for ruminant nutrition and the influence of <italic toggle="yes">Terminalia brownii</italic> diets on the hematobiochemical indices of small ruminants. Therefore, the objective of this experiment was to evaluate the effect of replacing the concentrate mixture with <italic toggle="yes">Terminalia brownii</italic> leaves on the growth performance, blood profile and CH<sub>4</sub> emission of goats.</p></sec><sec id="vms371312-sec-0070"><label>2</label><title>Materials and Methods</title><sec id="vms371312-sec-0080"><label>2.1</label><title>Description of the Experimental Site</title><p>The experiment was conducted in Bahir Dar University, College of Agriculture and Environmental Science animal farm. The site is situated at an elevation of 1912 m above sea level and is positioned between latitude 11°37'N and longitude 37°28'E. The average daily maximum and minimum temperature was 29°C and 7°C respectively. The average annual rainfall is 1445 mm. The main rainy season is from June to September.</p></sec><sec id="vms371312-sec-0090"><label>2.2</label><title>Experimental Animals and Their Management</title><p>Twenty‐five male goats with an average age of one year were bought from Ebinat town, South Gondar zone, Ethiopia. Dentition and information from the owners were used to estimate the age of the experimental animals. For identification, the experimental animals were given ear tags. The experimental goats were kept for 15 days to adapt the experimental feeds. All experimental goats received treatments (albendazole and Ivemectin 1%, 1 mL/50 kg single dose) against internal and external parasites. Throughout the trial, the prevalence of illnesses and abnormalities on the animals was regularly monitored. The sample size was determined considering the availability of experimental goats and the practical and resource constraints associated with conducting a controlled feeding experiment.</p><p>Randomised complete block design (RCBD) was used for this experiment. Based on their initial body weight, the experimental goats were grouped into five blocks of five goats each. The experimental goats from each block were randomly assigned to each treatment feed. Thus, each treatment was replicated five times, with a total of five goats per treatment. The goats were fed individually, and each goat was considered an experimental unit. The results of nutrient content data of feed ingredients were used to formulate the five experimental feeds that are presented in Table <xref rid="vms371312-tbl-0001" ref-type="table">1</xref>. In T<sub>1</sub>, T<sub>2</sub>, T<sub>3</sub>, T<sub>4</sub> and T<sub>5</sub>, <italic toggle="yes">Terminalia brownii</italic> was used as a replacement for 0%, 15%, 30%, 45% and 60% of the concentrate mixture, wheat bran, nouge seed cake and maize grain, respectively. Soon after the formulation, representative samples were taken from each of the treatment feeds for conducting the complete chemical composition of five treatment feeds.</p><table-wrap position="float" id="vms371312-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Allocation of experimental treatments.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Feed ingredients</th><th align="center" rowspan="1" colspan="1">T<sub>1</sub>
+</th><th align="center" rowspan="1" colspan="1">T<sub>2</sub>
+</th><th align="center" rowspan="1" colspan="1">T<sub>3</sub>
+</th><th align="center" rowspan="1" colspan="1">T<sub>4</sub>
+</th><th align="center" rowspan="1" colspan="1">T<sub>5</sub>
+</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Natural pasture hay</th><th align="center" rowspan="1" colspan="1">Ad libitum</th><th align="center" rowspan="1" colspan="1">Ad libitum</th><th align="center" rowspan="1" colspan="1">Ad libitum</th><th align="center" rowspan="1" colspan="1">Ad libitum</th><th align="center" rowspan="1" colspan="1">Ad libitum</th></tr></thead><tbody><tr><td colspan="6" align="left" rowspan="1">
+<bold>Composition of concentrate mix (% of DM)</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Noug seed cake</td><td align="center" rowspan="1" colspan="1">21</td><td align="center" rowspan="1" colspan="1">17</td><td align="center" rowspan="1" colspan="1">14</td><td align="center" rowspan="1" colspan="1">12.50</td><td align="center" rowspan="1" colspan="1">9.75</td></tr><tr><td align="left" rowspan="1" colspan="1">Wheat bran</td><td align="center" rowspan="1" colspan="1">60</td><td align="center" rowspan="1" colspan="1">52</td><td align="center" rowspan="1" colspan="1">42</td><td align="center" rowspan="1" colspan="1">30</td><td align="center" rowspan="1" colspan="1">19.50</td></tr><tr><td align="left" rowspan="1" colspan="1">Ground maize grain</td><td align="center" rowspan="1" colspan="1">18</td><td align="center" rowspan="1" colspan="1">15</td><td align="center" rowspan="1" colspan="1">13</td><td align="center" rowspan="1" colspan="1">11.50</td><td align="center" rowspan="1" colspan="1">9.75</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Terminalia brownii</italic>
+</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">15</td><td align="center" rowspan="1" colspan="1">30</td><td align="center" rowspan="1" colspan="1">45</td><td align="center" rowspan="1" colspan="1">60</td></tr><tr><td align="left" rowspan="1" colspan="1">Common salt</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td colspan="6" align="left" rowspan="1">
+<bold>CP and ME content of concentrate mix</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">CP, % of DM</td><td align="center" rowspan="1" colspan="1">17.94</td><td align="center" rowspan="1" colspan="1">17.40</td><td align="center" rowspan="1" colspan="1">16.90</td><td align="center" rowspan="1" colspan="1">16.65</td><td align="center" rowspan="1" colspan="1">16.22</td></tr><tr><td align="left" rowspan="1" colspan="1">ME, MJ/kg DM</td><td align="center" rowspan="1" colspan="1">8.88</td><td align="center" rowspan="1" colspan="1">8.20</td><td align="center" rowspan="1" colspan="1">7.80</td><td align="center" rowspan="1" colspan="1">7.22</td><td align="center" rowspan="1" colspan="1">6.62</td></tr></tbody></table><table-wrap-foot><fn id="vms371312-tbl1-note-0001"><p>
+<italic toggle="yes">Note</italic>: T<sub>1</sub> = Hay + 100% CM; T<sub>2</sub> = Hay + 85% g CM + 15% <italic toggle="yes">Terminalia brownii</italic>; T<sub>3</sub> = Hay + 70% CM + 30% <italic toggle="yes">Terminalia brownii</italic>; T<sub>4</sub> = Hay + 55% CM + 45% <italic toggle="yes">Terminalia brownii</italic> and T<sub>5</sub> = 40% CM + 60% <italic toggle="yes">Terminalia brownii</italic>.</p></fn><fn id="vms371312-tbl1-note-0002"><p>Abbreviations: CP, crude protein; ME, metabolizable energy.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms371312-sec-0100"><label>2.3</label><title>Feeds and Feeding Management</title><p>The basal feed used in this study was natural pasture hay (NPH) consisting of grasses and some herbaceous legumes. Leaves of <italic toggle="yes">Terminalia brownii</italic> were collected from the backyard area of Ebinat district in South Gondar zone, Ethiopia. It is located in between 11° and 12° north latitude, and 37° and 38° east longitude. The <italic toggle="yes">Terminalia brownii</italic> leaves were transported to the experimental site and air‐dried under a shed. After drying, the leaves were mixed and chopped by hand to prevent selectively eating only certain parts. Similarly, the pasture hay was also chopped to encourage the goats to consume all parts of the feed. Maize grain was purchased from local market, and nouge seedcake and wheat bran were bought from oil extraction and flour meal factories in Bahir Dar town. The basal diet was offered ad libitum along with free access to drinking water. The proportion of concentrate supplements, that is, maize grain, noug seedcake and wheat bran, were determined based on the comparable the iso‐ nitrogen calculation. Manually chopped <italic toggle="yes">Terminalia brownii</italic> leaves were mixed with the basal diet and provided to the experimental animals.</p></sec><sec id="vms371312-sec-0110"><label>2.4</label><title>Dry Matter and Nutrient Intakes</title><p>The researchers carefully monitored the experimental goats and daily recorded both the amount of feed offered and refused. The daily feed intake was determined by subtracting the refused feed from the offered amount for each goat. The total dry matter and nutrient intakes were determined by multiplying the total daily feed consumed by the nutrient composition of the diet.</p></sec><sec id="vms371312-sec-0120"><label>2.5</label><title>Dry Matter and Nutrient Digestibility</title><p>The digestibility of the treatment feed was done after the 90‐day feeding trial for 7 days. Experimental goats were harnessed with faecal collection bags. Faeces were collected every morning; 20% of representative samples were taken and frozen at −20°C and pooled during the collection period for each goat. At the end of the collection period, each sample was mixed and dried at 60°C for 72 h to determine chemical analysis. The apparent digestibility of nutrients was determined as the proportion of the difference between the nutrient consumed and the nutrient in the faeces.
+<disp-formula id="vms371312-disp-0001">
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-1" display="block"><mml:mrow><mml:mrow><mml:mrow><mml:mi>Apparent</mml:mi><mml:mspace width="0.28em"/><mml:mi>DM</mml:mi><mml:mspace width="0.28em"/><mml:mi>digestibility</mml:mi></mml:mrow><mml:mo linebreak="badbreak">=</mml:mo><mml:mfrac><mml:mrow><mml:mi>DMI</mml:mi><mml:mo>−</mml:mo><mml:mrow><mml:mi>Faecal</mml:mi><mml:mspace width="0.28em"/><mml:mi>DM</mml:mi><mml:mspace width="0.28em"/><mml:mi>output</mml:mi></mml:mrow></mml:mrow><mml:mi>DMI</mml:mi></mml:mfrac><mml:mo linebreak="goodbreak">×</mml:mo><mml:mn>100</mml:mn></mml:mrow></mml:mrow></mml:math>
+</disp-formula>
+<disp-formula id="vms371312-disp-0002">
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-2" display="block"><mml:mrow><mml:mtable displaystyle="true"><mml:mtr><mml:mtd/><mml:mtd/><mml:mtd columnalign="left"><mml:mrow><mml:mi>Apparent</mml:mi><mml:mspace width="0.28em"/><mml:mi>nutrient</mml:mi><mml:mspace width="0.28em"/><mml:mi>digestibility</mml:mi></mml:mrow></mml:mtd></mml:mtr><mml:mtr><mml:mtd/><mml:mtd/><mml:mtd columnalign="left"><mml:mrow><mml:mspace width="1em"/><mml:mo linebreak="badbreak">=</mml:mo><mml:mfrac><mml:mrow><mml:mrow><mml:mi>Nutrient</mml:mi><mml:mspace width="0.28em"/><mml:mi>intake</mml:mi></mml:mrow><mml:mo>−</mml:mo><mml:mrow><mml:mi>faecal</mml:mi><mml:mspace width="0.28em"/><mml:mi>nutrient</mml:mi><mml:mspace width="0.28em"/><mml:mi>output</mml:mi><mml:mspace width="0.28em"/></mml:mrow></mml:mrow><mml:mrow><mml:mi>nutrient</mml:mi><mml:mspace width="0.28em"/><mml:mi>intake</mml:mi><mml:mspace width="0.28em"/></mml:mrow></mml:mfrac><mml:mo linebreak="goodbreak">×</mml:mo><mml:mn>100</mml:mn></mml:mrow></mml:mtd></mml:mtr></mml:mtable></mml:mrow></mml:math>
+</disp-formula>
+</p></sec><sec id="vms371312-sec-0130"><label>2.6</label><title>Body Weight Change</title><p>The initial body weight of goats was measured by taking the body weights during the start of the experiment. Their weight was taken every two weeks in the morning before feeding. The final weight was measured at the end of the experiment. The average daily gain (ADG) was determined as the change between the final and initial weights divided by the number of days of feeding. FCE was estimated as a ratio of feed intake to weight gain.</p></sec><sec id="vms371312-sec-0140"><label>2.7</label><title>Chemical Composition Analysis of Feeds and Faeces</title><p>The representative samples of feed offered and refusals were taken for chemical analysis. The DM, ash and CP contents of feed offered, refusals and faeces were analysed according to methods suggested by AOAC (<xref rid="vms371312-bib-0001" ref-type="bibr">1990</xref>). The dry matter content was determined by drying the samples at 105°C. The nitrogen content of the feed and faeces samples was determined using the Kjeldahl procedure. The CP content was determined by using the calculation N*6.25. Ash was determined by igniting the samples in muffle furnaces at 550°C overnight (AOAC <xref rid="vms371312-bib-0001" ref-type="bibr">1990</xref>). Neutral detergent fibre (NDF), acid detergent fibre (ADF) and acid detergent lignin (ADL) content was investigated by using Van Soest et al. (<xref rid="vms371312-bib-0063" ref-type="bibr">1991</xref>).</p></sec><sec id="vms371312-sec-0150"><label>2.8</label><title>Blood Sample Collection and Analysis</title><p>Blood samples were collected from all goats using a blood collection needle. Blood sample was collected in a purple‐top 5 mL vacuum tube containing 10% anticoagulant ethylene diamine tetra‐acetic (EDTA). The blood samples were taken from the jugular vein at the morning before feeding. All the blood samples were taken immediately to the laboratory. The blood haematological tests were read (analysed) by automated haematology analyser. The haematological parameters were packed cell volume (PCV), haemoglobin (Hgb), white blood cells (WBC), differential white blood cells (neutrophil, lymphocyte and monocytes), red blood cells (RBC), mean corpuscular volume (MCV) and mean corpuscular haemoglobin concentration (MCHC).</p><p>The blood samples for the serum biochemical analysis were also taken from goats in red‐top vacuum tubes of 5 mL with no anticoagulant that allows for clotting. The blood samples were centrifuged at 3000 rpm with a centrifugation force of 1620 <italic toggle="yes">g</italic> for 15 min. Then after, the serum and plasma samples were transferred to labelled glass vials and stored at a temperature of −20°C pending analysis. An automated biochemical analyser using a commercial kit did the blood biochemical parameters. The separated serum and plasma samples were analysed for biochemical parameters (glucose, cholesterol and total protein (TP)).</p></sec><sec id="vms371312-sec-0160"><label>2.9</label><title>Enteric Methane (CH<sub>4</sub>) Emissions Measurement</title><p>Enteric CH<sub>4</sub> emissions were quantified non‐invasively using a hand‑held portable laser methane detector (LMD) employing laser absorption spectroscopy (SA3C32B, Tokyo Gas Engineering Co. Ltd., Tokyo, Japan). All measurements were conducted within a naturally ventilated sheep barn to maintain ambient air exchange, with the goats loosely restrained in a standing position to minimise stress and movement.</p><p>To standardise the optical path length and ensure data reproducibility, a rigid measuring rod was affixed to the LMD housing to maintain a constant sampling distance of 1 m between the instrument's receiving lens and the external nares (muzzle) of each goat. The green targeting laser beam was oriented perpendicularly to the exhaled breath plume to capture the maximum path‐integrated methane concentration. For each individual measurement, the LMD recorded continuous CH<sub>4</sub> concentrations (in ppm‐m) over a 3‑min interval at a sampling frequency of 1 Hz. Extreme or irregular observations associated with temporary disruption of the breath plume or laser alignment were excluded from the calculation of the session mean. The corresponding ambient/background CH<sub>4</sub> concentration measured 30 s before the goat measurement and was subtracted from the session mean to obtain the background‐corrected CH<sub>4</sub> concentration:
+<disp-formula id="vms371312-disp-0003">
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-3" display="block"><mml:mrow><mml:mrow><mml:msub><mml:mtext>CH</mml:mtext><mml:mn>4</mml:mn></mml:msub><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mtext>corrected</mml:mtext><mml:mo stretchy="false">)</mml:mo></mml:mrow><mml:mo linebreak="badbreak">=</mml:mo><mml:msub><mml:mtext>CH</mml:mtext><mml:mn>4</mml:mn></mml:msub><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mtext>goat</mml:mtext><mml:mo stretchy="false">)</mml:mo></mml:mrow><mml:mi mathvariant="normal">-</mml:mi><mml:msub><mml:mtext>CH</mml:mtext><mml:mn>4</mml:mn></mml:msub><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mtext>ambient</mml:mtext><mml:mo stretchy="false">)</mml:mo></mml:mrow></mml:mrow></mml:mrow></mml:math>
+</disp-formula>where CH<sub>4</sub> (corrected) is the background‐corrected methane concentration, CH<sub>4</sub> (goat) is the mean CH<sub>4</sub> concentration of the stable observations during the goat measurement and CH<sub>4</sub> (ambient) is the ambient/background methane concentration measured immediately before the goat measurement.</p><p>The measurements were conducted across five consecutive days to account for variability. On each day, CH<sub>4</sub> emissions were recorded at three distinct time points to capture variations linked to rumen fill and feeding dynamics: (i) 09:00 AM (2 h post‑morning feeding), (ii) 1:00 PM (mid‑interval phase) and (iii) 5:00 PM (immediately prior to the evening feeding). This schedule yielded 15 discrete measurement sessions per goat over the experimental period. All data were stored digitally on the device's internal memory and subsequently exported for statistical analysis, where the average CH<sub>4</sub> emission for each time point and day was calculated per animal (Sorg <xref rid="vms371312-bib-0058" ref-type="bibr">2021</xref>).</p></sec><sec id="vms371312-sec-0170"><label>2.10</label><title>Data Analysis</title><p>The data were analysed using the general linear model (GLM) procedures of SAS (version 9.4). Means that showed significant differences among them were separated using the Tukey's Multiple Range test. Differences were considered statistically significant at 5% level of significance. The analysis model was as follows:
+<disp-formula id="vms371312-disp-0004">
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-4" display="block"><mml:mrow><mml:mrow><mml:msub><mml:mi mathvariant="normal">Y</mml:mi><mml:mi>ij</mml:mi></mml:msub><mml:mo linebreak="badbreak">=</mml:mo><mml:mi>μ</mml:mi><mml:mo linebreak="goodbreak">+</mml:mo><mml:msub><mml:mi mathvariant="normal">T</mml:mi><mml:mi mathvariant="normal">i</mml:mi></mml:msub><mml:mo linebreak="goodbreak">+</mml:mo><mml:msub><mml:mi mathvariant="normal">B</mml:mi><mml:mi mathvariant="normal">j</mml:mi></mml:msub><mml:mo linebreak="goodbreak">+</mml:mo><mml:msub><mml:mi mathvariant="normal">e</mml:mi><mml:mi>ij</mml:mi></mml:msub></mml:mrow></mml:mrow></mml:math>
+</disp-formula>where <italic toggle="yes">Y</italic>
+<sub>ij</sub> is the response variable (the observation in j<sup>th</sup> block and i<sup>th</sup> treatment), μ is the overall mean, <italic toggle="yes">T</italic>
+<sub>i</sub> is a treatment effect, <italic toggle="yes">B</italic>
+<sub>j</sub> is a blocking effect and <italic toggle="yes">e</italic>
+<sub>ij</sub> is a random error.</p></sec></sec><sec id="vms371312-sec-0180"><label>3</label><title>Results</title><sec id="vms371312-sec-0190"><label>3.1</label><title>Chemical Composition of Experimental Feeds</title><p>The chemical composition of experimental feeds and refusals is shown in Table <xref rid="vms371312-tbl-0002" ref-type="table">2</xref>. In the current study, the CP content of <italic toggle="yes">Terminalia brownii</italic> (15.80%) had a higher content as compared to the CP content of the offered NPH (7.64%). Likewise, <italic toggle="yes">Terminalia brownii</italic> showed lower NDF, ADF and ADL (38.63%, 16.96% and 3.35%) contents, respectively, than NPH. In terms of CP content, <italic toggle="yes">Terminal brownii</italic> (15.8% CP) was comparable with wheat bran (16%). However, noug seed cake (31.15%) had a better value of CP as compared to <italic toggle="yes">Terminalia brownii</italic> leaves. Ash content varied throughout the diets, from 5.28% to 14.14% having lower and higher contents of ash in wheat bran and noug seed cake, respectively.</p><table-wrap position="float" id="vms371312-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Chemical composition of the experimental feed ingredients and treatments (%).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1">DM</th><th align="center" rowspan="1" colspan="1">OM</th><th align="center" rowspan="1" colspan="1">Ash</th><th align="center" rowspan="1" colspan="1">CP</th><th align="center" rowspan="1" colspan="1">NDF</th><th align="center" rowspan="1" colspan="1">ADF</th><th align="center" rowspan="1" colspan="1">ADL</th></tr></thead><tbody><tr><td colspan="8" align="left" rowspan="1">
+<bold>Feed ingredients</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">NPH</td><td align="center" rowspan="1" colspan="1">91.59</td><td align="center" rowspan="1" colspan="1">88.24</td><td align="center" rowspan="1" colspan="1">11.76</td><td align="center" rowspan="1" colspan="1">7.64</td><td align="center" rowspan="1" colspan="1">71.12</td><td align="center" rowspan="1" colspan="1">49.46</td><td align="center" rowspan="1" colspan="1">13.75</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">TB</italic>
+</td><td align="center" rowspan="1" colspan="1">92.63</td><td align="center" rowspan="1" colspan="1">90.30</td><td align="center" rowspan="1" colspan="1">7.74</td><td align="center" rowspan="1" colspan="1">15.80</td><td align="center" rowspan="1" colspan="1">38.63</td><td align="center" rowspan="1" colspan="1">16.96</td><td align="center" rowspan="1" colspan="1">3.35</td></tr><tr><td align="left" rowspan="1" colspan="1">NSC</td><td align="center" rowspan="1" colspan="1">92.26</td><td align="center" rowspan="1" colspan="1">91.26</td><td align="center" rowspan="1" colspan="1">14.14</td><td align="center" rowspan="1" colspan="1">31.15</td><td align="center" rowspan="1" colspan="1">38.10</td><td align="center" rowspan="1" colspan="1">31.74</td><td align="center" rowspan="1" colspan="1">10.74</td></tr><tr><td align="left" rowspan="1" colspan="1">WB</td><td align="center" rowspan="1" colspan="1">94.15</td><td align="center" rowspan="1" colspan="1">91.70</td><td align="center" rowspan="1" colspan="1">5.28</td><td align="center" rowspan="1" colspan="1">16</td><td align="center" rowspan="1" colspan="1">49.24</td><td align="center" rowspan="1" colspan="1">15.56</td><td align="center" rowspan="1" colspan="1">5.68</td></tr><tr><td align="left" rowspan="1" colspan="1">GMG</td><td align="center" rowspan="1" colspan="1">91.9</td><td align="center" rowspan="1" colspan="1">89.8</td><td align="center" rowspan="1" colspan="1">8.8</td><td align="center" rowspan="1" colspan="1">10</td><td align="center" rowspan="1" colspan="1">41.54</td><td align="center" rowspan="1" colspan="1">21.87</td><td align="center" rowspan="1" colspan="1">4.17</td></tr><tr><td colspan="8" align="left" rowspan="1">
+<bold>Treatment feeds</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">T1</td><td align="center" rowspan="1" colspan="1">92.50</td><td align="center" rowspan="1" colspan="1">90.60</td><td align="center" rowspan="1" colspan="1">7.40</td><td align="center" rowspan="1" colspan="1">17.15</td><td align="center" rowspan="1" colspan="1">55.4</td><td align="center" rowspan="1" colspan="1">42.60</td><td align="center" rowspan="1" colspan="1">11.05</td></tr><tr><td align="left" rowspan="1" colspan="1">T2</td><td align="center" rowspan="1" colspan="1">92.70</td><td align="center" rowspan="1" colspan="1">91.23</td><td align="center" rowspan="1" colspan="1">7.77</td><td align="center" rowspan="1" colspan="1">17.07</td><td align="center" rowspan="1" colspan="1">42.50</td><td align="center" rowspan="1" colspan="1">34.83</td><td align="center" rowspan="1" colspan="1">7.43</td></tr><tr><td align="left" rowspan="1" colspan="1">T3</td><td align="center" rowspan="1" colspan="1">93.40</td><td align="center" rowspan="1" colspan="1">91.20</td><td align="center" rowspan="1" colspan="1">8.83</td><td align="center" rowspan="1" colspan="1">16.60</td><td align="center" rowspan="1" colspan="1">34.90</td><td align="center" rowspan="1" colspan="1">25.47</td><td align="center" rowspan="1" colspan="1">8.43</td></tr><tr><td align="left" rowspan="1" colspan="1">T4</td><td align="center" rowspan="1" colspan="1">91.75</td><td align="center" rowspan="1" colspan="1">90.90</td><td align="center" rowspan="1" colspan="1">9.10</td><td align="center" rowspan="1" colspan="1">16.30</td><td align="center" rowspan="1" colspan="1">40.85</td><td align="center" rowspan="1" colspan="1">32.25</td><td align="center" rowspan="1" colspan="1">10.40</td></tr><tr><td align="left" rowspan="1" colspan="1">T5</td><td align="center" rowspan="1" colspan="1">93.43</td><td align="center" rowspan="1" colspan="1">91.23</td><td align="center" rowspan="1" colspan="1">8.87</td><td align="center" rowspan="1" colspan="1">16.20</td><td align="center" rowspan="1" colspan="1">34.43</td><td align="center" rowspan="1" colspan="1">29.0</td><td align="center" rowspan="1" colspan="1">10.63</td></tr></tbody></table><table-wrap-foot><fn id="vms371312-tbl2-note-0001"><p>
+<italic toggle="yes">Note</italic>: T<sub>1</sub> = Hay + 100% CM; T<sub>2</sub> = Hay + 85% g CM + 15% <italic toggle="yes">Terminalia brownii</italic>; T<sub>3</sub> = Hay + 70% CM + 30% <italic toggle="yes">Terminalia brownii</italic>; T<sub>4</sub> = Hay + 55% CM + 45% <italic toggle="yes">Terminalia brownii</italic> and T<sub>5</sub> = 40% CM + 60% <italic toggle="yes">Terminalia brownii</italic>.</p></fn><fn id="vms371312-tbl2-note-0002"><p>Abbreviations: ADF = acid detergent fibre; ADL = acid detergent lignin; CP = crude protein; DM = dry matter; GMG = ground maize grain; NDF = neutral detergent fibre; NPH = natural pasture hay; NSC = noug seed cake; OM = organic matter; TB = <italic toggle="yes">Terminalia brownii</italic>; WB = wheat bran.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms371312-sec-0200"><label>3.2</label><title>DM and Nutrient Intake</title><p>The daily DM and nutrients intake of experimental goats supplemented with <italic toggle="yes">Terminalia brownii</italic> leaves are shown in Table <xref rid="vms371312-tbl-0003" ref-type="table">3</xref>. There was statistical difference for both DM and OM intake among treatments. The inclusion level of <italic toggle="yes">Terminalia brownii</italic> leaves increased, and the DM and OM intakes were increased. On the other hand, the lowest DM (608.58 g/day) and OM (563.56 g/day) intake were investigated in the sole concentrated mixture supplemented group, while the highest were for T<sub>5</sub> (779.24 and 763.68 g/day) group, respectively. A quadratic regression analysis was performed to evaluate the relationship between the inclusion level of <italic toggle="yes">Terminalia brownii</italic> and DMI (Figure <xref rid="vms371312-fig-0001" ref-type="fig">1</xref>). The fitted quadratic equation was DMI = 0.06413x<sup>2</sup> − 1.20762x + 616.377 (<italic toggle="yes">R</italic>
+<sup>2</sup> = 0.9703), where <italic toggle="yes">x</italic> represents the inclusion level (%). Based on the quadratic response curve, the DMI increased quadratically with increasing levels of <italic toggle="yes">Terminalia brownii</italic> leaves. Correspondingly, NDF, ADF and ADL intakes are also meaningfully different among treatments and increased as the inclusion of <italic toggle="yes">Terminalia brownii</italic> increased. The result showed that supplementation of <italic toggle="yes">Terminalia brownii</italic> increased CP intake, and there was an increasing trend as the level of inclusion increased, the highest being in T<sub>5</sub> (181.06 g/day). As compared to the groups supplemented with as concentrate mixture, T<sub>4</sub> and T<sub>5</sub> treatment groups had the highest intake of ash.</p><table-wrap position="float" id="vms371312-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Nutrient intake of goat supplemented with different levels of <italic toggle="yes">Terminalia brownii</italic>.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th rowspan="2" align="left" colspan="1">Intake (g/day)</th><th colspan="5" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Treatment</th><th rowspan="2" align="center" colspan="1">Sig.</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" rowspan="1" colspan="1">T<sub>1</sub>
+</th><th align="center" rowspan="1" colspan="1">T<sub>2</sub>
+</th><th align="center" rowspan="1" colspan="1">T<sub>3</sub>
+</th><th align="center" rowspan="1" colspan="1">T<sub>4</sub>
+</th><th align="center" rowspan="1" colspan="1">T<sub>5</sub>
+</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">DMI</td><td align="center" rowspan="1" colspan="1">608.58<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">631.62<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">627.84<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">686.42<sup>ab</sup>
+</td><td align="center" rowspan="1" colspan="1">779.24<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371312-tbl3-note-0003" ref-type="table-fn">**</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">OMI</td><td align="center" rowspan="1" colspan="1">563.56<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">617.24<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">616.40<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">711.78<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">763.68<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371312-tbl-0004" ref-type="table">***</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">AshI</td><td align="center" rowspan="1" colspan="1">48.68<sup>d</sup>
+</td><td align="center" rowspan="1" colspan="1">54.22<sup>c</sup>
+</td><td align="center" rowspan="1" colspan="1">57.96<sup>c</sup>
+</td><td align="center" rowspan="1" colspan="1">67.84<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">76.44<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371312-tbl-0004" ref-type="table">***</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">CPI</td><td align="center" rowspan="1" colspan="1">128.30<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">135.88<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">142.22<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">174.24<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">181.06<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371312-tbl3-note-0004" ref-type="table-fn">***</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">NDFI</td><td align="center" rowspan="1" colspan="1">246.02<sup>c</sup>
+</td><td align="center" rowspan="1" colspan="1">265.84<sup>bc</sup>
+</td><td align="center" rowspan="1" colspan="1">287<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">343.20<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">362.52<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371312-tbl3-note-0004" ref-type="table-fn">***</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">ADFI</td><td align="center" rowspan="1" colspan="1">174.22<sup>c</sup>
+</td><td align="center" rowspan="1" colspan="1">189.44<sup>c</sup>
+</td><td align="center" rowspan="1" colspan="1">227.02<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">270.94<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">280.30<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371312-tbl3-note-0004" ref-type="table-fn">***</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">ADLI</td><td align="center" rowspan="1" colspan="1">52.82<sup>c</sup>
+</td><td align="center" rowspan="1" colspan="1">67.84<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">69.42<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">72.70<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">87.38<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371312-tbl3-note-0004" ref-type="table-fn">***</xref>
+</td></tr></tbody></table><table-wrap-foot><fn id="vms371312-tbl3-note-0001"><p>
+<italic toggle="yes">Note</italic>: Means in the same row with different superscript differ significantly. T<sub>1</sub> = Hay + 100% CM; T<sub>2</sub> = Hay + 85% g CM + 15% <italic toggle="yes">Terminalia brownii;</italic> T<sub>3</sub> = Hay + 70% CM + 30% <italic toggle="yes">Terminalia brownii</italic>; T<sub>4</sub> = Hay + 55% CM + 45% <italic toggle="yes">Terminalia brownii</italic>; T<sub>5</sub> = 40% CM + 60% <italic toggle="yes">Terminalia brownii</italic>.</p></fn><fn id="vms371312-tbl3-note-0002"><p>Abbreviations: ADFI = acid detergent fibre intake; ADLI = acid detergent lignin intake; AshI = ash intake; CPI = crude protein intake; DMI = dry matter intake; NDFI = neutral detergent fibre intake; OMI = organic matter intake.</p></fn><fn id="vms371312-tbl3-note-0003"><p>** = (<italic toggle="yes">p &lt; </italic>0.01).</p></fn><fn id="vms371312-tbl3-note-0004"><p>*** = (<italic toggle="yes">p &lt; </italic>0.001).</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><fig position="float" fig-type="FIGURE" id="vms371312-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Dry matter intake (DMI, g/day) response of goats to level of inclusion of <italic toggle="yes">Terminalia brownii</italic> dried leaves (%).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VMS3-12-e71312-g004.webp"/></fig></sec><sec id="vms371312-sec-0210"><label>3.3</label><title>Apparent DM and Nutrients Digestibility</title><p>The apparent dry matter and nutrient digestibility of the treatment feeds are shown in Table <xref rid="vms371312-tbl-0004" ref-type="table">4</xref>. There were notable variations (<italic toggle="yes">p &lt; </italic>0.005) in CP and acid detergent lignin digestibility values among the treatments. The groups treated with T<sub>4</sub> had a higher CP digestibility (73.96%) than the groups supplemented with T<sub>1</sub>, T<sub>2</sub>, T<sub>3</sub> and T<sub>5</sub>. There were no statistical variations in OM, NDF and ADF values among the treatments.</p><table-wrap position="float" id="vms371312-tbl-0004" content-type="TABLE" orientation="portrait"><label>TABLE 4</label><caption><p>Apparent digestibility of DM and nutrients in goats (%).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th align="left" rowspan="1" colspan="1"/><th colspan="5" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Treatments</th><th align="center" rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Parameters</th><th align="center" rowspan="1" colspan="1">T<sub>1</sub>
+</th><th align="center" rowspan="1" colspan="1">T<sub>2</sub>
+</th><th align="center" rowspan="1" colspan="1">T<sub>3</sub>
+</th><th align="center" rowspan="1" colspan="1">T<sub>4</sub>
+</th><th align="center" rowspan="1" colspan="1">T<sub>5</sub>
+</th><th align="center" rowspan="1" colspan="1">SEM</th><th align="center" rowspan="1" colspan="1">Sig.</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">DMD</td><td align="center" rowspan="1" colspan="1">60.97</td><td align="center" rowspan="1" colspan="1">63.07</td><td align="center" rowspan="1" colspan="1">64.17</td><td align="center" rowspan="1" colspan="1">72.15</td><td align="center" rowspan="1" colspan="1">59.90</td><td align="center" rowspan="1" colspan="1">4.39</td><td align="center" rowspan="1" colspan="1">NS</td></tr><tr><td align="left" rowspan="1" colspan="1">OMD</td><td align="center" rowspan="1" colspan="1">63.67</td><td align="center" rowspan="1" colspan="1">65.03</td><td align="center" rowspan="1" colspan="1">66.21</td><td align="center" rowspan="1" colspan="1">73.41</td><td align="center" rowspan="1" colspan="1">60.10</td><td align="center" rowspan="1" colspan="1">4.82</td><td align="center" rowspan="1" colspan="1">NS</td></tr><tr><td align="left" rowspan="1" colspan="1">CPD</td><td align="center" rowspan="1" colspan="1">52.36<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">61.82<xref rid="vms371312-tbl4-note-0001" ref-type="table-fn">
+<sup>ab</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">64.98<xref rid="vms371312-tbl4-note-0001" ref-type="table-fn">
+<sup>ab</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">73.96<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">65.69<xref rid="vms371312-tbl4-note-0001" ref-type="table-fn">
+<sup>ab</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">6.43</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371312-tbl4-note-0003" ref-type="table-fn">***</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">NDFD</td><td align="center" rowspan="1" colspan="1">59.09</td><td align="center" rowspan="1" colspan="1">58.41</td><td align="center" rowspan="1" colspan="1">60.64</td><td align="center" rowspan="1" colspan="1">69.32</td><td align="center" rowspan="1" colspan="1">61.57</td><td align="center" rowspan="1" colspan="1">8.21</td><td align="center" rowspan="1" colspan="1">NS</td></tr><tr><td align="left" rowspan="1" colspan="1">ADFD</td><td align="center" rowspan="1" colspan="1">60.87</td><td align="center" rowspan="1" colspan="1">56.03</td><td align="center" rowspan="1" colspan="1">59.61</td><td align="center" rowspan="1" colspan="1">67.73</td><td align="center" rowspan="1" colspan="1">60.33</td><td align="center" rowspan="1" colspan="1">8.45</td><td align="center" rowspan="1" colspan="1">NS</td></tr></tbody></table><table-wrap-foot><fn id="vms371312-tbl4-note-0001"><p>
+<italic toggle="yes">Note</italic>: Means in the same row with different superscripts differ significantly. T<sub>1</sub> = Hay + 100% CM; T<sub>2</sub> = Hay + 85% g CM + 15% <italic toggle="yes">Terminalia brownii</italic>; T<sub>3</sub> = Hay + 70% CM + 30% <italic toggle="yes">Terminalia brownii</italic>; T<sub>4</sub> = Hay + 55% CM + 45% <italic toggle="yes">Terminalia brownii</italic>; T<sub>5</sub> = 40% CM + 60% <italic toggle="yes">Terminalia brownii</italic>.</p></fn><fn id="vms371312-tbl4-note-0002"><p>Abbreviations: ADFD = acid detergent fibre digestibility; CPD = crude protein digestibility; DMD = dry matter digestibility; NDFD = neutral detergent fibre digestibility; NS = non‐significant; OMD = Organic matter digestibility; SEM = standard error of mean; SL = Significant level.</p></fn><fn id="vms371312-tbl4-note-0003"><p>*** = (<italic toggle="yes">p &lt; </italic> 0.001);</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms371312-sec-0220"><label>3.4</label><title>Body Weight Change and FCE</title><p>Table <xref rid="vms371312-tbl-0005" ref-type="table">5</xref> shows the body weight gain and FCE of goats fed <italic toggle="yes">Terminalia brownii</italic> leaves. The initial body weight did not differ statistically (<italic toggle="yes">p</italic> &gt; 0.05) among treatments. As the inclusion of <italic toggle="yes">Terminalia brownii</italic> leaves increased to 60%, there was a noticeable increase of final body weight in the experimental goats. The daily weight gains of goats increased as their substitution level of <italic toggle="yes">Terminalia brownii</italic> increased. The daily weight gain was higher in the goats supplemented with a high level of <italic toggle="yes">Terminalia brownii</italic> leaves. A quadratic regression analysis was determined to evaluate the dose‐response relationship between inclusion level and ADG (Figure <xref rid="vms371312-fig-0002" ref-type="fig">2</xref>). The fitted quadratic equation was ADG = 0.00794x<sup>2</sup> + 0.04781x + 34.651 (<italic toggle="yes">R</italic>
+<sup>2</sup> = 0.913). The quadratic model did not identify the optimum inclusion level for ADG. Within the experimentally evaluated range, ADG increased toward the highest tested inclusion level, with the highest observed ADG (63.4 g/day) at the 60% inclusion level. In addition, the data showed that the FCE of the experimental diets did not differ significantly among treatments. T<sub>1</sub> and T<sub>2</sub> exhibited the lowest FCE values among the groups supplemented with <italic toggle="yes">Terminalia brownii</italic>.</p><table-wrap position="float" id="vms371312-tbl-0005" content-type="TABLE" orientation="portrait"><label>TABLE 5</label><caption><p>Body weight change and FCE of goats supplemented with <italic toggle="yes">Terminalia brownii</italic> leaves.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th align="left" rowspan="1" colspan="1"/><th colspan="5" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Treatment</th><th align="center" rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Parameters</th><th align="center" rowspan="1" colspan="1">T<sub>1</sub>
+</th><th align="center" rowspan="1" colspan="1">T<sub>2</sub>
+</th><th align="center" rowspan="1" colspan="1">T<sub>3</sub>
+</th><th align="center" rowspan="1" colspan="1">T<sub>4</sub>
+</th><th align="center" rowspan="1" colspan="1">T<sub>5</sub>
+</th><th align="center" rowspan="1" colspan="1">SEM</th><th align="center" rowspan="1" colspan="1">Sig.</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Initial BW (kg)</td><td align="center" rowspan="1" colspan="1">18.96</td><td align="center" rowspan="1" colspan="1">18.80</td><td align="center" rowspan="1" colspan="1">19.20</td><td align="center" rowspan="1" colspan="1">19.24</td><td align="center" rowspan="1" colspan="1">19.08</td><td align="center" rowspan="1" colspan="1">0.03</td><td align="center" rowspan="1" colspan="1">NS</td></tr><tr><td align="left" rowspan="1" colspan="1">Final BW (kg)</td><td align="center" rowspan="1" colspan="1">22.24<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">21.86<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">22.88<sup>ab</sup>
+</td><td align="center" rowspan="1" colspan="1">24.56<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">24.78<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">1.43</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371312-tbl5-note-0003" ref-type="table-fn">***</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">BW change (kg)</td><td align="center" rowspan="1" colspan="1">3.28<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">3.06<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">3.68<sup>ab</sup>
+</td><td align="center" rowspan="1" colspan="1">5.32<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">5.70<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">1.52</td><td align="center" rowspan="1" colspan="1">*</td></tr><tr><td align="left" rowspan="1" colspan="1">ADG (g/day)</td><td align="center" rowspan="1" colspan="1">36.60<sup>bc</sup>
+</td><td align="center" rowspan="1" colspan="1">34.0<sup>c</sup>
+</td><td align="center" rowspan="1" colspan="1">41.0<sup>abc</sup>
+</td><td align="center" rowspan="1" colspan="1">59.0<sup>ab</sup>
+</td><td align="center" rowspan="1" colspan="1">63.40<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">17.10</td><td align="center" rowspan="1" colspan="1">*</td></tr><tr><td align="left" rowspan="1" colspan="1">FCE</td><td align="center" rowspan="1" colspan="1">0.05</td><td align="center" rowspan="1" colspan="1">0.05</td><td align="center" rowspan="1" colspan="1">0.06</td><td align="center" rowspan="1" colspan="1">0.08</td><td align="center" rowspan="1" colspan="1">0.07</td><td align="center" rowspan="1" colspan="1">0.03</td><td align="center" rowspan="1" colspan="1">NS</td></tr></tbody></table><table-wrap-foot><fn id="vms371312-tbl5-note-0001"><p>
+<italic toggle="yes">Note</italic>: T<sub>1</sub> = Hay + 100% CM; T<sub>2</sub> = Hay + 85% g CM + 15% <italic toggle="yes">Terminalia brownii</italic>; T<sub>3</sub> = Hay + 70% CM + 30% <italic toggle="yes">Terminalia brownii</italic>; T<sub>4</sub> = Hay + 55% CM + 45% <italic toggle="yes">Terminalia brownii</italic>; T<sub>5</sub> = 40% CM + 60% <italic toggle="yes">Terminalia brownii;</italic>
+</p></fn><fn id="vms371312-tbl5-note-0002"><p>Abbreviations: ADG = average daily gain; BW = body weight; FCE = feed conversion efficiency; NS = non‐significant; SEM = standard error of mean; Sig. = significant level.</p></fn><fn id="vms371312-tbl5-note-0003"><p>*** = (<italic toggle="yes">p</italic> &lt; 0.001);</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><fig position="float" fig-type="FIGURE" id="vms371312-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Average daily gain (ADG, g/day) response of goats to level of inclusion of <italic toggle="yes">Terminalia</italic> dried leaves meal (%).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VMS3-12-e71312-g003.webp"/></fig></sec><sec id="vms371312-sec-0230"><label>3.5</label><title>Haematological and Serum Chemistry Parameters of Goats</title><p>The haematological profiles of goat fed different levels of <italic toggle="yes">Terminalia brownii</italic> leaves are presented in Table <xref rid="vms371312-tbl-0006" ref-type="table">6</xref>. There were no variations (<italic toggle="yes">p</italic> &gt; 0.05) in the haematological parameters except for white blood differentials (lymphocytes, monocytes and neutrophils) and haemoglobin as the inclusion level of <italic toggle="yes">Terminalia brownii</italic> leaves increased in the diet. The differences had been found to be statistically significant (<italic toggle="yes">p &lt; </italic>0.05) for lymphocyte (LYM), monocyte and neutrophil concentration among the treatment groups. Goats fed T<sub>5</sub> recorded significantly (<italic toggle="yes">p</italic> &lt; 0.05) the highest value of LYM (61%) followed by T3 (58.17%) while the least LYM value (36.5%) was observed in goats fed T<sub>4</sub> treatment. Besides, the highest neutrophils value (56.9%) had been obtained in T<sub>4</sub> (with a diet containing 55% concentrate mix with 45% <italic toggle="yes">Terminalia brownii</italic>). Likewise, the results revealed a significant variation in haemoglobin (g/dL) among the treatment groups. Goats fed diet with 60% <italic toggle="yes">Terminalia brownii</italic> (T<sub>5</sub>) leaves meal had the highest haemoglobin concentration (10.74 g/dL) compared with other treatments. Furthermore, there were no significant differences in RBC indices (MCV, MCH and MCHC) observed among the treatment groups. However, the value of MCV (25.95–33.75 (fL)), MCH (8.40–25.10 (pg)) and MCHC (32.75–76.90 (g/dL)) were higher than the laboratory reference values of health goats.</p><table-wrap position="float" id="vms371312-tbl-0006" content-type="TABLE" orientation="portrait"><label>TABLE 6</label><caption><p>The haematobiochemical profiles of goat fed <italic toggle="yes">Terminalia brownii</italic> leaves.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Parameters</th><th align="center" rowspan="1" colspan="1">T<sub>1</sub>
+</th><th align="center" rowspan="1" colspan="1">T<sub>2</sub>
+</th><th align="center" rowspan="1" colspan="1">T<sub>3</sub>
+</th><th align="center" rowspan="1" colspan="1">T<sub>4</sub>
+</th><th align="center" rowspan="1" colspan="1">T<sub>5</sub>
+</th><th align="center" rowspan="1" colspan="1">SEM</th><th align="center" rowspan="1" colspan="1">Sig.</th><th align="center" rowspan="1" colspan="1">Ref.</th></tr></thead><tbody><tr><td colspan="9" align="left" rowspan="1">
+<bold>Haematology</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">WBC (10<sup>3</sup>/µL)</td><td align="center" rowspan="1" colspan="1">11.21</td><td align="center" rowspan="1" colspan="1">9.45</td><td align="center" rowspan="1" colspan="1">10.53</td><td align="center" rowspan="1" colspan="1">9.64</td><td align="center" rowspan="1" colspan="1">10.78</td><td align="center" rowspan="1" colspan="1">2.89</td><td align="center" rowspan="1" colspan="1">0.96</td><td align="center" rowspan="1" colspan="1">4−13<xref rid="vms371312-tbl6-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Neutrophils (%)</td><td align="center" rowspan="1" colspan="1">46.10<sup>ab</sup>
+</td><td align="center" rowspan="1" colspan="1">39.09<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">37.84<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">56.90<xref rid="vms371312-tbl6-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">36.92<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">4.08</td><td align="center" rowspan="1" colspan="1">0.019</td><td align="center" rowspan="1" colspan="1">30−40<xref rid="vms371312-tbl6-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Lymphocytes (%)</td><td align="center" rowspan="1" colspan="1">46<sup>ab</sup>
+</td><td align="center" rowspan="1" colspan="1">57.41<xref rid="vms371312-tbl6-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">58.10<xref rid="vms371312-tbl6-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">36.50<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">61<xref rid="vms371312-tbl6-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">4.97</td><td align="center" rowspan="1" colspan="1">0.018</td><td align="center" rowspan="1" colspan="1">50−70<xref rid="vms371312-tbl6-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Monocytes (%)</td><td align="center" rowspan="1" colspan="1">9.20<xref rid="vms371312-tbl6-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">3.06<sup>c</sup>
+</td><td align="center" rowspan="1" colspan="1">4.65<sup>bc</sup>
+</td><td align="center" rowspan="1" colspan="1">5.65<sup>bc</sup>
+</td><td align="center" rowspan="1" colspan="1">6.90<sup>ab</sup>
+</td><td align="center" rowspan="1" colspan="1">0.75</td><td align="center" rowspan="1" colspan="1">0.003</td><td align="center" rowspan="1" colspan="1">0−4<xref rid="vms371312-tbl6-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Eosinophils (%)</td><td align="center" rowspan="1" colspan="1">0.43</td><td align="center" rowspan="1" colspan="1">0.44</td><td align="center" rowspan="1" colspan="1">0.33</td><td align="center" rowspan="1" colspan="1">0.30</td><td align="center" rowspan="1" colspan="1">1.25</td><td align="center" rowspan="1" colspan="1">0.29</td><td align="center" rowspan="1" colspan="1">0.095</td><td align="center" rowspan="1" colspan="1">1–8<xref rid="vms371312-tbl6-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Basophils (%)</td><td align="center" rowspan="1" colspan="1">0.40</td><td align="center" rowspan="1" colspan="1">0.45</td><td align="center" rowspan="1" colspan="1">0.45</td><td align="center" rowspan="1" colspan="1">0.30</td><td align="center" rowspan="1" colspan="1">0.40</td><td align="center" rowspan="1" colspan="1">0.22</td><td align="center" rowspan="1" colspan="1">0.955</td><td align="center" rowspan="1" colspan="1">0−1<xref rid="vms371312-tbl6-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">RBC (10<sup>6</sup>/µL)</td><td align="center" rowspan="1" colspan="1">11.19</td><td align="center" rowspan="1" colspan="1">7.52</td><td align="center" rowspan="1" colspan="1">9.61</td><td align="center" rowspan="1" colspan="1">4.26</td><td align="center" rowspan="1" colspan="1">6.89</td><td align="center" rowspan="1" colspan="1">2.32</td><td align="center" rowspan="1" colspan="1">0.160</td><td align="center" rowspan="1" colspan="1">8–18<xref rid="vms371312-tbl6-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">HGB (g/dL)</td><td align="center" rowspan="1" colspan="1">9.90<sup>bc</sup>
+</td><td align="center" rowspan="1" colspan="1">10.35<xref rid="vms371312-tbl6-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">8.10<sup>c</sup>
+</td><td align="center" rowspan="1" colspan="1">10.40<xref rid="vms371312-tbl6-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">10.74<xref rid="vms371312-tbl6-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">0.47</td><td align="center" rowspan="1" colspan="1">0.014</td><td align="center" rowspan="1" colspan="1">8–12<xref rid="vms371312-tbl6-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">MCV (fL)</td><td align="center" rowspan="1" colspan="1">28.13</td><td align="center" rowspan="1" colspan="1">31.90</td><td align="center" rowspan="1" colspan="1">25.95</td><td align="center" rowspan="1" colspan="1">31.12</td><td align="center" rowspan="1" colspan="1">33.75</td><td align="center" rowspan="1" colspan="1">2.17</td><td align="center" rowspan="1" colspan="1">0.077</td><td align="center" rowspan="1" colspan="1">16−25<xref rid="vms371312-tbl6-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">MCH (pg)</td><td align="center" rowspan="1" colspan="1">9.48</td><td align="center" rowspan="1" colspan="1">16.65</td><td align="center" rowspan="1" colspan="1">8.40</td><td align="center" rowspan="1" colspan="1">25.10</td><td align="center" rowspan="1" colspan="1">10.26</td><td align="center" rowspan="1" colspan="1">4.84</td><td align="center" rowspan="1" colspan="1">0.074</td><td align="center" rowspan="1" colspan="1">5.2–8<xref rid="vms371312-tbl6-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">MCHC (g/dL)</td><td align="center" rowspan="1" colspan="1">33.86</td><td align="center" rowspan="1" colspan="1">63.40</td><td align="center" rowspan="1" colspan="1">32.75</td><td align="center" rowspan="1" colspan="1">76.90</td><td align="center" rowspan="1" colspan="1">48.28</td><td align="center" rowspan="1" colspan="1">13.01</td><td align="center" rowspan="1" colspan="1">0.071</td><td align="center" rowspan="1" colspan="1">30–36<xref rid="vms371312-tbl6-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">PCV (%)</td><td align="center" rowspan="1" colspan="1">24.25</td><td align="center" rowspan="1" colspan="1">27.50</td><td align="center" rowspan="1" colspan="1">27.45</td><td align="center" rowspan="1" colspan="1">28.82</td><td align="center" rowspan="1" colspan="1">28.87</td><td align="center" rowspan="1" colspan="1">4.54</td><td align="center" rowspan="1" colspan="1">0.840</td><td align="center" rowspan="1" colspan="1">10–30<xref rid="vms371312-tbl6-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr><tr><td colspan="8" align="left" rowspan="1">
+<bold>Blood chemistry</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Glucose, mmol/L</td><td align="center" rowspan="1" colspan="1">1.0</td><td align="center" rowspan="1" colspan="1">3.0</td><td align="center" rowspan="1" colspan="1">3.5</td><td align="center" rowspan="1" colspan="1">4.0</td><td align="center" rowspan="1" colspan="1">3.0</td><td align="center" rowspan="1" colspan="1">2.98</td><td align="center" rowspan="1" colspan="1">0.132</td><td align="center" rowspan="1" colspan="1">2.4–4<xref rid="vms371312-tbl6-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Protein, g/dL</td><td align="center" rowspan="1" colspan="1">8.0</td><td align="center" rowspan="1" colspan="1">8.0</td><td align="center" rowspan="1" colspan="1">7.90</td><td align="center" rowspan="1" colspan="1">8.65</td><td align="center" rowspan="1" colspan="1">8.25</td><td align="center" rowspan="1" colspan="1">0.32</td><td align="center" rowspan="1" colspan="1">0.266</td><td align="center" rowspan="1" colspan="1">6.2–7.9<xref rid="vms371312-tbl6-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Cholesterol, mmol/L</td><td align="center" rowspan="1" colspan="1">1.94<xref rid="vms371312-tbl6-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">1.11<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">1.55<sup>ab</sup>
+</td><td align="center" rowspan="1" colspan="1">1.60<sup>ab</sup>
+</td><td align="center" rowspan="1" colspan="1">1.56<sup>ab</sup>
+</td><td align="center" rowspan="1" colspan="1">0.15</td><td align="center" rowspan="1" colspan="1">0.026</td><td align="center" rowspan="1" colspan="1">1.5–1.9<xref rid="vms371312-tbl6-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr></tbody></table><table-wrap-foot><fn id="vms371312-tbl6-note-0001"><p>
+<italic toggle="yes">Note</italic>: Means with different superscripts (a,b) in the same row are significantly different (<italic toggle="yes">p &lt;</italic>0.05);</p></fn><fn id="vms371312-tbl6-note-0002"><p>Abbreviations: HGB = haemoglobin; MCH = mean corpuscular haemoglobin; MCHC = mean corpuscular haemoglobin concentration; MCV = mean corpuscular value; PCV = packed cell volume; RBC = red blood cell; Ref. = reference value; SEM = standard error of mean; Sig. = significant level; WBC = white blood cell;</p></fn><fn id="vms371312-tbl6-note-0003"><label>
+<sup>a</sup>
+</label><p>Jackson et al. <xref rid="vms371312-bib-0034" ref-type="bibr">2002</xref>.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>The effects of feeding different inclusion rates of <italic toggle="yes">Terminalia brownii</italic> on serum biochemical profiles of goats are presented in Table <xref rid="vms371312-tbl-0006" ref-type="table">6</xref>. Among serum biochemical parameters, cholesterol significantly varied between treatments (<italic toggle="yes">p &lt; </italic>0.05). The control group had significantly (<italic toggle="yes">p &lt; </italic>0.05) higher values of cholesterol (75.0) than other treatment groups. Other indicators, such as TP and glucose levels, demonstrated statistically insignificant differences among treatments.</p></sec><sec id="vms371312-sec-0240"><label>3.6</label><title>CH<sub>4</sub> Emission of Goats Supplemented With <italic toggle="yes">Terminalia brownii</italic> Leaves</title><p>The enteric methane emission of goats supplemented with <italic toggle="yes">Terminalia Brownii</italic> dried leaves is presented in Table <xref rid="vms371312-tbl-0007" ref-type="table">7</xref>. CH<sub>4</sub> is a greenhouse gas (GHG) produced and released into the atmosphere in large volumes by ruminants. In this experiment, there was a statistically significant difference in CH<sub>4</sub> gas emission of goats with the inclusion of <italic toggle="yes">Terminalia browni</italic>i leaf meal. That means goats fed a diet with 60% of <italic toggle="yes">Terminalia brownii</italic> (T<sub>5</sub>) had the lowest (34.83 ppm) CH<sub>4</sub> gas emissions, while the highest CH<sub>4</sub> gas emission was observed in goats fed T<sub>1</sub> (40.28 ppm) supplement diet.</p><table-wrap position="float" id="vms371312-tbl-0007" content-type="TABLE" orientation="portrait"><label>TABLE 7</label><caption><p>CH<sub>4</sub> emission of goats supplemented with <italic toggle="yes">Terminalia brownii</italic> leaves (ppm).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th align="left" rowspan="1" colspan="1"/><th colspan="5" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Treatments</th><th align="center" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Measurement time</th><th align="center" rowspan="1" colspan="1">T<sub>1</sub>
+</th><th align="center" rowspan="1" colspan="1">T<sub>2</sub>
+</th><th align="center" rowspan="1" colspan="1">T<sub>3</sub>
+</th><th align="center" rowspan="1" colspan="1">T<sub>4</sub>
+</th><th align="center" rowspan="1" colspan="1">T<sub>5</sub>
+</th><th align="center" rowspan="1" colspan="1">Sig.</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Morning</td><td align="center" rowspan="1" colspan="1">36.15<xref rid="vms371312-tbl7-note-0001" ref-type="table-fn">
+<sup>abcd</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">28.0<sup>d</sup>
+</td><td align="center" rowspan="1" colspan="1">33.36<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">30.53<sup>cd</sup>
+</td><td align="center" rowspan="1" colspan="1">30.29<sup>cd</sup>
+</td><td rowspan="3" align="center" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">Midday</td><td align="center" rowspan="1" colspan="1">39.13<xref rid="vms371312-tbl7-note-0001" ref-type="table-fn">
+<sup>abcd</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">44.02<sup>ab</sup>
+</td><td align="center" rowspan="1" colspan="1">32.83<sup>ab</sup>
+</td><td align="center" rowspan="1" colspan="1">33.82<sup>bcd</sup>
+</td><td align="center" rowspan="1" colspan="1">43.04<sup>ab</sup>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Evening</td><td align="center" rowspan="1" colspan="1">45.56<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">37.91<xref rid="vms371312-tbl7-note-0001" ref-type="table-fn">
+<sup>abc</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">40.44<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">40.86<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">31.15<sup>cd</sup>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Time × treatment</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371312-tbl7-note-0003" ref-type="table-fn">**</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Overall mean</td><td align="center" rowspan="1" colspan="1">40.25<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">36.65<sup>ab</sup>
+</td><td align="center" rowspan="1" colspan="1">35.63<sup>bc</sup>
+</td><td align="center" rowspan="1" colspan="1">35.07<sup>bc</sup>
+</td><td align="center" rowspan="1" colspan="1">34.84<sup>c</sup>
+</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371312-tbl7-note-0003" ref-type="table-fn">**</xref>
+</td></tr></tbody></table><table-wrap-foot><fn id="vms371312-tbl7-note-0001"><p>
+<italic toggle="yes">Note</italic>: Means in the same row with different superscript (a, b and c) differ significantly; T<sub>1</sub>(Control) = Hay + 100% CM; T<sub>2</sub> = Hay + 85% g CM + 15% <italic toggle="yes">Terminalia brownii</italic>; T<sub>3</sub> = Hay + 70% CM + 30% <italic toggle="yes">Terminalia brownii</italic>; T<sub>4</sub> = Hay + 55% CM + 45% <italic toggle="yes">Terminalia brownii</italic>; T<sub>5</sub> = 40% CM + 60% <italic toggle="yes">Terminalia brownii</italic>.</p></fn><fn id="vms371312-tbl7-note-0002"><p>Abbreviation: NS = non‐significant.</p></fn><fn id="vms371312-tbl7-note-0003"><p>**<italic toggle="yes">p</italic> &gt; 0.05</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec></sec><sec id="vms371312-sec-0250"><label>4</label><title>Discussion</title><sec id="vms371312-sec-0260"><label>4.1</label><title>Chemical Composition of Treatment Feeds</title><p>In this experiment, NPH had a low CP content (7.64%). Yet, the CP content of the pasture measured in this research, was higher than the 3.68%–5.9% values investigated by Desta Tekle and Teferi (<xref rid="vms371312-bib-0022" ref-type="bibr">2017</xref>), and it is comparable to the value stated by Abrha et al. (<xref rid="vms371312-bib-0003" ref-type="bibr">2019</xref>). While lower than the values testified by Yeshambel and Bimrew (<xref rid="vms371312-bib-0068" ref-type="bibr">2018</xref>). The NDF, ADF and ADL content of NPH in this study were within the ranges for the majority of tropical fibre feedstuffs. The ADF (49.46%) values of NPH were comparable with 50.70% investigated by Desta et al. (<xref rid="vms371312-bib-0021" ref-type="bibr">2023</xref>). The ADL value obtained from this experiment was less than that of the findings published by (Abrha et al. <xref rid="vms371312-bib-0003" ref-type="bibr">2019</xref>) but lower than the values reported by Mamo et al. (<xref rid="vms371312-bib-0045" ref-type="bibr">2023</xref>), and Yeshambel and Bimrew (<xref rid="vms371312-bib-0068" ref-type="bibr">2018</xref>). Differences in soil type, altitude and harvesting stage may be the cause of the variation in fibre content between research investigations (Tamrat et al. <xref rid="vms371312-bib-0060" ref-type="bibr">2020</xref>; Gobena et al. <xref rid="vms371312-bib-0032" ref-type="bibr">2022</xref>). The fibre content of the basal diet in the current study was within the range of most tropical forages (Lemus <xref rid="vms371312-bib-0042" ref-type="bibr">2009</xref>). The above result demonstrate that the basal diet is poor in quality for optimum rumen condition and supplementation of this NPH with alternative protein source was recommended.</p><p>The CP content observed in <italic toggle="yes">Terminalia brownii</italic> (15.8%) was similar to 14.67% in <italic toggle="yes">Ziziphus</italic> leaves reported by Abrha et al. (<xref rid="vms371312-bib-0003" ref-type="bibr">2019</xref>), but higher than the 12.69% values in <italic toggle="yes">Ficus thonningii</italic> reported by Yeshambel and Bimrew (<xref rid="vms371312-bib-0068" ref-type="bibr">2018</xref>). This difference might be due to season, type of species and age of the plants from where the samples were collected. The NDF, ADF and ADL contents of <italic toggle="yes">Terminalia brownii</italic> found in the current study were lower than the fibre content of browse leaves studied by Misrak et al. (2023), who showed that NDF varied between 43.37% in <italic toggle="yes">Olea africana</italic> and 69.9% in <italic toggle="yes">Cordia africana</italic>, while ADF ranged from 28.56% in <italic toggle="yes">Terminalia brownii</italic> to 53.9% in <italic toggle="yes">Cordia Africana</italic>. Also, higher value of NDF, ADF and ADL of <italic toggle="yes">Terminalia schimperiana</italic> (50.46%, 23.81% and 15.5%) was investigated by Desalegn et al. (<xref rid="vms371312-bib-0020" ref-type="bibr">2016</xref>), respectively in Chilga district in northwestern Ethiopia.</p></sec><sec id="vms371312-sec-0270"><label>4.2</label><title>DM and Nutrient Intakes</title><p>As the level of <italic toggle="yes">Terminalia brownii</italic> supplementation increased, the total amount of DM intake also increased (see figure <xref rid="vms371312-fig-0003" ref-type="fig">3</xref>). This might be the result of supplementing a better rumen environment, which raised microbial protein production and improved DM and nutrient intakes. The results also indicated that improving the total intake in the treatments improves the intake of all the nutrients. The total dry matter and organic matter intakes of supplemented goats in this study ranged from 608.58 to 779.24 and 563.56 to 763.68 g DM/day/head, respectively. The current findings were higher than the findings of Sisay et al. (<xref rid="vms371312-bib-0057" ref-type="bibr">2022</xref>), who reported a range of 556–638 g/ day/ head for DM intakes of Arsi Bale goats supplemented with different browse species. The lowest dry matter intake (593.34 g DM/day) of Arsi Bale goats fed <italic toggle="yes">Chloris gayana</italic> hay supplemented with <italic toggle="yes">Acacia tortilis</italic> browse species was also observed by Sisay et al. (<xref rid="vms371312-bib-0057" ref-type="bibr">2022</xref>). The total DM intake observed in this study was lower than the report of Tekliye et al. (<xref rid="vms371312-bib-0062" ref-type="bibr">2018</xref>). In line with the current study, Balehegn et al. (<xref rid="vms371312-bib-0008" ref-type="bibr">2014</xref>) also investigated that DM and nutrient intake were improved when <italic toggle="yes">Ficus thonningii</italic> leaves were substituted by concentrate supplements in highland goats.</p><fig position="float" fig-type="FIGURE" id="vms371312-fig-0003" orientation="portrait"><label>FIGURE 4</label><caption><p>Trends of total dry matter intake of local goat fed natural pasture hay supplemented with graded levels of <italic toggle="yes">Terminalia brownii</italic> leaves. T<sub>1</sub> = natural pasture hay + 100% CM; T<sub>2</sub> = natural pasture hay + 85% g CM + 15% <italic toggle="yes">Terminalia brownii</italic>; T<sub>3</sub> = natural pasture hay + 70% CM + 30% <italic toggle="yes">Terminalia brownii</italic>; T<sub>4</sub> = natural pasture hay + 55% CM + 45% <italic toggle="yes">Terminalia brownii</italic> and T<sub>5</sub> = natural pasture hay + 40% CM + 60% <italic toggle="yes">Terminalia brownii</italic>.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="VMS3-12-e71312-g001.webp"/></fig><p>The highest DM and OM intake observed in goats fed with <italic toggle="yes">Terminalia brownii</italic> dried leaves might be attributed to the low NDF and ADF values of <italic toggle="yes">Terminalia brownii</italic> leaves. It is commonly acknowledged that the NDF and ADF contents have the greatest impact on fodder intake and degradation. Research has shown that NDF and ADF have a negative link with dry matter intake and digestibility (Mokoboki et al. <xref rid="vms371312-bib-0049" ref-type="bibr">2019</xref>; Chebli et al. <xref rid="vms371312-bib-0015" ref-type="bibr">2021</xref>). The present study recorded higher CP intake than those reported by Worku et al. (<xref rid="vms371312-bib-0066" ref-type="bibr">2015</xref>)(54.23–111.98 g/day/ head) in sheep supplemented with <italic toggle="yes">Sesbania sesban</italic> leaves. Ali et al. (<xref rid="vms371312-bib-0005" ref-type="bibr">2019</xref>) also reported an increase in CP intake as the level of sun‐dried <italic toggle="yes">Ziziphus spina‐christi</italic> leaf substitution for NPH increased in Bati goats in Ethiopia, which agrees with the present finding. The higher intake of NDF and ADF in the inclusion group could mostly be a contribution to the fibre content of the supplement.</p></sec><sec id="vms371312-sec-0280"><label>4.3</label><title>Apparent Dry Matter and Nutrient Digestibility</title><p>The results showed significant differences in CP and ADL digestibility among the treatment groups. Specifically, the group supplemented with T<sub>4</sub> revealed higher CP digestibility compared to the other treatment groups (T<sub>1</sub>, T<sub>2</sub>, T<sub>3</sub> and T<sub>5</sub>). However, there were no significant differences in the apparent digestibility of DM, OM, NDF and ADF among the treatments.</p><p>The above result aligns with the findings of several previous studies on the effect of browse species supplements on nutrient digestibility in ruminant animals. Dida et al. (<xref rid="vms371312-bib-0025" ref-type="bibr">2019</xref>) found that goats supplemented with 300 g of <italic toggle="yes">Azyhatadirachta indica</italic> leaves had higher nutrient intake and digestibility compared to those supplemented with 300 g of concentrate mix (wheat bran and noug seed cake). Abrha et al. (<xref rid="vms371312-bib-0003" ref-type="bibr">2019</xref>) observed that the apparent digestibility of DM and OM was better for sheep supplemented with <italic toggle="yes">Ziziphus spina‐christi</italic> (400 g) leaves meal, indicating improved nutrient intake. The above result is also in line with the report of McDonald et al. (<xref rid="vms371312-bib-0046" ref-type="bibr">2021</xref>), who noted that the addition of dietary protein in the supplement has increased protein availability to rumen microorganisms to speed up the digestion process. However, some studies have reported contrasting results. Yeshambel and Bimrew (<xref rid="vms371312-bib-0068" ref-type="bibr">2018</xref>) presented that supplementation with higher levels of <italic toggle="yes">Ficus thonningii</italic> leaves meaningfully reduced the digestibility of nutrients. Tasse and Kurniawan (<xref rid="vms371312-bib-0061" ref-type="bibr">2021</xref>) also found that incorporating 5%–10% <italic toggle="yes">Bauhinia purpurea</italic> leaves meal in concentrate mix had no effect on daily DM intake but decreased dry matter digestibility. The discrepancy in these findings could be attributed to plant species, animal breed and mature stage of treatment feeds.</p></sec><sec id="vms371312-sec-0290"><label>4.4</label><title>Apparent Dry Matter and Nutrient Digestibility</title><p>The highest live body weight of goats supplemented with the <italic toggle="yes">Terminalia brownii</italic> in the current experiment could be due to the higher OM and CP intake of <italic toggle="yes">Terminalia brownii</italic> supplement (see Figure <xref rid="vms371312-fig-0004" ref-type="fig">3</xref>). Similarly, Araya et al. (<xref rid="vms371312-bib-0007" ref-type="bibr">2003</xref>) observed higher daily weight gain in goats supplemented with <italic toggle="yes">Acacia tortilis</italic> pods, up to 75% level of inclusion. In line with the present study, Tekliye et al. (<xref rid="vms371312-bib-0062" ref-type="bibr">2018</xref>) found higher average daily body weight gain in Farta sheep supplemented with different levels of <italic toggle="yes">Sesbania sesban</italic> leaves. The ADG of supplemented goats obtained in the present study is lower than the finding of Hagos et al. (<xref rid="vms371312-bib-0033" ref-type="bibr">2015</xref>) in Tigray highland sheep supplemented with <italic toggle="yes">Ziziphus spina‐christi</italic> (90.47 g/day/head) leaves. The ADG measured in the current study was lower than the value reported by Desta et al. (<xref rid="vms371312-bib-0022" ref-type="bibr">2017</xref>) in a Tigray highland ram fed on mixed grass hay ad libitum supplemented with dried mulberry (<italic toggle="yes">Morus indica</italic> L.) leaves. Dida et al. (<xref rid="vms371312-bib-0024" ref-type="bibr">2023</xref>) compared the ADG of sheep fed with different browse diets and reported higher gains in sheep supplemented with a concentrate mixture than in those fed with <italic toggle="yes">Azadirachta indica</italic>, <italic toggle="yes">Stylosanthes fruticosa</italic> and <italic toggle="yes">Dolichos lablab</italic> leaves.</p><fig position="float" fig-type="FIGURE" id="vms371312-fig-0004" orientation="portrait"><label>FIGURE 3</label><caption><p>Trends of live body weight of local goat fed natural pasture hay supplemented with graded levels of <italic toggle="yes">Terminalia brownii</italic> leaves. T<sub>1</sub> = natural pasture hay + 100% CM; T<sub>2</sub> = natural pasture hay + 85% g CM + 15% <italic toggle="yes">Terminalia brownii</italic>; T<sub>3</sub> = natural pasture hay + 70% CM + 30% <italic toggle="yes">Terminalia brownii</italic>; T<sub>4</sub> = natural pasture hay + 55% CM + 45% <italic toggle="yes">Terminalia brownii</italic>; T<sub>5</sub> = natural pasture hay + 40% CM + 60% <italic toggle="yes">Terminalia brownii</italic>.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="VMS3-12-e71312-g002.webp"/></fig><p>Different authors discuss the results of various studies on feed conversion efficiency in small ruminants based on different dietary treatments. The current experiment was in line with Desta et al. (<xref rid="vms371312-bib-0022" ref-type="bibr">2017</xref>), who found no significant difference in FCE among treatments using dried mulberry leaf meal supplementation for sheep. Dida et al. (<xref rid="vms371312-bib-0025" ref-type="bibr">2019</xref>) also showed that FCE was not significantly different among treatments for goats fed with different combinations of <italic toggle="yes">Cajanus cajan</italic> and <italic toggle="yes">Azadirachta indica</italic> supplements.</p></sec><sec id="vms371312-sec-0300"><label>4.5</label><title>The Haematobiochemical Profiles of Goat</title><p>Blood profiles show an important foundation for evaluating the health condition of animals (Stockham and Scott <xref rid="vms371312-bib-0059" ref-type="bibr">2024</xref>). The primary functions of white blood cells include producing and distributing antibodies for the immune response as well as protecting the body from foreign organisms (Maddur et al. <xref rid="vms371312-bib-0044" ref-type="bibr">2020</xref>). According to Jackson et al. (<xref rid="vms371312-bib-0034" ref-type="bibr">2002</xref>), the typical range of WBC for a clinically healthy goat is 4.0–13.0 × 10<sup>9</sup>/L, which is comparable to the values found in this study (9.45–11.21 × 10<sup>9</sup>/L). A high WBC count allows for the production of antibodies and, consequently, a high degree of disease resistance, which is beneficial for adaptability to disease‐prevalent situations (Essien and Udoh <xref rid="vms371312-bib-0027" ref-type="bibr">2021</xref>). A low WBC count exposed animals to a high risk of infection. When compared to the control group, the lymphocyte count was significantly greater in the 60% <italic toggle="yes">Terminalia brownii</italic> inclusion group. This result was consistent with the findings of Paswan et al. (<xref rid="vms371312-bib-0053" ref-type="bibr">2016</xref>), who demonstrated that the lymphocyte count increased as the amount of <italic toggle="yes">A. nilotica</italic> pod meal in the goat diet increased.</p><p>According to Farschtschi et al. (<xref rid="vms371312-bib-0029" ref-type="bibr">2022</xref>), differing lymphocyte values may indicate varied immune status levels in farm animals, and suggests that low lymphocyte numbers may indicate either a weak immune system or a high neutrophil level in an active infection. Lymphocytes play a key role in developing acquired immunity, while neutrophils effectively trap and kill invading pathogens. However, the lymphocyte and neutrophil counts obtained in this study are within the physiological ranges of 47%–82% and 17%–52%, respectively, for apparently healthy goats (Jackson et al. <xref rid="vms371312-bib-0034" ref-type="bibr">2002</xref>), implying that inclusion of the implying that inclusion of the <italic toggle="yes">Terminalia brownii</italic> leaf parts were not harmful to the goats.</p><p>In this experiment, haemoglobin concentration (8.1–10.74) differed significantly among treatments but the values were normal for healthy goats (8.0–12.0 g/dl) as stated by Radostits et al. (<xref rid="vms371312-bib-0054" ref-type="bibr">2006</xref>). This is indicating the absence of anaemia caused by iron deficiency and improper utilisation of iron for the formation of haemoglobin. RBC indices are metrics that are crucial for diagnosing the underlying cause of anaemia (Garcia‐casal et al. <xref rid="vms371312-bib-0030" ref-type="bibr">2023</xref>). MCV, MCH and MCHC are considered RBC indices that give details about average cell size, haemoglobin content and haemoglobin concentration, respectively (Buttarello <xref rid="vms371312-bib-0013" ref-type="bibr">2016</xref>). The MCV values of goats 25.95–33.75 (fL) obtained in this study were higher than the reference range by Jackson et al. (<xref rid="vms371312-bib-0034" ref-type="bibr">2002</xref>) for goats 16–25 (fL) of apparently healthy goats. The MCV value obtained in this study implies that the animal is exposed to macrocytic anaemia due to vitamin B12 or folate deficiency (Mohammed et al. <xref rid="vms371312-bib-0048" ref-type="bibr">2016</xref>). Contrary to expectations, results pertaining to MCH ranged from 8.40–25.10 (pg) in this study were higher than the laboratory reference for haematological parameters of healthy goats of 5.2–8 (pg) (Jackson et al. <xref rid="vms371312-bib-0034" ref-type="bibr">2002</xref>). An elevated MCH can signify the existence of reticulocytes or haemolysis, whereas a lower MCH is thought to correspond to a severe iron deficiency (Buttarello <xref rid="vms371312-bib-0013" ref-type="bibr">2016</xref>). Similarly, MCHC has been suggested to be the most accurate of the RBC indices, and it might rise when there is an instance of haemolysis or fall in the case of reticulocytosis and iron deficient anaemia (Buttarello <xref rid="vms371312-bib-0013" ref-type="bibr">2016</xref>). MCHC values recorded in this study ranged from 32.75–76.90 (g/dL) was higher than the laboratory reference value (30–36) for goats (Jackson et al. <xref rid="vms371312-bib-0034" ref-type="bibr">2002</xref>).</p><p>Serum biochemical parameters are also indicators of the health status of animals. The current study shows no significant effect of diet on TP across all the dietary treatments, however, numerically, goats fed on a diet containing <italic toggle="yes">Terminalia brownii</italic> leaves had higher serum total protein and more comparable to control diet‐fed goats. The concentration of TP found in the present study was in agreement with the values reported by Kholif et al. (<xref rid="vms371312-bib-0039" ref-type="bibr">2016</xref>), who reported that feeding of <italic toggle="yes">Moringa</italic> leaves did not affect serum protein. The concentration of glucose level found in the present study was in agreement with the values reported by Chelopo and Marume (<xref rid="vms371312-bib-0016" ref-type="bibr">2024</xref>). The cholesterol concentration was significantly lower in <italic toggle="yes">Terminalia brownii</italic> leaves fed group as compared to the control groups. Similar to the present findings, Kholif et al. (<xref rid="vms371312-bib-0039" ref-type="bibr">2016</xref>) recorded lower serum cholesterol concentrations in goats fed Moringa leaves in their diets.</p></sec><sec id="vms371312-sec-0310"><label>4.6</label><title>CH<sub>4</sub> Emission of Goats Supplemented With <italic toggle="yes">Terminalia brownii</italic> Leaves</title><p>This research explores the replacement of concentrate feed with <italic toggle="yes">Terminalia brownii</italic> leaves to assess its impact on CH<sub>4</sub> production in goats. The key finding that CH<sub>4</sub> emissions were statistically different between goats fed the <italic toggle="yes">Terminalia brownii</italic> leaves treatment and those fed a concentrate mix is an important result, as it suggests that <italic toggle="yes">Terminalia brownii</italic> leaves might serve as an effective substitute for concentrate feeds without increasing CH<sub>4</sub> emissions. To interpret and discuss our findings, it is helpful to compare them with similar studies that have investigated the effects of plant‐based substitutes, fibre sources, and different feeding strategies on methane emissions in ruminants. High‐starch concentrates tend to lead to increased methane emissions because they are rapidly fermented in the rumen, leading to higher hydrogen production, which methanogens utilise to produce methane (Culbertson et al. <xref rid="vms371312-bib-0019" ref-type="bibr">2025</xref>). On the other hand, browse leaves tend to ferment more slowly and produce less hydrogen, often leading to lower methane emissions (Bonizzi et al. <xref rid="vms371312-bib-0012" ref-type="bibr">2025</xref>). However, depending on the specific plants used, the presence of secondary metabolites like tannins can either promote or inhibit methane production by affecting the microbial population in the rumen.</p><p>The present study revealed a statistically significant (<italic toggle="yes">p &lt; </italic>0.05) reduction in enteric CH<sub>4</sub> emissions in goats fed <italic toggle="yes">Terminalia brownii</italic> leaves compared with those receiving a conventional concentrate mix. While diets rich in fibrous substrates are generally expected to lower methane output due to delayed fermentation kinetics and reduced hydrogen availability, the observed mitigation in the <italic toggle="yes">Terminalia brownii</italic>‑treated groups suggests that bioactive phytochemicals, most notably condensed tannins or related secondary metabolites, may exert an additional suppressive effect on ruminal methanogenesis beyond that attributable to fibre content alone. Bayssa et al. (<xref rid="vms371312-bib-0009" ref-type="bibr">2016</xref>) reported approximately 6.2% condensed tannins in <italic toggle="yes">Terminalia brownii</italic> leaves, suggesting that the species has the potential to supply tannins at biologically relevant concentrations. This is particularly relevant because tannin‐containing browse species may modify ruminal fermentation by altering the activity and composition of rumen microorganisms, thereby potentially reducing methanogens. This is particularly noteworthy because it indicates that substituting costly concentrate feeds with <italic toggle="yes">Terminalia brownii</italic> leaf meal does not incur an environmental penalty in terms of methane production. From a practical standpoint, this finding carries substantial implications for sustainable small ruminant production, especially in resource‑constrained regions where commercial concentrates are prohibitively expensive or inconsistently available. The strategic deployment of <italic toggle="yes">Terminalia brownii</italic> leaves as a locally accessible feed resource could therefore support environmental stewardship in low‑input livestock systems.</p><p>Several studies have investigated the effects of various forage species, particularly browse plants, on CH<sub>4</sub> emissions. Consistent with our findings on identifying treatment differences using LMD methods, Orzuna‐Orzuna et al. (<xref rid="vms371312-bib-0052" ref-type="bibr">2021</xref>), found that the supplementation of tannin‐rich plants reduced CH<sub>4</sub> emissions in ruminants. However, the effect varied depending on the type of tannin, the amount included in the diet, and the animal's rumen microbiome. This supports the idea that <italic toggle="yes">Terminalia brownii</italic>, if it contains sufficient levels of bioactive compounds, could modulate CH<sub>4</sub> production. Leitanthem et al. (<xref rid="vms371312-bib-0041" ref-type="bibr">2022</xref>) showed that <italic toggle="yes">Moringa oleifera</italic> leaves were used as a replacement for concentrated mixtures in goat diets, there was a reduction in CH<sub>4</sub> emissions, suggesting that browse species could be a viable alternative without increasing CH<sub>4</sub> output.</p></sec></sec><sec id="vms371312-sec-0320"><label>5</label><title>Conclusion</title><p>The present finding demonstrate that dietary inclusion of <italic toggle="yes">Terminalia brownii</italic> leaves influenced growth performance, selected haematological parameters and enteric methane emissions in goats. Increasing the inclusion level of <italic toggle="yes">Terminalia brownii</italic> leaves resulted in a progressive improvement in ADG, with goats fed the highest inclusion level (60%) showing the highest weight gain. The inclusion of <italic toggle="yes">Terminalia brownii</italic> leaves also significantly affected selected haematological parameters, particularly lymphocyte and neutrophil counts. Goats fed the 60% of <italic toggle="yes">Terminalia brownii</italic> leaves had the highest lymphocyte count (61%) and haemoglobin concentration (10.74 g/dL), suggesting a favourable influence on some aspects of the haematological profile. Furthermore, CH<sub>4</sub> emissions differed significantly among treatments, with goats fed 60% <italic toggle="yes">Terminalia brownii</italic> leaves producing the lowest CH<sub>4</sub> emission (34.83 ppm), compared with the highest value observed in the control treatment (40.28 ppm). Generally, the findings suggest that <italic toggle="yes">Terminalia brownii</italic> leaves have a potential as an alternative feed resource for goats, as their inclusion was associated with improved growth performance and reduced CH<sub>4</sub> emissions. We therefore recommend strategic incorporation of <italic toggle="yes">Terminalia brownii</italic> leaves into goat rations as a promising climate‐smart feeding strategy. Moreover, future studies should incorporate a comprehensive cost‐benefit analysis to determine whether the potential improvements in goat performance and environmental benefits offset the costs of harvesting and processing of <italic toggle="yes">Terminalia brownii</italic> leaves.</p></sec><sec id="vms371312-sec-0330"><title>Author Contributions</title><p>
+<bold>Berihun Kibret</bold>: conceptualization, investigation, writing – original draft, methodology, validation, visualization, writing – review and editing, software, formal analysis, data curation. <bold>Bimrew Asmare</bold>: conceptualization, investigation, writing – review and editing, visualization, validation, methodology, data curation, supervision. <bold>Likawent Yeheyis</bold>: conceptualization, investigation, writing – review and editing, visualization, validation, methodology, supervision. <bold>Shigdaf Mekuriaw</bold>: conceptualization, investigation, methodology, validation, visualization, writing – review and editing, software, data curation, supervision.</p></sec><sec id="vms371312-sec-0350"><title>Funding</title><p>The authors received funding from the Ethiopian Ministry of Education for this work.</p></sec><sec id="vms371312-sec-0360"><title>Ethics Statement</title><p>Written informed consent was obtained from the animal owners before the animals were enrolled in the study and subjected to the experimental procedures. All experimental procedures involving animals were conducted in accordance with internationally recognized principles for the care and use of animals in research. The study protocol was reviewed and approved by the Animal Care and Use Committee of Bahir Dar University (Approval No. 14/011/2025). Throughout the experimental period, the animals were housed under appropriate husbandry conditions, monitored regularly for health and welfare, and provided with adequate feed and water. All reasonable efforts were made to minimise discomfort, stress, pain and suffering. Humane handling practices were followed throughout the study, and animal welfare was prioritized at all stages of the experiment.</p></sec><sec sec-type="COI-statement" id="vms371312-sec-0370"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="vms371312-sec-0340"><title>Acknowledgements</title><p>The first author would like to acknowledge Ministry of education and Bahir Dar University for all the supports and providing excellent working environment during this research work.</p></ack><sec sec-type="data-availability" id="vms371312-sec-0390"><title>Data Availability Statement</title><p>Data are available with the corresponding author upon reasonable request.</p></sec><ref-list id="vms371312-bibl-0001"><title>References</title><ref id="vms371312-bib-0001"><mixed-citation publication-type="book" id="vms371312-cite-0001">
+<collab collab-type="authors">AOAC</collab>
+. <year>1990</year>. <source>Official Methods of Analysis</source>. <edition>15th ed</edition>. <publisher-name>AOAC International</publisher-name>.</mixed-citation></ref><ref id="vms371312-bib-0002"><mixed-citation publication-type="journal" id="vms371312-cite-0002">
+<string-name name-style="western">
+<surname>Abraham</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Kechero</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Andualem</surname>
+</string-name>. <year>2023</year>. “<article-title>Potential of Indigenous Legume Fodder Tree and Shrubs to Animal Feed and Mitigation of Methane Emission in the Semi‐Humid Condition of Southern Ethiopia</article-title>.” <source>Legume Science</source>
+<volume>200</volume>: <fpage>1</fpage>–<lpage>13</lpage>. <pub-id pub-id-type="doi">10.1002/leg3.200</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0003"><mixed-citation publication-type="book" id="vms371312-cite-0003">
+<string-name name-style="western">
+<surname>Abrha</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Ajebu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Genet</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Merga</surname>
+</string-name>. <year>2019</year>. "<article-title>Effect of Supplementing Air Dried Ziziphus <italic toggle="yes">spina</italic>‐christi Leaf Meal to Natural Pasture Hay on Feed Intake, Body Weight Gain, Digestibility, and Carcass Characteristics of Tigray Highland Goats</article-title>." Master's thesis, <publisher-name>Hawassa University</publisher-name>.</mixed-citation></ref><ref id="vms371312-bib-0004"><mixed-citation publication-type="journal" id="vms371312-cite-0004">
+<string-name name-style="western">
+<surname>Adane</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Anjulo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Źróbek‐Sokolnik</surname>
+</string-name>. <year>2023</year>. “<article-title>Evaluation of Priority Fodder Trees for Leaf Yield and Nutritional Value at Arba Minch, Ethiopia</article-title>.” <source>International Journal of Forestry Research</source>
+<volume>2023</volume>: <elocation-id>3015246</elocation-id>. <pub-id pub-id-type="doi">10.1155/2023/3015246</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0005"><mixed-citation publication-type="journal" id="vms371312-cite-0005">
+<string-name name-style="western">
+<surname>Ali</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Tegegne</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Asmare</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Mekuriaw</surname>
+</string-name>. <year>2019</year>. “<article-title>On Farm Evaluation of Sun‐Dried <italic toggle="yes">Ziziphus spina‐christi</italic> Leaves Substitution for Natural Pasture Hay on Feed Intake and Body Weight Change of Bati Goat Breeds in Ethiopia</article-title>.” <source>Tropical Animal Health and Production</source>
+<volume>51</volume>: <fpage>457</fpage>–<lpage>463</lpage>. <pub-id pub-id-type="doi">10.1007/s11250-018-1712-6</pub-id>.<pub-id pub-id-type="pmid">30232684</pub-id></mixed-citation></ref><ref id="vms371312-bib-0006"><mixed-citation publication-type="journal" id="vms371312-cite-0006">
+<string-name name-style="western">
+<surname>Almaz</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Adugna</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Ajebu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Getnet</surname>
+</string-name>. <year>2021</year>. “<article-title>Farmers' Preference and Knowledge on Indigenous Multipurpose Browse Species Towards Their Feed Value in North Western Ethiopia</article-title>.” <source>Tropical and Subtropical Agroecosystems</source>
+<volume>24</volume>: <fpage>1</fpage>–<lpage>10</lpage>.</mixed-citation></ref><ref id="vms371312-bib-0007"><mixed-citation publication-type="journal" id="vms371312-cite-0007">
+<string-name name-style="western">
+<surname>Araya</surname>, <given-names>M. R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R. K.</given-names>
+<surname>Ngugi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. K. R.</given-names>
+<surname>Musimba</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. M.</given-names>
+<surname>Nyariki</surname>
+</string-name>. <year>2003</year>. “<article-title>Effect of <italic toggle="yes">Acacia tortilis</italic> Pods on Intake, Digestibility and Nutritive Quality of Goat Diets in Southwestern Eritrea</article-title>.” <source>African Journal of Range and Forage Science</source>
+<volume>20</volume>, no. <issue>1</issue>: <fpage>59</fpage>–<lpage>62</lpage>. <pub-id pub-id-type="doi">10.2989/10220110309485799</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0008"><mixed-citation publication-type="journal" id="vms371312-cite-0008">
+<string-name name-style="western">
+<surname>Balehegn</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L. O.</given-names>
+<surname>Eik</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Tesfay</surname>
+</string-name>. <year>2014</year>. “<article-title>Replacing Commercial Concentrate by <italic toggle="yes">Ficus thonningii</italic> Improved Productivity of Goats in Ethiopia</article-title>.” <source>Tropical Animal Health and Production</source>
+<volume>46</volume>, no. <issue>5</issue>: <fpage>889</fpage>–<lpage>894</lpage>. <pub-id pub-id-type="doi">10.1007/s11250-014-0582-9</pub-id>.<pub-id pub-id-type="pmid">24715205</pub-id></mixed-citation></ref><ref id="vms371312-bib-0009"><mixed-citation publication-type="journal" id="vms371312-cite-0009">
+<string-name name-style="western">
+<surname>Bayssa</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Negesse</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Tolera</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Sciences</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. O.</given-names>
+<surname>Box</surname>
+</string-name>. <year>2016</year>. “<article-title>Forage Quality and Methane Reduction Potentials of Selected Browse Species From Borana Rangeland, Southern Ethiopia</article-title>.” <source>American–Eurasian Journal of Scientific Research</source>
+<volume>11</volume>, no. <issue>3</issue>: <fpage>209</fpage>–<lpage>223</lpage>. <pub-id pub-id-type="doi">10.5829/idosi.aejsr.2016.11.3.23363</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0010"><mixed-citation publication-type="journal" id="vms371312-cite-0010">
+<string-name name-style="western">
+<surname>Begna</surname>, <given-names>R.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Masho</surname>
+</string-name>. <year>2024</year>. “<article-title>Valuation of Livestock Population and National Feed Security to Enhance Livestock Productivity in Ethiopia</article-title>.” <source>Veterinary Medicine and Science</source>
+<volume>10</volume>: <elocation-id>e1415</elocation-id>. <pub-id pub-id-type="doi">10.1002/vms3.1415</pub-id>.<pub-id pub-id-type="pmcid">PMC10951623</pub-id><pub-id pub-id-type="pmid">38504663</pub-id></mixed-citation></ref><ref id="vms371312-bib-0011"><mixed-citation publication-type="journal" id="vms371312-cite-0011">
+<string-name name-style="western">
+<surname>Begna</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Urge</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Negesse</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Animut</surname>
+</string-name>. <year>2023</year>. “<article-title>Performances,Carcass Characteristics, and Economic Benefit of Yearling Hararghe Highland Rams Fed Diet Containing Concentrate Mixtures and Sugarcane Bagasse or Rice Husk Treated With <italic toggle="yes">Trichoderma viride</italic> and Effective Microorganisms</article-title>.” <source>Food Science and Nutrition</source>
+<volume>11</volume>, no. <issue>12</issue>: <fpage>7686</fpage>–<lpage>7697</lpage>. <pub-id pub-id-type="doi">10.1002/fsn3.3687</pub-id>.<pub-id pub-id-type="pmcid">PMC10724579</pub-id><pub-id pub-id-type="pmid">38107133</pub-id></mixed-citation></ref><ref id="vms371312-bib-0012"><mixed-citation publication-type="journal" id="vms371312-cite-0012">
+<string-name name-style="western">
+<surname>Bonizzi</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Colombini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Pavesi</surname>
+</string-name>, et al. <year>2025</year>. “<article-title>Can Tree Leaves be an Alternative Source of Feed for Dairy Ruminants?</article-title>” <source>Agroforestry Systems</source>
+<volume>99</volume>, no. <issue>2</issue>: <fpage>47</fpage>. <pub-id pub-id-type="doi">10.1007/s10457-025-01150-7</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0013"><mixed-citation publication-type="journal" id="vms371312-cite-0013">
+<string-name name-style="western">
+<surname>Buttarello</surname>, <given-names>M.</given-names>
+</string-name>
+<year>2016</year>. “<article-title>Laboratory Diagnosis of Anemia: Are the Old and New Red Cell Parameters Useful in Classification and Treatment, How?</article-title>” <source>International Journal of Laboratory Hematology</source>
+<volume>38</volume>: <fpage>123</fpage>–<lpage>132</lpage>. <pub-id pub-id-type="doi">10.1111/ijlh.12500</pub-id>.<pub-id pub-id-type="pmid">27195903</pub-id></mixed-citation></ref><ref id="vms371312-bib-0014"><mixed-citation publication-type="journal" id="vms371312-cite-0014">
+<string-name name-style="western">
+<surname>Cammack</surname>, <given-names>K. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K. J.</given-names>
+<surname>Austin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. R.</given-names>
+<surname>Lamberson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. C.</given-names>
+<surname>Conant</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H. C.</given-names>
+<surname>Cunningham</surname>
+</string-name>. <year>2018</year>. “<article-title>Ruminnat Nutrition Symposium: Tiny but Mighty: The Role of the Rumen Microbes in Livestock Production</article-title>.” <source>Journal of Animal Science</source>
+<volume>96</volume>, no. <issue>2</issue>: <fpage>752</fpage>–<lpage>770</lpage>. <pub-id pub-id-type="doi">10.1093/jas/skx053</pub-id>.<pub-id pub-id-type="pmcid">PMC6140983</pub-id><pub-id pub-id-type="pmid">29385535</pub-id></mixed-citation></ref><ref id="vms371312-bib-0015"><mixed-citation publication-type="journal" id="vms371312-cite-0015">
+<string-name name-style="western">
+<surname>Chebli</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. E.</given-names>
+<surname>Otmani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Chentouf</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Hornick</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Cabaraux</surname>
+</string-name>. <year>2021</year>. “<article-title>Temporal Variations in Chemical Composition In Vitro Digestibility, and Metabolizable Energy of Plant Species Browsed by Goats in Southern Mediterranean Forest Rangeland</article-title>.” <source>Animals</source>
+<volume>11</volume>, no. <issue>5</issue>: <fpage>1</fpage>–<lpage>17</lpage>. <pub-id pub-id-type="doi">10.3390/ani11051441</pub-id>.<pub-id pub-id-type="pmcid">PMC8157351</pub-id><pub-id pub-id-type="pmid">34069844</pub-id></mixed-citation></ref><ref id="vms371312-bib-0016"><mixed-citation publication-type="journal" id="vms371312-cite-0016">
+<string-name name-style="western">
+<surname>Chelopo</surname>, <given-names>G. M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Marume</surname>
+</string-name>. <year>2024</year>. “<article-title>The Effect of <italic toggle="yes">Vachellia eriolaba</italic> Leaf Meal Inclusion on Growth Performance, Blood Parameters and Methane Gas Emission in Lambs Fed Diets Containing Ammoniated Maize Stover</article-title>.” <source>Tropical Animal Health and Production</source>
+<volume>56</volume>, no. <issue>8</issue>: <fpage>323</fpage>. <pub-id pub-id-type="doi">10.1007/s11250-024-04149-x</pub-id>.<pub-id pub-id-type="pmcid">PMC11449980</pub-id><pub-id pub-id-type="pmid">39361053</pub-id></mixed-citation></ref><ref id="vms371312-bib-0017"><mixed-citation publication-type="journal" id="vms371312-cite-0017">
+<string-name name-style="western">
+<surname>Chen</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Shen</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Effect of Dietary Rumen‐Degradable Starch to Rumen‐Degradable Protein Ratio on In Vitro Rumen Fermentation Characteristics and Microbial Protein Synthesis</article-title>.” <source>Animals</source>
+<volume>12</volume>, no. <issue>19</issue>: <fpage>1</fpage>–<lpage>13</lpage>. <pub-id pub-id-type="doi">10.3390/ani12192633</pub-id>.<pub-id pub-id-type="pmcid">PMC9559263</pub-id><pub-id pub-id-type="pmid">36230374</pub-id></mixed-citation></ref><ref id="vms371312-bib-0019"><mixed-citation publication-type="journal" id="vms371312-cite-0019">
+<string-name name-style="western">
+<surname>Culbertson</surname>, <given-names>R. L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F. A.</given-names>
+<surname>Gutiérrez‐oviedo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Uzun</surname>
+</string-name>, et al. <year>2025</year>. “<article-title>Effects of Dietary Starch Concentration on Milk Production, Nutrient Digestibility, and Methane Emissions in Mid‐Lactation Dairy Cows</article-title>.” <source>Agriculture</source>
+<volume>15</volume>, no. <issue>211</issue>: <fpage>1</fpage>–<lpage>20</lpage>. <pub-id pub-id-type="doi">10.3390/agriculture15020211</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0020"><mixed-citation publication-type="journal" id="vms371312-cite-0020">
+<string-name name-style="western">
+<surname>Desalegn</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Mekasha</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Asefa</surname>
+</string-name>. <year>2016</year>. “<article-title>Identification and Nutritional Value Assessment of the Major Browse Species in Chilega District, North Gondar</article-title>.” <source>Global Veterinaria</source>
+<volume>16</volume>, no. <issue>1</issue>: <fpage>6</fpage>–<lpage>17</lpage>. <pub-id pub-id-type="doi">10.5829/idosi.gv.2016.16.01.10217</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0021"><mixed-citation publication-type="journal" id="vms371312-cite-0021">
+<string-name name-style="western">
+<surname>Desta</surname>, <given-names>A. G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ayele</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Tiruneh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Alemu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Addis</surname>
+</string-name>. <year>2023</year>. “<article-title>Dry Matter Yield and Nutritional Composition of Natural Pasture in East Gojjam Zone Amhara Region</article-title>.” <source>Applied and Environmental Soil Science</source>
+<volume>2023</volume>: <elocation-id>1276013</elocation-id>. <pub-id pub-id-type="doi">10.1155/2023/1276013</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0022"><mixed-citation publication-type="journal" id="vms371312-cite-0022">
+<string-name name-style="western">
+<surname>Desta Tekle</surname>, <given-names>K. Y.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Teferi</surname>
+</string-name>. <year>2017</year>. “<article-title>Substitution of Dried Mulberry (<italic toggle="yes">Morus indica</italic> L.) Leaf Meal for Concentrate Mix on Feed Intake, Digestibility, Body Weight Gain and Carcass Characteristics of Abergelle Sheep</article-title>.” <source>International Journal of Livestock Production</source>
+<volume>8</volume>, no. <issue>4</issue>: <fpage>48</fpage>–<lpage>56</lpage>. <pub-id pub-id-type="doi">10.5897/ijlp2016.0346</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0023"><mixed-citation publication-type="journal" id="vms371312-cite-0023">
+<string-name name-style="western">
+<surname>Dey</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Notenbaert</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Makkar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Mwendia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Sahlu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Peters</surname>
+</string-name>. <year>2022</year>. “<article-title>Realizing Economic and Environmental Gains From Cultivated Forages and Feed Reserves in Ethiopia</article-title>.” <source>CABI Reviews</source>
+<volume>2022</volume>. <pub-id pub-id-type="doi">10.1079/cabireviews202217010</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0024"><mixed-citation publication-type="journal" id="vms371312-cite-0024">
+<string-name name-style="western">
+<surname>Dida</surname>, <given-names>M. F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. T.</given-names>
+<surname>Beyene</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H. A.</given-names>
+<surname>Damtew</surname>
+</string-name>. <year>2023</year>. “<article-title>Substitute Conventional Concentrate Mixture: Evidence From the Sheep Feeding Trial</article-title>.” <source>Journal of Agriculture and Food Research</source>
+<volume>12</volume>: <elocation-id>100591</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.jafr.2023.100591</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0025"><mixed-citation publication-type="journal" id="vms371312-cite-0025">
+<string-name name-style="western">
+<surname>Dida</surname>, <given-names>M. F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D. G.</given-names>
+<surname>Challi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. Y.</given-names>
+<surname>Gangasahay</surname>
+</string-name>. <year>2019</year>. “<article-title>Effect of Feeding Different Proportions of Pigeon Pea (<italic toggle="yes">Cajanus cajan</italic>) and Neem (<italic toggle="yes">Azadirachta indica</italic>) Leaves on Feed Intake, Digestibility, Body Weight Gain and Carcass Characteristics of Goats</article-title>.” <source>Veterinary and Animal Science</source>
+<volume>8</volume>: <elocation-id>100079</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.vas.2019.100079</pub-id>.<pub-id pub-id-type="pmcid">PMC7386697</pub-id><pub-id pub-id-type="pmid">32734096</pub-id></mixed-citation></ref><ref id="vms371312-bib-0026"><mixed-citation publication-type="journal" id="vms371312-cite-0026">
+<string-name name-style="western">
+<surname>Ebrahim</surname>, <given-names>H.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Negussie</surname>
+</string-name>. <year>2020</year>. “<article-title>Effect of Secondary Compounds on Nutrients Utilization and Productivity of Ruminant Animals: A Review</article-title>.” <source>Journal of Agricultural Science and Practice</source>
+<volume>5</volume>, no. <issue>1</issue>: <fpage>60</fpage>–<lpage>73</lpage>. <pub-id pub-id-type="doi">10.31248/jasp2018.096</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0027"><mixed-citation publication-type="journal" id="vms371312-cite-0027">
+<string-name name-style="western">
+<surname>Essien</surname>, <given-names>C. A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>V. S.</given-names>
+<surname>Udoh</surname>
+</string-name>. <year>2021</year>. “<article-title>Efficacy of <italic toggle="yes">Ocimum gratissimum</italic> Leaf Meal on Growth Performance, Carcass Characteristics and Blood Profiles of Broiler Chickens</article-title>.” <source>Journal of Animal Science and Veterinary Medicine</source>
+<volume>6</volume>, no. <issue>4</issue>: <fpage>135</fpage>–<lpage>143</lpage>. <pub-id pub-id-type="doi">10.31248/JASVM2021.275</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0028"><mixed-citation publication-type="journal" id="vms371312-cite-0028">
+<string-name name-style="western">
+<surname>Milkias</surname>, <given-names>F.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Derrebe</surname>
+</string-name>. <year>2022</year>. “<article-title>Effect of Substituting Concentrate Mixture with Dried Woybeta (<italic toggle="yes">Terminalia brownii</italic> Fresen) Leaf Meal on Body Weight Gain and Cost‐Benefit Analysis of Yearling Woyto‐Guji Goats in Konso, Southern Ethiopia</article-title>.” <source>International Journal of Science and Research Archive</source>
+<volume>6</volume>, no. <issue>1</issue>: <fpage>098</fpage>–<lpage>106</lpage>. <pub-id pub-id-type="doi">10.30574/ijsra.2022.6.1.0090</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0029"><mixed-citation publication-type="journal" id="vms371312-cite-0029">
+<string-name name-style="western">
+<surname>Farschtschi</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Mattes</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Pfaffl</surname>
+</string-name>. <year>2022</year>. “<article-title>Advantages and Challenges of Differential Immune Cell Count Determination in Blood and Milk for Monitoring the Health and Well‐Being of Dairy Cows</article-title>.” <source>Veterinary Sciences</source>
+<volume>9</volume>, no. <issue>6</issue>: <fpage>255</fpage>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.mdpi.com/2306-7381/9/6/255" ext-link-type="uri">https://www.mdpi.com/2306‐7381/9/6/255</ext-link>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/vetsci9060255</pub-id><pub-id pub-id-type="pmcid">PMC9229168</pub-id><pub-id pub-id-type="pmid">35737307</pub-id></mixed-citation></ref><ref id="vms371312-bib-0030"><mixed-citation publication-type="journal" id="vms371312-cite-0030">
+<string-name name-style="western">
+<surname>Garcia‐casal</surname>, <given-names>M. N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Pasricha</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Dary</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. E.</given-names>
+<surname>Jefferds</surname>
+</string-name>. <year>2023</year>. “<article-title>Diagnosing Anemia: Challenges Selecting Methods, Addressing Underlying Causes, and Implementing Actions at the Public Health Level</article-title>.” <source>Annals of the New York Academy of Science</source>
+<volume>1524</volume>: <fpage>37</fpage>–<lpage>50</lpage>. <pub-id pub-id-type="doi">10.1111/nyas.14996</pub-id>.<pub-id pub-id-type="pmcid">PMC10880862</pub-id><pub-id pub-id-type="pmid">37061792</pub-id></mixed-citation></ref><ref id="vms371312-bib-0031"><mixed-citation publication-type="journal" id="vms371312-cite-0031">
+<string-name name-style="western">
+<surname>Gashaw</surname>, <given-names>M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Defar</surname>
+</string-name>. <year>2017</year>. “<article-title>Livestock Feed Resources, Nutritional Value and Their Implication on Animal Productivity in Mixed Farming System in Gasera and Ginnir Districts Bale Zone, Ethiopia</article-title>.” <source>International Journal of Livestock Production</source>
+<volume>8</volume>, no. <issue>2</issue>: <fpage>12</fpage>–<lpage>23</lpage>. <pub-id pub-id-type="doi">10.5897/IJLP2016.0297</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0032"><mixed-citation publication-type="journal" id="vms371312-cite-0032">
+<string-name name-style="western">
+<surname>Gobena</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Urge</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Hundie</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Kumsa</surname>
+</string-name>. <year>2022</year>. “<article-title>Identification and Evaluation of Agro‐Ecological Variation in Dry Matter Yield and Nutritional Values of Local Grasses Used as Livestock Feed in Adola Reedde, Guji Zone, Ethiopia</article-title>.” <source>Journal of Applied Animal Research</source>
+<volume>50</volume>, no. <issue>1</issue>: <fpage>369</fpage>–<lpage>379</lpage>. <pub-id pub-id-type="doi">10.1080/09712119.2022.2080212</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0033"><mixed-citation publication-type="journal" id="vms371312-cite-0033">
+<string-name name-style="western">
+<surname>Hagos</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Teklue</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Gebregziabiher</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Tekie</surname>
+</string-name>. <year>2015</year>. “<article-title>On Farm Evaluation of the Growth and Economic Benefit of Afar Breed Rams Supplemented With Different Protein Sources: The Case of Raya‐Alamata District</article-title>.” <source>African Journal of Agricultural Research</source>
+<volume>10</volume>, no. <issue>21</issue>: <fpage>2248</fpage>–<lpage>2253</lpage>. <pub-id pub-id-type="doi">10.5897/AJAR2015.9553</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0034"><mixed-citation publication-type="journal" id="vms371312-cite-0034">
+<string-name name-style="western">
+<surname>Jackson</surname>, <given-names>P. G. G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P. D.</given-names>
+<surname>Cockcroft</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. W. V.</given-names>
+<surname>Medicine</surname>
+</string-name>. <year>2002</year>. “<article-title>Appendix 2: Laboratory Reference Values: Haematology</article-title>.” <source>Clinical Examination of Farm Animals</source>
+<fpage>302</fpage>. <pub-id pub-id-type="doi">10.1002/9780470752425.app2</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0035"><mixed-citation publication-type="journal" id="vms371312-cite-0035">
+<string-name name-style="western">
+<surname>Johnson</surname>, <given-names>K. A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>D. E.</given-names>
+<surname>Johnson</surname>
+</string-name>. <year>1995</year>. “<article-title>Methane Emissions From Cattle</article-title>.” <source>Journal of Animal Science</source>
+<volume>73</volume>, no. <issue>8</issue>: <fpage>2483</fpage>–<lpage>2492</lpage>. <pub-id pub-id-type="doi">10.2527/1995.7382483x</pub-id>.<pub-id pub-id-type="pmid">8567486</pub-id></mixed-citation></ref><ref id="vms371312-bib-0036"><mixed-citation publication-type="journal" id="vms371312-cite-0036">
+<string-name name-style="western">
+<surname>Karimi</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y. A.</given-names>
+<surname>Alijoo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kazemi‐Bonchenari</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Mirzaei</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Sadri</surname>
+</string-name>. <year>2021</year>. “<article-title>Effects of Supplemental Fat Sources and Forage Feeding Levels on Growth Performance, Nutrient Digestibility, Ruminal Fermentation, and Nitrogen Utilization in Dairy Calves</article-title>.” <source>Animal</source>
+<volume>15</volume>, no. <issue>4</issue>: <elocation-id>100179</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.animal.2021.100179</pub-id>.<pub-id pub-id-type="pmid">33589349</pub-id></mixed-citation></ref><ref id="vms371312-bib-0038"><mixed-citation publication-type="journal" id="vms371312-cite-0038">
+<string-name name-style="western">
+<surname>Kholif</surname>, <given-names>A. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G. A.</given-names>
+<surname>Gouda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Abu Elella</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. K.</given-names>
+<surname>Patra</surname>
+</string-name>. <year>2022</year>. “<article-title>Replacing the Concentrate Feed Mixture With <italic toggle="yes">Moringa oleifera</italic> Leaves Silage and <italic toggle="yes">Chlorella vulgaris</italic> Microalgae Mixture in Diets of Damascus Goats: Lactation Performance, Nutrient Utilization, and Ruminal Fermentation</article-title>.” <source>Animals</source>
+<volume>12</volume>, no. <issue>12</issue>: <fpage>1</fpage>–<lpage>14</lpage>. <pub-id pub-id-type="doi">10.3390/ani12121589</pub-id>.<pub-id pub-id-type="pmcid">PMC9219607</pub-id><pub-id pub-id-type="pmid">35739926</pub-id></mixed-citation></ref><ref id="vms371312-bib-0039"><mixed-citation publication-type="journal" id="vms371312-cite-0039">
+<string-name name-style="western">
+<surname>Kholif</surname>, <given-names>A. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T. A.</given-names>
+<surname>Morsy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. A.</given-names>
+<surname>Gouda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>U. Y.</given-names>
+<surname>Anele</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. L.</given-names>
+<surname>Galyean</surname>
+</string-name>. <year>2016</year>. “<article-title>Effect of Feeding Diets With Processed <italic toggle="yes">Moringa oleifera</italic> Meal as Protein Source in Lactating Anglo‐Nubian Goats</article-title>.” <source>Animal Feed Science and Technology</source>
+<volume>217</volume>: <fpage>45</fpage>–<lpage>55</lpage>. <pub-id pub-id-type="doi">10.1016/j.anifeedsci.2016.04.012</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0041"><mixed-citation publication-type="journal" id="vms371312-cite-0041">
+<string-name name-style="western">
+<surname>Leitanthem</surname>, <given-names>V. K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Chaudhary</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Maiti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Mohini</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Mondal</surname>
+</string-name>. <year>2022</year>. “<article-title>Impact of <italic toggle="yes">Moringa oleifera</italic> Leaves on Nutrient Utilization, Enteric Methane Emissions, and Performance of Goat Kids</article-title>.” <source>Animals</source>
+<volume>13</volume>, no. <issue>1</issue>: <elocation-id>97</elocation-id>. <pub-id pub-id-type="doi">10.3390/ani13010097</pub-id>.<pub-id pub-id-type="pmcid">PMC9817938</pub-id><pub-id pub-id-type="pmid">36611706</pub-id></mixed-citation></ref><ref id="vms371312-bib-0042"><mixed-citation publication-type="book" id="vms371312-cite-0042">
+<string-name name-style="western">
+<surname>Lemus</surname>, <given-names>R.</given-names>
+</string-name> n.d. "<article-title>Hay Storage Dry Matter Losses and Quality Changes</article-title>." <publisher-name>Mississippi State University Extension Service</publisher-name>. Accessed May 21, 2024. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://extension.msstate.edu/sites/default/files/publications/P2540_web.pdf" ext-link-type="uri">https://extension.msstate.edu/sites/default/files/publications/P2540_web.pdf</ext-link>.</mixed-citation></ref><ref id="vms371312-bib-0043"><mixed-citation publication-type="journal" id="vms371312-cite-0043">
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Xu</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>Effect of Dietary Concentrate to Forage Ratio on Growth Performance, Rumen Fermentation and Bacterial Diversity of Tibetan Sheep Under Barn Feeding on the Qinghai‐Tibetan Plateau</article-title>.” <source>PeerJ</source>
+<volume>7</volume>: <elocation-id>e7462</elocation-id>. <pub-id pub-id-type="doi">10.7717/peerj.7462</pub-id>.<pub-id pub-id-type="pmcid">PMC6686838</pub-id><pub-id pub-id-type="pmid">31404417</pub-id></mixed-citation></ref><ref id="vms371312-bib-0044"><mixed-citation publication-type="journal" id="vms371312-cite-0044">
+<string-name name-style="western">
+<surname>Maddur</surname>, <given-names>M. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Lacroix‐Desmazes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Dimitrov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. D.</given-names>
+<surname>Kazatchkine</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Bayry</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. V.</given-names>
+<surname>Kaveri</surname>
+</string-name>. <year>2020</year>. “<article-title>Natural Antibodies: From First‐Line Defense Against Pathogens to Perpetual Immune Homeostasis</article-title>.” <source>Clinical Reviews in Allergy &amp; Immunology</source>
+<volume>58</volume>: <fpage>213</fpage>–<lpage>228</lpage>. <pub-id pub-id-type="doi">10.1007/s12016-019-08746-9</pub-id>.<pub-id pub-id-type="pmid">31161341</pub-id></mixed-citation></ref><ref id="vms371312-bib-0045"><mixed-citation publication-type="journal" id="vms371312-cite-0045">
+<string-name name-style="western">
+<surname>Mamo</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Mengistu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Shenkute</surname>
+</string-name>. <year>2023</year>. “<article-title>Feed Resources Potential, and Nutritional Quality of Major Feed Stuffs in the Three Agro‐Ecological Zone of Mixed Farming System in Arsi Zone</article-title>.” <source>Asian Journal of Research in Animal and Veterinary Sciences</source>
+<volume>6</volume>, no. <issue>3</issue>: <fpage>241</fpage>–<lpage>252</lpage>.</mixed-citation></ref><ref id="vms371312-bib-0046"><mixed-citation publication-type="book" id="vms371312-cite-0046">
+<string-name name-style="western">
+<surname>McDonald</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Edwards</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. F. G.</given-names>
+<surname>Greenhalgh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Morgan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Sinclair</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Wilkinson</surname>
+</string-name>. <year>2021</year>. <source>Animal Nutrition</source>. <publisher-name>Pearson Education</publisher-name>.</mixed-citation></ref><ref id="vms371312-bib-0047"><mixed-citation publication-type="journal" id="vms371312-cite-0047">
+<string-name name-style="western">
+<surname>Melesse</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bezabih</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Adie</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Price–Quality Relationships for the Main Livestock Feed Types in the Ethiopian Feed Market</article-title>.” <source>Frontiers in Animal Science</source>
+<volume>4</volume>: <fpage>1</fpage>–<lpage>12</lpage>. <pub-id pub-id-type="doi">10.3389/fanim.2023.1194974</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0048"><mixed-citation publication-type="journal" id="vms371312-cite-0048">
+<string-name name-style="western">
+<surname>Mohammed</surname>, <given-names>S. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Razzaque</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. E.</given-names>
+<surname>Omar</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W. M.</given-names>
+<surname>Al‐gallaf</surname>
+</string-name>. <year>2016</year>. “<article-title>Biochemical and Hematological Profile of Different Breeds of Goat Maintained Under Intensive Production System</article-title>.” <source>African Journal of Biotechnology</source>
+<volume>15</volume>, no. <issue>24</issue>: <fpage>1253</fpage>–<lpage>1257</lpage>. <pub-id pub-id-type="doi">10.5897/AJB2016.15362</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0049"><mixed-citation publication-type="journal" id="vms371312-cite-0049">
+<string-name name-style="western">
+<surname>Mokoboki</surname>, <given-names>H. K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. N.</given-names>
+<surname>Sebola</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. E.</given-names>
+<surname>Ravhuhali</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Nhlane</surname>
+</string-name>. <year>2019</year>. “<article-title>Chemical Composition, In Vitro Ruminal Dry Matter Degradability and Dry Matter Intake of Some Selected Browse Plants</article-title>.” <source>Cogent Food and Agriculture</source>
+<volume>5</volume>, no. <issue>1</issue>: <elocation-id>1587811</elocation-id>. <pub-id pub-id-type="doi">10.1080/23311932.2019.1587811</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0050"><mixed-citation publication-type="journal" id="vms371312-cite-0050">
+<string-name name-style="western">
+<surname>Morales</surname>, <given-names>S. G. D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R. B.</given-names>
+<surname>Rosales</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. M. B.</given-names>
+<surname>Vergara</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Chirinda</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Arango</surname>
+</string-name>. <year>2021</year>. “<article-title>Feeding Strategies to Increase Nitrogen Retention and Improve Rumen Fermentation and Rumen Microbial Population in Beef Steers Fed With Tropical Forages</article-title>.” <source>Sustainability</source>
+<volume>13</volume>, no. <issue>18</issue>: <elocation-id>10312</elocation-id>. <pub-id pub-id-type="doi">10.3390/su131810312</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0052"><mixed-citation publication-type="journal" id="vms371312-cite-0052">
+<string-name name-style="western">
+<surname>Orzuna‐Orzuna</surname>, <given-names>J. F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Dorantes‐Iturbide</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Lara‐Bueno</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. D.</given-names>
+<surname>Mendoza‐Martínez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. A.</given-names>
+<surname>Miranda‐Romero</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. A.</given-names>
+<surname>Hernández‐García</surname>
+</string-name>. <year>2021</year>. “<article-title>Effects of Dietary Tannins' Supplementation on Growth Performance, Rumen Fermentation and Enteric Methane Emissions in Beef Cattle: A Meta‐Analysis</article-title>.” <source>Sustainability</source>
+<volume>13</volume>, no. <issue>13</issue>: <fpage>7410</fpage>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.mdpi.com/2071-1050/13/13/7410" ext-link-type="uri">https://www.mdpi.com/2071‐1050/13/13/7410</ext-link>.</mixed-citation></ref><ref id="vms371312-bib-0053"><mixed-citation publication-type="journal" id="vms371312-cite-0053">
+<string-name name-style="western">
+<surname>Paswan</surname>, <given-names>J. K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Kumar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kumar</surname>
+</string-name>, <string-name name-style="western">
+<surname>Chandramoni</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kumar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Kumar</surname>
+</string-name>, et al. <year>2016</year>. “<article-title>Effect of Feeding <italic toggle="yes">Acacia nilotica</italic> Pod Meal on Hematobiochemical Profile and Fecal Egg Count in Goats</article-title>.” <source>Veterinary World</source>
+<volume>9</volume>, no. <issue>12</issue>: <fpage>1400</fpage>–<lpage>1406</lpage>. <pub-id pub-id-type="doi">10.14202/vetworld.2016.1400-1406</pub-id>.<pub-id pub-id-type="pmcid">PMC5234054</pub-id><pub-id pub-id-type="pmid">28096612</pub-id></mixed-citation></ref><ref id="vms371312-bib-0054"><mixed-citation publication-type="book" id="vms371312-cite-0054">
+<string-name name-style="western">
+<surname>Radostits</surname>, <given-names>O. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C. C.</given-names>
+<surname>Gay</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. W.</given-names>
+<surname>Hinchcliff</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. D.</given-names>
+<surname>Constable</surname>
+</string-name>. <year>2006</year>. <source>Veterinary Medicine E‐Book: A Textbook of the Diseases of Cattle, Horses, Sheep, Pigs and Goats</source>. <edition>10th ed.</edition>
+<publisher-name>Elsevier</publisher-name>.</mixed-citation></ref><ref id="vms371312-bib-0055"><mixed-citation publication-type="journal" id="vms371312-cite-0055">
+<string-name name-style="western">
+<surname>Singh</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Singh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Koli</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Nutrient and Rumen Fermentation Studies of Indian Pasture Legumes for Sustainable Animal Feed Utilisation in Semiarid Areas</article-title>.” <source>Animals</source>
+<volume>13</volume>, no. <issue>23</issue>: <elocation-id>3676</elocation-id>. <pub-id pub-id-type="doi">10.3390/ani13233676</pub-id>.<pub-id pub-id-type="pmcid">PMC10705723</pub-id><pub-id pub-id-type="pmid">38067027</pub-id></mixed-citation></ref><ref id="vms371312-bib-0056"><mixed-citation publication-type="journal" id="vms371312-cite-0056">
+<string-name name-style="western">
+<surname>Sisay</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Negesse</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Nurfeta</surname>
+</string-name>. <year>2018</year>. “<article-title>Short Chain Fatty Acid Production, Organic Matter Digestibility and Metabolisable Energy Content of Indigenous Browses From Ethiopian Rift Valley</article-title>.” <source>IOSR Journal of Agriculture and Veterinary Science (IOSR‐JAVS)</source>
+<volume>11</volume>, no. <issue>1</issue>: <fpage>61</fpage>–<lpage>68</lpage>. <pub-id pub-id-type="doi">10.9790/2380-1101016168</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0057"><mixed-citation publication-type="journal" id="vms371312-cite-0057">
+<string-name name-style="western">
+<surname>Sisay</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Negesse</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Nurfeta</surname>
+</string-name>. <year>2022</year>. “<article-title>Effects of Supplementation of Different Indigenous Species of Browses to Arsi–Bale Yearling Goats on Feed Intake, Growth Performance, and Helminthes Loads</article-title>.” <source>Ethiopian Veterinary Journal</source>
+<volume>26</volume>, no. <issue>2</issue>: <fpage>1</fpage>–<lpage>17</lpage>. <pub-id pub-id-type="doi">10.4314/evj.v26i2.1</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0058"><mixed-citation publication-type="journal" id="vms371312-cite-0058">
+<string-name name-style="western">
+<surname>Sorg</surname>, <given-names>D.</given-names>
+</string-name>
+<year>2021</year>. “<article-title>Measuring Livestock CH<sub>4</sub> Emissions With the Laser Methane Detector: A Review</article-title>.” <source>Methane</source>
+<volume>1</volume>, no. <issue>1</issue>: <fpage>38</fpage>–<lpage>57</lpage>. <pub-id pub-id-type="doi">10.3390/methane1010004</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0059"><mixed-citation publication-type="book" id="vms371312-cite-0059">
+<string-name name-style="western">
+<surname>Stockham</surname>, <given-names>S. L.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Scott</surname>
+</string-name>. <year>2024</year>. <source>Fundamentals of Veterinary Clinical Pathology</source>. <publisher-name>John Wiley &amp; Sons</publisher-name>.</mixed-citation></ref><ref id="vms371312-bib-0060"><mixed-citation publication-type="book" id="vms371312-cite-0060">
+<string-name name-style="western">
+<surname>Tamrat</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bimrew</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Yeshambel</surname>
+</string-name>. <year>2020</year>. "<article-title>The Effects of Fertilizer Type, Rate, and Harvesting Date on Morphological Characteristics, Biomass Yield and Chemical Composition of Natural Pasture in Farta District</article-title>." Master's thesis, <publisher-name>Bahir Dar University</publisher-name>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.handle.net/123456789/11479" ext-link-type="uri">http://hdl.handle.net/123456789/11479</ext-link>.</mixed-citation></ref><ref id="vms371312-bib-0061"><mixed-citation publication-type="journal" id="vms371312-cite-0061">
+<string-name name-style="western">
+<surname>Tasse</surname>, <given-names>A. M. T.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Kurniawan</surname>
+</string-name>. <year>2021</year>. “<article-title>
+<italic toggle="yes">Bauhinia purpurea</italic> L. Leaves Meal as Goat Feed</article-title>.” <source>IOP Conference Series: Earth and Environmental Science</source>
+<fpage>788</fpage>. <pub-id pub-id-type="doi">10.1088/1755-1315/788/1/012049</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0062"><mixed-citation publication-type="journal" id="vms371312-cite-0062">
+<string-name name-style="western">
+<surname>Tekliye</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Mekuriaw</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Asmare</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Mehret</surname>
+</string-name>. <year>2018</year>. “<article-title>Nutrient Intake, Digestibility, Growth Performance and Carcass Characteristics of Farta Sheep Fed Urea‐Treated Rice Straw Supplemented With Graded Levels of Dried <italic toggle="yes">Sesbania sesban</italic> Leaves</article-title>.” <source>Agriculture and Food Security</source>
+<volume>7</volume>, no. <issue>1</issue>: <fpage>1</fpage>–<lpage>10</lpage>. <pub-id pub-id-type="doi">10.1186/s40066-018-0226-9</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0063"><mixed-citation publication-type="journal" id="vms371312-cite-0063">
+<string-name name-style="western">
+<surname>Van Soest</surname>, <given-names>P. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. B.</given-names>
+<surname>Robertson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B. A.</given-names>
+<surname>Lewis</surname>
+</string-name>. <year>1991</year>. “<article-title>Methods for Dietary Fiber, Neutral Detergent Fiber, and Nonstarch Polysaccharides in Relation to Animal Nutrition</article-title>.” <source>Journal of Dairy Science</source>
+<volume>74</volume>, no. <issue>10</issue>: <fpage>3583</fpage>–<lpage>3597</lpage>. <pub-id pub-id-type="doi">10.3168/jds.S0022-0302(91)78551-2</pub-id>.<pub-id pub-id-type="pmid">1660498</pub-id></mixed-citation></ref><ref id="vms371312-bib-0064"><mixed-citation publication-type="journal" id="vms371312-cite-0064">
+<string-name name-style="western">
+<surname>Vargas</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Ungerfeld</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Muñoz</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Dilorenzo</surname>
+</string-name>. <year>2022</year>. “<article-title>Feeding Strategies to Mitigate Enteric Methane Emission From Ruminants in Grassland Systems</article-title>.” <source>Animals</source>
+<volume>12</volume>, no. <issue>9</issue>: <fpage>1</fpage>–<lpage>13</lpage>. <pub-id pub-id-type="doi">10.3390/ani12091132</pub-id>.<pub-id pub-id-type="pmcid">PMC9099456</pub-id><pub-id pub-id-type="pmid">35565559</pub-id></mixed-citation></ref><ref id="vms371312-bib-0065"><mixed-citation publication-type="journal" id="vms371312-cite-0065">
+<string-name name-style="western">
+<surname>Vorobyov</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Vorobyov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Polkovnichenko</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Safonov</surname>
+</string-name>. <year>2019</year>. “<article-title>Evaluation of Hematological and Metabolic Parameters in Small Ruminants With Trace Elements Deficiency Under Different Biogeochemical Conditions</article-title>.” <source>World's Veterinary Journal</source>
+<volume>9</volume>, no. <issue>4</issue>: <fpage>311</fpage>–<lpage>316</lpage>. <pub-id pub-id-type="doi">10.36380/scil.2019.wvj39</pub-id>.</mixed-citation></ref><ref id="vms371312-bib-0066"><mixed-citation publication-type="journal" id="vms371312-cite-0066">
+<string-name name-style="western">
+<surname>Worku</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Animut</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Urge</surname>
+</string-name>. <year>2015</year>. “<article-title>Supplementing Rice Bran, Sesbania (<italic toggle="yes">Sesbania sesban</italic>) Leaf and Their Mixtures on Digestibility and Performance of Kaffa Sheep Fed Native Grass Hay</article-title>.” <source>International Journal of Agricultural Science Research</source>
+<volume>4</volume>, no. <issue>3</issue>: <fpage>57</fpage>–<lpage>66</lpage>.</mixed-citation></ref><ref id="vms371312-bib-0068"><mixed-citation publication-type="journal" id="vms371312-cite-0068">
+<string-name name-style="western">
+<surname>Yeshambel</surname>, <given-names>M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bimrew</surname>
+</string-name>. <year>2018</year>. “<article-title>Nutrient Intake, Digestibility and Growth Performance of Washera Lambs Fed Natural Pasture Hay Supplemented With Graded Levels of <italic toggle="yes">Ficus thonningii</italic> (Chibha) Leaves as Replacement for Concentrate Mixture</article-title>.” <source>Agriculture &amp; Food Security</source>
+<volume>7</volume>: <fpage>1</fpage>–<lpage>8</lpage>. <pub-id pub-id-type="doi">10.1186/s40066-018-0182-4</pub-id>.</mixed-citation></ref></ref-list></back></article>

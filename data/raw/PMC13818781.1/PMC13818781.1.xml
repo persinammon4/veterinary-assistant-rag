@@ -1,0 +1,1821 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article xml:lang="en" article-type="review-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Gut Microbes</journal-id><journal-id journal-id-type="iso-abbrev">Gut Microbes</journal-id><journal-id journal-id-type="pmc-domain-id">1365</journal-id><journal-id journal-id-type="pmc-domain">gmic</journal-id><journal-id journal-id-type="nlm-id">101495343</journal-id><journal-title-group><journal-title>Gut Microbes</journal-title></journal-title-group><issn pub-type="ppub">1949-0976</issn><issn pub-type="epub">1949-0984</issn><publisher><publisher-name>Taylor &amp; Francis</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13818781</article-id><article-id pub-id-type="pmcid-ver">PMC13818781.1</article-id><article-id pub-id-type="pmcaid">13818781</article-id><article-id pub-id-type="pmcaiid">13818781</article-id><article-id pub-id-type="pmid">43099776</article-id><article-id pub-id-type="doi">10.1080/19490976.2026.2761699</article-id><article-id pub-id-type="publisher-id">2761699</article-id><article-version-alternatives><article-version article-version-type="pmc-version">1</article-version><article-version article-version-type="VoR" vocab="JAV" vocab-identifier="http://www.niso.org/publications/rp/RP-8-2008.pdf" vocab-term="Version of Record">Version of Record</article-version></article-version-alternatives><article-categories><subj-group subj-group-type="heading"><subject>Review Article</subject></subj-group><subj-group subj-group-type="article-type"><subject>Review Article</subject></subj-group></article-categories><title-group><article-title>The bile acid-microbiome-immunity axis in dogs: bile salt hydrolases at the interface of microbial metabolism and intestinal homeostasis</article-title><alt-title alt-title-type="left-running-head">M. A. GALLOSO-HERNÁNDEZ ET AL.</alt-title><alt-title alt-title-type="right-running-head">GUT MICROBES</alt-title></title-group><contrib-group><contrib contrib-type="author"><name name-style="western"><surname>Galloso-Hernández</surname><given-names initials="MA">Maykel A.</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Data curation" vocab-term-identifier="https://credit.niso.org/contributor-roles/data-curation/">Data curation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Investigation" vocab-term-identifier="https://credit.niso.org/contributor-roles/investigation/">Investigation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology/">Methodology</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing – review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role><xref rid="aff1" ref-type="aff">a</xref><xref rid="aff2" ref-type="aff">b</xref><xref rid="fn1" ref-type="author-notes">1</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8660-730X</contrib-id><name name-style="western"><surname>Cabezas-Cruz</surname><given-names initials="A">Alejandro</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Formal analysis" vocab-term-identifier="https://credit.niso.org/contributor-roles/formal-analysis/">Formal analysis</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Project administration" vocab-term-identifier="https://credit.niso.org/contributor-roles/project-administration/">Project administration</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Supervision" vocab-term-identifier="https://credit.niso.org/contributor-roles/supervision/">Supervision</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing – original draft" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-original-draft/">Writing – original draft</role><xref rid="aff3" ref-type="aff">c</xref><xref rid="cor0001" ref-type="corresp">*</xref><xref rid="fn1" ref-type="author-notes">1</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5586-9569</contrib-id><name name-style="western"><surname>Maitre</surname><given-names initials="A">Apolline</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Data curation" vocab-term-identifier="https://credit.niso.org/contributor-roles/data-curation/">Data curation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology/">Methodology</role><xref rid="aff2" ref-type="aff">b</xref><xref rid="aff3" ref-type="aff">c</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0002-8962-2158</contrib-id><name name-style="western"><surname>Kratou</surname><given-names initials="M">Myriam</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing – review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role><xref rid="aff2" ref-type="aff">b</xref><xref rid="aff4" ref-type="aff">d</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0000-6358-1197</contrib-id><name name-style="western"><surname>Oliveira</surname><given-names initials="D">Damien</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Investigation" vocab-term-identifier="https://credit.niso.org/contributor-roles/investigation/">Investigation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology/">Methodology</role><xref rid="aff3" ref-type="aff">c</xref><xref rid="aff5" ref-type="aff">e</xref><xref rid="aff6" ref-type="aff">f</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3935-5728</contrib-id><name name-style="western"><surname>Polack</surname><given-names initials="B">Bruno</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing – review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role><xref rid="aff3" ref-type="aff">c</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-1689-1023</contrib-id><name name-style="western"><surname>Mammeri</surname><given-names initials="M">Mohamed</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing – review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role><xref rid="aff3" ref-type="aff">c</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7140-6417</contrib-id><name name-style="western"><surname>Florent</surname><given-names initials="I">Isabelle</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing – review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role><xref rid="aff5" ref-type="aff">e</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6020-2128</contrib-id><name name-style="western"><surname>Wu-Chuang</surname><given-names initials="A">Alejandra</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing – review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role><xref rid="aff2" ref-type="aff">b</xref><xref rid="aff7" ref-type="aff">g</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5786-1114</contrib-id><name name-style="western"><surname>Obregon</surname><given-names initials="D">Dasiel</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology/">Methodology</role><xref rid="aff2" ref-type="aff">b</xref><xref rid="aff8" ref-type="aff">h</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-7525-3131</contrib-id><name name-style="western"><surname>Bermúdez-Humarán</surname><given-names initials="LG">Luis G.</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Formal analysis" vocab-term-identifier="https://credit.niso.org/contributor-roles/formal-analysis/">Formal analysis</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Supervision" vocab-term-identifier="https://credit.niso.org/contributor-roles/supervision/">Supervision</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Visualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/visualization/">Visualization</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing – review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role><xref rid="aff6" ref-type="aff">f</xref><xref rid="cor0001" ref-type="corresp">*</xref></contrib><aff id="aff1">
+<label>a</label>
+<institution>Clínica Veterinaria Mungia</institution>, <city>Mungia</city>, <state>Bizkaia</state>, <country>Spain</country>
+</aff><aff id="aff2">
+<label>b</label>
+<institution>microXpace, Genopole Enterprises</institution>, <city>Évry-Courcouronnes</city>, <country>France</country>
+</aff><aff id="aff3">
+<label>c</label>
+<institution>Laboratoire de Santé Animale, Anses, INRAE, Ecole Nationale Vétérinaire d'Alfort, UMR BIPAR</institution>, <city>Maisons-Alfort</city>, <country>France</country>
+</aff><aff id="aff4">
+<label>d</label>
+<institution>Laboratory of Microbiology, National School of Veterinary Medicine of Sidi Thabet, University of Manouba</institution>, <city>Manouba</city>, <country>Tunisia</country>
+</aff><aff id="aff5">
+<label>e</label>
+<institution>UMR 7245, Centre National de La Recherche Scientifique, Muséum National d'Histoire Naturelle, Sorbonne Universités</institution>, <city>Paris</city>, <country>France</country>
+</aff><aff id="aff6">
+<label>f</label>
+<institution>Université Paris-Saclay, INRAE, AgroParisTech, Micalis Institute</institution>, <city>Jouy-en-Josas</city>, <country>France</country>
+</aff><aff id="aff7">
+<label>g</label>
+<institution>Facultad de Ciencias Químicas, Universidad Nacional de Asunción</institution>, <city>San Lorenzo</city>, <country>Paraguay</country>
+</aff><aff id="aff8">
+<label>h</label>
+<institution>School of Environmental Sciences, University of Guelph</institution>, <city>Guelph</city>, <state>Ontario</state>, <country>Canada</country>
+</aff></contrib-group><author-notes><corresp id="cor0001">
+<bold>CONTACT</bold> Alejandro Cabezas-Cruz <email xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="alejandro.cabezas@vet-alfort.fr">alejandro.cabezas@vet-alfort.fr</email>
+<institution>Laboratoire de Santé Animale, Anses, INRAE, Ecole Nationale Vétérinaire d'Alfort, UMR BIPAR, 94700</institution>, <city>Maisons-Alfort</city>, <country>France</country>; Luis G. Bermúdez-Humarán <email xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="luis.bermudez@inrae.fr">luis.bermudez@inrae.fr</email>
+<institution>Micalis Institute, Domain de Vilvert, Université Paris-Saclay, INRAE, AgroParisTech</institution>, <postal-code>78350</postal-code>, <city>Jouy-en-Josas</city>, <country>France</country>
+</corresp><fn id="fn1"><label>
+<sup>1</sup>
+</label><p>Equal contribution.</p></fn></author-notes><pub-date date-type="pub" publication-format="electronic"><day>26</day><month>11</month><year>2026</year></pub-date><pub-date date-type="collection" publication-format="electronic"><year>2026</year></pub-date><volume>18</volume><issue>1</issue><issue-id pub-id-type="pmc-issue-id">502786</issue-id><elocation-id>2761699</elocation-id><pub-history><event event-type="pmc-release"><date><day>26</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>01</day><month>12</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-12-01 11:13:11.783"><day>01</day><month>12</month><year>2026</year></date></event><event event-type="received"><date><day>26</day><month>5</month><year>2026</year></date></event><event event-type="revised"><date><day>14</day><month>10</month><year>2026</year></date></event><event event-type="accepted"><date><day>5</day><month>11</month><year>2026</year></date></event><event event-type="tagger"><event-desc>MPS</event-desc><date><day>17</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement>© 2026 The Author(s). Published with license by Taylor &amp; Francis Group, LLC.</copyright-statement><copyright-year>2026</copyright-year><copyright-holder>The Author(s)</copyright-holder><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an Open Access article distributed under the terms of the Creative Commons Attribution License (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link>), which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited. The terms on which this article has been published allow the posting of the Accepted Manuscript in a repository by the author(s) or with their consent.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="KGMI_18_2761699.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="KGMI_18_2761699.pdf"/><abstract><title>Abstract</title><p>Dogs have bile acid pools and gut microbiota that differ from those of humans and rodents, on which most models of bile acids, the microbiome, and immune signaling are based. This review summarizes canine evidence and uses comparative data where canine mechanisms remain unresolved. Microbial bile salt hydrolases deconjugate the taurine-conjugated canine bile acid pool, enabling transformations that impact microbial fitness, intestinal physiology, and FXR and TGR5 signaling. Acute diarrhea and chronic enteropathy are associated with reduced <italic toggle="yes">Peptacetobacter hiranonis</italic> and <italic toggle="yes">baiCD</italic> abundance, increased primary bile acids, and decreased secondary fecal bile acids. However, fecal profiles may not represent other intestinal or systemic compartments. Diet also modifies microbial communities and bile acid metabolism. We distinguish direct canine evidence from cross-species inference and identify priorities for spatial and causal studies. Finally, we examine biomarker and therapeutic opportunities, highlighting <italic toggle="yes">Lactobacillus johnsonii</italic> CNCM I-4884 in canine giardiasis as a focused translational example without implying broad efficacy.</p></abstract><kwd-group kwd-group-type="author"><title>Keywords</title><kwd>Bile acids</kwd><kwd>bile salt hydrolase (BSH)</kwd><kwd>canine gut health</kwd><kwd>gastrointestinal disease</kwd><kwd><italic toggle="yes">Giardia</italic></kwd><kwd>intestinal dysbiosis</kwd><kwd>metabolites</kwd><kwd>microbiota</kwd></kwd-group><support-group><funding-group><award-group><funding-source>
+<institution-wrap><institution>This research was partly funded by the French Agence Nationale de la Recherche</institution></institution-wrap>
+</funding-source><award-id>ANR-23-CE18-0022</award-id></award-group><award-group><funding-source>
+<institution-wrap><institution>Agence Nationale de la Recherche (ANR)</institution></institution-wrap>
+</funding-source><award-id>ANR-23-CE18-0022</award-id></award-group><funding-statement>This research was partly funded by the French Agence Nationale de la Recherche (ANR-23-CE18-0022).</funding-statement></funding-group></support-group><counts><fig-count count="3"/><table-count count="2"/><equation-count count="0"/><ref-count count="67"/><page-count count="14"/><word-count count="5826"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec sec-type="intro" disp-level="1" id="s0001"><title>Introduction</title><p>Gastrointestinal disorders represent one of the most frequent clinical challenges in canine veterinary practice,<xref rid="cit0001" ref-type="bibr">
+<sup>1</sup>
+</xref> accounting for a substantial proportion of consultations and contributing significantly to morbidity in dogs.<xref rid="cit0002" ref-type="bibr">
+<sup>2</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0003" ref-type="bibr">
+<sup>3</sup>
+</xref> Chronic enteropathies, recurrent diarrhea, food-responsive enteropathies, and parasitic infections are particularly prevalent and often require long-term management. Although clinically heterogeneous, these conditions are increasingly associated with alterations in gut microbiota composition and function, commonly referred to as dysbiosis.<xref rid="cit0004" ref-type="bibr">
+<sup>4</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0005" ref-type="bibr">
+<sup>5</sup>
+</xref> These observations have shifted the focus of research from essentially descriptive analyzes of microbial composition toward a more functional understanding of host-microbe interactions in intestinal physiology and disease.</p><p>Advances in high-throughput sequencing technologies, including 16S rRNA gene profiling and metagenomics, have provided detailed insights into the structure of the canine gut microbiome. This complex ecosystem is predominantly composed of members of the phyla Firmicutes, Bacteroidetes, Fusobacteria, and Proteobacteria,<xref rid="cit0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0007" ref-type="bibr">
+<sup>7</sup>
+</xref> which have more recently been reclassified under updated genome-based taxonomies as Bacillota, Bacteroidota, Fusobacteriota, and Pseudomonadota, respectively, according to the Genome Taxonomy Database (GTDB) framework. Beyond their taxonomic composition, these microbial communities play a fundamental role in host physiology through the transformation of dietary substrates and host-derived compounds into a wide array of bioactive metabolites.<xref rid="cit0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0009" ref-type="bibr">
+<sup>9</sup>
+</xref> As a result, increasing attention has been focused on microbial metabolic functions and microbiota-driven biochemical networks, which are key determinants of host health. Among these, bile acids have emerged as prominent host-derived metabolites whose composition and biological activity are extensively modified by the intestinal microbiota.<xref rid="cit0010" ref-type="bibr">
+<sup>10</sup>
+</xref> Synthesized in the liver from cholesterol, conjugated to amino acids (primarily taurine in dogs), and secreted into the intestinal lumen, bile acids are essential for lipid digestion and absorption.<xref rid="cit0011" ref-type="bibr">
+<sup>11</sup>
+</xref> In addition, beyond their classical role as digestive detergents, bile acids are now understood to function as signaling molecules that regulate host metabolism, immune responses, and cellular homeostasis through nuclear and membrane receptors, including the farnesoid X receptor (FXR) and the G protein-coupled bile acid receptor TGR5.<xref rid="cit0012" ref-type="bibr">
+<sup>12-14</sup>
+</xref>
+</p><p>In the intestine, primary bile acids undergo microbial transformation into secondary bile acids with distinct biochemical and signaling properties.<xref rid="cit0015" ref-type="bibr">
+<sup>15</sup>
+</xref> A key initiating step is catalyzed by bile salt hydrolases (BSHs), bacterial enzymes that deconjugate bile acids by cleaving the amide bond in conjugated bile acids to release unconjugated bile acids, thereby enabling subsequent microbial transformations, including dehydroxylation and oxidation.<xref rid="cit0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0017" ref-type="bibr">
+<sup>17</sup>
+</xref> BSH activities therefore serve as an important gateway to subsequent microbial bile acid transformations and can influence, without independently determining, the composition and functional properties of the intestinal bile acid pool.<xref rid="cit0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+</p><p>The interaction between bile acids and gut microbiota is inherently bidirectional. While microbial enzymes remodel bile acid composition, bile acids themselves exert selective antimicrobial pressures that influence microbial community structure and function.<xref rid="cit0019" ref-type="bibr">
+<sup>19</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0020" ref-type="bibr">
+<sup>20</sup>
+</xref> Importantly, microbiota-derived bile acid metabolites can modulate host immune responses through FXR- and TGR5-dependent signaling pathways, thereby linking microbial metabolism directly to mucosal immunity and intestinal homeostasis. <xref rid="cit0021" ref-type="bibr">
+<sup>21</sup>
+</xref>
+</p><p>Despite growing recognition of bile acid-microbiota interactions in human health and disease, their relevance in canine intestinal physiology remains comparatively underexplored. Dogs exhibit distinct features in bile acid metabolism, including a predominance of taurine-conjugated bile acids and species-specific microbial communities with unique metabolic capabilities.<xref rid="cit0022" ref-type="bibr">
+<sup>22</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0023" ref-type="bibr">
+<sup>23</sup>
+</xref> These characteristics suggest that microbiota-driven bile acid transformations may have specific functional consequences in the canine gut. A deeper understanding of these processes is therefore essential to elucidate the mechanisms underlying digestive stability, susceptibility to disease, and responses to therapeutic interventions in dogs.</p><p>In this review, we summarize current knowledge on microbial bile acid metabolism with a particular emphasis on BSHs as key microbial effectors at the interface between microbiota and host metabolism. We examine how BSH-mediated transformations influence microbial ecology, host signaling pathways, and mucosal immune responses in the canine gastrointestinal tract. Furthermore, we examine studies of BSH-producing lactobacilli, using <italic toggle="yes">Lactobacillus johnsonii</italic> CNCM I-4884 and canine giardiasis as a focused mechanistic and translational example, without extrapolating these findings to efficacy across canine gastrointestinal diseases. Finally, we propose a conceptual framework in which these interactions form a bile acid-microbiome-immunity axis, a regulatory network through which microbiota-driven metabolism of bile acids contributes to intestinal homeostasis and offers new opportunities for biomarker discovery and microbiome-targeted therapies in veterinary and comparative medicine.</p><p>Accordingly, the following sections analyze the sequential processes that determine bile acid pooling in dogs, from hepatic synthesis and gastrointestinal distribution to microbial transformation and its subsequent effects on microbial ecology and host signaling.</p></sec><sec disp-level="1" id="s0002"><title>Bile acid synthesis and gastrointestinal distribution in dogs</title><p>In mammals, bile acids are synthesized from cholesterol in hepatocytes through multiple enzymatic routes, principally the classical (neutral) and alternative (acidic) pathways.<xref rid="cit0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0024" ref-type="bibr">
+<sup>24</sup>
+</xref> Cholesterol 7α-hydroxylase (CYP7A1) catalyzes the rate-limiting 7α-hydroxylation of cholesterol in the classical pathway.<xref rid="cit0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0024" ref-type="bibr">
+<sup>24</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0025" ref-type="bibr">
+<sup>25</sup>
+</xref> Additional enzymes, including sterol 12α-hydroxylase (CYP8B1), influence primary bile acid composition by controlling the balance between 12α-hydroxylated bile acids, such as cholic acid (CA), and non-12α-hydroxylated bile acids, such as chenodeoxycholic acid (CDCA).<xref rid="cit0013" ref-type="bibr">
+<sup>13</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0022" ref-type="bibr">
+<sup>22</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0024" ref-type="bibr">
+<sup>24</sup>
+</xref>
+</p><p>In dogs, hepatic bile acid synthesis follows these conserved mammalian pathways, although species-specific conjugation patterns shape downstream bile acid composition (<xref rid="f0001" ref-type="fig">Figure 1</xref>).<xref rid="cit0026" ref-type="bibr">
+<sup>26</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0027" ref-type="bibr">
+<sup>27</sup>
+</xref> After synthesis, primary bile acids are conjugated with amino acids in hepatocytes before biliary secretion. Whereas humans conjugate bile acids with both glycine and taurine, dogs conjugate bile acids predominantly with taurine; accordingly, taurocholic acid and taurochenodeoxycholic acid represent major circulating taurine-conjugated primary bile acids.<xref rid="cit0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0022" ref-type="bibr">
+<sup>22</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0026" ref-type="bibr">
+<sup>26</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0027" ref-type="bibr">
+<sup>27</sup>
+</xref> Taurine conjugation lowers the pKa of bile acids, maintaining them predominantly ionized at intestinal pH and limiting their passive diffusion across the proximal intestinal epithelium.<xref rid="cit0011" ref-type="bibr">
+<sup>11</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0025" ref-type="bibr">
+<sup>25</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0027" ref-type="bibr">
+<sup>27</sup>
+</xref>
+</p><fig position="float" id="f0001" orientation="portrait"><label>Figure 1.</label><caption><p>The bile acid-microbiome-immunity axis in the canine intestine. Left: In dogs, bile acids are synthesized from cholesterol in the liver and conjugated predominantly with taurine before being secreted into the intestinal lumen. Conjugated bile acids facilitate lipid digestion and exert antimicrobial pressure that shapes microbial colonization. Center: In the intestinal lumen, microbiota-driven enzymatic activities-particularly BSHs-deconjugate bile acids, releasing taurine and generating free bile acids that can undergo further microbial transformations, including 7α-dehydroxylation, leading to the formation of secondary bile acids such as lithocholic acid (LCA) and deoxycholic acid (DCA). Right: Bile acids and their microbial derivatives can signal through receptors such as FXR and TGR5 in epithelial and immune cells, with potential effects on epithelial barrier integrity, inflammatory signaling, and immune responses. These receptor-mediated mechanisms are well established in other mammalian systems but remain incompletely characterized in dogs.</p></caption><alt-text>A schematic illustrating the bile acid-microbiome-immunity axis in the canine intestine across four detailed panels.</alt-text><long-desc>The pathway diagram illustrates the bile acid-microbiome-immunity axis in the canine intestine, with four detailed panels linked to specific organs in a dog anatomy diagram. The left panel, labeled Hepatocytes, shows Cholesterol converting to Primary bile acids (cholic acid (CA), chenodeoxycholic acid (CDCA)) via CYP7A1, which then conjugate with Taurine to form Conjugated bile acids. The center panel, labeled Gut lumen, shows Conjugated bile acids entering from the left. They exert antimicrobial pressure and aid in lipid digestion. Microbiota-driven enzymatic activities, including bile salt hydrolase (BSH) and bai 7 alpha-dehydroxylation, transform these into Free bile acids and then Secondary bile acids (lithocholic acid (LCA), deoxycholic acid (DCA)). The right panel shows these bile acids and their derivatives signaling through receptors Takeda G protein-coupled receptor 5 (TGR5) and farnesoid X receptor (FXR) in Enterocytes and Immune cells. This signaling is linked to Epithelial barrier function, Inflammatory signaling, and Immune regulation. Circles with a solid fill represent Cholesterol and Secondary bile acids (LCA, DCA). Circles with a different solid fill represent Primary bile acids (CA, CDCA) and free bile acids. Circles with a dotted pattern represent Conjugated bile acids. Small circles represent Taurine.</long-desc><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="color" position="float" orientation="portrait" xlink:href="KGMI_A_2761699_F0001_C.webp"/></fig><p>Following conjugation, bile acids are actively secreted from hepatocytes into bile canaliculi, primarily via the ATP-dependent bile salt export pump (BSEP). Bile is subsequently stored and concentrated in the gallbladder and released into the duodenum in response to postprandial cholecystokinin stimulation.<xref rid="cit0012" ref-type="bibr">
+<sup>12</sup>
+</xref> In the intestinal lumen, bile acids promote the formation of mixed micelles, facilitating the solubilization and absorption of dietary lipids and fat-soluble vitamins.<xref rid="cit0028" ref-type="bibr">
+<sup>28</sup>
+</xref>
+</p><p>The enterohepatic circulation is a highly efficient recycling system in mammals, recovering approximately 95% of bile acids secreted into the intestine and returning them to the liver via the portal circulation.<xref rid="cit0011" ref-type="bibr">
+<sup>11</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0029" ref-type="bibr">
+<sup>29</sup>
+</xref> In dogs, active bile acid reabsorption occurs primarily in the ileum, where the apical sodium-dependent bile acid transporter (ASBT) mediates sodium-dependent uptake of conjugated bile acids across the apical membrane of enterocytes.<xref rid="cit0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0025" ref-type="bibr">
+<sup>25</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0030" ref-type="bibr">
+<sup>30</sup>
+</xref> Bile acids are subsequently exported across the basolateral membrane by the organic solute transporter OSTα/OSTβ into the portal circulation and returned to hepatocytes for recycling into bile.<xref rid="cit0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0013" ref-type="bibr">
+<sup>13</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0025" ref-type="bibr">
+<sup>25</sup>
+</xref>
+</p><p>Repeated enterohepatic cycling conserves the host bile acid pool, whereas the small fraction that escapes active ileal uptake reaches the colon and becomes available for microbial transformation. These transformations diversify the bile acid pool, and some resulting secondary bile acids can be passively absorbed from the colon and re-enter the enterohepatic circulation.<xref rid="cit0015" ref-type="bibr">
+<sup>15</sup>
+</xref> The physiological organization of this host-microbial bile acid pathway in the canine intestine, from hepatic synthesis and taurine conjugation to intestinal microbial transformation and downstream host signaling, is summarized in <xref rid="f0001" ref-type="fig">Figure 1</xref>.</p><p>Bile acid concentration and conjugation status, microbial community structure, and transit time vary markedly along the gastrointestinal tract. In dogs, the duodenum and jejunum are exposed to predominantly taurine-conjugated bile acids and contain less diverse microbial communities than the colon.<xref rid="cit0007" ref-type="bibr">
+<sup>7</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0025" ref-type="bibr">
+<sup>25</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0027" ref-type="bibr">
+<sup>27</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0031" ref-type="bibr">
+<sup>31</sup>
+</xref> BSH-expressing bacteria in these proximal compartments may therefore modify the fraction of bile acids that remains conjugated before active ileal uptake.<xref rid="cit0019" ref-type="bibr">
+<sup>19</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0026" ref-type="bibr">
+<sup>26</sup>
+</xref> However, the contribution of small-intestinal BSH activity to total intestinal bile acid deconjugation has not yet been quantified in dogs.</p><p>The distal ileum is the principal site of active bile acid reabsorption through the apical sodium-dependent bile acid transporter (ASBT).<xref rid="cit0025" ref-type="bibr">
+<sup>25</sup>
+</xref> Bile acids that escape ileal uptake enter the colon, where higher microbial density and longer residence time favor deconjugation, HSDH-mediated oxidation and epimerization, and bai-dependent 7α-dehydroxylation.<xref rid="cit0015" ref-type="bibr">
+<sup>15</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0025" ref-type="bibr">
+<sup>25</sup>
+</xref> In dogs, fecal concentrations of unconjugated secondary bile acids correlate with the abundance of <italic toggle="yes">Peptacetobacter hiranonis</italic> and the <italic toggle="yes">baiCD</italic> gene.<xref rid="cit0032" ref-type="bibr">
+<sup>32</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0033" ref-type="bibr">
+<sup>33</sup>
+</xref> Fecal samples therefore provide an integrated endpoint of distal intestinal transit and microbial metabolism, but should not be interpreted as direct proxies for small-intestinal luminal or mucosal bile acid composition, portal or systemic circulation, or gallbladder bile.<xref rid="cit0025" ref-type="bibr">
+<sup>25</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0026" ref-type="bibr">
+<sup>26</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0031" ref-type="bibr">
+<sup>31</sup>
+</xref>
+</p><p>Key interspecies differences relevant to the interpretation of canine data are summarized in <xref rid="t0001" ref-type="table">Table 1</xref>. These differences caution against directly extrapolating bile acid receptor pharmacology or microbiota-dependent transformation patterns from mice or humans to dogs.</p></sec><sec disp-level="1" id="s0003"><title>Microbial metabolism of bile acids</title><p>Hepatic synthesis establishes the primary bile acid substrates entering the intestine, whereas microbial metabolism diversifies their chemical composition and biological activity. Microbial deconjugation can occur in the small intestine, while oxidation, epimerization, and 7α-dehydroxylation become more prominent in the distal gut, where microbial biomass and residence time are greater. These reactions generate bile acid metabolites that differ structurally and functionally from the host-derived primary bile acids.<xref rid="cit0014" ref-type="bibr">
+<sup>14</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+</p><p>Host bile acid amidation and microbial deconjugation act on the same amide linkage. In hepatocytes, bile acids are first activated to bile acid-CoA thioesters and subsequently amidated with taurine or glycine by bile acid-CoA:amino acid <italic toggle="yes">N</italic>-acyltransferase (BAAT).<xref rid="cit0035" ref-type="bibr">
+<sup>35</sup>
+</xref> In the intestine, microbial bile salt hydrolases (BSHs) classically hydrolyze this bond, generating unconjugated bile acids and releasing the corresponding amino acid.<xref rid="cit0019" ref-type="bibr">
+<sup>19</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0036" ref-type="bibr">
+<sup>36</sup>
+</xref> Recent evidence further indicates that some BSHs can also catalyze acyl-transfer reactions, thereby generating microbially conjugated bile acids.<xref rid="cit0037" ref-type="bibr">
+<sup>37</sup>
+</xref> BSHs are widely distributed among gut bacteria, including members of <italic toggle="yes">Lactobacillus</italic>, <italic toggle="yes">Bifidobacterium</italic>, <italic toggle="yes">Enterococcus</italic>, <italic toggle="yes">Clostridium</italic>, and <italic toggle="yes">Bacteroides</italic>.<xref rid="cit0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0019" ref-type="bibr">
+<sup>19</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0036" ref-type="bibr">
+<sup>36</sup>
+</xref>
+</p><table-wrap position="float" id="t0001" orientation="portrait"><label>Table 1.</label><caption><p>Comparative features of canine, human, and murine bile acid metabolism. High-level interspecies comparison. Exact proportions vary with compartment, age, diet, microbiota, and analytical method.</p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/></colgroup><thead><tr><th align="left" colspan="1" rowspan="1">Feature</th><th align="center" colspan="1" rowspan="1">Dog</th><th align="center" colspan="1" rowspan="1">Human</th><th align="center" colspan="1" rowspan="1">Mouse</th><th align="center" colspan="1" rowspan="1">Interpretive implication</th></tr></thead><tbody><tr><td align="left" colspan="1" rowspan="1">Major primary bile acids</td><td align="left" colspan="1" rowspan="1">CA and CDCA; CA often prominent [<xref rid="cit0022" ref-type="bibr">22</xref>,<xref rid="cit0026" ref-type="bibr">26</xref>,<xref rid="cit0027" ref-type="bibr">27</xref>]</td><td align="left" colspan="1" rowspan="1">CA and CDCA [<xref rid="cit0022" ref-type="bibr">22</xref>,<xref rid="cit0034" ref-type="bibr">34</xref>]</td><td align="left" colspan="1" rowspan="1">CA and muricholic acids; muricholic-acid-rich pool [<xref rid="cit0027" ref-type="bibr">27</xref>,<xref rid="cit0034" ref-type="bibr">34</xref>]</td><td align="left" colspan="1" rowspan="1">Murine pool is more hydrophilic and differs substantially from canine pool</td></tr><tr><td align="left" colspan="1" rowspan="1">Conjugation</td><td align="left" colspan="1" rowspan="1">Predominantly taurine [<xref rid="cit0022" ref-type="bibr">22</xref>,<xref rid="cit0026" ref-type="bibr">26</xref>,<xref rid="cit0027" ref-type="bibr">27</xref>]</td><td align="left" colspan="1" rowspan="1">Mixed glycine and taurine; glycine often predominates [<xref rid="cit0022" ref-type="bibr">22</xref>,<xref rid="cit0034" ref-type="bibr">34</xref>]</td><td align="left" colspan="1" rowspan="1">Predominantly taurine [<xref rid="cit0027" ref-type="bibr">27</xref>,<xref rid="cit0034" ref-type="bibr">34</xref>]</td><td align="left" colspan="1" rowspan="1">BSH substrate availability and released amino acid differ by species</td></tr><tr><td align="left" colspan="1" rowspan="1">Important secondary bile acids</td><td align="left" colspan="1" rowspan="1">DCA and LCA detected; fecal production associated with <italic toggle="yes">P. hiranonis</italic>/bai [<xref rid="cit0026" ref-type="bibr">26</xref>,<xref rid="cit0033" ref-type="bibr">33</xref>]</td><td align="left" colspan="1" rowspan="1">DCA and LCA common [<xref rid="cit0022" ref-type="bibr">22</xref>,<xref rid="cit0034" ref-type="bibr">34</xref>]</td><td align="left" colspan="1" rowspan="1">Murine secondary/oxidized species differ; conventional mice also produce muricholates [<xref rid="cit0027" ref-type="bibr">27</xref>,<xref rid="cit0034" ref-type="bibr">34</xref>]</td><td align="left" colspan="1" rowspan="1">Receptor potency and antimicrobial effects cannot be transferred without species-specific measurements</td></tr><tr><td align="left" colspan="1" rowspan="1">Evidence base</td><td align="left" colspan="1" rowspan="1">Mostly fecal observational studies; limited causal receptor data [<xref rid="cit0026" ref-type="bibr">26</xref>,<xref rid="cit0033" ref-type="bibr">33</xref>]</td><td align="left" colspan="1" rowspan="1">Extensive clinical and mechanistic data [<xref rid="cit0022" ref-type="bibr">22</xref>,<xref rid="cit0034" ref-type="bibr">34</xref>]</td><td align="left" colspan="1" rowspan="1">Extensive genetic and intervention models [<xref rid="cit0027" ref-type="bibr">27</xref>,<xref rid="cit0034" ref-type="bibr">34</xref>]</td><td align="left" colspan="1" rowspan="1">Human/murine mechanisms should be labeled as inference when discussed for dogs</td></tr></tbody></table></table-wrap><p>BSH-mediated deconjugation is generally regarded as a gateway to downstream microbial bile acid metabolism because it makes unconjugated substrates available for additional transformations. Importantly, deconjugation alone does not produce a secondary bile acid: it yields the corresponding unconjugated bile acid, whereas the formation of secondary bile acids and other derivatives requires further structural modification, such as oxidation, epimerization, or 7α-dehydroxylation.<xref rid="cit0036" ref-type="bibr">
+<sup>36</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0038" ref-type="bibr">
+<sup>38</sup>
+</xref>
+</p><p>One major downstream pathway is 7α-dehydroxylation, a multistep process encoded by the <italic toggle="yes">bile acid-inducible</italic> (<italic toggle="yes">bai</italic>) operon in a restricted group of anaerobic gut bacteria. This pathway converts cholic acid (CA) into deoxycholic acid (DCA) and chenodeoxycholic acid (CDCA) into lithocholic acid (LCA) (<xref rid="f0001" ref-type="fig">Figure 1</xref>).<xref rid="cit0038" ref-type="bibr">
+<sup>38</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0039" ref-type="bibr">
+<sup>39</sup>
+</xref> In dogs, <italic toggle="yes">P. hiranonis</italic> has emerged as the principal taxon associated with this conversion, and its abundance, together with that of <italic toggle="yes">baiCD</italic>, correlates strongly with fecal secondary unconjugated bile acids.</p><p>Beyond deconjugation and 7α-dehydroxylation, gut bacteria modify bile acids through reversible oxidation and reduction of hydroxyl groups catalyzed by position- and stereospecific hydroxysteroid dehydrogenases (HSDHs). Sequential oxidation and reduction through an oxo-bile acid intermediate can invert hydroxyl-group stereochemistry, generating epimers such as isodeoxycholic acid (isoDCA) from DCA.<xref rid="cit0040" ref-type="bibr">
+<sup>40</sup>
+</xref> These transformations alter bile acid hydrophobicity, toxicity, and receptor activity, with consequences for microbial fitness and host signaling.<xref rid="cit0014" ref-type="bibr">
+<sup>14</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+</p><p>These structural changes have ecological and signaling consequences specific to each molecule. Increased hydrophobicity can enhance membrane-disrupting antimicrobial activity, as illustrated by the case of DCA compared to CA, although these effects vary depending on the bile acid species, concentration, and bacterial taxon.<xref rid="cit0020" ref-type="bibr">
+<sup>20</sup>
+</xref> Microbial transformations also alter the set of ligands available to host receptors, but FXR and TGR5 exhibit distinct selectivities with respect to bile acids; therefore, changes in the total “secondary bile acids” cannot be interpreted as uniform activation of the receptors.<xref rid="cit0013" ref-type="bibr">
+<sup>13</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0014" ref-type="bibr">
+<sup>14</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0041" ref-type="bibr">
+<sup>41</sup>
+</xref> The following sections analyze receptor-specific data and data pertaining to dogs.</p><p>Beyond their broad taxonomic distribution, BSHs exhibit substantial functional heterogeneity. Individual enzymes differ in catalytic efficiency and in their preferences for glycine- versus taurine-conjugated substrates and for specific bile acid steroid cores; consequently, detection of a <italic toggle="yes">bsh</italic> gene alone does not predict the direction or magnitude of bile acid-pool remodeling.<xref rid="cit0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0019" ref-type="bibr">
+<sup>19</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0042" ref-type="bibr">
+<sup>42</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0043" ref-type="bibr">
+<sup>43</sup>
+</xref> Experimental studies in lactobacilli further show that BSH repertoire and substrate specificity can influence bile tolerance, competitive fitness, and intestinal colonization, although these effects are enzyme-, strain-, and context-dependent.<xref rid="cit0042" ref-type="bibr">
+<sup>42</sup>
+</xref>
+</p><p>Although many microbial bile acid pathways have been characterized principally in humans and rodents, canine studies provide direct evidence of host-microbial bile acid co-metabolism. Healthy canine fecal profiles contain the primary bile acids CA and CDCA and the microbially derived secondary bile acids DCA and LCA, while hepatic tertiary oxidation of DCA has also been demonstrated in dog liver microsomes.<xref rid="cit0026" ref-type="bibr">
+<sup>26</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0044" ref-type="bibr">
+<sup>44</sup>
+</xref>
+</p></sec><sec disp-level="1" id="s0004"><title>Downstream consequences of microbial bile acid transformation</title><sec disp-level="2" id="s0004-s2001"><title>Effects on the intestinal microbiota</title><p>Bile acids act as molecule- and strain-specific ecological stressors rather than as uniformly antimicrobial detergents. Their effects depend on hydrophobicity, conjugation state, concentration, and bacterial susceptibility.<xref rid="cit0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0045" ref-type="bibr">
+<sup>45</sup>
+</xref> Hydrophobic unconjugated bile acids such as DCA and CDCA generally inhibit a broader range of gut bacterial strains than their conjugated counterparts, whereas some bile acids can be tolerated by, or even promote the growth of, particular taxa.<xref rid="cit0045" ref-type="bibr">
+<sup>45</sup>
+</xref> Mechanistically, membrane perturbation and intracellular bile acid accumulation can alter membrane permeability, ribosomal transcription, and amino acid metabolism.<xref rid="cit0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0045" ref-type="bibr">
+<sup>45</sup>
+</xref> Consequently, exposure to bile acids in the proximal small intestine represent one selective pressure among several, rather than the sole determinant of its comparatively low microbial density.<xref rid="cit0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+</p><p>Adaptation to bile exposure is multifactorial and can involve cell-envelope remodeling, efflux systems, general stress responses, and enzymatic bile acid transformation.<xref rid="cit0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0045" ref-type="bibr">
+<sup>45</sup>
+</xref> BSH activity constitutes one component of this adaptive repertoire. Although deconjugation can improve survival under particular conditions, it does not universally detoxify bile acids; its effects on membrane integrity, competitive fitness, and intestinal colonization depend on BSH substrate preference and on the chemical properties of the conjugated substrate and resulting unconjugated bile acid.<xref rid="cit0019" ref-type="bibr">
+<sup>19</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0042" ref-type="bibr">
+<sup>42</sup>
+</xref> Experimental evidence in lactobacilli therefore supports a context-specific adaptive effect rather than a uniform BSH-mediated bile-resistance phenotype.<xref rid="cit0042" ref-type="bibr">
+<sup>42</sup>
+</xref>
+</p><p>Microbial bile acid transformation can shift both ecological selection and host responses. Individual bile acid species differ markedly in their effects on bacterial growth and community composition,<xref rid="cit0045" ref-type="bibr">
+<sup>45</sup>
+</xref> while changes in hydroxylation pattern and conjugation state modify hydrophobicity and receptor selectivity.<xref rid="cit0014" ref-type="bibr">
+<sup>14</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0046" ref-type="bibr">
+<sup>46</sup>
+</xref> At the host level, the consequences can diverge: excessive DCA can exacerbate colonic inflammation by inducing HIF-2α/DMT1-dependent iron accumulation and ferroptosis in intestinal epithelial cells,<xref rid="cit0047" ref-type="bibr">
+<sup>47</sup>
+</xref> whereas restoration of a microbiota-shaped intestinal bile acid pool can increase colonic RORγ⁺ regulatory T cells and reduce susceptibility to inflammatory colitis.<xref rid="cit0021" ref-type="bibr">
+<sup>21</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0041" ref-type="bibr">
+<sup>41</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0046" ref-type="bibr">
+<sup>46</sup>
+</xref> Thus, the consequences of microbial secondary bile acid production depend on metabolite identity, concentration, and intestinal compartment, rather than on the abundance of the secondary bile acid pool <italic toggle="yes">per se</italic>.</p></sec><sec disp-level="2" id="s0004-s2002"><title>Effects on the host through bile acid signaling</title><p>In addition to their detergent function, bile acids act as signaling ligands for nuclear and membrane receptors that regulate metabolic, epithelial, and immune processes.<xref rid="cit0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0013" ref-type="bibr">
+<sup>13</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0048" ref-type="bibr">
+<sup>48</sup>
+</xref> FXR is a nuclear bile acid receptor expressed in hepatocytes and intestinal epithelial cells that coordinates bile acid homeostasis.<xref rid="cit0049" ref-type="bibr">
+<sup>49</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0050" ref-type="bibr">
+<sup>50</sup>
+</xref> In humans, intestinal FXR activation induces FGF19, the functional orthologue of rodent FGF15, which signals through the hepatic FGFR4/β-Klotho receptor complex to repress CYP7A1 expression, thereby limiting de novo bile acid synthesis and controlling bile acid pool size.<xref rid="cit0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0051" ref-type="bibr">
+<sup>51</sup>
+</xref> Beyond this enterohepatic feedback loop, FXR signaling has also been implicated in intestinal barrier maintenance and antimicrobial defense in experimental mammalian systems.<xref rid="cit0013" ref-type="bibr">
+<sup>13</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0014" ref-type="bibr">
+<sup>14</sup>
+</xref>
+</p><p>Complementing FXR, TGR5 (GPBAR1) is a Gs-coupled membrane receptor that is potently activated by secondary bile acids, particularly lithocholic acid and deoxycholic acid, and is expressed in intestinal epithelial cells, including enteroendocrine L cells, as well as in macrophages and dendritic cells.<xref rid="cit0052" ref-type="bibr">
+<sup>52</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0053" ref-type="bibr">
+<sup>53</sup>
+</xref> TGR5 activation stimulates adenylyl cyclase and increases intracellular cyclic AMP.<xref rid="cit0053" ref-type="bibr">
+<sup>53</sup>
+</xref> Under pro-inflammatory conditions, this signaling can attenuate NF-κB-dependent cytokine production in macrophages, whereas in enteroendocrine L cells it promotes glucagon-like peptide-1 secretion, linking bile acid sensing to glucose homeostasis.<xref rid="cit0013" ref-type="bibr">
+<sup>13</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0053" ref-type="bibr">
+<sup>53</sup>
+</xref>
+</p><p>Microbial bile acid metabolism can shape adaptive immunity through molecule-specific pathways. In murine systems, 3-oxolithocholic acid (3-oxoLCA), a derivative of lithocholic acid, directly binds RORγt and inhibits Th17-cell differentiation, whereas isoallolithocholic acid (isoalloLCA) promotes FOXP3+ regulatory T-cell differentiation through mitochondrial reactive oxygen species-dependent induction of FOXP3.<xref rid="cit0054" ref-type="bibr">
+<sup>54</sup>
+</xref> Subsequent work identified human gut bacteria and sequential 3α- and 3β-hydroxysteroid dehydrogenase activities that convert lithocholic acid into 3-oxoLCA and the structurally related but distinct metabolite isolithocholic acid (isoLCA), both of which suppress Th17-cell differentiation through RORγt.<xref rid="cit0055" ref-type="bibr">
+<sup>55</sup>
+</xref> In parallel, microbiota-dependent changes in the intestinal bile acid pool regulate colonic RORγ+ regulatory T-cell homeostasis and susceptibility to inflammatory colitis through bile acid nuclear-receptor signaling.<xref rid="cit0021" ref-type="bibr">
+<sup>21</sup>
+</xref> Together, these findings establish causal links between defined microbial bile acid transformations and adaptive immune regulation in experimental systems incorporating human gut isolates and murine models; equivalent mechanisms have not yet been demonstrated in dogs.</p><p>Together, these interactions support a conceptual bile acid-microbiome-immunity axis in dogs, in which host-derived bile acids and microbial metabolic activities interact to shape intestinal homeostasis.<xref rid="cit0014" ref-type="bibr">
+<sup>14</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0016" ref-type="bibr">
+<sup>16</sup>
+</xref> However, the immune component of this framework remains less directly established in dogs: most of the receptor-specific mechanisms summarized above derive from human or rodent systems and should therefore be interpreted as a comparative mechanistic framework rather than as established canine mechanisms.</p><p>Canine orthologs of FXR and TGR5 exist, but the potency of receptor-specific ligands, cell-type-specific signaling, and subsequent immune effects have not been directly established in canine intestinal cells. Therefore, at present, no canine-specific characteristics can be identified in FXR- or TGR5-mediated bile acid signaling; the mechanisms described above should be considered comparative hypotheses until they are validated in canine epithelial, organoid, or immune cell systems.</p></sec></sec><sec disp-level="1" id="s0005"><title>Canine gastrointestinal disease: dysbiosis and fecal bile acid alterations</title><p>Studies conducted to date in dogs have described abnormalities in fecal bile acid profiles more thoroughly than systemic abnormalities or those involving the small intestine. <xref rid="t0002" ref-type="table">Table 2</xref> shows the sampled compartment, the microbial findings, the findings related to bile acids, and the limits of inference.</p><p>In dogs with chronic enteropathy, exocrine pancreatic insufficiency, and other gastrointestinal disorders, microbial dysbiosis, particularly an increased dysbiosis index, has been associated with reduced concentrations or proportions of secondary bile acids in the feces and with alterations in the ratios of primary to secondary bile acids.<xref rid="cit0032" ref-type="bibr">
+<sup>32</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0056" ref-type="bibr">
+<sup>56</sup>
+</xref> Although these findings are consistent with an alteration in the microbial conversion of primary bile acids to secondary bile acids, the evidence (which is predominantly cross-sectional) does not allow us to determine whether bile acid metabolism is a cause or a consequence of intestinal dysbiosis.</p><table-wrap position="float" id="t0002" orientation="portrait"><label>Table 2.</label><caption><p>Representative canine evidence linking gastrointestinal dysbiosis and bile acid alterations.</p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/></colgroup><thead><tr><th align="left" colspan="1" rowspan="1">Compartment</th><th align="center" colspan="1" rowspan="1">Microbiota composition</th><th align="center" colspan="1" rowspan="1">Bile acid finding</th><th align="center" colspan="1" rowspan="1">Interpretation/limitation</th><th align="center" colspan="1" rowspan="1">Reference</th></tr></thead><tbody><tr><td align="left" colspan="1" rowspan="1">Feces</td><td align="left" colspan="1" rowspan="1">Dysbiosis; reduced taxa involved in secondary bile acid conversion</td><td align="left" colspan="1" rowspan="1">Higher primary and lower secondary fecal bile acids</td><td align="left" colspan="1" rowspan="1">Cross-sectional association; heterogeneous diagnoses</td><td align="center" colspan="1" rowspan="1">[<xref rid="cit0032" ref-type="bibr">32</xref>]</td></tr><tr><td align="left" colspan="1" rowspan="1">Feces</td><td align="left" colspan="1" rowspan="1">Disease-associated dysbiosis</td><td align="left" colspan="1" rowspan="1">Fecal metabolomic perturbations including bile acid pathways</td><td align="left" colspan="1" rowspan="1">Breed-specific cohort; association only</td><td align="center" colspan="1" rowspan="1">[<xref rid="cit0057" ref-type="bibr">57</xref>]</td></tr><tr><td align="left" colspan="1" rowspan="1">Feces</td><td align="left" colspan="1" rowspan="1">
+<italic toggle="yes">P. hiranonis</italic> and baiCD correlate with conversion capacity</td><td align="left" colspan="1" rowspan="1">Secondary bile acid concentrations correlate with organism/gene abundance</td><td align="left" colspan="1" rowspan="1">Supports functional marker; does not prove immune signaling</td><td align="center" colspan="1" rowspan="1">[<xref rid="cit0033" ref-type="bibr">33</xref>]</td></tr><tr><td align="left" colspan="1" rowspan="1">Feces</td><td align="left" colspan="1" rowspan="1">Microbial gene profiles differ by dysbiosis status</td><td align="left" colspan="1" rowspan="1">Targeted fecal metabolite profiles differ</td><td align="left" colspan="1" rowspan="1">Defines functional subgroups; longitudinal causality needed</td><td align="center" colspan="1" rowspan="1">[<xref rid="cit0056" ref-type="bibr">56</xref>]</td></tr><tr><td align="left" colspan="1" rowspan="1">Feces, before/after diet</td><td align="left" colspan="1" rowspan="1">Remission associated with community restructuring and <italic toggle="yes">P. hiranonis</italic> recovery</td><td align="left" colspan="1" rowspan="1">Increased secondary bile acid synthesis during response</td><td align="left" colspan="1" rowspan="1">Links diet response and bile acid conversion; intervention included multiple dietary changes</td><td align="center" colspan="1" rowspan="1">[<xref rid="cit0058" ref-type="bibr">58</xref>]</td></tr><tr><td align="left" colspan="1" rowspan="1">Feces</td><td align="left" colspan="1" rowspan="1">Antibiotic disruption and variable recovery</td><td align="left" colspan="1" rowspan="1">Fecal bile acid recovery tracked microbiome recovery</td><td align="left" colspan="1" rowspan="1">Healthy-dog perturbation model, not spontaneous disease</td><td align="center" colspan="1" rowspan="1">[<xref rid="cit0059" ref-type="bibr">59</xref>]</td></tr></tbody></table></table-wrap><p>In dogs, longitudinal clinical evidence links microbial bile acid metabolism to disease remission, although not yet to the receptor-specific immune mechanisms described above. In a cohort of 29 dogs with chronic enteropathy treated with a hydrolyzed-protein diet, 20/29 (69%) entered remission after two weeks, with mean Canine Chronic Enteropathy Clinical Activity Index (CCECAI) scores decreasing from 4.1 to 1.3. In diet-responsive dogs, fecal deoxycholic acid (DCA) and lithocholic acid (LCA), which were reduced during active disease, increased after dietary treatment together with the relative abundance of <italic toggle="yes">P. hiranonis</italic>, whereas comparable increases in secondary bile acids were not observed in dogs that failed dietary therapy.<xref rid="cit0058" ref-type="bibr">
+<sup>58</sup>
+</xref>
+</p><p>Because the intervention simultaneously altered multiple microbial and metabolic features, these longitudinal associations do not establish that restoration of secondary bile acid production caused clinical remission.</p></sec><sec disp-level="1" id="s0006"><title>Diet and feeding profile as modifiers of the canine bile acid pool</title><p>Diet influences both the host’s secretion of bile acids and the microbes’ ability to metabolize those acids. Dietary fat can increase the postprandial demand for bile acids, while the amount and digestibility of proteins, fermentable fiber, resistant starch, and food processing alter substrate supply, transit time, pH, and the organisms carrying the BSH, hydroxysteroid dehydrogenase, or <italic toggle="yes">bai</italic> genes. Accordingly, comparisons described simply as “feed,” “canned,” “fresh,” or “raw” are difficult to interpret unless the macronutrient composition, fiber content, digestibility, energy intake, and processing are specified.</p><p>Direct evidence is emerging in dogs, although it remains inconsistent. In dogs with chronic enteropathy, diet-induced clinical remission was accompanied by changes in the structure of the microbial community, an increase in <italic toggle="yes">P. hiranonis</italic>, and the restoration of secondary bile acid synthesis, supporting a relationship between the response to therapeutic diet and microbial bile acid metabolism.<xref rid="cit0058" ref-type="bibr">
+<sup>58</sup>
+</xref> In healthy dogs, a controlled comparison of extruded, fresh, frozen raw, and freeze-dried diets revealed marked diet-associated differences in fecal bile acid profiles. Dogs fed the fresh diet exhibited higher fecal primary bile acids and lower secondary bile acids than dogs fed the other diets, whereas the frozen raw diet was associated with comparatively high concentrations of secondary bile acids.<xref rid="cit0060" ref-type="bibr">
+<sup>60</sup>
+</xref> Because the diets differed not only in processing but also in ingredients and macronutrient composition, these effects cannot be attributed to food format alone. A raw meat diet also reproducibly alters the microbial taxa associated with proteins and fats, although many studies are descriptive and do not directly measure bile acids.<xref rid="cit0061" ref-type="bibr">
+<sup>61</sup>
+</xref>
+</p><p>Bile acid concentrations in feces reflect secretion, ileal reabsorption, microbial conversion, intestinal transit, and the water content of feces. Future dietary trials should use nutritionally complete diets with similar compositions whenever possible, crossover designs, absolute quantification of bile acids, measurements of microbial genes or transcripts, and comparable clinical or immunological outcomes.</p></sec><sec disp-level="1" id="s0007"><title>Canine evidence synthesis and remaining mechanistic gaps</title><p>Taken together, the canine evidence supports an interconnected but incompletely resolved system. Hepatic synthesis and taurine conjugation establish the substrate pool; intestinal location, diet, and transit determine microbial exposure; BSH deconjugation enables downstream transformations; and the resulting bile acids feedback on microbial fitness and host receptors. Disease-associated reductions in <italic toggle="yes">P. hiranonis</italic> and <italic toggle="yes">baiCD</italic> abundance provide the clearest canine link between dysbiosis and impaired secondary bile acid formation.<xref rid="cit0032" ref-type="bibr">
+<sup>32</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0033" ref-type="bibr">
+<sup>33</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0058" ref-type="bibr">
+<sup>58</sup>
+</xref>
+</p><p>The immune component is less directly demonstrated in dogs. FXR- and TGR5-dependent effects on epithelial barrier function, cytokine production, and immune-cell activities are biologically plausible, but most causal evidence derives from human cells and murine models.<xref rid="cit0021" ref-type="bibr">
+<sup>21</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0041" ref-type="bibr">
+<sup>41</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0048" ref-type="bibr">
+<sup>48-53</sup>
+</xref> Thus, altered canine fecal bile acids composition should be described as candidate functional markers, not proof of altered receptor activity or mucosal immune signaling. Canine organoids, <italic toggle="yes">ex vivo</italic> mucosal systems, and controlled intervention studies are needed to close this mechanistic gap.</p></sec><sec disp-level="1" id="s0008"><title>Clinical implications and future perspectives: a focused proof-of-concept based on BSH-producing lactobacilli and canine giardiasis</title><p>Recognition of bile acids as key mediators of host-microbiome interactions has important implications for veterinary medicine. Traditionally, canine gastrointestinal disorders have been interpreted primarily through inflammatory, infectious or dietary mechanisms. However, increasing evidence indicates that alterations in microbial composition and consequently metabolism and bile acid homeostasis may also contribute to the pathophysiology of canine digestive disease. Therefore, the analysis of intestinal physiology within the “bile acids-microbiome-immunity” axis offers a systems-level perspective that may help explain the complex interactions underlying intestinal stability and gastrointestinal dysfunction.</p><p>An immediate clinical implication of this work is the potential use of fecal bile acid profiles as functional biomarkers of intestinal dysbiosis. Canine studies have identified alterations in fecal bile acid composition in gastrointestinal disease, often involving reduced secondary bile acids and, in some cohorts or disease subsets, increased primary bile acids.<xref rid="cit0032" ref-type="bibr">
+<sup>32</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0056" ref-type="bibr">
+<sup>56</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0057" ref-type="bibr">
+<sup>57</sup>
+</xref> These patterns are consistent with impaired microbial bile acid conversion and may therefore provide a functional readout complementary to microbiome profiling or dysbiosis indices. However, their diagnostic and longitudinal monitoring performance remains to be validated in prospective clinical studies.</p><p>Another promising avenue involves therapeutic strategies targeting microbial bile acid metabolism. Certain probiotic bacteria express BSH enzymes that deconjugate host-derived bile acids, thereby altering the balance between conjugated and unconjugated bile acids.<xref rid="cit0019" ref-type="bibr">
+<sup>19</sup>
+</xref> Through BSH-mediated deconjugation and its downstream effects on bile acid availability, these bacteria may influence microbial competition, pathogen resistance, and host signaling pathways associated with bile acid receptors.<xref rid="cit0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0038" ref-type="bibr">
+<sup>38</sup>
+</xref>
+</p><p>A series of studies on BSH-active lactobacilli, particularly <italic toggle="yes">Lactobacillus johnsonii</italic> La1, has established a mechanistic link between bile salt deconjugation and anti-<italic toggle="yes">Giardia</italic> activity. BSH-mediated hydrolysis of conjugated bile acids generate unconjugated bile acids with direct inhibitory activity against <italic toggle="yes">Giardia</italic> trophozoites <italic toggle="yes">in vitro</italic>,<xref rid="cit0062" ref-type="bibr">
+<sup>62</sup>
+</xref> while experimental studies have further supported a BSH-dependent anti-giardial effect <italic toggle="yes">in vivo</italic>.<xref rid="cit0063" ref-type="bibr">
+<sup>63</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0064" ref-type="bibr">
+<sup>64</sup>
+</xref>
+</p><p>The probiotic strain <italic toggle="yes">L. johnsonii</italic> CNCM I-4884 represents a well-characterized example of a BSH-active microorganism capable of modifying the intestinal bile acid pool. Genomic analysis identified three genes encoding BSH enzymes, while phenotypic assays demonstrated tolerance to conjugated bile salts and deconjugating activity toward both tauro- and glyco-conjugated substrates.<xref rid="cit0065" ref-type="bibr">
+<sup>65</sup>
+</xref> Together with its acid and bile tolerance, these properties are consistent with adaptation to the gastrointestinal environment. Experimental studies have shown that CNCM I-4884 strongly inhibits <italic toggle="yes">Giardia</italic> growth in vitro and reduces parasite burden and cyst shedding in murine models, with these anti-giardial effects closely associated with its BSH activity.<xref rid="cit0064" ref-type="bibr">
+<sup>64</sup>
+</xref> More recently, derivatives of CNCM I-4884 with enhanced bile-acid resistance and BSH activity have shown increased anti-<italic toggle="yes">Giardia</italic> activity, further supporting this mechanistic link (<xref rid="f0002" ref-type="fig">Figure 2</xref>).<xref rid="cit0066" ref-type="bibr">
+<sup>66</sup>
+</xref>
+</p><fig position="float" id="f0002" orientation="portrait"><label>Figure 2.</label><caption><p>Proposed mechanisms underlying the beneficial effects of <italic toggle="yes">L. johnsonii</italic> CNCM I-4884 in the intestinal ecosystem. <italic toggle="yes">L. johnsonii</italic> CNCM I-4884 expresses BSH enzymes, which catalyze the deconjugation of conjugated bile acids, releasing free taurine and unconjugated bile acids. The resulting modulation of the intestinal bile acid pool contributes to the inhibition of <italic toggle="yes">Giardia</italic> intestinalis proliferation. In parallel, <italic toggle="yes">L. johnsonii</italic> CNCM I-4884 may promote stabilization of the intestinal ecosystem, thereby contributing to the restoration of gut homeostasis. Together, these effects illustrate how bacterial BSH activities can connect microbial bile acid metabolism with intestinal homeostasis and resistance to enteric pathogens. Created in BioRender. Bermudez, L. (2026) <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://BioRender.com/fr10qex">https://BioRender.com/fr10qex</uri>.</p></caption><alt-text>A schematic illustrating the mechanisms of Lactobacillus johnsonii CNCM I-4884 in the intestinal ecosystem.</alt-text><long-desc>A pathway diagram in three panels illustrating the mechanisms of Lactobacillus johnsonii Collection Nationale de Cultures de Microorganismes (CNCM) I-4884 in the intestinal ecosystem. The upper left panel shows Lactobacillus johnsonii CNCM I-4884 with an arrow pointing to Bile Salt Hydrolase (BSH). From BSH, an arrow points to a reaction where Conjugated bile acids are converted to Deconjugated bile acids and Taurine. The upper right panel, titled Inhibition of parasite proliferation, shows an inhibitory bar from Deconjugated bile acids pointing to Giardia intestinalis. The lower panel spans the full width and shows a dashed arrow from Lactobacillus johnsonii CNCM I-4884 and another dashed arrow from Deconjugated bile acids pointing to Balancing of the intestinal microbiota. An arrow from Balancing of the intestinal microbiota points to Restoration of gut homeostasis. Below these labels, a cross-section of the gut with layers labeled Gut lumen, Mucus, Upper small intestine, and Lamina propria. Various microorganisms are depicted in the Gut lumen, labeled as Gut microbiota.</long-desc><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="color" position="float" orientation="portrait" xlink:href="KGMI_A_2761699_F0002_C.webp"/></fig><p>These findings have been extended to dogs. In a placebo-controlled study of naturally infected young Beagles, daily oral administration of <italic toggle="yes">L. johnsonii</italic> CNCM I-4884 for 14 d significantly reduced fecal <italic toggle="yes">Giardia</italic> cyst shedding, with differences observed at days 7, 11, and 14 compared with placebo controls.<xref rid="cit0067" ref-type="bibr">
+<sup>67</sup>
+</xref> These results provide one of the first demonstrations that a BSH-active probiotic can exert measurable therapeutic effects against <italic toggle="yes">Giardia</italic> infection in dogs.</p><p>This result supports the feasibility of a mechanism-based intervention related to BSH in a specific infectious context. It should be noted that increased BSH activity may not be beneficial for all dogs or for all gastrointestinal diseases: the outcome depends on substrate availability, enzymatic specificity, anatomical exposure, the species and resulting concentrations of bile acids, and host tolerance. Quantitative bile acid profiling studies and randomized controlled trials are needed before broader therapeutic conclusions can be drawn.</p><p>Beyond antiparasitic activity, BSH-active microorganisms may influence intestinal homeostasis more broadly by modifying bile acid ecology. Changes in the balance between conjugated and unconjugated bile acids can alter the chemical environment in which intestinal microorganisms compete and may thereby influence microbial community structure.<xref rid="cit0014" ref-type="bibr">
+<sup>14</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0020" ref-type="bibr">
+<sup>20</sup>
+</xref> Changes in bile acid composition may also affect host signaling through receptors such as FXR and TGR5, with potential consequences for epithelial barrier function, inflammatory responses, and intestinal metabolism.<xref rid="cit0048" ref-type="bibr">
+<sup>48-53</sup>
+</xref> However, these receptor-mediated mechanisms are supported predominantly by human and rodent studies and remain incompletely demonstrated in dogs. Together, these observations provide a mechanistic framework through which microbial modulation of bile acid metabolism could influence the broader bile acid–microbiome–immunity axis in the canine intestine.</p><p>Taken together, the evidence reviewed here supports an integrated framework in which host-derived bile acids, microbial transformations, and their downstream effects on microbial ecology and host signaling are linked to potential diagnostic and therapeutic opportunities in dogs (<xref rid="f0003" ref-type="fig">Figure 3</xref>). Within this framework, BSH-active bacteria provide a tractable example of how microbial bile acid metabolism may be therapeutically modulated, while also illustrating the need to distinguish mechanistic evidence from direct canine validation.</p><fig position="float" id="f0003" orientation="portrait"><label>Figure 3.</label><caption><p>Integrated bile acid-microbiome-immunity framework in dogs. The model illustrates: <bold>(1)</bold> host synthesis, taurine conjugation, and intestinal delivery of bile acids; <bold>(2)</bold> microbial BSH-mediated deconjugation and subsequent bile acid transformations, including the generation of secondary bile acids, together with the potential contribution of BSH-active probiotic lactobacilli; <bold>(3)</bold> downstream consequences for microbial ecology and host signaling, including FXR/TGR5-related pathways and the focused anti-<italic toggle="yes">Giardia</italic> proof-of-concept discussed in this review; and <bold>(4)</bold> translational opportunities involving bile acid-based biomarkers, probiotic strategies, and microbiota-targeted interventions. Created in BioRender. Bermudez, L. (2026) <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://BioRender.com/fr10qex">https://BioRender.com/fr10qex</uri>.</p></caption><alt-text>A schematic illustrating the integrated bile acid-microbiome-immunity framework in dogs, from synthesis to translation.</alt-text><long-desc>A pathway diagram titled Bile salt hydrolases (BSHs) from probiotic lactobacilli: A key interface between microbiota-derived metabolites and gut health in dogs. Panel 1, HOST-DERIVED METABOLITE, shows bile acid synthesis from cholesterol in the liver, followed by CONJUGATION with Taurine and Glycine to form conjugated bile acids (tauro-/glyco-). These are secreted into the intestinal lumen, facilitating lipid digestion. Panel 2, MICROBIAL METABOLISM OF BILE ACIDS, details how BSH-producing probiotic lactobacilli, such as Lactobacillus johnsonii CNCM I-4884, deconjugate conjugated bile acids into deconjugated bile acids (free bile acids). A dashed arrow indicates that BSH activity is related to, but perhaps not the direct driver of, further microbial transformations, including 7alpha-dehydroxylation, which generate secondary bile acids like deoxycholic acid and lithocholic acid. Panel 3, IMPACT ON HOST AND ENVIRONMENT, is divided into three parts. 3.1 SHAPING THE MICROBIOTA ECOSYSTEM describes how deconjugated and secondary bile acids exert selective pressure on the microbial community. 3.2 HOST SIGNALING AND METABOLIC EFFECTS shows bile acids acting as signaling molecules via farnesoid X receptor (FXR) and Takeda G-protein-coupled receptor 5 (TGR5) receptors, leading to decreased inflammation, increased barrier integrity, metabolic homeostasis, and mitochondrial function. 3.</long-desc><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="color" position="float" orientation="portrait" xlink:href="KGMI_A_2761699_F0003_C.webp"/></fig><p>Despite these promising findings, the clinical significance of BSH-mediated probiotic interventions in dogs remains incompletely defined. The magnitude and durability of probiotic-induced changes in canine bile acid metabolism, and their consequences for host immune responses and long-term microbiome stability, remain poorly characterized. Future studies integrating longitudinal microbiome profiling, quantitative bile acid metabolomics, and immunological endpoints will be needed to determine when, and in which clinical contexts, modulation of microbial bile acid metabolism is beneficial.</p></sec><sec sec-type="conclusions" disp-level="1" id="s0009"><title>Conclusions</title><p>The metabolism of canine bile acids is a spatially organized host-microbial process, determined primarily by taurine-conjugated substrates, intestinal microbial functions, diet, and disease. The most consistent disease-associated fecal pattern is characterized by a lower abundance of <italic toggle="yes">P. hiranonis</italic>/<italic toggle="yes">bai</italic>, a decrease in the conversion of primary to secondary bile acids, and an accumulation of primary bile acids. This pattern is clinically promising but remains largely associative and compartment-specific. Therefore, claims regarding the mechanisms of action of FXR, TGR5, and immune regulation in dogs must be distinguished from evidence derived from humans and rodents. Moving forward will require segment-resolved and paired fecal and serum sampling, absolute targeted metabolomics, functional measurements of genes and transcripts, diet-controlled longitudinal cohorts, and causal interventions. BSH-producing probiotics may prove useful once their enzymatic specificity and the expected bile acid products are defined; the work on <italic toggle="yes">L. johnsonii</italic> and <italic toggle="yes">Giardia</italic> offers a specific proof of concept rather than a universal model. A dog-specific framework, based on levels of evidence, should improve biomarker development and reduce unfounded interspecies extrapolation.</p></sec></body><back><ack><title>Acknowledgments</title><p>We thank our colleagues at our respective institutions and our collaborating veterinary clinicians for their insightful discussions, which contributed to the conceptual development of this review. All authors have read and agreed to the published version of the manuscript.</p></ack><sec sec-type="COI-statement" disp-level="1" id="s0010"><title>Disclosure of potential conflicts of interest</title><p>M.A.G.-H., A.M., M.K., A.C.-C., A.W-C., D.O. and L.G.B-H. are affiliated with microXpace, a company involved in the development of microbial-based products for animal health applications. M.A.G.-H., A.C.-C., D.O., and L.G.B.-H. are co-founders of microXpace. B.P., I.F. and L.G.B-H. are named inventors on the European Patent EP3177306B1: “Compositions for the inhibition of <italic toggle="yes">Giardia lamblia</italic>,” and related patent-family members. The patent, which concerns BSH-active compositions including <italic toggle="yes">Lactobacillus johnsonii</italic> CNCM I-4884 for the prevention or treatment of giardiasis, is licensed to microXpace. This affiliation did not influence the design of the study, the analysis or interpretation of the data, or the preparation of the manuscript. The remaining authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.</p></sec><sec sec-type="data-availability" disp-level="1" id="s0011"><title>Data availability statement</title><p>No new data were generated or analyzed in this study but any further information about this field are available from the corresponding author upon reasonable request.</p></sec><ref-list><title>References</title><ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Rakha</surname>
+<given-names>GM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abdl-Haleem</surname>
+<given-names>MM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Farghali</surname>
+<given-names>HA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abdel-Saeed</surname>
+<given-names>H</given-names>
+</string-name>
+</person-group>. <article-title>Prevalence of common canine digestive problems compared with other health problems in teaching veterinary hospital, faculty of veterinary Medicine, Cairo university, Egypt</article-title>. <source>Vet World</source>. <year>2015</year>;<volume>8</volume>:<fpage>403</fpage>–<lpage>411</lpage>. doi: <pub-id pub-id-type="doi">10.14202/vetworld.2015.403-411</pub-id>.<pub-id pub-id-type="pmcid">PMC4774851</pub-id><pub-id pub-id-type="pmid">27047105</pub-id></mixed-citation></ref><ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>German</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hall</surname>
+<given-names>EJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Day</surname>
+<given-names>MJ</given-names>
+</string-name>
+</person-group>. <article-title>Chronic intestinal inflammation and intestinal disease in dogs</article-title>. <source>J Vet Intern Med</source>. <year>2003</year>;<volume>17</volume>:<fpage>8</fpage>–<lpage>20</lpage>. doi: <pub-id pub-id-type="doi">10.1111/j.1939-1676.2003.tb01318.x</pub-id>.<pub-id pub-id-type="pmid">12564722</pub-id></mixed-citation></ref><ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Allenspach</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wieland</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grone</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gaschen</surname>
+<given-names>F</given-names>
+</string-name>
+</person-group>. <article-title>Chronic enteropathies in dogs: evaluation of risk factors for negative outcome</article-title>. <source>J Vet Intern Med</source>. <year>2007</year>;<volume>21</volume>:<fpage>700</fpage>–<lpage>708</lpage>. doi: <pub-id pub-id-type="doi">10.1111/j.1939-1676.2007.tb03011.x</pub-id>.<pub-id pub-id-type="pmid">17708389</pub-id></mixed-citation></ref><ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Suchodolski</surname>
+<given-names>JS</given-names>
+</string-name>
+</person-group>. <article-title>Companion animals symposium: microbes and gastrointestinal health of dogs and cats</article-title>. <source>J Anim Sci</source>. <year>2011</year>;<volume>89</volume>:<fpage>1520</fpage>–<lpage>1530</lpage>. doi: <pub-id pub-id-type="doi">10.2527/jas.2010-3377</pub-id>.<pub-id pub-id-type="pmcid">PMC7199667</pub-id><pub-id pub-id-type="pmid">21075970</pub-id></mixed-citation></ref><ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Honneffer</surname>
+<given-names>JB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Minamoto</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suchodolski</surname>
+<given-names>JS</given-names>
+</string-name>
+</person-group>. <article-title>Microbiota alterations in acute and chronic gastrointestinal inflammation of cats and dogs</article-title>. <source>World J Gastroenterol</source>. <year>2014</year>;<volume>20</volume>:<fpage>16489</fpage>–<lpage>16497</lpage>. doi: <pub-id pub-id-type="doi">10.3748/wjg.v20.i44.16489</pub-id>.<pub-id pub-id-type="pmcid">PMC4248192</pub-id><pub-id pub-id-type="pmid">25469017</pub-id></mixed-citation></ref><ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Handl</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dowd</surname>
+<given-names>SE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Garcia-Mazcorro</surname>
+<given-names>JF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steiner</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suchodolski</surname>
+<given-names>JS</given-names>
+</string-name>
+</person-group>. <article-title>Massive parallel 16S rRNA gene pyrosequencing reveals highly diverse fecal bacterial and fungal communities in healthy dogs and cats</article-title>. <source>FEMS Microbiol Ecol</source>. <year>2011</year>;<volume>76</volume>:<fpage>301</fpage>–<lpage>310</lpage>. doi: <pub-id pub-id-type="doi">10.1111/j.1574-6941.2011.01058.x</pub-id>.<pub-id pub-id-type="pmid">21261668</pub-id></mixed-citation></ref><ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Suchodolski</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Camacho</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steiner</surname>
+<given-names>JM</given-names>
+</string-name>
+</person-group>. <article-title>Analysis of bacterial diversity in the canine duodenum, jejunum, ileum, and colon by comparative 16S rRNA gene analysis</article-title>. <source>FEMS Microbiol Ecol</source>. <year>2008</year>;<volume>66</volume>:<fpage>567</fpage>–<lpage>578</lpage>. doi: <pub-id pub-id-type="doi">10.1111/j.1574-6941.2008.00521.x</pub-id>.<pub-id pub-id-type="pmid">18557939</pub-id></mixed-citation></ref><ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Nicholson</surname>
+<given-names>JK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Holmes</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kinross</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burcelin</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gibson</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jia</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pettersson</surname>
+<given-names>S</given-names>
+</string-name>
+</person-group>. <article-title>Host-gut microbiota metabolic interactions</article-title>. <source>Science</source>. <year>2012</year>;<volume>336</volume>:<fpage>1262</fpage>–<lpage>1267</lpage>. doi: <pub-id pub-id-type="doi">10.1126/science.1223813</pub-id>.<pub-id pub-id-type="pmid">22674330</pub-id></mixed-citation></ref><ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Tremaroli</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bäckhed</surname>
+<given-names>F</given-names>
+</string-name>
+</person-group>. <article-title>Functional interactions between the gut microbiota and host metabolism</article-title>. <source>Nature</source>. <year>2012</year>;<volume>489</volume>:<fpage>242</fpage>–<lpage>249</lpage>. doi: <pub-id pub-id-type="doi">10.1038/nature11552</pub-id>.<pub-id pub-id-type="pmid">22972297</pub-id></mixed-citation></ref><ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Baldi</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Turrini</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cei</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Menicatti</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bartolucci</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Amedei</surname>
+<given-names>A</given-names>
+</string-name>
+</person-group>. <article-title>Bile acids as key mediators of the gut microbiota-immune axis: potential biomarker and therapeutic perspectives</article-title>. <source>BioFactors</source>. <year>2026</year>;<volume>52</volume>:<elocation-id>e70078</elocation-id>. doi: <pub-id pub-id-type="doi">10.1002/biof.70078</pub-id>.<pub-id pub-id-type="pmcid">PMC12833635</pub-id><pub-id pub-id-type="pmid">41582717</pub-id></mixed-citation></ref><ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Hofmann</surname>
+<given-names>AF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hagey</surname>
+<given-names>LR</given-names>
+</string-name>
+</person-group>. <article-title>Bile acids: chemistry, pathochemistry, biology, pathobiology, and therapeutics</article-title>. <source>Cell Mol Life Sci</source>. <year>2008</year>;<volume>65</volume>:<fpage>2461</fpage>–<lpage>2483</lpage>. doi: <pub-id pub-id-type="doi">10.1007/s00018-008-7568-6</pub-id>.<pub-id pub-id-type="pmcid">PMC11131813</pub-id><pub-id pub-id-type="pmid">18488143</pub-id></mixed-citation></ref><ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Chiang</surname>
+<given-names>JY</given-names>
+</string-name>
+</person-group>. <article-title>Bile acid metabolism and signaling</article-title>. <source>Compr Physiol</source>. <year>2013</year>;<volume>3</volume>:<fpage>1191</fpage>–<lpage>1212</lpage>. doi: <pub-id pub-id-type="doi">10.1002/j.2040-4603.2013.tb00517.x</pub-id>.<pub-id pub-id-type="pmcid">PMC4422175</pub-id><pub-id pub-id-type="pmid">23897684</pub-id></mixed-citation></ref><ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chiang</surname>
+<given-names>JY</given-names>
+</string-name>
+</person-group>. <article-title>Bile acid signaling in metabolic disease and drug therapy</article-title>. <source>Pharmacol Rev</source>. <year>2014</year>;<volume>66</volume>:<fpage>948</fpage>–<lpage>983</lpage>. doi: <pub-id pub-id-type="doi">10.1124/pr.113.008201</pub-id>.<pub-id pub-id-type="pmcid">PMC4180336</pub-id><pub-id pub-id-type="pmid">25073467</pub-id></mixed-citation></ref><ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Wahlstrom</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sayin</surname>
+<given-names>SI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marschall</surname>
+<given-names>HU</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Backhed</surname>
+<given-names>F</given-names>
+</string-name>
+</person-group>. <article-title>Intestinal crosstalk between bile acids and microbiota and its impact on host metabolism</article-title>. <source>Cell Metab</source>. <year>2016</year>;<volume>24</volume>:<fpage>41</fpage>–<lpage>50</lpage>. doi: <pub-id pub-id-type="doi">10.1016/j.cmet.2016.05.005</pub-id>.<pub-id pub-id-type="pmid">27320064</pub-id></mixed-citation></ref><ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Winston</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Theriot</surname>
+<given-names>CM</given-names>
+</string-name>
+</person-group>. <article-title>Diversification of host bile acids by members of the gut microbiota</article-title>. <source>Gut Microbes</source>. <year>2020</year>;<volume>11</volume>:<fpage>158</fpage>–<lpage>171</lpage>. doi: <pub-id pub-id-type="doi">10.1080/19490976.2019.1674124</pub-id>.<pub-id pub-id-type="pmcid">PMC7053883</pub-id><pub-id pub-id-type="pmid">31595814</pub-id></mixed-citation></ref><ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Ridlon</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harris</surname>
+<given-names>SC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bhowmik</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kang</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hylemon</surname>
+<given-names>PB</given-names>
+</string-name>
+</person-group>. <article-title>Consequences of bile salt biotransformations by intestinal bacteria</article-title>. <source>Gut Microbes</source>. <year>2016</year>;<volume>7</volume>:<fpage>22</fpage>–<lpage>39</lpage>. doi: <pub-id pub-id-type="doi">10.1080/19490976.2015.1127483</pub-id>.<pub-id pub-id-type="pmcid">PMC4856454</pub-id><pub-id pub-id-type="pmid">26939849</pub-id></mixed-citation></ref><ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Jones</surname>
+<given-names>BV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Begley</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hill</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gahan</surname>
+<given-names>CG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marchesi</surname>
+<given-names>JR</given-names>
+</string-name>
+</person-group>. <article-title>Functional and comparative metagenomic analysis of bile salt hydrolase activity in the human gut microbiome</article-title>. <source>Proc Natl Acad Sci U S A</source>. <year>2008</year>;<volume>105</volume>:<fpage>13580</fpage>–<lpage>13585</lpage>. doi: <pub-id pub-id-type="doi">10.1073/pnas.0804437105</pub-id>.<pub-id pub-id-type="pmcid">PMC2533232</pub-id><pub-id pub-id-type="pmid">18757757</pub-id></mixed-citation></ref><ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Larabi</surname>
+<given-names>AB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Masson</surname>
+<given-names>HLP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baumler</surname>
+<given-names>AJ</given-names>
+</string-name>
+</person-group>. <article-title>Bile acids as modulators of gut microbiota composition and function</article-title>. <source>Gut Microbes</source>. <year>2023</year>;<volume>15</volume>:<elocation-id>2172671</elocation-id>. doi: <pub-id pub-id-type="doi">10.1080/19490976.2023.2172671</pub-id>.<pub-id pub-id-type="pmcid">PMC9904317</pub-id><pub-id pub-id-type="pmid">36740850</pub-id></mixed-citation></ref><ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Begley</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hill</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gahan</surname>
+<given-names>CG</given-names>
+</string-name>
+</person-group>. <article-title>Bile salt hydrolase activity in probiotics</article-title>. <source>Appl Environ Microbiol</source>. <year>2006</year>;<volume>72</volume>:<fpage>1729</fpage>–<lpage>1738</lpage>. doi: <pub-id pub-id-type="doi">10.1128/AEM.72.3.1729-1738.2006</pub-id>.<pub-id pub-id-type="pmcid">PMC1393245</pub-id><pub-id pub-id-type="pmid">16517616</pub-id></mixed-citation></ref><ref id="cit0020"><label>20.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Joyce</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gahan</surname>
+<given-names>CG</given-names>
+</string-name>
+</person-group>. <article-title>Bile acid modifications at the microbe-host interface: potential for nutraceutical and pharmaceutical interventions in host health</article-title>. <source>Annu Rev Food Sci Technol</source>. <year>2016</year>;<volume>7</volume>:<fpage>313</fpage>–<lpage>333</lpage>. doi: <pub-id pub-id-type="doi">10.1146/annurev-food-041715-033159</pub-id>.<pub-id pub-id-type="pmid">26772409</pub-id></mixed-citation></ref><ref id="cit0021"><label>21.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Song</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sun</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oh</surname>
+<given-names>SF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zheng</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Geva-Zatorsky</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jupp</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mathis</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Benoist</surname>
+<given-names>C</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Microbial bile acid metabolites modulate gut RORgamma(+) regulatory T cell homeostasis</article-title>. <source>Nature</source>. <year>2020</year>;<volume>577</volume>:<fpage>410</fpage>–<lpage>415</lpage>. doi: <pub-id pub-id-type="doi">10.1038/s41586-019-1865-0</pub-id>.<pub-id pub-id-type="pmcid">PMC7274525</pub-id><pub-id pub-id-type="pmid">31875848</pub-id></mixed-citation></ref><ref id="cit0022"><label>22.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Hofmann</surname>
+<given-names>AF</given-names>
+</string-name>
+</person-group>. <article-title>The continuing importance of bile acids in liver and intestinal disease</article-title>. <source>Arch Intern Med</source>. <year>1999</year>;<volume>159</volume>:<fpage>2647</fpage>–<lpage>2658</lpage>. doi: <pub-id pub-id-type="doi">10.1001/archinte.159.22.2647</pub-id>.<pub-id pub-id-type="pmid">10597755</pub-id></mixed-citation></ref><ref id="cit0023"><label>23.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Suchodolski</surname>
+<given-names>JS</given-names>
+</string-name>
+</person-group>. <article-title>Diagnosis and interpretation of intestinal dysbiosis in dogs and cats</article-title>. <source>Vet J</source>. <year>2016</year>;<volume>215</volume>:<fpage>30</fpage>–<lpage>37</lpage>. doi: <pub-id pub-id-type="doi">10.1016/j.tvjl.2016.04.011</pub-id>.<pub-id pub-id-type="pmid">27160005</pub-id></mixed-citation></ref><ref id="cit0024"><label>24.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chiang</surname>
+<given-names>JY</given-names>
+</string-name>
+</person-group>. <article-title>Bile acid signaling in liver metabolism and diseases</article-title>. <source>J Lipids</source>. <year>2012</year>;<volume>2012</volume>:<elocation-id>754067</elocation-id>. doi: <pub-id pub-id-type="doi">10.1155/2012/754067</pub-id>.<pub-id pub-id-type="pmcid">PMC3185234</pub-id><pub-id pub-id-type="pmid">21991404</pub-id></mixed-citation></ref><ref id="cit0025"><label>25.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Dawson</surname>
+<given-names>PA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Karpen</surname>
+<given-names>SJ</given-names>
+</string-name>
+</person-group>. <article-title>Intestinal transport and metabolism of bile acids</article-title>. <source>J Lipid Res</source>. <year>2015</year>;<volume>56</volume>:<fpage>1085</fpage>–<lpage>1099</lpage>. doi: <pub-id pub-id-type="doi">10.1194/jlr.R054114</pub-id>.<pub-id pub-id-type="pmcid">PMC4442867</pub-id><pub-id pub-id-type="pmid">25210150</pub-id></mixed-citation></ref><ref id="cit0026"><label>26.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Karakus</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Proksch</surname>
+<given-names>AL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moritz</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Geyer</surname>
+<given-names>J</given-names>
+</string-name>
+</person-group>. <article-title>Quantitative bile acid profiling in healthy adult dogs and pups from serum, plasma, urine, and feces using LC-MS/MS</article-title>. <source>Front Vet Sci</source>. <year>2024</year>;<volume>11</volume>:<elocation-id>1380920</elocation-id>. doi: <pub-id pub-id-type="doi">10.3389/fvets.2024.1380920</pub-id>.<pub-id pub-id-type="pmcid">PMC11211631</pub-id><pub-id pub-id-type="pmid">38948668</pub-id></mixed-citation></ref><ref id="cit0027"><label>27.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dawson</surname>
+<given-names>PA</given-names>
+</string-name>
+</person-group>. <article-title>Animal models to study bile acid metabolism</article-title>. <source>Biochim Biophys Acta Mol Basis Dis</source>. <year>2019</year>;<volume>1865</volume>:<fpage>895</fpage>–<lpage>911</lpage>. doi: <pub-id pub-id-type="doi">10.1016/j.bbadis.2018.05.011</pub-id>.<pub-id pub-id-type="pmcid">PMC6242766</pub-id><pub-id pub-id-type="pmid">29782919</pub-id></mixed-citation></ref><ref id="cit0028"><label>28.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>de Aguiar Vallim</surname>
+<given-names>TQ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tarling</surname>
+<given-names>EJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Edwards</surname>
+<given-names>PA</given-names>
+</string-name>
+</person-group>. <article-title>Pleiotropic roles of bile acids in metabolism</article-title>. <source>Cell Metab</source>. <year>2013</year>;<volume>17</volume>:<fpage>657</fpage>–<lpage>669</lpage>. doi: <pub-id pub-id-type="doi">10.1016/j.cmet.2013.03.013</pub-id>.<pub-id pub-id-type="pmcid">PMC3654004</pub-id><pub-id pub-id-type="pmid">23602448</pub-id></mixed-citation></ref><ref id="cit0029"><label>29.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Roberts</surname>
+<given-names>MS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Magnusson</surname>
+<given-names>BM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burczynski</surname>
+<given-names>FJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weiss</surname>
+<given-names>M</given-names>
+</string-name>
+</person-group>. <article-title>Enterohepatic circulation: physiological, pharmacokinetic and clinical implications</article-title>. <source>Clin Pharmacokinet</source>. <year>2002</year>;<volume>41</volume>:<fpage>751</fpage>–<lpage>790</lpage>. doi: <pub-id pub-id-type="doi">10.2165/00003088-200241100-00005</pub-id>.<pub-id pub-id-type="pmid">12162761</pub-id></mixed-citation></ref><ref id="cit0030"><label>30.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Giaretta</surname>
+<given-names>PR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rech</surname>
+<given-names>RR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guard</surname>
+<given-names>BC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blake</surname>
+<given-names>AB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blick</surname>
+<given-names>AK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steiner</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lidbury</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cook</surname>
+<given-names>AK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hanifeh</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Spillmann</surname>
+<given-names>T</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Comparison of intestinal expression of the apical sodium-dependent bile acid transporter between dogs with and without chronic inflammatory enteropathy</article-title>. <source>J Vet Intern Med</source>. <year>2018</year>;<volume>32</volume>:<fpage>1918</fpage>–<lpage>1926</lpage>. doi: <pub-id pub-id-type="doi">10.1111/jvim.15332</pub-id>.<pub-id pub-id-type="pmcid">PMC6271328</pub-id><pub-id pub-id-type="pmid">30315593</pub-id></mixed-citation></ref><ref id="cit0031"><label>31.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>CY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cross</surname>
+<given-names>TL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Swanson</surname>
+<given-names>KS</given-names>
+</string-name>
+</person-group>. <article-title>Comparison of mucosal microbiota populations across the gastrointestinal tract of healthy dogs</article-title>. <source>Anim Microbiome</source>. <year>2025</year>;<volume>7</volume>:<fpage>2</fpage>. doi: <pub-id pub-id-type="doi">10.1186/s42523-024-00368-7</pub-id>.<pub-id pub-id-type="pmcid">PMC11702091</pub-id><pub-id pub-id-type="pmid">39762940</pub-id></mixed-citation></ref><ref id="cit0032"><label>32.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Blake</surname>
+<given-names>AB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guard</surname>
+<given-names>BC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Honneffer</surname>
+<given-names>JB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lidbury</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steiner</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suchodolski</surname>
+<given-names>JS</given-names>
+</string-name>
+</person-group>. <article-title>Altered microbiota, fecal lactate, and fecal bile acids in dogs with gastrointestinal disease</article-title>. <source>PLoS One</source>. <year>2019</year>;<volume>14</volume>:<fpage>e0224454</fpage>. doi: <pub-id pub-id-type="doi">10.1371/journal.pone.0224454</pub-id>.<pub-id pub-id-type="pmcid">PMC6822739</pub-id><pub-id pub-id-type="pmid">31671166</pub-id></mixed-citation></ref><ref id="cit0033"><label>33.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Correa Lopes</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>CC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sung</surname>
+<given-names>CH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ishii</surname>
+<given-names>PE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Medina</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gaschen</surname>
+<given-names>FP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suchodolski</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pilla</surname>
+<given-names>R</given-names>
+</string-name>
+</person-group>. <article-title>Correlation between peptacetobacter hiranonis, the baiCD gene, and secondary bile acids in dogs</article-title>. <source>Animals (Basel)</source>. <year>2024</year>;<volume>14</volume>:<fpage>216</fpage>. doi: <pub-id pub-id-type="doi">10.3390/ani14020216</pub-id>.<pub-id pub-id-type="pmcid">PMC10812727</pub-id><pub-id pub-id-type="pmid">38254385</pub-id></mixed-citation></ref><ref id="cit0034"><label>34.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Thakare</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alamoudi</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gautam</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rodrigues</surname>
+<given-names>AD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alnouti</surname>
+<given-names>Y</given-names>
+</string-name>
+</person-group>. <article-title>Species differences in bile acids I. Plasma and urine bile acid composition</article-title>. <source>J Appl Toxicol</source>. <year>2018</year>;<volume>38</volume>:<fpage>1323</fpage>–<lpage>1335</lpage>. doi: <pub-id pub-id-type="doi">10.1002/jat.3644</pub-id>.<pub-id pub-id-type="pmid">29785833</pub-id></mixed-citation></ref><ref id="cit0035"><label>35.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Falany</surname>
+<given-names>CN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barnes</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Diasio</surname>
+<given-names>RB</given-names>
+</string-name>
+</person-group>. <article-title>Glycine and taurine conjugation of bile acids by a single enzyme. Molecular cloning and expression of human liver bile acid CoA:amino acid N-acyltransferase</article-title>. <source>J Biol Chem</source>. <year>1994</year>;<volume>269</volume>:<fpage>19375</fpage>–<lpage>19379</lpage>. doi: <pub-id pub-id-type="doi">10.1016/S0021-9258(17)32178-6</pub-id>.<pub-id pub-id-type="pmid">8034703</pub-id></mixed-citation></ref><ref id="cit0036"><label>36.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zheng</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ni</surname>
+<given-names>Y</given-names>
+</string-name>
+</person-group>. <article-title>Bile salt hydrolase: a key player in gut microbiota and its implications for metabolic dysfunction-associated steatotic liver disease</article-title>. <source>Microbiome Res Rep</source>. <year>2025</year>;<volume>4</volume>:<fpage>28</fpage>. doi: <pub-id pub-id-type="doi">10.20517/mrr.2025.12</pub-id>.<pub-id pub-id-type="pmcid">PMC12540048</pub-id><pub-id pub-id-type="pmid">41133099</pub-id></mixed-citation></ref><ref id="cit0037"><label>37.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Guzior</surname>
+<given-names>DV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Okros</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shivel</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Armwald</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bridges</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fu</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martin</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schilmiller</surname>
+<given-names>AL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miller</surname>
+<given-names>WM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ziegler</surname>
+<given-names>KM</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Bile salt hydrolase acyltransferase activity expands bile acid diversity</article-title>. <source>Nature</source>. <year>2024</year>;<volume>626</volume>:<fpage>852</fpage>–<lpage>858</lpage>. doi: <pub-id pub-id-type="doi">10.1038/s41586-024-07017-8</pub-id>.<pub-id pub-id-type="pmid">38326608</pub-id></mixed-citation></ref><ref id="cit0038"><label>38.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Ridlon</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kang</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hylemon</surname>
+<given-names>PB</given-names>
+</string-name>
+</person-group>. <article-title>Bile salt biotransformations by human intestinal bacteria</article-title>. <source>J Lipid Res</source>. <year>2006</year>;<volume>47</volume>:<fpage>241</fpage>–<lpage>259</lpage>. doi: <pub-id pub-id-type="doi">10.1194/jlr.R500013-JLR200</pub-id>.<pub-id pub-id-type="pmid">16299351</pub-id></mixed-citation></ref><ref id="cit0039"><label>39.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Funabashi</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grove</surname>
+<given-names>TL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Varma</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McFadden</surname>
+<given-names>ME</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brown</surname>
+<given-names>LC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guo</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Higginbottom</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Almo</surname>
+<given-names>SC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fischbach</surname>
+<given-names>MA</given-names>
+</string-name>
+</person-group>. <article-title>A metabolic pathway for bile acid dehydroxylation by the gut microbiome</article-title>. <source>Nature</source>. <year>2020</year>;<volume>582</volume>:<fpage>566</fpage>–<lpage>570</lpage>. doi: <pub-id pub-id-type="doi">10.1038/s41586-020-2396-4</pub-id>.<pub-id pub-id-type="pmcid">PMC7319900</pub-id><pub-id pub-id-type="pmid">32555455</pub-id></mixed-citation></ref><ref id="cit0040"><label>40.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Devlin</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fischbach</surname>
+<given-names>MA</given-names>
+</string-name>
+</person-group>. <article-title>A biosynthetic pathway for a prominent class of microbiota-derived bile acids</article-title>. <source>Nat Chem Biol</source>. <year>2015</year>;<volume>11</volume>:<fpage>685</fpage>–<lpage>690</lpage>. doi: <pub-id pub-id-type="doi">10.1038/nchembio.1864</pub-id>.<pub-id pub-id-type="pmcid">PMC4543561</pub-id><pub-id pub-id-type="pmid">26192599</pub-id></mixed-citation></ref><ref id="cit0041"><label>41.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Godlewska</surname>
+<given-names>U</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bulanda</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wypych</surname>
+<given-names>TP</given-names>
+</string-name>
+</person-group>. <article-title>Bile acids in immunity: bidirectional mediators between the host and the microbiota</article-title>. <source>Front Immunol</source>. <year>2022</year>;<volume>13</volume>:<elocation-id>949033</elocation-id>. doi: <pub-id pub-id-type="doi">10.3389/fimmu.2022.949033</pub-id>.<pub-id pub-id-type="pmcid">PMC9425027</pub-id><pub-id pub-id-type="pmid">36052074</pub-id></mixed-citation></ref><ref id="cit0042"><label>42.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Foley</surname>
+<given-names>MH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O'Flaherty</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Allen</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rivera</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stewart</surname>
+<given-names>AK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barrangou</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Theriot</surname>
+<given-names>CM</given-names>
+</string-name>
+</person-group>. <article-title>Lactobacillus bile salt hydrolase substrate specificity governs bacterial fitness and host colonization</article-title>. <source>Proc Natl Acad Sci U S A</source>. <year>2021</year>;<volume>118</volume>. doi: <pub-id pub-id-type="doi">10.1073/pnas.2017709118</pub-id>.<pub-id pub-id-type="pmcid">PMC8017965</pub-id><pub-id pub-id-type="pmid">33526676</pub-id></mixed-citation></ref><ref id="cit0043"><label>43.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Foley</surname>
+<given-names>MH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walker</surname>
+<given-names>ME</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stewart</surname>
+<given-names>AK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O'Flaherty</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gentry</surname>
+<given-names>EC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patel</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beaty</surname>
+<given-names>VV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Allen</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pan</surname>
+<given-names>M</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Bile salt hydrolases shape the bile acid landscape and restrict clostridioides difficile growth in the murine gut</article-title>. <source>Nat Microbiol</source>. <year>2023</year>;<volume>8</volume>:<fpage>611</fpage>–<lpage>628</lpage>. doi: <pub-id pub-id-type="doi">10.1038/s41564-023-01337-7</pub-id>.<pub-id pub-id-type="pmcid">PMC10066039</pub-id><pub-id pub-id-type="pmid">36914755</pub-id></mixed-citation></ref><ref id="cit0044"><label>44.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>Q</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tan</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zeng</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gui</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Su</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jia</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xu</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lan</surname>
+<given-names>K</given-names>
+</string-name>
+</person-group>. <article-title>Species differences of bile acid redox metabolism: tertiary oxidation of deoxycholate is conserved in preclinical animals</article-title>. <source>Drug Metab Dispos</source>. <year>2020</year>;<volume>48</volume>:<fpage>499</fpage>–<lpage>507</lpage>. doi: <pub-id pub-id-type="doi">10.1124/dmd.120.090464</pub-id>.<pub-id pub-id-type="pmcid">PMC11022903</pub-id><pub-id pub-id-type="pmid">32193215</pub-id></mixed-citation></ref><ref id="cit0045"><label>45.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Peng</surname>
+<given-names>YL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>SH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>YL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>MY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>He</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>Q</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huang</surname>
+<given-names>W</given-names>
+</string-name>
+</person-group>. <article-title>Effects of bile acids on the growth, composition and metabolism of gut bacteria</article-title>. <source>NPJ Biofilms Microbiomes</source>. <year>2024</year>;<volume>10</volume>:<fpage>112</fpage>. doi: <pub-id pub-id-type="doi">10.1038/s41522-024-00566-w</pub-id>.<pub-id pub-id-type="pmcid">PMC11496524</pub-id><pub-id pub-id-type="pmid">39438471</pub-id></mixed-citation></ref><ref id="cit0046"><label>46.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Fiorucci</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Biagioli</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marchiano</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zampella</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Distrutti</surname>
+<given-names>E</given-names>
+</string-name>
+</person-group>. <article-title>Secondary bile acids as immune and metabolic mediators</article-title>. <source>Trends Immunol</source>. <year>2026</year>;<volume>47</volume>:<fpage>528</fpage>–<lpage>542</lpage>. doi: <pub-id pub-id-type="doi">10.1016/j.it.2025.12.008</pub-id>.<pub-id pub-id-type="pmid">41781236</pub-id></mixed-citation></ref><ref id="cit0047"><label>47.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chu</surname>
+<given-names>Q</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dong</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dai</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhong</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cao</surname>
+<given-names>H</given-names>
+</string-name>
+</person-group>. <article-title>Microbial metabolite deoxycholic acid-mediated ferroptosis exacerbates high-fat diet-induced colonic inflammation</article-title>. <source>Mol Metab</source>. <year>2024</year>;<volume>84</volume>:<elocation-id>101944</elocation-id>. doi: <pub-id pub-id-type="doi">10.1016/j.molmet.2024.101944</pub-id>.<pub-id pub-id-type="pmcid">PMC11070703</pub-id><pub-id pub-id-type="pmid">38642891</pub-id></mixed-citation></ref><ref id="cit0048"><label>48.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Fuchs</surname>
+<given-names>CD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Simbrunner</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baumgartner</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Campbell</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reiberger</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Trauner</surname>
+<given-names>M</given-names>
+</string-name>
+</person-group>. <article-title>Bile acid metabolism and signalling in liver disease</article-title>. <source>J Hepatol</source>. <year>2025</year>;<volume>82</volume>:<fpage>134</fpage>–<lpage>153</lpage>. doi: <pub-id pub-id-type="doi">10.1016/j.jhep.2024.09.032</pub-id>.<pub-id pub-id-type="pmid">39349254</pub-id></mixed-citation></ref><ref id="cit0049"><label>49.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Makishima</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Okamoto</surname>
+<given-names>AY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Repa</surname>
+<given-names>JJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tu</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Learned</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Luk</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hull</surname>
+<given-names>MV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lustig</surname>
+<given-names>KD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mangelsdorf</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shan</surname>
+<given-names>B</given-names>
+</string-name>
+</person-group>. <article-title>Identification of a nuclear receptor for bile acids</article-title>. <source>Science</source>. <year>1999</year>;<volume>284</volume>:<fpage>1362</fpage>–<lpage>1365</lpage>. doi: <pub-id pub-id-type="doi">10.1126/science.284.5418.1362</pub-id>.<pub-id pub-id-type="pmid">10334992</pub-id></mixed-citation></ref><ref id="cit0050"><label>50.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Modica</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gadaleta</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moschetta</surname>
+<given-names>A</given-names>
+</string-name>
+</person-group>. <article-title>Deciphering the nuclear bile acid receptor FXR paradigm</article-title>. <source>Nucl Recept Signal</source>. <year>2010</year>;<volume>8</volume>:<elocation-id>e005</elocation-id>. doi: <pub-id pub-id-type="doi">10.1621/nrs.08005</pub-id>.<pub-id pub-id-type="pmcid">PMC3049226</pub-id><pub-id pub-id-type="pmid">21383957</pub-id></mixed-citation></ref><ref id="cit0051"><label>51.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Kliewer</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mangelsdorf</surname>
+<given-names>DJ</given-names>
+</string-name>
+</person-group>. <article-title>Bile acids as hormones: the FXR-FGF15/19 pathway</article-title>. <source>Dig Dis</source>. <year>2015</year>;<volume>33</volume>:<fpage>327</fpage>–<lpage>331</lpage>. doi: <pub-id pub-id-type="doi">10.1159/000371670</pub-id>.<pub-id pub-id-type="pmcid">PMC4465534</pub-id><pub-id pub-id-type="pmid">26045265</pub-id></mixed-citation></ref><ref id="cit0052"><label>52.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Maruyama</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miyamoto</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nakamura</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tamai</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Okada</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sugiyama</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Itadani</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tanaka</surname>
+<given-names>K</given-names>
+</string-name>
+</person-group>. <article-title>Identification of membrane-type receptor for bile acids (M-BAR)</article-title>. <source>Biochem Biophys Res Commun</source>. <year>2002</year>;<volume>298</volume>:<fpage>714</fpage>–<lpage>719</lpage>. doi: <pub-id pub-id-type="doi">10.1016/S0006-291X(02)02550-0</pub-id>.<pub-id pub-id-type="pmid">12419312</pub-id></mixed-citation></ref><ref id="cit0053"><label>53.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Duboc</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tache</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hofmann</surname>
+<given-names>AF</given-names>
+</string-name>
+</person-group>. <article-title>The bile acid TGR5 membrane receptor: from basic research to clinical application</article-title>. <source>Dig Liver Dis</source>. <year>2014</year>;<volume>46</volume>:<fpage>302</fpage>–<lpage>312</lpage>. doi: <pub-id pub-id-type="doi">10.1016/j.dld.2013.10.021</pub-id>.<pub-id pub-id-type="pmcid">PMC5953190</pub-id><pub-id pub-id-type="pmid">24411485</pub-id></mixed-citation></ref><ref id="cit0054"><label>54.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Hang</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paik</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yao</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Trinath</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lu</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ha</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nelson</surname>
+<given-names>BN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kelly</surname>
+<given-names>SP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>
+<given-names>L</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Bile acid metabolites control T(H)17 and T(reg) cell differentiation</article-title>. <source>Nature</source>. <year>2019</year>;<volume>576</volume>:<fpage>143</fpage>–<lpage>148</lpage>. doi: <pub-id pub-id-type="doi">10.1038/s41586-019-1785-z</pub-id>.<pub-id pub-id-type="pmcid">PMC6949019</pub-id><pub-id pub-id-type="pmid">31776512</pub-id></mixed-citation></ref><ref id="cit0055"><label>55.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Paik</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yao</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bae</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>D'Agostino</surname>
+<given-names>GD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Franzosa</surname>
+<given-names>EA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Avila-Pacheco</surname>
+<given-names>J</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Human gut bacteria produce T<sub>h</sub>17-modulating bile acid metabolites</article-title>. <source>Nature</source>. <year>2022</year>;<volume>603</volume>:<fpage>907</fpage>–<lpage>912</lpage>. doi: <pub-id pub-id-type="doi">10.1038/s41586-022-04480-z</pub-id>.<pub-id pub-id-type="pmcid">PMC9132548</pub-id><pub-id pub-id-type="pmid">35296854</pub-id></mixed-citation></ref><ref id="cit0056"><label>56.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>CC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pilla</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Toresson</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sung</surname>
+<given-names>CH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blake</surname>
+<given-names>AB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Correa Lopes</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Turck</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jergens</surname>
+<given-names>AE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Summers</surname>
+<given-names>SC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Unterer</surname>
+<given-names>S</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Microbial gene profiling and targeted metabolomics in fecal samples of dogs with chronic enteropathy with or without increased dysbiosis index</article-title>. <source>J Vet Intern Med</source>. <year>2025</year>;<volume>39</volume>:<elocation-id>e70199</elocation-id>. doi: <pub-id pub-id-type="doi">10.1111/jvim.70199</pub-id>.<pub-id pub-id-type="pmcid">PMC12351495</pub-id><pub-id pub-id-type="pmid">40810386</pub-id></mixed-citation></ref><ref id="cit0057"><label>57.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Galler</surname>
+<given-names>AI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suchodolski</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steiner</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sung</surname>
+<given-names>CH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hittmair</surname>
+<given-names>KM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Richter</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burgener</surname>
+<given-names>IA</given-names>
+</string-name>
+</person-group>. <article-title>Microbial dysbiosis and fecal metabolomic perturbations in yorkshire terriers with chronic enteropathy</article-title>. <source>Sci Rep</source>. <year>2022</year>;<volume>12</volume>:<elocation-id>12977</elocation-id>. doi: <pub-id pub-id-type="doi">10.1038/s41598-022-17244-6</pub-id>.<pub-id pub-id-type="pmcid">PMC9334271</pub-id><pub-id pub-id-type="pmid">35902689</pub-id></mixed-citation></ref><ref id="cit0058"><label>58.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martins</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sullivan</surname>
+<given-names>MC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Friedman</surname>
+<given-names>ES</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Misic</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>El-Fahmawi</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Martinis</surname>
+<given-names>ECP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O’Brien</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bradley</surname>
+<given-names>C</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Diet-induced remission in chronic enteropathy is associated with altered microbial community structure and synthesis of secondary bile acids</article-title>. <source>Microbiome</source>. <year>2019</year>;<volume>7</volume>:<fpage>126</fpage>. doi: <pub-id pub-id-type="doi">10.1186/s40168-019-0740-4</pub-id>.<pub-id pub-id-type="pmcid">PMC6717631</pub-id><pub-id pub-id-type="pmid">31472697</pub-id></mixed-citation></ref><ref id="cit0059"><label>59.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Marclay</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dwyer</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suchodolski</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lidbury</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steiner</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gaschen</surname>
+<given-names>FP</given-names>
+</string-name>
+</person-group>. <article-title>Recovery of fecal microbiome and bile acids in healthy dogs after tylosin administration with and without fecal microbiota transplantation</article-title>. <source>Vet Sci</source>. <year>2022</year>;<volume>9</volume>:<fpage>324</fpage>. doi: <pub-id pub-id-type="doi">10.3390/vetsci9070324</pub-id>.<pub-id pub-id-type="pmcid">PMC9318503</pub-id><pub-id pub-id-type="pmid">35878341</pub-id></mixed-citation></ref><ref id="cit0060"><label>60.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Geary</surname>
+<given-names>EL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oba</surname>
+<given-names>PM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Templeman</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Swanson</surname>
+<given-names>KS</given-names>
+</string-name>
+</person-group>. <article-title>Apparent total tract nutrient digestibility of frozen raw, freeze-dried raw, fresh, and extruded dog foods and their effects on serum metabolites and fecal characteristics, metabolites, and microbiota of healthy adult dogs</article-title>. <source>Transl Anim Sci</source>. <year>2024</year>;<volume>8</volume>:<elocation-id>txae163</elocation-id>. doi: <pub-id pub-id-type="doi">10.1093/tas/txae163</pub-id>.<pub-id pub-id-type="pmcid">PMC11648562</pub-id><pub-id pub-id-type="pmid">39687915</pub-id></mixed-citation></ref><ref id="cit0061"><label>61.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Butowski</surname>
+<given-names>CF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moon</surname>
+<given-names>CD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thomas</surname>
+<given-names>DG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Young</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bermingham</surname>
+<given-names>EN</given-names>
+</string-name>
+</person-group>. <article-title>The effects of raw-meat diets on the gastrointestinal microbiota of the cat and dog: a review</article-title>. <source>N Z Vet J</source>. <year>2022</year>;<volume>70</volume>:<fpage>1</fpage>–<lpage>9</lpage>. doi: <pub-id pub-id-type="doi">10.1080/00480169.2021.1975586</pub-id>.<pub-id pub-id-type="pmid">34463606</pub-id></mixed-citation></ref><ref id="cit0062"><label>62.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Travers</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sow</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zirah</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Deregnaucourt</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chaouch</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Queiroz</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Charneau</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Allain</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Florent</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grellier</surname>
+<given-names>P</given-names>
+</string-name>
+</person-group>. <article-title>Deconjugated bile salts produced by extracellular bile-salt hydrolase-like activities from the probiotic lactobacillus johnsonii La1 inhibit <italic toggle="yes">Giardia</italic> duodenalis in vitro growth</article-title>. <source>Front Microbiol</source>. <year>2016</year>;<volume>7</volume>:<fpage>1453</fpage>. doi: <pub-id pub-id-type="doi">10.3389/fmicb.2016.01453</pub-id>.<pub-id pub-id-type="pmcid">PMC5037171</pub-id><pub-id pub-id-type="pmid">27729900</pub-id></mixed-citation></ref><ref id="cit0063"><label>63.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Allain</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chaouch</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thomas</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vallee</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buret</surname>
+<given-names>AG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Langella</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grellier</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Polack</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bermúdez-Humarán</surname>
+<given-names>LG</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Bile-salt-hydrolases from the probiotic strain lactobacillus johnsonii La1 mediate anti-giardial activity in vitro and in vivo</article-title>. <source>Front Microbiol</source>. <year>2017</year>;<volume>8</volume>:<fpage>2707</fpage>. doi: <pub-id pub-id-type="doi">10.3389/fmicb.2017.02707</pub-id>.<pub-id pub-id-type="pmcid">PMC5810305</pub-id><pub-id pub-id-type="pmid">29472895</pub-id></mixed-citation></ref><ref id="cit0064"><label>64.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Allain</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chaouch</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thomas</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Travers</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Valle</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Langella</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grellier</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Polack</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Florent</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bermúdez-Humarán</surname>
+<given-names>LG</given-names>
+</string-name>
+</person-group>. <article-title>Bile salt hydrolase activities: a novel target to screen anti-<italic toggle="yes">Giardia</italic> lactobacilli?</article-title>
+<source>Front Microbiol</source>. <year>2018</year>;<volume>9</volume>:<fpage>89</fpage>. doi: <pub-id pub-id-type="doi">10.3389/fmicb.2018.00089</pub-id>.<pub-id pub-id-type="pmcid">PMC5809405</pub-id><pub-id pub-id-type="pmid">29472903</pub-id></mixed-citation></ref><ref id="cit0065"><label>65.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Boucard</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Florent</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Polack</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Langella</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bermudez-Humaran</surname>
+<given-names>LG</given-names>
+</string-name>
+</person-group>. <article-title>Genome sequence and assessment of safety and potential probiotic traits of lactobacillus johnsonii CNCM I-4884</article-title>. <source>Microorganisms</source>. <year>2022</year>;<volume>10</volume>:<fpage>273</fpage>. doi: <pub-id pub-id-type="doi">10.3390/microorganisms10020273</pub-id>.<pub-id pub-id-type="pmcid">PMC8876136</pub-id><pub-id pub-id-type="pmid">35208728</pub-id></mixed-citation></ref><ref id="cit0066"><label>66.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Boucard</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kulakauskas</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alazzaz</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chaouch</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mammeri</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Millan-Oropeza</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Machado</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Henry</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Péchoux</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Richly</surname>
+<given-names>H</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Isolation of derivatives from the food-grade probiotic lactobacillus johnsonii CNCM I-4884 with enhanced anti-<italic toggle="yes">Giardia</italic> activity</article-title>. <source>Gut Microbes</source>. <year>2025</year>;<volume>17</volume>:<elocation-id>2474149</elocation-id>. doi: <pub-id pub-id-type="doi">10.1080/19490976.2025.2474149</pub-id>.<pub-id pub-id-type="pmcid">PMC11951713</pub-id><pub-id pub-id-type="pmid">40145272</pub-id></mixed-citation></ref><ref id="cit0067"><label>67.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Polack</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thomas</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu-Chuang</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abuin-Denis</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cabezas-Cruz</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jacouton</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mammeri</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Florent</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bermúdez-Humarán</surname>
+<given-names>LG</given-names>
+</string-name>
+</person-group>. <article-title>Impact of lactobacillus johnsonii CNCM I-4884 on canine giardiasis: a probiotic-based approach</article-title>. <source>Parasit Vectors</source>. <year>2025</year>;<volume>19</volume>:<fpage>22</fpage>. doi: <pub-id pub-id-type="doi">10.1186/s13071-025-07166-3</pub-id>.<pub-id pub-id-type="pmcid">PMC12798002</pub-id><pub-id pub-id-type="pmid">41353434</pub-id></mixed-citation></ref></ref-list></back></article>

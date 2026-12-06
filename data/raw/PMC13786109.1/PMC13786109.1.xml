@@ -1,0 +1,732 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vms371348" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Med Sci</journal-id><journal-id journal-id-type="iso-abbrev">Vet Med Sci</journal-id><journal-id journal-id-type="pmc-domain-id">3144</journal-id><journal-id journal-id-type="pmc-domain">vetmedsci</journal-id><journal-id journal-id-type="nlm-id">101678837</journal-id><journal-id journal-id-type="publisher-id">VMS3</journal-id><journal-title-group><journal-title>Veterinary Medicine and Science</journal-title></journal-title-group><issn pub-type="epub">2053-1095</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13786109</article-id><article-id pub-id-type="pmcid-ver">PMC13786109.1</article-id><article-id pub-id-type="pmcaid">13786109</article-id><article-id pub-id-type="pmcaiid">13786109</article-id><article-id pub-id-type="pmid">43059584</article-id><article-id pub-id-type="doi">10.1002/vms3.71348</article-id><article-id pub-id-type="publisher-id">VMS371348</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject><subj-group subj-group-type="heading"><subject>Ruminants</subject></subj-group></subj-group></article-categories><title-group><article-title>Visual Behavioural Indicators of Imminent Lambing in Ewes: Foundations for Automated Birth Detection</article-title></title-group><contrib-group><contrib id="vms371348-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Gebhard</surname><given-names initials="V">Vera</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0008-7974-4542</contrib-id><xref rid="vms371348-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>geb.ver@web.de</email></address></contrib><contrib id="vms371348-cr-0002" contrib-type="author"><name name-style="western"><surname>Häfner</surname><given-names initials="D">Dominik</given-names></name><xref rid="vms371348-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms371348-cr-0003" contrib-type="author"><name name-style="western"><surname>Magaña Martínez</surname><given-names initials="G">Gets</given-names></name><xref rid="vms371348-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vms371348-cr-0004" contrib-type="author"><name name-style="western"><surname>Roskopf</surname><given-names initials="A">André</given-names></name><xref rid="vms371348-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vms371348-cr-0005" contrib-type="author"><name name-style="western"><surname>Vandeweijer</surname><given-names initials="D">Denise</given-names></name><xref rid="vms371348-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vms371348-cr-0006" contrib-type="author"><name name-style="western"><surname>Zablotski</surname><given-names initials="Y">Yury</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-6928-4089</contrib-id><xref rid="vms371348-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms371348-cr-0007" contrib-type="author"><name name-style="western"><surname>Zerbe</surname><given-names initials="H">Holm</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7972-4858</contrib-id><xref rid="vms371348-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms371348-cr-0008" contrib-type="author"><name name-style="western"><surname>Voigt</surname><given-names initials="K">Katja</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8085-3369</contrib-id><xref rid="vms371348-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="vms371348-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Clinic for Ruminants with Ambulatory and Herd Health Services</named-content>
+<institution>Ludwig‐Maximilians‐Universität (LMU) München</institution>
+<city>Oberschleissheim</city>
+<country country="DE">Germany</country>
+</aff><aff id="vms371348-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>Neurinos GmbH</institution>
+<city>Landshut</city>
+<country country="DE">Germany</country>
+</aff><pub-date pub-type="epub"><day>20</day><month>11</month><year>2026</year></pub-date><pub-date pub-type="collection"><month>11</month><year>2026</year></pub-date><volume>12</volume><issue seq="820">6</issue><issue-id pub-id-type="pmc-issue-id">522433</issue-id><issue-id pub-id-type="doi">10.1002/vms3.v12.6</issue-id><elocation-id>e71348</elocation-id><history><date date-type="rev-recd"><day>07</day><month>10</month><year>2026</year></date><date date-type="received"><day>18</day><month>7</month><year>2026</year></date><date date-type="accepted"><day>06</day><month>11</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>20</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>21</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-29 23:16:25.230"><day>29</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Medicine and Science</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VMS3-12-e71348.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VMS3-12-e71348.pdf"/><abstract><title>ABSTRACT</title><sec id="vms371348-sec-0010"><title>Background</title><p>Dystocia is a major contributor to lamb and ewe mortality, and timely intervention is essential. Behavioural changes preceding lambing may help identify animals requiring assistance, and continuous monitoring has been shown to improve lambing outcomes. However, the systematic quantification of these behavioural changes has remained limited.</p></sec><sec id="vms371348-sec-0020"><title>Objectives</title><p>This study aimed to characterise visually detectable behavioural and physical indicators preceding lambing and to evaluate their temporal relationship with parturition, in order to inform the selection of candidate behavioural indicators for future computer vision‐based lambing detection systems.</p></sec><sec id="vms371348-sec-0030"><title>Methods</title><p>For 64 parturitions, behaviours observed during the final 3 h preceding the expulsion of the first lamb were summarised in 30‐minute intervals and analysed accounting for pen size, type of delivery, litter size and obstetrical assistance. In a subset of 28 ewes, the 3 h period immediately preceding lambing (Period 1) was compared to a corresponding 3 h period 24 h earlier (Period 2).</p></sec><sec id="vms371348-sec-0040"><title>Results</title><p>In the comparison of Period 1 and 2, circling, contractions, hind‐leg stretching, head‐up posture, pawing, flehmen and licking increased significantly in frequency and duration (all <italic toggle="yes">p</italic> &lt; 0.001), whereas feeding behaviour decreased (<italic toggle="yes">p</italic> &lt; 0.001). Within the final 3 h prepartum, contractions, hind‐leg stretching, circling and standing‐lying transitions were observed in more than 90% of the ewes. Most behavioural indicators increased towards lambing, with significant contrasts between consecutive 30‐minute intervals occurring primarily during the final hour before birth. Ranking by the magnitude of their birth‐proximate contrasts revealed that contractions, hind‐leg stretching, head‐up posture, circling and frequent postural transitions showed the strongest increases in both duration and frequency.</p></sec><sec id="vms371348-sec-0050"><title>Conclusions</title><p>Visually detectable behavioural and physical changes in sheep intensify mainly within the final hour before lambing, with contractions, frequent posture changes, circling, hind‐leg stretching and head‐up posture representing the most promising indicators for future computer vision‐based lambing detection systems.</p></sec></abstract><abstract id="vms371348-abs-0001" abstract-type="graphical"><p>Several visually observable behaviours and physical indicators are directly linked to the prepartum period and indicate immediate parturition. Most parturition‐related behavioural changes intensify within the final hour before the delivery of the first foetus. Candidate indicators for automated video‐based lambing detection systems can be identified by ranking behaviours and physical indicators according to their proximity to birth and visual detectability.
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VMS3-12-e71348-g004.webp"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vms371348-kwd-0001">behaviour</kwd><kwd id="vms371348-kwd-0002">computer vision</kwd><kwd id="vms371348-kwd-0003">parturition</kwd><kwd id="vms371348-kwd-0004">precision livestock farming</kwd><kwd id="vms371348-kwd-0005">sheep</kwd><kwd id="vms371348-kwd-0006">video recording</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>German Federal Ministry of Agriculture, Food and Regional Identity</institution></institution-wrap>
+</funding-source></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>German Federal Office for Agriculture and Food</institution></institution-wrap>
+</funding-source><award-id>281C501A21</award-id></award-group></funding-group><counts><fig-count count="5"/><table-count count="4"/><page-count count="12"/><word-count count="7723"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>November 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:20.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="vms371348-sec-0060"><label>1</label><title>Introduction</title><p>Lamb mortality represents a major economic, animal welfare and sustainability concern (Bruce et al. <xref rid="vms371348-bib-0007" ref-type="bibr">2021</xref>; Shiels et al. <xref rid="vms371348-bib-0035" ref-type="bibr">2022</xref>), with most losses occurring perinatally (Dwyer et al. <xref rid="vms371348-bib-0011" ref-type="bibr">2016</xref>; Hinch and Brien <xref rid="vms371348-bib-0020" ref-type="bibr">2014</xref>; Holmøy et al. <xref rid="vms371348-bib-0022" ref-type="bibr">2017</xref>; Voigt et al. <xref rid="vms371348-bib-0039" ref-type="bibr">2019</xref>). Although this may be linked to a wide range of factors (Dwyer <xref rid="vms371348-bib-0010" ref-type="bibr">2008</xref>; Holmøy et al. <xref rid="vms371348-bib-0022" ref-type="bibr">2017</xref>), dystocia is recognised as one of the most important causes (Bruce et al. <xref rid="vms371348-bib-0007" ref-type="bibr">2021</xref>; Voigt et al. <xref rid="vms371348-bib-0039" ref-type="bibr">2019</xref>). Prolonged labour compromises maternal behaviour and reduces lamb viability (Regueiro et al. <xref rid="vms371348-bib-0032" ref-type="bibr">2021</xref>), highlighting the importance of timely obstetrical intervention (Regueiro et al. <xref rid="vms371348-bib-0031" ref-type="bibr">2023</xref>).</p><p>Lambing time is an exceptionally demanding period (Phythian and Glover <xref rid="vms371348-bib-0030" ref-type="bibr">2019</xref>), and continuous human surveillance is, therefore, often difficult to maintain, particularly during nighttime (Fthenakis et al. <xref rid="vms371348-bib-0014" ref-type="bibr">2012</xref>; Scott <xref rid="vms371348-bib-0033" ref-type="bibr">2005</xref>). However, continuous monitoring has been shown to improve lambing outcomes (Holmøy et al. <xref rid="vms371348-bib-0021" ref-type="bibr">2012</xref>). Although automated livestock monitoring systems cannot replace human supervision or determine the need for obstetrical intervention, they may facilitate targeted supervision by alerting farmers when lambing is imminent or in progress. Such alerts could direct farmers’ attention towards ewes currently giving birth, enabling closer observation and assessment whether obstetrical intervention is required. Computer vision is particularly promising because it enables continuous, non‐invasive behavioural monitoring in groups of animals from a single image source (Oliveira et al. <xref rid="vms371348-bib-0027" ref-type="bibr">2021</xref>). Recent studies have demonstrated its potential in recognising ovine behaviour (Cheng et al. <xref rid="vms371348-bib-0009" ref-type="bibr">2022</xref>; González‐Baldizón et al. <xref rid="vms371348-bib-0016" ref-type="bibr">2022</xref>; Gu et al. <xref rid="vms371348-bib-0017" ref-type="bibr">2023</xref>), and first applications detecting parturition in ruminants have already been reported (Cangar et al. <xref rid="vms371348-bib-0008" ref-type="bibr">2008</xref>; McDonagh et al. <xref rid="vms371348-bib-0024" ref-type="bibr">2021</xref>; Sun et al. <xref rid="vms371348-bib-0036" ref-type="bibr">2019</xref>). However, the behavioural indicators associated with lambing have not yet been characterised in sufficient detail to support their future implementation in such systems.</p><p>Early studies documented behaviours such as frequent postural changes, circling, pawing, interest in neonates (Wallace <xref rid="vms371348-bib-0040" ref-type="bibr">1949</xref>), feed cessation, isolation from the flock, abdominal straining, leg stretching, tail movements and flehmen (Sharafeldin et al. <xref rid="vms371348-bib-0034" ref-type="bibr">1971</xref>), but their prevalence and temporal patterns were not systematically quantified. Consequently, these early observations remained largely descriptive, whereas later studies focused on other aspects (Arnold and Morgan <xref rid="vms371348-bib-0003" ref-type="bibr">1975</xref>; Atroshi and Österberg <xref rid="vms371348-bib-0004" ref-type="bibr">1979</xref>; Fahmy and Robert <xref rid="vms371348-bib-0013" ref-type="bibr">1997</xref>). More recently, Waters et al. (<xref rid="vms371348-bib-0041" ref-type="bibr">2021</xref>) statistically analysed a small set of behaviours and found increases in lying and contraction bouts alongside decreases in standing and walking close to parturition. Building on previous suggestions for a detailed analysis of behaviours suitable for automated visual detection (Waters et al. <xref rid="vms371348-bib-0041" ref-type="bibr">2021</xref>), we hypothesised that ovine prepartum behavioural changes are distinctive and suitable for identifying imminent and ongoing parturition. This study, therefore, aimed to systematically quantify the frequency, duration and temporal occurrence of visually detectable behavioural and physical indicators of lambing in ewes of different breeds and under different housing conditions. Particular emphasis was placed on determining which behaviours showed the most pronounced changes in close temporal proximity to parturition. These findings were intended to identify candidate behavioural indicators for the potential future implementation in computer vision‐based lambing detection systems.</p></sec><sec id="vms371348-sec-0070"><label>2</label><title>Materials and Methods</title><sec id="vms371348-sec-0080"><label>2.1</label><title>Animals and Housing</title><p>Video data were collected in three different housing environments in Germany, between 2023 and 2025.</p><p>Following the focal animal sampling approach proposed by Altmann (<xref rid="vms371348-bib-0001" ref-type="bibr">1974</xref>), individual ewes were continuously observed over a predefined observation period of 3 h prior to lambing. In Stables 2 and 3, focal ewes were selected retrospectively from flock‐based video recordings, based on continuous visibility throughout the observation period to ensure complete behavioural records and avoid missing observations resulting from visual obstruction by pen structures or conspecifics.</p><p>In Stable 1, a total of 34 late‐pregnant (17 primiparous and 17 multiparous) Bergschaf (Alpine) ewes were monitored over the course of 2 years. Shortly before the expected lambing date, groups of 3–5 ewes were housed in pens of approximately 12 m<sup>2</sup> on straw bedding, providing approximately 2.4–4.0 m<sup>2</sup> per ewe. In Stable 2, 53 late‐pregnant Texel ewes were filmed during February and March 2025 in a 200 m<sup>2</sup> straw‐bedded barn, corresponding to approximately 3.8 m<sup>2</sup> per ewe. From all recorded lambings, 15 events were selected for behavioural analysis. In Stable 3, 128 late‐pregnant ewes were filmed during December 2024 and January 2025 in a 338 m<sup>2</sup> straw‐bedded barn, providing approximately 2.6 m<sup>2</sup> per ewe. Fifteen lambings of the Coburger Fuchs breed were selected for behavioural analysis. For statistical analyses, Stable 1 was classified as a small‐pen environment, whereas Stables 2 and 3 were classified as large‐pen environments. Parity information was unavailable for ewes in Stables 2 and 3, as these were larger commercial farms where the identity of individual animals could not be reliably confirmed from the video recordings. The ewes could, therefore, not be matched with the farms’ parity records.</p><p>In all three stables, animal management, including obstetrical assistance, followed routine farm procedures, thereby ensuring that the study conditions closely reflected practical lambing management. As Stable 1 was part of a specialised university teaching facility, the ewes were subject to intensive monitoring and immediate veterinary support. After lambing, temporary ewe–lamb pens of approximately 2 m<sup>2</sup> were established in all three environments within the existing barn using portable fencing, maintaining visual, auditory and olfactory contact with the remaining flock. Although the total freely accessible area for the remaining prepartum ewes decreased as additional pens were erected, the available space per remaining prepartum ewe remained approximately the same throughout the observation period.</p></sec><sec id="vms371348-sec-0090"><label>2.2</label><title>Data Collection</title><p>Continuous 24‐h video surveillance was performed using Reolink cameras (Reolink, Wan Chai, Hong Kong), positioned to ensure complete coverage of the observation areas and using infrared illumination. Ewes were individually identifiable in Stable 1, so recordings were available from two defined observation periods: Period 1 (24 h (+3) before lambing) and Period 2 (immediately pre‐lambing). Period 2 ended as soon as the first lamb was fully expelled and started exactly 3 h previously. For Period 1, the 3‐h period exactly 24 h earlier was used. Six of the initially 34 ewes had to be excluded from the comparison of Periods 1 and 2 because lambing occurred less than 24 h after they had been moved into the supervised pen. However, as the recordings of Period 2 were complete, these six lambings were still included in the analysis of Period 2 data only. In Stables 2 and 3, only the 3 h immediately before lambing could be analysed because individual ewes could not be reliably identified 24 h previously.</p><p>For each lambing event, information was included regarding the type of delivery, assistance, litter size, the onset of phase II of labour and the time between the onset of phase II until assistance was initiated (if required).</p><p>The classification of the type of delivery followed established criteria for dystocia assessment in small ruminants and cattle. According to Anderson (<xref rid="vms371348-bib-0002" ref-type="bibr">2014</xref>), a delay of over 30 minutes between the start of stage II labour and the expulsion of the first lamb is considered problematic. The start of phase II labour was defined as the first appearance of strong abdominal contractions (Menzies <xref rid="vms371348-bib-0025" ref-type="bibr">2007</xref>; Taverne and Noakes <xref rid="vms371348-bib-0037" ref-type="bibr">2019</xref>). Accordingly, a prolonged delivery was defined as a delay of more than 30 minutes between the start of stage II labour and the expulsion of the first lamb, if lambing subsequently proceeded normally without assistance. A dystocic delivery was defined as a delay of more than 30 minutes, requiring obstetrical assistance or resulting in one or more stillborn lambs, in line with the grading system described by Hansen et al. (<xref rid="vms371348-bib-0019" ref-type="bibr">2004</xref>).</p></sec><sec id="vms371348-sec-0100"><label>2.3</label><title>Behavioural Observations</title><p>Prior to video analysis, an ethogram was developed on the basis of previous descriptions of prepartum behaviour (Arnold and Morgan <xref rid="vms371348-bib-0003" ref-type="bibr">1975</xref>; Atroshi and Österberg <xref rid="vms371348-bib-0004" ref-type="bibr">1979</xref>; Fahmy and Robert <xref rid="vms371348-bib-0013" ref-type="bibr">1997</xref>; Sharafeldin et al. <xref rid="vms371348-bib-0034" ref-type="bibr">1971</xref>; Wallace <xref rid="vms371348-bib-0040" ref-type="bibr">1949</xref>; Waters et al. <xref rid="vms371348-bib-0041" ref-type="bibr">2021</xref>). Behavioural indicators were selected from these descriptions, and operational definitions suitable for standardised video‐based annotation were established for each behaviour (Table <xref rid="vms371348-tbl-0001" ref-type="table">1</xref>). All video recordings were analysed by a single observer, a veterinarian, using an MS Excel‐based protocol. Inter‐observer reliability was therefore not assessed. Behavioural and physical indicators were annotated with start and end times (hh:mm:ss) and their frequency was counted.</p><table-wrap position="float" id="vms371348-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Ethogram of visually observable prepartum behaviours, both analysed for (bout‐) frequency and duration.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Behaviours</th><th align="center" rowspan="1" colspan="1">Definitions</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Lying</td><td align="center" rowspan="1" colspan="1">The sheep is lying down with its torso fully on the ground</td></tr><tr><td align="left" rowspan="1" colspan="1">Upright</td><td align="center" rowspan="1" colspan="1">Body supported by four legs, standing or walking</td></tr><tr><td align="left" rowspan="1" colspan="1">Feeding</td><td align="center" rowspan="1" colspan="1">Standing with the head over the feeding trough</td></tr><tr><td align="left" rowspan="1" colspan="1">Pawing</td><td align="center" rowspan="1" colspan="1">Moving the bedding with a front limb</td></tr><tr><td align="left" rowspan="1" colspan="1">Circling</td><td align="center" rowspan="1" colspan="1">Sheep circles on the spot or changes direction constantly</td></tr><tr><td align="left" rowspan="1" colspan="1">Up/Down</td><td align="center" rowspan="1" colspan="1">Sheep changes position between standing and lying at least twice within 3 minutes</td></tr><tr><td align="left" rowspan="1" colspan="1">Contractions</td><td align="center" rowspan="1" colspan="1">Abdominal muscles contract and release repeatedly, visible as rhythmical movements of the abdomen or abdomen and hind part</td></tr><tr><td align="left" rowspan="1" colspan="1">Head up</td><td align="center" rowspan="1" colspan="1">Bending the head back and facing the ceiling</td></tr><tr><td align="left" rowspan="1" colspan="1">Hind‐leg stretching</td><td align="center" rowspan="1" colspan="1">Stretching/Kicking of the hind legs to the side while lying down</td></tr><tr><td align="left" rowspan="1" colspan="1">Flehmen</td><td align="center" rowspan="1" colspan="1">Curling the upper lip</td></tr><tr><td align="left" rowspan="1" colspan="1">Licking</td><td align="center" rowspan="1" colspan="1">Visible movement of lips and tongue unrelated to food intake</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>Physical indicators were recorded as
+<list list-type="bullet" id="vms371348-list-0001"><list-item><p>Amniotic sac visible</p></list-item><list-item><p>Amniotic fluid visible</p></list-item><list-item><p>Lamb parts visible.</p></list-item></list>
+</p><p>Isolation behaviour was not assessed, as the stocking density in all three indoor housing systems prevented a clear spatial separation of individuals from the flock.</p><p>Posture was recorded as mutually exclusive states: upright (standing or walking) or lying. Other behavioural and physical indicators were recorded simultaneously. For longer lasting behavioural states, frequency was expressed as the number of bouts, indicating how often each ewe entered the respective state during the observation period.</p></sec><sec id="vms371348-sec-0110"><label>2.4</label><title>Statistical Analyses</title><sec id="vms371348-sec-0120"><label>2.4.1</label><title>Part A: Comparison Between the Reference Period (Period 1, 24 h Before Lambing) and the Immediate Prepartum Period (Period 2)</title><p>To compare behavioural activity between the day before and the period immediately preceding lambing, data from 28 sheep from Stable 1 were analysed using two‐sided Wilcoxon signed‐rank tests using the ggwithinstats function in R (Patil <xref rid="vms371348-bib-0029" ref-type="bibr">2021</xref>), as the data did not meet normality assumptions. Matched‐pairs rank‐biserial correlation coefficients (rrb) were calculated as measures of effect size and interpreted following Evans’ (<xref rid="vms371348-bib-0012" ref-type="bibr">1996</xref>) rules. Due to the order in which the observation periods were specified in the analysis, negative rrb values indicate higher values in Period 2 than in Period 1, whereas positive ones indicate the opposite.</p></sec><sec id="vms371348-sec-0130"><label>2.4.2</label><title>Part B: Behavioural Changes Within the 3 h Immediately Preceding Expulsion of the First Foetus</title><p>Data from 64 ewes from all three environments were available for these analyses. To examine behavioural changes within the 3 h window preceding lambing, annotations were split into 30‐minute‐blocks (intervals). Intervals were defined relative to the time of birth (0 h), starting with the birth‐proximate interval (0.5–0 h) and extending backwards to the earliest interval of the 3‐h observation period (3–2.5 h).</p><p>All analyses were conducted in R (version 4.5.0) using the glmmTMB package for Tweedie (Brooks et al. <xref rid="vms371348-bib-0006" ref-type="bibr">2017</xref>) and negative binomial models and the emmeans package (Lenth et al. <xref rid="vms371348-bib-0023" ref-type="bibr">2025</xref>) for post hoc contrasts. Continuous duration data for the behavioural variables exhibited substantial right‐skewedness and varying proportions of zero values. Because Gaussian mixed models assume normally distributed residuals and do not adequately accommodate zero‐inflated continuous data, and because we aimed to model zeros and positive durations jointly rather than as separate processes, each behaviour was analysed using Tweedie generalised linear mixed‐effects models (GLMMs) with a log link, thus accommodating exact zeros and positive continuous values within a single distributional framework, eliminating the need for zero‐inflation components or data transformation.</p><p>For the analysis of behavioural frequencies (counts), which also contained zeros and displayed overdispersion, we fitted negative binomial GLMMs. As with the duration data, we chose a one‐component modelling approach to incorporate zeros directly within the response distribution rather than using hurdle or zero‐inflated models, thereby retaining a unified interpretation of behavioural intensity.</p><p>For each behavioural outcome (duration or frequency), an initial model included five fixed effects (interval, type of delivery, assistance, litter size and pen size) and a random intercept for animal identity to account for repeated measures. Parity was not included as a fixed effect, as parity information was unavailable for ewes in Stables 2 and 3. Each farm only kept one of the three breeds, so breed and farm/barn provided identical information. Breed and pen size were also confounded, as all Bergschaf (Alpine) ewes were housed in the small pen, whereas all Coburger Fuchs and Texel sheep were housed in large pens (Cramér's <italic toggle="yes">V</italic> = 1.00). Including both predictors resulted in a rank‐deficient model matrix. As pen size was the variable of primary interest, breed was excluded from the final model.</p><p>We then applied manual backward elimination of the initial five predictors until only significant predictors remained in the final model. Model estimates were back transformed to the response scale for interpretation. Pairwise comparisons among periods were performed using ratios of estimated marginal means with Tukey‐adjusted <italic toggle="yes">p</italic> values to correct for multiple testing.</p><p>To examine behavioural expression immediately before lambing, the first 30‐minute interval of the 3 h antepartum observation period (3–2.5 h) and the final 30‐minute interval, including the expulsion of the first lamb (0.5–0 h) were compared. For each behavioural variable, model‐based estimates from the GLMMs were extracted for these two intervals. Differences between intervals were quantified using ratios of estimated marginal means (3–2.5 h relative to 0.5–0 h). Behaviours were subsequently ranked according to the magnitude of these relative changes to identify those showing the strongest increase towards lambing. In addition, the number of animals exhibiting each behaviour at least once within each of the two intervals was summarised to illustrate differences in behavioural prevalence between early and late labour phases.</p></sec></sec></sec><sec id="vms371348-sec-0140"><label>3</label><title>Results</title><sec id="vms371348-sec-0150"><label>3.1</label><title>Part A: Comparison Between the Reference (Period 1) and the Prepartum Period (Period 2)</title><p>Comparison of behavioural data observed 24 h (+3) and 3 h before lambing showed that the duration of upright and lying postures did not differ significantly between the two observation periods (<italic toggle="yes">p</italic> &gt; 0.05). In contrast, increases in duration from Periods 1 to 2 were observed for circling (<italic toggle="yes">p</italic> &lt; 0.001, rrb = −1.00, very strong), pawing (<italic toggle="yes">p</italic> &lt; 0.001, rrb = −1.00, very strong), licking (<italic toggle="yes">p</italic> &lt; 0.001, rrb = −1.00, very strong), flehmen (<italic toggle="yes">p</italic> &lt; 0.001, rrb = −1.00, very strong), hind‐leg stretching (<italic toggle="yes">p</italic> &lt; 0.001, rrb = −1.00, very strong), head up (<italic toggle="yes">p</italic> &lt; 0.001, rrb = −1.00, very strong) and contractions (<italic toggle="yes">p</italic> &lt; 0.001, rrb = −1.00, very strong). Examples are illustrated in Figure <xref rid="vms371348-fig-0001" ref-type="fig">1</xref>. A significant decrease from Periods 1 to 2 was found in the duration of feeding (<italic toggle="yes">p</italic> &lt; 0.001, rrb = 1.00, very strong). Physical indicators of parturition were observed exclusively during the 3 h period preceding lambing, with significant differences between the two periods for amniotic fluid (<italic toggle="yes">p</italic> = 0.001), the amniotic sac (<italic toggle="yes">p</italic> = 0.02) and visible lamb parts (<italic toggle="yes">p</italic> &lt; 0.001). However, these indicators were only visible in the video material in a subset of ewes and for short durations.</p><fig position="float" fig-type="FIGURE" id="vms371348-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Relative duration (left panels) refers to the cumulative time an indicator was visible in relation to the entire 3‐h observation period. Frequency (right panels) is defined as number of bouts per 3‐h observation period. Data are shown for three representative behaviours (upright posture, contractions and feeding) across the two observation periods. Each Violin plot shows the median (red dot), interquartile range and individual data points for 28 ewes. The values were compared between Period 1 (3 h interval, 24 h (+3) before parturition) and Period 2 (3 h immediately before parturition) using two‐sided Wilcoxon signed‐rank tests. Paired observations from the same ewe are connected by dashed lines. <italic toggle="yes">V</italic> = test statistic of the Wilcoxon signed‐rank test; <italic toggle="yes">p</italic> = <italic toggle="yes">p</italic> value; rrb = matched‐pairs rank‐biserial correlation coefficient (effect size); CI95% = 95% confidence interval; <italic toggle="yes">n</italic> = number of ewes with paired observations.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VMS3-12-e71348-g005.webp"/></fig><p>Behavioural frequencies showed patterns comparable to duration data, with significant increases in circling (<italic toggle="yes">p</italic> &lt; 0.001, rrb = −1.00, very strong), pawing (<italic toggle="yes">p</italic> &lt; 0.001, rrb = −1.00, very strong), licking (<italic toggle="yes">p</italic> &lt; 0.001, rrb = −1.00, very strong), flehmen (<italic toggle="yes">p</italic> &lt; 0.001, rrb = −1.00, very strong), hind‐leg stretching (<italic toggle="yes">p</italic> &lt; 0.001, rrb = −1.00, very strong), head‐up posture (<italic toggle="yes">p</italic> &lt; 0.001, rrb = −1.00, very strong) and contractions (<italic toggle="yes">p</italic> &lt; 0.001, rrb = −1.00, very strong), and a decrease in feeding (<italic toggle="yes">p</italic> &lt; 0.001, rrb = 1.00, very strong).</p><p>Frequency of upright posture‐ (<italic toggle="yes">p</italic> &lt; 0.001, rrb = −1.00, very strong) and lying‐bouts (<italic toggle="yes">p</italic> &lt; 0.001, rrb = −1.00, very strong) both increased significantly from Periods 1 to 2, indicating more frequent standing‐lying transitions as lambing approached.</p></sec><sec id="vms371348-sec-0160"><label>3.2</label><title>Part B: Behavioural Changes Within the 3 h Immediately Preceding Expulsion of the First Foetus</title><sec id="vms371348-sec-0170"><label>3.2.1</label><title>Prevalence and Descriptive Characteristics of Behavioural States and Events</title><p>Descriptive statistics for the prevalence, duration and frequency of all behaviours and physical indicators are presented in Table <xref rid="vms371348-tbl-0002" ref-type="table">2</xref>. Overall, contractions, standing up/lying down, hind‐leg stretching and circling were among the most prevalent behaviours, whereas feeding, flehmen and licking occurred less frequently. Physical indicators were generally observed for short periods and showed considerable inter‐individual variability.</p><table-wrap position="float" id="vms371348-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Prevalence, median duration and median bout frequency of behaviours and physical indicators during the 3 h immediately preceding the delivery of the first lamb (<italic toggle="yes">n</italic> = 64 ewes).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Behaviour</th><th align="center" rowspan="1" colspan="1">Prevalence (number sheep (% of sheep))</th><th align="center" rowspan="1" colspan="1">Median duration (% of 3 h period)</th><th align="center" rowspan="1" colspan="1">IQR Duration (%)</th><th align="center" rowspan="1" colspan="1">Median frequency</th><th align="center" rowspan="1" colspan="1">IQR frequency</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Pawing</td><td align="center" rowspan="1" colspan="1">48 (75)</td><td align="center" rowspan="1" colspan="1">0.55</td><td align="center" rowspan="1" colspan="1">1.19</td><td align="center" rowspan="1" colspan="1">10</td><td align="center" rowspan="1" colspan="1">21.50</td></tr><tr><td align="left" rowspan="1" colspan="1">Circling</td><td align="center" rowspan="1" colspan="1">59 (92)</td><td align="center" rowspan="1" colspan="1">3.83</td><td align="center" rowspan="1" colspan="1">5.90</td><td align="center" rowspan="1" colspan="1">7.5</td><td align="center" rowspan="1" colspan="1">10.00</td></tr><tr><td align="left" rowspan="1" colspan="1">Up/down</td><td align="center" rowspan="1" colspan="1">63 (98)</td><td align="center" rowspan="1" colspan="1">0.56</td><td align="center" rowspan="1" colspan="1">0.82</td><td align="center" rowspan="1" colspan="1">8.5</td><td align="center" rowspan="1" colspan="1">10.25</td></tr><tr><td align="left" rowspan="1" colspan="1">Contractions</td><td align="center" rowspan="1" colspan="1">63 (98)</td><td align="center" rowspan="1" colspan="1">7.89</td><td align="center" rowspan="1" colspan="1">6.72</td><td align="center" rowspan="1" colspan="1">41</td><td align="center" rowspan="1" colspan="1">39.00</td></tr><tr><td align="left" rowspan="1" colspan="1">Head up</td><td align="center" rowspan="1" colspan="1">52 (81)</td><td align="center" rowspan="1" colspan="1">1.25</td><td align="center" rowspan="1" colspan="1">2.53</td><td align="center" rowspan="1" colspan="1">12</td><td align="center" rowspan="1" colspan="1">19.25</td></tr><tr><td align="left" rowspan="1" colspan="1">Hind‐leg stretching</td><td align="center" rowspan="1" colspan="1">63 (98)</td><td align="center" rowspan="1" colspan="1">2.39</td><td align="center" rowspan="1" colspan="1">2.96</td><td align="center" rowspan="1" colspan="1">15</td><td align="center" rowspan="1" colspan="1">22.00</td></tr><tr><td align="left" rowspan="1" colspan="1">Flehmen</td><td align="center" rowspan="1" colspan="1">42 (64)</td><td align="center" rowspan="1" colspan="1">0.18</td><td align="center" rowspan="1" colspan="1">0.96</td><td align="center" rowspan="1" colspan="1">3</td><td align="center" rowspan="1" colspan="1">9.25</td></tr><tr><td align="left" rowspan="1" colspan="1">Licking</td><td align="center" rowspan="1" colspan="1">36 (56)</td><td align="center" rowspan="1" colspan="1">0.09</td><td align="center" rowspan="1" colspan="1">0.67</td><td align="center" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">10.25</td></tr><tr><td align="left" rowspan="1" colspan="1">Amniotic sac</td><td align="center" rowspan="1" colspan="1">17 (26)</td><td align="center" rowspan="1" colspan="1">0.00</td><td align="center" rowspan="1" colspan="1">0.09</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">1.00</td></tr><tr><td align="left" rowspan="1" colspan="1">Amniotic fluid</td><td align="center" rowspan="1" colspan="1">27 (42)</td><td align="center" rowspan="1" colspan="1">0.00</td><td align="center" rowspan="1" colspan="1">0.72</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">3.00</td></tr><tr><td align="left" rowspan="1" colspan="1">Lamb parts</td><td align="center" rowspan="1" colspan="1">50 (78)</td><td align="center" rowspan="1" colspan="1">0.63</td><td align="center" rowspan="1" colspan="1">2.01</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">1.00</td></tr><tr><td align="left" rowspan="1" colspan="1">Lying</td><td align="center" rowspan="1" colspan="1">64 (100)</td><td align="center" rowspan="1" colspan="1">44.44</td><td align="center" rowspan="1" colspan="1">27.06</td><td align="center" rowspan="1" colspan="1">16.5</td><td align="center" rowspan="1" colspan="1">9.25</td></tr><tr><td align="left" rowspan="1" colspan="1">Upright posture</td><td align="center" rowspan="1" colspan="1">64 (100)</td><td align="center" rowspan="1" colspan="1">54.88</td><td align="center" rowspan="1" colspan="1">26.49</td><td align="center" rowspan="1" colspan="1">16.5</td><td align="center" rowspan="1" colspan="1">11.00</td></tr><tr><td align="left" rowspan="1" colspan="1">Feeding</td><td align="center" rowspan="1" colspan="1">20 (31)</td><td align="center" rowspan="1" colspan="1">0.00</td><td align="center" rowspan="1" colspan="1">2.29</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">2.00</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms371348-sec-0180"><label>3.2.2</label><title>Effects of Explanatory Variables on Behavioural Frequencies and Durations</title><p>Table <xref rid="vms371348-tbl-0003" ref-type="table">3</xref> provides an overview of all significant predictor effects on behavioural frequencies and durations within the 3 h period preceding lambing.</p><table-wrap position="float" id="vms371348-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Summary of significant predictors for behavioural frequencies in the 3 h before lambing remaining after manual backwards selection.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Behaviour</th><th align="center" rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1">Interval</th><th align="center" rowspan="1" colspan="1">Type of delivery</th><th align="center" rowspan="1" colspan="1">Litter size</th><th align="center" rowspan="1" colspan="1">Assistance</th><th align="center" rowspan="1" colspan="1">Pen size</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Pawing</td><td align="center" rowspan="1" colspan="1">Frequency</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">Duration</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1">Circling</td><td align="center" rowspan="1" colspan="1">Frequency</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0004" ref-type="table-fn">
+<sup>*</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0004" ref-type="table-fn">
+<sup>*</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">Duration</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Up/Down</td><td align="center" rowspan="1" colspan="1">Frequency</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0003" ref-type="table-fn">
+<sup>**</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">Duration</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0004" ref-type="table-fn">
+<sup>*</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0003" ref-type="table-fn">
+<sup>**</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0004" ref-type="table-fn">
+<sup>*</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Contractions</td><td align="center" rowspan="1" colspan="1">Frequency</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0004" ref-type="table-fn">
+<sup>*</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0004" ref-type="table-fn">
+<sup>*</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">Duration</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0003" ref-type="table-fn">
+<sup>**</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1">Head up</td><td align="center" rowspan="1" colspan="1">Frequency</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0004" ref-type="table-fn">
+<sup>*</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0004" ref-type="table-fn">
+<sup>*</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">Duration</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1">Hind‐leg stretching</td><td align="center" rowspan="1" colspan="1">Frequency</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0003" ref-type="table-fn">
+<sup>**</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">Duration</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1">Flehmen</td><td align="center" rowspan="1" colspan="1">Frequency</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0003" ref-type="table-fn">
+<sup>**</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">Duration</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Licking</td><td align="center" rowspan="1" colspan="1">Frequency</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">Duration</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Amniotic sac</td><td align="center" rowspan="1" colspan="1">Frequency</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">Duration</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1">Amniotic fluid</td><td align="center" rowspan="1" colspan="1">Frequency</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">Duration</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0003" ref-type="table-fn">
+<sup>**</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1">Lamb parts</td><td align="center" rowspan="1" colspan="1">Frequency</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">Duration</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0004" ref-type="table-fn">
+<sup>*</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Lying</td><td align="center" rowspan="1" colspan="1">Frequency</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0004" ref-type="table-fn">
+<sup>*</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">Duration</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0003" ref-type="table-fn">
+<sup>**</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Upright posture</td><td align="center" rowspan="1" colspan="1">Frequency</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">Duration</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0004" ref-type="table-fn">
+<sup>*</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Feeding</td><td align="center" rowspan="1" colspan="1">Frequency</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0004" ref-type="table-fn">
+<sup>*</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0002" ref-type="table-fn">
+<sup>***</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">Duration</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0003" ref-type="table-fn">
+<sup>**</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">
+<xref rid="vms371348-tbl3-note-0003" ref-type="table-fn">
+<sup>**</sup>
+</xref>
+</td></tr></tbody></table><table-wrap-foot><fn id="vms371348-tbl3-note-0001"><p>
+<italic toggle="yes">Note</italic>: Overall significance of fixed effects was assessed using Type II Wald <italic toggle="yes">χ</italic>
+<sup>2</sup> tests from an analysis‐of‐deviance table (omnibus or global test). When an effect was significant, differences between factor levels (interval: 3 h immediately prepartum split into 30‐minute‐blocks; type of delivery: normal, prolonged or dystocic; litter size: singles, twins, triplets; assistance: given or not given; pen size: large or small) were evaluated using estimated marginal means and Tukey‐adjusted pairwise comparisons and are presented separately. — = not significant.</p></fn><fn id="vms371348-tbl3-note-0002"><label>***</label><p>
+<italic toggle="yes">p</italic> &lt; 0.001.</p></fn><fn id="vms371348-tbl3-note-0003"><label>**</label><p>
+<italic toggle="yes">p</italic> &lt; 0.01.</p></fn><fn id="vms371348-tbl3-note-0004"><label>*</label><p>
+<italic toggle="yes">p</italic> &lt; 0.05.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>The 30‐minute intervals were significant predictors of behavioural frequency and duration for most behaviours and physical indicators. Although the duration of lying and upright posture did not differ significantly between intervals, their frequencies showed a significant effect, indicating changes in the transition dynamics between lying and upright posture across time. For most indicators, estimated marginal means of duration and frequency increased towards lambing, whereas feeding decreased. Significant contrasts for feeding were only observed between the birth‐proximate interval and the earliest hour of observation (0.5–0/3–2.5 h, <italic toggle="yes">p</italic> = 0.037 and 0.5–0/2.5–2 h <italic toggle="yes">p</italic> = 0.03).</p><p>For most behaviours, significant contrasts between consecutive 30‐minute intervals occurred only within the final hour before parturition. As an example, Figure <xref rid="vms371348-fig-0002" ref-type="fig">2</xref> shows the predicted frequency and duration of contractions, circling and head‐up posture, which increased markedly during the final 60–30 minute before lambing. Additional earlier contrasts were observed for contraction duration (1.5–1 h/2–1.5 h, <italic toggle="yes">p</italic> &lt; 0.001), flehmen duration (2–1.5 h/1.5–1 h, <italic toggle="yes">p</italic> = 0.001), and head‐up frequency (1.5–1 h/1–0.5 h, <italic toggle="yes">p</italic> = 0.046) and duration (2–1.5 h/1.5–1 h <italic toggle="yes">p</italic> = 0.001).</p><fig position="float" fig-type="FIGURE" id="vms371348-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Predicted bout frequency (left panels) and relative duration (duration of indicator‐visibility in relation to the observation period; right panels) of contractions, circling and head‐up posture across the six consecutive 30‐minute intervals preceding lambing. Points represent estimated marginal means (±SE). Frequency and duration increased progressively as lambing approached, with the steepest rise occurring during the final 30‐minute interval.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VMS3-12-e71348-g002.webp"/></fig><p>Type of delivery was the strongest predictor regarding physical parturition indicators. Visible lamb parts occurred more frequently during dystocic than normal (ratio dystocic/normal = 91.78, CI95% = 9.89–851.70; <italic toggle="yes">p</italic> &lt; 0.001) or prolonged deliveries (ratio dystocic/prolonged = 44.05, CI95% = 4.76–407.80, <italic toggle="yes">p</italic> &lt; 0.001). Their duration was also greater during dystocia compared to normal (ratio normal/dystocic = 0.004, CI95% = 0.00–0.01, <italic toggle="yes">p</italic> &lt; 0.001) and prolonged deliveries (ratio prolonged/dystocic = 0.011, CI95% = 0.00–0.03, <italic toggle="yes">p</italic> &lt; 0.001), whereas prolonged deliveries exceeded normal ones (ratio prolonged/normal = 2.52, CI95% = 1.11–5.69, <italic toggle="yes">p</italic> = 0.022). Visibility of amniotic fluid showed a comparable pattern, with higher frequencies in dystocic than in normal (ratio dystocic/normal = 51.35, CI95% = 5.38–490.23, <italic toggle="yes">p</italic> = 0.001) or prolonged deliveries (ratio dystocic/prolonged = 21.33, CI95% = 2.64–172.58, <italic toggle="yes">p</italic> = 0.002) and longer durations compared to normal deliveries (ratio dystocic/normal = 29.38, CI95% = 3.09–279.30, <italic toggle="yes">p</italic> = 0.022). Confidence intervals were wide, indicating limited precision. Type of delivery did not affect amniotic sac visibility.</p><p>Pen size affected several indicators, although the direction of the effect varied. The smaller pen was associated with higher frequencies of contractions (ratio large/small = 0.66, CI95% = 0.47–0.93, <italic toggle="yes">p</italic> &lt; 0.001), head‐up posture (ratio large/small = 0.27, CI95% = 0.12–0.56, <italic toggle="yes">p</italic> &lt; 0.001), hind leg stretching (ratio large/small = 0.55, CI95% = 0.35–0.86, <italic toggle="yes">p</italic> = 0.009), flehmen (ratio large/small = 0.05, CI95% = 0.02–0.11, <italic toggle="yes">p</italic> &lt; 0.001) and licking (ratio large/small = 0.02, CI95% = 0.01–0.05, <italic toggle="yes">p</italic> &lt; 0.001), whereas higher frequencies of upright posture (ratio large/small = 1.66, CI95% = 1.30–2.11, <italic toggle="yes">p</italic> &lt; 0.001), lying (ratio large/small = 1.35, CI95% = 1.04–1.76, <italic toggle="yes">p</italic> = 0.025) and feeding bouts (ratio large/small = 17.6, CI95% = 3.24–95.50, <italic toggle="yes">p</italic> &lt; 0.001) occurred in the larger pens. Similarly, longer durations of flehmen (ratio large/small = 0.02, CI95% = 0.01–0.09, <italic toggle="yes">p</italic> &lt; 0.001), licking (ratio large/small = 0.02, CI95% = 0.01–0.05, <italic toggle="yes">p</italic> &lt; 0.001), the visibility of lamb parts (ratio large/small = 0.454, CI95% = 0.23–0.89, <italic toggle="yes">p</italic> = 0.022) and lying (ratio large/small = 0.746, CI95% = 0.60–0.92, <italic toggle="yes">p</italic> = 0.007) were found in the smaller pen, whereas longer durations of circling (ratio large/small = 3.22, CI95% = 1.82–5.70, <italic toggle="yes">p</italic> &lt; 0.001), upright posture (ratio large/small = 1.21, CI95% = 1.03–1.42, <italic toggle="yes">p</italic> = 0.02) and feeding (ratio large/small = 25.1, CI95% = 4.17–151.00, <italic toggle="yes">p</italic> &lt; 0.001) were associated with the larger pens.</p><p>Assistance affected only few indicators. Unassisted deliveries showed substantially higher predicted frequency (ratio no/yes = 40.5, CI95% = 6.38–257.00, <italic toggle="yes">p</italic> &lt; 0.001) and duration (ratio yes/no = 0.007, CI95% = 0.00–0.02, <italic toggle="yes">p</italic> &lt; 0.001) of visibility of lamb parts compared to assisted lambings. Litter size showed no consistent effects.</p><p>To further characterise temporal patterns across the 3‐h prepartum observation period, behaviours were ranked according to the magnitude of their temporal contrasts between the earliest and the birth‐proximate interval (Figure <xref rid="vms371348-fig-0003" ref-type="fig">3</xref>). Contractions emerged as the strongest birth‐proximate indicator in both duration and frequency, followed by hind‐leg stretching, head‐up posture, circling and standing–lying transitions. Visible lamb parts were the highest ranking physical indicator, whereas feeding decreased towards lambing. Prevalence data (Figure <xref rid="vms371348-fig-0004" ref-type="fig">4</xref>) showed corresponding increase in the proportion of ewes expressing these indicators, with visible lamb parts detected in 78% of the ewes during the final 30 minute before lambing.</p><fig position="float" fig-type="FIGURE" id="vms371348-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Ranked contrasts of behavioural duration (left panel) and frequency (right panel) between the final 30 minutes before lambing (0.5–0 h) and the first 30‐minute interval of the 3 h observation period (3–2.5 h). Points and whiskers represent model‐based contrasts with 95% confidence intervals. Only behaviours and physical indicators with significant contrasts are displayed. Positive values indicate higher duration/frequency during the final 30‐minute interval before lambing; negative values indicate a decrease from the early to the birth‐proximate interval. Behaviours and physical indicators are ordered by the magnitude of contrasts.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="VMS3-12-e71348-g003.webp"/></fig><fig position="float" fig-type="FIGURE" id="vms371348-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Number of animals (<italic toggle="yes">n</italic> = 64) showing each behaviour or physical indicator at least once during the earliest 30‐minute interval of the 3 h observation period (3–2.5 h; left panel) and the birth‐proximate 30‐minute interval (0.5–0 h; right panel). Bars represent the count of animals showing the respective indicator within each interval, irrespective of duration or frequency of the observations. Significance of differences in the proportion of animals showing each indicator between the two intervals is displayed as ***<italic toggle="yes">p</italic> &lt; 0.001, **<italic toggle="yes">p</italic> &lt; 0.01, *<italic toggle="yes">p</italic> &lt; 0.05, — = not significant.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="VMS3-12-e71348-g001.webp"/></fig></sec></sec></sec><sec id="vms371348-sec-0190"><label>4</label><title>Discussion</title><sec id="vms371348-sec-0200"><label>4.1</label><title>Part A: Comparison Between the Reference Period (Period 1, 24 h Before Lambing) and the Immediate Prepartum Period (Period 2)</title><p>Behavioural comparison between the two observation periods revealed clear temporal patterns. Although the overall time spent upright or lying did not differ between periods, the frequency of transitions increased markedly in the 3 h before lambing compared to 24 h previously, indicating increased restlessness. This aligns with previous reports of intensified postural changes as parturition approaches, although the total duration of behavioural states remains unchanged (Gurule et al. <xref rid="vms371348-bib-0018" ref-type="bibr">2021</xref>; Waters et al. <xref rid="vms371348-bib-0041" ref-type="bibr">2021</xref>).</p><p>Beyond changes in postural transitions, several behaviours associated with the immediate prepartum phase, including circling, pawing, licking, flehmen, hind‐leg stretching, head‐up posture and contractions, showed pronounced increases in both duration and frequency compared to the corresponding 3 h‐period 24 h before. These behaviours are well‐established indicators of approaching parturition (Sharafeldin et al. <xref rid="vms371348-bib-0034" ref-type="bibr">1971</xref>). For these behaviours, matched‐pairs rank‐biserial correlations reached their maximum absolute value (|rrb| = 1.00), indicating that all informative paired differences were in the same direction. This pattern was largely attributable to these behaviours being rare or absent during Period 1 and occurring more consistently during the immediate prepartum period. Thus, the effect sizes should be interpreted in the context of the strongly zero‐dominated distributions rather than as evidence that all ewes expressed these behaviours.</p><p>The absence of observations in Period 1 was particularly relevant for the physical indicators of parturition, highlighting their strong association with the expulsion phase of labour. Therefore, statistical contrasts reflected the presence versus absence of these indicators rather than gradual changes in appearance. Moreover, these indicators were observed in only a subset of ewes with median durations close to zero. Consequently, although they represent unmistakable visual markers of active labour, their low detectability and short duration constrain their suitability as indicators for automated lambing detection systems.</p></sec><sec id="vms371348-sec-0210"><label>4.2</label><title>Part B: Behavioural Changes Within the 3 h Immediately Preceding Expulsion of the First Foetus</title><p>During the 3 h preceding lambing, ewes spent nearly equal proportions of time either lying or upright, yet exhibited a pronounced increase in restlessness as lambing approached. Comparable prepartum increases in standing‐lying transitions have been reported in cattle and can be reliably detected using computer vision (Cangar et al. <xref rid="vms371348-bib-0008" ref-type="bibr">2008</xref>). However, despite their clear association with the onset of labour, the practical use of frequent postural changes for automated birth prediction has not yet been realised.</p><p>Several behaviours, particularly contractions, circling, hind‐leg stretching and standing up/lying down, were observed in more than 90% of all ewes, confirming their relevance as core prepartum indicators. These behaviours also showed the longest and most frequent expression within the 3 h observation window, with contractions being the most prominent (median duration 7.89%, 41 bouts). This high prevalence aligns with previous descriptions of ovine behaviour during labour, where increasing abdominal effort and restlessness are characteristic features (Gonçalves et al. <xref rid="vms371348-bib-0015" ref-type="bibr">2024</xref>; Sharafeldin et al. <xref rid="vms371348-bib-0034" ref-type="bibr">1971</xref>; Waters et al. <xref rid="vms371348-bib-0041" ref-type="bibr">2021</xref>). However, these behaviours occurred predominantly as numerous short bouts, limiting their detectability by accelerometer‐based systems, as contraction‐like movements are associated with minimal movement amplitudes (Gonçalves et al. <xref rid="vms371348-bib-0015" ref-type="bibr">2024</xref>; Gurule et al. <xref rid="vms371348-bib-0018" ref-type="bibr">2021</xref>; Turner et al. <xref rid="vms371348-bib-0038" ref-type="bibr">2023</xref>). Computer‐vision approaches might offer advantages for capturing fine‐grained posture and movement patterns. However, skeletal keypoint‐based models perform well for behaviours involving changes in posture or orientation but are less suited for more subtle movements without keypoint displacement (Barnard et al. <xref rid="vms371348-bib-0005" ref-type="bibr">2016</xref>). Therefore, the detection of abdominal contractions remains challenging and requires algorithms capable of capturing subtle, recurrent pixel‐level motion patterns. McDonagh et al. (<xref rid="vms371348-bib-0024" ref-type="bibr">2021</xref>) demonstrated that reliable detection is achievable only with temporally sensitive architectures, such as spatiotemporal convolutional networks or optical‐flow‐enhanced sequence models rather than skeletal pose estimation.</p><p>Feeding, flehmen and licking occurred in only a subset of animals and for very short durations. Similarly, physical signs of parturition were highly specific for advanced labour but were only inconsistently visible and for negligible durations (median ∼0%), limiting their utility as stand‐alone predictors. Nevertheless, recent work demonstrates that such visually explicit indicators can be detected reliably when present. Sun et al. (<xref rid="vms371348-bib-0036" ref-type="bibr">2019</xref>) developed a Faster RCNN (Faster Region Convolutional Neural Network) model capable of identifying exposed lamb parts with high accuracy. The authors, however, also note that in real barn settings, multiple simultaneous lambings or obstructed camera views may prevent timely detection. Therefore, physical indicators are not sufficient as stand‐alone predictors of lambing and should rather be used to complement more consistently expressed behavioural cues.</p><p>Beyond the general temporal increase in behavioural activity before lambing, the expression of individual behaviours was further modulated by ewe‐ and management‐related predictors. Type of delivery primarily affected physical parturition indicators, with lamb parts and amniotic fluid being observed more frequently and for longer durations during dystocic lambings. These findings suggest that the repeated or prolonged appearance of such indicators may serve as a warning sign for dystocia, although they are too inconsistently detectable to function as general predictors of lambing.</p><p>Pen size also seemed to be influential, yet closer inspection suggests that differences between pen sizes likely reflect a combination of genuine behavioural effects and methodical factors related to camera distance and visibility. Increased activity levels in larger pens may plausibly result from greater available space and freedom of movement, whereas higher detection rates of fine‐scale indicators in the small pen are likely linked to improved visibility and reduced obstruction by other sheep. The higher frequency and longer duration of feeding behaviour in the large pens must be interpreted with caution, as feeding regimes differed between facilities. Additionally, all Bergschaf ewes were housed exclusively in the smaller pen, whereas Coburger Fuchs and Texel ewes were only kept in the larger pens. Therefore, pen size effects may also reflect management‐ or breed‐specific behavioural influences rather than housing conditions alone.</p><p>Assistance and litter size had comparably limited effects. Assistance primarily reduced the observable duration and frequency of visible lamb parts, likely due to immediate intervention once foetal parts appeared. Litter size showed only minimal influence, probably because behavioural recording and analysis ended with the expulsion of the first lamb, limiting the opportunity to detect behavioural differences associated with multiple births. Future studies that extend behavioural recording beyond the birth of the first lamb may, therefore, reveal additional effects of litter size on periparturient behaviour. This interpretation is supported by earlier work, as both Owens et al. (<xref rid="vms371348-bib-0028" ref-type="bibr">1985</xref>) and Arnold and Morgan (<xref rid="vms371348-bib-0003" ref-type="bibr">1975</xref>) reported that litter‐size related differences in parturition dynamics arose primarily in later‐born lambs, whereas the onset and progression of labour leading to the birth of the first lamb showed little to no variation between singleton‐ and multiple‐bearing ewes.</p><p>Behavioural changes intensified progressively across the 30‐minute intervals approaching lambing. However, significant contrasts between consecutive intervals were predominantly confined to the final 60 or 30 minutes before the complete delivery of the first lamb. This indicates that many behaviours function as immediate prepartum indicators rather than early warning signs. This pattern is consistent with accelerometer‐based findings (Gurule et al. <xref rid="vms371348-bib-0018" ref-type="bibr">2021</xref>). In cattle, Miedema et al. (<xref rid="vms371348-bib-0026" ref-type="bibr">2011</xref>) showed that significant behavioural changes emerged almost exclusively within the final 2 h antepartum, implying that an accurate prediction of parturition is likely only possible within a relatively short timeframe. Although this may limit long‐range forecasting, it still provides a meaningful detection window for timely obstetrical intervention.</p><p>Building on these findings, ranking the behaviours according to the effect size of their birth‐proximate contrasts provides a practical approach for identifying indicators of imminent lambing. As contractions, hind‐leg stretching, head‐up posture, circling and frequent transitions between standing and lying ranked consistently high in both duration and frequency and were displayed by most ewes in the birth‐proximate interval, they appear most suitable for behaviour‐based computer vision systems. Among physical indicators, only visibility of lamb parts emerged as potentially informative, whereas the visibility of amniotic fluid and amniotic sac ranked low for both duration and frequency and were observed in only a subset of ewes. Overall, these findings demonstrate that meaningful lambing detection is most feasible within a narrow time window immediately preceding birth, and that prioritising birth‐proximate, visually detectable behaviours offers a practical and labour‐efficient basis for automated monitoring systems.</p></sec><sec id="vms371348-sec-0220"><label>4.3</label><title>Limitations</title><p>Focally sampled ewes in the larger housing systems were selected retrospectively on the basis of continuous visibility. Although this approach ensured complete behavioural records, it may have led to selection bias, as less visible animals were excluded from the analysis. As observations were conducted under indoor housing conditions, behavioural isolation from the flock could not be assessed. Furthermore, all observations were performed by a single researcher, and neither inter‐ nor intra‐observer reliability was formally assessed. Several indicators contained many zero values, resulting in large ratio estimates that should be interpreted cautiously, as small absolute differences may translate into disproportionately large relative effects. Finally, the study was designed to characterise behavioural and physical indicators preceding lambing rather than to evaluate their predictive performance. Future studies should, therefore, assess the sensitivity, specificity and predictive value of the identified indicators within prospective automated detection systems.</p></sec></sec><sec id="vms371348-sec-0230"><label>5</label><title>Conclusions</title><p>Behavioural expression intensified markedly as lambing approached, with the most pronounced changes occurring within the final 30 minutes antepartum. This narrow temporal concentration indicates that the majority of behavioural or physical indicators function as immediate prepartum signs rather than early warning cues. The behaviours that ranked consistently high in both frequency and duration contrasts were contractions, hind‐leg stretching, head‐up posture, circling and frequent transitions between standing and lying. Those behaviours were also displayed by the majority of ewes in the birth‐proximate interval, identifying them as core features of the immediate prepartum period. Most physical indicators showed low prevalence and weak temporal contrasts, with the exception of visible lamb parts. Together, these findings highlight the need to balance behavioural prevalence, temporal specificity and visual detectability as well as combining behavioural patterns and physical indicators when selecting candidate indicators for automated systems. The next steps towards the development of computer vision‐based lambing detection systems should focus on translating the identified key behaviours into standardised, visually operable annotations. Models should be trained to be temporally sensitive and capable of capturing behavioural dynamics over extended time periods, followed by validation under practical farm conditions.</p></sec><sec id="vms371348-sec-0240"><title>Author Contributions</title><p>
+<bold>Vera Gebhard</bold>: conceptualisation, methodology, investigation, data curation, formal analysis, visualisation, writing – original draft. <bold>Dominik Häfner</bold>: data curation, investigation, writing – review and editing. <bold>Gets Magaña Martínez</bold>: investigation, resources, writing – review and editing. <bold>André Roskopf</bold>: funding acquisition, investigation, resources, writing – review and editing. <bold>Denise Vandeweijer</bold>: funding acquisition, investigation, resources, writing – review and editing. <bold>Yury Zablotski</bold>: formal analysis, visualisation, methodology, writing – review and editing. <bold>Holm Zerbe</bold>: supervision, writing – review and editing. <bold>Katja Voigt</bold>: funding acquisition, project administration, conceptualisation, supervision, visualisation, writing – review and editing.</p></sec><sec id="vms371348-sec-0260"><title>Funding</title><p>This work was funded by the German Federal Ministry of Agriculture, Food and Regional Identity, delivered by the German Federal Office for Agriculture and Food under grant number 281C501A21.</p></sec><sec id="vms371348-sec-0270"><title>Ethics Statement</title><p>The authors confirm that the ethical policies of the journal, as noted on the journal's author guidelines page, have been adhered to. Following consultation with the Animal Welfare Officer of the Veterinary Faculty and adhering to the requirements of the EU Directive 2010/63/EU and national animal welfare legislation, formal ethical approval was waived for this study due to the purely observational, non‐experimental and non‐invasive study design. All animals were kept and cared for in their familiar environment and following best practice farming procedures. In case of any dystocic parturitions, assistance was provided as necessary. Remote video recordings did not result in any disturbance of the animals.</p></sec><sec id="vms371348-sec-0280"><title>Consent</title><p>All farm staff provided written consent for video surveillance and the use of the recordings for scientific purposes.</p></sec><sec sec-type="COI-statement" id="vms371348-sec-0290"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="vms371348-sec-0250"><title>Acknowledgements</title><p>The authors are grateful to the participating sheep farmers for granting access to their farms and for their kind cooperation during video data collection. We also acknowledge the technical support provided by staff of Neurinos GmbH. In particular, we thank Robert Schlenstedt for his assistance with camera installation and data collection and Alexander Vandeweijer for his support in funding acquisition.</p><p>Open access funding enabled and organized by Projekt DEAL.</p></ack><sec sec-type="data-availability" id="vms371348-sec-0310"><title>Data Availability Statement</title><p>The data supporting the findings of this study are available from the corresponding author upon reasonable request. The video data are not publicly available due to privacy and data protection considerations, as the recordings contain identifiable individuals.</p></sec><ref-list id="vms371348-bibl-0001"><title>References</title><ref id="vms371348-bib-0001"><mixed-citation publication-type="journal" id="vms371348-cite-0001">
+<string-name name-style="western">
+<surname>Altmann</surname>, <given-names>J.</given-names>
+</string-name>
+<year>1974</year>. “<article-title>Observational Study of Behavior: Sampling Methods</article-title>.” <source>Behaviour</source>
+<volume>49</volume>, no. <issue>3/4</issue>: <fpage>227</fpage>–<lpage>267</lpage>. <pub-id pub-id-type="doi">10.1163/156853974x00534</pub-id>.<pub-id pub-id-type="pmid">4597405</pub-id></mixed-citation></ref><ref id="vms371348-bib-0002"><mixed-citation publication-type="book" id="vms371348-cite-0002">
+<string-name name-style="western">
+<surname>Anderson</surname>, <given-names>D. E.</given-names>
+</string-name>
+<year>2014</year>. <source>C‐Section in Small Ruminants</source>. <publisher-name>University of Tennesse</publisher-name>. Access date: 16.07.2026. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.semanticscholar.org/paper/1-C-Section-in-Small-Ruminants-Anderson/bdb2ac89e36ad8e3e240c81b8368b1485a8c2cc0" ext-link-type="uri">https://www.semanticscholar.org/paper/1‐C‐Section‐in‐Small‐Ruminants‐Anderson/bdb2ac89e36ad8e3e240c81b8368b1485a8c2cc0</ext-link>.</mixed-citation></ref><ref id="vms371348-bib-0003"><mixed-citation publication-type="journal" id="vms371348-cite-0003">
+<string-name name-style="western">
+<surname>Arnold</surname>, <given-names>G. W.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>P. D.</given-names>
+<surname>Morgan</surname>
+</string-name>. <year>1975</year>. “<article-title>Behaviour of the Ewe and Lamb at Lambing and Its Relationship to Lamb Mortality</article-title>.” <source>Applied Animal Ethology</source>
+<volume>2</volume>, no. <issue>1</issue>: <fpage>25</fpage>–<lpage>46</lpage>. <pub-id pub-id-type="doi">10.1016/0304-3762(75)90063-2</pub-id>.</mixed-citation></ref><ref id="vms371348-bib-0004"><mixed-citation publication-type="journal" id="vms371348-cite-0004">
+<string-name name-style="western">
+<surname>Atroshi</surname>, <given-names>F.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Österberg</surname>
+</string-name>. <year>1979</year>. “<article-title>The Behaviour of Finnsheep During and Shortly After Lambing</article-title>.” <source>Acta Agriculturae Scandinavica</source>
+<volume>29</volume>, no. <issue>3</issue>: <fpage>258</fpage>–<lpage>262</lpage>. <pub-id pub-id-type="doi">10.1080/00015127909435236</pub-id>.</mixed-citation></ref><ref id="vms371348-bib-0005"><mixed-citation publication-type="journal" id="vms371348-cite-0005">
+<string-name name-style="western">
+<surname>Barnard</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Calderara</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Pistocchi</surname>
+</string-name>, et al. <year>2016</year>. “<article-title>Quick, Accurate, Smart: 3D Computer Vision Technology Helps Assessing Confined Animals' Behaviour</article-title>.” <source>PLoS ONE</source>
+<volume>11</volume>, no. <issue>7</issue>: <elocation-id>e0158748</elocation-id>. <pub-id pub-id-type="doi">10.1371/journal.pone.0158748</pub-id>.<pub-id pub-id-type="pmcid">PMC4944961</pub-id><pub-id pub-id-type="pmid">27415814</pub-id></mixed-citation></ref><ref id="vms371348-bib-0006"><mixed-citation publication-type="journal" id="vms371348-cite-0006">
+<string-name name-style="western">
+<surname>Brooks</surname>, <given-names>M. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Kristensen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. J. V.</given-names>
+<surname>Benthem</surname>
+</string-name>, et al. <year>2017</year>. “<article-title>glmmTMB Balances Speed and Flexibility Among Packages for Zero‐Inflated Generalized Linear Mixed Modeling</article-title>.” <source>R Journal</source>
+<volume>9</volume>, no. <issue>2</issue>: <fpage>378</fpage>–<lpage>400</lpage>. <pub-id pub-id-type="doi">10.32614/RJ-2017-066</pub-id>.</mixed-citation></ref><ref id="vms371348-bib-0007"><mixed-citation publication-type="journal" id="vms371348-cite-0007">
+<string-name name-style="western">
+<surname>Bruce</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Young</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. G.</given-names>
+<surname>Masters</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>The Impact of Lamb and Ewe Mortality Associated With Dystocia on Australian and New Zealand Sheep Farms: A Systematic Review, Meta‐Analysis and Bio‐Economic Model</article-title>.” <source>Preventive Veterinary Medicine</source>
+<volume>196</volume>: <elocation-id>105478</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.prevetmed.2021.105478</pub-id>.<pub-id pub-id-type="pmid">34487918</pub-id></mixed-citation></ref><ref id="vms371348-bib-0008"><mixed-citation publication-type="journal" id="vms371348-cite-0008">
+<string-name name-style="western">
+<surname>Cangar</surname>, <given-names>Ö.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Leroy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Guarino</surname>
+</string-name>, et al. <year>2008</year>. “<article-title>Automatic Real‐Time Monitoring of Locomotion and Posture Behaviour of Pregnant Cows Prior to Calving Using Online Image Analysis</article-title>.” <source>Computers and Electronics in Agriculture</source>
+<volume>64</volume>, no. <issue>1</issue>: <fpage>53</fpage>–<lpage>60</lpage>. <pub-id pub-id-type="doi">10.1016/j.compag.2008.05.014</pub-id>.</mixed-citation></ref><ref id="vms371348-bib-0009"><mixed-citation publication-type="journal" id="vms371348-cite-0009">
+<string-name name-style="western">
+<surname>Cheng</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Yuan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Cai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>. <year>2022</year>. “<article-title>Application of Deep Learning in Sheep Behaviors Recognition and Influence Analysis of Training Data Characteristics on the Recognition Effect</article-title>.” <source>Computers and Electronics in Agriculture</source>
+<volume>198</volume>: <elocation-id>107010</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.compag.2022.107010</pub-id>.</mixed-citation></ref><ref id="vms371348-bib-0010"><mixed-citation publication-type="journal" id="vms371348-cite-0010">
+<string-name name-style="western">
+<surname>Dwyer</surname>, <given-names>C. M.</given-names>
+</string-name>
+<year>2008</year>. “<article-title>Genetic and Physiological Determinants of Maternal Behavior and Lamb Survival: Implications for Low‐Input Sheep Management 1, 2</article-title>.” <source>Journal of Animal Science</source>
+<volume>86</volume>, no. <issue>S14</issue>: <fpage>E246</fpage>–<lpage>E258</lpage>. <pub-id pub-id-type="doi">10.2527/jas.2007-0404</pub-id>.<pub-id pub-id-type="pmid">17709772</pub-id></mixed-citation></ref><ref id="vms371348-bib-0011"><mixed-citation publication-type="journal" id="vms371348-cite-0011">
+<string-name name-style="western">
+<surname>Dwyer</surname>, <given-names>C. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Conington</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Corbiere</surname>
+</string-name>, et al. <year>2016</year>. “<article-title>Invited Review: Improving Neonatal Survival in Small Ruminants: Science Into Practice</article-title>.” <source>Animal</source>
+<volume>10</volume>, no. <issue>3</issue>: <fpage>449</fpage>–<lpage>459</lpage>. <pub-id pub-id-type="doi">10.1017/S1751731115001974</pub-id>.<pub-id pub-id-type="pmid">26434788</pub-id></mixed-citation></ref><ref id="vms371348-bib-0012"><mixed-citation publication-type="book" id="vms371348-cite-0012">
+<string-name name-style="western">
+<surname>Evans</surname>, <given-names>J. D.</given-names>
+</string-name>
+<year>1996</year>. <source>Straightforward Statistics for the Behavioral Sciences</source>. <publisher-name>Thomson Brooks/Cole Publishing Co</publisher-name>.</mixed-citation></ref><ref id="vms371348-bib-0013"><mixed-citation publication-type="journal" id="vms371348-cite-0013">
+<string-name name-style="western">
+<surname>Fahmy</surname>, <given-names>M. H.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Robert</surname>
+</string-name>. <year>1997</year>. “<article-title>Ewe and Lamb Behaviour at Parturition in Prolific and Non‐Prolific Sheep</article-title>.” <source>Canadian Journal of Animal Science</source>
+<volume>77</volume>, no. <issue>1</issue>: <fpage>9</fpage>–<lpage>15</lpage>. <pub-id pub-id-type="doi">10.4141/a96-014</pub-id>.</mixed-citation></ref><ref id="vms371348-bib-0014"><mixed-citation publication-type="journal" id="vms371348-cite-0014">
+<string-name name-style="western">
+<surname>Fthenakis</surname>, <given-names>G. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Arsenos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Brozos</surname>
+</string-name>, et al. <year>2012</year>. “<article-title>Health Management of Ewes During Pregnancy</article-title>.” <source>Animal Reproduction Science</source>
+<volume>130</volume>, no. <issue>3–4</issue>: <fpage>198</fpage>–<lpage>212</lpage>. <pub-id pub-id-type="doi">10.1016/j.anireprosci.2012.01.016</pub-id>.<pub-id pub-id-type="pmid">22356932</pub-id></mixed-citation></ref><ref id="vms371348-bib-0015"><mixed-citation publication-type="journal" id="vms371348-cite-0015">
+<string-name name-style="western">
+<surname>Gonçalves</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Marques</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Nyamuryekung'e</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G. H. M.</given-names>
+<surname>Jorgensen</surname>
+</string-name>. <year>2024</year>. “<article-title>Small Ruminant Parturition Detection Based on Inertial Sensors—A Review</article-title>.” <source>Animals</source>
+<volume>14</volume>, no. <issue>19</issue>: <elocation-id>2885</elocation-id>. <pub-id pub-id-type="doi">10.3390/ani14192885</pub-id>.<pub-id pub-id-type="pmcid">PMC11475260</pub-id><pub-id pub-id-type="pmid">39409834</pub-id></mixed-citation></ref><ref id="vms371348-bib-0016"><mixed-citation publication-type="journal" id="vms371348-cite-0016">
+<string-name name-style="western">
+<surname>González‐Baldizón</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Pérez‐Patricio</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Camas‐Anzueto</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Lamb Behaviors Analysis Using a Predictive CNN Model and a Single Camera</article-title>.” <source>Applied Sciences</source>
+<volume>12</volume>, no. <issue>9</issue>: <elocation-id>4712</elocation-id>. <pub-id pub-id-type="doi">10.3390/app12094712</pub-id>.</mixed-citation></ref><ref id="vms371348-bib-0017"><mixed-citation publication-type="journal" id="vms371348-cite-0017">
+<string-name name-style="western">
+<surname>Gu</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>He</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Niu</surname>
+</string-name>. <year>2023</year>. “<article-title>A Two‐Stage Recognition Method Based on Deep Learning for Sheep Behavior</article-title>.” <source>Computers and Electronics in Agriculture</source>
+<volume>212</volume>: <elocation-id>108143</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.compag.2023.108143</pub-id>.</mixed-citation></ref><ref id="vms371348-bib-0018"><mixed-citation publication-type="journal" id="vms371348-cite-0018">
+<string-name name-style="western">
+<surname>Gurule</surname>, <given-names>S. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C. T.</given-names>
+<surname>Tobin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. W.</given-names>
+<surname>Bailey</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Hernandez Gifford</surname>
+</string-name>. <year>2021</year>. “<article-title>Evaluation of the Tri‐Axial Accelerometer to Identify and Predict Parturition‐Related Activities of Debouillet Ewes in an Intensive Setting</article-title>.” <source>Applied Animal Behaviour Science</source>
+<volume>237</volume>: <elocation-id>105296</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.applanim.2021.105296</pub-id>.</mixed-citation></ref><ref id="vms371348-bib-0019"><mixed-citation publication-type="journal" id="vms371348-cite-0019">
+<string-name name-style="western">
+<surname>Hansen</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Lund</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Pedersen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L. G.</given-names>
+<surname>Christensen</surname>
+</string-name>. <year>2004</year>. “<article-title>Gestation Length in Danish Holsteins Has Weak Genetic Associations With Stillbirth, Calving Difficulty, and Calf Size</article-title>.” <source>Livestock Production Science</source>
+<volume>91</volume>, no. <issue>1</issue>: <fpage>23</fpage>–<lpage>33</lpage>. <pub-id pub-id-type="doi">10.1016/j.livprodsci.2004.06.007</pub-id>.</mixed-citation></ref><ref id="vms371348-bib-0020"><mixed-citation publication-type="journal" id="vms371348-cite-0020">
+<string-name name-style="western">
+<surname>Hinch</surname>, <given-names>G. N.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Brien</surname>
+</string-name>. <year>2014</year>. “<article-title>Lamb Survival in Australian Flocks: A Review</article-title>.” <source>Animal Production Science</source>
+<volume>54</volume>, no. <issue>6</issue>: <fpage>656</fpage>–<lpage>666</lpage>. <pub-id pub-id-type="doi">10.1071/AN13236</pub-id>.</mixed-citation></ref><ref id="vms371348-bib-0021"><mixed-citation publication-type="journal" id="vms371348-cite-0021">
+<string-name name-style="western">
+<surname>Holmøy</surname>, <given-names>I. H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Kielland</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Stubsjøen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Hektoen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Waage</surname>
+</string-name>. <year>2012</year>. “<article-title>Housing Conditions and Management Practices Associated With Neonatal Lamb Mortality in Sheep Flocks in Norway</article-title>.” <source>Preventive Veterinary Medicine</source>
+<volume>107</volume>, no. <issue>3–4</issue>: <fpage>231</fpage>–<lpage>241</lpage>. <pub-id pub-id-type="doi">10.1016/j.prevetmed.2012.06.007</pub-id>.<pub-id pub-id-type="pmid">22809562</pub-id></mixed-citation></ref><ref id="vms371348-bib-0022"><mixed-citation publication-type="journal" id="vms371348-cite-0022">
+<string-name name-style="western">
+<surname>Holmøy</surname>, <given-names>I. H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Waage</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. G.</given-names>
+<surname>Granquist</surname>
+</string-name>, et al. <year>2017</year>. “<article-title>Early Neonatal Lamb Mortality: Postmortem Findings</article-title>.” <source>Animal</source>
+<volume>11</volume>, no. <issue>2</issue>: <fpage>295</fpage>–<lpage>305</lpage>. <pub-id pub-id-type="doi">10.1017/S175173111600152X</pub-id>.<pub-id pub-id-type="pmid">27452785</pub-id></mixed-citation></ref><ref id="vms371348-bib-0023"><mixed-citation publication-type="book" id="vms371348-cite-0023">
+<string-name name-style="western">
+<surname>Lenth</surname>, <given-names>R. V.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Piaskowski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Banfai</surname>
+</string-name>, et al. <year>2025</year>. <article-title>
+emmeans: Estimated Marginal Means, Aka Least‐Squares Means
+</article-title>. (Version R Package Version 2.0.1). <publisher-name>Comprehensive R Archive Network (CRAN)</publisher-name>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://rvlenth.github.io/emmeans/" ext-link-type="uri">https://rvlenth.github.io/emmeans/</ext-link>.</mixed-citation></ref><ref id="vms371348-bib-0024"><mixed-citation publication-type="journal" id="vms371348-cite-0024">
+<string-name name-style="western">
+<surname>McDonagh</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Tzimiropoulos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. R.</given-names>
+<surname>Slinger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. J.</given-names>
+<surname>Huggett</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. M.</given-names>
+<surname>Down</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Bell</surname>
+</string-name>. <year>2021</year>. “<article-title>Detecting Dairy Cow Behavior Using Vision Technology</article-title>.” <source>Agriculture</source>
+<volume>11</volume>, no. <issue>7</issue>: <elocation-id>675</elocation-id>. <pub-id pub-id-type="doi">10.3390/agriculture11070675</pub-id>.</mixed-citation></ref><ref id="vms371348-bib-0025"><mixed-citation publication-type="book" id="vms371348-cite-0025">
+<string-name name-style="western">
+<surname>Menzies</surname>, <given-names>P. I.</given-names>
+</string-name>
+<year>2007</year>. “<part-title>Lambing Management and Neonatal Care</part-title>.” In <source>Current Therapy in Large Animal Theriogenology</source>, <edition>2nd ed.</edition> edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>R. S.</given-names>
+<surname>Youngquist</surname>
+</string-name>
+</person-group> and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>W. R.</given-names>
+<surname>Threlfall</surname>
+</string-name>
+</person-group>, <fpage>680</fpage>–<lpage>695</lpage>. <publisher-name>W.B. Saunders</publisher-name>. <pub-id pub-id-type="doi">10.1016/B978-072169323-1.50094-5</pub-id>.</mixed-citation></ref><ref id="vms371348-bib-0026"><mixed-citation publication-type="journal" id="vms371348-cite-0026">
+<string-name name-style="western">
+<surname>Miedema</surname>, <given-names>H. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Cockram</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Dwyer</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. I.</given-names>
+<surname>Macrae</surname>
+</string-name>. <year>2011</year>. “<article-title>Changes in the Behaviour of Dairy Cows During the 24 h Before Normal Calving Compared With Behaviour During Late Pregnancy</article-title>.” <source>Applied Animal Behaviour Science</source>
+<volume>131</volume>, no. <issue>1–2</issue>: <fpage>8</fpage>–<lpage>14</lpage>. <pub-id pub-id-type="doi">10.1016/j.applanim.2011.01.012</pub-id>.</mixed-citation></ref><ref id="vms371348-bib-0027"><mixed-citation publication-type="journal" id="vms371348-cite-0027">
+<string-name name-style="western">
+<surname>Oliveira</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Augusto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Pereira</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>A Review of Deep Learning Algorithms for Computer Vision Systems in Livestock</article-title>.” <source>Livestock Science</source>
+<volume>253</volume>: <elocation-id>104700</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.livsci.2021.104700</pub-id>.</mixed-citation></ref><ref id="vms371348-bib-0028"><mixed-citation publication-type="journal" id="vms371348-cite-0028">
+<string-name name-style="western">
+<surname>Owens</surname>, <given-names>J. L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B. M.</given-names>
+<surname>Bindon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. N.</given-names>
+<surname>Edey</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L. R.</given-names>
+<surname>Piper</surname>
+</string-name>. <year>1985</year>. “<article-title>Behaviour at Parturition and Lamb Survival of Booroola Merino Sheep</article-title>.” <source>Livestock Production Science</source>
+<volume>13</volume>, no. <issue>4</issue>: <fpage>359</fpage>–<lpage>372</lpage>. <pub-id pub-id-type="doi">10.1016/0301-6226(85)90027-2</pub-id>.</mixed-citation></ref><ref id="vms371348-bib-0029"><mixed-citation publication-type="journal" id="vms371348-cite-0029">
+<string-name name-style="western">
+<surname>Patil</surname>, <given-names>I.</given-names>
+</string-name>
+<year>2021</year>. “<article-title>Visualizations With Statistical Details: The ‘Ggstatsplot’ Approach</article-title>.” <source>Journal of Open Source Software</source>
+<volume>6</volume>, no. <issue>61</issue>: <elocation-id>3167</elocation-id>. <pub-id pub-id-type="doi">10.21105/joss.03167</pub-id>.</mixed-citation></ref><ref id="vms371348-bib-0030"><mixed-citation publication-type="journal" id="vms371348-cite-0030">
+<string-name name-style="western">
+<surname>Phythian</surname>, <given-names>C. J.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Glover</surname>
+</string-name>. <year>2019</year>. “<article-title>Highs and Lows of Lambing Time: Sheep Farmers' Perceptions of the First Outbreak of Schmallenberg Disease in South West England on Their Well‐Being</article-title>.” <source>International Journal of Environmental Research and Public Health</source>
+<volume>16</volume>, no. <issue>24</issue>: <elocation-id>5057</elocation-id>. <pub-id pub-id-type="doi">10.3390/ijerph16245057</pub-id>.<pub-id pub-id-type="pmcid">PMC6950015</pub-id><pub-id pub-id-type="pmid">31835858</pub-id></mixed-citation></ref><ref id="vms371348-bib-0031"><mixed-citation publication-type="journal" id="vms371348-cite-0031">
+<string-name name-style="western">
+<surname>Regueiro</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Jorge‐Smeding</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Baldi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. I.</given-names>
+<surname>Borda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>López‐Mazz</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Banchero</surname>
+</string-name>. <year>2023</year>. “<article-title>Programmed Parturition Assistance (PPA) in Primiparous Wool‐Type Ewes Improves Mother‐Lamb Behaviour at Lambing</article-title>.” <source>Applied Animal Behaviour Science</source>
+<volume>265</volume>: <elocation-id>105980</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.applanim.2023.105980</pub-id>.</mixed-citation></ref><ref id="vms371348-bib-0032"><mixed-citation publication-type="journal" id="vms371348-cite-0032">
+<string-name name-style="western">
+<surname>Regueiro</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>López‐Mazz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Jorge‐Smeding</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Baldi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Banchero</surname>
+</string-name>. <year>2021</year>. “<article-title>Duration of Phase II of Labour Negatively Affects Maternal Behaviour and Lamb Viability in Wool‐Type Primiparous Ewes Under Extensive Rearing</article-title>.” <source>Applied Animal Behaviour Science</source>
+<volume>234</volume>: <elocation-id>105207</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.applanim.2020.105207</pub-id>.</mixed-citation></ref><ref id="vms371348-bib-0033"><mixed-citation publication-type="journal" id="vms371348-cite-0033">
+<string-name name-style="western">
+<surname>Scott</surname>, <given-names>P. R.</given-names>
+</string-name>
+<year>2005</year>. “<article-title>The Management and Welfare of Some Common Ovine Obstetrical Problems in the United Kingdom</article-title>.” <source>Veterinary Journal</source>
+<volume>170</volume>, no. <issue>1</issue>: <fpage>33</fpage>–<lpage>40</lpage>. <pub-id pub-id-type="doi">10.1016/j.tvjl.2004.03.010</pub-id>.<pub-id pub-id-type="pmid">15961334</pub-id></mixed-citation></ref><ref id="vms371348-bib-0034"><mixed-citation publication-type="journal" id="vms371348-cite-0034">
+<string-name name-style="western">
+<surname>Sharafeldin</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. T.</given-names>
+<surname>Ragab</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Kandeel</surname>
+</string-name>. <year>1971</year>. “<article-title>Behaviour of Ewes During Parturition</article-title>.” <source>Journal of Agricultural Science</source>
+<volume>76</volume>, no. <issue>3</issue>: <fpage>419</fpage>–<lpage>422</lpage>. <pub-id pub-id-type="doi">10.1017/S0021859600069392</pub-id>.</mixed-citation></ref><ref id="vms371348-bib-0035"><mixed-citation publication-type="journal" id="vms371348-cite-0035">
+<string-name name-style="western">
+<surname>Shiels</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Loughrey</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Dwyer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hanrahan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Mee</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T. W. J.</given-names>
+<surname>Keady</surname>
+</string-name>. <year>2022</year>. “<article-title>A Survey of Farm Management Practices Relating to the Risk Factors, Prevalence, and Causes of Lamb Mortality in Ireland</article-title>.” <source>Animals</source>
+<volume>12</volume>, no. <issue>1</issue>: <elocation-id>30</elocation-id>. <pub-id pub-id-type="doi">10.3390/ani12010030</pub-id>.<pub-id pub-id-type="pmcid">PMC8749728</pub-id><pub-id pub-id-type="pmid">35011136</pub-id></mixed-citation></ref><ref id="vms371348-bib-0036"><mixed-citation publication-type="book" id="vms371348-cite-0036">
+<string-name name-style="western">
+<surname>Sun</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Qin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Xue</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Su</surname>
+</string-name>. <year>2019</year>. “<article-title>Sheep Delivery Scene Detection Based on Faster‐RCNN</article-title>.” In <article-title>
+Proceedings of the 2019 International Conference on Image and Video Processing, and Artificial Intelligence
+</article-title>. <publisher-name>SPIE</publisher-name>. <pub-id pub-id-type="doi">10.1117/12.2538904</pub-id>.</mixed-citation></ref><ref id="vms371348-bib-0037"><mixed-citation publication-type="book" id="vms371348-cite-0037">
+<string-name name-style="western">
+<surname>Taverne</surname>, <given-names>M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>D. E.</given-names>
+<surname>Noakes</surname>
+</string-name>. <year>2019</year>. “<part-title>Parturition and the Care of Parturient Animals and the Newborn</part-title>.” In <source>Veterinary Reproduction and Obstetrics</source>, <edition>10th ed.</edition> edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>D. E.</given-names>
+<surname>Noakes</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Parkinson</surname>
+</string-name>
+</person-group>, and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>G. C. W.</given-names>
+<surname>England</surname>
+</string-name>
+</person-group>, <fpage>115</fpage>–<lpage>147</lpage>. <publisher-name>W.B. Saunders</publisher-name>. <pub-id pub-id-type="doi">10.1016/B978-0-7020-7233-8.00006-9</pub-id>.</mixed-citation></ref><ref id="vms371348-bib-0038"><mixed-citation publication-type="journal" id="vms371348-cite-0038">
+<string-name name-style="western">
+<surname>Turner</surname>, <given-names>K. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Sohel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Harris</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ferguson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Thompson</surname>
+</string-name>. <year>2023</year>. “<article-title>Lambing Event Detection Using Deep Learning From Accelerometer Data</article-title>.” <source>Computers and Electronics in Agriculture</source>
+<volume>208</volume>: <elocation-id>107787</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.compag.2023.107787</pub-id>.</mixed-citation></ref><ref id="vms371348-bib-0039"><mixed-citation publication-type="journal" id="vms371348-cite-0039">
+<string-name name-style="western">
+<surname>Voigt</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Frohnmayer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Strobel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zerbe</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Sauter‐Louis</surname>
+</string-name>. <year>2019</year>. “<article-title>Time Pattern and Causes of Lamb Mortality on Commercial Sheep Farms in Southern Germany Operating Conservation Grazing and Non‐Seasonal Production Systems—A Field Study</article-title>.” <source>Berliner und Münchener Tierärztliche Wochenschrift</source>
+<volume>132</volume>: <fpage>156</fpage>–<lpage>165</lpage>. <pub-id pub-id-type="doi">10.2376/0005-9366-18006</pub-id>.</mixed-citation></ref><ref id="vms371348-bib-0040"><mixed-citation publication-type="book" id="vms371348-cite-0040">
+<string-name name-style="western">
+<surname>Wallace</surname>, <given-names>L. R.</given-names>
+</string-name>
+<year>1949</year>. “<article-title>Observations of Lambing Behaviour in Ewes</article-title>.” In <article-title>
+Proceedings of the New Zealand Society of Animal Production
+</article-title>
+<volume>9</volume>: <fpage>85</fpage>–<lpage>96</lpage>. <publisher-name>New Zealand Society of Animal Production</publisher-name>.</mixed-citation></ref><ref id="vms371348-bib-0041"><mixed-citation publication-type="journal" id="vms371348-cite-0041">
+<string-name name-style="western">
+<surname>Waters</surname>, <given-names>B. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>McDonagh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Tzimiropoulos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. R.</given-names>
+<surname>Slinger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. J.</given-names>
+<surname>Huggett</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Bell</surname>
+</string-name>. <year>2021</year>. “<article-title>Changes in Sheep Behavior Before Lambing</article-title>.” <source>Agriculture</source>
+<volume>11</volume>, no. <issue>8</issue>: <elocation-id>715</elocation-id>. <pub-id pub-id-type="doi">10.3390/agriculture11080715</pub-id>.</mixed-citation></ref></ref-list></back></article>

@@ -1,0 +1,717 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vco70104" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Comp Oncol</journal-id><journal-id journal-id-type="iso-abbrev">Vet Comp Oncol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">101185242</journal-id><journal-id journal-id-type="publisher-id">VCO</journal-id><journal-title-group><journal-title>Veterinary and Comparative Oncology</journal-title></journal-title-group><issn pub-type="ppub">1476-5810</issn><issn pub-type="epub">1476-5829</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13745633</article-id><article-id pub-id-type="pmcid-ver">PMC13745633.1</article-id><article-id pub-id-type="pmcaid">13745633</article-id><article-id pub-id-type="pmcaiid">13745633</article-id><article-id pub-id-type="pmid">42583882</article-id><article-id pub-id-type="doi">10.1111/vco.70104</article-id><article-id pub-id-type="publisher-id">VCO70104</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>Clinical Outcome and Histopathologic Assessment of Canine Perivulvar Mast Cell Tumours</article-title></title-group><contrib-group><contrib id="vco70104-cr-0001" contrib-type="author"><name name-style="western"><surname>Ahrens</surname><given-names initials="MR">Madison R.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0008-8385-5050</contrib-id><xref rid="vco70104-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vco70104-cr-0002" contrib-type="author"><name name-style="western"><surname>Corner</surname><given-names initials="SM">Sarah M.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8243-5600</contrib-id><xref rid="vco70104-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vco70104-cr-0003" contrib-type="author" corresp="yes"><name name-style="western"><surname>Masyr</surname><given-names initials="A">Alison</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0003-6584-2524</contrib-id><xref rid="vco70104-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>masyrali@msu.edu</email></address></contrib></contrib-group><aff id="vco70104-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Small Animal Clinical Sciences, College of Veterinary Medicine</named-content>
+<institution>Michigan State University</institution>
+<city>East Lansing</city>
+<named-content content-type="country-part">Michigan</named-content>
+<country country="US">USA</country>
+</aff><aff id="vco70104-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Veterinary Diagnostic Laboratory, College of Veterinary Medicine</named-content>
+<institution>Michigan State University</institution>
+<city>Lansing</city>
+<named-content content-type="country-part">Michigan</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Alison Masyr (<email>masyrali@msu.edu</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>12</day><month>8</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>12</month><year>2026</year></pub-date><volume>24</volume><issue seq="140">4</issue><issue-id pub-id-type="pmc-issue-id">525037</issue-id><issue-id pub-id-type="doi">10.1111/vco.v24.4</issue-id><fpage>802</fpage><lpage>808</lpage><history><date date-type="rev-recd"><day>16</day><month>6</month><year>2026</year></date><date date-type="received"><day>13</day><month>2</month><year>2026</year></date><date date-type="accepted"><day>06</day><month>8</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>09</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>10</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-28 06:47:19.130"><day>28</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary and Comparative Oncology</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VCO-24-802.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VCO-24-802.pdf"/><abstract><title>ABSTRACT</title><p>Anatomic location is a known prognostic factor for canine mast cell tumours (MCTs). Previous publications have reported conflicting results about the clinical significance of MCT location in the inguinal and perineal regions and male genitalia. Hence, the goal of this study is to evaluate the grade, breed distribution and clinical outcome of canine perivulvar MCT. Surgical biopsy reports and associated medical records submitted between 2013 and 2024 to Michigan State University Veterinary Diagnostic Laboratory were retrospectively evaluated. Information regarding age, reproductive status, breed, tumour location, microscopic description, histopathologic grade, and survival was collected. Kaplan–Meier analysis was used to estimate median survival time (MST) with dogs lost to follow‐up (LTF) or alive censored from analysis. Biopsy reports from 64 dogs with 68 perivulvar MCT were evaluated. The most common phylogenetic classification was Mastiff‐Terrier (47%). The majority (97%) of evaluated MCT were cutaneous, with 85% categorised as Kiupel low grade, while the remaining 15% were high grade. Three of 19 tumours (16%) that had <italic toggle="no">c‐KIT</italic> PCR performed had mutations in either Exon 8 or Exon 11. KIT expression pattern was classified as Pattern 2 or 3 in 71% of evaluated tumours. Median Ki‐67 proliferation index and Ki‐67 × AgNOR scores were 7 and 13, respectively. MST for the entire population was 868 days. Dogs LTF had a median follow‐up time of 442 days. Dogs with perivulvar MCT may achieve prolonged survival time with surgical excision, and prospective studies are warranted to determine the effect of adjuvant therapy on outcome.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vco70104-kwd-0001">dogs</kwd><kwd id="vco70104-kwd-0002">mast cell tumour</kwd><kwd id="vco70104-kwd-0003">perivulvar</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>National Institutes of Health</institution><institution-id institution-id-type="doi">10.13039/100000002</institution-id></institution-wrap>
+</funding-source><award-id>T35OD016477</award-id></award-group></funding-group><counts><fig-count count="1"/><table-count count="1"/><page-count count="7"/><word-count count="5700"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:08.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="vco70104-body-0001"><sec id="vco70104-sec-0001"><label>1</label><title>Introduction</title><p>Mast cell tumours (MCTs) are the most common skin tumours in dogs, accounting for 11%–27% of malignant skin tumours in dogs [<xref rid="vco70104-bib-0001" ref-type="bibr">1</xref>, <xref rid="vco70104-bib-0002" ref-type="bibr">2</xref>]. Mast cells originate from pluripotent haematopoietic stem cells in the bone marrow [<xref rid="vco70104-bib-0003" ref-type="bibr">3</xref>, <xref rid="vco70104-bib-0004" ref-type="bibr">4</xref>]. These cells display a variety of biological, morphological, biochemical and functional characteristics [<xref rid="vco70104-bib-0004" ref-type="bibr">4</xref>]. The likelihood of developing MCT increases with age, with a mean age of tumour development at 8.5 years, though there have been reports of dogs as young as 14 weeks diagnosed with MCT [<xref rid="vco70104-bib-0005" ref-type="bibr">5</xref>]. MCT have been reported in a variety of breeds with a higher occurrence in boxers, Boston terriers and other breeds of bulldog descent [<xref rid="vco70104-bib-0006" ref-type="bibr">6</xref>]. Recent studies have shown that there is a genetic predisposition to developing high‐grade MCT in the French bulldog, pitbull terrier, Rottweiler, Shih Tzu and Chinese shar pei. In contrast, breeds such as the golden retriever, pug and boxer have been shown to develop low‐grade MCT more commonly [<xref rid="vco70104-bib-0006" ref-type="bibr">6</xref>, <xref rid="vco70104-bib-0007" ref-type="bibr">7</xref>, <xref rid="vco70104-bib-0008" ref-type="bibr">8</xref>, <xref rid="vco70104-bib-0009" ref-type="bibr">9</xref>].</p><p>There are several known prognostic factors in dogs with MCT. These include: tumour grade, anatomic location, cutaneous versus subcutaneous location, KIT protein expression pattern evaluated by immunohistochemistry (IHC), cellular proliferation indices such as Ki‐67 and argyrophilic nucleolar organiser regions (AgNORs), <italic toggle="yes">c‐KIT</italic> mutation status, duration of tumour growth, and clinical staging [<xref rid="vco70104-bib-0010" ref-type="bibr">10</xref>, <xref rid="vco70104-bib-0011" ref-type="bibr">11</xref>, <xref rid="vco70104-bib-0012" ref-type="bibr">12</xref>].</p><p>In dogs, 50% of cutaneous MCT are on the trunk and perineal region while 40% are found on the extremities and the remaining 10% are found on the head and neck [<xref rid="vco70104-bib-0006" ref-type="bibr">6</xref>, <xref rid="vco70104-bib-0013" ref-type="bibr">13</xref>, <xref rid="vco70104-bib-0014" ref-type="bibr">14</xref>]. Although perineal MCT are common, there are few studies characterising the biological behaviour and clinical outcome in this location. The consensus of these studies is that cutaneous MCT in the perineal and inguinal region, including scrotum, prepuce and vulva, are more likely to recur or metastasise as compared to other cutaneous MCT along the trunk and extremities [<xref rid="vco70104-bib-0015" ref-type="bibr">15</xref>]. Due to anatomic location, achieving complete surgical excision of these tumours can be difficult [<xref rid="vco70104-bib-0015" ref-type="bibr">15</xref>]. MCT of the preputial, inguinal and subungual regions along with oral/perioral regions and other mucocutaneous sites have been known to display a more aggressive behaviour [<xref rid="vco70104-bib-0015" ref-type="bibr">15</xref>, <xref rid="vco70104-bib-0016" ref-type="bibr">16</xref>, <xref rid="vco70104-bib-0017" ref-type="bibr">17</xref>]. Recent studies have reported that the median disease‐free interval for dogs with MCT in the inguinal region was 9.6 months, in contrast to 33.9 months for dogs with MCT in other cutaneous locations [<xref rid="vco70104-bib-0015" ref-type="bibr">15</xref>]. Dogs with MCT in the preputial region had an even lower disease‐free interval of 4.2 months [<xref rid="vco70104-bib-0015" ref-type="bibr">15</xref>, <xref rid="vco70104-bib-0018" ref-type="bibr">18</xref>]. Conversely, an additional recent study found that scrotal and preputial MCT had similar biological behaviour to MCT of other locations [<xref rid="vco70104-bib-0019" ref-type="bibr">19</xref>]. Although the vulva is within the perineal region, MCT of this location have not been solely evaluated. A study evaluating dogs with high‐risk MCT undergoing chemotherapy found that dogs with mucosal MCT experienced significantly shorter median survival times (MSTs) compared with dogs with MCT of haired skin [<xref rid="vco70104-bib-0020" ref-type="bibr">20</xref>, <xref rid="vco70104-bib-0021" ref-type="bibr">21</xref>]. Given their location in the perineal region and mucocutaneous anatomy, it would stand to reason that perivulvar MCT would also have more aggressive biological behaviour than MCT at other cutaneous sites. However, anecdotally, the author's clinical experience (A.M.) would suggest that perivulvar tumours tend to have more benign biological behaviour. Hence, this study will evaluate the grade, breed distribution and clinical outcome of canine perivulvar MCT exclusively.</p></sec><sec sec-type="methods" id="vco70104-sec-0002"><label>2</label><title>Methods</title><p>This retrospective study was conducted by evaluating surgical biopsy reports from biopsy samples submitted to the Michigan State University Veterinary Diagnostic Laboratory (MSU VDL) between January 2013 and August 2024. Search words for inclusion in this study included: ‘vulvar mast cell tumour’ and ‘perivulvar mast cell tumour’. For the purpose of this study, perivulvar location includes any tumour in the perivulvar haired skin, mucocutaneous junction or vulvar mucosa. Information regarding age, reproductive status, breed, tumour location, microscopic description and Kiupel histopathologic grade were acquired from the sample submission forms and surgical biopsy reports [<xref rid="vco70104-bib-0022" ref-type="bibr">22</xref>]. Subcutaneous MCT were classified as equivalent to ‘low grade’ if there was no evidence of infiltrative growth pattern, multinucleation, mitotic count greater than 4 per 2.37 mm<sup>2</sup>, or any other high‐grade features based on the cutaneous two‐tier grading system [<xref rid="vco70104-bib-0012" ref-type="bibr">12</xref>]. Breeds were assigned to one of five major dog breed clusters based on microsatellite clustering analysis previously performed using 130 dog breeds [<xref rid="vco70104-bib-0023" ref-type="bibr">23</xref>, <xref rid="vco70104-bib-0024" ref-type="bibr">24</xref>]. The five groups are Ancient‐Asian, Herding‐Sighthound, Modern, Mastiff‐Terrier and Mountain. Breeds that did not fall under any of these five groups were classified as ‘no assignable phylogenetic cluster’.</p><p>Clinical data and follow‐up information for animals from each surgical biopsy report were obtained via medical records from referring veterinarians. Follow‐up data included: duration of tumour growth, longest tumour dimension, history of other MCT, presenting complaints before perivulvar MCT diagnosis, clinical signs related to perivulvar MCT (including polyuria, polydipsia, lethargy, recurrent urinary tract infection, urinary incontinence and scooting) and date of death, if applicable.</p><p>Tumour grade and histopathologic description were obtained from surgical pathology reports written by multiple ACVP board‐certified anatomic pathologists at MSU VDL, and reports were reviewed by one ACVP board‐certified anatomic pathologist (S.M.C.). All neoplasms were assessed by microscope. Mitotic count is typically assessed by finding the most mitotically active region (hot spot) and counting all mitoses in an area equivalent to 2.37 mm<sup>2</sup>: 10 contiguous 400× fields (FN 22 mm ocular). In cases that had additional testing previously performed (including PCR for <italic toggle="yes">c‐KIT</italic> mutation in Exons 8 and 11, KIT pattern expression, Ki‐67 proliferation index, AgNORs/cell, and combined Ki‐67 × AgNOR score), these data were also included. Methods for these additional PCR and immunohistochemical tests, including Ki‐67 and AgNORs proliferation scoring, were performed as previously published [<xref rid="vco70104-bib-0025" ref-type="bibr">25</xref>, <xref rid="vco70104-bib-0026" ref-type="bibr">26</xref>, <xref rid="vco70104-bib-0027" ref-type="bibr">27</xref>]. This information was also reported by multiple ACVP board‐certified anatomic pathologists at MSU VDL, and reports were reviewed by one ACVP board‐certified anatomic pathologist (S.M.C.). Additional data obtained from surgical pathology reports included tumour location (haired or non‐haired skin, cutaneous or subcutaneous), presence of ulceration and mitotic count. For those cases that included a lymph node with MCT submission, the grade of nodal metastasis using Weishaar's classification system was also recorded [<xref rid="vco70104-bib-0028" ref-type="bibr">28</xref>]. For assessing completeness of excision, standard biopsies at MSU VDL are trimmed using a halves and quarters method, thereby assessing lateral margins in four radial planes of section, and assessing the deep margin in each of those planes, then making an overall assessment of completeness of excision based on these sections. Margins were characterised as ‘complete’ if deemed so by the interpreting pathologist or considered ‘incomplete’ if the pathologist described neoplastic cells &lt; 1 mm from the evaluated margins.</p><sec id="vco70104-sec-0003"><label>2.1</label><title>Statistical Analysis</title><p>Survival time was defined as the date the pathology report was submitted to the date the dog was deceased. If only month and year were available for time of death, the first day of that month was assumed. Kaplan–Meier survival analysis was performed to determine MST, median follow‐up time, and confidence intervals (95% CI) using GraphPad Prism 10.2.3. Dogs that were lost to follow‐up (LTF) or alive at the time of analysis were censored.</p></sec></sec><sec sec-type="results" id="vco70104-sec-0004"><label>3</label><title>Results</title><sec id="vco70104-sec-0005"><label>3.1</label><title>Study Population</title><p>A total of 64 dogs with 68 perivulvar MCT were identified. The median age at diagnosis was 8 years old. All dogs were female and 93.8% (<italic toggle="yes">n</italic> = 60) were spayed while the remaining 6.2% (<italic toggle="yes">n</italic> = 4) were intact. The most common phylogenetic breed classification was Mastiff‐Terrier, with 46.9% (<italic toggle="yes">n</italic> = 30) falling into this category. The most common Mastiff‐Terrier breeds were American Pit Bull Terrier (<italic toggle="yes">n</italic> = 8, 12.5%), boxer (<italic toggle="yes">n</italic> = 7, 10.9%), Labrador retriever (<italic toggle="yes">n</italic> = 4, 6.3%), Boston terrier (<italic toggle="yes">n</italic> = 3, 4.7%) and French bulldog (<italic toggle="yes">n</italic> = 3, 4.7%). An additional 15.6% (<italic toggle="yes">n</italic> = 10) of dogs were in the modern phylogenetic classification. The most common breeds identified with MCT within this category were pug (<italic toggle="yes">n</italic> = 3, 4.7%) and cocker spaniel (<italic toggle="yes">n</italic> = 3, 4.7%). The remaining 37.5% (<italic toggle="yes">n</italic> = 24) of dogs were grouped as having no assignable phylogenetic cluster, including mixed breed dog (<italic toggle="yes">n</italic> = 18, 28.1%), Weimaraner (<italic toggle="yes">n</italic> = 4, 6.3%), cane corso (<italic toggle="yes">n</italic> = 1, 1.6%) and Rhodesian ridgeback (<italic toggle="yes">n</italic> = 1, 1.6%).</p></sec><sec id="vco70104-sec-0006"><label>3.2</label><title>Tumour Grade Classification and Histopathologic Characterisation</title><p>Of the 68 tumours in this study, 85.3% (<italic toggle="yes">n</italic> = 58) were classified as low grade while the remaining 14.7% (<italic toggle="yes">n</italic> = 10) of the tumours were high grade. Ulceration was noted in 16.1% (<italic toggle="yes">n</italic> = 11) of the surgical pathology reports, 4 of which were from high‐grade MCT. The overall median mitotic count for all tumours was 0–1 per 2.37 mm<sup>2</sup>. Among the high‐grade tumours, the median mitotic count was 12 per 2.37 mm<sup>2</sup> (range 2–34). The median mitotic count of low‐grade tumours was 0 per 2.37 mm<sup>2</sup> (range 0–5).</p><p>Based on the histopathologic description from the surgical pathology reports, 97.1% (<italic toggle="yes">n</italic> = 66) of the tumours were located in the dermis, while the remaining 2.9% (<italic toggle="yes">n</italic> = 2) tumours were entirely within the subcutis. MCTs were in haired skin in 85.5% (<italic toggle="yes">n</italic> = 47) of cases, non‐haired skin (mucosal surface) in 5.4% (<italic toggle="yes">n</italic> = 3), and at the mucocutaneous junction in 9.1% (<italic toggle="yes">n</italic> = 5).</p><p>Tumour margins were deemed ‘complete’ by the overseeing pathologist in 82.4% (<italic toggle="yes">n</italic> = 56) of cases. Margins were described as ‘incomplete’ or unable to be confirmed in the remaining 17.7% (<italic toggle="yes">n</italic> = 12) of cases.</p></sec><sec id="vco70104-sec-0007"><label>3.3</label><title>
+<styled-content style="fixed-case" toggle="no">KIT</styled-content> Expression Pattern and Proliferation Indices</title><p>There were 19 tumours with further testing results available (Table <xref rid="vco70104-tbl-0001" ref-type="table">1</xref>), 17 of which were classified as low grade. All 19 tumours underwent <italic toggle="yes">c‐KIT</italic> PCR testing. Two tumours had <italic toggle="yes">c‐KIT</italic> mutations in Exon 8 (one high grade and one low grade), and one additional tumour had a <italic toggle="yes">c‐KIT</italic> mutation in Exon 11 (low grade) identified by PCR. KIT expression pattern assessed by IHC was available for 17 tumours, with 70% (<italic toggle="yes">n</italic> = 12) classified as KIT pattern 2 or 3. Excluding the one high‐grade tumour with additional proliferation indices, the median Ki‐67 index score among the evaluated low‐grade tumours was 6.5 (<italic toggle="yes">n</italic> = 14), along with a median AgNOR/cell value of 1.84 and a median combined Ki‐67 × AgNOR score of 12.5. Two high‐grade MCT had further testing. One only had <italic toggle="yes">c‐KIT</italic> PCR performed. The other high‐grade tumour had a KIT pattern of 3 along with a Ki‐67 × AgNOR score of 81.5.</p><table-wrap position="float" id="vco70104-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Summary of additional testing results from 19 dogs with perivulvar MCT.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Variable</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic> (%)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">c‐KIT</italic> mutation</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic> = 19</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Exon 8</td><td align="center" valign="top" rowspan="1" colspan="1">2 (11)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Exon 11</td><td align="center" valign="top" rowspan="1" colspan="1">1 (5)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Mutation absent</td><td align="center" valign="top" rowspan="1" colspan="1">16 (84)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">KIT expression pattern</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic> = 17</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Type 1</td><td align="center" valign="top" rowspan="1" colspan="1">5 (29)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Type 2</td><td align="center" valign="top" rowspan="1" colspan="1">10 (59)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Type 3</td><td align="center" valign="top" rowspan="1" colspan="1">2 (12)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Ki‐67 and AgNOR</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic> = 15</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Ki‐67</td><td align="center" valign="top" rowspan="1" colspan="1">Median: 7</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">AgNOR/cell</td><td align="center" valign="top" rowspan="1" colspan="1">Median: 1.87/cell</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Ki‐67 × AgNOR</td><td align="center" valign="top" rowspan="1" colspan="1">Median: 13</td></tr></tbody></table></table-wrap></sec><sec id="vco70104-sec-0008"><label>3.4</label><title>Lymph Node Analysis</title><p>Regional lymph nodes were available for histologic evaluation in 10 dogs. Analysed lymph nodes included: inguinal (<italic toggle="yes">n</italic> = 8) and popliteal (<italic toggle="yes">n</italic> = 2). Of the 10 submitted lymph nodes, 8 were from dogs with low‐grade tumours while the remaining 2 were from dogs with high‐grade tumours. Five (50%) of the lymph nodes were classified as HN0, one (10%) as HN1 and one (10%) as HN2. Three lymph nodes were classified as HN3, including two dogs with high‐grade MCT and one dog with a low‐grade MCT.</p></sec><sec id="vco70104-sec-0009"><label>3.5</label><title>Medical History Review</title><p>We were able to obtain medical histories for 42 of 64 (66%) dogs. Tumour growth duration information was available for 22 of 42 dogs (52.4%), with 40.9% (<italic toggle="yes">n</italic> = 9) of tumours present for &gt; 6 months and 51.9% (<italic toggle="yes">n</italic> = 13) of tumours present for &lt; 6 months. Tumour dimensions were available for 36 of 42 (85.7%) dogs. The median longest tumour diameter was 1 cm (range 0.3–4.5 cm). Various perivulvar‐associated clinical signs were noted, most commonly urinary issues, in 19% (<italic toggle="yes">n</italic> = 8/42) of the dogs. Reported signs included polyuria, polydipsia, haematuria, recurrent urinary tract infections and urinary incontinence. Eight of the 42 dogs (19%) with full medical histories received anti‐neoplastic therapy including toceranib phosphate (37.5%, <italic toggle="yes">n</italic> = 3), radiation therapy (25%, <italic toggle="yes">n</italic> = 2), vinblastine (25%, <italic toggle="yes">n</italic> = 2) and doxorubicin (12.5%, <italic toggle="yes">n</italic> = 1). One dog had documented perivulvar MCT recurrence at 48 days following the initial surgery. This dog's MCT was characterised as high grade, with a mitotic count of 20 per 2.37 mm<sup>2</sup> and incomplete surgical margins.</p><p>Additional MCT were documented in 88.1% (<italic toggle="yes">n</italic> = 37/42) of dogs, and of those, 91.9% (<italic toggle="yes">n</italic> = 34) were classified as low‐grade tumours while the remaining 8.1% (<italic toggle="yes">n</italic> = 3) were classified as high grade. Among dogs with multiple MCT, 16.2% (<italic toggle="yes">n</italic> = 6) were in the inguinal/perianal region. Based on overseeing clinician assessment, none of the additional MCT documented were suspected to be recurrence of previous MCT based on tumour location.</p></sec><sec id="vco70104-sec-0010"><label>3.6</label><title>Survival Analysis</title><p>There were 43 dogs available for survival analysis. The MST for dogs with perivulvar MCT was 868 days (95% CI: 849–884) (Figure <xref rid="vco70104-fig-0001" ref-type="fig">1</xref>). Twenty dogs were immediately LTF after surgery; these dogs were assigned a survival of 1 day and censored from the analysis. An additional 19 were censored: 13 LTF with &gt; 1 day known survival and 6 alive at the time of analysis. For the 13 dogs LTF, the median follow‐up time was 442 days (95% CI: 415–465). For the 6 dogs that are still alive, the median follow‐up time was 359 days (95% CI: 321–389).</p><fig position="float" fig-type="FIGURE" id="vco70104-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Kaplan–Meier survival curve. Canines with perivulvar MCT had an MST of 868 days. Individuals with &lt; 1 day of known follow‐up were excluded, and those LTF or alive at the time of analysis were censored.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VCO-24-802-g001.webp"/></fig></sec></sec><sec sec-type="discussion" id="vco70104-sec-0011"><label>4</label><title>Discussion</title><p>This is the first study to exclusively evaluate canine perivulvar MCT. In line with other studies, the breed distribution of dogs was similar to that of dogs with MCT in other cutaneous locations. Specifically, dogs of bulldog descent, such as those clustered into the Mastiff‐Terrier group, were the most common in this population. Sfiligoi et al. reported the median age of dogs with inguinal or perineal MCT was 8 years [<xref rid="vco70104-bib-0015" ref-type="bibr">15</xref>]. Similarly, the median age of dogs with perivulvar MCT in the present study was approximately 8 years.</p><p>While inguinal MCT has been reported to be predominantly high grade [<xref rid="vco70104-bib-0029" ref-type="bibr">29</xref>], the majority of perivulvar MCT in this study were low grade and had low proliferation indices confirmed by Ki‐67 and/or AgNOR scores in 17 tumours. Ki‐67 is a protein expressed throughout the cell cycle, while AgNOR indicates the number of organisational units within the nuclei and correlates with the speed of cellular proliferation [<xref rid="vco70104-bib-0026" ref-type="bibr">26</xref>, <xref rid="vco70104-bib-0030" ref-type="bibr">30</xref>]. Studies have shown that a Ki‐67 × AgNOR product score above the cut‐off value is associated with increased risk of mortality and metastasis [<xref rid="vco70104-bib-0026" ref-type="bibr">26</xref>, <xref rid="vco70104-bib-0030" ref-type="bibr">30</xref>]. The 14 low‐grade MCT with additional testing performed had a median Ki‐67 index of 6.5 and a median Ki‐67 × AgNOR combined score of 12.5, both of which are below the respective cut‐off values associated with worsened prognosis and decreased survival times (Ki‐67 &lt; 23, Ki‐67 × AgNOR scores &lt; 54) [<xref rid="vco70104-bib-0026" ref-type="bibr">26</xref>]. The low Ki‐67 × AgNOR scores in this subset further support our conclusion that perivulvar MCT are commonly classified as low grade.</p><p>Mutations in <italic toggle="yes">c‐KIT</italic> are a prognostic indicator for dogs with cutaneous MCT, with Exons 8 and 11 most commonly affected [<xref rid="vco70104-bib-0031" ref-type="bibr">31</xref>, <xref rid="vco70104-bib-0032" ref-type="bibr">32</xref>, <xref rid="vco70104-bib-0033" ref-type="bibr">33</xref>]. Mutations in Exon 11 occur in 20%–45% of MCT and have been associated with aberrant KIT protein localisation, high tumour grade, and increased proliferative activity as demonstrated by Ki‐67 index along with Ki‐67 × AgNOR scores [<xref rid="vco70104-bib-0025" ref-type="bibr">25</xref>, <xref rid="vco70104-bib-0031" ref-type="bibr">31</xref>, <xref rid="vco70104-bib-0032" ref-type="bibr">32</xref>, <xref rid="vco70104-bib-0033" ref-type="bibr">33</xref>, <xref rid="vco70104-bib-0034" ref-type="bibr">34</xref>, <xref rid="vco70104-bib-0035" ref-type="bibr">35</xref>, <xref rid="vco70104-bib-0036" ref-type="bibr">36</xref>]. Dogs with <italic toggle="yes">c‐KIT</italic> mutations in Exon 11 are at greater risk of recurrent disease and MCT‐related mortality [<xref rid="vco70104-bib-0025" ref-type="bibr">25</xref>, <xref rid="vco70104-bib-0032" ref-type="bibr">32</xref>, <xref rid="vco70104-bib-0036" ref-type="bibr">36</xref>, <xref rid="vco70104-bib-0037" ref-type="bibr">37</xref>, <xref rid="vco70104-bib-0038" ref-type="bibr">38</xref>, <xref rid="vco70104-bib-0039" ref-type="bibr">39</xref>]. Only 5% (1/19) of evaluated tumours in this study demonstrated a mutation in <italic toggle="yes">c‐KIT</italic> exon 11. Notably, this was a low‐grade tumour and neither of the two high‐grade tumours that underwent <italic toggle="yes">c‐KIT</italic> PCR had a mutation at this exon. Unfortunately, this dog was LTF immediately following surgery. Approximately 33% of MCT contain mutations in Exon 8 of <italic toggle="yes">c‐KIT</italic>; however, these dogs often have a better prognosis and tumours are often of lower histological grade with lower proliferative activity and less aberrant KIT localisation [<xref rid="vco70104-bib-0025" ref-type="bibr">25</xref>, <xref rid="vco70104-bib-0036" ref-type="bibr">36</xref>, <xref rid="vco70104-bib-0038" ref-type="bibr">38</xref>]. Only 11% (2/19) of evaluated tumours in this study demonstrated a mutation in <italic toggle="yes">c‐KIT</italic> Exon 8, representing one high‐ and low‐grade tumour each.</p><p>Aberrant KIT expression identified by IHC can be associated with poorer prognosis in dogs with MCT. KIT localisation within the cell demonstrates three distinct labelling patterns: (1) membrane‐associated, (2) focal to stippled perinuclear cytoplasmic localisation accompanied by decreased membrane‐associated localisation and (3) diffuse cytoplasmic labelling [<xref rid="vco70104-bib-0027" ref-type="bibr">27</xref>, <xref rid="vco70104-bib-0040" ref-type="bibr">40</xref>]. KIT patterns 2 and 3 are associated with poorer prognosis [<xref rid="vco70104-bib-0027" ref-type="bibr">27</xref>]. Interestingly, in the present study, 70% (12/19) of tested MCT exhibited KIT pattern 2 or 3. This finding is surprising as most of these were low‐grade MCT in dogs that achieved prolonged survival. While the number of tumours evaluated is small, this finding suggests that KIT pattern may not be as closely linked with prognosis in perivulvar MCT as in MCT of other locations.</p><p>The HN0–HN3 system is a classification scheme for MCT‐associated lymph nodes that is based on the intranodal quantity and distribution of mast cells and degree of disruption of nodal architecture. This system has been shown to correlate with clinical outcomes and prognosis in dogs with MCT [<xref rid="vco70104-bib-0028" ref-type="bibr">28</xref>]. Among the 10 lymph nodes submitted for biopsy along with the perivulvar MCT, 70% (<italic toggle="yes">n</italic> = 7) were classified as HN0–HN2. Although a study performed by Weishaar et al. found that dogs with lymph nodes classified as HN2/3 had a worse clinical outcome compared to lymph nodes classified as HN0/1, a more recent study found that HN2 lymph nodes can be associated with prolonged survival and these dogs may not warrant systemic treatment [<xref rid="vco70104-bib-0028" ref-type="bibr">28</xref>, <xref rid="vco70104-bib-0041" ref-type="bibr">41</xref>]. Consistent with tumour grade, both cases with high‐grade tumours that underwent lymph node evaluation were classified as HN3.</p><p>Tumour ulceration has been known to be an indicator of poor prognosis in cutaneous MCTs [<xref rid="vco70104-bib-0010" ref-type="bibr">10</xref>, <xref rid="vco70104-bib-0021" ref-type="bibr">21</xref>]. Tumour ulceration was an uncommon finding in this population, with 83.8% of tumours (57/68) having no histologic evidence of ulceration. MCT growth duration was only available for 24 tumours, with 41.7% (<italic toggle="yes">n</italic> = 10) growing for more than 6 months, and 58.3% (<italic toggle="yes">n</italic> = 14) growing for less than 6 months. While short duration of MCT growth is associated with more aggressive tumours, it is possible that perivulvar MCT are identified more quickly by clients given that 20% of dogs in this study displayed urinary‐related clinical signs that may prompt rapid evaluation by a veterinarian. It is already well‐known that dogs with MCT often develop additional MCT [<xref rid="vco70104-bib-0010" ref-type="bibr">10</xref>, <xref rid="vco70104-bib-0042" ref-type="bibr">42</xref>, <xref rid="vco70104-bib-0043" ref-type="bibr">43</xref>]. Dogs in the present study followed this trend, with nearly 60% having a history of cutaneous MCT at other locations. Similar to the perivulvar MCT, additional MCT in these dogs were overwhelmingly classified as low grade. Despite the challenging anatomical location, over 80% of tumours were described as completely excised by the reviewing pathologist, and only one dog—with an incompletely excised, high‐grade MCT—was documented as having recurrent disease. This low recurrence rate is consistent with that of other publications [<xref rid="vco70104-bib-0044" ref-type="bibr">44</xref>, <xref rid="vco70104-bib-0045" ref-type="bibr">45</xref>, <xref rid="vco70104-bib-0046" ref-type="bibr">46</xref>, <xref rid="vco70104-bib-0047" ref-type="bibr">47</xref>].</p><p>Finally, the MST for dogs in this study was 868 days. Despite the setback of not knowing if or when some of the dogs died, the dogs LTF had a median follow‐up time of 442 days. For the 9 dogs still alive at the time of publication, the median follow‐up time was 191 days. All of these dogs underwent excisional biopsy at minimum. Full medical histories revealed that 20% of dogs received some sort of anti‐neoplastic therapy. Because of the small sample size, we did not attempt to determine if adjuvant treatment impacted survival.</p><p>This study has several limitations, mostly as a consequence of its retrospective design. Differential losses to follow‐up and medical histories from referring veterinarians with a variety of styles of documentation and thoroughness certainly impacted completeness of our dataset. We attempted to offset the impact of missing data as best as possible, for example, by assuming a first of the month death date for dogs with only month and year recorded. This may have slightly underestimated MST, though the effect is believed to be negligible given the prolonged MST that was calculated. Due to the limited and variable medical records, we were unable to determine if any dogs underwent additional staging tests following MCT diagnosis. While this study utilised biopsy reports from ACVP board‐certified anatomic veterinary pathologists, there is some possibility of interpathologist disagreement on tumour grading. Similarly, only one dog had documented perivulvar MCT recurrence, though this may not accurately reflect the true recurrence rate. This is additionally why we focused on survival time rather than including disease‐free interval. The aim of this study was to characterise clinical and histopathologic data related to perivulvar MCT. While we are pleased with a sample size of 68 tumours, we did not perform statistical analysis on the effect of said clinical or histopathologic data as the resultant sample sizes would hinder developing meaningful conclusions.</p><p>This study is the first to focus specifically on canine perivulvar MCT and our findings suggest that these tumours are generally less aggressive than other MCT in the inguinal or perineal region. Affected dogs had similar signalment to dogs with cutaneous MCT overall, with Mastiff‐Terrier breeds predominating. Most perivulvar MCT were low grade, further supported by low Ki‐67 indices, low Ki‐67 × AgNOR scores, low frequency of <italic toggle="yes">c‐KIT</italic> mutations and tumour ulceration. The most common KIT staining patterns were those associated with decreased disease‐free interval, though our population experienced prolonged survival (&gt; 2 years) following surgery, suggesting that KIT localisation may be a less reliable prognostic indicator for perivulvar MCT. Additional studies would be needed to further define prognostic factors specific to this tumour location.</p></sec><sec id="vco70104-sec-0013"><title>Funding</title><p>The research reported in this publication was supported by the Office of the Director of the National Institutes of Health under Award Number T35OD016477. The content is solely the responsibility of the authors and does not necessarily represent the official views of the National Institutes of Health.</p></sec><sec sec-type="COI-statement" id="vco70104-sec-0012"><title>Disclosure</title><p>The authors have nothing to report.</p></sec><sec sec-type="COI-statement" id="vco70104-sec-0014"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="vco70104-sec-0015"><title>Acknowledgements</title><p>We would like to thank the referring veterinarians and their staff for supplying medical histories.</p></ack><sec sec-type="data-availability" id="vco70104-sec-0017"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list content-type="cited-references" id="vco70104-bibl-0001"><title>References</title><ref id="vco70104-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vco70104-cit-0001">
+<string-name name-style="western">
+<given-names>T. L.</given-names>
+<surname>Rothwell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. R.</given-names>
+<surname>Howlett</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Middleton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. A.</given-names>
+<surname>Griffiths</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B. C.</given-names>
+<surname>Duff</surname>
+</string-name>, “<article-title>Skin Neoplasms of Dogs in Sydney</article-title>,” <source>Australian Veterinary Journal</source>
+<volume>64</volume>, no. <issue>6</issue> (<year>1987</year>): <fpage>161</fpage>–<lpage>164</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1751-0813.1987.tb09673.x</pub-id><pub-id pub-id-type="pmid">3115242</pub-id></mixed-citation></ref><ref id="vco70104-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vco70104-cit-0002">
+<string-name name-style="western">
+<given-names>J. W.</given-names>
+<surname>Finnie</surname>
+</string-name> and <string-name name-style="western">
+<given-names>D. E.</given-names>
+<surname>Bostock</surname>
+</string-name>, “<article-title>Skin Neoplasia in Dogs</article-title>,” <source>Australian Veterinary Journal</source>
+<volume>55</volume>, no. <issue>12</issue> (<year>1979</year>): <fpage>602</fpage>–<lpage>604</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1751-0813.1979.tb07068.x</pub-id><pub-id pub-id-type="pmid">231964</pub-id></mixed-citation></ref><ref id="vco70104-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vco70104-cit-0003">
+<string-name name-style="western">
+<given-names>P. K.</given-names>
+<surname>Crowle</surname>
+</string-name> and <string-name name-style="western">
+<given-names>N. D.</given-names>
+<surname>Reed</surname>
+</string-name>, “<article-title>Bone Marrow Origin of Mucosal Mast Cells</article-title>,” <source>International Archives of Allergy and Applied Immunology</source>
+<volume>73</volume>, no. <issue>3</issue> (<year>1984</year>): <fpage>242</fpage>–<lpage>247</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1159/000233476</pub-id><pub-id pub-id-type="pmid">6365792</pub-id></mixed-citation></ref><ref id="vco70104-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vco70104-cit-0004">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Kitamura</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Yokoyama</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Matsuda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ohno</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. J.</given-names>
+<surname>Mori</surname>
+</string-name>, “<article-title>Spleen Colony‐Forming Cell as Common Precursor for Tissue Mast Cells and Granulocytes</article-title>,” <source>Nature</source>
+<volume>291</volume>, no. <issue>5811</issue> (<year>1981</year>): <fpage>159</fpage>–<lpage>160</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/291159a0</pub-id><pub-id pub-id-type="pmid">6112711</pub-id></mixed-citation></ref><ref id="vco70104-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vco70104-cit-0005">
+<string-name name-style="western">
+<given-names>G. H.</given-names>
+<surname>Hottendorf</surname>
+</string-name> and <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Nielsen</surname>
+</string-name>, “<article-title>Pathologic Survey of 300 Extirpated Canine Mastocytomas</article-title>,” <source>Zentralblatt für Veterinärmedizin Reihe A</source>
+<volume>14</volume>, no. <issue>3</issue> (<year>1967</year>): <fpage>272</fpage>–<lpage>281</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1439-0442.1967.tb00235.x</pub-id><pub-id pub-id-type="pmid">4967309</pub-id></mixed-citation></ref><ref id="vco70104-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vco70104-cit-0006">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Śmiech</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Łopuszyński</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Ślaska</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Bulak</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Jasik</surname>
+</string-name>, “<article-title>Occurrence and Distribution of Canine Cutaneous Mast Cell Tumour Characteristics Among Predisposed Breeds</article-title>,” <source>Journal of Veterinary Research</source>
+<volume>63</volume>, no. <issue>1</issue> (<year>2019</year>): <fpage>141</fpage>–<lpage>148</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2478/jvetres-2019-0002</pub-id><pub-id pub-id-type="pmcid">PMC6458547</pub-id><pub-id pub-id-type="pmid">30989146</pub-id></mixed-citation></ref><ref id="vco70104-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vco70104-cit-0007">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Mochizuki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Motsinger‐Reif</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Bettini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Moroff</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Breen</surname>
+</string-name>, “<article-title>Association of Breed and Histopathological Grade in Canine Mast Cell Tumours</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>15</volume>, no. <issue>3</issue> (<year>2017</year>): <fpage>829</fpage>–<lpage>839</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vco.12225</pub-id><pub-id pub-id-type="pmid">27198171</pub-id></mixed-citation></ref><ref id="vco70104-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vco70104-cit-0008">
+<string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Martins</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. F.</given-names>
+<surname>Carvalho</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Mesquita</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Gärtner</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Amorim</surname>
+</string-name>, “<article-title>Analysis of Risk Factors for Canine Mast Cell Tumors Based on the Kiupel and Patnaik Grading System Among Dogs With Skin Tumors</article-title>,” <source>Open Veterinary Journal</source>
+<volume>11</volume>, no. <issue>4</issue> (<year>2021</year>): <fpage>619</fpage>–<lpage>634</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.5455/OVJ.2021.v11.i4.12</pub-id><pub-id pub-id-type="pmcid">PMC8770182</pub-id><pub-id pub-id-type="pmid">35070857</pub-id></mixed-citation></ref><ref id="vco70104-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vco70104-cit-0009">
+<string-name name-style="western">
+<given-names>B. D.</given-names>
+<surname>Reynolds</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Thomson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>O'Connell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. J.</given-names>
+<surname>Morgan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Gummow</surname>
+</string-name>, “<article-title>Patient and Tumour Factors Influencing Canine Mast Cell Tumour Histological Grade and Mitotic Index</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>17</volume>, no. <issue>3</issue> (<year>2019</year>): <fpage>338</fpage>–<lpage>344</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vco.12477</pub-id><pub-id pub-id-type="pmid">30891882</pub-id></mixed-citation></ref><ref id="vco70104-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vco70104-cit-0010">
+<string-name name-style="western">
+<given-names>M. N.</given-names>
+<surname>Mullins</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. S.</given-names>
+<surname>Dernell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Withrow</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. J.</given-names>
+<surname>Ehrhart</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>Thamm</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. E.</given-names>
+<surname>Lana</surname>
+</string-name>, “<article-title>Evaluation of Prognostic Factors Associated With Outcome in Dogs With Multiple Cutaneous Mast Cell Tumors Treated With Surgery With and Without Adjuvant Treatment: 54 Cases (1998–2004)</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>228</volume>, no. <issue>1</issue> (<year>2006</year>): <fpage>91</fpage>–<lpage>95</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.228.1.91</pub-id><pub-id pub-id-type="pmid">16426175</pub-id></mixed-citation></ref><ref id="vco70104-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vco70104-cit-0011">
+<string-name name-style="western">
+<given-names>A. K.</given-names>
+<surname>Patnaik</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. J.</given-names>
+<surname>Ehler</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E. G.</given-names>
+<surname>MacEwen</surname>
+</string-name>, “<article-title>Canine Cutaneous Mast Cell Tumor: Morphologic Grading and Survival Time in 83 Dogs</article-title>,” <source>Veterinary Pathology</source>
+<volume>21</volume>, no. <issue>5</issue> (<year>1984</year>): <fpage>469</fpage>–<lpage>474</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/030098588402100503</pub-id><pub-id pub-id-type="pmid">6435301</pub-id></mixed-citation></ref><ref id="vco70104-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vco70104-cit-0012">
+<string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Thompson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. L.</given-names>
+<surname>Pearl</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Yager</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Best</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. L.</given-names>
+<surname>Coomber</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Foster</surname>
+</string-name>, “<article-title>Canine Subcutaneous Mast Cell Tumor: Characterization and Prognostic Indices</article-title>,” <source>Veterinary Pathology</source>
+<volume>48</volume>, no. <issue>1</issue> (<year>2011</year>): <fpage>156</fpage>–<lpage>168</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0300985810387446</pub-id><pub-id pub-id-type="pmid">21078881</pub-id></mixed-citation></ref><ref id="vco70104-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vco70104-cit-0013">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Cohen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Reif</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. S.</given-names>
+<surname>Brodey</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Keiser</surname>
+</string-name>, “<article-title>Epidemiological Analysis of the Most Prevalent Sites and Types of Canine Neoplasia Observed in a Veterinary Hospital</article-title>,” <source>Cancer Research</source>
+<volume>34</volume>, no. <issue>11</issue> (<year>1974</year>): <fpage>2859</fpage>–<lpage>2868</lpage>.<pub-id pub-id-type="pmid">4529096</pub-id></mixed-citation></ref><ref id="vco70104-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vco70104-cit-0014">
+<string-name name-style="western">
+<given-names>V. S.</given-names>
+<surname>Tamlin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. D. K.</given-names>
+<surname>Bottema</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Woolford</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. C.</given-names>
+<surname>Dobson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. E.</given-names>
+<surname>Kessell</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. E.</given-names>
+<surname>Peaston</surname>
+</string-name>, “<article-title>Canine Mast Cell Tumours Part I: Clinical and Survival Outcomes</article-title>,” <source>Veterinary Medicine and Science</source>
+<volume>8</volume>, no. <issue>4</issue> (<year>2022</year>): <fpage>1409</fpage>–<lpage>1420</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/vms3.812</pub-id><pub-id pub-id-type="pmcid">PMC9297790</pub-id><pub-id pub-id-type="pmid">35505524</pub-id></mixed-citation></ref><ref id="vco70104-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vco70104-cit-0015">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Sfiligoi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>Rassnick</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Scarlett</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. C.</given-names>
+<surname>Northrup</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T. L.</given-names>
+<surname>Gieger</surname>
+</string-name>, “<article-title>Outcome of Dogs With Mast Cell Tumors in the Inguinal or Perineal Region Versus Other Cutaneous Locations: 124 Cases (1990–2001)</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>226</volume>, no. <issue>8</issue> (<year>2005</year>): <fpage>1368</fpage>–<lpage>1374</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.2005.226.1368</pub-id><pub-id pub-id-type="pmid">15844431</pub-id></mixed-citation></ref><ref id="vco70104-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vco70104-cit-0016">
+<string-name name-style="western">
+<given-names>T. L.</given-names>
+<surname>Gieger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. P.</given-names>
+<surname>Théon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Werner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>McEntee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>Rassnick</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H. E. V.</given-names>
+<surname>DeCock</surname>
+</string-name>, “<article-title>Biologic Behavior and Prognostic Factors for Mast Cell Tumors of the Canine Muzzle: 24 Cases (1990‐2001)</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>17</volume>, no. <issue>5</issue> (<year>2003</year>): <fpage>687</fpage>–<lpage>692</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1939-1676.2003.tb02501.x</pub-id><pub-id pub-id-type="pmid">14529136</pub-id></mixed-citation></ref><ref id="vco70104-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vco70104-cit-0017">
+<string-name name-style="western">
+<given-names>L. A.</given-names>
+<surname>Hillman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Garrett</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. P.</given-names>
+<surname>De Lorimier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. C.</given-names>
+<surname>Charney</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. B.</given-names>
+<surname>Borst</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T. M.</given-names>
+<surname>Fan</surname>
+</string-name>, “<article-title>Biological Behavior of Oral and Perioral Mast Cell Tumors in Dogs: 44 Cases (1996‐2006)</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>237</volume>, no. <issue>8</issue> (<year>2010</year>): <fpage>936</fpage>–<lpage>942</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.237.8.936</pub-id><pub-id pub-id-type="pmid">20946081</pub-id></mixed-citation></ref><ref id="vco70104-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="vco70104-cit-0018">
+<string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Trappler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Popovitch</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. H.</given-names>
+<surname>Goldschmidt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. H.</given-names>
+<surname>Goldschmidt</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. E.</given-names>
+<surname>Risbon</surname>
+</string-name>, “<article-title>Scrotal Tumors in Dogs: A Retrospective Study of 676 Cases (1986‐2010)</article-title>,” <source>Canadian Veterinary Journal</source>
+<volume>55</volume>, no. <issue>1</issue> (<year>2014</year>): <fpage>1229</fpage>–<lpage>1233</lpage>.<pub-id pub-id-type="pmcid">PMC3866854</pub-id><pub-id pub-id-type="pmid">24381341</pub-id></mixed-citation></ref><ref id="vco70104-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vco70104-cit-0019">
+<string-name name-style="western">
+<given-names>Ž.</given-names>
+<surname>Žagar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Wehrend</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Schmidt</surname>
+</string-name>, et al., “<article-title>Preputial and Scrotal Cutaneous Mast Cell Tumors in Dogs Show no Evidence of Inherently Higher Biologic Malignancy</article-title>,” <source>Frontiers in Veterinary Science</source>
+<volume>12</volume> (<year>2025</year>): <elocation-id>1672099</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fvets.2025.1672099</pub-id><pub-id pub-id-type="pmcid">PMC12609186</pub-id><pub-id pub-id-type="pmid">41234408</pub-id></mixed-citation></ref><ref id="vco70104-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vco70104-cit-0020">
+<string-name name-style="western">
+<given-names>J. W.</given-names>
+<surname>Elliott</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Cripps</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Blackwood</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Berlato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Murphy</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>I. A.</given-names>
+<surname>Grant</surname>
+</string-name>, “<article-title>Canine Oral Mucosal Mast Cell Tumours</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>14</volume>, no. <issue>1</issue> (<year>2016</year>): <fpage>101</fpage>–<lpage>111</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vco.12071</pub-id><pub-id pub-id-type="pmid">24215587</pub-id></mixed-citation></ref><ref id="vco70104-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vco70104-cit-0021">
+<string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>Thamm</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. M.</given-names>
+<surname>Turek</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. M.</given-names>
+<surname>Vail</surname>
+</string-name>, “<article-title>Outcome and Prognostic Factors Following Adjuvant Prednisone/Vinblastine Chemotherapy for High‐Risk Canine Mast Cell Tumour: 61 Cases</article-title>,” <source>Journal of Veterinary Medical Science</source>
+<volume>68</volume>, no. <issue>6</issue> (<year>2006</year>): <fpage>581</fpage>–<lpage>587</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1292/jvms.68.581</pub-id><pub-id pub-id-type="pmid">16820715</pub-id></mixed-citation></ref><ref id="vco70104-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vco70104-cit-0022">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kiupel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Webster</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. L.</given-names>
+<surname>Bailey</surname>
+</string-name>, et al., “<article-title>Proposal of a 2‐Tier Histologic Grading System for Canine Cutaneous Mast Cell Tumors to More Accurately Predict Biological Behavior</article-title>,” <source>Veterinary Pathology</source>
+<volume>48</volume>, no. <issue>1</issue> (<year>2011</year>): <fpage>147</fpage>–<lpage>155</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0300985810386469</pub-id><pub-id pub-id-type="pmcid">PMC8369849</pub-id><pub-id pub-id-type="pmid">21062911</pub-id></mixed-citation></ref><ref id="vco70104-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="vco70104-cit-0023">
+<string-name name-style="western">
+<given-names>H. G.</given-names>
+<surname>Parker</surname>
+</string-name>, “<article-title>Genomic Analyses of Modern Dog Breeds</article-title>,” <source>Mammalian Genome</source>
+<volume>23</volume>, no. <issue>1–2</issue> (<year>2012</year>): <fpage>19</fpage>–<lpage>27</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00335-011-9387-6</pub-id><pub-id pub-id-type="pmcid">PMC3559126</pub-id><pub-id pub-id-type="pmid">22231497</pub-id></mixed-citation></ref><ref id="vco70104-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vco70104-cit-0024">
+<string-name name-style="western">
+<given-names>H. G.</given-names>
+<surname>Parker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. V.</given-names>
+<surname>Kukekova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. T.</given-names>
+<surname>Akey</surname>
+</string-name>, et al., “<article-title>Breed Relationships Facilitate Fine‐Mapping Studies: A 7.8‐kb Deletion Cosegregates With Collie Eye Anomaly Across Multiple Dog Breeds</article-title>,” <source>Genome Research</source>
+<volume>17</volume>, no. <issue>11</issue> (<year>2007</year>): <fpage>1562</fpage>–<lpage>1571</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1101/gr.6772807</pub-id><pub-id pub-id-type="pmcid">PMC2045139</pub-id><pub-id pub-id-type="pmid">17916641</pub-id></mixed-citation></ref><ref id="vco70104-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="vco70104-cit-0025">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Letard</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hanssens</surname>
+</string-name>, et al., “<article-title>Gain‐of‐Function Mutations in the Extracellular Domain of KIT Are Common in Canine Mast Cell Tumors</article-title>,” <source>Molecular Cancer Research</source>
+<volume>6</volume>, no. <issue>7</issue> (<year>2008</year>): <fpage>1137</fpage>–<lpage>1145</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1158/1541-7786.MCR-08-0067</pub-id><pub-id pub-id-type="pmid">18644978</pub-id></mixed-citation></ref><ref id="vco70104-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="vco70104-cit-0026">
+<string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Webster</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Yuzbasiyan‐Gurkan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Miller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. B.</given-names>
+<surname>Kaneene</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kiupel</surname>
+</string-name>, “<article-title>Cellular Proliferation in Canine Cutaneous Mast Cell Tumors: Associations With <italic toggle="yes">c‐KIT</italic> and Its Role in Prognostication</article-title>,” <source>Veterinary Pathology</source>
+<volume>44</volume>, no. <issue>3</issue> (<year>2007</year>): <fpage>298</fpage>–<lpage>308</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1354/vp.44-3-298</pub-id><pub-id pub-id-type="pmid">17491070</pub-id></mixed-citation></ref><ref id="vco70104-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="vco70104-cit-0027">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kiupel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Webster</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. B.</given-names>
+<surname>Kaneene</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Miller</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Yuzbasiyan‐Gurkan</surname>
+</string-name>, “<article-title>The Use of KIT and Tryptase Expression Patterns as Prognostic Tools for Canine Cutaneous Mast Cell Tumors</article-title>,” <source>Veterinary Pathology</source>
+<volume>41</volume>, no. <issue>4</issue> (<year>2004</year>): <fpage>371</fpage>–<lpage>377</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1354/vp.41-4-371</pub-id><pub-id pub-id-type="pmid">15232137</pub-id></mixed-citation></ref><ref id="vco70104-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="vco70104-cit-0028">
+<string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>Weishaar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>Thamm</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. R.</given-names>
+<surname>Worley</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. A.</given-names>
+<surname>Kamstock</surname>
+</string-name>, “<article-title>Correlation of Nodal Mast Cells With Clinical Outcome in Dogs With Mast Cell Tumour and a Proposed Classification System for the Evaluation of Node Metastasis</article-title>,” <source>Journal of Comparative Pathology</source>
+<volume>151</volume>, no. <issue>4</issue> (<year>2014</year>): <fpage>329</fpage>–<lpage>338</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcpa.2014.07.004</pub-id><pub-id pub-id-type="pmid">25172053</pub-id></mixed-citation></ref><ref id="vco70104-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="vco70104-cit-0029">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Śmiech</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Ślaska</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Łopuszyński</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Jasik</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Bochyńska</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Dąbrowski</surname>
+</string-name>, “<article-title>Epidemiological Assessment of the Risk of Canine Mast Cell Tumours Based on the Kiupel Two‐Grade Malignancy Classification</article-title>,” <source>Acta Veterinaria Scandinavica</source>
+<volume>60</volume>, no. <issue>1</issue> (<year>2018</year>): <elocation-id>70</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13028-018-0424-2</pub-id><pub-id pub-id-type="pmcid">PMC6215678</pub-id><pub-id pub-id-type="pmid">30390687</pub-id></mixed-citation></ref><ref id="vco70104-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="vco70104-cit-0030">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Marouda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Anagnostou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Brunetti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Savvas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. G.</given-names>
+<surname>Papazoglou</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Psalla</surname>
+</string-name>, “<article-title>Cutaneous Canine Mast Cell Tumor: The Use of Proliferative Markers (Ki‐67 and Ki‐67 × AgNOR) in Cytological Samples for Diagnosis and Prognosis</article-title>,” <source>Veterinary Sciences</source>
+<volume>11</volume>, no. <issue>1</issue> (<year>2024</year>): <elocation-id>23</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/vetsci11010023</pub-id><pub-id pub-id-type="pmcid">PMC10821150</pub-id><pub-id pub-id-type="pmid">38250929</pub-id></mixed-citation></ref><ref id="vco70104-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="vco70104-cit-0031">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Zemke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Yamini</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Yuzbasiyan‐Gurkan</surname>
+</string-name>, “<article-title>Mutations in the Juxtamembrane Domain of <italic toggle="yes">c‐KIT</italic> Are Associated With Higher Grade Mast Cell Tumors in Dogs</article-title>,” <source>Veterinary Pathology</source>
+<volume>39</volume>, no. <issue>5</issue> (<year>2002</year>): <fpage>529</fpage>–<lpage>535</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1354/vp.39-5-529</pub-id><pub-id pub-id-type="pmid">12243462</pub-id></mixed-citation></ref><ref id="vco70104-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="vco70104-cit-0032">
+<string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Webster</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Yuzbasiyan‐Gurkan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. B.</given-names>
+<surname>Kaneene</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Miller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. H.</given-names>
+<surname>Resau</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kiupel</surname>
+</string-name>, “<article-title>The Role of <italic toggle="yes">c‐KIT</italic> in Tumorigenesis: Evaluation in Canine Cutaneous Mast Cell Tumors</article-title>,” <source>Neoplasia</source>
+<volume>8</volume>, no. <issue>2</issue> (<year>2006</year>): <fpage>104</fpage>–<lpage>111</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1593/neo.05622</pub-id><pub-id pub-id-type="pmcid">PMC1578516</pub-id><pub-id pub-id-type="pmid">16611403</pub-id></mixed-citation></ref><ref id="vco70104-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="vco70104-cit-0033">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Takeuchi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Fujino</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Watanabe</surname>
+</string-name>, et al., “<article-title>Validation of the Prognostic Value of Histopathological Grading or <italic toggle="yes">c‐KIT</italic> Mutation in Canine Cutaneous Mast Cell Tumours: A Retrospective Cohort Study</article-title>,” <source>Veterinary Journal</source>
+<volume>196</volume>, no. <issue>3</issue> (<year>2013</year>): <fpage>492</fpage>–<lpage>498</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2012.11.018</pub-id><pub-id pub-id-type="pmid">23384436</pub-id></mixed-citation></ref><ref id="vco70104-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="vco70104-cit-0034">
+<string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Tamlin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kessell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Mccoy</surname>
+</string-name>, et al., “<article-title>Prevalence of Exon 11 Internal Tandem Duplications in the <italic toggle="yes">c‐KIT</italic> Proto‐Oncogene in Australian Canine Mast Cell Tumours</article-title>,” <source>Australian Veterinary Journal</source>
+<volume>95</volume>, no. <issue>10</issue> (<year>2017</year>): <fpage>386</fpage>–<lpage>391</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/avj.12636</pub-id><pub-id pub-id-type="pmid">28948627</pub-id></mixed-citation></ref><ref id="vco70104-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="vco70104-cit-0035">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Mochizuki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Thomas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Moroff</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Breen</surname>
+</string-name>, “<article-title>Genomic Profiling of Canine Mast Cell Tumors Identifies DNA Copy Number Aberrations Associated With KIT Mutations and High Histological Grade</article-title>,” <source>Chromosome Research</source>
+<volume>25</volume>, no. <issue>2</issue> (<year>2017</year>): <fpage>129</fpage>–<lpage>143</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10577-016-9543-7</pub-id><pub-id pub-id-type="pmid">28058543</pub-id></mixed-citation></ref><ref id="vco70104-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="vco70104-cit-0036">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Marconato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sabattini</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kiupel</surname>
+</string-name>, “<article-title>Mutations in Exons 8 and 11 of <italic toggle="yes">c‐kit</italic> Gene in Canine Subcutaneous Mast Cell Tumors and Their Association With Cell Proliferation</article-title>,” <source>Veterinary Sciences</source>
+<volume>9</volume>, no. <issue>9</issue> (<year>2022</year>): <elocation-id>493</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/vetsci9090493</pub-id><pub-id pub-id-type="pmcid">PMC9501132</pub-id><pub-id pub-id-type="pmid">36136708</pub-id></mixed-citation></ref><ref id="vco70104-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="vco70104-cit-0037">
+<string-name name-style="western">
+<given-names>R. S.</given-names>
+<surname>Horta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. E.</given-names>
+<surname>Lavalle</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. N.</given-names>
+<surname>Monteiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. C. C.</given-names>
+<surname>Souza</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. D.</given-names>
+<surname>Cassali</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. B.</given-names>
+<surname>Araújo</surname>
+</string-name>, “<article-title>Assessment of Canine Mast Cell Tumor Mortality Risk Based on Clinical, Histologic, Immunohistochemical, and Molecular Features</article-title>,” <source>Veterinary Pathology</source>
+<volume>55</volume>, no. <issue>2</issue> (<year>2018</year>): <fpage>212</fpage>–<lpage>223</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0300985817747325</pub-id><pub-id pub-id-type="pmid">29338615</pub-id></mixed-citation></ref><ref id="vco70104-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="vco70104-cit-0038">
+<string-name name-style="western">
+<given-names>B. A. W.</given-names>
+<surname>Brocks</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Bertram</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bartel</surname>
+</string-name>, et al., “<article-title>Internal Tandem Duplication of Exon 8 of <italic toggle="yes">c‐kit</italic> Is Associated With Longer Total Survival in Canine Cutaneous Mast Cell Tumors</article-title>,” <source>Veterinary Pathology</source>
+<volume>58</volume>, no. <issue>2</issue> (<year>2021</year>): <fpage>315</fpage>–<lpage>324</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0300985820973463</pub-id><pub-id pub-id-type="pmid">33231140</pub-id></mixed-citation></ref><ref id="vco70104-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="vco70104-cit-0039">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Downing</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. B.</given-names>
+<surname>Chien</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. H.</given-names>
+<surname>Kass</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. E.</given-names>
+<surname>Moore</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>London</surname>
+</string-name>, “<article-title>Prevalence and Importance of Internal Tandem Duplications in Exons 11 and 12 of <italic toggle="yes">c‐kit</italic> in Mast Cell Tumors of Dogs</article-title>,” <source>American Journal of Veterinary Research</source>
+<volume>63</volume>, no. <issue>12</issue> (<year>2002</year>): <fpage>1718</fpage>–<lpage>1723</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/ajvr.2002.63.1718</pub-id><pub-id pub-id-type="pmid">12492288</pub-id></mixed-citation></ref><ref id="vco70104-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="vco70104-cit-0040">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Preziosi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Morini</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Sarli</surname>
+</string-name>, “<article-title>Expression of the KIT Protein (CD117) in Primary Cutaneous Mast Cell Tumors of the Dog</article-title>,” <source>Journal of Veterinary Diagnostic Investigation</source>
+<volume>16</volume>, no. <issue>6</issue> (<year>2004</year>): <fpage>554</fpage>–<lpage>561</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/104063870401600610</pub-id><pub-id pub-id-type="pmid">15586571</pub-id></mixed-citation></ref><ref id="vco70104-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="vco70104-cit-0041">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Stefanello</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. M.</given-names>
+<surname>Gariboldi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Boracchi</surname>
+</string-name>, et al., “<article-title>Weishaar's Classification System for Nodal Metastasis in Sentinel Lymph Nodes: Clinical Outcome in 94 Dogs With Mast Cell Tumor</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>38</volume>, no. <issue>3</issue> (<year>2024</year>): <fpage>1675</fpage>–<lpage>1685</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.16997</pub-id><pub-id pub-id-type="pmcid">PMC11099738</pub-id><pub-id pub-id-type="pmid">38426589</pub-id></mixed-citation></ref><ref id="vco70104-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="vco70104-cit-0042">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Séguin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. F.</given-names>
+<surname>Besancon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>McCallan</surname>
+</string-name>, et al., “<article-title>Recurrence Rate, Clinical Outcome, and Cellular Proliferation Indices as Prognostic Indicators After Incomplete Surgical Excision of Cutaneous Grade II Mast Cell Tumors: 28 Dogs (1994‐2002)</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>20</volume>, no. <issue>4</issue> (<year>2006</year>): <fpage>933</fpage>–<lpage>940</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1892/0891-6640(2006)20[933:rrcoac]2.0.co;2</pub-id><pub-id pub-id-type="pmid">16955819</pub-id></mixed-citation></ref><ref id="vco70104-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="vco70104-cit-0043">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Weisse</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. S.</given-names>
+<surname>Shofer</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Sorenmo</surname>
+</string-name>, “<article-title>Recurrence Rates and Sites for Grade II Canine Cutaneous Mast Cell Tumors Following Complete Surgical Excision</article-title>,” <source>Journal of the American Animal Hospital Association</source>
+<volume>38</volume>, no. <issue>1</issue> (<year>2002</year>): <fpage>71</fpage>–<lpage>73</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.5326/0380071</pub-id><pub-id pub-id-type="pmid">11804319</pub-id></mixed-citation></ref><ref id="vco70104-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="vco70104-cit-0044">
+<string-name name-style="western">
+<given-names>A. K.</given-names>
+<surname>Cahalane</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Payne</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. G.</given-names>
+<surname>Barber</surname>
+</string-name>, et al., “<article-title>Prognostic Factors for Survival of Dogs With Inguinal and Perineal Mast Cell Tumors Treated Surgically With or Without Adjunctive Treatment: 68 Cases (1994–2002)</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>225</volume>, no. <issue>3</issue> (<year>2004</year>): <fpage>401</fpage>–<lpage>408</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.2004.225.401</pub-id><pub-id pub-id-type="pmid">15328716</pub-id></mixed-citation></ref><ref id="vco70104-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="vco70104-cit-0045">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Donnelly</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Mullin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Balko</surname>
+</string-name>, et al., “<article-title>Evaluation of Histological Grade and Histologically Tumour‐Free Margins as Predictors of Local Recurrence in Completely Excised Canine Mast Cell Tumours</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>13</volume>, no. <issue>1</issue> (<year>2015</year>): <fpage>70</fpage>–<lpage>76</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vco.12021</pub-id><pub-id pub-id-type="pmid">23451809</pub-id></mixed-citation></ref><ref id="vco70104-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="vco70104-cit-0046">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Itoh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kojimoto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Uchida</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Chambers</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Shii</surname>
+</string-name>, “<article-title>Long‐Term Postsurgical Outcomes of Mast Cell Tumors Resected With a Margin Proportional to the Tumor Diameter in 23 Dogs</article-title>,” <source>Journal of Veterinary Medical Science</source>
+<volume>83</volume>, no. <issue>2</issue> (<year>2021</year>): <fpage>230</fpage>–<lpage>233</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1292/jvms.20-0281</pub-id><pub-id pub-id-type="pmcid">PMC7972896</pub-id><pub-id pub-id-type="pmid">33342962</pub-id></mixed-citation></ref><ref id="vco70104-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="vco70104-cit-0047">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Milovancev</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. L.</given-names>
+<surname>Townsend</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Tuohy</surname>
+</string-name>, et al., “<article-title>Long‐Term Outcomes of Dogs Undergoing Surgical Resection of Mast Cell Tumors and Soft Tissue Sarcomas: A Prospective 2‐Year‐Long Study</article-title>,” <source>Veterinary Surgery</source>
+<volume>49</volume>, no. <issue>1</issue> (<year>2020</year>): <fpage>96</fpage>–<lpage>105</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vsu.13225</pub-id><pub-id pub-id-type="pmid">31044443</pub-id></mixed-citation></ref></ref-list></back></article>

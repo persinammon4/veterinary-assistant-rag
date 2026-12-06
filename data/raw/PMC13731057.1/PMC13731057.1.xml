@@ -1,0 +1,331 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="vcp70147" xml:lang="en" article-type="other" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Clin Pathol</journal-id><journal-id journal-id-type="iso-abbrev">Vet Clin Pathol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">9880575</journal-id><journal-id journal-id-type="publisher-id">VCP</journal-id><journal-title-group><journal-title>Veterinary Clinical Pathology</journal-title></journal-title-group><issn pub-type="ppub">0275-6382</issn><issn pub-type="epub">1939-165X</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13731057</article-id><article-id pub-id-type="pmcid-ver">PMC13731057.1</article-id><article-id pub-id-type="pmcaid">13731057</article-id><article-id pub-id-type="pmcaiid">13731057</article-id><article-id pub-id-type="pmid">42655878</article-id><article-id pub-id-type="doi">10.1111/vcp.70147</article-id><article-id pub-id-type="publisher-id">VCP70147</article-id><article-id pub-id-type="other">VCP-25-4825</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Technical Report</subject></subj-group><subj-group subj-group-type="heading"><subject>Hematology</subject></subj-group></article-categories><title-group><article-title>Evaluation of a Commercially Available Canine C‐Reactive Protein Assay Across Institutions and After 2 Years of Frozen Storage</article-title></title-group><contrib-group><contrib id="vcp70147-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Cambrelin</surname><given-names initials="M">Marion</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0008-6490-227X</contrib-id><xref rid="vcp70147-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>marion.cambrelin@colostate.edu</email></address></contrib><contrib id="vcp70147-cr-0002" contrib-type="author"><name name-style="western"><surname>Bettag</surname><given-names initials="AF">Amanda F.</given-names></name><xref rid="vcp70147-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vcp70147-cr-0003" contrib-type="author"><name name-style="western"><surname>Prevost</surname><given-names initials="LE">Lorraine E.</given-names></name><xref rid="vcp70147-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vcp70147-cr-0004" contrib-type="author"><name name-style="western"><surname>Moore</surname><given-names initials="AR">A Russell</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-4904-8788</contrib-id><xref rid="vcp70147-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="vcp70147-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Microbiology, Immunology, and Pathology</named-content>
+<institution>Colorado State University</institution>
+<city>Fort Collins</city>
+<named-content content-type="country-part">Colorado</named-content>
+<country country="US">USA</country>
+</aff><aff id="vcp70147-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Clinical Pathology Laboratory</named-content>
+<institution>Purdue Veterinary Hospital</institution>
+<city>West Lafayette</city>
+<named-content content-type="country-part">Indiana</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Marion Cambrelin (<email>marion.cambrelin@colostate.edu</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>26</day><month>8</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>9</month><year>2026</year></pub-date><volume>55</volume><issue seq="100">3</issue><issue-id pub-id-type="pmc-issue-id">524713</issue-id><issue-id pub-id-type="doi">10.1111/vcp.v55.3</issue-id><fpage>336</fpage><lpage>342</lpage><history><date date-type="rev-recd"><day>14</day><month>5</month><year>2026</year></date><date date-type="received"><day>10</day><month>12</month><year>2025</year></date><date date-type="accepted"><day>10</day><month>8</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>04</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>05</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-27 16:35:17.167"><day>27</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Clinical Pathology</italic> published by Wiley Periodicals LLC on behalf of American Society for Veterinary Clinical Pathology.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VCP-55-336.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VCP-55-336.pdf"/><abstract><title>ABSTRACT</title><sec id="vcp70147-sec-0001"><title>Background</title><p>C‐reactive protein (CRP) is a biomarker of systemic inflammation in dogs. There is limited data on inter‐laboratory comparability of the results or the effects of long‐term storage.</p></sec><sec id="vcp70147-sec-0002"><title>Objectives</title><p>(1) Compare CRP measurements across three institutions utilizing the same assay. (2) Evaluate 2‐year stability of CRP in canine serum stored at −80°C.</p></sec><sec id="vcp70147-sec-0003"><title>Methods</title><p>Canine serum was collected and pooled to obtain 100 samples, which were distributed among three veterinary clinical pathology laboratories and evaluated using the same commercially available canine CRP assay. Method comparison was performed according to current recommendations. A subset of samples was then stored at −80°C for 2 years and re‐analyzed to assess long‐term stability.</p></sec><sec id="vcp70147-sec-0004"><title>Results</title><p>Passing‐Bablok and Bland–Altman analyses revealed statistically significant constant and proportional bias between the three laboratories. However, the clinical impact was minimal (mean difference percentages were 4.0%–15.6% and mean difference absolute values were 0.9–4.0 mg/L), differences rarely exceeded the total allowable error (30%), and only two samples crossed the 10 mg/L inflammation decision limit. Similarly, re‐testing after storage revealed a statistically significant increase in CRP concentration (mean difference of 0.75 mg/L, <italic toggle="no">p</italic> &lt; 0.001). However, only one sample exhibited a change greater than 30%, and the mean percentage change across all samples was 9.0%. Long‐term storage did not cause any samples to cross the clinical inflammation decision limit.</p></sec><sec id="vcp70147-sec-0005"><title>Conclusions</title><p>While there was statistical evidence of differences between laboratories and after long‐term storage, it was unlikely to alter clinical interpretation or patient management.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vcp70147-kwd-0001">acute‐phase proteins</kwd><kwd id="vcp70147-kwd-0002">CRP</kwd><kwd id="vcp70147-kwd-0003">inflammatory biomarkers</kwd><kwd id="vcp70147-kwd-0004">inter‐assay comparability</kwd><kwd id="vcp70147-kwd-0005">method comparison</kwd><kwd id="vcp70147-kwd-0006">stability</kwd></kwd-group><counts><fig-count count="3"/><table-count count="1"/><page-count count="7"/><word-count count="4900"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>September 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:03.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="vcp70147-body-0001"><sec id="vcp70147-sec-0006"><label>1</label><title>Introduction</title><p>C‐reactive protein (CRP) is a positive acute‐phase protein produced by the liver in response to pro‐inflammatory cytokines, primarily interleukin (IL)‐6, IL‐1, and tumor necrosis factor (TNF)‐α [<xref rid="vcp70147-bib-0001" ref-type="bibr">1</xref>, <xref rid="vcp70147-bib-0002" ref-type="bibr">2</xref>]. Although CRP is not specific to the source of inflammation, its measurement is clinically valuable in dogs for assessing the presence, severity, and progression of inflammatory disease due to multiple causes. The short plasma half‐life of CRP reflects its role as an acute‐phase protein and makes it particularly useful for detecting acute inflammatory responses and monitoring changes in disease activity within patients [<xref rid="vcp70147-bib-0001" ref-type="bibr">1</xref>, <xref rid="vcp70147-bib-0002" ref-type="bibr">2</xref>, <xref rid="vcp70147-bib-0003" ref-type="bibr">3</xref>, <xref rid="vcp70147-bib-0004" ref-type="bibr">4</xref>]. CRP has therefore become an important biomarker not only in routine veterinary patients but also for monitoring individuals enrolled in clinical trials and in experimental research settings.</p><p>As CRP testing becomes more widely used in veterinary medicine, understanding interlaboratory comparability of CRP results is crucial for reliable patient monitoring, particularly when care spans laboratories. Differences in handling of preanalytical factors (i.e., lipemia, hemolysis, etc.) and analytical factors (i.e., instruments, assays, and quality control protocols) may occur between laboratories. Together, these sources of variation can complicate interpretation of serial CRP measurements, highlighting the need to better characterize agreement among laboratories.</p><p>As mentioned, reliable biobanking is essential, particularly for retrospective studies and clinical trials analyses. The accuracy of results derived from stored samples depends heavily on the long‐term stability of analytes. Understanding how storage duration and temperature affect CRP stability is therefore crucial to ensuring the validity of these downstream applications. In human medicine, several studies have demonstrated that CRP remains stable in frozen serum for extended periods, with minimal degradation reported even after years of storage [<xref rid="vcp70147-bib-0005" ref-type="bibr">5</xref>, <xref rid="vcp70147-bib-0006" ref-type="bibr">6</xref>]. To the authors' knowledge, comparable studies in domestic animal species are lacking.</p><p>Given the growing use of CRP as a biomarker in veterinary diagnostic testing and research, documenting its inter‐laboratory comparability and storage stability is essential. The objective of the present study was to (1) assess the comparability of canine CRP measurements among institutions and in a real‐world diagnostic setting using a single commercial assay and (2) evaluate the long‐term stability of canine CRP stored under common laboratory conditions.</p></sec><sec sec-type="materials-and-methods" id="vcp70147-sec-0007"><label>2</label><title>Materials and Methods</title><sec id="vcp70147-sec-0008"><label>2.1</label><title>Experiment 1</title><p>Serum samples were collected from dogs as part of the routine diagnostic case stream at Site A. Samples judged to be macroscopically free of marked hemolysis, lipemia, and icterus were included. After collection, serum was transferred into 12 × 75 mm glass disposable tubes, sealed with Parafilm, and frozen at −23°C for 7 days to 2 months while the desired number of samples was accrued. Samples were then thawed once, and each sample was divided into three aliquots in cryogenic storage vials. When individual samples were insufficient in volume for all planned measurements, they were pooled with others to obtain an adequate volume, yielding a total of 100 unique samples of dog serum or pooled dog serum. CRP values obtained at Site A ranged from below the detection limit to 125 mg/L (mean 16.9 mg/L; median 4.5 mg/L) with 60 samples measuring &lt; 10 mg/L, 29 samples measuring between 10 and 50 mg/L, and 10 samples measuring &gt; 50 mg/L. One set of aliquots was refrigerated (2°C–8°C) on‐site at Site A and analyzed the following day. The remaining aliquots were shipped on dry ice to the participating laboratories. Upon arrival at Site B, samples were thawed and evaluated the day they were received. After samples were received at Site C, they were stored at −80°C until the time of evaluation (approximately 1 month). A previously validated, commercially available canine‐specific immunoturbidimetric assay (Gentian AS, Moss, Norway) was utilized at all sites; this method is based on the formation of antigen–antibody complexes between canine CRP and polyclonal chicken anti‐canine CRP antibodies, with the resulting increase in turbidity measured photometrically [<xref rid="vcp70147-bib-0007" ref-type="bibr">7</xref>]. The assay was implemented on the routine automated biochemistry analyzer in use at each laboratory, according to the manufacturer's instructions. A QuidelOrtho Vitros 4600 (QuidelOrtho Corporation, San Diego, CA, USA) was used at Site A, and a Cobas c501 (Roche Diagnostics, Indianapolis, IN, USA) was used at Sites B and C. Reagent lot numbers differed between institutions for two locations, and the lot number was not retained at the third.</p><p>The CRP assay was loaded onto the automated biochemistry analyzer in routine diagnostic use for each lab, according to manufacturer recommendations. The assay was calibrated using the manufacturer's multi‐point calibration material. Assays were shown to be performing appropriately using provided 2‐level quality control material (described as Low and High by the manufacturer) as part of the laboratory's QA protocol prior to assessing the test samples. The assay's validated lower reportable limit of 5 mg/L was used for this study; samples with a measured value below 5 mg/L were recorded as 5 mg/L for statistical purposes. The decision limit for inflammation was set at 10 mg/L, corresponding to the manufacturer's suggested reference interval for healthy dogs.</p></sec><sec id="vcp70147-sec-0009"><label>2.2</label><title>Experiment 2</title><p>Following Experiment 1, 64 samples were returned to storage within 4 h and stored for 2 years at −80°C in a frost‐free freezer at Site C. Following storage, the samples were retrieved and reevaluated a single time at Site C, as previously described in Experiment 1.</p></sec><sec id="vcp70147-sec-0010"><label>2.3</label><title>Statistical Methods</title><p>For Experiment 1, method comparison between laboratories was conducted in accordance with current ASVCP guidelines and recommendations [<xref rid="vcp70147-bib-0008" ref-type="bibr">8</xref>, <xref rid="vcp70147-bib-0009" ref-type="bibr">9</xref>]. Scatter plots for each laboratory pairing were first generated to visually assess for outliers, followed by Passing‐Bablok, Spearman's ρ, and Bland–Altman analyses performed pairwise between locations. Because notable proportional bias was present, the mean difference between methods (Diff<sub>mean</sub>) was calculated in units of mg/L and percentage (i.e., the difference between sites divided by the average of the sites for that sample). For Bland–Altman analysis, the previously published desirable total allowable error for CRP (30%) was used to define acceptable performance [<xref rid="vcp70147-bib-0007" ref-type="bibr">7</xref>, <xref rid="vcp70147-bib-0010" ref-type="bibr">10</xref>].</p><p>For Experiment 2, a Shapiro–Wilk test was performed to assess normality, after which a Wilcoxon signed‐rank test was conducted to statistically compare initial CRP results with those obtained after 2 years of frozen storage. To evaluate the clinical significance, the percent change in CRP was calculated and compared with the desirable total allowable error; the number of samples that changed interpretation relative to the decision limit was tabulated to compare observed differences relative to published clinical performance goals rather than to estimate an error budget.</p><p>Statistical analyses were performed using Microsoft Excel (v2408, Microsoft, Redmond, WA, USA), MedCalc (v 23.0.5; MedCalc Software Ltd), and GraphPad Prism (v10.4.1, GraphPad Software Inc., La Jolla, CA, USA). The significance threshold (alpha) was set at 0.05.</p></sec></sec><sec sec-type="results" id="vcp70147-sec-0011"><label>3</label><title>Results</title><sec id="vcp70147-sec-0012"><label>3.1</label><title>Experiment 1</title><p>CRP measurement was successful in all samples. The trends across the three datasets are presented in Figure <xref rid="vcp70147-fig-0001" ref-type="fig">1</xref>. Passing‐Bablok analysis results are summarized in Table <xref rid="vcp70147-tbl-0001" ref-type="table">1</xref> and illustrated in Figure <xref rid="vcp70147-fig-0002" ref-type="fig">2</xref>. For all laboratory pairings, the 95% confidence interval (CI) of the intercept did not include 0 and the 95% CI of the slope did not include 1, indicating the presence of both constant and proportional bias. Proportional bias was further supported by visual assessment of the Bland–Altman plots (Figure <xref rid="vcp70147-fig-0002" ref-type="fig">2</xref>). The absolute value of the mean difference (Diff<sub>mean</sub>) was small when expressed as both percentage (4.0%–15.6%) and measured units (0.9–4.0 mg/L) (Table <xref rid="vcp70147-tbl-0001" ref-type="table">1</xref>). Very few samples exhibited an observed difference exceeding the total allowable error (30%). Those that did also had a mean value close to the lower limit of detection; a numerically small absolute difference divided by a relatively small average value yielded a larger percent error. Similarly, 2 samples were below the decision limit for inflammation (both measured at 9.6 mg/L) in the Site A data and crossed that limit when analyzed by Site C (11.3 and 11.4 mg/L) and also when they were analyzed at Site B (12.2 and 11.3 mg/L). Although these crossed the decision limit, the absolute difference was small (maximum 2.6 mg/L) as the percent difference (maximum 23.9%) was less than the published CV<sub>I</sub> for canine CRP [<xref rid="vcp70147-bib-0010" ref-type="bibr">10</xref>].</p><fig position="float" fig-type="FIGURE" id="vcp70147-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Graph of 100 canine CRP measurements completed at three separate institutions using a commercial CRP assay. Lines connect samples across the institutions.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VCP-55-336-g003.webp"/></fig><table-wrap position="float" id="vcp70147-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Passing‐Bablok, Spearman's rho (ρ), and Bland–Altman analysis comparing inter‐institutional canine CRP measurements.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Pairing</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">n</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">Intercept (95% CI)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Slope (95% CI)</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">ρ</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">Diff<sub>mean</sub> in mg/L (95% CI)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Diff<sub>mean</sub> in % (%)</th><th align="center" valign="bottom" rowspan="1" colspan="1">&gt; 30% (<italic toggle="yes">n</italic>)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Crossed decision limit (<italic toggle="yes">n</italic>)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Site B versus Site A</td><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>1.17</p>
+<p>(1.11 to 1.23)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>0.77</p>
+<p>(0.75 to 0.78)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.957</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>4.0</p>
+<p>(2.8 to 5.3)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>12.6</p>
+<p>(10.2 to 15.0)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">2</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Site B versus Site C</td><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>0.26</p>
+<p>(0.18 to 0.34)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>0.95</p>
+<p>(0.93 to 0.96)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.969</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>0.9</p>
+<p>(0.6 to 1.3)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>4.0</p>
+<p>(2.6 to 5.4)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Site A versus Site C</td><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>0.97</p>
+<p>(0.94 to 1.02)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>0.81</p>
+<p>(0.80 to 0.81)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.986</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>−3.1</p>
+<p>(−4.1 to −2.1)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>−8.7</p>
+<p>(−10.5 to −6.9)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">2</td></tr></tbody></table><table-wrap-foot id="vcp70147-ntgp-0001"><fn id="vcp70147-note-0001"><p>
+<italic toggle="yes">Note:</italic> For Bland–Altman analysis, the mean difference was calculated as both the measured units and as a percentage. The number of samples with &gt; 30% difference (i.e., &gt; TE<sub>A</sub>) between labs and the number of samples that had discordant interpretation relative to a decision limit of 10 mg/L were also tabulated.</p></fn></table-wrap-foot></table-wrap><fig position="float" fig-type="FIGURE" id="vcp70147-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Passing‐Bablok and Bland–Altman Plots comparing inter‐institutional canine CRP measurements. For Passing‐Bablok plots (A–C), the red‐dashed line has a slope of 1 and the regression line and confidence interval of the regression line are presented. Bland–Altman analyses (D–F) were performed using a total allowable error of 30% as the limits of agreement (yellow lines). Additional Bland–Altman plots using percent differences are shown (G–I), with the mean (blue line), 95% CI of the mean (blue dashed lines), and the 95% limits of agreement observed from the data (gray line) also graphed.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VCP-55-336-g001.webp"/></fig></sec><sec id="vcp70147-sec-0013"><label>3.2</label><title>Experiment 2</title><p>Of the 64 samples re‐tested after storage at −80°C, there was a statistically significant increase in CRP concentration after storage (mean difference of 0.75 mg/L, 95% CI, 0.0–1.80 mg/L, <italic toggle="yes">p</italic> &lt; 0.001), and the maximum change was a decrease of 17.7 mg/L after storage in a sample that was initially assessed as 119.8 mg/L. Close evaluation suggested that the storage effect depended on the initial CRP concentration. The best‐fit trend line was a second‐order polynomial, showing a general increase in CRP value after storage for samples with lower starting concentrations and a decrease for samples with the highest pre‐test concentrations (Figure <xref rid="vcp70147-fig-0003" ref-type="fig">3</xref>). Despite the statistical difference, only one sample demonstrated a percent change greater than the total allowable error or 30% (pre‐storage 24.8 mg/L, post‐storage 33.7 mg/L), and the average percentage change after storage was 9.0%. Storage did not cause any of the samples to cross the decision limit in this sample set. Similar trends were observed when the 15 samples with values below the lower reportable limit were excluded from the analysis.</p><fig position="float" fig-type="FIGURE" id="vcp70147-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Comparison of pre‐ and post‐storage CRP in 64 samples stored for 2 years at −80°C. The red dotted line is the line of identity, and the blue dotted line is the 2nd‐order polynomial best‐fit line. The data points have been colored to group samples with CRP &lt; 60 mg/L (blue) and those with CRP &gt; 60 mg/L (green).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VCP-55-336-g002.webp"/></fig></sec></sec><sec sec-type="discussion" id="vcp70147-sec-0014"><label>4</label><title>Discussion</title><p>This study found that CRP measurements were generally clinically comparable across laboratories, with constant and proportional bias observed. Although statistically significant differences were found, the magnitude of the differences was small and likely would not impact clinical interpretation. Similarly, long‐term storage at −80°C resulted in a small but statistically significant change in CRP concentration, with the largest absolute value difference seen with samples at higher initial concentrations and the greatest percentage difference seen at lower initial concentrations. However, these changes remained below the total allowable error for the assay and did not alter diagnostic classification. The data suggest that the impact of inter‐laboratory variation and storage associated changes would not likely impact CRP measurement clinical utility; however, using a single laboratory for monitoring purposes in clinical cases or experimental studies involving statistical comparisons might be appropriate.</p><p>Multiple reference laboratory and point of care testing assays are available for measuring canine CRP. These have used ELISA, immunoturbidometric, and latex agglutination approaches, among others [<xref rid="vcp70147-bib-0001" ref-type="bibr">1</xref>, <xref rid="vcp70147-bib-0002" ref-type="bibr">2</xref>]. As would be expected, method comparison between these various assays has typically documented a lack of comparability. This has prompted the recommendation to use a single assay for monitoring a patient over time [<xref rid="vcp70147-bib-0011" ref-type="bibr">11</xref>, <xref rid="vcp70147-bib-0012" ref-type="bibr">12</xref>]. We believe our data to be the first multi‐institutional method comparison using the same canine CRP assay loaded onto different analyzers. There was a greater numerical difference between the results generated using the Vitro 4600 and either laboratory using a Cobas c501 than between the 2 laboratories using a Cobas c501. This could suggest that using the same assay and the same analyzer is most likely to produce numerically closer results. However, this study is not appropriately designed to investigate the impact of analyzer on assay results. It is also possible that the difference between analyzers observed in this study is random variation and that a larger study could conclude that use of different analyzers has little numerical impact.</p><p>Within Experiment 1, samples that exceeded the total allowable error had low CRP concentrations. Because of their low absolute values, clinically small numerical differences resulted in comparatively large percent changes. Therefore, although these values showed greater percentage variability, they were unlikely to affect clinical interpretation. Additionally, the two samples that were just below the decision limit for inflammation at Site A but exceeded that threshold when analyzed at Site B or Site C emphasize the need for caution when comparing CRP results between institutions when values are near the clinical decision limit. Though it should be recognized that the observed difference in these cases was less than the intra‐individual variation observed within healthy patients; therefore, this change should not be considered clinically significant in most cases. Several decision limits have been reported for interpretation of various CRP assay results in dogs. For example, in addition to the 10 mg/L decision limit for inflammation, a decision limit of 20 mg/L has been shown to distinguish suppurative arthritis from osteoarthritis [<xref rid="vcp70147-bib-0013" ref-type="bibr">13</xref>]. When monitoring CRP as a marker of treatment response in bacterial pneumonia, normalization has been defined as a CRP concentration below 25 mg/L [<xref rid="vcp70147-bib-0014" ref-type="bibr">14</xref>]. In another study, CRP concentrations between 4 and 9.9 mg/L were considered mildly elevated, and values between 10 and 39.9 mg/L were considered moderately elevated when monitoring dogs for relapse of immune‐mediated disease, although CRP alone was not a reliable indicator of disease control in that context [<xref rid="vcp70147-bib-0015" ref-type="bibr">15</xref>]. Although we did not explicitly assess potential changes in interpretation at each of these decision limits, close evaluation of the graphical data suggests that a similar trend would be documented at these other decision limits as at the 10 mg/L limit. While the clinical impact is expected to be minimal, there were statistical differences between labs. This argues that the most prudent approach when monitoring patients is to use a single laboratory.</p><p>We did not attempt to harmonize the analyzers between the testing labs, beyond use of the manufacturer's available calibration material. The use of manufacturer‐provided control material has been proposed as a means of harmonization across laboratory networks [<xref rid="vcp70147-bib-0016" ref-type="bibr">16</xref>]. It is possible that the use of the calibration material harmonized the analyzers sufficiently to minimize the clinical differences between laboratories. Further harmonization may have improved the method comparison data and removed the statistical differences. However, inter‐laboratory harmonization is not commonly performed between veterinary clinical pathology laboratories. Therefore, our data likely represent the expected performance in most clinical settings.</p><p>In dogs, the effects of storage on CRP have been evaluated under several conditions. Stability has been evaluated when stored at 4°C and 22°C for 14 days, −10°C for 4 months, 3 months at −80°C, and 14 weeks at −80°C [<xref rid="vcp70147-bib-0007" ref-type="bibr">7</xref>, <xref rid="vcp70147-bib-0017" ref-type="bibr">17</xref>, <xref rid="vcp70147-bib-0018" ref-type="bibr">18</xref>, <xref rid="vcp70147-bib-0019" ref-type="bibr">19</xref>]. Additionally, studies which documented the clinical utility of CRP have been published using samples stored at −80°C for up to 6 months [<xref rid="vcp70147-bib-0020" ref-type="bibr">20</xref>]. All of these found CRP to be stable under storage, at least for the purposes of clinical utility.</p><p>Consistent with previous reports in humans, Experiment 2 demonstrated minimal clinical change of CRP measurements after 2 years of frozen storage. Doumatey et al. evaluated 30 human samples stored at −80°C for 7–11 years and found no significant difference between the initial and stored measurements, although a slight increase after storage was noted [<xref rid="vcp70147-bib-0005" ref-type="bibr">5</xref>]. Ishikawa et al. reported that CRP values in human samples stored for 13.8 years showed a significant increase relative to those at baseline, particularly among those with lower initial concentrations [<xref rid="vcp70147-bib-0006" ref-type="bibr">6</xref>]. This observation aligns with some of the findings in the present study, in which the effect of frozen storage appeared to be dependent on the initial CRP concentration. Minor evaporation during long‐term frozen storage could account for small increases, particularly in samples with lower CRP concentrations. Long‐term storage was performed in a frost‐free −80°C freezer that undergoes automatic defrost cycles daily, during which chamber air temperature may transiently rise. The serum aliquots were stored in sealed cryovials within secondary containers and embedded among other frozen materials, so the actual sample temperature likely remained well below 0°C and changed more slowly than the chamber air. While these repeated minor temperature fluctuations represent additional freeze–thaw‐like stress over the 2‐year period, this effect could not be quantified separately in the present study. Evaporation and temperature cycling also do not readily explain the decreased values observed at higher initial concentrations, and the mechanism underlying this pattern remains unclear. It is possible that degradation of the pentameric CRP protein during storage could lead to dissociation into multiple monomeric or polymeric forms with prolonged storage and this may result in the observed increases in CRP measurement. This explanation would make sense for the lower concentration values but again does not hold up as well for those samples with a higher concentration which decreased after storage unless another factor was impacting measurement. The general pattern of second‐order polynomial trend resembles an assay approaching its upper linearity limit. Near and above this limit, increases in concentration often do not yield proportional increases in measured values. However, per the manufacturer's instructions and published linearity studies, this assay has a non‐diluted analytical range up to 300 mg/L, well above any values observed in this study, and the assay is capable of accurately measuring up to 1200 mg/L with dilution [<xref rid="vcp70147-bib-0007" ref-type="bibr">7</xref>]. For degradation of CRP to raise our higher concentration samples up to or over the linearity limit of the assay, we might expect a greater increase in lower concentration samples. That being said, if the trend documented in our samples with a starting concentration greater than 60 mg/L were to be extrapolated out to 300 mg/L, a much more significant decrease could be expected. Unfortunately, naturally occurring samples with these very high CRP concentrations were not available for this study and spiking with purified canine CRP was beyond the scope of this work. The data argues that further evaluation of long‐term storage nearer the upper end of the assay's linearity range is needed.</p><p>Some limitations should be acknowledged in the present study. First, several freeze–thaw cycles, variable shipping, and short‐term storage occurred between the initial analysis at Site A and subsequent analyses at other laboratories. Canine CRP has been shown to be stable through 4 freeze–thaw cycles with short periods of storage [<xref rid="vcp70147-bib-0007" ref-type="bibr">7</xref>]. Therefore, it is unlikely that this impacted the method comparison results, but that possibility cannot be completely excluded. Our study set had higher CRP values than published in other stability studies but also had only few samples with CRP concentrations over 100 mg/L. While values over 100 mg/L have been previously described as extremely high, our samples do not approach the upper linearity limit of the assay and higher concentrations have been documented in naturally occurring diseases [<xref rid="vcp70147-bib-0021" ref-type="bibr">21</xref>]. A wider range of CRP concentrations could have been produced by spiking samples with purified canine CRP to extend the tested range of values for method comparison and the effects of storage, but this was deemed to be outside the scope of the present study.</p><p>A subset of samples was pooled prior to analysis to obtain sufficient volume for all planned measurements. Pooling can, in theory, alter the measured CRP signal by introducing new matrix components (e.g., lipemia, hemolysis, variations in serum proteins, or anticoagulants). In our study, the pooled aliquots were composed exclusively of other canine patient samples, so any additional background components were regarded as part of the natural sample matrix and unlikely to introduce a distinct new matrix effect.</p><p>Lot‐to‐lot variation of reagents and calibrators represents a potential source of systemic error between laboratories in Experiment 1 and over the 2‐year frozen storage period in Experiment 2. Different reagent lots were used within 2 of the diagnostic laboratories for Experiment 1 and unknown for the third laboratory but presumed to also be different. For Experiment 2, different lot reagents were used at the two time points. This could contribute to minor differences in CRP measurements; the clinical significance of this variation is unknown but is expected to be small relative to the observed between‐analyzer differences. Finally, some sources of random error such as slight variations in pipetting, minor temperature fluctuations during shipping or storage, differences in sample handling, and operator‐related variability were not explicitly modeled in our analyses. These factors would likely contribute to minor run‐to‐run imprecision but also reflect the real‐world diagnostic laboratory environment, which was an intentional aspect of the study design.</p><p>In conclusion, the vast majority of CRP measurements showed clinical agreement between institutions, though bias and statistically significant inter‐laboratory differences were detected. Most differences, however, were within the assay's total allowable error and did not affect clinical interpretation. Nevertheless, caution is warranted when interpreting CRP values obtained from different diagnostic laboratories, particularly when results are near the inflammatory decision threshold. After 2 years of frozen storage, CRP concentrations remained highly correlated with initial values, and although statistically significant changes were observed, they were unlikely to alter inflammatory classification.</p></sec><sec sec-type="COI-statement" id="vcp70147-sec-0016"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="vcp70147-sec-0015"><title>Acknowledgments</title><p>The authors thank the Cornell University College of Veterinary Medicine Clinical Pathology Laboratory for their essential contributions to this project and data procurement. We also acknowledge the Colorado State University Research and Development Fund for providing financial support.</p></ack><sec sec-type="data-availability" id="vcp70147-sec-0018"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list content-type="cited-references" id="vcp70147-bibl-0001"><title>References</title><ref id="vcp70147-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vcp70147-cit-0001">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Malin</surname>
+</string-name> and <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Witkowska‐Piłaszewicz</surname>
+</string-name>, “<article-title>C‐Reactive Protein as a Diagnostic Marker in Dogs: A Review</article-title>,” <source>Animals</source>
+<volume>12</volume>, no. <issue>20</issue> (<year>2022</year>): <elocation-id>2888</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ani12202888</pub-id><pub-id pub-id-type="pmcid">PMC9598812</pub-id><pub-id pub-id-type="pmid">36290272</pub-id></mixed-citation></ref><ref id="vcp70147-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vcp70147-cit-0002">
+<string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Covin</surname>
+</string-name> and <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Steiner</surname>
+</string-name>, “<article-title>Measurement and Clinical Applications of C‐Reactive Protein in Gastrointestinal Diseases of Dogs</article-title>,” <source>Veterinary Clinical Pathology</source>
+<volume>50</volume>, no. <issue>S1</issue> (<year>2022</year>): <fpage>29</fpage>–<lpage>36</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vcp.13100</pub-id><pub-id pub-id-type="pmcid">PMC9303876</pub-id><pub-id pub-id-type="pmid">35014071</pub-id></mixed-citation></ref><ref id="vcp70147-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vcp70147-cit-0003">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Yamashita</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Fujinaga</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Miyamoto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hagio</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Izumisawa</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kotani</surname>
+</string-name>, “<article-title>Canine Acute Phase Response: Relationship Between Serum Cytokine Activity and Acute Phase Protein in Dogs</article-title>,” <source>Journal of Veterinary Medical Science</source>
+<volume>56</volume>, no. <issue>3</issue> (<year>1994</year>): <fpage>487</fpage>–<lpage>492</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1292/jvms.56.487</pub-id><pub-id pub-id-type="pmid">7524694</pub-id></mixed-citation></ref><ref id="vcp70147-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vcp70147-cit-0004">
+<string-name name-style="western">
+<given-names>P. D.</given-names>
+<surname>Eckersall</surname>
+</string-name> and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Bell</surname>
+</string-name>, “<article-title>Acute Phase Proteins: Biomarkers of Infection and Inflammation in Veterinary Medicine</article-title>,” <source>Veterinary Journal</source>
+<volume>185</volume>, no. <issue>1</issue> (<year>2010</year>): <fpage>23</fpage>–<lpage>27</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2010.04.009</pub-id><pub-id pub-id-type="pmid">20621712</pub-id></mixed-citation></ref><ref id="vcp70147-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vcp70147-cit-0005">
+<string-name name-style="western">
+<given-names>A. P.</given-names>
+<surname>Doumatey</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Adeyemo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Rotimi</surname>
+</string-name>, “<article-title>High Sensitivity C‐Reactive Protein (Hs‐CRP) Remains Highly Stable in Long‐Term Archived Human Serum</article-title>,” <source>Clinical Biochemistry</source>
+<volume>47</volume>, no. <issue>4–5</issue> (<year>2014</year>): <fpage>315</fpage>–<lpage>318</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.clinbiochem.2013.12.014</pub-id><pub-id pub-id-type="pmcid">PMC3991112</pub-id><pub-id pub-id-type="pmid">24373927</pub-id></mixed-citation></ref><ref id="vcp70147-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vcp70147-cit-0006">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ishikawa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Kayaba</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Gotoh</surname>
+</string-name>, et al., “<article-title>Comparison of C‐Reactive Protein Levels Between Serum and Plasma Samples on Long‐Term Frozen Storage After a 13.8 Year Interval: The JMS Cohort Study</article-title>,” <source>Journal of Epidemiology</source>
+<volume>17</volume>, no. <issue>4</issue> (<year>2007</year>): <fpage>120</fpage>–<lpage>124</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2188/jea.17.120</pub-id><pub-id pub-id-type="pmcid">PMC7058471</pub-id><pub-id pub-id-type="pmid">17641447</pub-id></mixed-citation></ref><ref id="vcp70147-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vcp70147-cit-0007">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Hillström</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hagman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Tvedten</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kjelgaard‐Hansen</surname>
+</string-name>, “<article-title>Validation of a Commercially Available Automated Canine‐Specific Immunoturbidimetric Method for Measuring Canine C‐Reactive Protein</article-title>,” <source>Veterinary Clinical Pathology</source>
+<volume>43</volume>, no. <issue>2</issue> (<year>2014</year>): <fpage>235</fpage>–<lpage>243</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vcp.12150</pub-id><pub-id pub-id-type="pmcid">PMC4257579</pub-id><pub-id pub-id-type="pmid">24798319</pub-id></mixed-citation></ref><ref id="vcp70147-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vcp70147-cit-0008">
+<string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Arnold</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Camus</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. P.</given-names>
+<surname>Freeman</surname>
+</string-name>, et al., “<article-title>ASVCP Guidelines: Principles of Quality Assurance and Standards for Veterinary Clinical Pathology (Version 3.0): Developed by the American Society for Veterinary Clinical Pathology's (ASVCP) Quality Assurance and Laboratory Standards (QALS) Committee</article-title>,” <source>Veterinary Clinical Pathology</source>
+<volume>48</volume>, no. <issue>4</issue> (<year>2019</year>): <fpage>542</fpage>–<lpage>618</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vcp.12810</pub-id><pub-id pub-id-type="pmid">31889337</pub-id></mixed-citation></ref><ref id="vcp70147-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vcp70147-cit-0009">
+<string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Moore</surname>
+</string-name>, “<article-title>A Review of Bland – Altman Difference Plot Analysis in the Veterinary Clinical Pathology Laboratory</article-title>,” <source>Veterinary Clinical Pathology</source>
+<volume>53</volume>, no. <issue>Suppl. 1</issue> (<year>2024</year>): <fpage>75</fpage>–<lpage>85</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vcp.13293</pub-id><pub-id pub-id-type="pmid">37620637</pub-id></mixed-citation></ref><ref id="vcp70147-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vcp70147-cit-0010">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kjelgaard‐Hansen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Mikkelsen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kristensen</surname>
+</string-name>, et al., “<article-title>Study on Biological Variability of Five Acute‐Phase Reactants in Dogs</article-title>,” <source>Comparative Clinical Pathology</source>
+<volume>12</volume> (<year>2003</year>): <fpage>69</fpage>–<lpage>74</lpage>, <pub-id pub-id-type="doi">10.1007/s00580-003-0477-z</pub-id>.</mixed-citation></ref><ref id="vcp70147-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vcp70147-cit-0011">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Klenner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Bauer</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Moritz</surname>
+</string-name>, “<article-title>Evaluation of Three Automated Human Immunoturbidimetric Assays for the Detection of C‐Reactive Protein in Dogs</article-title>,” <source>Journal of Veterinary Diagnostic Investigation</source>
+<volume>22</volume>, no. <issue>4</issue> (<year>2010</year>): <fpage>544</fpage>–<lpage>552</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/104063871002200408</pub-id><pub-id pub-id-type="pmid">20622224</pub-id></mixed-citation></ref><ref id="vcp70147-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vcp70147-cit-0012">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Hotomi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ochi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Fujitani</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Hata</surname>
+</string-name>, “<article-title>Analytical Comparison of Three Canine C‐Reactive Protein Assays in Clinical Use in Japan</article-title>,” <source>Journal of Veterinary Medical Science</source>
+<volume>87</volume>, no. <issue>12</issue> (<year>2025</year>): <fpage>1480</fpage>–<lpage>1483</lpage>, <pub-id pub-id-type="doi">10.1292/jvms.25-0299</pub-id>.<pub-id pub-id-type="pmcid">PMC12712166</pub-id><pub-id pub-id-type="pmid">41125394</pub-id></mixed-citation></ref><ref id="vcp70147-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vcp70147-cit-0013">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Hillström</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Bylin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hagman</surname>
+</string-name>, et al., “<article-title>Measurement of Serum C‐Reactive Protein Concentration for Discriminating Between Suppurative Arthritis and Osteoarthritis in Dogs</article-title>,” <source>BMC Veterinary Research</source>
+<volume>12</volume>, no. <issue>1</issue> (<year>2016</year>): <fpage>240</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12917-016-0868-4</pub-id><pub-id pub-id-type="pmcid">PMC5084410</pub-id><pub-id pub-id-type="pmid">27793205</pub-id></mixed-citation></ref><ref id="vcp70147-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vcp70147-cit-0014">
+<string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Viitanen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. K.</given-names>
+<surname>Lappalainen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. B.</given-names>
+<surname>Christensen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sankari</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. M.</given-names>
+<surname>Rajamäki</surname>
+</string-name>, “<article-title>The Utility of Acute‐Phase Proteins in the Assessment of Treatment Response in Dogs With Bacterial Pneumonia</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>31</volume>, no. <issue>1</issue> (<year>2017</year>): <fpage>124</fpage>–<lpage>133</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.14631</pub-id><pub-id pub-id-type="pmcid">PMC5259651</pub-id><pub-id pub-id-type="pmid">28032360</pub-id></mixed-citation></ref><ref id="vcp70147-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vcp70147-cit-0015">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Grobman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Outi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Rindt</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Reinero</surname>
+</string-name>, “<article-title>Serum Thymidine Kinase 1, Canine‐C‐Reactive Protein, Haptoglobin, and Vitamin D Concentrations in Dogs With Immune‐Mediated Hemolytic Anemia, Thrombocytopenia, and Polyarthropathy</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>31</volume>, no. <issue>5</issue> (<year>2017</year>): <fpage>1430</fpage>–<lpage>1440</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.14787</pub-id><pub-id pub-id-type="pmcid">PMC5598893</pub-id><pub-id pub-id-type="pmid">28804921</pub-id></mixed-citation></ref><ref id="vcp70147-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vcp70147-cit-0016">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Daly</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. P.</given-names>
+<surname>Freeman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. A.</given-names>
+<surname>Graham</surname>
+</string-name>, “<article-title>Evaluation of Sysmex XT‐2000iV Analyzer Performance Across a Network of Five Veterinary Laboratories Using a Commercially Available Quality Control Material</article-title>,” <source>Veterinary Clinical Pathology</source>
+<volume>50</volume>, no. <issue>4</issue> (<year>2021</year>): <fpage>568</fpage>–<lpage>578</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vcp.13016</pub-id><pub-id pub-id-type="pmid">34859473</pub-id></mixed-citation></ref><ref id="vcp70147-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vcp70147-cit-0017">
+<string-name name-style="western">
+<given-names>R. F.</given-names>
+<surname>Riley</surname>
+</string-name> and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Zontine</surname>
+</string-name>, “<article-title>Further Observations on the Properties of Dog C‐Reactive Protein and the C‐Reactive Protein Response in the Dog</article-title>,” <source>Journal of Laboratory and Clinical Medicine</source>
+<volume>80</volume>, no. <issue>5</issue> (<year>1972</year>): <fpage>698</fpage>–<lpage>703</lpage>.<pub-id pub-id-type="pmid">4628230</pub-id></mixed-citation></ref><ref id="vcp70147-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="vcp70147-cit-0018">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Hillström</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hagman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Söder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Häggström</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Ljungvall</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kjelgaard‐Hansen</surname>
+</string-name>, “<article-title>Validation and Application of a Canine‐Specific Automated High‐Sensitivity C‐Reactive Protein Assay</article-title>,” <source>Journal of Veterinary Diagnostic Investigation</source>
+<volume>27</volume>, no. <issue>2</issue> (<year>2015</year>): <fpage>182</fpage>–<lpage>190</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1040638715575751</pub-id><pub-id pub-id-type="pmid">25776543</pub-id></mixed-citation></ref><ref id="vcp70147-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vcp70147-cit-0019">
+<string-name name-style="western">
+<given-names>A. D.</given-names>
+<surname>Garrick</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Hawley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Wangler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Moore</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Lappin</surname>
+</string-name>, “<article-title>Comparison of C‐Reactive Protein Measurement on Three Assays and Following Storage</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>38</volume>, no. <issue>1</issue> (<year>2024</year>): <fpage>691</fpage>–<lpage>692</lpage>.</mixed-citation></ref><ref id="vcp70147-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vcp70147-cit-0020">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kjelgaard‐Hansen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Jensen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. T.</given-names>
+<surname>Kristensen</surname>
+</string-name>, “<article-title>Evaluation of a Commercially Available Human C‐Reactive Protein (CRP) Turbidometric Immunoassay for Determination of Canine Serum CRP Concentration</article-title>,” <source>Veterinary Clinical Pathology</source>
+<volume>32</volume>, no. <issue>2</issue> (<year>2003</year>): <fpage>81</fpage>–<lpage>87</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1939-165x.2003.tb00319.x</pub-id><pub-id pub-id-type="pmid">12833223</pub-id></mixed-citation></ref><ref id="vcp70147-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vcp70147-cit-0021">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Hindenberg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Bauer</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Moritz</surname>
+</string-name>, “<article-title>Extremely High Canine C‐Reactive Protein Concentrations &gt; 100 mg/l ‐ Prevalence, Etiology and Prognostic Significance</article-title>,” <source>BMC Veterinary Research</source>
+<volume>16</volume>, no. <issue>1</issue> (<year>2020</year>): <fpage>147</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12917-020-02367-7</pub-id><pub-id pub-id-type="pmcid">PMC7237877</pub-id><pub-id pub-id-type="pmid">32434519</pub-id></mixed-citation></ref></ref-list></back></article>

@@ -1,0 +1,580 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="tbed2277384" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Transbound Emerg Dis</journal-id><journal-id journal-id-type="iso-abbrev">Transbound Emerg Dis</journal-id><journal-id journal-id-type="pmc-domain-id">4732</journal-id><journal-id journal-id-type="pmc-domain">tbed</journal-id><journal-id journal-id-type="nlm-id">101319538</journal-id><journal-id journal-id-type="publisher-id">TBED</journal-id><journal-title-group><journal-title>Transboundary and Emerging Diseases</journal-title></journal-title-group><issn pub-type="ppub">1865-1674</issn><issn pub-type="epub">1865-1682</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13817659</article-id><article-id pub-id-type="pmcid-ver">PMC13817659.1</article-id><article-id pub-id-type="pmcaid">13817659</article-id><article-id pub-id-type="pmcaiid">13817659</article-id><article-id pub-id-type="pmid">43109195</article-id><article-id pub-id-type="doi">10.1155/tbed/2277384</article-id><article-id pub-id-type="publisher-id">TBED2277384</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>A Tandem Recombinant VP27‐Based Universal Indirect ELISA for Serological Surveillance of Goose Astrovirus 1 and 2</article-title></title-group><contrib-group><contrib id="cr-0001" contrib-type="author"><name name-style="western"><surname>Liu</surname><given-names initials="R">Rongchang</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0000-7997-3275</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0002" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="K">Kaizhao</given-names></name><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0003" contrib-type="author"><name name-style="western"><surname>Xu</surname><given-names initials="S">Siqi</given-names></name><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0004" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="J">Jiaxue</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0005" contrib-type="author"><name name-style="western"><surname>Dong</surname><given-names initials="H">Houqiang</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0006" contrib-type="author"><name name-style="western"><surname>Liang</surname><given-names initials="Q">Qizhang</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0007" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="W">WeiWei</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-2336-6681</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0008" contrib-type="author"><name name-style="western"><surname>Cheng</surname><given-names initials="L">Longfei</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0009" contrib-type="author"><name name-style="western"><surname>Chen</surname><given-names initials="H">Hongmei</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0010" contrib-type="author"><name name-style="western"><surname>Wan</surname><given-names initials="C">Chunhe</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-2011-5609</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0011" contrib-type="author"><name name-style="western"><surname>Jiang</surname><given-names initials="N">Nansong</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0006-7457-2556</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0012" contrib-type="author"><name name-style="western"><surname>Fu</surname><given-names initials="Q">Qiuling</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-4005-8050</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0013" contrib-type="author"><name name-style="western"><surname>Fu</surname><given-names initials="G">Guanghua</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0004-9579-9691</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0014" contrib-type="author"><name name-style="western"><surname>Sun</surname><given-names initials="M">Minhua</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-4323-4870</contrib-id><xref rid="aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><xref rid="aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref><xref rid="aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="cr-0015" contrib-type="author" corresp="yes"><name name-style="western"><surname>Liao</surname><given-names initials="M">Ming</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8731-4528</contrib-id><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><xref rid="aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref><xref rid="aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref><xref rid="aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref><address><email>mliao@scau.edu.cn</email></address></contrib><contrib id="cr-0016" contrib-type="author" corresp="yes"><name name-style="western"><surname>Huang</surname><given-names initials="Y">Yu</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-3654-8898</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>huangyu_815@163.com</email></address></contrib></contrib-group><contrib-group><contrib id="cr-0017" contrib-type="editor"><name name-style="western"><surname>Chen</surname><given-names initials="NH">Nan-hua</given-names></name><address><email>chnhlh@126.com</email></address></contrib></contrib-group><aff id="aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Fujian Provincial Key Laboratory for Avian Diseases Control and Prevention</named-content>
+<institution>Institute of Animal Husbandry and Veterinary Medicine</institution>
+<institution>Fujian Academy of Agricultural Sciences</institution>
+<city>Fuzhou</city>
+<country country="CN">China</country>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://faas.cn" ext-link-type="uri">faas.cn</ext-link>
+</aff><aff id="aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>National and Regional Joint Engineering Laboratory for Medicament of Zoonosis Prevention and Control</institution>
+<named-content content-type="organisation-division">Guangdong Provincial Key Laboratory of Zoonosis Prevention and Control</named-content>
+<institution>College of Veterinary Medicine</institution>
+<institution>South China Agricultural University</institution>
+<city>Guangzhou</city>
+<country country="CN">China</country>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://scau.edu.cn" ext-link-type="uri">scau.edu.cn</ext-link>
+</aff><aff id="aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>University Key Laboratory for Integrated Chinese Traditional and Western Veterinary Medicine and Animal Healthcare in Fujian Province</institution>
+<institution>College of Animal Sciences</institution>
+<institution>Fujian Agriculture and Forestry University</institution>
+<city>Fuzhou</city>
+<country country="CN">China</country>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://fjau.edu.cn" ext-link-type="uri">fjau.edu.cn</ext-link>
+</aff><aff id="aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<institution>Institute of Animal Health</institution>
+<institution>Guangdong Academy of Agricultural Sciences</institution>
+<city>Guangzhou</city>
+<country country="CN">China</country>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://gdaas.cn" ext-link-type="uri">gdaas.cn</ext-link>
+</aff><aff id="aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Key Laboratory for Prevention and Control of Avian Influenza and Other Major Poultry Diseases</named-content>
+<institution>Ministry of Agriculture and Rural Affairs</institution>
+<city>Guangzhou</city>
+<country country="CN">China</country>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://agri.gov.cn" ext-link-type="uri">agri.gov.cn</ext-link>
+</aff><aff id="aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">Key Laboratory of Livestock Disease Prevention and Treatment of Guangdong Province</named-content>
+<city>Guangzhou</city>
+<country country="CN">China</country>
+</aff><aff id="aff-0007">
+<label>
+<sup>7</sup>
+</label>
+<institution>College of Animal Sciences and Technology</institution>
+<institution>Zhongkai University of Agriculture and Engineering</institution>
+<city>Guangzhou</city>
+<country country="CN">China</country>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://zhku.edu.cn" ext-link-type="uri">zhku.edu.cn</ext-link>
+</aff><pub-date pub-type="epub"><day>30</day><month>11</month><year>2026</year></pub-date><pub-date pub-type="collection"><year>2026</year></pub-date><volume>2026</volume><issue-id pub-id-type="pmc-issue-id">503610</issue-id><elocation-id>2277384</elocation-id><history><date date-type="rev-recd"><day>11</day><month>11</month><year>2026</year></date><date date-type="received"><day>05</day><month>10</month><year>2026</year></date><date date-type="accepted"><day>16</day><month>11</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>30</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>01</day><month>12</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-12-01 00:08:32.640"><day>01</day><month>12</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">Copyright © 2026 Rongchang Liu et al. Transboundary and Emerging Diseases published by John Wiley &amp; Sons Ltd.</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="TBED-2026-2277384.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:TBED-2026-2277384.pdf"/><abstract><p>Goose astrovirus (GAstV), comprising GAstV‐1 and GAstV‐2, is an important pathogen associated with severe visceral gout and substantial economic losses in the goose industry. Reliable serological assays are needed for GAstV surveillance. Here, a tandem recombinant VP27 protein incorporating optimized fragments from GAstV‐1 and GAstV‐2 was constructed and used to develop a universal indirect enzyme‐linked immunosorbent assays (ui‐ELISA) for simultaneous antibody detection. The assay was optimized by checkerboard titration, and a cutoff value of 0.344 was established using 130 negative and 90 positive sera. The ui‐ELISA showed no cross‐reactivity with antibodies against avian tembusu virus (ATV), goose parvovirus (GPV), or other common waterfowl pathogens. The assay exhibited an analytical sensitivity of 1:3200, while the intra‐assay and interassay coefficients of variation were both below 10%, indicating good reproducibility. Compared with the virus neutralization test (VNT), the ui‐ELISA showed an overall agreement of 91.23% (52/57), with a Cohen’s kappa coefficient of 0.826. Among 534 clinical serum samples collected from seven goose‐breeding regions in China, 86.33% (461/534) were positive by ui‐ELISA. Based on the combined results of genotype‐specific GAstV‐1 and GAstV‐2 whole‐virus ELISAs, the overall seropositivity was 87.64% (468/534), with 66.85% (357/534) of samples showing dual seropositivity. The ui‐ELISA showed 98.69% (527/534) overall agreement with the combined whole‐virus ELISA results, with a Cohen’s kappa coefficient of 0.946. In conclusion, the developed ui‐ELISA is a specific, sensitive, and reproducible assay that enables rapid and simultaneous serological detection of antibodies against GAstV‐1 and GAstV‐2, providing a practical tool for large‐scale surveillance and evaluation of vaccine‐induced immune responses.</p></abstract><kwd-group><title>Keywords</title><kwd id="kwd-0001">goose astrovirus</kwd><kwd id="kwd-0002">recombinant antigen</kwd><kwd id="kwd-0003">serological assay</kwd><kwd id="kwd-0004">universal indirect ELISA</kwd><kwd id="kwd-0005">VP27</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>China Agriculture Research System</institution></institution-wrap>
+</funding-source><award-id>CARS-41-18</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>Guangzhou Municipal Science and Technology Project</institution><institution-id institution-id-type="doi">10.13039/501100010256</institution-id></institution-wrap>
+</funding-source><award-id>2025A04J0379</award-id></award-group><award-group id="funding-0003"><funding-source>
+<institution-wrap><institution>Special Fund for Agro-scientific Research in the Public Interest</institution><institution-id institution-id-type="doi">10.13039/501100010042</institution-id></institution-wrap>
+</funding-source><award-id>2024R1066</award-id></award-group><award-group id="funding-0004"><funding-source>
+<institution-wrap><institution>Frontier Exploration Project of Fujian Academy of Agricultural Sciences</institution></institution-wrap>
+</funding-source><award-id>XTCXQYTS202612</award-id></award-group></funding-group><counts><fig-count count="4"/><table-count count="3"/><ref-count count="30"/><page-count count="12"/><word-count count="7295"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:30.11.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="tbed2277384-cit-2001">
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>Rongchang</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>Kaizhao</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xu</surname>, <given-names>Siqi</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>Jiaxue</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dong</surname>, <given-names>Houqiang</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liang</surname>, <given-names>Qizhang</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>WeiWei</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cheng</surname>, <given-names>Longfei</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>, <given-names>Hongmei</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wan</surname>, <given-names>Chunhe</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jiang</surname>, <given-names>Nansong</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fu</surname>, <given-names>Qiuling</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fu</surname>, <given-names>Guanghua</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sun</surname>, <given-names>Minhua</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liao</surname>, <given-names>Ming</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Huang</surname>, <given-names>Yu</given-names>
+</string-name>, 
+<article-title>A Tandem Recombinant VP27‐Based Universal Indirect ELISA for Serological Surveillance of Goose Astrovirus 1 and 2</article-title>, 
+<source>Transboundary and Emerging Diseases</source>, <volume>2026</volume>, <elocation-id>2277384</elocation-id>, 12 pages, <year>2026</year>. 
+<pub-id pub-id-type="doi">10.1155/tbed/2277384</pub-id>
+<pub-id pub-id-type="pmcid">PMC13817659</pub-id><pub-id pub-id-type="pmid">43109195</pub-id></mixed-citation>
+</p><fn-group id="tbed2277384-ntgp-0001"><fn id="tbed2277384-note-0001"><p>
+<bold>Guest Editor:</bold> Nan‐hua Chen</p></fn></fn-group></notes></front><body><p>
+<bold>Summary</bold>
+</p><p>
+<list list-type="simple"><list-item><label>•</label><p>A tandem GAstV‐1&amp;2‐VP27 antigen was developed for antibody detection.</p></list-item><list-item><label>•</label><p>A ui‐ELISA was established to detect antibodies against GAstV‐1 and GAstV‐2.</p></list-item><list-item><label>•</label><p>The ui‐ELISA showed high specificity, sensitivity, and reproducibility.</p></list-item><list-item><label>•</label><p>The ui‐ELISA showed excellent agreement with VNT and whole‐virus ELISAs.</p></list-item><list-item><label>•</label><p>Among 534 clinical serum samples collected from China, 86.33% (461/534) were positive by ui‐ELISA.</p></list-item></list>
+</p><sec id="sec-0002"><title>1. Introduction</title><p>Goose astrovirus (GAstV) infection is an important emerging infectious disease of goslings, characterized by visceral and articular gout, as well as hemorrhagic lesions and swelling of organs, such as the kidney and spleen. The disease can cause morbidity rates of up to 80% and mortality rates of up to 50% in some goose farms, resulting in substantial economic losses to the goose industry in China [<xref rid="bib-0001" ref-type="bibr">1</xref>–<xref rid="bib-0004" ref-type="bibr">4</xref>]. Based on the serotypic differences, GAstV is primarily classified into two major serotypes, GAstV‐1 and GAstV‐2, which exhibit no cross‐reactivity [<xref rid="bib-0005" ref-type="bibr">5</xref>]. The GAstV genome is a positive‐sense single‐stranded RNA molecule of ~6.9–7.9 kb, containing two untranslated regions (5′‐UTR and 3′‐UTR) and three open reading frames (ORF1a, ORF1b, and ORF2) [<xref rid="bib-0004" ref-type="bibr">4</xref>]. ORF1a and ORF1b encode nonstructural proteins involved in virus replication and transcription, and ORF2 encodes the viral capsid protein, comprising a conserved N‐terminal region and a highly variable C‐terminal region that are involved in viral particle assembly, maturation, host‐cell adsorption and entry, pathogenicity, and antibody induction [<xref rid="bib-0006" ref-type="bibr">6</xref>]. During virus maturation, VP90 is proteolytically processed into VP25, VP27, and VP34 by a trypsin‐mediated cleavage [<xref rid="bib-0007" ref-type="bibr">7</xref>]. Among these cleavage products, VP27 contains receptor‐binding and major neutralizing antibody epitopes and has been considered an important antigenic component of GAstV [<xref rid="bib-0008" ref-type="bibr">8</xref>, <xref rid="bib-0009" ref-type="bibr">9</xref>]. The ORF2 sequences of GAstV strains share only 40.4%–41.6% nucleotide identity [<xref rid="bib-0010" ref-type="bibr">10</xref>]; moreover, a study employing AlphaFold 2.0‐based structural comparison revealed that the VP27 protein regions of the two subtypes share only 37.1% overall amino acid sequence similarity [<xref rid="bib-0002" ref-type="bibr">2</xref>]. The considerable serotypic and genotypic divergence of GAstV poses substantial challenges for the diagnosis, prevention, and control of the disease.</p><p>The first cases of GAstV‐associated gout in goslings were reported in China in 2016 [<xref rid="bib-0003" ref-type="bibr">3</xref>, <xref rid="bib-0004" ref-type="bibr">4</xref>]. Since then, GAstV has been reported in several major goose‐producing provinces, including Fujian, Guangdong, Shandong, Anhui, and Jiangsu [<xref rid="bib-0011" ref-type="bibr">11</xref>]. Epidemiological investigations have indicated that GAstV‐2 is the predominant genotype circulating in the Chinese goose industry, although GAstV‐1 is also widely distributed and should not be overlooked [<xref rid="bib-0002" ref-type="bibr">2</xref>, <xref rid="bib-0010" ref-type="bibr">10</xref>, <xref rid="bib-0012" ref-type="bibr">12</xref>, <xref rid="bib-0013" ref-type="bibr">13</xref>]. Both GAstV‐1 and GAstV‐2 have been associated with gout and mortality in goslings [<xref rid="bib-0002" ref-type="bibr">2</xref>, <xref rid="bib-0004" ref-type="bibr">4</xref>, <xref rid="bib-0014" ref-type="bibr">14</xref>]. Moreover, codetection of the two genotypes has been reported in clinical cases and may be associated with more severe disease and higher mortality than single‐genotype infection [<xref rid="bib-0002" ref-type="bibr">2</xref>, <xref rid="bib-0012" ref-type="bibr">12</xref>, <xref rid="bib-0015" ref-type="bibr">15</xref>]. The widespread circulation and potential co‐occurrence of both genotypes highlight the need for efficient serological methods capable of detecting antibodies against GAstV‐1 and GAstV‐2 simultaneously.</p><p>Vaccination is generally an important strategy for controlling infectious diseases. However, effective commercial vaccines and specific antiviral drugs for GAstV infection are currently limited. Consequently, early detection, identification, and removal of infected birds, and appropriate environmental management remain important measures for disease control. Several molecular diagnostic methods, including reverse transcription polymerase chain reaction (RT‐PCR) [<xref rid="bib-0016" ref-type="bibr">16</xref>], loop‐mediated isothermal amplification (LAMP) [<xref rid="bib-0017" ref-type="bibr">17</xref>], and quantitative fluorescence PCR [<xref rid="bib-0002" ref-type="bibr">2</xref>, <xref rid="bib-0018" ref-type="bibr">18</xref>], have been established for the detection of GAstV infection. These methods are valuable for identifying viral RNA during active infection but generally require laboratory‐based equipment and may be less suitable for large‐scale serological surveillance. In contrast, serological assays, including indirect immunofluorescence assays (IFAs) and enzyme‐linked immunosorbent assays (ELISA), are useful for detecting virus‐specific antibodies and are particularly suitable for epidemiological investigations and assessment of population‐level immune responses following infection or vaccination. Several ELISA‐based assays have been established for the detection of antibodies against individual GAstV genotypes [<xref rid="bib-0005" ref-type="bibr">5</xref>, <xref rid="bib-0019" ref-type="bibr">19</xref>–<xref rid="bib-0021" ref-type="bibr">21</xref>]. However, these assays are generally genotype‐specific, and a serological method capable of simultaneously detecting antibodies against both GAstV‐1 and GAstV‐2 is still lacking. Such an assay would complement genotype‐specific ELISAs by providing a rapid and efficient approach for the broad serological screening of GAstV infection.</p><p>In this study, amino acid sequence alignment of the GAstV‐1 and GAstV‐2 VP27 proteins was performed to identify suitable regions for the construction of a tandem recombinant antigen. A tandem GAstV‐1&amp;2‐VP27 protein containing optimized VP27 fragments from both genotypes was subsequently constructed and evaluated as a coating antigen for the development of a universal indirect ELISA (ui‐ELISA). The assay was systematically optimized and evaluated for analytical sensitivity, specificity, and intra‐ and interassay reproducibility. The agreement between the ui‐ELISA and the virus neutralization test (VNT) was evaluated using 57 serum samples. Finally, its performance was further assessed using 534 clinical goose serum samples collected from seven goose‐breeding regions in China and compared with genotype‐specific GAstV‐1 and GAstV‐2 whole‐virus ELISAs. The developed ui‐ELISA provides a practical approach for simultaneous serological detection of antibodies against GAstV‐1 and GAstV‐2 and may facilitate large‐scale epidemiological surveillance and evaluation of immune responses to GAstV.</p></sec><sec id="sec-0003"><title>2. Material and Methods</title><sec id="sec-0004"><title>2.1. Plasmide, Viruses, and Serum Samples</title><p>
+<italic toggle="yes">Escherichia coli BL21</italic> (<italic toggle="yes">DE3</italic>)‐competent cells and the prokaryotic expression vector pET‐32a (+) were maintained in our laboratory. GAstV‐1 strain FJZZ88 and GAstV‐2 strain GDLZ08 were isolated from goslings with clinical gout in Fujian and Guangdong Provinces, respectively. Rabbit hyperimmune sera against GAstV‐1 and GAstV‐2 were prepared according to conventional procedures. The antibody titers of the rabbit hyperimmune sera against GAstV‐1 and GAstV‐2 were 1:64,000 as determined by indirect ELISA and 1:6400 as determined by the indirect IFA. The genotype specificity of the two hyperimmune sera was confirmed by IFA. Each serum reacted only with cells infected with the homologous genotype and showed no reactivity with cells infected with the heterologous genotype or with uninfected control cells. All GAstV‐positive and GAstV‐negative serum samples, including 130 reference‐negative and 90 reference‐positive samples, were collected from geese housed at our laboratory’s experimental facility. The infection status of the source flocks was determined by qRT‐PCR, and the serological status of individual samples was confirmed using previously established GAstV‐1‐ and GAstV‐2‐specific whole‐virus ELISAs.</p><p>Reference goose serum samples used for specificity analysis were obtained from animals positive for goose parvovirus (GPV), goose hemorrhagic polyomavirus (GHPV), goose circovirus (GCV), duck astrovirus (DAstV), duck hepatitis A virus 1 (DHAV‐1), duck hepatitis A virus 3 (DHAV‐3), avian reovirus (ARV), or avian tembusu virus (ATV) and were prepared and stored in our laboratory. A total of 534 goose serum samples were randomly collected from goose‐breeding areas in Fujian, Hainan, Shanghai, Guangdong, Zhejiang, Heilongjiang, and Jiangsu Provinces, China, between 2024 and 2025 for the application of the established ui‐ELISA. All serum samples described above were stored at −80°C until further analysis.</p></sec><sec id="sec-0005"><title>2.2. Codon Optimization of VP27 and Recombinant Plasmid Construction</title><p>The gene sequences of GAstV‐1 strain FJZZ88 and GAstV‐2 strain GDLZ08, which were isolated and identified in our laboratory, were used as templates. Following sequence alignment, the VP27 gene sequences were analyzed, and the regions showing the greatest sequence divergence between GAstV‐1 and GAstV‐2 were selected for codon optimization using the GenScript Codon Optimization software. The ORF2 nucleotide sequences of FJZZ88 and GDLZ08 share only a 30.2% identity at the amino acid level. The optimized sequences are provided in Additional file <xref rid="sec-0029" ref-type="sec">1</xref>. A flexible peptide linker (gene sequence: GGTGGTGGTGGTTCC; amino acid sequence: GGGGS) was introduced to connect the two optimized VP27 gene fragments. The resulting tandem GAstV‐1&amp;2‐VP27 gene fragment was synthesized by Tsingke Biotech Co., Ltd. (Beijing, China).</p><p>Two primers containing BamHI and XhoI restriction enzyme recognition sites were designed to amplify the synthetic tandem GAstV‐1&amp;2‐VP27 gene: VP27‐BamHI‐F (5′‐CGGGATCCATGTACGCGTCTGTTGAA‐3′) and VP27‐XhoI‐R (5′‐CCCTCGAGCTAGGACCAGTTGATCAA‐3′). The amplified fragment was subsequently cloned into the pET‐32a (+) expression vector containing a His tag for recombinant protein expression. The resulting recombinant plasmid, designated pET‐32a‐GAstV‐1&amp;2‐VP27, was confirmed by double‐restrictive enzyme digestion and DNA sequencing.</p></sec><sec id="sec-0006"><title>2.3. Expression of Recombinant GAstV‐1&amp;2‐VP27 Protein</title><p>The recombinant plasmid pET‐32a‐GAstV‐1&amp;2‐VP27 was transformed into <italic toggle="yes">Escherichia coli</italic> BL21 (DE3)‐competent cells. A single colony was inoculated into LB medium containing 100 μg/mL ampicillin and cultured at 37°C with shaking until the optical density at 600 nm (OD<sub>600</sub> nm) reached 0.6–0.8. Protein expression was induced by adding IPTG at a final concentration of 1 mM. To determine the optimal induction temperature, cultures were incubated under three different conditions: 4°C for 16 h, 16°C for 16 h, or 37°C for 4 h. Following induction, bacterial cells were harvested by centrifugation and resuspended in lysis buffer. The cells were disrupted by ultrasonication on ice, and the soluble and insoluble fractions were separated by centrifugation. Recombinant protein expression and solubility under each induction condition were evaluated by SDS‐PAGE. The induction temperature resulting in the highest level of soluble recombinant protein was selected for subsequent optimization.</p><p>Using the selected induction temperature, the effects of the IPTG concentration and induction time on recombinant protein expression were subsequently evaluated. IPTG was tested at final concentrations of 0.4, 0.6, 0.8, 1.0, 1.2, 1.4, and 1.6 mM, and induction times of 1, 2, 3, 4, 5, and 6 h were evaluated. Following induction, bacterial cells were harvested, lysed by ultrasonication on ice, and separated into soluble and insoluble fractions by centrifugation. Recombinant protein expression and solubility were evaluated by SDS‐PAGE, with equal amounts of total protein loaded for comparison.</p></sec><sec id="sec-0007"><title>2.4. Protein Purification and Western Blotting</title><p>The expressed recombinant protein was purified using a Ni‐NTA agarose His‐tagged protein purification kit (GE Healthcare, USA) and subsequently analyzed by SDS‐PAGE. The concentration of the purified recombinant protein was determined using a BCA protein assay kit (Beyotime, China).</p><p>The immunoreactivity of the recombinant protein was evaluated by Western blotting. Briefly, an anti‐His‐tag monoclonal antibody (Beyotime, China), GAstV‐1‐positive serum, and GAstV‐2‐positive serum, both diluted 1:1000, were used as primary antibodies. HRP‐conjugated sheep antimouse IgG or sheep antirabbit IgG (Beyotime, China) was used as the corresponding secondary antibody, following the recommended dilution ratios provided in the manufacturer’s instructions. After washing, the protein bands were visualized by 3,3′‐diaminobenzidine (DAB) chromogenic development, and the membranes were photographed using a JS‐1070P imaging system (Shanghai Peiqing Technology Co., Ltd., China).</p></sec><sec id="sec-0008"><title>2.5. Development and Optimization of GAstV‐1&amp;2‐VP27‐Based ui‐ELISA</title><p>The optimal dilutions of the recombinant antigen and serum samples were initially determined using a checkerboard titration method with previously prepared GAstV‐positive (P) and GAstV‐negative (N) serum samples. The recombinant protein was serially twofold diluted to 1, 2, 4, 8, or 16 μg/mL in carbonate‐bicarbonate buffer (pH 9.6), and 100 μL of diluted recombinant protein was added to 96‐well microplates and incubated at 4°C overnight. After three washes with PBST, the plates were blocked with 5% nonfat milk (NDM), 5% fetal bovine serum (FBS) solution, or 5% bovine serum albumin (BSA) (Solarbio, China) in PBS at 37°C for 1 h and washed three times with PBST.</p><p>Subsequently, 100 μL of GAstV‐positive and GAstV‐negative serum samples, diluted 1:200, 1:400, or 1:800 in PBST, were added to the corresponding wells and incubated at 37°C for 1 h. After three washes with PBST, 100 μL of HRP‐conjugated rabbit antigoose IgG antibody (Friendbio Science &amp; Technology Co., Ltd., Wuhan, China), diluted 1:4000, 1:8000, or 1:12,000, was added to the wells and incubated at 37°C for 1 h. The plates were washed three times with PBST, followed by the addition of TMB substrate (Solarbio, China). After color development for 10 min, the reaction was terminated using an ELISA stop solution (Solarbio, China). The absorbance was measured at 450 nm (OD<sub>450</sub>) using a microplate reader (BioTek, Winooski, VT, USA).</p><p>The antigen and serum dilutions that produced the greatest difference in OD<sub>450</sub> values between the positive and negative sera were selected for subsequent optimization of the assay conditions. The parameters optimized included the antigen‐coating conditions, serum incubation time, blocking reagent and blocking time, dilution and incubation time of the HRP‐conjugated secondary antibody, and TMB substrate development time.</p></sec><sec id="sec-0009"><title>2.6. Determination of the Cutoff Value of the ui‐ELISA</title><p>The cutoff value of the ui‐ELISA was determined using a validation panel of 220 serum samples, comprising 130 reference‐negative and 90 reference‐positive samples. The 220‐panel samples were used only for the cutoff determination. All serum samples were tested using the ui‐ELISA under optimized assay conditions, and the corresponding OD<sub>450</sub> values were recorded.</p><p>Receiver operating characteristic (ROC) curve analysis was performed using MedCalc software. The optimal cutoff value was determined by maximizing the Youden index. The diagnostic sensitivity and specificity of the ui‐ELISA were subsequently calculated based on the selected cutoff value.</p></sec><sec id="sec-0010"><title>2.7. Specificity, Sensitivity, and Reproducibility Assessment of ui‐ELISA</title><p>The specificity of the developed ui‐ELISA was evaluated using positive antisera against GAstV‐1, GAstV‐2, GPV, GHPV, GCV, DAstV, DHAV‐1, DHAV‐3, ARV, and ATV, as well as GAstV‐negative serum samples. The sensitivity of the assay was evaluated using three known GAstV‐positive serum samples subjected to serial twofold dilutions ranging from 1:100 to 1:12,800 (1:100, 1:200, 1:400, 1:800, 1:1600, 1:3200, 1:6400, and 1:12,800).</p><p>To evaluate the reproducibility of the ui‐ELISA, six serum samples were randomly selected for intra‐assay and interassay repeatability analyses. The mean (X), standard deviation (SD), and coefficient of variation (CV) were calculated, with CV determined as SD/X × 100%. CV values below 10% were considered indicative of acceptable assay reproducibility.</p></sec><sec id="sec-0011"><title>2.8. Comparison of the ui‐ELISA With the VNT</title><p>The agreement between the ui‐ELISA and VNT was evaluated using 57 serum samples, with VNT as the reference method. Briefly, heat‐inactivated sera were serially twofold diluted and mixed with an equal volume of GAstV suspension containing 100 TCID<sub>50</sub>, followed by incubation at 37°C for 1 h. The mixtures were then added to LMH or GEK cell monolayers in 96‐well plates and incubated at 37°C with 5% CO<sub>2</sub> for 7 days. Wells were monitored daily for cytopathic effects (CPE), and the neutralizing antibody titer was defined as the highest serum dilution that completely inhibited CPE in at least 50% of inoculated wells. Samples with a titer ≥ 1:8 were classified as VNT‐positive and those with a titer &lt; 1:8 as VNT‐negative. All samples were tested in parallel by ui‐ELISA under the optimized conditions. Based on the ROC‐derived cutoff of 0.344, samples with OD<sub>450</sub> ≥ 0.344 were considered positive. The overall agreement between the two methods was calculated as the proportion of concordant results among all the tested samples.</p></sec><sec id="sec-0012"><title>2.9. Application of the ui‐ELISA in Clinical Samples</title><p>A total of 534 clinical goose serum samples were collected from goose farms in Fujian Province (<italic toggle="yes">n</italic> = 184), Hainan Province (<italic toggle="yes">n</italic> = 92), Shanghai (<italic toggle="yes">n</italic> = 45), Guangdong Province (<italic toggle="yes">n</italic> = 92), Zhejiang Province (<italic toggle="yes">n</italic> = 35), Heilongjiang Province (<italic toggle="yes">n</italic> = 39), and Jiangsu Province (<italic toggle="yes">n</italic> = 47). All serum samples were tested using the established ui‐ELISA to detect antibodies against GAstV and to assess the seroprevalence of antibodies against GAstV‐1 and GAstV‐2, including the proportion of serum samples positive for antibodies against both GAstV‐1 and GAstV‐2. The results were compared with those obtained using the indirect ELISA methods established in our laboratory based on the whole‐virus antigens of GAstV‐1 and GAstV‐2.</p></sec><sec id="sec-0013"><title>2.10. Statistical Analysis</title><p>GraphPad Prism Version 10.1.2 (GraphPad Software, Boston, MA, USA) was used for statistical analyses and figure preparation. ROC curve analysis was performed using MedCalc Version 23.2.2 (MedCalc Software, Ostend, Belgium). The agreement between the ui‐ELISA and the VNT was assessed by calculating Cohen’s kappa coefficient using Microsoft Excel. Kappa values &gt; 0.75, 0.40–0.75, and &lt; 0.40 were interpreted as indicating excellent, moderate, and poor agreement, respectively. All measurements were performed in triplicate where applicable, and data are presented as the mean or mean ± SD, as appropriate.</p></sec></sec><sec id="sec-0014"><title>3. Results</title><sec id="sec-0015"><title>3.1. Expression and Purification of the Recombinant Protein G1–G2‐VP27</title><p>The three‐dimensional structures of GAstV‐1‐VP27 and GAstV‐2‐VP27 were predicted using the AlphaFold3 (Figure <xref rid="fig-0001" ref-type="fig">1</xref>A). The two VP27 fragments were fused through a flexible linker (GGTGGTGGTGGTTCC), generating the recombinant GAstV‐1&amp;2‐VP27 protein (Figure <xref rid="fig-0001" ref-type="fig">1</xref>A–C). SDS‐PAGE analysis showed that the recombinant GAstV‐1&amp;2‐VP27 protein had an apparent molecular weight of ~70 kDa and was detected in both the soluble and insoluble fractions, with the majority present in the insoluble fraction (Figure <xref rid="fig-0002" ref-type="fig">2</xref>A). Among the three induction temperatures tested, the condition resulting in the highest level of soluble recombinant protein was selected for subsequent optimization. Further optimization of the induction conditions showed that the highest level of recombinant protein expression was obtained with 1 mM IPTG at 37°C for 4 h (Figure <xref rid="fig-0002" ref-type="fig">2</xref>B,C). The recombinant GAstV‐1&amp;2‐VP27 protein was subsequently purified from the bacterial lysate using a Ni‐NTA agarose His‐tag purification kit. SDS‐PAGE analysis showed a predominant protein band at ~70 kDa after purification (Figure <xref rid="fig-0002" ref-type="fig">2</xref>D). The concentration of the purified recombinant protein was 1.10 mg/mL, as determined by the BCA assay. The immunoreactivity of the purified recombinant protein was further evaluated by Western blotting. The ~70‐kDa protein band was specifically recognized by a commercial anti‐His‐tag monoclonal antibody, rabbit GAstV‐1‐positive serum, and rabbit GAstV‐2‐positive serum (Figure <xref rid="fig-0002" ref-type="fig">2</xref>E–G). These results confirmed the successful expression and purification of the recombinant GAstV‐1&amp;2‐VP27 protein and demonstrated its specific immunoreactivity, supporting its use as a coating antigen for the subsequent development of the ui‐ELISA.</p><fig position="float" fig-type="Figure" id="fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Schematic diagram and validation of the pET‐32a (+)‐GAstV‐1&amp;2‐VP27 recombinant plasmid. (A) Predicted structures of the VP27 proteins of GAstV‐1 and GAstV‐2 expressed individually and in tandem. From left to right, the structures represent GAstV‐1 VP27, GAstV‐2 VP27, and the tandemly expressed GAstV‐1&amp;2‐VP27 proteins connected by a flexible peptide linker. (B) Schematic representation of the recombinant pET‐32a (+)‐GAstV‐1&amp;2‐VP27 plasmid. The tandem GAstV‐1&amp;2‐VP27 gene containing a flexible peptide linker was inserted into the multiple cloning site of the pET‐32a (+) vector between the <italic toggle="yes">Bam</italic>HI and <italic toggle="yes">Xho</italic>I restriction sites. (C) Restriction enzyme digestion analysis of the recombinant plasmid. Lane M, DNA molecular weight marker; Lane 1, BamHI/XhoI‐digested recombinant plasmid, showing the expected 1431‐bp insert and 5900‐bp vector fragments.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="TBED-2026-2277384-g004.webp"/></fig><fig position="float" fig-type="Figure" id="fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Expression and purification of GAstV‐1&amp;2‐VP27. Lane M, molecular weight standard. (A) SDS‐PAGE analysis of GAstV‐1&amp;2‐VP27 protein solubility. Lane 1, lysates of pET‐32a‐GAstV‐1&amp;2‐VP27‐BL21 (DE3) without IPTG induction; Lanes 2 and 5, the supernatant and precipitate after crushing and centrifugation of pET‐32a‐GAstV‐1&amp;2‐VP27‐BL21 (DE3) after induced expression at 4°C for 16 h, respectively; Lanes 3 and 6, the supernatant and precipitate after crushing and centrifugation of pET‐32a‐GAstV‐1&amp;2‐VP27‐BL21 (DE3) after induced expression at 16°C for 16 h, respectively; Lanes 4 and 7, the supernatant and precipitate after crushing and centrifugation of pET‐32a‐GAstV‐1&amp;2‐VP27‐BL21 (DE3) after induced expression at 37°C for 4 h, respectively. (B) SDS‐PAGE analysis of GAstV‐1&amp;2‐VP27 protein at different IPTG‐induced concentrations. Lane 1, lysates of pET‐32a‐GAstV‐1&amp;2‐VP27‐BL21 (DE3) without IPTG induction; Lanes 2–8, the samples with IPTG concentrations of 0.4, 0.6, 0.8, 1.0, 1.2, 1.4, and 1.6 mM. (C) SDS‐PAGE analysis of GAstV‐1&amp;2‐VP27 protein at different IPTG‐induced times. Lane 1, lysates of pET‐32a‐GAstV‐1&amp;2‐VP27‐BL21 (DE3) without IPTG induction; Lanes 2–7, samples induced for IPTG for 1, 2, 3, 4, 5, and 6 h. (D) SDS‐PAGE analysis of the expression of the purified GAstV‐1&amp;2‐VP27 protein. (E) Western blot analysis of the recombinant GAstV‐1&amp;2‐VP27 fusion protein using an anti‐His‐tag antibody. (F) Western blot analysis of the reactivity of the recombinant GAstV‐1&amp;2‐VP27 fusion protein with GAstV‐1‐positive serum. (G) Western blot analysis of the reactivity of the recombinant GAstV‐1&amp;2‐VP27 fusion protein with GAstV‐2‐positive serum. In panels D–G, lane 1 represents the uninduced control, and lane 2 represents the induced recombinant GAstV‐1&amp;2‐VP27 protein. The recombinant fusion protein showed an expected molecular mass of ~70 kDa.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="TBED-2026-2277384-g001.webp"/></fig></sec><sec id="sec-0016"><title>3.2. Establishment of the ui‐ELISA</title><p>The purified GAstV‐1&amp;2‐VP27 protein was used as the coating antigen for the development of a ui‐ELISA. Checkerboard titration showed that the optimal coating antigen concentration was 4 μg/mL, with a serum dilution of 1:400 (Figure <xref rid="fig-0003" ref-type="fig">3</xref>A and Additional file <xref rid="sec-0029" ref-type="sec">2</xref>). The optimized coating conditions consisted of incubation at 37°C for 2 h, followed by incubation at 4°C overnight. A 5% FBS solution was selected as the blocking solution and incubated at 37°C for 1 h (Figure <xref rid="fig-0003" ref-type="fig">3</xref>B,C). The diluted serum samples were incubated at 37°C for 1 h (Figure <xref rid="fig-0003" ref-type="fig">3</xref>D). The optimal primary antibody incubation time was 30 min (Figure <xref rid="fig-0003" ref-type="fig">3</xref>E). The HRP‐conjugated secondary antibody was used at a dilution of 1:8000 (Figure <xref rid="fig-0003" ref-type="fig">3</xref>F) and reacted at 37°C for 45 min (Figure <xref rid="fig-0003" ref-type="fig">3</xref>G). The optimal substrate development time was 10 min (Figure <xref rid="fig-0003" ref-type="fig">3</xref>H).</p><fig position="float" fig-type="Figure" id="fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>Optimization of GAstV‐1&amp;2‐VP27‐ELISA reaction conditions. (A) Checkerboard titration of coating antigen concentration and serum dilution for ui‐ELISA optimization. Recombinant antigen concentrations of 1, 2, 4, 8, and 16 μg/mL were tested at serum dilutions of 1:200, 1:400, and 1:800 using previously prepared GAstV‐positive and GAstV‐negative sera. The heatmap shows the positive‐to‐negative (P/N) ratio at each combination of antigen concentration and serum dilution. The optimal conditions were a coating antigen concentration of 4 μg/mL and a serum dilution of 1:400. (B) Optimization of virus coating conditions. ELISA plates with 0.4 μg/well coating protein were incubated at 37°C for 1 h, 37°C for 2 h, and 37°C for 3 h, respectively, followed by 4°C overnight. (C) Optimization of types of blocking solution. ELISA plates were blocked with 5% nonfat dried milk (5% NDM), 5% fetal bovine serum (5% FBS), and 5% bovine serum albumin (5% BSA) at 37°C for 1 h. (D) Optimization of reaction time of serum. The serum with dilutions of 1:400 was reacted at 37°C for 0.5, 1, and 1.5 h. (E) Optimization of primary antibody incubation time. The primary antibody incubation time was 15, 30, and 45 min. (F) Optimization of HRP‐conjugated secondary antibody dilution. The dilution of the HRP‐conjugated secondary antibody was 1:4000, 1:8000, and 1:12,000. (G) Optimization of HRP‐conjugated secondary antibody reaction time. The HRP‐conjugated secondary antibody reaction time was 30, 45, and 60 min. (H) Optimization of substrate reaction time. The substrate color‐development time was 5, 10, and 15 min.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="TBED-2026-2277384-g002.webp"/></fig></sec><sec id="sec-0017"><title>3.3. Determination of the Cutoff Value, Specificity, Sensitivity, and Reproducibility of the ui‐ELISA</title><p>The optimal cutoff value of the ui‐ELISA was determined by ROC curve analysis. The cutoff value was 0.344, with an area under the ROC curve (AUC) of 0.999 (<italic toggle="yes">p</italic>  &lt; 0.0001) and a Youden index of 0.9624. At this cutoff value, the sensitivity and specificity of the assay were 97.78% and 98.46%, respectively (Figure <xref rid="fig-0004" ref-type="fig">4</xref>A). The specificity of the ui‐ELISA was evaluated using positive sera against GPV, GHPV, GCV, DAstV, DHAV‐1, DHAV‐3, ARV, ATV, GAstV‐1, and GAstV‐2, as well as GAstV‐negative serum. Except for the GAstV‐1‐ and GAstV‐2‐positive sera, the OD<sub>450</sub> values of all other serum samples were below the established cutoff value (Figure <xref rid="fig-0004" ref-type="fig">4</xref>B), indicating that the ui‐ELISA exhibited high specificity for the detection of antibodies against GAstV. The sensitivity of the ui‐ELISA was evaluated using three known GAstV‐positive serum samples, which were serially twofold diluted from 1:100 to 1:12,800. The results showed that the highest serum dilution yielding a positive result was 1:3200 (Figure <xref rid="fig-0004" ref-type="fig">4</xref>C), indicating that the ui‐ELISA exhibited acceptable analytical sensitivity for the detection of GAstV antibodies. The repeatability of the ui‐ELISA was further evaluated using six randomly selected serum samples. The intra‐assay CVs ranged from 2.98% to 5.23%, whereas the interassay CVs ranged from 3.19% to 8.42% (Table <xref rid="tbl-0001" ref-type="table">1</xref>). All CV values were below 10%, indicating good intra‐assay and interassay repeatability of the established ui‐ELISA.</p><fig position="float" fig-type="Figure" id="fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>Cutoff value, Specificity and sensitivity of ui‐ELISA. (A) The determination of GAstV‐1&amp;2‐VP27‐ELISA cutoff. A total of 130 reference‐negative and 90 reference‐positive samples were used to determine the cutoff value of the GAstV‐1&amp;2‐VP27 ELISA. (B) The specificity of ui‐ELISA. The OD<sub>450</sub> nm was determined using positive serum samples against goose parvovirus (GPV), goose hemorrhagic polyomavirus (GHPV), goose circovirus (GCV), duck astrovirus (DAstV), duck hepatitis A virus 1 (DHAV‐1), duck hepatitis A virus 3 (DHAV‐3), avian reovirus (ARV), and avian tembusu virus (ATV), GAstV‐1, and GAstV‐2 and negative serum. (C) The sensitivity of ui‐ELISA. The positive serum was diluted to 1:100, 1:200, 1:400, 1:800, 1:1600, 1:3200, 1:6400, and 1:12,800.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="TBED-2026-2277384-g003.webp"/></fig><table-wrap position="float" id="tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Intra‐ and interplate reproducibility test of ui‐ELISA.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th rowspan="2" align="left" colspan="1">Sample number</th><th colspan="6" align="center" rowspan="1">Repeat within the batch</th><th colspan="6" align="center" rowspan="1">Batch‐to‐batch duplication</th></tr><tr><th align="center" rowspan="1" colspan="1">A1</th><th align="center" rowspan="1" colspan="1">A2</th><th align="center" rowspan="1" colspan="1">A3</th><th align="center" rowspan="1" colspan="1">Mean</th><th align="center" rowspan="1" colspan="1">SD</th><th align="center" rowspan="1" colspan="1">CV%</th><th align="center" rowspan="1" colspan="1">A1</th><th align="center" rowspan="1" colspan="1">A2</th><th align="center" rowspan="1" colspan="1">A3</th><th align="center" rowspan="1" colspan="1">Mean</th><th align="center" rowspan="1" colspan="1">SD</th><th align="center" rowspan="1" colspan="1">CV%</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">0.173</td><td align="center" rowspan="1" colspan="1">0.163</td><td align="center" rowspan="1" colspan="1">0.168</td><td align="center" rowspan="1" colspan="1">0.168</td><td align="center" rowspan="1" colspan="1">0.0050</td><td align="center" rowspan="1" colspan="1">2.98</td><td align="center" rowspan="1" colspan="1">3.792</td><td align="center" rowspan="1" colspan="1">3.367</td><td align="center" rowspan="1" colspan="1">3.661</td><td align="center" rowspan="1" colspan="1">3.607</td><td align="center" rowspan="1" colspan="1">0.2176</td><td align="center" rowspan="1" colspan="1">6.03</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">2.487</td><td align="center" rowspan="1" colspan="1">2.380</td><td align="center" rowspan="1" colspan="1">2.341</td><td align="center" rowspan="1" colspan="1">2.403</td><td align="center" rowspan="1" colspan="1">0.0760</td><td align="center" rowspan="1" colspan="1">3.15</td><td align="center" rowspan="1" colspan="1">1.463</td><td align="center" rowspan="1" colspan="1">1.624</td><td align="center" rowspan="1" colspan="1">1.576</td><td align="center" rowspan="1" colspan="1">1.554</td><td align="center" rowspan="1" colspan="1">0.0827</td><td align="center" rowspan="1" colspan="1">5.32</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="center" rowspan="1" colspan="1">0.226</td><td align="center" rowspan="1" colspan="1">0.213</td><td align="center" rowspan="1" colspan="1">0.216</td><td align="center" rowspan="1" colspan="1">0.218</td><td align="center" rowspan="1" colspan="1">0.0068</td><td align="center" rowspan="1" colspan="1">3.12</td><td align="center" rowspan="1" colspan="1">0.156</td><td align="center" rowspan="1" colspan="1">0.162</td><td align="center" rowspan="1" colspan="1">0.171</td><td align="center" rowspan="1" colspan="1">0.163</td><td align="center" rowspan="1" colspan="1">0.0075</td><td align="center" rowspan="1" colspan="1">4.63</td></tr><tr><td align="left" rowspan="1" colspan="1">4</td><td align="center" rowspan="1" colspan="1">1.642</td><td align="center" rowspan="1" colspan="1">1.821</td><td align="center" rowspan="1" colspan="1">1.761</td><td align="center" rowspan="1" colspan="1">1.741</td><td align="center" rowspan="1" colspan="1">0.0911</td><td align="center" rowspan="1" colspan="1">5.23</td><td align="center" rowspan="1" colspan="1">2.285</td><td align="center" rowspan="1" colspan="1">2.093</td><td align="center" rowspan="1" colspan="1">1.978</td><td align="center" rowspan="1" colspan="1">2.119</td><td align="center" rowspan="1" colspan="1">0.1551</td><td align="center" rowspan="1" colspan="1">7.32</td></tr><tr><td align="left" rowspan="1" colspan="1">5</td><td align="center" rowspan="1" colspan="1">3.319</td><td align="center" rowspan="1" colspan="1">3.214</td><td align="center" rowspan="1" colspan="1">3.102</td><td align="center" rowspan="1" colspan="1">3.212</td><td align="center" rowspan="1" colspan="1">0.1085</td><td align="center" rowspan="1" colspan="1">3.38</td><td align="center" rowspan="1" colspan="1">0.153</td><td align="center" rowspan="1" colspan="1">0.137</td><td align="center" rowspan="1" colspan="1">0.140</td><td align="center" rowspan="1" colspan="1">0.143</td><td align="center" rowspan="1" colspan="1">0.0085</td><td align="center" rowspan="1" colspan="1">5.94</td></tr><tr><td align="left" rowspan="1" colspan="1">6</td><td align="center" rowspan="1" colspan="1">1.683</td><td align="center" rowspan="1" colspan="1">1.541</td><td align="center" rowspan="1" colspan="1">1.694</td><td align="center" rowspan="1" colspan="1">1.640</td><td align="center" rowspan="1" colspan="1">0.0853</td><td align="center" rowspan="1" colspan="1">5.21</td><td align="center" rowspan="1" colspan="1">0.410</td><td align="center" rowspan="1" colspan="1">0.103</td><td align="center" rowspan="1" colspan="1">0.099</td><td align="center" rowspan="1" colspan="1">0.204</td><td align="center" rowspan="1" colspan="1">0.1784</td><td align="center" rowspan="1" colspan="1">8.75</td></tr></tbody></table><table-wrap-foot><fn id="tbed2277384-note-0003"><p>
+<italic toggle="yes">Note:</italic> A CV &lt; 10% was considered indicative of satisfactory reproducibility.</p></fn><fn id="tbed2277384-note-0004"><p>Abbreviations: CV, coefficient of variation; SD, standard deviation; X, mean.</p></fn></table-wrap-foot></table-wrap></sec><sec id="sec-0018"><title>3.4. Concordance Between the ui‐ELISA and the Virus Neutralization</title><p>The agreement between the ui‐ELISA and the VNT was further evaluated using 57 serum samples. Based on the ROC‐derived cutoff value, the ui‐ELISA correctly identified 27 of the 32 VNT‐positive samples and 25 of the 30 VNT‐negative samples (Table <xref rid="tbl-0002" ref-type="table">2</xref>). Using the VNT as the reference method, the ui‐ELISA showed a positive percent agreement of 84.38% (27/32), a negative percent agreement of 100.00% (25/25), and an overall agreement of 91.23% (52/57), with a Cohen’s kappa coefficient of 0.826, indicating excellent agreement between the two methods.</p><table-wrap position="float" id="tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Comparison of ui‐ELISA and the VNT.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th rowspan="2" align="left" colspan="1">ui‐ELISA result</th><th colspan="2" align="center" rowspan="1">VNT (GAstV‐1/GAstV‐2)</th><th rowspan="2" align="center" colspan="1">Total</th><th rowspan="2" align="center" colspan="1">Agreement (%)</th></tr><tr><th align="center" rowspan="1" colspan="1">Positive</th><th align="center" rowspan="1" colspan="1">Negative</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Positive</td><td align="center" rowspan="1" colspan="1">27 (3/24)</td><td align="center" rowspan="1" colspan="1">5</td><td align="center" rowspan="1" colspan="1">32</td><td align="center" rowspan="1" colspan="1">84.38</td></tr><tr><td align="left" rowspan="1" colspan="1">Negative</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">25</td><td align="center" rowspan="1" colspan="1">25</td><td align="center" rowspan="1" colspan="1">100.00</td></tr><tr><td align="left" rowspan="1" colspan="1">Total</td><td align="center" rowspan="1" colspan="1">27 (3/24)</td><td align="center" rowspan="1" colspan="1">30</td><td align="center" rowspan="1" colspan="1">57</td><td align="center" rowspan="1" colspan="1">91.23</td></tr><tr><td align="left" rowspan="1" colspan="1">Kappa value</td><td align="center" rowspan="1" colspan="1">0.826</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr></tbody></table><table-wrap-foot><fn id="tbed2277384-note-0005"><p>
+<italic toggle="yes">Note:</italic> Samples with a titer ≥ 1:8 were classified as VNT‐positive, and those with a titer &lt; 1:8 as VNT‐negative.</p></fn></table-wrap-foot></table-wrap></sec><sec id="sec-0019"><title>3.5. Application of the ui‐ELISA in Detecting Antibodies</title><p>A total of 534 serum samples collected from seven goose‐breeding regions were tested using the established ui‐ELISA and the GAstV‐1 and GAstV‐2 specific whole‐virus ELISAs (Table <xref rid="tbl-0003" ref-type="table">3</xref>). The ui‐ELISA identified 461 of 534 serum samples as positive, corresponding to a positivity rate of 86.33%. Using the whole‐virus ELISAs, the seropositivity rates for antibodies against GAstV‐1 and GAstV‐2 were 72.28% (386/534) and 82.21% (439/534), respectively, with 66.85% (357/534) of the serum samples being positive for antibodies against both GAstV‐1 and GAstV‐2.</p><table-wrap position="float" id="tbl-0003" content-type="Table" orientation="portrait"><label>Table 3</label><caption><p>Comparison of detection results of clinical serum samples using whole‐virus ELISA and ui‐ELISA.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th rowspan="3" align="left" colspan="1">Region</th><th rowspan="3" align="center" colspan="1">Breed</th><th rowspan="3" align="center" colspan="1">Samples</th><th rowspan="2" colspan="3" align="center">ui‐ELISA positive rate (%)</th><th colspan="8" align="center" rowspan="1">GAstV‐1/GAstV‐2 whole‐virus ELISA</th></tr><tr><th colspan="2" align="center" rowspan="1">GAstV‐1‐ELISA</th><th colspan="2" align="center" rowspan="1">GAstV‐2‐ELISA</th><th rowspan="2" align="center" colspan="1">
+<p>GAstV‐1 + GAstV‐2</p>
+<p>Co–P</p>
+</th><th rowspan="2" align="center" colspan="1">Total positive</th><th rowspan="2" align="center" colspan="1">Total negative</th><th rowspan="2" align="center" colspan="1">Positive rate (%)</th></tr><tr><th align="center" rowspan="1" colspan="1">P</th><th align="center" rowspan="1" colspan="1">N</th><th align="center" rowspan="1" colspan="1">Positive rate (%)</th><th align="center" rowspan="1" colspan="1">P</th><th align="center" rowspan="1" colspan="1">N</th><th align="center" rowspan="1" colspan="1">P</th><th align="center" rowspan="1" colspan="1">N</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Fujian</td><td align="center" rowspan="1" colspan="1">Lion‐head goose</td><td align="center" rowspan="1" colspan="1">184</td><td align="center" rowspan="1" colspan="1">152</td><td align="center" rowspan="1" colspan="1">32</td><td align="center" rowspan="1" colspan="1">82.61</td><td align="center" rowspan="1" colspan="1">107</td><td align="center" rowspan="1" colspan="1">77</td><td align="center" rowspan="1" colspan="1">136</td><td align="center" rowspan="1" colspan="1">48</td><td align="center" rowspan="1" colspan="1">84</td><td align="center" rowspan="1" colspan="1">159</td><td align="center" rowspan="1" colspan="1">25</td><td align="center" rowspan="1" colspan="1">86.41</td></tr><tr><td align="left" rowspan="1" colspan="1">Hainan</td><td align="center" rowspan="1" colspan="1">Ding’an goose</td><td align="center" rowspan="1" colspan="1">92</td><td align="center" rowspan="1" colspan="1">70</td><td align="center" rowspan="1" colspan="1">22</td><td align="center" rowspan="1" colspan="1">76.09</td><td align="center" rowspan="1" colspan="1">60</td><td align="center" rowspan="1" colspan="1">32</td><td align="center" rowspan="1" colspan="1">65</td><td align="center" rowspan="1" colspan="1">27</td><td align="center" rowspan="1" colspan="1">55</td><td align="center" rowspan="1" colspan="1">70</td><td align="center" rowspan="1" colspan="1">22</td><td align="center" rowspan="1" colspan="1">76.09</td></tr><tr><td align="left" rowspan="1" colspan="1">Shanghai</td><td align="center" rowspan="1" colspan="1">Sanhua goose</td><td align="center" rowspan="1" colspan="1">45</td><td align="center" rowspan="1" colspan="1">45</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">100.00</td><td align="center" rowspan="1" colspan="1">45</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">45</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">45</td><td align="center" rowspan="1" colspan="1">45</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">100.00</td></tr><tr><td align="left" rowspan="1" colspan="1">Guangdong</td><td align="center" rowspan="1" colspan="1">Lion‐head goose</td><td align="center" rowspan="1" colspan="1">92</td><td align="center" rowspan="1" colspan="1">73</td><td align="center" rowspan="1" colspan="1">19</td><td align="center" rowspan="1" colspan="1">79.35</td><td align="center" rowspan="1" colspan="1">53</td><td align="center" rowspan="1" colspan="1">39</td><td align="center" rowspan="1" colspan="1">72</td><td align="center" rowspan="1" colspan="1">20</td><td align="center" rowspan="1" colspan="1">52</td><td align="center" rowspan="1" colspan="1">73</td><td align="center" rowspan="1" colspan="1">19</td><td align="center" rowspan="1" colspan="1">79.35</td></tr><tr><td align="left" rowspan="1" colspan="1">Zhejiang</td><td align="center" rowspan="1" colspan="1">Zhedong white goose</td><td align="center" rowspan="1" colspan="1">35</td><td align="center" rowspan="1" colspan="1">35</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">100.00</td><td align="center" rowspan="1" colspan="1">35</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">35</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">35</td><td align="center" rowspan="1" colspan="1">35</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">100.00</td></tr><tr><td align="left" rowspan="1" colspan="1">Heilongjiang</td><td align="center" rowspan="1" colspan="1">Sanhua goose</td><td align="center" rowspan="1" colspan="1">39</td><td align="center" rowspan="1" colspan="1">39</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">100.00</td><td align="center" rowspan="1" colspan="1">39</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">39</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">39</td><td align="center" rowspan="1" colspan="1">39</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">100.00</td></tr><tr><td align="left" rowspan="1" colspan="1">Jiangsu</td><td align="center" rowspan="1" colspan="1">Yangzhou goose</td><td align="center" rowspan="1" colspan="1">47</td><td align="center" rowspan="1" colspan="1">47</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">100.00</td><td align="center" rowspan="1" colspan="1">47</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">47</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">47</td><td align="center" rowspan="1" colspan="1">47</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">100.00</td></tr><tr><td align="left" rowspan="1" colspan="1">Total</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">534</td><td align="center" rowspan="1" colspan="1">461</td><td align="center" rowspan="1" colspan="1">73</td><td align="center" rowspan="1" colspan="1">86.33</td><td align="center" rowspan="1" colspan="1">386</td><td align="center" rowspan="1" colspan="1">148</td><td align="center" rowspan="1" colspan="1">439</td><td align="center" rowspan="1" colspan="1">95</td><td align="center" rowspan="1" colspan="1">357</td><td align="center" rowspan="1" colspan="1">468</td><td align="center" rowspan="1" colspan="1">66</td><td align="center" rowspan="1" colspan="1">87.64</td></tr><tr><td align="left" rowspan="1" colspan="1">Agreement (%)</td><td colspan="13" align="center" rowspan="1">98.69</td></tr><tr><td align="left" rowspan="1" colspan="1">Kappa value</td><td colspan="13" align="center" rowspan="1">0.946</td></tr></tbody></table></table-wrap><p>When the results of the GAstV‐1 and GAstV‐2 specific whole‐virus ELISAs were combined, 468 of 534 serum samples (87.64%) were positive for antibodies against GAstV‐1 and/or GAstV‐2, whereas 66 samples (12.36%) were negative for both. Using the combined results of the two whole‐virus ELISAs as the reference, the ui‐ELISA showed an overall agreement of 98.69% (527/534) and a Cohen’s kappa coefficient of 0.946, indicating excellent agreement between the two methods.</p></sec></sec><sec id="sec-0020"><title>4. Discussion</title><p>GAstV has emerged as an important pathogen affecting the goose industry in China and has been reported in multiple major goose‐producing regions [<xref rid="bib-0001" ref-type="bibr">1</xref>, <xref rid="bib-0002" ref-type="bibr">2</xref>, <xref rid="bib-0011" ref-type="bibr">11</xref>, <xref rid="bib-0022" ref-type="bibr">22</xref>]. The widespread circulation of GAstV‐1 and GAstV‐2 and the frequent detection of both genotypes in clinical cases highlight the need for reliable serological surveillance [<xref rid="bib-0002" ref-type="bibr">2</xref>, <xref rid="bib-0015" ref-type="bibr">15</xref>]. Molecular diagnostic methods, including RT‐PCR, qPCR, and LAMP, are widely used for the detection of GAstV infection and are particularly valuable during active infection [<xref rid="bib-0016" ref-type="bibr">16</xref>–<xref rid="bib-0018" ref-type="bibr">18</xref>, <xref rid="bib-0023" ref-type="bibr">23</xref>]. However, these assays generally require laboratory‐based equipment and primarily identify viral nucleic acids, limiting their application in large‐scale serological surveillance and the retrospective assessment of population‐level immune responses. In contrast, ELISA is relatively simple, economical, and suitable for high‐throughput testing, making it a practical approach for routine serological investigations. Several GAstV ELISAs have been developed based on genotype‐specific antigens and are primarily used to detect antibodies against either GAstV‐1 or GAstV‐2 [<xref rid="bib-0005" ref-type="bibr">5</xref>, <xref rid="bib-0020" ref-type="bibr">20</xref>, <xref rid="bib-0024" ref-type="bibr">24</xref>, <xref rid="bib-0025" ref-type="bibr">25</xref>]. Although such assays are useful for genotype‐specific serological analysis, they may require separate testing for the two genotypes and therefore increase the workload for large‐scale screening. Considering the widespread circulation and potential co‐occurrence of GAstV‐1 and GAstV‐2, a serological assay capable of simultaneously detecting antibodies against both genotypes would provide a complementary tool for efficient GAstV surveillance.</p><p>VP27 is an important capsid‐derived protein of GAstV and contains major antigenic regions associated with host antibody recognition [<xref rid="bib-0026" ref-type="bibr">26</xref>, <xref rid="bib-0027" ref-type="bibr">27</xref>]. Compared with the precursor protein VP90, the processed capsid proteins may expose antigenic determinants that contribute to the induction of humoral immune responses [<xref rid="bib-0006" ref-type="bibr">6</xref>, <xref rid="bib-0028" ref-type="bibr">28</xref>]. In the present study, VP27 fragments from GAstV‐1 and GAstV‐2 were combined in tandem to generate a recombinant GAstV‐1&amp;2‐VP27 antigen. The recombinant protein exhibited clear reactivity with GAstV‐positive sera from both genotypes, supporting its antigenic suitability as a coating antigen for serological detection. Although the recombinant protein was predominantly expressed in the form of inclusion bodies in the prokaryotic expression system, the obtained protein showed satisfactory antigenic reactivity and could be prepared at relatively high purity, providing a feasible basis for antigen production. The limited folding capacity of prokaryotic expression systems may affect the conformational integrity of recombinant proteins, and strategies, such as protein refolding or fusion with solubility‐enhancing tags, may further improve the biochemical properties of recombinant VP27 [<xref rid="bib-0029" ref-type="bibr">29</xref>]. The optimized induction conditions used in this study also provided a practical basis for recombinant antigen preparation. To the best of our knowledge, this is the first study to construct a tandem VP27 antigen incorporating sequences from both GAstV genotypes for serological detection. This strategy provides a useful framework for the development of serological reagents targeting the two major GAstV genotypes.</p><p>GAstV and DAstV both belong to the genus Avastrovirus within the family Astroviridae, but they are genetically and antigenically distinct viruses with different principal hosts. GAstV mainly infects geese, causing visceral and articular gout in goslings, whereas DAstV mainly infects ducks. Based on the partial RdRp region, the two viruses share only ~53%–67% nucleotide identity, and no serological cross‐reactivity between them has been demonstrated. In the present study, DAstV‐positive serum was included in the specificity panel and gave an OD<sub>450</sub> value below the cutoff (Figure <xref rid="fig-0004" ref-type="fig">4</xref>B), indicating that the ui‐ELISA does not cross‐react with antibodies against DAstV. Cross‐species transmission of astroviruses between ducks and geese has been reported; however, the duck‐origin GAstV strains described to date remain genetically GAstV, sharing ≥ 96% amino acid identity in ORF2 with goose‐origin strains and clustering within the GAstV‐1 or GAstV‐2 lineages and therefore fall within the antigenic spectrum covered by the VP27 fragments used here. It should nevertheless be noted that the present assay was developed and validated for goose serum using an HRP‐conjugated rabbit antigoose IgG conjugate; its application to duck or other avian sera would require a species‐matched conjugate and independent validation.</p><p>Indirect ELISA is sensitive, easy to operate, and field‐deployable, which is important for rapid diagnosis, elimination of infectious sources, and blockade of GAstV transmission. Based on the recombinant GAstV‐1&amp;2‐VP27 antigen, a ui‐ELISA was subsequently established for simultaneous detection of antibodies against GAstV‐1 and GAstV‐2. Checkerboard titration was used to optimize the antigen‐coating concentration and serum dilution, with the optimal conditions selected according to the maximum positive‐to‐negative (P/N) ratio, as previously described [<xref rid="bib-0005" ref-type="bibr">5</xref>, <xref rid="bib-0019" ref-type="bibr">19</xref>, <xref rid="bib-0030" ref-type="bibr">30</xref>]. Based on the selected cutoff value of 0.344, 130 negative serum samples showed negative results, matching the thresholds described in earlier relevant studies [<xref rid="bib-0005" ref-type="bibr">5</xref>, <xref rid="bib-0030" ref-type="bibr">30</xref>]. The ui‐ELISA showed no detectable cross‐reactivity with sera against GPV, ATV, or other tested waterfowl pathogens, indicating satisfactory analytical specificity under the conditions evaluated. The analytical sensitivity of this assay was determined to be a serum dilution of 1:3200, demonstrating that the assay could detect GAstV‐specific antibodies at relatively high serum dilutions. In addition, both intra‐assay and interassay coefficients of variation were below 10%, indicating good repeatability and reproducibility. Collectively, these findings demonstrate that the ui‐ELISA has favorable analytical performance and is suitable for large‐scale serological screening. Nevertheless, the cross‐reactivity panel used in the present study was limited to the pathogens tested, and broader validation involving additional common or cocirculating waterfowl pathogens would further strengthen the assessment of assay specificity.</p><p>Because no validated serological reference standard is currently available for GAstV, the VNT was included as an independent functional comparator. The VNT measures the fraction of antibodies capable of blocking virus infectivity in cell culture, whereas the ui‐ELISA detects binding antibodies directed against the prokaryotically expressed VP27 antigen; the two assays therefore interrogate different, although overlapping, components of the humoral response, and neither can be regarded as a perfect reference for the other.</p><p>Using the VNT as the reference, the ui‐ELISA showed a positive percent agreement of 84.38% (27/32), a negative percent agreement of 100.00% (25/25), an overall agreement of 91.23% (52/57), and a Cohen’s kappa of 0.826, indicating substantial agreement. Of the 32 VNT‐positive sera, 27 were detected by the ui‐ELISA, whereas all 25 VNT‐negative sera were negative in the ui‐ELISA, that is, no false‐positive results were obtained. The complete absence of false‐positive results indicates that a positive ui‐ELISA result is highly reliable, which is of practical importance in the field because it avoids unnecessary culling or movement restrictions triggered by spurious positives. The five VNT‐positive sera that were not detected by the ui‐ELISA most plausibly contained low antibody levels or antibodies directed predominantly against conformational epitopes of the intact virion, particularly the spike domain, that are not fully reproduced by a prokaryotically expressed VP27 antigen rich in linear epitopes; titers close to the VNT cutoff of 1:8 may also have contributed. Consistent with this interpretation, the ui‐ELISA likewise failed to detect 7 of the 468 reference‐positive sera in the 534‐sample panel, again without producing false‐positive results.</p><p>It should be emphasized that the ui‐ELISA is not intended to replace the VNT or to report neutralizing titers. The two assays are complementary and are best used sequentially: the ui‐ELISA, which requires no infectious virus or cell culture, is rapid, inexpensive, and scalable, and is therefore suited to first‐line screening of large numbers of sera and to monitoring seroconversion after infection or vaccination, whereas the VNT remains necessary whenever neutralizing activity or protective immunity must be quantified. Where maximal sensitivity is required, for example, in eradication programs in breeding flocks, sera negative by the ui‐ELISA may be retested by VNT or by the genotype‐specific assays. A further direction will be to evaluate the ui‐ELISA as a quantitative surrogate for the VNT by establishing the relationship between OD<sub>450</sub> (or S/P) values and neutralizing titers in a larger panel of paired sera.</p><p>The practical performance of the ui‐ELISA was further evaluated using 534 clinical serum samples collected from seven goose‐breeding regions in China, including Fujian, Hainan, Shanghai, Guangdong, Zhejiang, Heilongjiang, and Jiangsu. The ui‐ELISA identified 461 of 534 samples (86.33%) as positive. Using the combined results of the GAstV‐1‐ and GAstV‐2‐specific whole‐virus ELISAs established in our laboratory as the reference, 468 samples (87.64%) were seropositive for at least one GAstV genotype, including 357 samples (66.85%) that were positive for antibodies against both GAstV‐1 and GAstV‐2. Among the samples positive for only one genotype, 29 (5.43%) were positive for GAstV‐1 alone, whereas 82 (15.36%) were positive for GAstV‐2 alone. Although molecular prevalence and seroepidemiological findings for GAstV vary among studies, pathogen screening of 682 gout‐affected goose samples collected in Guangdong between 2022 and 2024 revealed a coinfection rate of 52.64% for GAstV‐1 and GAstV‐2, with 42.38% of samples infected by GAstV‐2 alone [<xref rid="bib-0022" ref-type="bibr">22</xref>]. In contrast, testing of 474 suspected samples from Hebei between 2019 and 2021 showed positive rates of 52.53% for GAstV‐2% and 43.46% for GAstV‐1, with a coinfection rate of 30.38% [<xref rid="bib-0012" ref-type="bibr">12</xref>]. At the serological level, indirect ELISA testing of 595 clinical goose serum samples from Jiangsu demonstrated a markedly higher GAstV‐2 antibody positivity rate (71.4%) than that of GAstV‐1 (33.3%), with a dual seropositivity rate of 31.1% [<xref rid="bib-0005" ref-type="bibr">5</xref>]. Such discrepancies may be attributable to differences in sampling time, sample type (tissue or serum), detection method, geographic region, and flock immune status. Nevertheless, these findings further support the predominance of GAstV‐2 exposure while also indicating substantial exposure to GAstV‐1 in the surveyed goose populations. Importantly, the high proportion of dual seropositivity suggests extensive exposure to both genotypes within the surveyed populations. However, dual seropositivity should not be interpreted directly as concurrent infection because antibody detection reflects previous or current exposure rather than necessarily indicating the presence of both viruses at the time of sampling. Further studies are needed to elucidate the potential interactions between GAstV‐1 and GAstV‐2 in disease pathogenesis and to investigate the epidemiological factors underlying the current pattern in China, characterized by the predominance of GAstV‐2 and the persistent circulation of GAstV‐1 at relatively low levels.</p><p>The comparison with genotype‐specific whole‐virus ELISAs further demonstrated the reliability of the ui‐ELISA. The overall agreement between the ui‐ELISA and the combined reference results was 98.69% (527/534), with a Cohen’s kappa coefficient of 0.946, indicating excellent concordance. These findings suggest that the tandem VP27 antigen can effectively capture antibody responses elicited by both GAstV‐1 and GAstV‐2 and that the ui‐ELISA can provide a convenient screening approach without requiring separate testing for the two genotypes. In this context, the ui‐ELISA and the genotype‐specific whole‐virus ELISAs can be considered complementary rather than interchangeable tools: the ui‐ELISA is suitable for rapid and broad serological screening, whereas the genotype‐specific assays can be used for subsequent characterization of the GAstV genotype associated with seropositivity.</p><p>Compared with relatively time‐consuming methods such as IFA and VNT, the ui‐ELISA offers simple operation, relatively high throughput, and a small serum volume requirement, making it potentially useful for large‐scale epidemiological investigations and monitoring of antibody responses following infection or vaccination. Several limitations of the present study should nevertheless be acknowledged. First, the serum samples were collected from only seven regions in China, and the sample distribution among regions was not uniform. Therefore, the observed seroprevalence should not be considered representative of the national prevalence of GAstV. Larger and more geographically diverse serum collections will be needed to provide a more comprehensive assessment of GAstV serum epidemiology in China. Second, the ui‐ELISA is designed for simultaneous detection of antibodies against GAstV‐1 and GAstV‐2 but does not distinguish between the two genotypes. This limitation is inherent to its role as a broad screening assay; genotype‐specific information can be obtained by subsequent testing with the GAstV‐1‐ and GAstV‐2‐specific whole‐virus ELISAs established in our laboratory. Future studies should therefore focus on expanding the geographic coverage of validation samples, evaluating the assay in additional epidemiological settings, and further assessing its performance in monitoring vaccine‐induced antibody responses. A residual limitation is that the reference status of a subset of the 220‐serum panel was corroborated, although not defined, by our in‐house genotype‐specific whole‐virus ELISAs. All positive sera were independently confirmed by qRT‐PCR and genotyping, and all negative sera originated from geese with no history of GAstV exposure that were consistently qRT‐PCR negative. To verify that the cutoff value was not affected by the inclusion of these samples, we rederived it using only the qRT‐PCR‐confirmed subset and obtained an identical value, indicating that the estimates are robust.</p></sec><sec id="sec-0021"><title>5. Conclusions</title><p>A tandem GAstV‐1&amp;2‐VP27 recombinant antigen was successfully constructed and used to develop a ui‐ELISA for the simultaneous serological detection of antibodies against GAstV‐1 and GAstV‐2. The assay exhibited satisfactory specificity, analytical sensitivity, repeatability, and reproducibility and showed excellent concordance with VNT and genotype‐specific whole‐virus ELISA results in clinical serum samples. Serological investigation of 534 goose sera from seven regions of China revealed a high overall GAstV seropositivity rate of 87.64%, with 66.85% of samples showing dual seropositivity for GAstV‐1 and GAstV‐2. The developed ui‐ELISA provides a practical and efficient tool for large‐scale GAstV serological surveillance and may complement genotype‐specific assays in epidemiological investigations and the evaluation of immune responses.</p></sec><sec id="sec-0022"><title>Author Contributions</title><p>
+<bold>Rongchang Liu:</bold> investigation, data collection and analysis, writing – original draft. <bold>Kaizhao Zhang:</bold> study design, investigation, data collection, writing – review and editing. <bold>Siqi Xu:</bold> study design, investigation, data analysis, writing – review and editing. <bold>Jiaxue Zhang:</bold> investigation, data collection. <bold>Houqiang Dong:</bold> data collection. <bold>Qizhang Liang, WeiWei Wang, Nansong Jiang, and Qiuling Fu:</bold> data analysis. <bold>Longfei Cheng, Hongmei Chen, Chunhe Wan, Guanghua Fu</bold>, <bold>and Minhua Sun:</bold> supervision. <bold>Ming Liao and Yu Huang:</bold> conceptualization, funding acquisition, supervision, writing – review and editing.</p></sec><sec id="sec-0024"><title>Funding</title><p>This research was supported by the China Agriculture Research System (Grant CARS‐41‐18), the Guangzhou Municipal Science and Technology Project (Grant 2025A04J0379), the Special Fund for Agro‐scientific Research in the Public Interest (Grant 2024R1066), and the Frontier Exploration Project of Fujian Academy of Agricultural Sciences (Grant XTCXQYTS202612).</p></sec><sec id="sec-0025"><title>Ethics Statement</title><p>This study did not involve the use of live animals; therefore, ethical approval was not required. All serum samples were submitted by licensed veterinarians for other routine diagnostic testing; they were not solicited for this research study. Samples become property of the Fujian Academy of Agricultural Sciences upon receipt.</p></sec><sec sec-type="COI-statement" id="sec-0026"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec id="sec-0029"><title>Supporting Information</title><p>Additional supporting information can be found online in the Supporting Information section.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="link-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting Information</bold> Additional file 1. Optimized VP27 gene sequences of GAstV‐1 and GAstV‐2. Additional file 2. Checkerboard titration results for the optimization of the coating antigen concentration and serum dilution.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="TBED-2026-2277384-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="sec-0023"><title>Acknowledgments</title><p>The authors thank the experts from the China Agriculture Research System for waterfowl for their valuable assistance with sample collection and processing.</p></ack><sec sec-type="data-availability" id="sec-0028"><title>Data Availability Statement</title><p>The data of this study are available in the main figures and tables within the article and in the Supporting Information of this article.</p></sec><ref-list><ref id="bib-0001"><label>1</label><mixed-citation publication-type="journal" id="cit-0001">
+<string-name name-style="western">
+<surname>He</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>L.</given-names>
+</string-name>, et al.<article-title>Epidemiological Investigation of Infectious Diseases in Geese on Mainland China During 2018–2021</article-title>, <source>Transboundary and Emerging Diseases</source>. (<year>2022</year>) <volume>69</volume>, no. 6, <fpage>3419</fpage>–<lpage>3432</lpage>, <pub-id pub-id-type="doi">10.1111/tbed.14699</pub-id>.<pub-id pub-id-type="pmid">36088652</pub-id></mixed-citation></ref><ref id="bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cit-0002">
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Dong</surname>
+<given-names>J.</given-names>
+</string-name>, et al.<article-title>Isolation, Characterization, and Comparative Analysis of Two Subtypes of Goose Astrovirus in Guangdong Province, China</article-title>, <source>Microorganisms</source>. (<year>2025</year>) <volume>13</volume>, no. 5, <pub-id pub-id-type="doi">10.3390/microorganisms13051037</pub-id>, <elocation-id>1037</elocation-id>.<pub-id pub-id-type="pmcid">PMC12114045</pub-id><pub-id pub-id-type="pmid">40431208</pub-id></mixed-citation></ref><ref id="bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cit-0003">
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tian</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tang</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Diao</surname>
+<given-names>Y.</given-names>
+</string-name>, <article-title>Isolation and Genomic Characterization of Gosling Gout Caused by a Novel Goose Astrovirus</article-title>, <source>Transboundary and Emerging Diseases</source>. (<year>2018</year>) <volume>65</volume>, no. 6, <fpage>1689</fpage>–<lpage>1696</lpage>, <pub-id pub-id-type="doi">10.1111/tbed.12928</pub-id>.<pub-id pub-id-type="pmid">29920970</pub-id></mixed-citation></ref><ref id="bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cit-0004">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cao</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J.</given-names>
+</string-name>, et al.<article-title>Isolation and Characterization of an Astrovirus Causing Fatal Visceral Gout in Domestic Goslings</article-title>, <source>Emerging Microbes &amp; Infections</source>. (<year>2018</year>) <volume>7</volume>, no. 1, <fpage>1</fpage>–<lpage>11</lpage>, <pub-id pub-id-type="doi">10.1038/s41426-018-0074-5</pub-id>.<pub-id pub-id-type="pmcid">PMC5908792</pub-id><pub-id pub-id-type="pmid">29674726</pub-id></mixed-citation></ref><ref id="bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cit-0005">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wei</surname>
+<given-names>X.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Qian</surname>
+<given-names>J.</given-names>
+</string-name>, et al.<article-title>Establishment and Application of Indirect ELISAs for Detecting Antibodies Against Goose Astrovirus Genotype 1 and 2</article-title>, <source>Vaccines</source>. (<year>2023</year>) <volume>11</volume>, no. 3, <pub-id pub-id-type="doi">10.3390/vaccines11030664</pub-id>, <elocation-id>664</elocation-id>.<pub-id pub-id-type="pmcid">PMC10055997</pub-id><pub-id pub-id-type="pmid">36992248</pub-id></mixed-citation></ref><ref id="bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cit-0006">
+<string-name name-style="western">
+<surname>York</surname>
+<given-names>R. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yousefi</surname>
+<given-names>P. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Bogdanoff</surname>
+<given-names>W.</given-names>
+</string-name>, et al.<article-title>Structural, Mechanistic, and Antigenic Characterization of the Human Astrovirus Capsid</article-title>, <source>Journal of Virology</source>. (<year>2016</year>) <volume>90</volume>, no. 5, <fpage>2254</fpage>–<lpage>2263</lpage>, <pub-id pub-id-type="doi">10.1128/JVI.02666-15</pub-id>.<pub-id pub-id-type="pmcid">PMC4810704</pub-id><pub-id pub-id-type="pmid">26656707</pub-id></mixed-citation></ref><ref id="bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cit-0007">
+<string-name name-style="western">
+<surname>Ykema</surname>
+<given-names>M.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Tao</surname>
+<given-names>Y. J.</given-names>
+</string-name>, <article-title>Structural Insights into the Human Astrovirus Capsid</article-title>, <source>Viruses</source>. (<year>2021</year>) <volume>13</volume>, no. 5, <elocation-id>821</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/v13050821</pub-id><pub-id pub-id-type="pmcid">PMC8147390</pub-id><pub-id pub-id-type="pmid">34062934</pub-id></mixed-citation></ref><ref id="bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cit-0008">
+<string-name name-style="western">
+<surname>Qin</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yin</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>H.</given-names>
+</string-name>, <article-title>Development of Monoclonal Antibodies for GoAstV-2 VP27 Protein and Precise Mapping of Linear Antigenic Epitopes</article-title>, <source>Poultry Science</source>. (<year>2026</year>) <volume>105</volume>, no. 4, <pub-id pub-id-type="doi">10.1016/j.psj.2026.106535</pub-id>, <elocation-id>106535</elocation-id>.<pub-id pub-id-type="pmcid">PMC12882707</pub-id><pub-id pub-id-type="pmid">41621331</pub-id></mixed-citation></ref><ref id="bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cit-0009">
+<string-name name-style="western">
+<surname>Ren</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>W.</given-names>
+</string-name>, et al.<article-title>Identification of Three Novel B Cell Epitopes in ORF2 Protein of the Emerging Goose Astrovirus and Their Application</article-title>, <source>Applied Microbiology and Biotechnology</source>. (<year>2022</year>) <volume>106</volume>, no. 2, <fpage>855</fpage>–<lpage>863</lpage>, <pub-id pub-id-type="doi">10.1007/s00253-021-11711-2</pub-id>.<pub-id pub-id-type="pmid">34921327</pub-id></mixed-citation></ref><ref id="bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cit-0010">
+<string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>D.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Sun</surname>
+<given-names>D.</given-names>
+</string-name>, <article-title>Research Note: The Spatiotemporal Patterns of Goose Astrovirus in China</article-title>, <source>Poultry science</source>. (<year>2022</year>) <volume>101</volume>, <elocation-id>101839</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.psj.2025.105780</pub-id><pub-id pub-id-type="pmcid">PMC12477928</pub-id><pub-id pub-id-type="pmid">40974995</pub-id></mixed-citation></ref><ref id="bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cit-0011">
+<string-name name-style="western">
+<surname>Ren</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ye</surname>
+<given-names>X.</given-names>
+</string-name>, et al.<article-title>Current Situation of Goose Astrovirus in China: A Review</article-title>, <source>Viruses</source>. (<year>2025</year>) <volume>17</volume>, no. 1, <pub-id pub-id-type="doi">10.3390/v17010084</pub-id>, <elocation-id>1420</elocation-id>.<pub-id pub-id-type="pmcid">PMC11768540</pub-id><pub-id pub-id-type="pmid">39861873</pub-id></mixed-citation></ref><ref id="bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cit-0012">
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cui</surname>
+<given-names>H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>J.</given-names>
+</string-name>, et al.<article-title>Epidemiological Investigation of Goose Astrovirus in Hebei Province, China, 2019–2021</article-title>, <source>Microorganisms</source>. (<year>2024</year>) <volume>12</volume>, no. 5, <elocation-id>990</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/microorganisms12050990</pub-id><pub-id pub-id-type="pmcid">PMC11123679</pub-id><pub-id pub-id-type="pmid">38792819</pub-id></mixed-citation></ref><ref id="bib-0013"><label>13</label><mixed-citation publication-type="journal" id="cit-0013">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J.</given-names>
+</string-name>, et al.<article-title>Evolutionary and Genotypic Analyses of Goose Astrovirus</article-title>, <source>Poultry Science</source>. (<year>2025</year>) <volume>104</volume>, no. 10, <pub-id pub-id-type="doi">10.1016/j.psj.2025.105511</pub-id>, <elocation-id>105511</elocation-id>.<pub-id pub-id-type="pmcid">PMC12275101</pub-id><pub-id pub-id-type="pmid">40639001</pub-id></mixed-citation></ref><ref id="bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cit-0014">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>Z.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>Q.</given-names>
+</string-name>, et al.<article-title>Isolation, Identification, and Pathogenicity of a Goose Astrovirus 1 Strain From Goslings in Jiangsu Province, China</article-title>, <source>Microbial Pathogenesis</source>. (<year>2025</year>) <volume>200</volume>, <pub-id pub-id-type="doi">10.1016/j.micpath.2025.107324</pub-id>, <elocation-id>107324</elocation-id>.<pub-id pub-id-type="pmid">39864762</pub-id></mixed-citation></ref><ref id="bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cit-0015">
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cui</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>C.</given-names>
+</string-name>, et al.<article-title>Characterization of Natural Co-Infection With Goose Astrovirus Genotypes I and II in Gout Affected Goslings</article-title>, <source>Avian Pathology</source>. (<year>2024</year>) <volume>53</volume>, no. 2, <fpage>146</fpage>–<lpage>153</lpage>, <pub-id pub-id-type="doi">10.1080/03079457.2023.2295341</pub-id>.<pub-id pub-id-type="pmid">38088166</pub-id></mixed-citation></ref><ref id="bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cit-0016">
+<string-name name-style="western">
+<surname>Yuan</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Meng</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Qi</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ai</surname>
+<given-names>W.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Y.</given-names>
+</string-name>, <article-title>Establishment and Application of Rapid Diagnosis for Reverse Transcription-Quantitative PCR of Newly Emerging Goose-Origin Nephrotic Astrovirus in China</article-title>, <source>Msphere</source>. (<year>2018</year>) <volume>3</volume>, no. 6, <fpage>e00380</fpage>–<lpage>e00318</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/mSphere.00380-18</pub-id><pub-id pub-id-type="pmcid">PMC6222047</pub-id><pub-id pub-id-type="pmid">30404934</pub-id></mixed-citation></ref><ref id="bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cit-0017">
+<string-name name-style="western">
+<surname>Yu</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>K.</given-names>
+</string-name>, et al.<article-title>A Simple and Rapid Diagnostic Method to Detect New Goose Astrovirus Using Reverse-Transcription Loop-Mediated Isothermal Amplification</article-title>, <source>3 Biotech</source>. (<year>2020</year>) <volume>10</volume>, no. 1, <elocation-id>20</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s13205-019-2006-z</pub-id><pub-id pub-id-type="pmcid">PMC6908526</pub-id><pub-id pub-id-type="pmid">31879584</pub-id></mixed-citation></ref><ref id="bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cit-0018">
+<string-name name-style="western">
+<surname>Wan</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>L.</given-names>
+</string-name>, et al.<article-title>Specific Detection of the Novel Goose Astrovirus Using a TaqMan Real-Time RT-PCR Technology</article-title>, <source>Microbial Pathogenesis</source>. (<year>2019</year>) <volume>137</volume>, <pub-id pub-id-type="doi">10.1016/j.micpath.2019.103766</pub-id>, <elocation-id>103766</elocation-id>.<pub-id pub-id-type="pmid">31580957</pub-id></mixed-citation></ref><ref id="bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cit-0019">
+<string-name name-style="western">
+<surname>He</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sun</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>X.</given-names>
+</string-name>, et al.<article-title>Development of an Indirect Competitive ELISA Method Based on ORF2 Detecting the Antibodies of Novel Goose Astrovirus</article-title>, <source>Journal of Virological Methods</source>. (<year>2023</year>) <volume>311</volume>, <pub-id pub-id-type="doi">10.1016/j.jviromet.2022.114643</pub-id>, <elocation-id>114643</elocation-id>.<pub-id pub-id-type="pmid">36332715</pub-id></mixed-citation></ref><ref id="bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cit-0020">
+<string-name name-style="western">
+<surname>Ren</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>X.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>W.</given-names>
+</string-name>, et al.<article-title>A Peptide-Based ELISA for Detection of Antibodies Against Novel Goose Astrovirus Type 1</article-title>, <source>Journal of Virological Methods</source>. (<year>2023</year>) <volume>312</volume>, <pub-id pub-id-type="doi">10.1016/j.jviromet.2022.114646</pub-id>, <elocation-id>114646</elocation-id>.<pub-id pub-id-type="pmid">36356679</pub-id></mixed-citation></ref><ref id="bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cit-0021">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Development of Monoclonal Antibodies Against Goose Astrovirus 2 ORF2 Protein and Establishment of an Indirect Competitive ELISA Detection Method</article-title>, <source>Journal of Virological Methods</source>. (<year>2026</year>) <volume>340</volume>, <pub-id pub-id-type="doi">10.1016/j.jviromet.2025.115306</pub-id>, <elocation-id>115306</elocation-id>.<pub-id pub-id-type="pmid">41271110</pub-id></mixed-citation></ref><ref id="bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cit-0022">
+<string-name name-style="western">
+<surname>Xiang</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Sun</surname>
+<given-names>M.</given-names>
+</string-name>, et al.<article-title>Isolation, Identification, and Epidemiological Characteristics of Goose Astrovirus Causing Acute Gout in Guangdong Province, China</article-title>, <source>Poultry Science</source>. (<year>2024</year>) <volume>103</volume>, no. 10, <pub-id pub-id-type="doi">10.1016/j.psj.2024.104143</pub-id>, <elocation-id>104143</elocation-id>.<pub-id pub-id-type="pmcid">PMC11367137</pub-id><pub-id pub-id-type="pmid">39128392</pub-id></mixed-citation></ref><ref id="bib-0023"><label>23</label><mixed-citation publication-type="journal" id="cit-0023">
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>L.</given-names>
+</string-name>, et al.<article-title>Development and Application of a Dual RT-QPCR Assay for Differentiating of Goose Astrovirus Genotypes 1 and 2</article-title>, <source>Research in Veterinary Science</source>. (<year>2025</year>) <volume>193</volume>, <pub-id pub-id-type="doi">10.1016/j.rvsc.2025.105753</pub-id>, <elocation-id>105753</elocation-id>.<pub-id pub-id-type="pmid">40505587</pub-id></mixed-citation></ref><ref id="bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cit-0024">
+<string-name name-style="western">
+<surname>Lv</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Z.</given-names>
+</string-name>, et al.<article-title>A Monoclonal Antibody-Based Indirect Competitive ELISA for Detecting Goose Astrovirus Antibodies</article-title>, <source>Veterinary Sciences</source>. (<year>2026</year>) <volume>13</volume>, no. 1, <pub-id pub-id-type="doi">10.3390/vetsci13010059</pub-id>, <elocation-id>59</elocation-id>.<pub-id pub-id-type="pmcid">PMC12846494</pub-id><pub-id pub-id-type="pmid">41600715</pub-id></mixed-citation></ref><ref id="bib-0025"><label>25</label><mixed-citation publication-type="journal" id="cit-0025">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Gao</surname>
+<given-names>S.</given-names>
+</string-name>, et al.<article-title>Core Antigenic Advantage Domain–Based ELISA to Detect Antibody Against Novel Goose Astrovirus in Breeding Geese</article-title>, <source>Applied Microbiology and Biotechnology</source>. (<year>2022</year>) <volume>106</volume>, no. 5-6, <fpage>2053</fpage>–<lpage>2062</lpage>, <pub-id pub-id-type="doi">10.1007/s00253-022-11852-y</pub-id>.<pub-id pub-id-type="pmid">35254499</pub-id></mixed-citation></ref><ref id="bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cit-0026">
+<string-name name-style="western">
+<surname>Ykema</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ye</surname>
+<given-names>K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Xun</surname>
+<given-names>M.</given-names>
+</string-name>, et al.<article-title>Human Astrovirus Capsid Protein Releases a Membrane Lytic Peptide Upon Trypsin Maturation</article-title>, <source>Journal of Virology</source>. (<year>2023</year>) <volume>97</volume>, no. 8, <pub-id pub-id-type="doi">10.1128/jvi.00802-23</pub-id>, <elocation-id>e80223</elocation-id>.<pub-id pub-id-type="pmcid">PMC10506485</pub-id><pub-id pub-id-type="pmid">37504573</pub-id></mixed-citation></ref><ref id="bib-0027"><label>27</label><mixed-citation publication-type="journal" id="cit-0027">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pan</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>Y.</given-names>
+</string-name>, et al.<article-title>Proteolytic Processing of the Capsid Precursor by Trypsin Is Essential for Porcine Astrovirus Infectivity and Isolation In Vitro</article-title>, <source>Veterinary Microbiology</source>. (<year>2025</year>) <volume>307</volume>, <pub-id pub-id-type="doi">10.1016/j.vetmic.2025.110598</pub-id>, <elocation-id>110598</elocation-id>.<pub-id pub-id-type="pmid">40505338</pub-id></mixed-citation></ref><ref id="bib-0028"><label>28</label><mixed-citation publication-type="journal" id="cit-0028">
+<string-name name-style="western">
+<surname>De Benedictis</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Schultz-Cherry</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Burnham</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Cattoli</surname>
+<given-names>G.</given-names>
+</string-name>, <article-title>Astrovirus Infections in Humans and Animals – Molecular Biology, Genetic Diversity, and Interspecies Transmissions</article-title>, <source>Infection, Genetics and Evolution</source>. (<year>2011</year>) <volume>11</volume>, no. 7, <fpage>1529</fpage>–<lpage>1544</lpage>, <pub-id pub-id-type="doi">10.1016/j.meegid.2011.07.024</pub-id>.<pub-id pub-id-type="pmcid">PMC7185765</pub-id><pub-id pub-id-type="pmid">21843659</pub-id></mixed-citation></ref><ref id="bib-0029"><label>29</label><mixed-citation publication-type="journal" id="cit-0029">
+<string-name name-style="western">
+<surname>Bhat</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Senthamizh</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kedare</surname>
+<given-names>M. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Patra</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Revolutionizing Recombinant Protein Production in Prokaryotic Platforms-Methodologies and Advances</article-title>, <source>Enzyme and Microbial Technology</source>. (<year>2026</year>) <volume>193</volume>, <pub-id pub-id-type="doi">10.1016/j.enzmictec.2025.110778</pub-id>, <elocation-id>110778</elocation-id>.<pub-id pub-id-type="pmid">41207077</pub-id></mixed-citation></ref><ref id="bib-0030"><label>30</label><mixed-citation publication-type="journal" id="cit-0030">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ye</surname>
+<given-names>W.</given-names>
+</string-name>, et al.<article-title>Genomic and Epidemiological Characteristics Provide Insights Into the Phylogeographic Spread of Goose Astrovirus in China</article-title>, <source>Transboundary and Emerging Diseases</source>. (<year>2022</year>) <volume>69</volume>, no. 5, <fpage>e1865</fpage>–<lpage>e1876</lpage>, <pub-id pub-id-type="doi">10.1111/tbed.14522</pub-id>.<pub-id pub-id-type="pmid">35301812</pub-id></mixed-citation></ref></ref-list></back></article>
