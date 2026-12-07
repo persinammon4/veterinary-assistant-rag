@@ -5,12 +5,6 @@ import shutil
 from datasketch import MinHash, MinHashLSH
 import re
 
-DB_URL = "data/veterinary_pmc.db"
-DB_URL_BACKUP = "data/veterinary_pmc_backup.db"
-
-shutil.copy(DB_URL, DB_URL_BACKUP)
-
-
 def get_shingles(text, shingle_size=5):
     """Convert article text into sets of consecutive word shingles."""
     words = re.findall(r"\b[a-z0-9]+\b", (text or "").lower())
@@ -44,9 +38,12 @@ def jaccard_similarity(set1, set2):
 
     return len(set1 & set2) / len(set1 | set2)
 
-def drop_rows():
+def drop_rows(db_url):
 
-    conn = sqlite3.connect(DB_URL)
+    db_url_backup = f"{db_url.split(".db")[0]}_backup.db"
+    shutil.copy(db_url, db_url_backup)
+
+    conn = sqlite3.connect(db_url)
     cursor = conn.cursor()
 
     try:

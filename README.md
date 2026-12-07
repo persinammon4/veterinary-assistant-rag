@@ -12,12 +12,11 @@ Run `streamlit run app.py` to ask the LLM questions.
 
 With Docker:
 
-`docker build -t veterinary-rag . `
-
 `docker compose up -d --build`
 
-`docker exec -it ollama ollama pull qwen2.5:7b`
+`docker compose exec ollama ollama pull qwen2.5:7b`
 
-Check connection from Streamlit:
+To check that the LLM has been pulled,
+`docker compose exec ollama ollama list`
 
-`docker exec -it veterinary-app python -c "import ollama; c=ollama.Client(host='http://ollama:11434'); print(c.list())"`
+Go to `localhost:8501` for running app.

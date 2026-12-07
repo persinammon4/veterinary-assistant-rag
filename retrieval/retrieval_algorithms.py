@@ -29,18 +29,6 @@ from rank_bm25 import BM25Okapi
 from .generate_embeddings import encode, load_encoder, get_device
 
 
-DATABASE_URL = "data/veterinary_pmc.db"
-
-# Override with the VET_RAG_INDEX / VET_RAG_CHUNK_IDS environment variables
-# to try a different index without editing code.
-FAISS_INDEX_PATH = os.environ.get(
-    "VET_RAG_INDEX", "data/indexes/veterinary_hnsw.index"
-)
-
-CHUNK_IDS_PATH = os.environ.get(
-    "VET_RAG_CHUNK_IDS", "data/indexes/chunk_ids.npy"
-)
-
 QUERY_MODEL = "ncbi/MedCPT-Query-Encoder"
 
 ARTICLE_MODEL = "ncbi/MedCPT-Article-Encoder"
@@ -80,7 +68,7 @@ def parse_tags(value):
     return parsed if isinstance(parsed, list) else []
 
 
-def load_documents(db_path=DATABASE_URL):
+def load_documents(db_path):
 
     conn = sqlite3.connect(db_path)
 
@@ -387,9 +375,9 @@ class Retriever:
 
 @lru_cache(maxsize=None)
 def get_default_retriever(
-    db_path=DATABASE_URL,
-    index_path=FAISS_INDEX_PATH,
-    chunk_ids_path=CHUNK_IDS_PATH
+    db_path,
+    index_path,
+    chunk_ids_path
 ):
     """Load the production corpus and FAISS index once per process."""
 
@@ -404,25 +392,25 @@ def get_default_retriever(
 # Backward-compatible module-level API
 # ============================================================
 
-def bm25_search(query, top_k=10):
-
-    return get_default_retriever().bm25_search(query, top_k=top_k)
-
-
-def dense_search(query, top_k=10):
-
-    return get_default_retriever().dense_search(query, top_k=top_k)
+def bm25_search(db_path, index_path, chunk_ids_path, query, top_k=10):
+    return get_default_retriever(db_path, index_path, chunk_ids_path).bm25_search(query, top_k=top_k)
 
 
-def hybrid_search(query, top_k=10, candidate_k=50, rrf_k=60):
+def dense_search(db_path, index_path, chunk_ids_path, query, top_k=10):
 
-    return get_default_retriever().hybrid_search(
+    return get_default_retriever(db_path, index_path, chunk_ids_path).dense_search(query, top_k=top_k)
+
+
+def hybrid_search(db_path, index_path, chunk_ids_path, query, top_k=10, candidate_k=50, rrf_k=60):
+
+    return get_default_retriever(db_path, index_path, chunk_ids_path).hybrid_search(
         query, top_k=top_k, candidate_k=candidate_k, rrf_k=rrf_k
     )
 
 
-def rerank_search(query, top_k=10, candidate_k=50):
+def rerank_search(db_path, index_path, chunk_ids_path, query, top_k=10, candidate_k=50):
 
-    return get_default_retriever().rerank_search(
+    return get_default_retriever(db_path, index_path, chunk_ids_path).rerank_search(
         query, top_k=top_k, candidate_k=candidate_k
     )
+

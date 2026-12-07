@@ -7,9 +7,10 @@ import numpy as np
 from transformers import AutoTokenizer, AutoModel
 import faiss
 from tqdm import tqdm
+from pathlib import Path
 
 
-DATABASE_URL = "data/veterinary_pmc.db"
+
 QUERY_MODEL = "ncbi/MedCPT-Query-Encoder"
 ARTICLE_MODEL = "ncbi/MedCPT-Article-Encoder"
 
@@ -127,14 +128,15 @@ def encode(
     )
 
 
-def generate_embeddings():
+def generate_embeddings(db_name, db_url):
     # Configure model
     article_tokenizer, article_model = load_encoder(ARTICLE_MODEL)
 
     device = next(article_model.parameters()).device
 
     # Determine number of documents
-    conn = sqlite3.connect(DATABASE_URL)
+    conn = sqlite3.connect(db_url)
+    
 
     total = conn.execute("""
         SELECT COUNT(*)
@@ -155,8 +157,14 @@ def generate_embeddings():
     index.hnsw.efSearch = 64
 
     # Persist embeddings without loading everything into RAM
+    path = Path(f"data/document_embeddings_data/{db_name}.npy")
+    path.parent.mkdir(parents=True, exist_ok=True)
+
+    if not path.exists() or path.stat().st_size == 0:
+        np.save(path, np.array([]))
+    
     embeddings_file = np.lib.format.open_memmap(
-        "data/document_embeddings.npy",
+        f"data/document_embeddings_data/{db_name}.npy",
         mode="w+",
         dtype=np.float32,
         shape=(total, dimension)
@@ -235,12 +243,12 @@ def generate_embeddings():
     # Save FAISS index
     faiss.write_index(
         index,
-        "data/veterinary_hnsw.index"
+        f"data/veterinary_hnsw_{db_name}.index"
     )
 
     # Save ID mapping
     np.save(
-        "data/chunk_ids.npy",
+        f"data/chunk_ids_{db_name}.npy",
         np.array(chunk_ids)
     )
 

@@ -55,9 +55,7 @@ import numpy as np
 from sentence_transformers import SentenceTransformer
 from datetime import date, datetime, timedelta
 
-embedding_model = SentenceTransformer(
-    "BAAI/bge-small-en-v1.5"
-)
+embedding_model = None
 
 
 
@@ -357,15 +355,14 @@ def extract_tags(text):
 # DATABASE
 # ==================================================
 
-def initialize_database():
+def initialize_database(db_path):
 
-    Path(DB_PATH).parent.mkdir(
+    Path(db_path).parent.mkdir(
         parents=True,
         exist_ok=True
     )
 
-    conn = sqlite3.connect(DB_PATH)
-
+    conn = sqlite3.connect(db_path)
     conn.execute("PRAGMA foreign_keys = ON")
 
     conn.execute("PRAGMA journal_mode = WAL")
@@ -1675,6 +1672,72 @@ def process_article(
 # DATABASE STATISTICS
 # ==================================================
 
+def print_statistics_dbpath(db_path):
+
+    conn = sqlite3.connect(db_path)
+
+    article_count = conn.execute(
+        "SELECT COUNT(*) FROM articles"
+    ).fetchone()[0]
+
+    chunk_count = conn.execute(
+        "SELECT COUNT(*) FROM chunks"
+    ).fetchone()[0]
+
+    type_counts = conn.execute(
+        """
+        SELECT article_type, COUNT(*)
+        FROM articles
+        GROUP BY article_type
+        ORDER BY COUNT(*) DESC
+        """
+    ).fetchall()
+
+    species_counts = conn.execute("""
+        SELECT j.value, COUNT(*)
+        FROM articles AS a,
+            json_each(a.species) AS j
+        GROUP BY j.value
+        ORDER BY COUNT(*) DESC
+    """).fetchall()
+
+    logger.info("=" * 55)
+
+    logger.info("INGESTION COMPLETE")
+
+    logger.info(
+        "Total articles: %d",
+        article_count
+    )
+
+    logger.info(
+        "Total chunks: %d",
+        chunk_count
+    )
+
+    logger.info("ARTICLE TYPES:")
+
+    for article_type, count in type_counts:
+
+        logger.info(
+            "  %s: %d",
+            article_type,
+            count
+        )
+
+    logger.info("ARTICLE SPECIES TAGS:")
+
+    for species, count in species_counts:
+
+        logger.info(
+            "  %s: %d",
+            species,
+            count
+        )
+
+    logger.info("=" * 55)
+
+
 def print_statistics(conn):
 
     article_count = conn.execute(
@@ -1695,13 +1758,13 @@ def print_statistics(conn):
     ).fetchall()
 
     species_counts = conn.execute("""
-        SELECT species_name, COUNT(*)
-        FROM articles,
-            json_each(articles.species)
-        GROUP BY species_name
+        SELECT j.value, COUNT(*)
+        FROM articles AS a,
+            json_each(a.species) AS j
+        GROUP BY j.value
         ORDER BY COUNT(*) DESC
     """).fetchall()
-    
+
     logger.info("=" * 55)
 
     logger.info("INGESTION COMPLETE")
@@ -1764,6 +1827,13 @@ def main():
     )
 
     parser.add_argument(
+        "--db-path",
+        type=str,
+        default=DB_PATH,
+        help="Path to the SQLite database"
+    )
+
+    parser.add_argument(
         "--chunk-size",
         type=int,
         default=512
@@ -1791,6 +1861,15 @@ def main():
 
     args = parser.parse_args()
 
+    global embedding_model
+
+    if args.variable_length_chunks:
+        logger.info("Loading embedding model for adaptive chunking...")
+
+        embedding_model = SentenceTransformer(
+            "BAAI/bge-small-en-v1.5"
+        )
+
     if args.max_articles < 0:
 
         parser.error(
@@ -1808,7 +1887,7 @@ def main():
         exist_ok=True
     )
 
-    conn = initialize_database()
+    conn = initialize_database(args.db_path)
 
     journals = (
         load_journal_list(
@@ -1921,3 +2000,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

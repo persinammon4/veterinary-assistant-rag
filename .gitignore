@@ -5,3 +5,5 @@ __pycache__/
 # SQLite temporary files
 *.db-shm
 *.db-wal
+
+data/raw/*
