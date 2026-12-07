@@ -1,13 +1,19 @@
 
 import ollama
 import json
+import os
 
 
 MODEL_NAME = "qwen2.5:7b"
-
-# Context window in tokens; must fit the system prompt, case, evidence and
-# the JSON answer.
 NUM_CTX = 16384
+
+# Connect to the Ollama Docker container
+OLLAMA_HOST = os.getenv(
+    "OLLAMA_BASE_URL",
+    "http://ollama:11434"
+)
+
+client = ollama.Client(host=OLLAMA_HOST)
 
 
 def generate_differentials(
@@ -22,7 +28,7 @@ def generate_differentials(
     evidence: list of retrieved passage dictionaries.
     """
 
-    # Build evidence context.
+    # Build evidence context
     evidence_context = []
 
     for i, item in enumerate(evidence):
@@ -42,7 +48,6 @@ def generate_differentials(
 
     context = "\n\n".join(evidence_context)
 
-    # Prompt the LLM.
     system_prompt = """
     You are a veterinary literature research assistant.
 
@@ -76,11 +81,9 @@ def generate_differentials(
 
     {clinical_query}
 
-
     RETRIEVED VETERINARY LITERATURE:
 
     {context}
-
 
     TASK:
 
@@ -120,7 +123,7 @@ def generate_differentials(
     }}
     """
 
-    response = ollama.chat(
+    response = client.chat(
         model=model,
         messages=[
             {
@@ -135,10 +138,6 @@ def generate_differentials(
         format="json",
         options={
             "temperature": 0.1,
-            # Ollama's default context is 2048 tokens and it silently drops
-            # the start of longer prompts. Eight 512-word passages are
-            # ~5.5k tokens, so the case text and the top-ranked evidence
-            # were being cut off.
             "num_ctx": NUM_CTX
         },
         keep_alive="30m"
@@ -148,6 +147,7 @@ def generate_differentials(
 
     try:
         result = json.loads(content)
+
     except json.JSONDecodeError:
         result = {
             "abstain": True,

@@ -233,3 +233,13 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+def ask_database_count():
+    #     if not Path(pre_path).is_file():
+    #     sys.exit(f"Database not found: {pre_path}")
+
+    # if not Path(clean_path).is_file():
+    #     sys.exit(f"Database not found: {clean_path}")
+
+    # pre = connect(pre_path)
+    pass
