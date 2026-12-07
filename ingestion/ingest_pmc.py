@@ -50,6 +50,17 @@ from botocore.config import Config
 from lxml import etree
 from tqdm import tqdm
 
+import numpy as np
+
+from sentence_transformers import SentenceTransformer
+from datetime import date, datetime, timedelta
+
+embedding_model = SentenceTransformer(
+    "BAAI/bge-small-en-v1.5"
+)
+
+
+
 
 # ==================================================
 # CONFIGURATION
@@ -406,7 +417,7 @@ def initialize_database():
             breeds TEXT,
             conditions TEXT,
 
-            token_count INTEGER,
+            word_count INTEGER,
 
             UNIQUE (
                 pmcid,
@@ -450,74 +461,105 @@ def initialize_database():
 # PMC ARTICLE DISCOVERY
 # ==================================================
 
-def search_pmc(query, max_articles):
+def normalize_publication_date(pub_date):
+    formats = [
+        "%Y %b %d",  # 2025 Mar 28
+        "%Y %b",     # 2025 Mar
+        "%Y",        # 2025
+        "%Y/%m/%d",  # 2025/03/28
+        "%Y-%m-%d", # 2025-03-28
+    ]
 
+    for fmt in formats:
+        try:
+            parsed_date = datetime.strptime(pub_date.strip(), fmt)
+            return parsed_date.strftime("%Y/%m/%d")
+        except ValueError:
+            continue
+
+    raise ValueError(f"Unrecognized publication date: {pub_date}")
+
+def search_pmc_helper(query, start_date, end_date):
     url = f"{EUTILS}/esearch.fcgi"
+    params = {
+        "db": "pmc",
+        "term": (
+            f'({query}) AND '
+            f'("{start_date}"[PDAT] : "{end_date}"[PDAT])'
+        ),
+        "retmode": "json",
+        "retmax": 10000,
+        "sort": "pub_date",
+        "tool": "veterinary_rag",
+        "email": EMAIL,
+    }
 
+    response = session.get(url, params=params, timeout=60)
+    response.raise_for_status()
+
+    data = response.json()["esearchresult"]
+    ids = data["idlist"]
+
+    if not ids:
+        return [], None
+
+    last_date = normalize_publication_date(get_publication_date(ids[-1]))
+
+    logger.info(
+        "Retrieved %d IDs between %s and %s. Last publication date: %s",
+        len(ids),
+        start_date,
+        end_date,
+        last_date,
+    )
+
+    return ids, last_date
+
+
+
+def search_pmc(query, max_articles):
     results = []
+    seen_ids = set()
 
-    retstart = 0
+    start_date = "1900/01/01"
+    end_date = date.today().strftime("%Y/%m/%d")
 
     while True:
-
-        params = {
-            "db": "pmc",
-            "term": query,
-            "retmode": "json",
-            "retmax": PAGE_SIZE,
-            "retstart": retstart,
-            "tool": "veterinary_rag",
-            "email": EMAIL,
-        }
-
-        response = session.get(
-            url,
-            params=params,
-            timeout=60
-        )
-
-        response.raise_for_status()
-
-        data = response.json()["esearchresult"]
-
-        ids = data["idlist"]
-
-        total = int(data["count"])
-
-        results.extend(ids)
-
-        logger.info(
-            "PMC search: %d / %d",
-            len(results),
-            total
-        )
-
-        if max_articles > 0:
-            results = results[:max_articles]
-
-        retstart += len(ids)
-
-        if not ids:
-            break
-
-        if retstart >= total:
-            break
-
-        # ESearch has a 10,000-record result limit.
-        if retstart >= 10000:
-            logger.warning(
-                "Reached ESearch limit. "
-                "Split the query by publication date."
+        try:
+            result_ids, last_date = search_pmc_helper(
+                query,
+                start_date,
+                end_date
             )
-            break
 
-        if max_articles > 0 and len(results) >= max_articles:
-            break
+            if not result_ids or not last_date:
+                break
 
-        time.sleep(REQUEST_DELAY)
+            # Add only IDs we haven't already retrieved.
+            for pmcid in result_ids:
+                if pmcid not in seen_ids:
+                    results.append(pmcid)
+                    seen_ids.add(pmcid)
+
+            if max_articles > 0 and len(results) >= max_articles:
+                results = results[:max_articles]
+                break
+
+            # Move the search window backward.
+            next_end_date = (
+                datetime.strptime(last_date, "%Y/%m/%d").date()
+                - timedelta(days=1)
+            )
+
+            if next_end_date < date(1900, 1, 1):
+                break
+
+            end_date = next_end_date.strftime("%Y/%m/%d")
+        except Exception as e:
+            logger.exception("Error during PMC search: %s", e)
+            return results
 
     return results
-
 
 # ==================================================
 # JOURNAL FILTER
@@ -857,7 +899,7 @@ def parse_sections(root):
     return [
         {
             "section": section,
-            "text": "\n".join(paragraphs)
+            "text": paragraphs
         }
         for section, paragraphs in section_content.items()
     ]
@@ -1183,9 +1225,108 @@ def calculate_content_hash(text):
     ).hexdigest()
 
 
+# method for handling over 10,000 by starting off at pmcid where left off
+def get_publication_date(pmcid):
+    response = session.get(
+        f"{EUTILS}/esummary.fcgi",
+        params={
+            "db": "pmc",
+            "id": pmcid,
+            "retmode": "json",
+            "tool": "veterinary_rag",
+            "email": EMAIL,
+        },
+        timeout=60,
+    )
+
+    response.raise_for_status()
+
+    data = response.json()["result"]
+    uid = data["uids"][0]
+
+    return data[uid]["pubdate"]
+
 # ==================================================
 # CHUNKING
 # ==================================================
+
+
+
+def calculate_variable_chunks(
+    paragraphs,
+    similarity_threshold=0.65,
+    min_chunk_size=100,
+    overlap=5,
+    split=5
+):
+    chunks = []
+
+    for paragraph in paragraphs:
+
+        sentences = re.split(
+            r'(?<=[.!?])\s+',
+            paragraph.strip()
+        )
+
+        sentences = [
+            s.strip() for s in sentences if s.strip()
+        ]
+
+        if not sentences:
+            continue
+
+        embeddings = embedding_model.encode(
+            sentences,
+            normalize_embeddings=True
+        )
+
+        max_chunk_size = max(
+            min_chunk_size,
+            int(sum(len(s.split()) for s in sentences) / split)
+        )
+
+        current_chunk = []
+        word_count = 0
+
+        for i, sentence in enumerate(sentences):
+
+            sentence_words = len(sentence.split())
+
+            similarity = (
+                float(np.dot(embeddings[i - 1], embeddings[i]))
+                if i > 0 else 1.0
+            )
+
+            should_split = (
+                current_chunk
+                and word_count >= min_chunk_size
+                and (
+                    similarity < similarity_threshold
+                    or word_count + sentence_words > max_chunk_size
+                )
+            )
+
+            if should_split:
+
+                chunks.append(" ".join(current_chunk))
+
+                current_chunk = (
+                    current_chunk[-overlap:]
+                    if overlap > 0 else []
+                )
+
+                word_count = sum(
+                    len(s.split()) for s in current_chunk
+                )
+
+            current_chunk.append(sentence)
+            word_count += sentence_words
+
+        if current_chunk:
+            chunks.append(" ".join(current_chunk))
+
+    return chunks
+
 
 def chunk_text(
     text,
@@ -1243,7 +1384,8 @@ def process_article(
     journal_filter,
     chunk_size,
     overlap,
-    include_human_uncertain=False
+    include_human_uncertain=False,
+    variable_length=False
 ):
 
     try:
@@ -1300,7 +1442,7 @@ def process_article(
 
         abstract = extract_abstract(root)
 
-        sections = parse_sections(root)
+        sections = parse_sections(root) # a list in text
 
         if not sections:
 
@@ -1312,10 +1454,9 @@ def process_article(
             return 0
 
         all_text = " ".join(
-            section["text"]
+            " ".join(section["text"])
             for section in sections
         )
-
         # Extract article-level tags.
 
         article_text = (
@@ -1452,19 +1593,22 @@ def process_article(
 
         for section in sections:
 
-            expanded = expand_abbreviations(
-                section["text"]
-            )
-
+            expanded = [expand_abbreviations(paragraph) for paragraph in section["text"]]
+            expanded_concat = " ".join(expanded)
             section_tags = extract_tags(
-                expanded
+                expanded_concat
             )
 
-            chunks = chunk_text(
-                expanded,
-                chunk_size,
-                overlap
-            )
+            if variable_length:
+                chunks = calculate_variable_chunks(
+                    expanded,                    
+                )
+            else:
+                chunks = chunk_text(
+                    expanded_concat,
+                    chunk_size,
+                    overlap
+                )
 
             for index, chunk in enumerate(chunks):
 
@@ -1479,7 +1623,7 @@ def process_article(
                         species,
                         breeds,
                         conditions,
-                        token_count
+                        word_count
                     )
                     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
                     """,
@@ -1550,14 +1694,14 @@ def print_statistics(conn):
         """
     ).fetchall()
 
-    species_counts = conn.execute(
-        """
-        SELECT species, COUNT(*)
-        FROM articles
-        GROUP BY species
-        """
-    ).fetchall()
-
+    species_counts = conn.execute("""
+        SELECT species_name, COUNT(*)
+        FROM articles,
+            json_each(articles.species)
+        GROUP BY species_name
+        ORDER BY COUNT(*) DESC
+    """).fetchall()
+    
     logger.info("=" * 55)
 
     logger.info("INGESTION COMPLETE")
@@ -1611,6 +1755,12 @@ def main():
         "--max-articles",
         type=int,
         default=500
+    )
+
+    parser.add_argument(
+        "--variable-length-chunks",
+        action="store_true",
+        help="Enable semantic variable-length chunking"
     )
 
     parser.add_argument(
@@ -1738,7 +1888,7 @@ def main():
             overlap=args.overlap,
             include_human_uncertain=(
                 args.include_human_uncertain
-            )
+            ), variable_length=args.variable_length_chunks
         )
 
         if chunks > 0:

@@ -4,7 +4,7 @@ import json
 import os
 
 
-MODEL_NAME = "qwen2.5:7b"
+MODEL_NAME = "qwen2.5:7b" # move this to the Docker file
 NUM_CTX = 16384
 
 # Connect to the Ollama Docker container

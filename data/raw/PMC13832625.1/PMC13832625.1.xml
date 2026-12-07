@@ -1,0 +1,487 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="age70246" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Anim Genet</journal-id><journal-id journal-id-type="iso-abbrev">Anim Genet</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8605704</journal-id><journal-id journal-id-type="publisher-id">AGE</journal-id><journal-title-group><journal-title>Animal Genetics</journal-title></journal-title-group><issn pub-type="ppub">0268-9146</issn><issn pub-type="epub">1365-2052</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13832625</article-id><article-id pub-id-type="pmcid-ver">PMC13832625.1</article-id><article-id pub-id-type="pmcaid">13832625</article-id><article-id pub-id-type="pmcaiid">13832625</article-id><article-id pub-id-type="pmid">43130416</article-id><article-id pub-id-type="doi">10.1002/age.70246</article-id><article-id pub-id-type="publisher-id">AGE70246</article-id><article-id pub-id-type="other">AGE-26-00345</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Recurrent Inversion Harbouring Exon 2 of the <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">EDA</italic>
+</styled-content> Gene in Dogs With X‐Linked Hypohidrotic Ectodermal Dysplasia</article-title></title-group><contrib-group><contrib id="age70246-cr-0001" contrib-type="author"><name name-style="western"><surname>Perret</surname><given-names initials="AC">Assami‐Carina</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0000-4119-1956</contrib-id><xref rid="age70246-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="age70246-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="age70246-cr-0002" contrib-type="author"><name name-style="western"><surname>Schneiter</surname><given-names initials="M">Melvin</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0006-8766-4089</contrib-id><xref rid="age70246-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="age70246-cr-0003" contrib-type="author"><name name-style="western"><surname>Rietmann</surname><given-names initials="SJ">Stefan J.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0004-0932-552X</contrib-id><xref rid="age70246-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="age70246-cr-0004" contrib-type="author"><name name-style="western"><surname>Åhman</surname><given-names initials="S">Susanne</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-0553-5536</contrib-id><xref rid="age70246-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="age70246-cr-0005" contrib-type="author"><name name-style="western"><surname>Kaufmann</surname><given-names initials="R">Ronnie</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0961-0705</contrib-id><xref rid="age70246-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="age70246-cr-0006" contrib-type="author"><name name-style="western"><surname>Drögemüller</surname><given-names initials="M">Michaela</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9378-7903</contrib-id><xref rid="age70246-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="age70246-cr-0007" contrib-type="author"><name name-style="western"><surname>Jagannathan</surname><given-names initials="V">Vidhya</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8155-0041</contrib-id><xref rid="age70246-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="age70246-cr-0008" contrib-type="author" corresp="yes"><name name-style="western"><surname>Leeb</surname><given-names initials="T">Tosso</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0553-4880</contrib-id><xref rid="age70246-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>tosso.leeb@unibe.ch</email></address></contrib><contrib id="age70246-cr-0009" contrib-type="author" corresp="yes"><name name-style="western"><surname>Kiener</surname><given-names initials="S">Sarah</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2714-2370</contrib-id><xref rid="age70246-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>sarah.kiener@unibe.ch</email></address></contrib></contrib-group><aff id="age70246-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Institute of Genetics, Vetsuisse Faculty</named-content>
+<institution>University of Bern</institution>
+<city>Bern</city>
+<country country="CH">Switzerland</country>
+</aff><aff id="age70246-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Graduate School for Cellular and Biomedical Sciences</named-content>
+<institution>University of Bern</institution>
+<city>Bern</city>
+<country country="CH">Switzerland</country>
+</aff><aff id="age70246-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>VetaDerm Veterinärklinik</institution>
+<city>Lund</city>
+<country country="SE">Sweden</country>
+</aff><aff id="age70246-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Veterinary Teaching Hospital, The Koret School of Veterinary Medicine</named-content>
+<institution>The Hebrew University of Jerusalem</institution>
+<city>Rehovot</city>
+<country country="IL">Israel</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Tosso Leeb (<email>tosso.leeb@unibe.ch</email>)<break/>
+Sarah Kiener (<email>sarah.kiener@unibe.ch</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>03</day><month>12</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>12</month><year>2026</year></pub-date><volume>57</volume><issue seq="201">6</issue><issue-id pub-id-type="pmc-issue-id">526463</issue-id><issue-id pub-id-type="doi">10.1002/age.v57.6</issue-id><elocation-id>e70246</elocation-id><history><date date-type="rev-recd"><day>19</day><month>10</month><year>2026</year></date><date date-type="received"><day>19</day><month>10</month><year>2026</year></date><date date-type="accepted"><day>27</day><month>11</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>03</day><month>12</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>04</day><month>12</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-12-04 10:03:04.950"><day>04</day><month>12</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Animal Genetics</italic> published by John Wiley &amp; Sons Ltd on behalf of Stichting International Foundation for Animal Genetics.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="AGE-57-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:AGE-57-0.pdf"/><abstract><title>ABSTRACT</title><p>X‐linked hypohidrotic ectodermal dysplasia (XHED) is characterized by hypotrichosis, missing or abnormally shaped teeth, and a lack of diverse eccrine glands. It is caused by variants in the <italic toggle="no">EDA</italic> gene encoding ectodysplasin A, a signalling protein that is involved in the induction of ectodermal appendages during fetal development. In this study, we re‐investigated one previously published family of dogs with XHED together with two new XHED families comprising a total of six affected dogs. RNA analyses established that <italic toggle="no">EDA</italic> transcripts in the affected dogs lacked the sequence encoded by exon 2. However, unexpectedly, illumina short‐read whole genome sequencing did not show any alteration of the genomic DNA sequence of exon 2 and its flanking splice sites. Subsequently, PacBio long‐read sequencing revealed that the affected dogs carry a ~3.2 kb genomic inversion that includes exon 2 of the <italic toggle="no">EDA</italic> gene and renders the <italic toggle="no">EDA</italic> gene non‐functional. The flanking haplotypes differed between families indicating that independent recurrent inversion events had taken place in each family. The canine <italic toggle="no">EDA</italic> gene contains two nearly identical partial LINE‐1 elements that flank exon 2 in a head‐to‐head orientation. The presence of these inverted repeats increases the probability of non‐homologous crossing‐over events that mediates these recurrent inversions. Our study illustrates the improved sensitivity of long‐read sequencing to detect structural variants, which may cause diseases or other inherited phenotypes.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="age70246-kwd-0001"><styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Canis lupus familiaris</italic>
+</styled-content></kwd><kwd id="age70246-kwd-0002">dermatology</kwd><kwd id="age70246-kwd-0003">long read sequencing</kwd><kwd id="age70246-kwd-0004">precision medicine</kwd><kwd id="age70246-kwd-0005">repetitive sequence</kwd><kwd id="age70246-kwd-0006">structural variant</kwd><kwd id="age70246-kwd-0007">whole genome sequencing</kwd></kwd-group><counts><fig-count count="3"/><table-count count="0"/><page-count count="8"/><word-count count="4700"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:03.12.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="age70246-body-0001"><sec id="age70246-sec-0001"><label>1</label><title>Introduction</title><p>Hypohidrotic ectodermal dysplasia (HED) is a heterogenous syndrome in humans. Patients have sparse or absent hair, abnormal dentition characterised by partially missing teeth and remaining teeth exhibiting a distinctive pointed morphology, as well as a deficiency in various exocrine glands, notably sweat glands, resulting in heat intolerance (Reyes‐Reali et al. <xref rid="age70246-bib-0023" ref-type="bibr">2018</xref>). Other names for this phenotype are anhidrotic ectodermal dysplasia, or Christ–Siemens–Touraine syndrome (Wright et al. <xref rid="age70246-bib-0036" ref-type="bibr">2019</xref>).</p><p>X‐linked HED (XHED), caused by loss‐of‐function variants in the X‐chromosomal <italic toggle="yes">EDA</italic> gene encoding ectodysplasin A, is the most common form found in about 90% of human HED patients (OMIM #305100; Kere et al. <xref rid="age70246-bib-0014" ref-type="bibr">1996</xref>; Reyes‐Reali et al. <xref rid="age70246-bib-0023" ref-type="bibr">2018</xref>; Salas‐Alanis et al. <xref rid="age70246-bib-0027" ref-type="bibr">2015</xref>; Srivastava et al. <xref rid="age70246-bib-0032" ref-type="bibr">1997</xref>; Wohlfart et al. <xref rid="age70246-bib-0035" ref-type="bibr">2016</xref>). Ectodysplasin A is a homotrimeric transmembrane protein with an extracellular TNF‐like signalling domain (Ferguson et al. <xref rid="age70246-bib-0010" ref-type="bibr">1997</xref>). This part of the protein can be released by furin proteases to yield a soluble paracrine signalling factor that induces the formation of different ectodermal appendages such as hair follicles, tooth buds, or sweat glands during fetal development (Mikkola <xref rid="age70246-bib-0021" ref-type="bibr">2009</xref>).</p><p>
+<italic toggle="yes">EDA</italic> variants causing XHED were also reported in mice (Ferguson et al. <xref rid="age70246-bib-0010" ref-type="bibr">1997</xref>; Srivastava et al. <xref rid="age70246-bib-0032" ref-type="bibr">1997</xref>), cattle (OMIA:000543‐9913; Drögemüller et al. <xref rid="age70246-bib-0007" ref-type="bibr">2001</xref>; Drögemüller et al. <xref rid="age70246-bib-0008" ref-type="bibr">2002</xref>; Escouflaire et al. <xref rid="age70246-bib-0009" ref-type="bibr">2019</xref>), a single cat (OMIA:000543‐9685; Rietmann et al. <xref rid="age70246-bib-0025" ref-type="bibr">2024</xref>), and dogs (OMIA:000543‐9615; Casal et al. <xref rid="age70246-bib-0002" ref-type="bibr">2005</xref>; Hadji Rasouliha et al. <xref rid="age70246-bib-0012" ref-type="bibr">2018</xref>; Vasiliadis et al. <xref rid="age70246-bib-0033" ref-type="bibr">2019</xref>; Waluk et al. <xref rid="age70246-bib-0034" ref-type="bibr">2016</xref>). EDA‐deficient dogs have been successfully used as animal models to develop therapies that now benefit human patients (Casal et al. <xref rid="age70246-bib-0001" ref-type="bibr">2007</xref>; Schneider et al. <xref rid="age70246-bib-0029" ref-type="bibr">2018</xref>, <xref rid="age70246-bib-0030" ref-type="bibr">2023</xref>).</p><p>Our group previously reported three XHED affected dogs expressing aberrant <italic toggle="yes">EDA</italic> mRNA transcripts that lacked exon 2 (Waluk et al. <xref rid="age70246-bib-0034" ref-type="bibr">2016</xref>). Short‐read illumina whole genome sequencing had failed to reveal the causal genomic variant. Somewhat unexpectedly, the genomic sequence of exon 2 including its flanking splice sites was present without any detectable variants in short‐read genome sequence data of the affected dogs (Waluk et al. <xref rid="age70246-bib-0034" ref-type="bibr">2016</xref>). In the present study, we re‐investigated these dogs using long‐read whole‐genome sequencing and analysed two additional families from different breeds and geographic origins. The aim of the investigation was the elucidation of the causal genetic variants for the XHED phenotype.</p></sec><sec sec-type="methods" id="age70246-sec-0002"><label>2</label><title>Methods</title><sec id="age70246-sec-0003"><label>2.1</label><title>Animal Selection</title><p>This study included 6 XHED affected and 34 unaffected dogs from three different families, termed A, B, and C. Family A comprised three affected mixed‐breed dogs originating in Israel that had been reported previously (Waluk et al. <xref rid="age70246-bib-0034" ref-type="bibr">2016</xref>). Family B consisted of eight Labrador Retrievers originating in Sweden. The family included two unaffected parents and a litter with two affected male puppies and four unaffected puppies (3 male/1 female). Family C comprised a total of 29 Otterhounds originating in the UK and the US. We had access to a single affected male dog, 9 unaffected littermates (4 male/5 female), the unaffected parents, and 17 unaffected more distant relatives. We designated the six affected dogs from the three families as cases A‐1, A‐2, A‐3, B‐1, B‐2, and C‐1 (Table <xref rid="age70246-supitem-0001" ref-type="supplementary-material">S1</xref>).</p></sec><sec id="age70246-sec-0004"><label>2.2</label><title>
+<styled-content style="fixed-case" toggle="no">DNA</styled-content> Extraction</title><p>EDTA‐blood samples were obtained from all dogs in the study and genomic DNA was isolated using the Maxwell RSC Whole Blood Kit and a Maxwell RSC 48 instrument (Promega, Dübendorf, Switzerland). Extracted DNA samples were stored at −20°C. Samples were processed in the VET_GEN_BERN collection of the Vetsuisse Biobank.</p></sec><sec id="age70246-sec-0005"><label>2.3</label><title>Illumina Short‐Read Whole Genome Sequencing</title><p>PCR‐free DNA libraries with insert sizes of approximately 400 bp were generated from genomic DNA of cases A‐1, A‐2, A‐3 (described in Waluk et al. <xref rid="age70246-bib-0034" ref-type="bibr">2016</xref>), and cases B‐1 and C‐1. The libraries were sequenced on Illumina HiSeq 2000, HiSeq 3000, or NovaSeq 6000 instruments (Illumina, San Diego, CA, USA), achieving 13×–30× coverage. Case A‐1 was sequenced with 2 × 100 bp, the other cases with 2 × 150 bp chemistry. The resulting reads were aligned to the UU_Cfam_GSD_1.0 reference genome assembly supplemented with Y‐chromosome sequences from ROS_Cfam_1.0 (Meadows et al. <xref rid="age70246-bib-0020" ref-type="bibr">2023</xref>). All sequence data are publicly available at the European Nucleotide Archive and accession numbers are given in Table <xref rid="age70246-supitem-0001" ref-type="supplementary-material">S1</xref>.</p></sec><sec id="age70246-sec-0006"><label>2.4</label><title>Pacific Biosciences Long‐Read Whole Genome Sequencing</title><p>Cases B‐1 and C‐1 were sequenced with a standard SMRTbell HiFi WGS library on a PacBio Revio instrument using one SMRT cell per library (Pacific Biosciences, Menlo Park, CA, USA). For case A‐1, due to low quality and quantity of the available input DNA, two libraries were combined: a standard SMRTbell HiFi WGS library (barcode bc2153), which yielded only 126 474 HiFi reads, and a PacBio Ampli‐Fi library (barcode bc2161), which yielded 11 942 078 HiFi reads. Both libraries were barcoded, pooled and sequenced together on a single SMRT cell and de‐multiplexed with Lima v26.2.1 (Pacific Biosciences), then aligned independently and merged with SAMtools v1.13 merge for downstream analysis (Danecek et al. <xref rid="age70246-bib-0004" ref-type="bibr">2021</xref>). PacBio HiFi reads were aligned to the UU_Cfam_GSD_1.0 reference genome assembly supplemented with Y‐chromosome sequences from ROS_Cfam_1.0 (Meadows et al. <xref rid="age70246-bib-0020" ref-type="bibr">2023</xref>) using minimap2 v2.20 (Li <xref rid="age70246-bib-0016" ref-type="bibr">2018</xref>) with the ‐ax map‐hifi ‐Y preset and per‐sample read groups. Alignments were coordinate‐sorted with SAMtools and assessed with Qualimap v2.2.1 (Okonechnikov et al. <xref rid="age70246-bib-0022" ref-type="bibr">2016</xref>; mean coverageData, std coverageData, mean mapping quality) and SAMtools stats (reads mapped, average length). Per‐sample statistics are given in Table <xref rid="age70246-supitem-0001" ref-type="supplementary-material">S1</xref>.</p></sec><sec id="age70246-sec-0007"><label>2.5</label><title>Variant Calling and Filtering</title><p>Single nucleotide and small indel variants were called using the GATK Haplotype Caller in gVCF mode as previously described (Jagannathan et al. <xref rid="age70246-bib-0013" ref-type="bibr">2019</xref>; McKenna et al. <xref rid="age70246-bib-0019" ref-type="bibr">2010</xref>). NCBI annotation release 106 and the SnpEff software were used to predict the functional effects of the called variants (Cingolani et al. <xref rid="age70246-bib-0003" ref-type="bibr">2012</xref>). Variants with a SnpEff predicted impact of “high” or “moderate” were considered protein changing.</p><p>A Nextflow (<styled-content style="fixed-case" toggle="no">DSL2</styled-content>; Di Tommaso et al. <xref rid="age70246-bib-0006" ref-type="bibr">2017</xref>) workflow was used to call structural variants from the three aligned <styled-content style="fixed-case" toggle="no">BAM</styled-content>‐files with two callers, Sawfish v2.2.1 (Saunders et al. <xref rid="age70246-bib-0028" ref-type="bibr">2025</xref>) and Sniffles2 v2.7.3 (Smolka et al. <xref rid="age70246-bib-0031" ref-type="bibr">2024</xref>). For Sawfish, per‐sample <styled-content style="fixed-case" toggle="no">SV</styled-content> discovery (sawfish discover, default parameters) was followed by joint genotyping across the three samples (sawfish joint‐call) to produce a three‐sample <styled-content style="fixed-case" toggle="no">VCF</styled-content>. In parallel, Sniffles2 was run per sample (sniffles ‐‐input &lt;bam&gt; ‐‐reference &lt;ref&gt;) to emit per‐sample <styled-content style="fixed-case" toggle="no">VCFs</styled-content> and .snf population signature files, which were merged with sniffles ‐‐input &lt;snfs&gt; into a three‐sample joint callset. Both tools were executed inside Apptainer containers to ensure reproducibility. The Nextflow workflow, container definitions, and analysis scripts used to produce these callsets are available at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://github.com/vetsuisse-unibe/dog-hifi-sv-nf" ext-link-type="uri">https://github.com/vetsuisse‐unibe/dog‐hifi‐sv‐nf</ext-link>.</p></sec><sec id="age70246-sec-0008"><label>2.6</label><title>
+<styled-content style="fixed-case" toggle="no">WGS</styled-content> Data Visualization</title><p>For detection of structural variants affecting the <italic toggle="yes">EDA</italic> gene, the corresponding short‐read and long‐read alignments were visually inspected in the Integrative Genomics Viewer (IGV) (Robinson et al. <xref rid="age70246-bib-0026" ref-type="bibr">2011</xref>).</p></sec><sec id="age70246-sec-0009"><label>2.7</label><title>
+<styled-content style="fixed-case" toggle="no">RT</styled-content>‐<styled-content style="fixed-case" toggle="no">PCR</styled-content> and Sanger Sequencing</title><p>The analysis of <italic toggle="yes">EDA</italic> transcripts from cases A‐1, A‐2 and A‐3 was described previously (Waluk et al. <xref rid="age70246-bib-0034" ref-type="bibr">2016</xref>). For cases B‐1 and C‐1, total RNA was isolated from skin biopsies using the RNeasy Fibrous Tissue Mini kit (Qiagen, Steinhausen, Switzerland). Reverse transcription reactions were performed using Super Script IV Reverse Transcriptase (Thermo Fisher Scientific, Reinach, Switzerland). The analyses were then performed with a forward primer in exon 1 (CTACCTAGAGTTGCGCTCCG) and reverse primers in exon 5 (TGGTTTTCTCGAGGTCCAGC) or exon 8 (TGTAGTTGGTCTTGCCGGTC). RT‐PCR conditions were as described previously (Waluk et al. <xref rid="age70246-bib-0034" ref-type="bibr">2016</xref>). Amplicons were visualized using a 5200 Fragment Analyzer System (Agilent, Santa Clara, CA, USA), treated with exonuclease I and shrimp alkaline phosphatase, and analysed by direct Sanger sequencing on an ABI 3730 capillary sequencer (Thermo Fisher Scientific). Sanger sequence data were analysed with Sequencher 5.1 (GeneCodes, Ann Arbor, MI, USA).</p></sec><sec id="age70246-sec-0010"><label>2.8</label><title>Targeted Genotyping of the Genomic Inversion</title><p>PCR primer pairs using a common forward and two different allele‐specific reverse primers were designed that enable genotyping of the inversion on genomic DNA. Genotyping was performed in two separate reactions for the wildtype and the mutant allele. The sequences of the primers were: EDA_F, CCCTCTCCCCGATGCAAAAA; EDA_R_wt, ACCTGAGCCCATCTTCTCCA, and EDA_R_inv, TCTGGATCTGGCTACTGGCA. Primer combination EDA_F and EDA_R_wt yielded a 2991 bp amplicon on the wildtype allele. Primer combination EDA_F and EDA_R_inv yielded a 3116 bp amplicon on the mutant allele. PCR reactions were set up with 10–50 ng of template DNA in a volume of 50 μL using PrimeSTAR GXL DNA polymerase according to the manufacturer's instructions (Takara Bio Europe, Saint‐Germain‐en‐Laye, France). Thermal cycling was done for 30 cycles of 10 s at 98°C, 15 s at 61°C, and 3 min at 68°C. Amplicons were visualized using a 5200 Fragment Analyzer System (Agilent, Santa Clara, CA, USA).</p></sec></sec><sec sec-type="results" id="age70246-sec-0011"><label>3</label><title>Results</title><sec id="age70246-sec-0012"><label>3.1</label><title>Clinical Phenotype</title><p>All six affected dogs were male and displayed the typical XHED phenotype, mainly characterised by sparse or absent hair and dentition changes with several missing molars and the remaining teeth exhibiting altered pointed shapes (Figure <xref rid="age70246-fig-0001" ref-type="fig">1</xref>).</p><fig position="float" fig-type="FIGURE" id="age70246-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Clinical phenotype. (a, b) Sparse haircoat and altered dentition in a mixed breed dog (case A‐1). The photos were previously published in Waluk et al. (<xref rid="age70246-bib-0034" ref-type="bibr">2016</xref>). (c) Sparse hair coat and typical pattern of hairlessness on the head in an affected Labrador Retriever puppy (case B‐1). (d–f) Affected Otterhound, case C‐1. (d) Characteristic pattern of alopecia on the back at 6 months of age. (e) Affected Otterhound puppy next to an unaffected littermate. (f) Sparse hair coat at 30 months years of age.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="AGE-57-0-g001.webp"/></fig></sec><sec id="age70246-sec-0013"><label>3.2</label><title>Genetic Analyses</title><p>Analysis of illumina short‐read whole genome sequencing data of cases B‐1 and C‐1 failed to reveal any plausible candidate causal variants for the XHED phenotype, similar to what we had previously experienced with cases A‐1, A‐2, and A‐3 (Waluk et al. <xref rid="age70246-bib-0034" ref-type="bibr">2016</xref>).</p><p>Analysis of <italic toggle="yes">EDA</italic> mRNA transcripts in cases B‐1 and C‐1 by RT‐PCR on skin RNA followed by Sanger sequencing of the cDNA amplicons demonstrated that both dogs expressed transcripts lacking the 103 nucleotides encoded by exon 2, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001014770.3">NM_001014770.3</ext-link>:r.385_487del. The alteration at the transcript level exactly resembled the previously published findings in cases A‐1, A‐2, and A‐3 (Waluk et al. <xref rid="age70246-bib-0034" ref-type="bibr">2016</xref>). The change at the transcript level is predicted to induce a frame‐shift resulting in translation of a shortened non‐functional protein, lacking the furin processing sites, the collagen‐like domain, and the entire C‐terminal receptor‐binding domain, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="NP_001014770.1">NP_001014770.1</ext-link>:p.(M129Vfs*112).</p><p>We then sequenced the genomes of cases A‐1, B‐1, and C‐1 with Pacific Biosciences HiFi long reads. The long‐read data revealed a structural variant that the short‐read data had missed (Table <xref rid="age70246-supitem-0002" ref-type="supplementary-material">S2</xref>). All three dogs had a genomic inversion of ~3.2 kb that included exon 2 of the <italic toggle="yes">EDA</italic> gene (Figure <xref rid="age70246-fig-0002" ref-type="fig">2</xref>). The inversion breakpoints were located within two partial LINE‐1 elements, which are in opposite orientation in the dog genome. These two sequence elements are highly homologous and share 99.4% identity over 2203 bp. The only differences between the two copies in the reference genome assembly are three single nucleotide substitutions and two indels within microsatellite repeats. Due to the sequence identity in the flanking repeats, it is impossible to determine the true breakpoints of the inversion events. Following HGVS nomenclature conventions (3′‐rule), the inversion in all three dogs was designated as <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NC_049260.1">NC_049260.1</ext-link>:g.54,582,559_54,585,741inv.</p><fig position="float" fig-type="FIGURE" id="age70246-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Details of the genomic inversion. (a) IGV screenshots with illumina short‐read alignments of cases A‐1, B‐1, and C‐1 to the UU_Cfam_GSD_1.0 reference genome. A 16 kb window corresponding to ChrX:54,576,001–54,592,000 is shown. Locations of the two inverted LINE‐1 copies are indicated with blue arrows. The inversion cannot be seen in these data. (b) Same window showing PacBio long‐read alignments. Due to the extended region of sequence identity between the two repeats, PacBio reads were mapped twice to both repeats with resulting increase in coverage. Soft‐clipped regions at the end of the repeats are due to the inversion. A local <italic toggle="yes">de novo</italic> assembly of the PacBio reads yielded the sequence of the mutant allele. The 255 bp deletion in the middle of the inverted region corresponds to a polymorphic SINE element. The same deletion is also present in unaffected dogs and represents an independent older structural variant. (c) Genomic organization of the <italic toggle="yes">EDA</italic> gene. Exons are not drawn to scale. (d) Details of the wildtype allele. (e) The inversion between the two inverted repeats flips exon 2 and renders the <italic toggle="yes">EDA</italic> gene non‐functional. PCR primer pairs for genotyping are indicated in red.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="AGE-57-0-g003.webp"/></fig><p>The haplotypes flanking the inverted sequence differed between the three sequenced dogs. This indicates that the mutant chromosomes were not inherited from a common ancestor, but rather arose by independent recurrent mutation events.</p><p>We genotyped all available samples from families B and C for the inversion. The mother of cases B‐1 and B‐2 was heterozygous and transmitted the inverted allele to her affected sons. The inverted allele was not detectable in genomic DNA from white blood cells of the mother of case C‐1. This indicates that the inversion event happened de novo either in the germline of the mother or during early embryonic development of case C‐1 (Figure <xref rid="age70246-fig-0003" ref-type="fig">3</xref>).</p><fig position="float" fig-type="FIGURE" id="age70246-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Pedigrees and genotypes at the inversion in families B and C. In family B, the mutant allele was transmitted by the mother to her affected sons and a heterozygous unaffected daughter. The inversion event in family C must have arisen by a de novo mutation event in the germline of the mother or during early embryonic development in the affected son. Seventeen additional, more distantly related members of family C were also genotyped and none of them had the inverted allele.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="AGE-57-0-g002.webp"/></fig></sec></sec><sec sec-type="discussion" id="age70246-sec-0014"><label>4</label><title>Discussion</title><p>This study identified a ~3.2 kb genomic inversion harbouring exon 2 of the <italic toggle="yes">EDA</italic> gene as causal genetic variant in dogs with XHED. The variant was classified as pathogenic according to the ACMG/AMP and AVCG v2 criteria (Richards et al. <xref rid="age70246-bib-0024" ref-type="bibr">2015</xref>; Desmet et al. <xref rid="age70246-bib-0005" ref-type="bibr">2026</xref>; Table <xref rid="age70246-supitem-0003" ref-type="supplementary-material">S3</xref>). Different flanking haplotypes in affected dogs with different genetic backgrounds strongly suggest that independent recurrent inversion events must have taken place in the three investigated families. The inversion events were facilitated by two nearly identical LINE‐1 sequence elements that are arranged in a head‐to‐head orientation in the canine genome. Comparable inversions with intragenic breakpoints that disrupt gene function and cause inherited diseases were previously reported, for example, in the <italic toggle="yes">F8</italic> gene in human patients with hemophilia A (Lakich et al. <xref rid="age70246-bib-0015" ref-type="bibr">1993</xref>) or in the <italic toggle="yes">MSH2</italic> gene in humans with Lynch syndrome (Liu et al. <xref rid="age70246-bib-0017" ref-type="bibr">2016</xref>). Known examples in dogs also include hemophilia A and the <italic toggle="yes">F8</italic> gene (Lozier et al. <xref rid="age70246-bib-0018" ref-type="bibr">2002</xref>) or sensory neuropathy in Border Collies caused by a large 6.5 Mb inversion disrupting the <italic toggle="yes">FAM134B</italic> gene (Forman et al. <xref rid="age70246-bib-0011" ref-type="bibr">2016</xref>).</p><p>
+<italic toggle="yes">EDA</italic> is one of the largest genes in the genome with sizes of 423 kb in humans and 442 kb in dogs. The huge size and high repeat content probably facilitate structural rearrangements. In a human patient with XHED, a genomic deletion including exon 2 of the <italic toggle="yes">EDA</italic> gene occurred between two highly homologous LINE‐1 elements that were orientated in a head‐to‐tail arrangement (Wohlfart et al. <xref rid="age70246-bib-0035" ref-type="bibr">2016</xref>). A large ~3.8 Mb inversion with breakpoints in the first introns of <italic toggle="yes">EDA</italic> and <italic toggle="yes">XIST</italic> was found in a female cattle with XHED (Escouflaire et al. <xref rid="age70246-bib-0009" ref-type="bibr">2019</xref>). The authors hypothesised that disruption of <italic toggle="yes">EDA</italic> was the primary cause for the XHED phenotype, while disruption of <italic toggle="yes">XIST</italic> led to preferential inactivation of the wildtype X chromosome and therefore expression of a typical XHED phenotype in a heterozygous female animal.</p><p>Inversions between inverted homologous sequences are a known disease mechanism. It seems likely that the risk for these potentially deleterious inversions is positively correlated with increasing size and sequence homology of inverted repeats in the genome. At the same time, the sensitivity to detect such inversions decreases with increasing size and sequence homology of the inverted repeats. Inversions between inverted repeats can reliably be detected from paired‐end short‐read WGS data, if the size of the flanking repeats is smaller than the size of the library molecules (300–500 bp). However, in the present case, with nearly identical genomic repeats of more than 2 kb in size, long‐read sequencing proved to be essential in defining the inversion at the genomic level. This example also underscores the value of analyses at the transcript level. Demonstration of the altered <italic toggle="yes">EDA</italic> transcripts had been the only means of associating the XHED phenotype in the affected dogs to the <italic toggle="yes">EDA</italic> gene in our earlier study (Waluk et al. <xref rid="age70246-bib-0034" ref-type="bibr">2016</xref>).</p><p>In conclusion, long‐read sequencing revealed recurrent instances of an intragenic inversion event harbouring exon 2 of the <italic toggle="yes">EDA</italic> gene in dogs with XHED. The inversion events were facilitated by highly homologous partial LINE‐1 sequences that flank the exon in an inverted head‐to‐head orientation. This study empirically validates that functionally relevant structural variants may easily be missed by conventional short‐read whole genome sequencing.</p></sec><sec id="age70246-sec-0022"><title>Author Contributions</title><p>
+<bold>Assami‐Carina Perret:</bold> investigation, writing – review and editing. <bold>Melvin Schneiter:</bold> investigation, writing – review and editing. <bold>Stefan J. Rietmann:</bold> investigation, writing – review and editing. <bold>Susanne Åhman:</bold> resources, writing – review and editing. <bold>Ronnie Kaufmann:</bold> resources, writing – review and editing. <bold>Michaela Drögemüller:</bold> resources, writing – review and editing. <bold>Vidhya Jagannathan:</bold> data curation, writing – review and editing. <bold>Tosso Leeb:</bold> conceptualization, visualization, writing – original draft, writing – review and editing. <bold>Sarah Kiener:</bold> conceptualization, investigation, writing – review and editing.</p></sec><sec id="age70246-sec-0016"><title>Funding</title><p>The authors have nothing to report.</p></sec><sec id="age70246-sec-0017"><title>Ethics Statement</title><p>The affected dogs in this study were privately owned. Blood samples and skin biopsies for diagnostic purposes were collected with the consent of their owners. The collection of blood samples from healthy control dogs was approved by the “Cantonal Committee for Animal Experiments” (Canton of Bern; permit BE94/2022).</p></sec><sec sec-type="conclusions" id="age70246-sec-0018"><title>Consent</title><p>Consent of the dog owners was obtained for the use of samples and data in this study.</p></sec><sec sec-type="COI-statement" id="age70246-sec-0019"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="age70246-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S1:</bold> Details of the affected dogs and associated WGS data.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="AGE-57-0-s003.xlsx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="age70246-supitem-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S2:</bold> Structural variants in 3 affected dogs.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="AGE-57-0-s002.xlsx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="age70246-supitem-0003" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S3:</bold> Classification of the variant according to ACMG/AMP or AVCG v2 criteria.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="AGE-57-0-s001.xlsx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="age70246-sec-0015"><title>Acknowledgements</title><p>The authors would like to thank all dog owners, breeders, and veterinarians who provided samples, information, and photos, in particular Sara Porter and Dr. Joellen Gregory. We acknowledge excellent technical support from Isabella Aebi‐Huber and Carmen Rodriguez. We also thank the Next Generation Sequencing Platform of the University of Bern for performing whole‐genome sequencing experiments and the Interfaculty Bioinformatics Unit for providing high‐performance computing infrastructure. We acknowledge the DBVDC consortium, the Dog10K genomes project, and all researchers who deposited dog or wolf whole genome sequencing data into public databases. Open access publishing facilitated by Universitat Bern, as part of the Wiley ‐ Universitat Bern agreement via the Consortium Of Swiss Academic Libraries.</p></ack><sec sec-type="data-availability" id="age70246-sec-0021"><title>Data Availability Statement</title><p>The genome sequence data were submitted to the European Nucleotide Archive (ENA). All accession numbers are listed in Table <xref rid="age70246-supitem-0001" ref-type="supplementary-material">S1</xref>. The Nextflow workflow, container definitions, and analysis scripts are available at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://github.com/vetsuisse-unibe/dog-hifi-sv-nf" ext-link-type="uri" specific-use="software is-supplemented-by">https://github.com/vetsuisse‐unibe/dog‐hifi‐sv‐nf</ext-link>.</p></sec><ref-list content-type="cited-references" id="age70246-bibl-0001"><title>References</title><ref id="age70246-bib-0001"><mixed-citation publication-type="journal" id="age70246-cit-0001">
+<string-name name-style="western">
+<surname>Casal</surname>, <given-names>M. L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Lewis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. A.</given-names>
+<surname>Mauldin</surname>
+</string-name>, et al. <year>2007</year>. “<article-title>Significant Correction of Disease After Postnatal Administration of Recombinant Ectodysplasin A in Canine X‐Linked Ectodermal Dysplasia</article-title>.” <source>American Journal of Human Genetics</source>
+<volume>81</volume>: <fpage>1050</fpage>–<lpage>1056</lpage>. <pub-id pub-id-type="doi">10.1086/521988</pub-id>.<pub-id pub-id-type="pmcid">PMC2265652</pub-id><pub-id pub-id-type="pmid">17924345</pub-id></mixed-citation></ref><ref id="age70246-bib-0002"><mixed-citation publication-type="journal" id="age70246-cit-0002">
+<string-name name-style="western">
+<surname>Casal</surname>, <given-names>M. L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Scheidt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Rhodes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. S.</given-names>
+<surname>Henthorn</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Werner</surname>
+</string-name>. <year>2005</year>. “<article-title>Mutation Identification in a Canine Model of X‐Linked Ectodermal Dysplasia</article-title>.” <source>Mammalian Genome</source>
+<volume>16</volume>: <fpage>524</fpage>–<lpage>531</lpage>. <pub-id pub-id-type="doi">10.1007/s00335-004-2463-4</pub-id>.<pub-id pub-id-type="pmcid">PMC3330241</pub-id><pub-id pub-id-type="pmid">16151697</pub-id></mixed-citation></ref><ref id="age70246-bib-0003"><mixed-citation publication-type="journal" id="age70246-cit-0003">
+<string-name name-style="western">
+<surname>Cingolani</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Platts</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. L.</given-names>
+<surname>Wang</surname>
+</string-name>, et al. <year>2012</year>. “<article-title>A Program for Annotating and Predicting the Effects of Single Nucleotide Polymorphisms, SnpEff</article-title>.” <source>Fly</source>
+<volume>6</volume>, no. <issue>2</issue>: <fpage>80</fpage>–<lpage>92</lpage>. <pub-id pub-id-type="doi">10.4161/FLY.19695</pub-id>.<pub-id pub-id-type="pmcid">PMC3679285</pub-id><pub-id pub-id-type="pmid">22728672</pub-id></mixed-citation></ref><ref id="age70246-bib-0004"><mixed-citation publication-type="journal" id="age70246-cit-0004">
+<string-name name-style="western">
+<surname>Danecek</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Bonfield</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Liddle</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Twelve Years of SAMtools and BCFtools</article-title>.” <source>GigaScience</source>
+<volume>10</volume>: <elocation-id>giab008</elocation-id>. <pub-id pub-id-type="doi">10.1093/gigascience/giab008</pub-id>.<pub-id pub-id-type="pmcid">PMC7931819</pub-id><pub-id pub-id-type="pmid">33590861</pub-id></mixed-citation></ref><ref id="age70246-bib-0005"><mixed-citation publication-type="journal" id="age70246-cit-0005">
+<string-name name-style="western">
+<surname>Desmet</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Ferrari</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Abitbol</surname>
+</string-name>, et al. <year>2026</year>. “<article-title>The Animal Variant Classification Guidelines v2: An Update With New Criteria and Improved Clarifications</article-title>.” <source>Animal Genetics</source>
+<volume>57</volume>: <elocation-id>e70197</elocation-id>. <pub-id pub-id-type="doi">10.1002/age.70197</pub-id>.<pub-id pub-id-type="pmcid">PMC13545154</pub-id><pub-id pub-id-type="pmid">42698066</pub-id></mixed-citation></ref><ref id="age70246-bib-0006"><mixed-citation publication-type="journal" id="age70246-cit-0006">
+<string-name name-style="western">
+<surname>Di Tommaso</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Chatzou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. W.</given-names>
+<surname>Floden</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. P.</given-names>
+<surname>Barja</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Palumbo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Notredame</surname>
+</string-name>. <year>2017</year>. “<article-title>Nextflow Enables Reproducible Computational Workflows</article-title>.” <source>Nature Biotechnology</source>
+<volume>35</volume>: <fpage>316</fpage>–<lpage>319</lpage>. <pub-id pub-id-type="doi">10.1038/nbt.3820</pub-id>.<pub-id pub-id-type="pmid">28398311</pub-id></mixed-citation></ref><ref id="age70246-bib-0007"><mixed-citation publication-type="journal" id="age70246-cit-0007">
+<string-name name-style="western">
+<surname>Drögemüller</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Distl</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Leeb</surname>
+</string-name>. <year>2001</year>. “<article-title>Partial Deletion of the Bovine ED1 Gene Causes Anhidrotic Ectodermal Dysplasia in Cattle</article-title>.” <source>Genome Research</source>
+<volume>11</volume>: <fpage>1699</fpage>–<lpage>1705</lpage>. <pub-id pub-id-type="doi">10.1101/gr.182501</pub-id>.<pub-id pub-id-type="pmcid">PMC311120</pub-id><pub-id pub-id-type="pmid">11591646</pub-id></mixed-citation></ref><ref id="age70246-bib-0008"><mixed-citation publication-type="journal" id="age70246-cit-0008">
+<string-name name-style="western">
+<surname>Drögemüller</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Peters</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Pohlenz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Distl</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Leeb</surname>
+</string-name>. <year>2002</year>. “<article-title>A Single Point Mutation Within the ED1 Gene Disrupts Correct Splicing at Two Different Splice Sites and Leads to Anhidrotic Ectodermal Dysplasia in Cattle</article-title>.” <source>Journal of Molecular Medicine</source>
+<volume>80</volume>: <fpage>319</fpage>–<lpage>323</lpage>. <pub-id pub-id-type="doi">10.1007/s00109-002-0320-z</pub-id>.<pub-id pub-id-type="pmid">12021844</pub-id></mixed-citation></ref><ref id="age70246-bib-0009"><mixed-citation publication-type="journal" id="age70246-cit-0009">
+<string-name name-style="western">
+<surname>Escouflaire</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Rebours</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Charles</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>Α De Novo 3.8‐Mb Inversion Affecting the EDA and XIST Genes in a Heterozygous Female Calf With Generalized Hypohidrotic Ectodermal Dysplasia</article-title>.” <source>BMC Genomics</source>
+<volume>20</volume>: <fpage>715</fpage>. <pub-id pub-id-type="doi">10.1186/s12864-019-6087-1</pub-id>.<pub-id pub-id-type="pmcid">PMC6749632</pub-id><pub-id pub-id-type="pmid">31533624</pub-id></mixed-citation></ref><ref id="age70246-bib-0010"><mixed-citation publication-type="journal" id="age70246-cit-0010">
+<string-name name-style="western">
+<surname>Ferguson</surname>, <given-names>B. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Brockdorff</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Formstone</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ngyuen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Kronmiller</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zonana</surname>
+</string-name>. <year>1997</year>. “<article-title>Cloning of Tabby, the Murine Homolog of the Human EDA Gene: Evidence for a Membrane‐Associated Protein With a Short Collagenous Domain</article-title>.” <source>Human Molecular Genetics</source>
+<volume>6</volume>: <fpage>1589</fpage>–<lpage>1594</lpage>. <pub-id pub-id-type="doi">10.1093/hmg/6.9.1589</pub-id>.<pub-id pub-id-type="pmid">9285798</pub-id></mixed-citation></ref><ref id="age70246-bib-0011"><mixed-citation publication-type="journal" id="age70246-cit-0011">
+<string-name name-style="western">
+<surname>Forman</surname>, <given-names>O. P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Hitti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Pettitt</surname>
+</string-name>, et al. <year>2016</year>. “<article-title>An Inversion Disrupting FAM134B Is Associated With Sensory Neuropathy in the Border Collie Dog Breed</article-title>.” <source>G3: Genes, Genomes, Genetics</source>
+<volume>6</volume>: <fpage>2687</fpage>–<lpage>2692</lpage>. <pub-id pub-id-type="doi">10.1534/g3.116.027896</pub-id>.<pub-id pub-id-type="pmcid">PMC5015927</pub-id><pub-id pub-id-type="pmid">27527794</pub-id></mixed-citation></ref><ref id="age70246-bib-0012"><mixed-citation publication-type="journal" id="age70246-cit-0012">
+<string-name name-style="western">
+<surname>Hadji Rasouliha</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bauer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Dettwiler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. M.</given-names>
+<surname>Welle</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Leeb</surname>
+</string-name>. <year>2018</year>. “<article-title>A Frameshift Variant in the <italic toggle="yes">EDA</italic> Gene in Dachshunds With X‐Linked Hypohidrotic Ectodermal Dysplasia</article-title>.” <source>Animal Genetics</source>
+<volume>49</volume>: <fpage>651</fpage>–<lpage>654</lpage>. <pub-id pub-id-type="doi">10.1111/age.12729</pub-id>.<pub-id pub-id-type="pmid">30276836</pub-id></mixed-citation></ref><ref id="age70246-bib-0013"><mixed-citation publication-type="journal" id="age70246-cit-0013">
+<string-name name-style="western">
+<surname>Jagannathan</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Drögemüller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Leeb</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>A Comprehensive Biomedical Variant Catalogue Based on Whole Genome Sequences of 582 Dogs and Eight Wolves</article-title>.” <source>Animal Genetics</source>
+<volume>50</volume>, no. <issue>6</issue>: <fpage>695</fpage>–<lpage>704</lpage>. <pub-id pub-id-type="doi">10.1111/AGE.12834</pub-id>.<pub-id pub-id-type="pmcid">PMC6842318</pub-id><pub-id pub-id-type="pmid">31486122</pub-id></mixed-citation></ref><ref id="age70246-bib-0014"><mixed-citation publication-type="journal" id="age70246-cit-0014">
+<string-name name-style="western">
+<surname>Kere</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. K.</given-names>
+<surname>Srivastava</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Montonen</surname>
+</string-name>, et al. <year>1996</year>. “<article-title>X‐Linked Anhidrotic (Hypohidrotic) Ectodermal Dysplasia Is Caused by Mutation in a Novel Transmembrane Protein</article-title>.” <source>Nature Genetics</source>
+<volume>13</volume>: <fpage>409</fpage>–<lpage>416</lpage>. <pub-id pub-id-type="doi">10.1038/ng0895-409</pub-id>.<pub-id pub-id-type="pmid">8696334</pub-id></mixed-citation></ref><ref id="age70246-bib-0015"><mixed-citation publication-type="journal" id="age70246-cit-0015">
+<string-name name-style="western">
+<surname>Lakich</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H. H.</given-names>
+<surname>Kazazian</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. E.</given-names>
+<surname>Antonarakis</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Gitschier</surname>
+</string-name>. <year>1993</year>. “<article-title>Inversions Disrupting the Factor VIII Gene Are a Common Cause of Severe Haemophilia A</article-title>.” <source>Nature Genetics</source>
+<volume>5</volume>: <fpage>236</fpage>–<lpage>241</lpage>. <pub-id pub-id-type="doi">10.1038/ng1193-236</pub-id>.<pub-id pub-id-type="pmid">8275087</pub-id></mixed-citation></ref><ref id="age70246-bib-0016"><mixed-citation publication-type="journal" id="age70246-cit-0016">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>H.</given-names>
+</string-name>
+<year>2018</year>. “<article-title>Minimap2: Pairwise Alignment for Nucleotide Sequences</article-title>.” <source>Bioinformatics</source>
+<volume>34</volume>: <fpage>3094</fpage>–<lpage>3100</lpage>. <pub-id pub-id-type="doi">10.1093/bioinformatics/bty191</pub-id>.<pub-id pub-id-type="pmcid">PMC6137996</pub-id><pub-id pub-id-type="pmid">29750242</pub-id></mixed-citation></ref><ref id="age70246-bib-0017"><mixed-citation publication-type="journal" id="age70246-cit-0017">
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>Q.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L. B.</given-names>
+<surname>Hesson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Nunez</surname>
+</string-name>, et al. <year>2016</year>. “<article-title>A Cryptic Paracentric Inversion of MSH2 Exons 2‐6 Causes Lynch Syndrome</article-title>.” <source>Carcinogenesis</source>
+<volume>37</volume>: <fpage>10</fpage>–<lpage>17</lpage>. <pub-id pub-id-type="doi">10.1093/carcin/bgv154</pub-id>.<pub-id pub-id-type="pmid">26498247</pub-id></mixed-citation></ref><ref id="age70246-bib-0018"><mixed-citation publication-type="journal" id="age70246-cit-0018">
+<string-name name-style="western">
+<surname>Lozier</surname>, <given-names>J. N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Dutra</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Pak</surname>
+</string-name>, et al. <year>2002</year>. “<article-title>The Chapel Hill Hemophilia A Dog Colony Exhibits a Factor VIII Gene Inversion</article-title>.” <source>Proceedings of the National Academy of Sciences of the United States of America</source>
+<volume>99</volume>: <fpage>12991</fpage>–<lpage>12996</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.192219599</pub-id>.<pub-id pub-id-type="pmcid">PMC130574</pub-id><pub-id pub-id-type="pmid">12242334</pub-id></mixed-citation></ref><ref id="age70246-bib-0019"><mixed-citation publication-type="journal" id="age70246-cit-0019">
+<string-name name-style="western">
+<surname>McKenna</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hanna</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Banks</surname>
+</string-name>, et al. <year>2010</year>. “<article-title>The Genome Analysis Toolkit: A MapReduce Framework for Analyzing Next‐Generation DNA Sequencing Data</article-title>.” <source>Genome Research</source>
+<volume>20</volume>: <fpage>1297</fpage>–<lpage>1303</lpage>. <pub-id pub-id-type="doi">10.1101/gr.107524.110</pub-id>.<pub-id pub-id-type="pmcid">PMC2928508</pub-id><pub-id pub-id-type="pmid">20644199</pub-id></mixed-citation></ref><ref id="age70246-bib-0020"><mixed-citation publication-type="journal" id="age70246-cit-0020">
+<string-name name-style="western">
+<surname>Meadows</surname>, <given-names>J. R. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Kidd</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. D.</given-names>
+<surname>Wang</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Genome Sequencing of 2000 Canids by the Dog10K Consortium Advances the Understanding of Demography, Genome Function and Architecture</article-title>.” <source>Genome Biology</source>
+<volume>24</volume>: <elocation-id>187</elocation-id>. <pub-id pub-id-type="doi">10.1186/s13059-023-03023-7</pub-id>.<pub-id pub-id-type="pmcid">PMC10426128</pub-id><pub-id pub-id-type="pmid">37582787</pub-id></mixed-citation></ref><ref id="age70246-bib-0021"><mixed-citation publication-type="journal" id="age70246-cit-0021">
+<string-name name-style="western">
+<surname>Mikkola</surname>, <given-names>M. L.</given-names>
+</string-name>
+<year>2009</year>. “<article-title>Molecular Aspects of Hypohidrotic Ectodermal Dysplasia</article-title>.” <source>American Journal of Medical Genetics. Part A</source>
+<volume>149A</volume>: <fpage>2031</fpage>–<lpage>2036</lpage>. <pub-id pub-id-type="doi">10.1002/ajmg.a.32855</pub-id>.<pub-id pub-id-type="pmid">19681132</pub-id></mixed-citation></ref><ref id="age70246-bib-0022"><mixed-citation publication-type="journal" id="age70246-cit-0022">
+<string-name name-style="western">
+<surname>Okonechnikov</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Conesa</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>García‐Alcalde</surname>
+</string-name>. <year>2016</year>. “<article-title>Qualimap 2: Advanced Multi‐Sample Quality Control for High‐Throughput Sequencing Data</article-title>.” <source>Bioinformatics</source>
+<volume>32</volume>: <fpage>292</fpage>–<lpage>294</lpage>. <pub-id pub-id-type="doi">10.1093/bioinformatics/btv566</pub-id>.<pub-id pub-id-type="pmcid">PMC4708105</pub-id><pub-id pub-id-type="pmid">26428292</pub-id></mixed-citation></ref><ref id="age70246-bib-0023"><mixed-citation publication-type="journal" id="age70246-cit-0023">
+<string-name name-style="western">
+<surname>Reyes‐Reali</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. I.</given-names>
+<surname>Mendoza‐Ramos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Garrido‐Guerrero</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. F.</given-names>
+<surname>Méndez‐Catalá</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Méndez‐Cruz</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Pozo‐Molina</surname>
+</string-name>. <year>2018</year>. “<article-title>Hypohidrotic Ectodermal Dysplasia: Clinical and Molecular Review</article-title>.” <source>International Journal of Dermatology</source>
+<volume>57</volume>: <fpage>965</fpage>–<lpage>972</lpage>. <pub-id pub-id-type="doi">10.1111/ijd.14048</pub-id>.<pub-id pub-id-type="pmid">29855039</pub-id></mixed-citation></ref><ref id="age70246-bib-0024"><mixed-citation publication-type="journal" id="age70246-cit-0024">
+<string-name name-style="western">
+<surname>Richards</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Aziz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Bale</surname>
+</string-name>, et al. <year>2015</year>. “<article-title>Standards and Guidelines for the Interpretation of Sequence Variants: A Joint Consensus Recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology</article-title>.” <source>Genetics in Medicine</source>
+<volume>17</volume>, no. <issue>5</issue>: <fpage>405</fpage>–<lpage>424</lpage>. <pub-id pub-id-type="doi">10.1038/GIM.2015.30</pub-id>.<pub-id pub-id-type="pmcid">PMC4544753</pub-id><pub-id pub-id-type="pmid">25741868</pub-id></mixed-citation></ref><ref id="age70246-bib-0025"><mixed-citation publication-type="journal" id="age70246-cit-0025">
+<string-name name-style="western">
+<surname>Rietmann</surname>, <given-names>S. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Cochet‐Faivre</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Dropsy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Jagannathan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Chevallier</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Leeb</surname>
+</string-name>. <year>2024</year>. “<article-title>EDA Missense Variant in a Cat With X‐Linked Hypohidrotic Ectodermal Dysplasia</article-title>.” <source>Genes</source>
+<volume>15</volume>: <elocation-id>854</elocation-id>. <pub-id pub-id-type="doi">10.3390/genes15070854</pub-id>.<pub-id pub-id-type="pmcid">PMC11276485</pub-id><pub-id pub-id-type="pmid">39062633</pub-id></mixed-citation></ref><ref id="age70246-bib-0026"><mixed-citation publication-type="journal" id="age70246-cit-0026">
+<string-name name-style="western">
+<surname>Robinson</surname>, <given-names>J. T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Thorvaldsdóttir</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Winckler</surname>
+</string-name>, et al. <year>2011</year>. “<article-title>Integrative Genomics Viewer</article-title>.” <source>Nature Biotechnology</source>
+<volume>29</volume>, no. <issue>1</issue>: <fpage>24</fpage>–<lpage>26</lpage>. <pub-id pub-id-type="doi">10.1038/nbt.1754</pub-id>.<pub-id pub-id-type="pmcid">PMC3346182</pub-id><pub-id pub-id-type="pmid">21221095</pub-id></mixed-citation></ref><ref id="age70246-bib-0027"><mixed-citation publication-type="journal" id="age70246-cit-0027">
+<string-name name-style="western">
+<surname>Salas‐Alanis</surname>, <given-names>J. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Wozniak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Mein</surname>
+</string-name>, et al. <year>2015</year>. “<article-title>Mutations in EDA and EDAR Genes in a Large Mexican Hispanic Cohort With Hypohidrotic Ectodermal Dysplasia</article-title>.” <source>Annals of Dermatology</source>
+<volume>27</volume>: <fpage>474</fpage>–<lpage>477</lpage>. <pub-id pub-id-type="doi">10.5021/ad.2015.27.4.474</pub-id>.<pub-id pub-id-type="pmcid">PMC4530170</pub-id><pub-id pub-id-type="pmid">26273176</pub-id></mixed-citation></ref><ref id="age70246-bib-0028"><mixed-citation publication-type="journal" id="age70246-cit-0028">
+<string-name name-style="western">
+<surname>Saunders</surname>, <given-names>C. T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Holt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. N.</given-names>
+<surname>Baker</surname>
+</string-name>, et al. <year>2025</year>. “<article-title>Sawfish: Improving Long‐Read Structural Variant Discovery and Genotyping With Local Haplotype Modeling</article-title>.” <source>Bioinformatics</source>
+<volume>41</volume>: <elocation-id>btaf136</elocation-id>. <pub-id pub-id-type="doi">10.1093/bioinformatics/btaf136</pub-id>.<pub-id pub-id-type="pmcid">PMC12000528</pub-id><pub-id pub-id-type="pmid">40203061</pub-id></mixed-citation></ref><ref id="age70246-bib-0029"><mixed-citation publication-type="journal" id="age70246-cit-0029">
+<string-name name-style="western">
+<surname>Schneider</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Faschingbauer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Schuepbach‐Mallepell</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>Prenatal Correction of X‐Linked Hypohidrotic Ectodermal Dysplasia</article-title>.” <source>New England Journal of Medicine</source>
+<volume>378</volume>: <fpage>1604</fpage>–<lpage>1610</lpage>. <pub-id pub-id-type="doi">10.1056/NEJMoa1714322</pub-id>.<pub-id pub-id-type="pmid">29694819</pub-id></mixed-citation></ref><ref id="age70246-bib-0030"><mixed-citation publication-type="journal" id="age70246-cit-0030">
+<string-name name-style="western">
+<surname>Schneider</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Schweikl</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Faschingbauer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Hadj‐Rabia</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Schneider</surname>
+</string-name>. <year>2023</year>. “<article-title>A Causal Treatment for X‐Linked Hypohidrotic Ectodermal Dysplasia: Long‐Term Results of Short‐Term Perinatal Ectodysplasin A1 Replacement</article-title>.” <source>International Journal of Molecular Sciences</source>
+<volume>24</volume>: <elocation-id>7155</elocation-id>. <pub-id pub-id-type="doi">10.3390/ijms24087155</pub-id>.<pub-id pub-id-type="pmcid">PMC10138843</pub-id><pub-id pub-id-type="pmid">37108325</pub-id></mixed-citation></ref><ref id="age70246-bib-0031"><mixed-citation publication-type="journal" id="age70246-cit-0031">
+<string-name name-style="western">
+<surname>Smolka</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L. F.</given-names>
+<surname>Paulin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Grochowski</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Detection of Mosaic and Population‐Level Structural Variants With Sniffles2</article-title>.” <source>Nature Biotechnology</source>
+<volume>42</volume>: <fpage>1571</fpage>–<lpage>1580</lpage>. <pub-id pub-id-type="doi">10.1038/s41587-023-02024-y</pub-id>.<pub-id pub-id-type="pmcid">PMC11217151</pub-id><pub-id pub-id-type="pmid">38168980</pub-id></mixed-citation></ref><ref id="age70246-bib-0032"><mixed-citation publication-type="journal" id="age70246-cit-0032">
+<string-name name-style="western">
+<surname>Srivastava</surname>, <given-names>A. K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Pispa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Hartung</surname>
+</string-name>, et al. <year>1997</year>. “<article-title>The Tabby Phenotype Is Caused by Mutation in a Mouse Homologue of the <italic toggle="yes">EDA</italic> Gene That Reveals Novel Mouse and Human Exons and Encodes a Protein (Ectodysplasin‐A) With Collagenous Domains</article-title>.” <source>Proceedings of the National Academy of Sciences of the United States of America</source>
+<volume>94</volume>: <fpage>13069</fpage>–<lpage>13074</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.94.24.13069</pub-id>.<pub-id pub-id-type="pmcid">PMC24264</pub-id><pub-id pub-id-type="pmid">9371801</pub-id></mixed-citation></ref><ref id="age70246-bib-0033"><mixed-citation publication-type="journal" id="age70246-cit-0033">
+<string-name name-style="western">
+<surname>Vasiliadis</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hewicker‐Trautwein</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Klotz</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>A De Novo EDA‐Variant in a Litter of Shorthaired Standard Dachshunds With X‐Linked Hypohidrotic Ectodermal Dysplasia</article-title>.” <source>G3: Genes, Genomes, Genetics</source>
+<volume>9</volume>: <fpage>95</fpage>–<lpage>104</lpage>. <pub-id pub-id-type="doi">10.1534/g3.118.200814</pub-id>.<pub-id pub-id-type="pmcid">PMC6325906</pub-id><pub-id pub-id-type="pmid">30397018</pub-id></mixed-citation></ref><ref id="age70246-bib-0034"><mixed-citation publication-type="journal" id="age70246-cit-0034">
+<string-name name-style="western">
+<surname>Waluk</surname>, <given-names>D. P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Zur</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Kaufmann</surname>
+</string-name>, et al. <year>2016</year>. “<article-title>A Splice Defect in the <italic toggle="yes">EDA</italic> Gene in Dogs With an X‐Linked Hypohidrotic Ectodermal Dysplasia (XLHED) Phenotype</article-title>.” <source>G3: Genes, Genomes, Genetics</source>
+<volume>6</volume>: <fpage>2949</fpage>–<lpage>2954</lpage>. <pub-id pub-id-type="doi">10.1534/g3.116.033225</pub-id>.<pub-id pub-id-type="pmcid">PMC5015951</pub-id><pub-id pub-id-type="pmid">27449516</pub-id></mixed-citation></ref><ref id="age70246-bib-0035"><mixed-citation publication-type="journal" id="age70246-cit-0035">
+<string-name name-style="western">
+<surname>Wohlfart</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Hammersen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Schneider</surname>
+</string-name>. <year>2016</year>. “<article-title>Mutational Spectrum in 101 Patients With Hypohidrotic Ectodermal Dysplasia and Breakpoint Mapping in Independent Cases of Rare Genomic Rearrangements</article-title>.” <source>Journal of Human Genetics</source>
+<volume>61</volume>: <fpage>891</fpage>–<lpage>897</lpage>. <pub-id pub-id-type="doi">10.1038/jhg.2016.75</pub-id>.<pub-id pub-id-type="pmid">27305980</pub-id></mixed-citation></ref><ref id="age70246-bib-0036"><mixed-citation publication-type="journal" id="age70246-cit-0036">
+<string-name name-style="western">
+<surname>Wright</surname>, <given-names>J. T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Fete</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Schneider</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>Ectodermal Dysplasias: Classification and Organization by Phenotype, Genotype and Molecular Pathway</article-title>.” <source>American Journal of Medical Genetics. Part A</source>
+<volume>179</volume>: <fpage>442</fpage>–<lpage>447</lpage>. <pub-id pub-id-type="doi">10.1002/ajmg.a.61045</pub-id>.<pub-id pub-id-type="pmcid">PMC6421567</pub-id><pub-id pub-id-type="pmid">30703280</pub-id></mixed-citation></ref></ref-list></back></article>
