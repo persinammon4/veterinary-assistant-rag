@@ -46,12 +46,12 @@ cp deploy/gcp/env.example .env    # model + index settings
 alias dc='docker compose -f docker-compose.yml -f docker-compose.gpu.yml'
 ```
 
-**2. Build the FAISS index for the served DB on the GPU** (under a minute).
+**2. Build the FAISS index for the served DB on the GPU** (about 10 minutes for the 221k-chunk fixed-chunking corpus).
 The app checks that the index and DB match, and refuses to start if they don't:
 
 ```bash
 dc build
-dc run --rm --no-deps streamlit python -m retrieval.build_faiss_index --db-path data/veterinary_pmc.db
+dc run --rm --no-deps streamlit python -m retrieval.build_faiss_index --db-path data/veterinary_fixed_chunking.db
 ```
 
 **3. Start the app.** This pulls `OLLAMA_MODEL` the first time, then loads
