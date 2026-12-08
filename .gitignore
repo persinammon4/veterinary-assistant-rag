@@ -7,3 +7,5 @@ __pycache__/
 *.db-wal
 
 data/raw/*
+data/*
+data/veterinary_fixed_chunking_backup.db

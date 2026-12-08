@@ -89,7 +89,7 @@ def load_documents(db_path):
                 c.species,
                 c.breeds,
                 c.conditions,
-                c.token_count,
+                c.word_count,
 
                 a.title,
                 a.journal,

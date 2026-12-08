@@ -8,10 +8,17 @@ MODEL_NAME = "qwen2.5:7b" # move this to the Docker file
 NUM_CTX = 16384
 
 # Connect to the Ollama Docker container
-OLLAMA_HOST = os.getenv(
+
+if os.path.exists("/.dockerenv"):
+    OLLAMA_HOST = os.getenv(
     "OLLAMA_BASE_URL",
     "http://ollama:11434"
-)
+    )
+else: #if platform.system() == "Windows":
+    OLLAMA_HOST = os.getenv(
+    "OLLAMA_BASE_URL",
+    "http://localhost:11434"
+    )
 
 client = ollama.Client(host=OLLAMA_HOST)
 

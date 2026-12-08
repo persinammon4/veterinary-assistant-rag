@@ -56,7 +56,7 @@ st.set_page_config(
 def load_system():
     """Load everything once per server process so queries stay fast."""
 
-    retriever = get_default_retriever()
+    retriever = get_default_retriever("data/veterinary_pmc.db", "data/indexes/veterinary_hnsw.index", "data/indexes/chunk_ids.npy")
     load_encoder(QUERY_MODEL)
     get_reranker()
 
