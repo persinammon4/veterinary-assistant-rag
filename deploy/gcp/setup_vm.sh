@@ -51,6 +51,8 @@ sudo usermod -aG docker "$USER" || true
 # ---------------------------------------------------------------------------
 if ! command -v nvidia-ctk >/dev/null 2>&1; then
     log "Installing NVIDIA Container Toolkit"
+    # Minimal cloud images (e.g. Debian 13) ship without gpg.
+    command -v gpg >/dev/null 2>&1 || sudo apt-get install -y gnupg
     curl -fsSL https://nvidia.github.io/libnvidia-container/gpgkey \
         | sudo gpg --dearmor --yes -o /usr/share/keyrings/nvidia-container-toolkit-keyring.gpg
     curl -fsSL https://nvidia.github.io/libnvidia-container/stable/deb/nvidia-container-toolkit.list \
