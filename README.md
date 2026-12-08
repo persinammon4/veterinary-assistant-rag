@@ -88,5 +88,17 @@ That URL changes every time the container restarts.
 For admin access without Cloudflare, you can still open an SSH tunnel:
 `gcloud compute ssh <VM_NAME> --zone <ZONE> -- -N -L 8501:localhost:8501`
 
+**Start/stop from your laptop:** `deploy/gcp/vetrag` wraps the gcloud
+commands. It boots the VM, waits for the app, warms up the LLM and prints
+the public URL. Install it once:
+
+```bash
+cp deploy/gcp/vetrag ~/.local/bin/vetrag && chmod +x ~/.local/bin/vetrag
+```
+
+Then use `vetrag start`, `vetrag stop`, `vetrag status`, `vetrag url` or
+`vetrag ssh`. To point it at a different VM, set `VETRAG_INSTANCE`,
+`VETRAG_ZONE` and `VETRAG_PROJECT`.
+
 **Updating:** `git pull && dc up -d --build`. **Stopping the VM** when you're
 not using it saves the GPU cost. The Docker volumes keep the downloaded models.

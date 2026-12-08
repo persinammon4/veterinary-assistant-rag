@@ -1,0 +1,242 @@
+#!/usr/bin/env bash
+# vetrag -- start/stop the Veterinary RAG GPU VM on GCP.
+#
+#   vetrag start    boot the VM, wait for the app, warm up the GPU, print the URL
+#   vetrag stop     stop the VM (only the disk is billed while stopped)
+#   vetrag status   VM state, GPU memory and public URL
+#   vetrag url      print the current public URL
+#   vetrag ssh      open a shell on the VM
+#
+# Install:  cp deploy/gcp/vetrag ~/.local/bin/vetrag && chmod +x ~/.local/bin/vetrag
+# Override the target with VETRAG_INSTANCE / VETRAG_ZONE / VETRAG_PROJECT.
+
+set -uo pipefail
+
+INSTANCE="${VETRAG_INSTANCE:-instance-20261208-061947}"
+ZONE="${VETRAG_ZONE:-us-central1-c}"
+PROJECT="${VETRAG_PROJECT:-nlp-project-fall-2026}"
+REPO_DIR="veterinary-assistant-rag"
+HOURLY_COST="0.72"
+
+# gcloud from Homebrew / the official installer may not be on PATH.
+export PATH="$PATH:/opt/homebrew/bin:/usr/local/bin:$HOME/google-cloud-sdk/bin"
+
+# ---------------------------------------------------------------------------
+# Pretty output
+# ---------------------------------------------------------------------------
+if [ -t 1 ]; then
+    BOLD=$'\033[1m'; DIM=$'\033[2m'; RESET=$'\033[0m'
+    GREEN=$'\033[32m'; RED=$'\033[31m'; CYAN=$'\033[36m'; YELLOW=$'\033[33m'
+else
+    BOLD=""; DIM=""; RESET=""; GREEN=""; RED=""; CYAN=""; YELLOW=""
+fi
+
+FRAMES=(⠋ ⠙ ⠹ ⠸ ⠼ ⠴ ⠦ ⠧ ⠇ ⠏)
+TOTAL_START=$SECONDS
+
+banner() {
+    printf '\n  %s🩺 Veterinary RAG%s %s· %s%s\n\n' "$BOLD" "$RESET" "$DIM" "$1" "$RESET"
+}
+
+fmt_time() {
+    local s=$1
+    if [ "$s" -ge 60 ]; then printf '%dm %02ds' $((s / 60)) $((s % 60)); else printf '%ds' "$s"; fi
+}
+
+# step "Label" cmd...   Runs cmd until it succeeds, retrying every 3 s, with a
+# spinner and elapsed time. Gives up after STEP_TIMEOUT seconds (default 600).
+step() {
+    local label=$1; shift
+    local timeout=${STEP_TIMEOUT:-600}
+    local start=$SECONDS frame=0 pid log
+    log=$(mktemp)
+
+    printf '\033[?25l'  # hide cursor
+    while :; do
+        "$@" >"$log" 2>&1 &
+        pid=$!
+        while kill -0 "$pid" 2>/dev/null; do
+            printf '\r  %s%s%s %s %s%s%s\033[K' "$CYAN" "${FRAMES[frame % 10]}" "$RESET" \
+                "$label" "$DIM" "$(fmt_time $((SECONDS - start)))" "$RESET"
+            frame=$((frame + 1))
+            sleep 0.1
+        done
+        if wait "$pid"; then
+            printf '\r  %s✔%s %s %s%s%s\033[K\n' "$GREEN" "$RESET" "$label" \
+                "$DIM" "$(fmt_time $((SECONDS - start)))" "$RESET"
+            printf '\033[?25h'
+            STEP_OUTPUT=$(cat "$log"); rm -f "$log"
+            return 0
+        fi
+        if [ $((SECONDS - start)) -ge "$timeout" ]; then
+            printf '\r  %s✘%s %s %s(gave up after %s)%s\033[K\n' "$RED" "$RESET" "$label" \
+                "$DIM" "$(fmt_time "$timeout")" "$RESET"
+            printf '\033[?25h'
+            sed 's/^/      /' "$log" | tail -8 >&2
+            rm -f "$log"
+            return 1
+        fi
+        # Keep spinning through the retry pause.
+        local until=$((SECONDS + 3))
+        while [ $SECONDS -lt $until ]; do
+            printf '\r  %s%s%s %s %s%s%s\033[K' "$CYAN" "${FRAMES[frame % 10]}" "$RESET" \
+                "$label" "$DIM" "$(fmt_time $((SECONDS - start)))" "$RESET"
+            frame=$((frame + 1))
+            sleep 0.1
+        done
+    done
+}
+
+die() { printf '\n  %s%s%s\n\n' "$RED" "$1" "$RESET" >&2; exit 1; }
+
+[ -t 1 ] && trap 'printf "\033[?25h"' EXIT
+trap 'printf "\033[?25h\n"; exit 130' INT
+
+# ---------------------------------------------------------------------------
+# GCP helpers
+# ---------------------------------------------------------------------------
+gc() { gcloud --project "$PROJECT" --quiet "$@"; }
+
+vm() {  # run a command on the VM
+    gc compute ssh "$INSTANCE" --zone "$ZONE" --command "$1" -- -o ConnectTimeout=10 -o LogLevel=ERROR
+}
+
+vm_status() {
+    gc compute instances describe "$INSTANCE" --zone "$ZONE" --format='value(status)' 2>/dev/null
+}
+
+# Newest quick-tunnel URL since the cloudflared container last started.
+fetch_url() {
+    vm 'since=$(docker inspect -f "{{.State.StartedAt}}" cloudflared-quick) && docker logs --since "$since" cloudflared-quick 2>&1 | grep -o "https://[a-z0-9-]*\.trycloudflare\.com" | tail -1' \
+        2>/dev/null | tr -d '\r' | grep -m1 trycloudflare
+}
+
+check() {
+    command -v gcloud >/dev/null || die "gcloud not found. Install the Google Cloud SDK first."
+    gcloud auth list --filter=status:ACTIVE --format='value(account)' 2>/dev/null | grep -q . \
+        || die "Not logged in to gcloud. Run: gcloud auth login"
+}
+
+# ---------------------------------------------------------------------------
+# Commands
+# ---------------------------------------------------------------------------
+cmd_start() {
+    banner "starting"
+
+    local state; state=$(vm_status)
+    [ -n "$state" ] || die "Can't find $INSTANCE in $ZONE ($PROJECT)."
+
+    if [ "$state" = "RUNNING" ]; then
+        printf '  %s✔%s VM already running\n' "$GREEN" "$RESET"
+    else
+        STEP_TIMEOUT=300 step "Booting the L4 GPU VM" \
+            gc compute instances start "$INSTANCE" --zone "$ZONE" || die "Couldn't start the VM."
+    fi
+
+    STEP_TIMEOUT=300 step "Waiting for SSH" vm 'true' || die "VM didn't come up on SSH."
+
+    STEP_TIMEOUT=30 step "Checking the NVIDIA driver" vm 'nvidia-smi -L' || die \
+        "nvidia-smi failed (probably a kernel update). Run 'vetrag ssh', then: bash $REPO_DIR/deploy/gcp/setup_vm.sh"
+
+    # Containers restart on their own at boot; `up -d` is a safety net.
+    STEP_TIMEOUT=120 step "Starting containers" vm "cd $REPO_DIR && docker compose -f docker-compose.yml -f docker-compose.gpu.yml --profile quick-tunnel up -d --no-build 2>&1 | tail -3" \
+        || die "docker compose failed."
+
+    step "Waiting for Streamlit" vm 'curl -fs http://localhost:8501/_stcore/health' \
+        || die "Streamlit didn't become healthy. Check: vetrag ssh, then docker logs veterinary-app"
+
+    # Pre-compile the CUDA kernels Ollama needs for long prompts, so the first
+    # real question doesn't pay ~1 min of JIT. Fast once they're cached.
+    STEP_TIMEOUT=240 step "Warming up the LLM on the GPU" vm \
+        "docker exec veterinary-app python -c \"from generation.rag_llm_prompt import client, MODEL_NAME, NUM_CTX, _keep_alive; client.generate(model=MODEL_NAME, prompt='veterinary case ' * 2500, options={'num_ctx': NUM_CTX, 'num_predict': 1}, keep_alive=_keep_alive())\"" \
+        || printf '    %sLLM warm-up failed; the first question will just be slower.%s\n' "$YELLOW" "$RESET"
+
+    STEP_TIMEOUT=120 step "Getting the public URL" fetch_url || die "Couldn't read the tunnel URL."
+    local url=$STEP_OUTPUT
+
+    # trycloudflare hostnames take a few seconds to resolve.
+    STEP_TIMEOUT=120 step "Waiting for the URL to go live" curl -fs -o /dev/null --max-time 5 "$url/_stcore/health" \
+        || printf '    %sURL not reachable yet; give it a minute.%s\n' "$YELLOW" "$RESET"
+
+    printf '\n  %sReady in %s%s\n\n' "$BOLD" "$(fmt_time $((SECONDS - TOTAL_START)))" "$RESET"
+    printf '  %s➜%s  %s%s%s\n\n' "$GREEN" "$RESET" "$BOLD" "$url" "$RESET"
+    printf '  %sThe first page load takes ~3 min while the corpus loads into memory.%s\n' "$DIM" "$RESET"
+    printf '  %sBilled ~$%s/hr while running. Run %svetrag stop%s%s when you'"'"'re done.%s\n\n' \
+        "$DIM" "$HOURLY_COST" "$RESET$BOLD" "$RESET" "$DIM" "$RESET"
+
+    # Opening the page starts the corpus load right away.
+    if [ "${VETRAG_NO_OPEN:-}" = "" ] && command -v open >/dev/null; then
+        open "$url"
+    fi
+}
+
+cmd_stop() {
+    banner "stopping"
+
+    local state; state=$(vm_status)
+    [ -n "$state" ] || die "Can't find $INSTANCE in $ZONE ($PROJECT)."
+
+    if [ "$state" = "TERMINATED" ] || [ "$state" = "STOPPED" ]; then
+        printf '  %s✔%s VM already stopped\n\n' "$GREEN" "$RESET"
+        return
+    fi
+
+    STEP_TIMEOUT=300 step "Stopping the VM" \
+        gc compute instances stop "$INSTANCE" --zone "$ZONE" || die "Couldn't stop the VM."
+
+    printf '\n  %sStopped.%s %sGPU billing has ended; the 50 GB disk is ~$0.17/day.%s\n' \
+        "$BOLD" "$RESET" "$DIM" "$RESET"
+    printf '  %sEverything is kept. %svetrag start%s%s brings it back in a few minutes.%s\n\n' \
+        "$DIM" "$RESET$BOLD" "$RESET" "$DIM" "$RESET"
+}
+
+cmd_status() {
+    banner "status"
+
+    local state; state=$(vm_status)
+    [ -n "$state" ] || die "Can't find $INSTANCE in $ZONE ($PROJECT)."
+
+    if [ "$state" != "RUNNING" ]; then
+        printf '  VM      %s%s%s\n\n' "$YELLOW" "$state" "$RESET"
+        return
+    fi
+
+    printf '  VM      %sRUNNING%s %s(~$%s/hr)%s\n' "$GREEN" "$RESET" "$DIM" "$HOURLY_COST" "$RESET"
+
+    STEP_TIMEOUT=30 step "Checking the app" vm \
+        'printf "GPU     %s\n" "$(nvidia-smi --query-gpu=memory.used,memory.total --format=csv,noheader)"; docker ps --format "        {{.Names}}: {{.Status}}"' \
+        && printf '%s\n' "$STEP_OUTPUT" | grep -v 'Using private SSH key' | sed 's/^/  /'
+
+    if STEP_TIMEOUT=10 step "Getting the public URL" fetch_url; then
+        printf '\n  %s➜%s  %s%s%s\n\n' "$GREEN" "$RESET" "$BOLD" "$STEP_OUTPUT" "$RESET"
+    fi
+}
+
+cmd_url() {
+    local url
+    url=$(fetch_url) || die "No URL. Is the VM running? Try: vetrag status"
+    printf '%s\n' "$url"
+}
+
+usage() {
+    cat <<EOF
+
+  ${BOLD}vetrag${RESET} - Veterinary RAG on GCP ($INSTANCE)
+
+    ${BOLD}vetrag start${RESET}    boot the VM, warm up the GPU, print the public URL
+    ${BOLD}vetrag stop${RESET}     stop the VM (ends GPU billing)
+    ${BOLD}vetrag status${RESET}   VM state, GPU memory, containers, URL
+    ${BOLD}vetrag url${RESET}      print the current public URL
+    ${BOLD}vetrag ssh${RESET}      open a shell on the VM
+
+EOF
+}
+
+case "${1:-}" in
+    start)  check; cmd_start ;;
+    stop)   check; cmd_stop ;;
+    status) check; cmd_status ;;
+    url)    check; cmd_url ;;
+    ssh)    check; exec gcloud --project "$PROJECT" compute ssh "$INSTANCE" --zone "$ZONE" ;;
+    *)      usage ;;
+esac
