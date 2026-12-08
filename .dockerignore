@@ -1,0 +1,10 @@
+# data/ and evaluation/results are bind-mounted at runtime, not baked in.
+.git
+data
+evaluation/results
+model_cache
+report
+**/__pycache__
+**/*.pyc
+.DS_Store
+.env

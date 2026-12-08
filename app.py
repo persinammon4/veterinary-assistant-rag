@@ -16,7 +16,11 @@ import pandas as pd
 import streamlit as st
 
 from evaluation.metrics import load_questions
-from generation.rag_llm_prompt import MODEL_NAME, generate_differentials
+from generation.rag_llm_prompt import (
+    MODEL_NAME,
+    generate_differentials,
+    warm_up_model,
+)
 from retrieval.generate_embeddings import load_encoder
 from retrieval.retrieval_algorithms import (
     QUERY_MODEL,
@@ -24,6 +28,14 @@ from retrieval.retrieval_algorithms import (
     get_reranker,
     parse_tags,
 )
+
+
+# Corpus + index to serve. Override with environment variables (see
+# docker-compose.yml) so the deployed app can point at a rebuilt index
+# without code changes. The DB and index MUST come from the same build.
+DB_PATH = os.getenv("VET_RAG_DB", "data/veterinary_pmc.db")
+INDEX_PATH = os.getenv("VET_RAG_INDEX", "data/indexes/veterinary_hnsw.index")
+CHUNK_IDS_PATH = os.getenv("VET_RAG_CHUNK_IDS", "data/indexes/chunk_ids.npy")
 
 
 METHOD_LABELS = {
@@ -56,9 +68,13 @@ st.set_page_config(
 def load_system():
     """Load everything once per server process so queries stay fast."""
 
-    retriever = get_default_retriever("data/veterinary_pmc.db", "data/indexes/veterinary_hnsw.index", "data/indexes/chunk_ids.npy")
+    retriever = get_default_retriever(DB_PATH, INDEX_PATH, CHUNK_IDS_PATH)
     load_encoder(QUERY_MODEL)
     get_reranker()
+
+    # Load the LLM into GPU memory now so the first question does not pay
+    # the model-load cost. Failure is non-fatal: retrieval still works.
+    warm_up_model()
 
     species = sorted({
         tag

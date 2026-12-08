@@ -17,4 +17,3 @@ anthropic
 openai
 google-genai
 datasketch
-requirements

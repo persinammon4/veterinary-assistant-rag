@@ -1,26 +1,54 @@
-
 import ollama
 import json
 import os
 
 
-MODEL_NAME = "qwen2.5:7b" # move this to the Docker file
-NUM_CTX = 16384
+# Generation model and context size. Override with environment variables
+# (docker-compose.yml sets them) -- e.g. OLLAMA_MODEL=qwen2.5:14b on a 24 GB
+# GPU such as the L4.
+MODEL_NAME = os.getenv("OLLAMA_MODEL", "qwen2.5:7b")
+NUM_CTX = int(os.getenv("OLLAMA_NUM_CTX", "16384"))
 
-# Connect to the Ollama Docker container
+# How long Ollama keeps the model in GPU memory after a request. "-1" keeps
+# it loaded forever, which avoids a multi-second reload on the next query.
+KEEP_ALIVE = os.getenv("OLLAMA_KEEP_ALIVE", "-1")
 
+# Inside Docker Compose the Ollama service is reachable as "ollama";
+# elsewhere assume a local `ollama serve`.
 if os.path.exists("/.dockerenv"):
-    OLLAMA_HOST = os.getenv(
-    "OLLAMA_BASE_URL",
-    "http://ollama:11434"
-    )
-else: #if platform.system() == "Windows":
-    OLLAMA_HOST = os.getenv(
-    "OLLAMA_BASE_URL",
-    "http://localhost:11434"
-    )
+    OLLAMA_HOST = os.getenv("OLLAMA_BASE_URL", "http://ollama:11434")
+else:
+    OLLAMA_HOST = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434")
 
 client = ollama.Client(host=OLLAMA_HOST)
+
+
+def _keep_alive():
+    # Ollama accepts durations ("30m") or numbers of seconds (-1 = forever).
+    try:
+        return int(KEEP_ALIVE)
+    except ValueError:
+        return KEEP_ALIVE
+
+
+def warm_up_model(model=MODEL_NAME):
+    """
+    Load the model into (GPU) memory ahead of the first real query, with
+    the same context size so Ollama does not reload it later. Returns True
+    on success; never raises.
+    """
+
+    try:
+        client.generate(
+            model=model,
+            prompt="",
+            options={"num_ctx": NUM_CTX},
+            keep_alive=_keep_alive(),
+        )
+        return True
+    except Exception as error:  # Ollama down or model not pulled yet
+        print(f"LLM warm-up skipped ({model} @ {OLLAMA_HOST}): {error}")
+        return False
 
 
 def generate_differentials(
@@ -147,7 +175,7 @@ def generate_differentials(
             "temperature": 0.1,
             "num_ctx": NUM_CTX
         },
-        keep_alive="30m"
+        keep_alive=_keep_alive()
     )
 
     content = response["message"]["content"]

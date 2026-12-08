@@ -9,3 +9,5 @@ __pycache__/
 data/raw/*
 data/*
 data/veterinary_fixed_chunking_backup.db
+# Local deployment settings
+.env

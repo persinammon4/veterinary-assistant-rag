@@ -1,0 +1,29 @@
+# NVIDIA GPU override (e.g. the GCP L4 VM). Requires the NVIDIA driver and
+# the NVIDIA Container Toolkit on the host -- deploy/gcp/setup_vm.sh installs
+# both.
+#
+#   docker compose -f docker-compose.yml -f docker-compose.gpu.yml up -d --build
+
+services:
+  streamlit:
+    environment:
+      - VET_RAG_DEVICE=cuda
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+  ollama:
+    environment:
+      # Faster attention + smaller KV cache on Ada GPUs like the L4.
+      - OLLAMA_FLASH_ATTENTION=1
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]

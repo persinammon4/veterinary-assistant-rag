@@ -1,35 +1,34 @@
-# Use an official Python image
+# Streamlit app image. Works on CPU-only machines and, when started with
+# docker-compose.gpu.yml on a host with the NVIDIA Container Toolkit, on an
+# NVIDIA GPU: the Linux x86_64 torch wheels on PyPI bundle the CUDA runtime,
+# so no CUDA base image is needed (only the host driver).
 FROM python:3.12-slim
 
-# Set working directory inside container
 WORKDIR /app
 
-# Install system dependencies
-RUN apt-get update && apt-get install -y \
-    build-essential \
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        build-essential \
+        curl \
     && rm -rf /var/lib/apt/lists/*
 
-# Set Hugging Face cache directories
-ENV HF_HOME=/app/model_cache
-ENV HF_HUB_CACHE=/app/model_cache/hub
-ENV TRANSFORMERS_CACHE=/app/model_cache/hub
+# Hugging Face cache lives on a named volume (see docker-compose.yml) so the
+# MedCPT encoder and reranker download once, not on every container rebuild.
+ENV HF_HOME=/app/model_cache \
+    HF_HUB_CACHE=/app/model_cache/hub \
+    PYTHONUNBUFFERED=1
 
-# Copy requirements first (helps Docker caching)
 COPY requirements.txt .
-
-# Install Python dependencies
 RUN pip install --no-cache-dir -r requirements.txt
 
-# Copy application source code
 COPY . .
 
-# Expose Streamlit port
 EXPOSE 8501
 
-# Connect to Ollama running on Windows
-ENV OLLAMA_BASE_URL=http://host.docker.internal:11434
+HEALTHCHECK --interval=30s --timeout=5s --start-period=120s --retries=3 \
+    CMD curl -fs http://localhost:8501/_stcore/health || exit 1
 
-# Run Streamlit
 CMD ["streamlit", "run", "app.py", \
      "--server.address=0.0.0.0", \
-     "--server.port=8501"]
+     "--server.port=8501", \
+     "--server.headless=true", \
+     "--browser.gatherUsageStats=false"]

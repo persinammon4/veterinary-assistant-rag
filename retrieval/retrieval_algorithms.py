@@ -38,12 +38,34 @@ RERANKER_MODEL = "BAAI/bge-reranker-base"
 SEARCH_METHODS = ("bm25", "dense", "hybrid", "rerank")
 
 
+# Cross-encoder batch size: small batches keep laptop memory in check, a
+# GPU scores all 50 candidates in one pass.
+RERANK_BATCH_SIZE = int(os.getenv("VET_RAG_RERANK_BATCH", "0")) or None
+
+
 @lru_cache(maxsize=None)
 def get_reranker(model_name=RERANKER_MODEL):
 
     from sentence_transformers import CrossEncoder
 
-    return CrossEncoder(model_name, device=str(get_device()))
+    device = get_device()
+
+    reranker = CrossEncoder(model_name, device=str(device))
+
+    # fp16 roughly halves cross-encoder latency on NVIDIA GPUs with no
+    # meaningful change in ranking.
+    if device.type == "cuda":
+        reranker.model.half()
+
+    return reranker
+
+
+def rerank_batch_size():
+
+    if RERANK_BATCH_SIZE:
+        return RERANK_BATCH_SIZE
+
+    return 64 if get_device().type in ("cuda", "xpu") else 8
 
 
 def tokenize(text):
@@ -135,6 +157,21 @@ class Retriever:
             )
 
         self.chunk_ids = [chunk["chunk_id"] for chunk in chunks]
+
+        # The index must have been built from this corpus. If the IDs do
+        # not line up, dense/hybrid/rerank silently return nothing useful.
+        known = set(self.chunk_ids)
+        matched = sum(int(i) in known for i in index_chunk_ids)
+
+        if len(index_chunk_ids) and matched / len(index_chunk_ids) < 0.95:
+            raise ValueError(
+                f"Only {matched:,} of {len(index_chunk_ids):,} FAISS index "
+                f"entries match a chunk in the database ({len(known):,} "
+                "chunks). The index was built from a different database: "
+                "rebuild it with `python -m retrieval.build_faiss_index "
+                "--db-path <db>` or point VET_RAG_INDEX / "
+                "VET_RAG_CHUNK_IDS at the matching files."
+            )
 
         self.chunk_metadata = {
             chunk["chunk_id"]: chunk
@@ -306,7 +343,7 @@ class Retriever:
 
         scores = get_reranker().predict(
             pairs,
-            batch_size=8,
+            batch_size=rerank_batch_size(),
             show_progress_bar=False
         )
 

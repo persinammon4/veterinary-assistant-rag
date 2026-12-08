@@ -1,24 +1,96 @@
+# Base stack: runs anywhere (CPU). On an NVIDIA GPU host such as the GCP L4
+# VM, add the GPU override:
+#
+#   docker compose -f docker-compose.yml -f docker-compose.gpu.yml up -d --build
+#
+# Settings below can be overridden from a .env file next to this one.
 
 services:
   streamlit:
     build: .
     container_name: veterinary-app
     ports:
-      - "8501:8501"
+      # Bound to localhost: reach it through an SSH tunnel (see README).
+      # Set APP_BIND=0.0.0.0 to expose it publicly (needs a firewall rule).
+      - "${APP_BIND:-127.0.0.1}:8501:8501"
     environment:
       - OLLAMA_BASE_URL=http://ollama:11434
+      - OLLAMA_MODEL=${OLLAMA_MODEL:-qwen2.5:7b}
+      - OLLAMA_NUM_CTX=${OLLAMA_NUM_CTX:-16384}
+      - OLLAMA_KEEP_ALIVE=-1
+      - VET_RAG_DB=${VET_RAG_DB:-data/veterinary_pmc.db}
+      - VET_RAG_INDEX=${VET_RAG_INDEX:-data/indexes/veterinary_hnsw.index}
+      - VET_RAG_CHUNK_IDS=${VET_RAG_CHUNK_IDS:-data/indexes/chunk_ids.npy}
     depends_on:
-      - ollama
+      ollama:
+        condition: service_healthy
+      ollama-pull:
+        condition: service_completed_successfully
     volumes:
       - ./data:/app/data
+      - ./evaluation/results:/app/evaluation/results
+      - hf_cache:/app/model_cache
+    restart: unless-stopped
 
   ollama:
     image: ollama/ollama
     container_name: ollama
     ports:
-      - "11434:11434"
+      # Never expose Ollama publicly: it has no authentication.
+      - "127.0.0.1:11434:11434"
+    environment:
+      - OLLAMA_KEEP_ALIVE=-1
     volumes:
       - ollama_data:/root/.ollama
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+    restart: unless-stopped
+
+  # One-shot: pull the generation model before the app starts (no-op once
+  # it is in the ollama_data volume).
+  ollama-pull:
+    image: ollama/ollama
+    container_name: ollama-pull
+    entrypoint: ["ollama", "pull", "${OLLAMA_MODEL:-qwen2.5:7b}"]
+    environment:
+      - OLLAMA_HOST=http://ollama:11434
+    depends_on:
+      ollama:
+        condition: service_healthy
+    restart: "no"
+
+  # Public HTTPS frontend through Cloudflare Tunnel: an outbound-only
+  # connection from the VM, so no inbound firewall port is opened.
+  # Create the tunnel in the Cloudflare dashboard (Zero Trust > Networks >
+  # Tunnels), give it a public hostname whose service is
+  # http://streamlit:8501, and put its token in .env as
+  # CLOUDFLARE_TUNNEL_TOKEN. Start with:  --profile tunnel
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: cloudflared
+    profiles: ["tunnel"]
+    command: tunnel --no-autoupdate run
+    environment:
+      - TUNNEL_TOKEN=${CLOUDFLARE_TUNNEL_TOKEN:-}
+    depends_on:
+      - streamlit
+    restart: unless-stopped
+
+  # No-account alternative for demos: a random https://*.trycloudflare.com
+  # URL (printed in `docker compose logs cloudflared-quick`) that changes on
+  # every restart. Start with:  --profile quick-tunnel
+  cloudflared-quick:
+    image: cloudflare/cloudflared:latest
+    container_name: cloudflared-quick
+    profiles: ["quick-tunnel"]
+    command: tunnel --no-autoupdate --url http://streamlit:8501
+    depends_on:
+      - streamlit
+    restart: unless-stopped
 
 volumes:
   ollama_data:
+  hf_cache:
